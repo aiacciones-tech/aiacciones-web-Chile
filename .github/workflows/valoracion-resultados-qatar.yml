@@ -1,0 +1,27 @@
+# Vídeos de resultados por empresa de @QatarAIStocks: valoración (PER, P/VC, dividendo) de todas las acciones de la QSE frente a su
+# sector, para la escena "valoracion" de make_qa.py (carpeta del proyecto qatar-ai-stocks/pipeline/). Ver qatar/resultados/instrucciones-qatar.md.
+# Deja valoracion-qatar.json (y una copia con fecha) en la rama datos-resultados-qatar. El contenedor de Claude no llega a TradingView.
+name: Valoración para vídeos de resultados (Qatar)
+on:
+  schedule:
+    - cron: "40 11 * * 0-4"   # 14:40 Doha, tras el cierre de la QSE (domingo a jueves)
+  push:
+    branches: ["claude/**"]
+    paths: ["qatar/resultados/**"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: datos-resultados-qatar
+jobs:
+  valoracion:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Valoración desde TradingView
+        run: |
+          R="https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
+          git clone -q --depth 1 -b datos-resultados-qatar "$R" /tmp/out 2>/dev/null || { mkdir -p /tmp/out && cd /tmp/out && git init -q -b datos-resultados-qatar && git remote add origin "$R" && cd -; }
+          python3 qatar/resultados/valoracion-qatar.py /tmp/out
+          cd /tmp/out && git add -A
+          git -c user.name="aiacciones-bot" -c user.email="aiacciones-bot@users.noreply.github.com" commit -qm "Valoración QSE para vídeos de resultados" || exit 0
+          for i in 1 2 3; do git push -q origin HEAD:datos-resultados-qatar && break; sleep 5; git pull -q --rebase origin datos-resultados-qatar; done
