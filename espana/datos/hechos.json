@@ -1,6 +1,18 @@
 {
- "actualizado": "2026-11-27T23:17Z",
+ "actualizado": "2026-11-28T17:25Z",
  "items": [
+  {
+   "id": "60c33427-914c-4db8-baf7-26bbe3441c0f",
+   "tipo": "OIR",
+   "fecha": "2026-11-28 18:00",
+   "entidad": "MERLIN PROPERTIES, SOCIMI, S.A.",
+   "nif": "A86977790",
+   "categoria": "Comunicación de operaciones vinculadas",
+   "titulo": "MERLIN - Operaciones vinculadas Santander 2026",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b60c33427-914c-4db8-baf7-26bbe3441c0f%7d",
+   "ticker": "MRL",
+   "temas": []
+  },
   {
    "id": "9c5446b9-1089-497f-bc0b-c1c3977dad5c",
    "tipo": "OIR",
