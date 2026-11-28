@@ -126,6 +126,35 @@ def s_barras(i, e, t):
     return to_arr(f)
 
 
+def s_ranking(i, e, t):
+    """Puesto de un ranking (vídeos fijos): "puesto", "nombre", "sector", "valor" (cifra grande) y "valor_txt" (qué es),
+    "barras" [[año, importe, "pagado"|"estimación"]], "detalle" (≤4 líneas), "nota" y "fuente"."""
+    f = base(i, e["kicker"], e["titulo"]); a = ease(t / 0.5)
+    rect(f, XL, 0.24, 0.33, 0.52, PANEL, a)
+    T(f, XL + 0.02, 0.665, f"Nº {e['puesto']}", ACC, 66, "bold", alpha=a)
+    T(f, XL + 0.02, 0.585, e["nombre"], FG, 50 if len(e["nombre"]) <= 12 else 40, "bold", alpha=a)
+    T(f, XL + 0.02, 0.545, e.get("sector", ""), MUTED, 22, alpha=a)
+    b = ease((t - 0.2) / 0.4)
+    T(f, XL + 0.02, 0.415, e["valor"], ACC2, 78, "bold", alpha=b)
+    T(f, XL + 0.02, 0.375, wrap(e["valor_txt"], 38), FG, 20, alpha=b, va="top", linespacing=1.3)
+    B = e["barras"]; ax = f.add_axes([0.45, 0.43, 0.49, 0.30]); clean(ax); ax.set_yticks([])
+    m = max(v for _, v, _ in B) or 1; xs = np.arange(len(B))
+    for x, (lab, v, tipo) in zip(xs, B):
+        c = ease((t - 0.15 - x * 0.15) / 0.45); est = tipo != "pagado"
+        ax.bar(x, v * c, width=0.58, color=col(NEG if est else ACC), alpha=0.55 if est else 1.0,
+               hatch="//" if est else None, edgecolor=col(NEG) if est else None, linewidth=1.5 if est else 0)
+        if c > 0.95:
+            ax.text(x, v + m * 0.04, f"{v:.{e.get('dec', 2)}f} €".replace(".", ","), ha="center", color=FG, fontsize=26, weight="bold")
+    ax.set_xticks(xs, [f"{lab}\n({tipo})" for lab, _, tipo in B]); ax.tick_params(colors=FG, labelsize=19, length=0)
+    ax.set_ylim(0, m * 1.28); ax.set_xlim(-0.6, len(B) - 0.4)
+    T(f, 0.45, 0.755, e.get("barras_txt", "Dividendo bruto por acción cobrado en cada año"), MUTED, 18, "bold", alpha=a)
+    for k, d in enumerate(e.get("detalle", [])[:4]):
+        T(f, 0.45, 0.335 - k * 0.042, "• " + d, FG if k == 0 else MUTED, 18, alpha=ease((t - 0.4 - k * 0.08) / 0.4))
+    if e.get("nota"): T(f, XL, 0.19, wrap(e["nota"], 160), NEG, 18, "bold", alpha=ease((t - 0.5) / 0.4), va="top")
+    if e.get("fuente"): fuente(f, e["fuente"])
+    return to_arr(f)
+
+
 def s_portada(i, e, t):
     if FIJO: return s_portada_fijo(i, e, t)
     f = fig(W, H); a = ease(t / 0.6)
@@ -333,7 +362,7 @@ def s_fin(i, e, t):
 
 
 TIPOS = {"portada": s_portada, "puntos": s_puntos, "esquema": s_esquema, "grafico": s_grafico, "fin": s_fin,
-         "cifras": s_cifras, "tabla": s_tabla, "barras": s_barras}
+         "cifras": s_cifras, "tabla": s_tabla, "barras": s_barras, "ranking": s_ranking}
 BIG = {"portada", "fin"}
 SUB = {}
 
