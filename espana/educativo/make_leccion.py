@@ -137,7 +137,7 @@ def s_ranking(i, e, t):
     b = ease((t - 0.2) / 0.4)
     T(f, XL + 0.02, 0.415, e["valor"], ACC2, 78, "bold", alpha=b)
     T(f, XL + 0.02, 0.375, wrap(e["valor_txt"], 38), FG, 20, alpha=b, va="top", linespacing=1.3)
-    B = e["barras"]; ax = f.add_axes([0.45, 0.43, 0.49, 0.30]); clean(ax); ax.set_yticks([])
+    B = e["barras"]; ax = f.add_axes([0.45, 0.47, 0.49, 0.26]); clean(ax); ax.set_yticks([])
     m = max(v for _, v, _ in B) or 1; xs = np.arange(len(B))
     for x, (lab, v, tipo) in zip(xs, B):
         c = ease((t - 0.15 - x * 0.15) / 0.45); est = tipo != "pagado"
@@ -149,9 +149,9 @@ def s_ranking(i, e, t):
     ax.set_ylim(0, m * 1.28); ax.set_xlim(-0.6, len(B) - 0.4)
     T(f, 0.45, 0.755, e.get("barras_txt", "Dividendo bruto por acción cobrado en cada año"), MUTED, 18, "bold", alpha=a)
     for k, d in enumerate(e.get("detalle", [])[:4]):
-        T(f, 0.45, 0.335 - k * 0.042, "• " + d, FG if k == 0 else MUTED, 18, alpha=ease((t - 0.4 - k * 0.08) / 0.4))
+        T(f, 0.45, 0.355 - k * 0.04, "• " + d, FG if k == 0 else MUTED, 18, alpha=ease((t - 0.4 - k * 0.08) / 0.4))
     if e.get("nota"): T(f, XL, 0.19, wrap(e["nota"], 160), NEG, 18, "bold", alpha=ease((t - 0.5) / 0.4), va="top")
-    if e.get("fuente"): fuente(f, e["fuente"])
+    if e.get("fuente"): T(f, XL, 0.115, wrap(e["fuente"], 145), MUTED, 14, style="italic", linespacing=1.35)
     return to_arr(f)
 
 

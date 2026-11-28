@@ -32,11 +32,7 @@
     ],
     [
      "Qué contamos",
-     "Los pagos ordinarios ya cobrados y los anunciados con fecha en diciembre de 2026."
-    ],
-    [
-     "Qué no contamos",
-     "Los extraordinarios, porque no se repiten: por eso no entra Sabadell (venta de TSB)."
+     "Pagos ordinarios cobrados en 2026 y anunciados para diciembre. Sin extraordinarios: por eso no entra Sabadell (venta de TSB)."
     ],
     [
      "Telefónica",
@@ -358,8 +354,9 @@
    "id": "s_titulo",
    "tipo": "titulo",
    "pregunta": "¿Cuál paga más?",
-   "sub": "Rentabilidad por dividendo 2026",
-   "voz": "Unicaja es la acción del IBEX 35 con más rentabilidad por dividendo en 2026: un 7,77 %. Este es el top 5, de menos a más."
+   "sub": "IBEX 35 · rentabilidad 2026",
+   "voz": "Unicaja es la acción del IBEX 35 con más rentabilidad por dividendo en 2026: un 7,77 %. Este es el top 5, de menos a más.",
+   "tema": "Top 5 dividendos"
   },
   {
    "id": "s5",

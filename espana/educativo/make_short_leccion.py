@@ -41,7 +41,8 @@ def s_titulo(e, t):
     f = fig(W, H); a = ease(t / 0.5)
     T(f, XL, 0.80, ETIQ.upper() if FIJO else f"{SERIE.upper()} · CAP. {N}", ACC, 30, "bold", alpha=a)
     f.patches.append(plt.Rectangle((0, 0.64), 1.0, 0.13, transform=f.transFigure, color=ACC, alpha=a, figure=f))
-    T(f, XL, 0.705, VJ["tema"], BG, 80 if len(VJ["tema"]) <= 14 else 62, "bold", va="center", alpha=a)
+    tema = e.get("tema", VJ["tema"])   # título corto opcional para el Short
+    T(f, XL, 0.705, tema, BG, 80 if len(tema) <= 14 else 62, "bold", va="center", alpha=a)
     T(f, XL, 0.575, e.get("sub", "") if FIJO else f"Con el gráfico real de {VJ['nombre']}", FG, 44, "bold", alpha=ease((t - 0.15) / 0.5))
     if e.get("pregunta"): T(f, XL, 0.48, e["pregunta"], ACC2, 50, "bold", alpha=ease((t - 0.3) / 0.5))
     T(f, XL, 0.39, "Contenido informativo, no es recomendación" if FIJO else "Contenido educativo, no es recomendación", MUTED, 32, "bold", alpha=ease((t - 0.4) / 0.5))
@@ -131,7 +132,7 @@ def s_ranking(e, t):
     T(f, XL, 0.665, e["nombre"], FG, 76 if len(e["nombre"]) <= 10 else 60, "bold", alpha=a)
     b = ease((t - 0.15) / 0.4)
     T(f, XL, 0.555, e["valor"], ACC2, 104, "bold", alpha=b)
-    T(f, XL, 0.525, e["valor_txt"], MUTED, 30, "bold", alpha=b)
+    T(f, XL, 0.51, e["valor_txt"], MUTED, 30, "bold", alpha=b)
     for k, l in enumerate(e.get("lineas", [])[:3]):
         T(f, XL, 0.445 - k * 0.058, l, NEG if "est" in l.lower() else FG, 40, "bold", alpha=ease((t - 0.3 - k * 0.1) / 0.4))
     return with_logo(to_arr(f), load_logo(300), x=(W - 300) // 2, y=55)
