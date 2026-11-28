@@ -1,26 +1,26 @@
 # Guion · تقويم النتائج الأسبوعي · 29 نوفمبر – 4 ديسمبر 2026
 
-Short 9:16, voz Azure ar-SA-HamedNeural, 56.57 s. Publicación prevista: sábado 2026-11-28 entre 20:00 y 21:00 (Riad). Datos al 2026-11-22.
+Short 9:16, voz Azure ar-SA-HamedNeural, 58.8 s. Publicación: sábado 2026-11-28 entre 20:00 y 21:00 (Riad). Datos revisados el 2026-11-28.
 
 ## Locución por escena
 
 | Escena | Inicio | Árabe (voz) | Traducción |
 |---|---|---|---|
-| gancho | 0.0 s | هذا الأسبوع تعلن كراودسترايك نتائجها، وأربع شركات أمريكية أخرى. | Esta semana publica resultados CrowdStrike, y otras cuatro empresas estadounidenses. |
-| tasi | 6.0 s | في تداول، لا نتائج مرتقبة هذا الأسبوع لكبرى الشركات. | En Tadawul, no hay resultados previstos esta semana de las grandes empresas (las 25 que seguimos). |
-| crwd | 10.8 s | الثلاثاء كراودسترايك: السوق تتوقع واحدًا وثلاثين سنتًا للسهم، وإيرادات واحد فاصل ثلاثة وخمسين مليار دولار. | Martes, CrowdStrike: el mercado espera 31 centavos por acción e ingresos de 1,53 mil millones de dólares. |
-| mrvl | 20.1 s | ومارفل: دولار وعشرة سنتات، وثلاثة فاصل خمسة عشر مليارًا. | Y Marvell: 1,10 dólares y 3,15 mil millones. |
-| crm | 25.7 s | الأربعاء سيلزفورس: ثلاثة دولارات وخمسة وأربعون سنتًا، وأحد عشر فاصل سبعة وأربعين مليارًا. | Miércoles, Salesforce: 3,45 dólares y 11,47 mil millones. |
-| kr | 33.8 s | الخميس كروغر: دولار وستة عشر سنتًا، ونحو أربعة وثلاثين فاصل ستة مليار. | Jueves, Kroger: 1,16 dólares y unos 34,6 mil millones. |
-| dg | 40.7 s | ودولار جنرال: دولار وأربعون سنتًا للسهم. | Y Dollar General: 1,40 dólares por acción (ingresos fuera: solo una fuente). |
-| fin | 44.8 s | تابع القناة لتحليل كل تقرير، ولأخبار وول ستريت بالعربية: قناة نبض وول ستريت. محتوى إعلامي، وليس توصية استثمارية. | Sigue el canal para el análisis de cada reporte; para Wall Street en árabe: el canal Nabd Wall Street. Contenido informativo, no es recomendación de inversión. |
+| gancho | 0.0 s | هذا الأسبوع: سيلزفورس، وخمس شركات أمريكية أخرى. | Esta semana: Salesforce, y otras cinco empresas estadounidenses. |
+| tasi | 4.8 s | في تداول، لا نتائج مرتقبة لكبرى الشركات. | En Tadawul, no hay resultados previstos de las grandes empresas. |
+| mrvl | 8.9 s | الثلاثاء مارفل: السوق تتوقع دولارًا وعشرة سنتات للسهم، وثلاثة فاصل خمسة عشر مليارًا. | Martes, Marvell: el mercado espera 1,10 dólares por acción y 3,15 mil millones de ingresos. |
+| okta | 16.8 s | وأوكتا: ثلاثة وتسعون سنتًا، وثمانمئة وستة عشر مليون دولار. | Y Okta: 93 centavos y 816 millones de dólares. |
+| crm | 22.8 s | الأربعاء سيلزفورس: ثلاثة دولارات وخمسة وأربعون سنتًا، وأحد عشر فاصل سبعة وأربعين مليارًا. | Miércoles, Salesforce: 3,45 dólares y 11,47 mil millones. |
+| kr | 30.9 s | الخميس كروغر: دولار وستة عشر سنتًا، وأربعة وثلاثون فاصل ستة مليار. | Jueves, Kroger: 1,16 dólares y 34,6 mil millones. |
+| dg | 37.2 s | ودولار جنرال: دولار وأربعون سنتًا للسهم. | Y Dollar General: 1,40 dólares por acción (ingresos fuera: solo una fuente). |
+| veev | 41.3 s | ومساءً فيفا: دولاران وأربعة وثلاثون سنتًا، وتسعمئة وخمسة وثلاثون مليونًا. | Y por la tarde Veeva: 2,34 dólares y 935 millones. |
+| fin | 48.2 s | تابع القناة لتحليل كل تقرير، ولأخبار وول ستريت: قناة نبض وول ستريت. محتوى إعلامي، وليس توصية استثمارية. | Sigue el canal para el análisis de cada reporte; para noticias de Wall Street: el canal Nabd Wall Street. Contenido informativo, no es recomendación de inversión. |
 
 ## Fuentes y verificación
 
 | Dato | Fuentes | URL |
 |---|---|---|
-| CrowdStrike: fecha 1-dic tras el cierre | CrowdStrike IR (4-nov-2026) | https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-announces-date-fiscal-third-quarter-2027-financial |
-| CrowdStrike: BPA 0.31 / ingresos 1.53 mil M | MarketBeat (0.3115 / 1.53 mil M); StockAnalysis (0.311 / 1.528 mil M); guía de la empresa 0.31 y 1.52–1.53 mil M (CNBC, 26-ago-2026) | https://www.marketbeat.com/earnings/reports/2026-12-1-crowdstrike-holdings-inc-stock/ |
+| FUERA: CrowdStrike | adelantó sus resultados al 23-nov-2026 (nota de prensa de CrowdStrike) | https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-reports-third-quarter-fiscal-year-2027-financial |
 | Marvell: llamada 1-dic 13:30 PT, tras los resultados | Marvell IR (6-nov-2026) | https://investor.marvell.com/news-events/press-releases/detail/1041/marvell-technology-inc-announces-conference-call-to-review-third-quarter-of-fiscal-year-2027-financial-results |
 | Marvell: BPA 1.10 / ingresos 3.15 mil M | MarketBeat y TipRanks (1.10 / 3.15); StockAnalysis (1.101 / 3.152); guía 3.15 mil M reafirmada el 2-nov (TradingView) | https://www.tipranks.com/stocks/mrvl/earnings |
 | Salesforce: fecha 2-dic tras el cierre | Salesforce IR (10-nov-2026) | https://investor.salesforce.com/news/news-details/2026/Salesforce-Announces-Date-of-Third-Quarter-Fiscal-2027-Earnings-Release-and-Webcast/default.aspx |
@@ -32,3 +32,8 @@ Short 9:16, voz Azure ar-SA-HamedNeural, 56.57 s. Publicación prevista: sábado
 | FUERA: ingresos de Dollar General | solo una fuente (StockAnalysis 11.14 mil M) |  |
 | FUERA: Snowflake (2-dic) | consenso de BPA no coincide (0.42 Public/InvestorSignals vs 0.60 TipRanks/StockAnalysis) | https://investors.snowflake.com/events-and-presentations/event-details/2026/Snowflake-Q3-FY27-Earnings/default.aspx |
 | Tadawul: ninguna de las 25 de calendar-FY26-saudi.json reporta; plazo CMA 3 meses (31-mar-2027); 9M cerró el 11-nov | Argaam; CMA | https://www.argaam.com/en/market-daily-financial-report/3/62944 |
+| Okta: resultados 1-dic tras el cierre | Okta, Business Wire 2-nov-2026 | https://finviz.com/news/413169/okta-to-announce-third-quarter-fiscal-year-2027-financial-results-on-december-1-2026 |
+| Okta: BPA 0.93 / ingresos 816 M | MarketBeat (0.934); Zacks vía TipRanks (0.93 / 815.5 M); StockAnalysis (0.935 / 816 M); guía 0.92-0.94 y 813-817 M | https://www.tipranks.com/stocks/okta/earnings |
+| Veeva: resultados 3-dic tras el cierre | Veeva, nota de prensa 12-nov-2026 | https://finviz.com/news/422121/veeva-to-release-fiscal-2027-third-quarter-results-on-december-3-2026 |
+| Veeva: BPA 2.34 / ingresos 935 M | MarketBeat (2.34 / 935.26 M); TipRanks (2.34); StockAnalysis (2.344 / 935.16 M); guía 2.33-2.34 | https://www.marketbeat.com/instant-alerts/upcoming-veeva-systems-veev-projected-to-announce-earnings-on-thursday-2026-11-26/ |
+| Revisión 28-nov: Marvell, Salesforce, Kroger y Dollar General siguen en su fecha; consenso sin cambios (StockAnalysis, Nasdaq/Zacks, StockTitan, 24/7 Wall St.) | StockAnalysis; Nasdaq; StockTitan | https://www.stocktitan.net/articles/earnings-calendar-week-of-november-30-2026 |

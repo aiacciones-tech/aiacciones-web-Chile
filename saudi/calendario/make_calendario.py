@@ -134,7 +134,7 @@ if __name__ == "__main__":
         print("palabras", sum(len(e["voz"].split()) for e in ESC)); sys.exit()
     VV = [voz_frases(e["voz"], AUD, gap=0.15) for e in ESC]; sr = VV[0][1]
     if len({v[1] for v in VV}) > 1 or len({v[3] for v in VV}) > 1: sys.exit("voces mezcladas")
-    durs = [0.1 + len(a) / sr + 0.4 for a, _, _, _ in VV]; durs[-1] += 1.2
+    durs = [0.1 + len(a) / sr + 0.4 for a, _, _, _ in VV]; durs[-1] += 0.6
     tot = sum(durs); print("duración", round(tot, 1), "s", [round(d, 1) for d in durs])
     if tot > MAXDUR: sys.exit(f"Short de {tot:.1f} s: acorta la locución (máx. {MAXDUR} s)")
     if tot < MINDUR: print(f"aviso: Short de {tot:.1f} s, por debajo de {MINDUR} s")
