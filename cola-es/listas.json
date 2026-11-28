@@ -95,6 +95,18 @@
   "empresa-grifols": {
    "id": "PLGUr9iOG2L20",
    "titulo": "Grifols: resultados y análisis en vídeo"
+  },
+  "empresa-indra": {
+   "id": "PLIW931rFGx6E",
+   "titulo": "Indra: resultados y análisis en vídeo"
+  },
+  "empresa-sacyr": {
+   "id": "PLdwTZjO1y3Sw",
+   "titulo": "Sacyr: resultados y análisis en vídeo"
+  },
+  "empresa-rovi": {
+   "id": "PLKh9eRPY3edw",
+   "titulo": "Laboratorios Rovi: resultados y análisis en vídeo"
   }
  },
  "añadidos": {
@@ -367,7 +379,80 @@
    "resultados-3T26"
   ],
   "fluidra-3T26-short": [
-   "empresa-fluidra"
+   "empresa-fluidra",
+   "shorts"
+  ],
+  "repsol-3T26": [
+   "empresa-repsol",
+   "resultados-3T26"
+  ],
+  "repsol-3T26-short": [
+   "empresa-repsol",
+   "shorts"
+  ],
+  "sabadell-3T26": [
+   "empresa-sabadell",
+   "resultados-3T26"
+  ],
+  "sabadell-3T26-short": [
+   "empresa-sabadell",
+   "shorts"
+  ],
+  "unicaja-3T26": [
+   "empresa-unicaja",
+   "resultados-3T26"
+  ],
+  "unicaja-3T26-short": [
+   "empresa-unicaja",
+   "shorts"
+  ],
+  "acerinox-3T26": [
+   "empresa-acerinox",
+   "resultados-3T26"
+  ],
+  "acerinox-3T26-short": [
+   "empresa-acerinox",
+   "shorts"
+  ],
+  "indra-3T26": [
+   "empresa-indra",
+   "resultados-3T26"
+  ],
+  "indra-3T26-short": [
+   "empresa-indra",
+   "shorts"
+  ],
+  "caixabank-3T26": [
+   "empresa-caixabank",
+   "resultados-3T26"
+  ],
+  "caixabank-3T26-short": [
+   "empresa-caixabank",
+   "shorts"
+  ],
+  "grifols-3T26": [
+   "empresa-grifols",
+   "resultados-3T26"
+  ],
+  "grifols-3T26-short": [
+   "empresa-grifols",
+   "shorts"
+  ],
+  "sacyr-3T26": [
+   "empresa-sacyr",
+   "resultados-3T26"
+  ],
+  "sacyr-3T26-short": [
+   "empresa-sacyr",
+   "shorts"
+  ],
+  "rovi-3T26": [
+   "empresa-rovi",
+   "resultados-3T26"
+  ],
+  "rovi-3T26-short": [
+   "empresa-rovi",
+   "shorts"
   ]
  }
 }
