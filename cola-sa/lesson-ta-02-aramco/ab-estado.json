@@ -1,0 +1,36 @@
+{
+ "slug": "lesson-ta-02-aramco",
+ "videoId": "akpPgCa9nkc",
+ "que": "ambos",
+ "variantes": {
+  "A": {
+   "estilo": "serie",
+   "titulo": "المتوسطات المتحركة ببساطة: شرح على سهم أرامكو | التحليل الفني ببساطة، الحلقة 2"
+  },
+  "B": {
+   "estilo": "pregunta",
+   "titulo": "كيف تقرأ المتوسط المتحرك 50 و200؟ شرح عملي على سهم أرامكو"
+  }
+ },
+ "orden": "BA",
+ "inicio": "2026-11-27",
+ "mostrada": "B",
+ "contadores": {},
+ "cambios": [
+  {
+   "variante": "A",
+   "utc": "2026-11-28T07:55:28+00:00"
+  },
+  {
+   "variante": "B",
+   "utc": "2026-11-28T16:48:58+00:00"
+  }
+ ],
+ "dias": [
+  {
+   "fecha": "2026-11-28",
+   "variante": "B",
+   "vistas": null
+  }
+ ]
+}
