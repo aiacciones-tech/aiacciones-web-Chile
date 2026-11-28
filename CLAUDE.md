@@ -53,3 +53,5 @@
   la ganadora; el estado está en `cola-sa/<slug>/ab-estado.json` de `youtube-cola`. Detalles en `saudi/ab-saudi.md`.
 - **Arabia Saudita, vídeos evergreen de búsqueda «دليل المستثمر في السوق السعودية» (martes y viernes, `saudi/evergreen/`):** instrucciones en
   `saudi/evergreen/CLAUDE.md` (prevalecen sobre el texto de su tarea programada). Plan de 12 temas en `saudi/evergreen/plan-saudi.json`.
+- **Qatar AI Stocks, vídeos de resultados por empresa (desde la temporada de enero de 2027):** llevan interpretación (motores, lectura,
+  valoración frente al sector y riesgos). Antes de cada empresa lee `qatar/resultados/instrucciones-qatar.md` y el README del pipeline del proyecto.
