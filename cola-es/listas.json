@@ -107,6 +107,30 @@
   "empresa-rovi": {
    "id": "PLKh9eRPY3edw",
    "titulo": "Laboratorios Rovi: resultados y análisis en vídeo"
+  },
+  "empresa-arcelormittal": {
+   "id": "PLFjPUUG-mZyI",
+   "titulo": "ArcelorMittal: resultados y análisis en vídeo"
+  },
+  "empresa-amadeus": {
+   "id": "PLEzkD70zgwV4",
+   "titulo": "Amadeus: resultados y análisis en vídeo"
+  },
+  "diario": {
+   "id": "PLb4vaKC2H2ss",
+   "titulo": "IBEX 35 hoy: resumen diario de la bolsa española"
+  },
+  "empresa-cellnex": {
+   "id": "PLUQlJrZp1vsw",
+   "titulo": "Cellnex: resultados y análisis en vídeo"
+  },
+  "empresa-acs": {
+   "id": "PLAbKnO5Il9yA",
+   "titulo": "ACS: resultados y análisis en vídeo"
+  },
+  "empresa-acciona": {
+   "id": "PLLRWlXgHzLqU",
+   "titulo": "Acciona: resultados y análisis en vídeo"
   }
  },
  "añadidos": {
@@ -453,6 +477,87 @@
   "rovi-3T26-short": [
    "empresa-rovi",
    "shorts"
+  ],
+  "arcelormittal-3T26": [
+   "empresa-arcelormittal",
+   "resultados-3T26"
+  ],
+  "arcelormittal-3T26-short": [
+   "empresa-arcelormittal",
+   "shorts"
+  ],
+  "amadeus-3T26": [
+   "empresa-amadeus",
+   "resultados-3T26"
+  ],
+  "amadeus-3T26-short": [
+   "empresa-amadeus",
+   "shorts"
+  ],
+  "iag-3T26": [
+   "empresa-iag",
+   "resultados-3T26"
+  ],
+  "iag-3T26-short": [
+   "empresa-iag",
+   "shorts"
+  ],
+  "bolsa-2026-11-06": [
+   "diario"
+  ],
+  "bolsa-2026-11-06-short": [
+   "shorts"
+  ],
+  "cellnex-3T26": [
+   "empresa-cellnex",
+   "resultados-3T26"
+  ],
+  "cellnex-3T26-short": [
+   "empresa-cellnex",
+   "shorts"
+  ],
+  "bolsa-2026-11-09": [
+   "diario"
+  ],
+  "bolsa-2026-11-09-short": [
+   "shorts"
+  ],
+  "bolsa-2026-11-10": [
+   "diario"
+  ],
+  "bolsa-2026-11-10-short": [
+   "shorts"
+  ],
+  "bolsa-2026-11-11": [
+   "diario"
+  ],
+  "bolsa-2026-11-11-short": [
+   "shorts"
+  ],
+  "acs-3T26": [
+   "empresa-acs",
+   "resultados-3T26"
+  ],
+  "acs-3T26-short": [
+   "empresa-acs",
+   "shorts"
+  ],
+  "telefonica-3T26": [
+   "empresa-telefonica",
+   "resultados-3T26"
+  ],
+  "telefonica-3T26-short": [
+   "empresa-telefonica",
+   "shorts"
+  ],
+  "bolsa-2026-11-12": [
+   "diario"
+  ],
+  "bolsa-2026-11-12-short": [
+   "shorts"
+  ],
+  "acciona-3T26": [
+   "empresa-acciona"
   ]
  }
 }
