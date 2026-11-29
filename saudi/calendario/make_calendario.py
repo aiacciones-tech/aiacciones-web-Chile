@@ -51,9 +51,9 @@ def s_gancho(e, t):
     T(f, XR, 0.655, SJ["semana"], FG, 42, "bold", alpha=ease((t - 0.1) / 0.4))
     T(f, XR, 0.575, f"هذا الأسبوع: {e['estrella']}", GOLD, 54, "bold", alpha=ease((t - 0.2) / 0.4))
     if e.get("otras"): T(f, XR, 0.525, e["otras"], FG, 42, "bold", alpha=ease((t - 0.25) / 0.4))
-    y = 0.47
-    for k, nm in enumerate(e.get("lista", [])):
-        T(f, XR, y - k * 0.03, "• " + nm, MUTED, 30, "bold", alpha=ease((t - 0.3 - k * 0.05) / 0.3))
+    y = 0.47; L_ = e.get("lista", []); paso = min(0.03, 0.13 / max(len(L_) - 1, 1))  # la lista no baja de 0.34 (subtítulos)
+    for k, nm in enumerate(L_):
+        T(f, XR, y - k * paso, "• " + nm, MUTED, 30 if paso >= 0.03 else 26, "bold", alpha=ease((t - 0.3 - k * 0.05) / 0.3))
     return with_logo(to_arr(f), LG, x=80, y=150)
 
 
@@ -134,7 +134,7 @@ if __name__ == "__main__":
         print("palabras", sum(len(e["voz"].split()) for e in ESC)); sys.exit()
     VV = [voz_frases(e["voz"], AUD, gap=0.15) for e in ESC]; sr = VV[0][1]
     if len({v[1] for v in VV}) > 1 or len({v[3] for v in VV}) > 1: sys.exit("voces mezcladas")
-    durs = [0.1 + len(a) / sr + 0.4 for a, _, _, _ in VV]; durs[-1] += 1.2
+    durs = [0.1 + len(a) / sr + 0.4 for a, _, _, _ in VV]; durs[-1] += 0.6
     tot = sum(durs); print("duración", round(tot, 1), "s", [round(d, 1) for d in durs])
     if tot > MAXDUR: sys.exit(f"Short de {tot:.1f} s: acorta la locución (máx. {MAXDUR} s)")
     if tot < MINDUR: print(f"aviso: Short de {tot:.1f} s, por debajo de {MINDUR} s")

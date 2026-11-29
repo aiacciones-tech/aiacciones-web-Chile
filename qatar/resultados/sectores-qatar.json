@@ -1,0 +1,12 @@
+{
+ "nota": "Sectores oficiales de la Bolsa de Qatar (QSE) para comparar la valoración de una empresa con su sector. Solo están las acciones cuya clasificación es segura; si falta una empresa del calendario, añádela tras comprobarla en qe.com.qa. Una empresa sin sector se compara solo con el mercado.",
+ "sectores": {
+  "bancos": {"ar": "البنوك والخدمات المالية", "tickers": ["QNBK", "QIBK", "CBQK", "MARK", "QIIK", "DHBK", "ABQK", "DUBK", "QFBQ", "DBIS", "QOIS", "IHGS"]},
+  "seguros": {"ar": "التأمين", "tickers": ["QATI", "QGRI", "DOHI", "QISI", "QLMI", "AKHI"]},
+  "industria": {"ar": "الصناعات", "tickers": ["IQCD", "QAMC", "QEWS", "QIMD", "QNCD", "QIGD", "MPHC", "AHCS", "IGRD", "QGMD"]},
+  "consumo": {"ar": "البضائع والخدمات الاستهلاكية", "tickers": ["QFLS", "MERS", "BLDN", "WDAM", "ZHCD", "MCGS", "QCFS", "SIIS"]},
+  "inmobiliario": {"ar": "العقارات", "tickers": ["BRES", "UDCD", "ERES", "MRDS"]},
+  "telecom": {"ar": "الاتصالات", "tickers": ["ORDS", "VFQS"]},
+  "transporte": {"ar": "النقل", "tickers": ["QGTS", "QNNS", "GWCS"]}
+ }
+}
