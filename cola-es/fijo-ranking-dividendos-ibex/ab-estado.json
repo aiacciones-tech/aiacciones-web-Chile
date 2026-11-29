@@ -1,0 +1,36 @@
+{
+ "slug": "fijo-ranking-dividendos-ibex",
+ "videoId": "Dvw1F9K3wTI",
+ "que": "ambos",
+ "variantes": {
+  "A": {
+   "estilo": "fijo-titulo",
+   "titulo": "Top 5 dividendos del IBEX 35: Unicaja paga un 7,77 % en 2026 | 2025, 2026 y 2027"
+  },
+  "B": {
+   "estilo": "fijo-gancho",
+   "titulo": "¿Qué acción del IBEX 35 paga más dividendo? Ranking con lo pagado y lo esperado para 2027"
+  }
+ },
+ "orden": "BA",
+ "inicio": "2026-11-28",
+ "mostrada": "B",
+ "contadores": {},
+ "cambios": [
+  {
+   "variante": "A",
+   "utc": "2026-11-28T18:45:43+00:00"
+  },
+  {
+   "variante": "B",
+   "utc": "2026-11-29T16:55:07+00:00"
+  }
+ ],
+ "dias": [
+  {
+   "fecha": "2026-11-29",
+   "variante": "B",
+   "vistas": null
+  }
+ ]
+}
