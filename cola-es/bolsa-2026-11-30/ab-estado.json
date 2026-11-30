@@ -1,0 +1,26 @@
+{
+ "slug": "bolsa-2026-11-30",
+ "videoId": "95jrrRUWgLM",
+ "que": "ambos",
+ "variantes": {
+  "A": {
+   "estilo": "fecha",
+   "titulo": "IBEX 35 hoy (30-nov-2026): +0,04%; plano tras las elecciones, tocó 19.689 | Técnico y fundamental"
+  },
+  "B": {
+   "estilo": "gancho",
+   "titulo": "IBEX 35 +0,04%: sube tras la victoria del PP y lo devuelve | Bolsa hoy (30-nov-2026)"
+  }
+ },
+ "orden": "AB",
+ "inicio": "2026-11-30",
+ "mostrada": "A",
+ "contadores": {},
+ "cambios": [
+  {
+   "variante": "A",
+   "utc": "2026-11-30T17:27:37+00:00"
+  }
+ ],
+ "dias": []
+}
