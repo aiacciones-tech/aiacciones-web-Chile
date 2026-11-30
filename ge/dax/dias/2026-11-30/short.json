@@ -1,0 +1,32 @@
+{
+ "fecha": "2026-11-30",
+ "cabecera": "DAX am Abend · 30. November 2026",
+ "out": "dax-2026-11-30-GE.mp4",
+ "fuente": "Quellen: TradingView (Xetra-Schlusskurse), dpa-AFX\nüber finanzen.at (30. November 2026).",
+ "titulo_yt": "DAX −0,3 %, November rund −1,7 %: MTU nach Kapitalmarkttag schwach, Infineon vorn",
+ "resumen": "Der DAX schließt am Montag, 30. November, 0,27 % tiefer bei 25.373,68 Punkten und verliert im November rund 1,7 %. Höhere Importpreise und schwache Einzelhandelsumsätze bremsen; die Inflation sinkt im November auf 2,6 % (dpa-AFX).",
+ "claves": ["MTU Aero Engines −5,06 % nach dem Kapitalmarkttag, Rheinmetall −2,11 %",
+            "Infineon +2,14 %, Siemens Energy +1,85 %; 15 von 40 DAX-Werten im Plus",
+            "MDAX −0,10 %, Euro Stoxx 50 +0,05 %",
+            "DAX 1,5 % über der 200-Tage-Linie, 6,0 % unter dem Rekordhoch (berechnet)"],
+ "tags": ["MTU Aero Engines", "Infineon", "Rheinmetall", "Siemens Energy", "Inflation"],
+ "escenas": [
+  {"tipo": "titulo", "kicker": "DAX · Handelstag vom", "fecha": "Mo., 30. November 2026",
+   "indices": [["DAX", "−0,27 %", "25.373,68", "neg"], ["MDAX", "−0,10 %", "29.677,35", "neg"]],
+   "pregunta": "November mit Minus",
+   "voz": "DAX, Montag, 30. November. Der November endet im Minus. Drei Punkte."},
+  {"tipo": "cifra", "n": 1, "label": "Das Wichtigste", "big": "−1,7 %", "delta": "DAX im November (rund)", "color": "neg",
+   "nota": "Heute −0,27 % auf 25.374 Punkte.\nHöhere Importpreise, schwacher Handel.\nInflation sinkt auf 2,6 % (dpa-AFX).",
+   "voz": "Eins. Der DAX verliert heute 0,3 Prozent auf 25.374 Punkte, im November rund 1,7 Prozent. Höhere Importpreise und schwache Einzelhandelsumsätze bremsen. Die Inflation sinkt im November auf 2,6 Prozent."},
+  {"tipo": "cifra", "n": 2, "label": "Gewinner und Verlierer", "big": "−5,06 %", "delta": "MTU größter Verlierer", "color": "neg",
+   "barras": [["Infineon", 2.14], ["Siemens Energy", 1.85], ["Rheinmetall", -2.11], ["MTU", -5.06]],
+   "nota": "15 von 40 DAX-Werten im Plus.\nMTU nach dem Kapitalmarkttag schwach.",
+   "voz": "Zwei. MTU Aero Engines fällt nach dem Kapitalmarkttag um 5,1 Prozent, Rheinmetall um 2,1 Prozent. Infineon steigt um 2,1 Prozent."},
+  {"tipo": "kpis", "n": 3, "label": "Charttechnik DAX",
+   "items": [["47", "RSI 14", "blue"], ["+1,5 %", "über der 200-Tage-Linie (berechnet)", "teal"], ["−6,0 %", "unter dem Rekordhoch vom 12. November", "neg"]],
+   "nota": "Das sind Daten, keine Kauf- oder Verkaufssignale.",
+   "voz": "Drei. Der DAX liegt 1,5 Prozent über seiner 200-Tage-Linie und 6 Prozent unter dem Rekordhoch vom 12. November."},
+  {"tipo": "fin", "nombre": "Wall Street auf Deutsch", "titular": "Morgen früh:\nWall Street", "cta": "Tagesbericht vor Börsenstart",
+   "voz": "Den Tagesbericht zur Wall Street gibt es morgen früh auf unserem Kanal. Keine Anlageberatung."}
+ ]
+}
