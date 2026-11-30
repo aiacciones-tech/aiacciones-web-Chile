@@ -1,6 +1,30 @@
 {
- "actualizado": "2026-11-28T17:25Z",
+ "actualizado": "2026-11-30T16:39Z",
  "items": [
+  {
+   "id": "feef5424-6243-48a2-ba1d-30a57ab3a386",
+   "tipo": "OIR",
+   "fecha": "2026-11-30 11:12",
+   "entidad": "ARCELORMITTAL, S.A.",
+   "nif": "N0181056C",
+   "categoria": "Otra información relevante",
+   "titulo": "Relación de operaciones con acciones propias efectuadas entre el 23 y el 27 de noviembre de 2026, en el marco del programa de recompra de acciones anunciado el 30 de junio de 2026.",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7bfeef5424-6243-48a2-ba1d-30a57ab3a386%7d",
+   "ticker": "MTS",
+   "temas": []
+  },
+  {
+   "id": "877d7a4c-280a-4dc4-82a0-012b52a75018",
+   "tipo": "OIR",
+   "fecha": "2026-11-30 11:05",
+   "entidad": "BANCO BILBAO VIZCAYA ARGENTARIA, S.A.",
+   "nif": "A48265169",
+   "categoria": "Programas de recompra de acciones, estabilización y autocartera",
+   "titulo": "La Sociedad comunica información relativa a la ejecución del programa de recompra de acciones",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b877d7a4c-280a-4dc4-82a0-012b52a75018%7d",
+   "ticker": "BBVA",
+   "temas": []
+  },
   {
    "id": "60c33427-914c-4db8-baf7-26bbe3441c0f",
    "tipo": "OIR",
