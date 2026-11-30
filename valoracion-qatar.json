@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-30T12:38:51+00:00",
+ "generado": "2026-11-30T17:33:27+00:00",
  "fecha_doha": "2026-11-30",
  "fuente": "TradingView (escáner)",
  "nota": "pe = PER 12 meses; pb = precio / valor contable (último trimestre); dy = rentabilidad por dividendo actual en %; medianas por sector de la QSE y del mercado",
@@ -325,7 +325,7 @@
    "price_earnings_ttm": 10.549628942486086,
    "price_book_fq": 0.8438090680259618,
    "dividends_yield_current": 6.83371298405467,
-   "dividends_yield": 6.83371298405467,
+   "dividends_yield": 6.594856012310397,
    "earnings_per_share_fq": 0.13,
    "earnings_per_share_forecast_fq": 0.119712,
    "eps_surprise_fq": 0.010288000000000005,
