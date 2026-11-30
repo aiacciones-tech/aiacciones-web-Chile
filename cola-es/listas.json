@@ -131,6 +131,22 @@
   "empresa-acciona": {
    "id": "PLLRWlXgHzLqU",
    "titulo": "Acciona: resultados y análisis en vídeo"
+  },
+  "empresa-merlin": {
+   "id": "PLAu8pRlY_KRs",
+   "titulo": "Merlin Properties: resultados y análisis en vídeo"
+  },
+  "empresa-acciona-energia": {
+   "id": "PLcD1QKus9CMk",
+   "titulo": "Acciona Energía: resultados y análisis en vídeo"
+  },
+  "calendario": {
+   "id": "PLMgGFVrM5G_s",
+   "titulo": "Calendario semanal de resultados (IBEX 35)"
+  },
+  "guias": {
+   "id": "PLGVffN682pkk",
+   "titulo": "Guías de la bolsa española: dividendos, IBEX 35 y empresas"
   }
  },
  "añadidos": {
@@ -557,7 +573,97 @@
    "shorts"
   ],
   "acciona-3T26": [
-   "empresa-acciona"
+   "empresa-acciona",
+   "resultados-3T26"
+  ],
+  "acciona-3T26-short": [
+   "empresa-acciona",
+   "shorts"
+  ],
+  "merlin-3T26": [
+   "empresa-merlin",
+   "resultados-3T26"
+  ],
+  "merlin-3T26-short": [
+   "empresa-merlin",
+   "shorts"
+  ],
+  "acciona-energia-3T26": [
+   "empresa-acciona-energia",
+   "resultados-3T26"
+  ],
+  "acciona-energia-3T26-short": [
+   "empresa-acciona-energia",
+   "shorts"
+  ],
+  "bolsa-2026-11-13": [
+   "diario"
+  ],
+  "bolsa-2026-11-13-short": [
+   "shorts"
+  ],
+  "bolsa-2026-11-16": [
+   "diario"
+  ],
+  "bolsa-2026-11-16-short": [
+   "shorts"
+  ],
+  "bolsa-2026-11-17": [
+   "diario"
+  ],
+  "bolsa-2026-11-17-short": [
+   "shorts"
+  ],
+  "bolsa-2026-11-18": [
+   "diario"
+  ],
+  "bolsa-2026-11-18-short": [
+   "shorts"
+  ],
+  "bolsa-2026-11-19": [
+   "diario"
+  ],
+  "bolsa-2026-11-19-short": [
+   "shorts"
+  ],
+  "bolsa-2026-11-20": [
+   "diario"
+  ],
+  "bolsa-2026-11-20-short": [
+   "shorts"
+  ],
+  "calendario-2026-11-23-short": [
+   "calendario",
+   "shorts"
+  ],
+  "bolsa-2026-11-23": [
+   "diario"
+  ],
+  "bolsa-2026-11-23-short": [
+   "shorts"
+  ],
+  "fijo-inditex-resultados-9m-2026": [
+   "guias"
+  ],
+  "fijo-inditex-resultados-9m-2026-short": [
+   "guias",
+   "shorts"
+  ],
+  "fijo-dividendos-ibex-2027": [
+   "guias"
+  ],
+  "fijo-dividendos-ibex-2027-short": [
+   "guias",
+   "shorts"
+  ],
+  "bolsa-2026-11-24": [
+   "diario"
+  ],
+  "bolsa-2026-11-24-short": [
+   "shorts"
+  ],
+  "fijo-bancos-ibex-9m-2026": [
+   "guias"
   ]
  }
 }
