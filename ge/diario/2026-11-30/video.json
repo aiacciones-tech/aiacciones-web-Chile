@@ -1,0 +1,167 @@
+{
+ "fecha": "2026-11-30",
+ "titular": "Alphabet +7,35 %: KI-Werte erholen sich",
+ "nombres": {
+  "MKC": "McCormick",
+  "STX": "Seagate Technology"
+ },
+ "ticker": [
+  "S&P 500 +0,65 %, Nasdaq Composite +1,45 %",
+  "Alphabet +7,35 %, Bloom Energy +18,03 %",
+  "November: S&P 500 −3,1 %, Nasdaq −3,8 %",
+  "Palo Alto Networks +10,14 %, Seagate +10,58 %",
+  "VIX −7,8 % auf 21,95",
+  "Heute: ISM Industrie und offene Stellen"
+ ],
+ "voz": {
+  "s_title": "Willkommen zum Tagesbericht von Wall Street auf Deutsch, an diesem Dienstag, dem 1. Dezember. Die Wall Street hat den November gestern mit Gewinnen beendet. Der S&P 500 stieg um 0,65 Prozent auf 7.345 Punkte, der Nasdaq Composite um 1,45 Prozent. Angeführt wurde die Erholung von Alphabet mit einem Plus von 7,35 Prozent. Der Monat insgesamt war trotzdem schwach: Laut Motley Fool war es für den S&P 500 und den Nasdaq der schlechteste November seit 2008.",
+  "s_indices": "Die großen Indizes im Überblick. Der S&P 500 schloss gestern bei 7.344,73 Punkten, ein Plus von 47 Punkten. Der Nasdaq 100 stieg um 1,27 Prozent auf 27.065 Punkte. Der Dow Jones kam kaum vom Fleck: plus 49 Punkte oder 0,1 Prozent auf 50.824 Punkte. Die Breite war schwach: Im S&P 500 stiegen nur 187 Werte, 310 fielen, berechnet. Auf Monatssicht verlor der S&P 500 3,1 Prozent, der Nasdaq Composite 3,8 Prozent und der Dow Jones 1,8 Prozent, berechnet aus den Schlusskursen.",
+  "s_grandes": "Wer hat die Indizes bewegt? Bei den großen Werten im Nasdaq 100 war das Bild gemischt. Alphabet stieg um 7,35 Prozent, Tesla um 3,4 Prozent, Amazon um 1,8 Prozent und Nvidia um 1,4 Prozent. Apple und Microsoft gaben dagegen jeweils gut 1 Prozent nach. Im Dow Jones lieferte Alphabet rund 120 Punkte, Goldman Sachs 105, berechnet aus den Tagesdaten. Zu Tesla: Laut Rock and Turner berichtete das Wall Street Journal über Gespräche zwischen Tesla und SpaceX über eine Fusion per Aktientausch. Zu Nvidia: Die letzten Quartalszahlen erklären wir in unserer Serie «Die Wall-Street-Giganten».",
+  "s_news": "Warum stieg der Markt? Erstens: Laut BigGo Finance schüttelten die Anleger den Ausverkauf bei KI-Werten ab, Alphabet war dabei der wichtigste Treiber. Der Halbleiterindex der Börse Philadelphia stieg um 2,74 Prozent. Auch Anthropic, kein Mitglied des S&P 500, legte laut unseren Daten um 15,9 Prozent zu. Zweitens: Laut Rock and Turner schichteten Anleger aus defensiven Sektoren in Wachstumswerte um; Basiskonsum verlor laut AskTraders 1,64 Prozent. Drittens die Zinsen: Laut Rock and Turner preisen Händler für die Fed-Sitzung am 8. und 9. Dezember eine Zinserhöhung um einen Viertelpunkt vollständig ein. Und eine Konjunkturzahl: Der Einkaufsmanagerindex für die Region Chicago stieg laut AskTraders auf 57,4 Punkte, erwartet waren 55,1.",
+  "s_sectores": "Zu den Sektoren. Technologie lag mit plus 1,06 Prozent vorn, Energie gewann 0,89 Prozent und Industrie 0,84 Prozent. Zyklischer Konsum stieg leicht um 0,27 Prozent. Im Minus lagen Gesundheit mit 0,49 Prozent und Finanzen mit 0,51 Prozent. Auf Monatssicht bleibt Technologie mit gut 11 Prozent im Minus der schwächste Sektor in unserer Übersicht.",
+  "s_macro": "Zu Zinsen, Dollar und Rohstoffen. Die Rendite der 10-jährigen US-Staatsanleihe stieg um 2 Basispunkte auf 4,96 Prozent. Der Dollar-Index DXY legte um 0,39 Prozent auf 104,4 zu. Der Volatilitätsindex VIX fiel um 7,8 Prozent auf knapp 22 Punkte. Der US-Ölpreis WTI gab um 0,9 Prozent auf 82,56 Dollar nach, Gold um 0,7 Prozent auf rund 3.627 Dollar. Für Anleger im Euroraum: Der Euro stieg leicht um 0,1 Prozent auf 1,0894 Dollar, deshalb gewann der S&P 500 in Euro gerechnet 0,55 Prozent, berechnet. Und Europa? Der DAX schloss gestern mit minus 0,27 Prozent bei 25.374 Punkten, der Euro Stoxx 50 fast unverändert. Der Xetra-Handel beginnt heute um 9 Uhr.",
+  "s_tech_spx": "Zur Charttechnik. Der S&P 500 liegt nur noch 0,16 Prozent unter seiner 200-Tage-Linie bei rund 7.357 Punkten. Zur 20-Tage-Linie fehlen 0,6 Prozent, zur 50-Tage-Linie 3,2 Prozent. Der RSI stieg auf 47 und liegt im neutralen Bereich.",
+  "s_esc_spx": "Drei Szenarien für den S&P 500. Im positiven Szenario würde ein Schluss über der 200-Tage-Linie bei rund 7.357 Punkten die Erholung bestätigen; die nächste Marke wäre die 50-Tage-Linie bei rund 7.590. Im neutralen Szenario pendelt der Index zwischen dem Tief vom 25. November bei 6.970 und der 200-Tage-Linie. Im negativen Szenario würde ein Schluss unter 6.970 Punkten die Erholung in Frage stellen; dann rückte das Tief vom 20. November bei rund 6.883 in den Blick. Das sind Bedingungen, keine Prognosen.",
+  "s_tech_ndx": "Der Nasdaq 100 liegt 3,7 Prozent unter seiner 200-Tage-Linie und 6,5 Prozent unter der 50-Tage-Linie. Zur 20-Tage-Linie fehlen nur 0,5 Prozent. Der RSI liegt bei 46. Zum Rekordhoch vom 6. Oktober fehlen knapp 14 Prozent.",
+  "s_esc_ndx": "Für den Nasdaq 100 beginnt das positive Szenario über dem Hoch von gestern bei rund 27.192 Punkten; darüber wäre die 200-Tage-Linie bei rund 28.110 die nächste Marke. Im neutralen Szenario bleibt der Index zwischen dem Tief vom 25. November bei 24.971 und dem Hoch von gestern. Im negativen Szenario würde ein Schluss unter 24.971 Punkten den Blick auf das 52-Wochen-Tief bei 22.841 lenken.",
+  "s_agenda": "Was steht heute an? Die Wall Street öffnet um 9:30 Uhr New Yorker Zeit, 15:30 Uhr bei uns. Um 10 Uhr New Yorker Zeit, 16 Uhr bei uns, kommen laut AskTraders der ISM-Index für die Industrie und die offenen Stellen für Oktober. Außerdem sagt Fed-Vizechefin Michelle Bowman vor einem Ausschuss des Repräsentantenhauses aus. Laut Rock and Turner berichten nach Börsenschluss unter anderem Marvell Technology, NetApp und Okta. Am Donnerstag sagt Nvidia-Chef Jensen Huang laut AskTraders vor dem Bankenausschuss des Senats aus. Am Freitag kommt der Arbeitsmarktbericht für November.",
+  "s_fin": "Unser Fazit: Die Wall Street hat einen schwachen November mit einem versöhnlichen letzten Tag beendet. Der S&P 500 steht genau an seiner 200-Tage-Linie, aber die Breite war gestern dünn. Mit den Konjunkturdaten dieser Woche und der Fed-Sitzung am 9. Dezember stehen wichtige Tests an. Folgen Sie uns kostenlos auf Telegram, der Link steht in der Videobeschreibung. Wichtiger Hinweis: Das ist keine Anlageberatung, sondern nur Information. Text, Stimme und Grafiken sind mit KI erstellt. Wir sehen uns morgen früh mit dem Bericht zur Dienstagssitzung, auf Wiedersehen."
+ },
+ "indices": {
+  "titulo": "Versöhnliches Monatsende · November: S&P 500 −3,1 %"
+ },
+ "grandes": {
+  "titulo": "Alphabet +7,35 % bringt 120 Dow-Punkte · Apple −1,3 %"
+ },
+ "noticias": {
+  "titulo": "KI-Werte zurück, Defensive verkauft",
+  "fuente": "Quellen: BigGo Finance, Rock & Turner, AskTraders, Motley Fool (30. November 2026).",
+  "items": [
+   [
+    "KI-Werte",
+    "Erholung nach dem Ausverkauf · Chipindex SOX +2,74 %"
+   ],
+   [
+    "Umschichtung",
+    "Raus aus Defensiven · Basiskonsum −1,64 % (AskTraders)"
+   ],
+   [
+    "Fed",
+    "Zinserhöhung um 0,25 Punkte am 9.12. eingepreist (Rock & Turner)"
+   ],
+   [
+    "Konjunktur",
+    "Chicago-PMI 57,4 · erwartet 55,1 (AskTraders)"
+   ]
+  ]
+ },
+ "sectores": {
+  "titulo": "Technologie vorn · Finanzen und Gesundheit im Minus",
+  "items": [
+   [
+    "Technologie vorn",
+    "Technologie +1,06 %; Energie +0,89 %; Industrie +0,84 %",
+    "teal"
+   ],
+   [
+    "Defensive hinten",
+    "Finanzen −0,51 %; Gesundheit −0,49 %; Technologie im Monat −11 %",
+    "neg"
+   ]
+  ]
+ },
+ "acciones": [
+  {
+   "ticker": "BE",
+   "noticia": "Bloomberg: SpaceX will Brennstoffzellen von Bloom für ein KI-Rechenzentrum in Texas nutzen.",
+   "lectura": "Bester Wert im S&P 500; Plus vor allem in der letzten Stunde.",
+   "fuente": "Kurs und Volumen: TradingView. Meldung: Bloomberg via Investing.com/Yahoo Finance, Seeking Alpha (30. November 2026).",
+   "voz": "Die erste Aktie: Bloom Energy, ein Hersteller von Brennstoffzellen zur Stromversorgung. Die Aktie stieg um 18 Prozent auf 192,42 Dollar, umgerechnet rund 177 Euro, der beste Wert im S&P 500. Laut Investing.com, das sich auf Bloomberg beruft, will SpaceX Brennstoffzellen von Bloom mit rund 4,3 Gigawatt Leistung für ein großes KI-Rechenzentrum in Texas nutzen. Das geht aus einem Genehmigungsantrag hervor. Wert und Bedingungen eines Vertrags sind nicht bekannt."
+  },
+  {
+   "ticker": "GOOGL",
+   "noticia": "Rock & Turner: Morgan Stanley nimmt Alphabet in seine Kaufliste auf; Motley Fool: Rückkehr in KI-Werte.",
+   "lectura": "20,4 Mrd. $ Umsatz, 1,7-faches Volumen.",
+   "fuente": "Kurs und Volumen: TradingView. Meldung: Rock & Turner, Motley Fool (30. November 2026).",
+   "voz": "Die zweite Aktie: Alphabet, der Mutterkonzern von Google. Die Aktie stieg um 7,35 Prozent auf 295,16 Dollar, bei rund 20 Milliarden Dollar Handelsumsatz. Laut Rock and Turner nahm Morgan Stanley Alphabet in seine Liste für neues Kapital auf. Laut Motley Fool kehrten Anleger in KI-nahe Großwerte zurück. Am 25. November hatte die Aktie laut Motley Fool noch ein 52-Wochen-Tief erreicht."
+  },
+  {
+   "ticker": "PANW",
+   "noticia": "Rock & Turner: Cybersicherheit gefragt nach unbelegten Spekulationen über KI und Verschlüsselung.",
+   "lectura": "CrowdStrike +8,31 % im Sog.",
+   "fuente": "Kurs und Volumen: TradingView. Meldung: Rock & Turner, Motley Fool (30. November 2026).",
+   "voz": "Die dritte Aktie: Palo Alto Networks, ein Anbieter von Cybersicherheit. Die Aktie stieg um 10,14 Prozent auf 403,96 Dollar. CrowdStrike legte um 8,3 Prozent zu. Laut Rock and Turner kam der Schub durch unbelegte Spekulationen, fortgeschrittene KI könne weit verbreitete Verschlüsselung knacken. Motley Fool spricht von einer Erholung im ganzen Sektor."
+  },
+  {
+   "ticker": "STX",
+   "noticia": "Keine eigene Meldung; Speicherwerte wie Western Digital und Micron ebenfalls höher (Rock & Turner).",
+   "lectura": "Im November noch 13,6 % im Minus.",
+   "fuente": "Kurs und Volumen: TradingView. Einordnung: Rock & Turner (30. November 2026).",
+   "voz": "Die vierte Aktie: Seagate Technology, ein Hersteller von Festplatten. Die Aktie stieg um 10,58 Prozent auf 563,59 Dollar. Eine eigene Meldung fanden wir nicht. Laut Rock and Turner stiegen auch Western Digital, Micron und Sandisk. Trotz des Sprungs liegt Seagate auf Monatssicht noch fast 14 Prozent im Minus."
+  },
+  {
+   "ticker": "MKC",
+   "noticia": "Keine eigene Meldung; Basiskonsum schwächster Sektor (AskTraders), auch General Mills tiefer (Rock & Turner).",
+   "lectura": "4-faches Volumen, seit Jahresbeginn −29,5 %.",
+   "fuente": "Kurs und Volumen: TradingView. Einordnung: AskTraders, Rock & Turner (30. November 2026).",
+   "voz": "Die fünfte Aktie: McCormick, ein Hersteller von Gewürzen. Gegen den Markt fiel die Aktie um 3,06 Prozent auf 48,14 Dollar, bei viermal so hohem Volumen wie üblich. Eine eigene Meldung fanden wir nicht. Laut Rock and Turner fielen auch General Mills und Keurig Dr Pepper, als Anleger aus defensiven Werten in Wachstumsaktien umschichteten."
+  }
+ ],
+ "macro": {
+  "titulo": "VIX −7,8 % auf 21,95 · Dollar fester",
+  "items": {
+   "TVC:US10Y": "Rendite leicht höher",
+   "TVC:DXY": "Dollar fester",
+   "TVC:VIX": "Nervosität lässt nach",
+   "TVC:USOIL": "Ölpreis etwas schwächer",
+   "TVC:GOLD": "Gold etwas schwächer"
+  },
+  "europa": "DAX −0,27 % und Euro Stoxx 50 +0,05 %: Xetra öffnet heute um 9:00 Uhr."
+ },
+ "tecnico": {
+  "spx": {
+   "titulo": "0,16 % unter der 200-Tage-Linie, RSI 47",
+   "rsi_txt": "neutral",
+   "leyenda": "lower left"
+  },
+  "ndx": {
+   "titulo": "3,7 % unter der 200-Tage-Linie, RSI 46",
+   "rsi_txt": "neutral",
+   "leyenda": "lower left"
+  }
+ },
+ "agenda": {
+  "titulo": "Heute: ISM Industrie und offene Stellen",
+  "fuente": "Quellen: AskTraders, Rock & Turner (30. November 2026); NYSE-Handelskalender. Deutsche Zeit berechnet.",
+  "filas": [
+   [
+    "2026-12-01",
+    "ISM Industrie, offene Stellen (JOLTS)",
+    "10:00",
+    "geplant"
+   ],
+   [
+    "2026-12-01",
+    "Marvell, NetApp, Okta (nach Börsenschluss)",
+    "16:00",
+    "geplant"
+   ],
+   [
+    "2026-12-03",
+    "Jensen Huang vor dem Senat",
+    "",
+    "geplant"
+   ],
+   [
+    "2026-12-04",
+    "Arbeitsmarktbericht November",
+    "08:30",
+    "geplant"
+   ]
+  ]
+ },
+ "fin": {
+  "titular": "Alphabet +7,35 %: KI-Werte erholen sich",
+  "fuentes": "TradingView, Motley Fool, AskTraders, BigGo Finance, Rock & Turner, STL News, Bloomberg via Investing.com, Seeking Alpha"
+ }
+}

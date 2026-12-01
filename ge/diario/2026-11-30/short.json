@@ -1,0 +1,93 @@
+{
+ "cabecera": "Wall Street über Nacht · 30. November 2026",
+ "out": "short-bolsa-2026-11-30-GE.mp4",
+ "fuente": "Quellen: TradingView, Motley Fool\nund STL News (30. November 2026).",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "kicker": "Wall Street · Sitzung vom",
+   "fecha": "Mo., 30. November 2026",
+   "indices": [
+    [
+     "S&P 500",
+     "+0,65 %",
+     "7.344,73",
+     "teal"
+    ],
+    [
+     "Nasdaq",
+     "+1,45 %",
+     "24.479,21",
+     "teal"
+    ]
+   ],
+   "pregunta": "KI-Werte erholen sich",
+   "voz": "Wall Street, Montag, 30. November. Die KI-Werte erholen sich. Drei Punkte."
+  },
+  {
+   "tipo": "cifra",
+   "n": 1,
+   "label": "Alphabet",
+   "big": "+7,35 %",
+   "delta": "Schluss 295,16 $",
+   "color": "teal",
+   "nota": "Laut STL News rund 24 Punkte\nfür den S&P 500.",
+   "voz": "Eins. Alphabet steigt um 7,35 Prozent und zieht den Nasdaq nach oben."
+  },
+  {
+   "tipo": "cifra",
+   "n": 2,
+   "label": "S&P 500 im November",
+   "big": "−3,1 %",
+   "delta": "Schwächster seit 2008 (Motley Fool)",
+   "color": "neg",
+   "barras": [
+    [
+     "S&P 500",
+     -3.1
+    ],
+    [
+     "Nasdaq",
+     -3.77
+    ],
+    [
+     "Dow Jones",
+     -1.83
+    ]
+   ],
+   "nota": "Monatswerte berechnet\naus den Schlusskursen.",
+   "voz": "Zwei. Trotzdem: Der S&P 500 verliert im November 3,1 Prozent, laut Motley Fool der schwächste November seit 2008."
+  },
+  {
+   "tipo": "kpis",
+   "n": 3,
+   "label": "Charttechnik S&P 500",
+   "items": [
+    [
+     "47",
+     "RSI 14",
+     "blue"
+    ],
+    [
+     "−0,16 %",
+     "unter der 200-Tage-Linie",
+     "neg"
+    ],
+    [
+     "187 / 310",
+     "Gewinner / Verlierer",
+     "neg"
+    ]
+   ],
+   "nota": "Das sind Daten,\nkeine Kauf- oder Verkaufssignale.",
+   "voz": "Drei. Der S&P 500 schließt nur 0,16 Prozent unter der 200-Tage-Linie, aber die meisten Aktien fallen."
+  },
+  {
+   "tipo": "fin",
+   "nombre": "Wall Street auf Deutsch",
+   "titular": "Heute:\nISM und offene Stellen",
+   "cta": "Das ganze Video auf dem Kanal",
+   "voz": "Heute kommen der ISM-Index und die offenen Stellen. Das ganze Video finden Sie auf unserem Kanal. Keine Anlageberatung."
+  }
+ ]
+}

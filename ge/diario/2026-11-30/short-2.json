@@ -1,0 +1,58 @@
+{
+ "cabecera": "Aktie des Tages · 30. November 2026",
+ "out": "short-2-bolsa-2026-11-30-GE.mp4",
+ "fuente": "Quellen: TradingView, Bloomberg\nvia Investing.com (30. November 2026).",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "kicker": "Aktie des Tages · Wall Street",
+   "fecha": "Mo., 30. November 2026",
+   "indices": [
+    [
+     "Bloom Energy",
+     "+18,03 %",
+     "192,42 $",
+     "teal"
+    ]
+   ],
+   "pregunta": "SpaceX als Kunde?",
+   "voz": "Die Aktie des Tages an der Wall Street, Montag, 30. November: Bloom Energy."
+  },
+  {
+   "tipo": "cifra",
+   "n": 1,
+   "label": "Was ist passiert?",
+   "big": "+18,03 %",
+   "delta": "Bester Wert im S&P 500",
+   "color": "teal",
+   "nota": "Laut Bloomberg will SpaceX Brennstoffzellen\nvon Bloom für ein KI-Rechenzentrum nutzen.",
+   "voz": "Eins. Bloom Energy steigt um 18 Prozent. Laut Bloomberg will SpaceX Brennstoffzellen von Bloom für ein KI-Rechenzentrum in Texas nutzen."
+  },
+  {
+   "tipo": "kpis",
+   "n": 2,
+   "label": "Die Zahlen",
+   "items": [
+    [
+     "4,3 GW",
+     "Leistung laut Genehmigungsantrag",
+     "teal"
+    ],
+    [
+     "offen",
+     "Wert des Auftrags: nicht bekannt",
+     "blue"
+    ]
+   ],
+   "nota": "Bloomberg, zitiert von Investing.com.\nDas sind Daten, keine Kauf- oder Verkaufssignale.",
+   "voz": "Zwei. Der Antrag nennt rund 4,3 Gigawatt Leistung. Wert und Bedingungen eines Vertrags sind nicht bekannt."
+  },
+  {
+   "tipo": "fin",
+   "nombre": "Wall Street auf Deutsch",
+   "titular": "Jeden Morgen:\nDer Tagesbericht",
+   "cta": "Das ganze Video auf dem Kanal",
+   "voz": "Den ganzen Tagesbericht finden Sie auf unserem Kanal. Keine Anlageberatung."
+  }
+ ]
+}
