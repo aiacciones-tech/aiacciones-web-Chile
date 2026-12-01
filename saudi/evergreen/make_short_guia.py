@@ -36,7 +36,7 @@ def s_titulo(e, t):
     f = fig(W, H); a = ease(t / 0.5)
     T(f, XR, 0.80, SERIE, GOLD, 34, "bold", alpha=a)
     f.patches.append(plt.Rectangle((0, 0.60), 1.0, 0.17, transform=f.transFigure, color=GOLD, alpha=a, figure=f))
-    T(f, XR, 0.685, VJ["tema"], BG, 58 if len(VJ["tema"]) <= 24 else 50, "bold", va="center", alpha=a, ancho=22, linespacing=1.15)
+    T(f, XR, 0.685, e.get("tema", VJ["tema"]), BG, 58 if len(e.get("tema", VJ["tema"])) <= 24 else 50, "bold", va="center", alpha=a, ancho=22, linespacing=1.15)
     if e.get("pregunta"): T(f, XR, 0.52, e["pregunta"], BLUE, 52, "bold", alpha=ease((t - 0.2) / 0.5))
     T(f, XR, 0.42, "محتوى تعليمي وليس توصية استثمارية", MUTED, 30, "bold", alpha=ease((t - 0.4) / 0.5))
     return with_logo(to_arr(f), LG, x=80, y=170)
