@@ -1,0 +1,484 @@
+{
+ "base": "ranking-dividendos-ibex",
+ "formato": "fijo",
+ "etiqueta": "Guías de bolsa española",
+ "simbolo": "BME:IBC",
+ "ticker": "IBEX 35",
+ "nombre": "IBEX 35",
+ "tema": "Top 5 dividendos del IBEX 35",
+ "velas_n": 300,
+ "ultima_vela": "2026-11-27",
+ "decimales": 1,
+ "escenas": [
+  {
+   "id": "intro",
+   "tipo": "portada",
+   "capitulo": "El ranking, en corto",
+   "kicker": "Ranking de dividendos 2026",
+   "respuesta": "Nº 1 Unicaja (7,77 %) · 2 Colonial · 3 Naturgy · 4 Enagás · 5 Logista",
+   "sub": "Lo que pagaron en 2025 y 2026, y lo que se espera para 2027",
+   "voz": "Unicaja es la acción del IBEX 35 con la mayor rentabilidad por dividendo en 2026: un 7,77 %, calculado con lo que cobra el accionista este año y el precio del 27 de noviembre. Detrás van Colonial, Naturgy, Enagás y Logista. Te las presentamos de la quinta a la primera, con lo que pagaron en 2025 y en 2026 y lo que se espera para 2027. Es contenido informativo, no una recomendación de inversión."
+  },
+  {
+   "id": "criterio",
+   "tipo": "puntos",
+   "capitulo": "Cómo hemos hecho el ranking",
+   "kicker": "El criterio",
+   "titulo": "Qué significa «pagar más dividendo»",
+   "puntos": [
+    [
+     "Rentabilidad por dividendo",
+     "Dividendos brutos por acción cobrados en 2026 entre el precio de cierre del 27-nov-2026 (calculado)."
+    ],
+    [
+     "Qué contamos",
+     "Pagos ordinarios cobrados en 2026 y anunciados para diciembre. Sin extraordinarios: por eso no entra Sabadell (venta de TSB)."
+    ],
+    [
+     "Telefónica",
+     "Ha bajado su dividendo a 0,15 €: en 2026 cobra solo ese pago, un 4,36 %."
+    ],
+    [
+     "2027",
+     "Lo que han dicho las empresas o el consenso de analistas: es una estimación, no un dato."
+    ]
+   ],
+   "voz": "Primero, el criterio. Para medir qué acción paga más usamos la rentabilidad por dividendo: sumamos los dividendos brutos por acción que se cobran en 2026, incluidos los ya anunciados para diciembre, y los dividimos entre el precio de cierre del 27 de noviembre. Solo contamos los dividendos ordinarios, porque los extraordinarios no se repiten. Por eso no entra Sabadell, que este año pagó uno extraordinario por la venta de TSB. Telefónica ha bajado su dividendo a 0,15 euros, y en 2026 se queda en un 4,36 %. Para 2027 te damos lo que han dicho las empresas o el consenso de analistas: son estimaciones, no datos."
+  },
+  {
+   "id": "n5",
+   "tipo": "ranking",
+   "capitulo": "Nº 5: Logista",
+   "kicker": "Puesto 5",
+   "titulo": "Logista: 5,20 % en 2026",
+   "puesto": 5,
+   "nombre": "Logista",
+   "sector": "Distribución a comercios y farmacias",
+   "valor": "5,20 %",
+   "valor_txt": "Rentabilidad por dividendo 2026 (cobrado en 2026 / cierre del 27-nov, calculado)",
+   "barras": [
+    [
+     "2025",
+     2.09,
+     "pagado"
+    ],
+    [
+     "2026",
+     2.03,
+     "pagado"
+    ],
+    [
+     "2027",
+     2.17,
+     "estimación"
+    ]
+   ],
+   "barras_txt": "Dividendo bruto por acción cobrado en cada año · 2027: estimación",
+   "detalle": [
+    "2025: 1,53 € en febrero + 0,56 € en agosto",
+    "2026: 1,45 € en febrero + 0,58 € en agosto (sin 0,08 € extraordinarios)",
+    "2027: propone 1,59 € en el 1T y prevé al menos 2,17 € con cargo a 2027",
+    "Precio: 39,06 €"
+   ],
+   "nota": "2027: previsión de la empresa, no un dato. Ejercicio fiscal de octubre a septiembre",
+   "fuente": "Fuentes: Logista (nota del 4-feb-2026 y resultados del ejercicio 2026, 6-nov-2026), Merca2 (27-ago-2026) · Precio: cierre del 27-nov-2026 (TradingView) · rentabilidad: calculado",
+   "voz": "Número 5: Logista, la distribuidora, con un 5,20 %. En 2025 pagó 2,09 euros por acción: 1,53 en febrero y 0,56 en agosto. En 2026, 2,03 euros ordinarios: 1,45 en febrero y 0,58 en agosto, más 8 céntimos extraordinarios que no contamos. Para 2027 la empresa propone un pago de 1,59 euros en el primer trimestre y prevé repartir con cargo a ese ejercicio al menos lo mismo que en 2026, 2,17 euros. Es una previsión de la empresa, no un dato."
+  },
+  {
+   "id": "n4",
+   "tipo": "ranking",
+   "capitulo": "Nº 4: Enagás",
+   "kicker": "Puesto 4",
+   "titulo": "Enagás: 5,46 % en 2026",
+   "puesto": 4,
+   "nombre": "Enagás",
+   "sector": "Infraestructuras de gas",
+   "valor": "5,46 %",
+   "valor_txt": "Rentabilidad por dividendo 2026 (cobrado en 2026 / cierre del 27-nov, calculado)",
+   "barras": [
+    [
+     "2025",
+     1.0,
+     "pagado"
+    ],
+    [
+     "2026",
+     1.0,
+     "pagado"
+    ],
+    [
+     "2027",
+     1.0,
+     "estimación"
+    ]
+   ],
+   "barras_txt": "Dividendo bruto por acción cobrado en cada año · 2027: estimación",
+   "detalle": [
+    "2025: 0,60 € en julio + 0,40 € en diciembre",
+    "2026: 0,60 € en julio + 0,40 € el 16 de diciembre (anunciado)",
+    "2027: su política es 1 € por acción hasta 2030; plan nuevo en 2027",
+    "Precio: 18,31 €"
+   ],
+   "nota": "2027: política de la empresa, no un dato",
+   "fuente": "Fuentes: Enagás (página de dividendos; resultados 2024 y actualización estratégica, 18-feb-2025), Forbes (26-mar-2026), Finect (19-nov-2026) · Precio: cierre del 27-nov-2026 (TradingView) · rentabilidad: calculado",
+   "voz": "Número 4: Enagás, con un 5,46 %. Es la más estable de la lista: 1 euro por acción en 2025, con 0,60 en julio y 0,40 en diciembre, y otro euro en 2026, con 0,60 en julio y 0,40 que paga el 16 de diciembre. Para 2027, su política es mantener 1 euro por acción hasta el final de su plan estratégico, en 2030, aunque presentará un plan nuevo a lo largo de 2027."
+  },
+  {
+   "id": "n3",
+   "tipo": "ranking",
+   "capitulo": "Nº 3: Naturgy",
+   "kicker": "Puesto 3",
+   "titulo": "Naturgy: 5,83 % en 2026",
+   "puesto": 3,
+   "nombre": "Naturgy",
+   "sector": "Energía: gas y electricidad",
+   "valor": "5,83 %",
+   "valor_txt": "Rentabilidad por dividendo 2026 (cobrado en 2026 / cierre del 27-nov, calculado)",
+   "barras": [
+    [
+     "2025",
+     1.8,
+     "pagado"
+    ],
+    [
+     "2026",
+     1.77,
+     "pagado"
+    ],
+    [
+     "2027",
+     1.9,
+     "estimación"
+    ]
+   ],
+   "barras_txt": "Dividendo bruto por acción cobrado en cada año · 2027: estimación",
+   "detalle": [
+    "2025: 0,60 € en abril, en julio y en noviembre",
+    "2026: 0,57 € en marzo + 0,60 € en julio + 0,60 € en noviembre",
+    "2027: mínimo de 1,90 € con cargo a 2027 si mantiene el rating BBB",
+    "Precio: 30,38 €"
+   ],
+   "nota": "2027: mínimo de la política de dividendos de la empresa, no un dato",
+   "fuente": "Fuentes: Naturgy (política de dividendos de feb-2025), Finect (feb-2026 y 5-nov-2026), StockAnalysis · Precio: cierre del 27-nov-2026 (TradingView) · rentabilidad: calculado",
+   "voz": "Número 3: Naturgy, con un 5,83 %. En 2025 cobró tres pagos de 0,60 euros, 1,80 en total. En 2026, 1,77 euros: 0,57 en marzo y 0,60 en julio y en noviembre. Su política de dividendos fija un mínimo de 1,80 euros con cargo a 2026, del que falta el último pago, y de 1,90 euros con cargo a 2027, siempre que mantenga su calificación crediticia BBB. Al precio de hoy, esos 1,90 euros serían un 6,25 %."
+  },
+  {
+   "id": "n2",
+   "tipo": "ranking",
+   "capitulo": "Nº 2: Colonial",
+   "kicker": "Puesto 2",
+   "titulo": "Colonial: 6,29 % en 2026",
+   "puesto": 2,
+   "nombre": "Colonial",
+   "sector": "Socimi de oficinas: Madrid, Barcelona y París",
+   "valor": "6,29 %",
+   "valor_txt": "Rentabilidad por dividendo 2026 (cobrado en 2026 / cierre del 27-nov, calculado)",
+   "barras": [
+    [
+     "2025",
+     0.3,
+     "pagado"
+    ],
+    [
+     "2026",
+     0.32,
+     "pagado"
+    ],
+    [
+     "2027",
+     0.33,
+     "estimación"
+    ]
+   ],
+   "barras_txt": "Dividendo bruto por acción cobrado en cada año · 2027: estimación",
+   "detalle": [
+    "2025: 0,30 € en junio (un solo pago al año)",
+    "2026: 0,32 € en julio: 0,26 € de dividendo + 0,06 € de prima de emisión",
+    "2027: unos 0,33 €, estimación de analistas",
+    "Precio: 5,085 €"
+   ],
+   "nota": "2027: la empresa aún no ha anunciado nada; cifra estimada por analistas (Ejecutivos, 15-oct-2026)",
+   "fuente": "Fuentes: Colonial (juntas de 2025 y 2026) vía Bolsamanía (27-may-2025 y 17-jun-2026) y Forbes (17-jun-2026); Ejecutivos (15-oct-2026) · Precio: cierre del 27-nov-2026 (TradingView) · rentabilidad: calculado",
+   "voz": "Número 2: Colonial, la socimi de oficinas, con un 6,29 %. Paga una vez al año: 0,30 euros en junio de 2025 y 0,32 en julio de 2026, un 6,7 % más. De esos 0,32, 0,26 son dividendo y 0,06 devolución de prima de emisión, que tributa de otra forma. Para 2027 la empresa todavía no ha anunciado nada, y los analistas esperan alrededor de 0,33 euros. Es una estimación."
+  },
+  {
+   "id": "n1",
+   "tipo": "ranking",
+   "capitulo": "Nº 1: Unicaja",
+   "kicker": "Puesto 1",
+   "titulo": "Unicaja: 7,77 % en 2026",
+   "puesto": 1,
+   "nombre": "Unicaja",
+   "sector": "Banca",
+   "valor": "7,77 %",
+   "valor_txt": "Rentabilidad por dividendo 2026 (cobrado en 2026 / cierre del 27-nov, calculado)",
+   "dec": 3,
+   "barras": [
+    [
+     "2025",
+     0.1397,
+     "pagado"
+    ],
+    [
+     "2026",
+     0.2552,
+     "pagado"
+    ],
+    [
+     "2027",
+     0.24,
+     "estimación"
+    ]
+   ],
+   "barras_txt": "Dividendo bruto por acción cobrado en cada año · 2027: estimación",
+   "detalle": [
+    "2025: 0,074 € en abril + 0,0657 € en septiembre",
+    "2026: 0,1066 € (abril) + 0,0844 € (sept.) + 0,0642 € (17-dic)",
+    "2027: 0,24 €, consenso de FactSet; política: repartir el 70 % del beneficio",
+    "Precio: 3,286 €"
+   ],
+   "nota": "2027: consenso de analistas (FactSet, recogido por Ejecutivos el 15-oct-2026), no un dato",
+   "fuente": "Fuentes: Unicaja (junta 2026; resultados 2025 y 9M 2026), Finect (abr-2025, sep-2026), Forbes (30-oct-2026), Ejecutivos (15-oct-2026) · Precio: cierre del 27-nov-2026 (TradingView) · rentabilidad: calculado",
+   "voz": "Y número 1: Unicaja, con un 7,77 %. En 2025 pagó unos 14 céntimos por acción, en dos pagos. En 2026, 25,5 céntimos en tres: 10,66 en abril, 8,44 en septiembre y 6,42 que paga el 17 de diciembre, porque este año ha añadido un segundo dividendo a cuenta. Su política es repartir el 70 % del beneficio, y el consenso de analistas que recoge FactSet espera 24 céntimos con cargo a 2027: un 7,30 % al precio actual. Ojo: la cifra de 2026 es alta en parte porque coinciden tres pagos en el mismo año."
+  },
+  {
+   "id": "resumen",
+   "tipo": "tabla",
+   "capitulo": "Las cinco, comparadas",
+   "kicker": "Todo junto",
+   "titulo": "Lo cobrado en 2025 y 2026, y lo esperado para 2027",
+   "columnas": [
+    "Empresa",
+    "Cobrado 2025",
+    "Cobrado 2026",
+    "Rent. 2026",
+    "2027 (estimación)",
+    "Rent. 2027 (est.)"
+   ],
+   "anchos": [
+    0.15,
+    0.15,
+    0.15,
+    0.13,
+    0.25,
+    0.17
+   ],
+   "filas": [
+    [
+     "5. Logista",
+     "2,09 €",
+     "2,03 €",
+     "5,20 %",
+     "≥ 2,17 € (empresa)",
+     "5,56 %"
+    ],
+    [
+     "4. Enagás",
+     "1,00 €",
+     "1,00 €",
+     "5,46 %",
+     "1,00 € (empresa)",
+     "5,46 %"
+    ],
+    [
+     "3. Naturgy",
+     "1,80 €",
+     "1,77 €",
+     "5,83 %",
+     "≥ 1,90 € (empresa)",
+     "6,25 %"
+    ],
+    [
+     "2. Colonial",
+     "0,30 €",
+     "0,32 €",
+     "6,29 %",
+     "≈ 0,33 € (analistas)",
+     "6,49 %"
+    ],
+    [
+     "1. Unicaja",
+     "0,140 €",
+     "0,255 €",
+     "7,77 %",
+     "0,24 € (FactSet)",
+     "7,30 %"
+    ]
+   ],
+   "destacar": 4,
+   "nota": "Rentabilidades calculadas con el cierre del 27-nov-2026. 2027: previsiones de las empresas y de analistas, no datos",
+   "fuente": "Fuentes: las de cada empresa en las escenas anteriores y en la descripción · Precio: cierre del 27-nov-2026 (TradingView) · rentabilidad: calculado",
+   "voz": "Todo junto. Las cinco superan el 5 % en 2026. Si se cumplen las estimaciones para 2027, al precio de hoy Unicaja seguiría arriba, con un 7,30 %, y Naturgy pasaría a un 6,25 %. Pero son cálculos con el precio del 27 de noviembre: si la cotización sube, la rentabilidad baja, y al revés."
+  },
+  {
+   "id": "ojo",
+   "tipo": "puntos",
+   "capitulo": "Antes de fijarte solo en el porcentaje",
+   "kicker": "Ten en cuenta",
+   "titulo": "Lo que el porcentaje no dice",
+   "puntos": [
+    [
+     "No está garantizado",
+     "Depende del beneficio y de cada empresa: puede subir, bajar o desaparecer."
+    ],
+    [
+     "Alta no siempre es mejor",
+     "Una rentabilidad alta puede venir de una caída de la cotización."
+    ],
+    [
+     "Cifras brutas",
+     "A los residentes en España se les retiene un 19 % a cuenta del IRPF."
+    ],
+    [
+     "Fechas",
+     "Para cobrar hay que tener la acción al cierre del día anterior a la fecha ex: aiacciones.es/dividendos."
+    ]
+   ],
+   "voz": "Antes de terminar, tres cosas. Un dividendo no está garantizado: depende del beneficio y de lo que decida cada empresa, y puede subir, bajar o desaparecer. Una rentabilidad alta no siempre es buena señal: a veces sale de una caída de la cotización. Y las cifras son brutas: a los residentes en España se les retiene un 19 % a cuenta del IRPF. Las fechas de cada pago están en aiacciones punto es barra dividendos."
+  },
+  {
+   "id": "fin",
+   "tipo": "fin",
+   "capitulo": "Resumen",
+   "claves": [
+    "Nº 1 Unicaja 7,77 % · Nº 2 Colonial 6,29 %",
+    "Nº 3 Naturgy 5,83 % · Nº 4 Enagás 5,46 % · Nº 5 Logista 5,20 %",
+    "Rentabilidad = cobrado en 2026 / precio del 27-nov (calculado)",
+    "2027: estimaciones de las empresas y de analistas"
+   ],
+   "voz": "En resumen: Unicaja, Colonial, Naturgy, Enagás y Logista son las cinco acciones del IBEX 35 con más rentabilidad por dividendo en 2026, todas por encima del 5 %. Las cifras de 2027 son estimaciones. Las fuentes, en la descripción. Suscríbete para seguir el IBEX 35 cada día de bolsa."
+  }
+ ],
+ "short": [
+  {
+   "id": "s_titulo",
+   "tipo": "titulo",
+   "pregunta": "¿Cuál paga más?",
+   "sub": "IBEX 35 · rentabilidad 2026",
+   "voz": "Unicaja es la acción del IBEX 35 con más rentabilidad por dividendo en 2026: un 7,77 %. Este es el top 5, de menos a más.",
+   "tema": "Top 5 dividendos"
+  },
+  {
+   "id": "s5",
+   "tipo": "ranking",
+   "puesto": 5,
+   "nombre": "Logista",
+   "valor": "5,20 %",
+   "valor_txt": "rentabilidad 2026 (calculado)",
+   "lineas": [
+    "2025: 2,09 €",
+    "2026: 2,03 €",
+    "2027 (est.): ≥ 2,17 €"
+   ],
+   "voz": "Quinta, Logista: 5,20 %, con 2,03 euros en 2026."
+  },
+  {
+   "id": "s4",
+   "tipo": "ranking",
+   "puesto": 4,
+   "nombre": "Enagás",
+   "valor": "5,46 %",
+   "valor_txt": "rentabilidad 2026 (calculado)",
+   "lineas": [
+    "2025: 1,00 €",
+    "2026: 1,00 €",
+    "2027 (est.): 1,00 €"
+   ],
+   "voz": "Cuarta, Enagás: 5,46 %, con 1 euro por acción cada año."
+  },
+  {
+   "id": "s3",
+   "tipo": "ranking",
+   "puesto": 3,
+   "nombre": "Naturgy",
+   "valor": "5,83 %",
+   "valor_txt": "rentabilidad 2026 (calculado)",
+   "lineas": [
+    "2025: 1,80 €",
+    "2026: 1,77 €",
+    "2027 (est.): ≥ 1,90 €"
+   ],
+   "voz": "Tercera, Naturgy: 5,83 %, y para 2027 se fija un mínimo de 1,90 euros."
+  },
+  {
+   "id": "s2",
+   "tipo": "ranking",
+   "puesto": 2,
+   "nombre": "Colonial",
+   "valor": "6,29 %",
+   "valor_txt": "rentabilidad 2026 (calculado)",
+   "lineas": [
+    "2025: 0,30 €",
+    "2026: 0,32 €",
+    "2027 (est.): ≈ 0,33 €"
+   ],
+   "voz": "Segunda, Colonial: 6,29 %, con 0,32 euros en un solo pago."
+  },
+  {
+   "id": "s1",
+   "tipo": "ranking",
+   "puesto": 1,
+   "nombre": "Unicaja",
+   "valor": "7,77 %",
+   "valor_txt": "rentabilidad 2026 (calculado)",
+   "lineas": [
+    "2025: 0,140 €",
+    "2026: 0,255 €",
+    "2027 (est.): 0,24 €"
+   ],
+   "voz": "Y primera, Unicaja: 7,77 %, con tres pagos en 2026. Para 2027, el consenso espera 24 céntimos."
+  },
+  {
+   "id": "s_fin",
+   "tipo": "fin",
+   "voz": "Calculado con el precio del 27 de noviembre. Todos los datos, en el vídeo de nuestro canal. Contenido informativo, no es una recomendación."
+  }
+ ],
+ "info": {
+  "titulo": "Top 5 dividendos del IBEX 35: Unicaja paga un 7,77 % en 2026 | 2025, 2026 y 2027",
+  "titulo_b": "¿Qué acción del IBEX 35 paga más dividendo? Ranking con lo pagado y lo esperado para 2027",
+  "titulo_short": "Las 5 acciones del IBEX 35 que más dividendo pagan en 2026 #Shorts",
+  "resumen": "Ranking de las cinco acciones del IBEX 35 con mayor rentabilidad por dividendo en 2026, de la quinta a la primera: Logista (5,20 %), Enagás (5,46 %), Naturgy (5,83 %), Colonial (6,29 %) y Unicaja (7,77 %). Criterio: dividendos brutos ordinarios por acción cobrados en 2026 (incluidos los anunciados para diciembre) entre el precio de cierre del 27 de noviembre de 2026; sin extraordinarios. Para cada una, lo que pagó en 2025 y en 2026 y lo que se espera para 2027, con la fuente: política de la empresa o consenso de analistas, siempre marcado como estimación.",
+  "elaborado": "28 de noviembre de 2026",
+  "fuentes": "comunicaciones de cada empresa (juntas, notas de resultados, páginas de dividendos y CNMV), recogidas por Finect, Bolsamanía, Forbes, Merca2, Demócrata y StockAnalysis; previsiones 2027: Logista, Enagás y Naturgy (políticas de la empresa), Colonial (analistas, según Ejecutivos, 15-oct-2026) y Unicaja (consenso FactSet, según Ejecutivos, 15-oct-2026); cotizaciones: TradingView, cierre del 27-nov-2026; rentabilidades: calculado",
+  "enlaces": [
+   [
+    "Calendario de dividendos del IBEX 35 (con la fuente de cada pago)",
+    "https://aiacciones.es/dividendos/"
+   ]
+  ],
+  "hashtags": "#Dividendos #IBEX35 #BolsaEspañola #Unicaja #Naturgy #Enagás",
+  "hashtags_short": "#Dividendos #IBEX35 #Bolsa #Shorts",
+  "tags": [
+   "dividendos IBEX 35",
+   "acciones que más dividendo pagan",
+   "mejores dividendos 2026",
+   "dividendos 2027",
+   "rentabilidad por dividendo",
+   "dividendo Unicaja",
+   "dividendo Colonial",
+   "dividendo Naturgy",
+   "dividendo Enagás",
+   "dividendo Logista"
+  ],
+  "x": "Top 5 rentabilidad por dividendo del IBEX 35 en 2026 (calculado, cierre 27-nov):\n5. Logista 5,20 %\n4. Enagás 5,46 %\n3. Naturgy 5,83 %\n2. Colonial 6,29 %\n1. Unicaja 7,77 %",
+  "tiktok": "Las 5 acciones del IBEX 35 con más rentabilidad por dividendo en 2026: Logista 5,20 %, Enagás 5,46 %, Naturgy 5,83 %, Colonial 6,29 % y Unicaja 7,77 %. Con lo pagado en 2025 y 2026 y lo esperado para 2027.",
+  "linkedin": {
+   "datos": [
+    "Unicaja encabeza la rentabilidad por dividendo del IBEX 35 en 2026: 0,255 € brutos por acción en tres pagos, un 7,77 % sobre el cierre del 27-nov (calculado).",
+    "Le siguen Colonial (0,32 €, 6,29 %), Naturgy (1,77 €, 5,83 %), Enagás (1,00 €, 5,46 %) y Logista (2,03 € ordinarios, 5,20 %).",
+    "Para 2027, Naturgy se fija un mínimo de 1,90 €, Enagás mantiene 1 € por acción y Logista prevé al menos 2,17 €; para Unicaja, el consenso de FactSet espera 0,24 € (estimaciones, no datos).",
+    "Criterio: dividendos ordinarios cobrados en 2026; sin extraordinarios, por eso no entra Sabadell, y Telefónica se queda en un 4,36 % tras bajar su dividendo a 0,15 €."
+   ],
+   "conclusion": "Las cinco superan el 5 %, pero la rentabilidad depende del precio de cada día y ningún dividendo está garantizado."
+  }
+ },
+ "miniatura": {
+  "etiqueta": "Ranking",
+  "titulo": "Top 5 dividendos IBEX 35",
+  "cifra": "7,77 %",
+  "color": "acc",
+  "sub": "Nº 1: Unicaja · 2025, 2026 y 2027",
+  "gancho_b": "¿Quién paga más dividendo?"
+ }
+}
