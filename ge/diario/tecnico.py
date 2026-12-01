@@ -60,6 +60,7 @@ def nombre_en(desc):
     s = re.sub(r"\s+(Class [A-Z]|Common Stock|Ordinary Shares).*$", "", desc or "")
     s = re.sub(r",?\s+(Inc\.?|Incorporated|Corporation|Corp\.?|Company|Co\.|Holdings|Group|plc|Ltd\.?|N\.V\.|& Co\.?)$", "", s)
     s = re.sub(r",?\s+(Inc\.?|Incorporated|Corporation|Corp\.?|Company|Holdings|plc)$", "", s)
+    s = re.sub(r"\s+&$", "", s)  # 'McCormick & Company, Incorporated' -> 'McCormick'
     return s.strip()
 
 
