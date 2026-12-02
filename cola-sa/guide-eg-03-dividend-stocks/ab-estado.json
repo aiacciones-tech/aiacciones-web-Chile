@@ -1,0 +1,26 @@
+{
+ "slug": "guide-eg-03-dividend-stocks",
+ "videoId": "14ctB4FtpWA",
+ "que": "ambos",
+ "variantes": {
+  "A": {
+   "estilo": "guia",
+   "titulo": "أسهم التوزيعات في السوق السعودي: كم وزعت أكبر شركات تاسي عن 2025؟ (بالأرقام)"
+  },
+  "B": {
+   "estilo": "gancho",
+   "titulo": "كيف تحسب عائد التوزيع؟ أرامكو والأهلي وstc وسابك بالأرقام"
+  }
+ },
+ "orden": "BA",
+ "inicio": "2026-12-01",
+ "mostrada": "A",
+ "contadores": {},
+ "cambios": [
+  {
+   "variante": "A",
+   "utc": "2026-12-01T09:58:10+00:00"
+  }
+ ],
+ "dias": []
+}

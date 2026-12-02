@@ -59,5 +59,18 @@
    "variante": "A",
    "vistas": null
   }
- ]
+ ],
+ "resultado": {
+  "A": {
+   "vistas": 0,
+   "dias": 0
+  },
+  "B": {
+   "vistas": 0,
+   "dias": 0
+  }
+ },
+ "ganador": "A",
+ "metrica": "sin datos (se deja la A)",
+ "cerrado": "2026-12-02T05:41:38+00:00"
 }
