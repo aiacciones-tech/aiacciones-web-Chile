@@ -47,7 +47,7 @@ Ojo: el mínimo diario de Mubasher puede traer un precio que no aparece en el in
 
 ## Árabe
 - Fuente: Noto Naskh Arabic (`fonts/`, OFL). `ar()` une las letras con arabic-reshaper; matplotlib 3.11+ ordena de derecha a izquierda (libraqm).
-- Voz: Piper `ar_JO-kareem-medium` (`/mnt/project-files/bahrain-pipeline/voice/`); piper-tts 1.8+ pone el tashkeel. `LENGTH_SCALE=0.8`.
+- Voz: Piper `ar_JO-kareem-medium` (`/mnt/project-files/bahrain-pipeline/voice/`); piper-tts 1.8+ pone el tashkeel. `LENGTH_SCALE=0.76` (desde el 2-dic-2026, un 5% más rápida; antes 0.8).
 - Cifras en pantalla con dígitos occidentales; en la voz, en palabras.
 - Marca: rojo de Baréin #C2152F y blanco (franja de la fecha en rojo), rosa claro para acentos, verde/coral para subidas/bajadas; logo `kits/avatar-bahrain.png` recortado en círculo.
 

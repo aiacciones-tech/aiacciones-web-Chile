@@ -55,3 +55,6 @@
   `saudi/evergreen/CLAUDE.md` (prevalecen sobre el texto de su tarea programada). Plan de 12 temas en `saudi/evergreen/plan-saudi.json`.
 - **Qatar AI Stocks, vídeos de resultados por empresa (desde la temporada de enero de 2027):** llevan interpretación (motores, lectura,
   valoración frente al sector y riesgos). Antes de cada empresa lee `qatar/resultados/instrucciones-qatar.md` y el README del pipeline del proyecto.
+- **Bahrain AI Stocks, voz Piper (diario, Shorts, serie educativa, vídeos de resultados):** desde el 2-dic-2026 va un 5% más rápida (Daniel):
+  `LENGTH_SCALE` 0.76 en `bahrain/daily-bahrain/common-bahrain.py` (antes 0.8) y 0.9 en el respaldo Piper del calendario y en los vídeos de resultados
+  (antes 0.95). La voz Azure Ali del calendario semanal sigue en +15% (Daniel no quiso cambiarla).
