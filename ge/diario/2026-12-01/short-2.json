@@ -1,0 +1,58 @@
+{
+ "cabecera": "Aktie des Tages · 1. Dezember 2026",
+ "out": "short-2-bolsa-2026-12-01-GE.mp4",
+ "fuente": "Quellen: TradingView\nund Vista Partners (1. Dezember 2026).",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "kicker": "Aktie des Tages · Wall Street",
+   "fecha": "Di., 1. Dezember 2026",
+   "indices": [
+    [
+     "Tesla",
+     "+2,59 %",
+     "424,46 $",
+     "teal"
+    ]
+   ],
+   "pregunta": "Fusion mit SpaceX?",
+   "voz": "Die Aktie des Tages an der Wall Street, Dienstag, 1. Dezember: Tesla."
+  },
+  {
+   "tipo": "cifra",
+   "n": 1,
+   "label": "Was ist passiert?",
+   "big": "+2,59 %",
+   "delta": "Höchster Schluss seit Juli",
+   "color": "teal",
+   "nota": "Laut Vista Partners prüfen Sonderausschüsse\nvon Tesla und SpaceX eine Fusion.",
+   "voz": "Eins. Tesla steigt um 2,6 Prozent, laut Vista Partners auf den höchsten Schluss seit Juli."
+  },
+  {
+   "tipo": "kpis",
+   "n": 2,
+   "label": "Die Fakten",
+   "items": [
+    [
+     "Aktientausch",
+     "geprüfte Form der Fusion",
+     "blue"
+    ],
+    [
+     "Donnerstag",
+     "Hauptversammlung, 16 Uhr New York",
+     "teal"
+    ]
+   ],
+   "nota": "Vista Partners (1. Dezember 2026).\nDas sind Daten, keine Kauf- oder Verkaufssignale.",
+   "voz": "Zwei. Geprüft wird eine Fusion per Aktientausch. Am Donnerstag hält Tesla seine Hauptversammlung ab."
+  },
+  {
+   "tipo": "fin",
+   "nombre": "Wall Street auf Deutsch",
+   "titular": "Jeden Morgen:\nDer Tagesbericht",
+   "cta": "Das ganze Video auf dem Kanal",
+   "voz": "Den ganzen Tagesbericht finden Sie auf unserem Kanal. Keine Anlageberatung."
+  }
+ ]
+}

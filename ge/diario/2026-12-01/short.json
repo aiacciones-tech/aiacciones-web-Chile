@@ -1,0 +1,79 @@
+{
+ "cabecera": "Wall Street über Nacht · 1. Dezember 2026",
+ "out": "short-bolsa-2026-12-01-GE.mp4",
+ "fuente": "Quellen: TradingView, Motley Fool\nund Vista Partners (1. Dezember 2026).",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "kicker": "Wall Street · Sitzung vom",
+   "fecha": "Di., 1. Dezember 2026",
+   "indices": [
+    [
+     "S&P 500",
+     "+0,81 %",
+     "7.404,20",
+     "teal"
+    ],
+    [
+     "Nasdaq",
+     "+1,31 %",
+     "24.800,05",
+     "teal"
+    ]
+   ],
+   "pregunta": "Dritter Gewinntag in Folge",
+   "voz": "Wall Street, Dienstag, 1. Dezember. Der dritte Gewinntag in Folge. Drei Punkte."
+  },
+  {
+   "tipo": "cifra",
+   "n": 1,
+   "label": "Bloom Energy",
+   "big": "+18,09 %",
+   "delta": "Zweiter Tag mit +18 %",
+   "color": "teal",
+   "nota": "Laut Motley Fool: Berichte über\nein SpaceX-Rechenzentrum.",
+   "voz": "Eins. Bloom Energy springt zum zweiten Mal in Folge um 18 Prozent."
+  },
+  {
+   "tipo": "cifra",
+   "n": 2,
+   "label": "US-Rendite 10 Jahre",
+   "big": "5,07 %",
+   "delta": "+11 Basispunkte",
+   "color": "neg",
+   "nota": "Markt rechnet mit Zinserhöhung\nder Fed am 9. Dezember (Vista Partners).",
+   "voz": "Zwei. Die Rendite der 10-jährigen US-Anleihe steigt über 5 Prozent."
+  },
+  {
+   "tipo": "kpis",
+   "n": 3,
+   "label": "Charttechnik S&P 500",
+   "items": [
+    [
+     "49",
+     "RSI 14",
+     "blue"
+    ],
+    [
+     "+0,6 %",
+     "über der 200-Tage-Linie",
+     "teal"
+    ],
+    [
+     "7.417",
+     "Hoch von gestern",
+     "blue"
+    ]
+   ],
+   "nota": "Das sind Daten,\nkeine Kauf- oder Verkaufssignale.",
+   "voz": "Drei. Der S&P 500 schließt wieder über der 200-Tage-Linie."
+  },
+  {
+   "tipo": "fin",
+   "nombre": "Wall Street auf Deutsch",
+   "titular": "Freitag:\nArbeitsmarktbericht",
+   "cta": "Das ganze Video auf dem Kanal",
+   "voz": "Am Freitag kommt der Arbeitsmarktbericht. Das ganze Video finden Sie auf unserem Kanal. Keine Anlageberatung."
+  }
+ ]
+}
