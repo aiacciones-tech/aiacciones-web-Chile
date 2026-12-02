@@ -1,0 +1,26 @@
+{
+ "slug": "bolsa-2026-12-01",
+ "videoId": "ePsl6DNQuoY",
+ "que": "ambos",
+ "variantes": {
+  "A": {
+   "estilo": "fecha",
+   "titulo": "IBEX 35 hoy (1-dic-2026): +0,39%; la inflación del euro baja al 3,7% | Técnico y fundamental"
+  },
+  "B": {
+   "estilo": "gancho",
+   "titulo": "IBEX 35 +0,39%: el MACD, a punto de girar al alza | Bolsa española hoy (1-dic-2026)"
+  }
+ },
+ "orden": "BA",
+ "inicio": "2026-12-01",
+ "mostrada": "A",
+ "contadores": {},
+ "cambios": [
+  {
+   "variante": "A",
+   "utc": "2026-12-01T17:22:46+00:00"
+  }
+ ],
+ "dias": []
+}
