@@ -77,6 +77,8 @@ con la API de HeyGen (Avatar IV, unos 2-3 min, ~2,3 $/min) y deja `avatar.mp4` y
 si `avatar.json` trae `ok: true` y el mismo texto de `s_title`; si no, el vídeo sale como siempre. Nunca bloquea: sin saldo (menos de 2 $),
 apertura de más de 45 s, error de la API o sin el secreto `HEYGEN_API_KEY`, `avatar.json` dice el motivo y se sigue sin presentador.
 Si cambias la apertura después de generar la voz, el avatar ya no coincide: vuelve a subir `video.json` (se genera otro, y se paga otra vez).
+Cara del presentador: desde el 2-dic-2026 es un hombre occidental de unos 50 años con lentes, pelo y barba canosos (elección de Daniel);
+la anterior (con ghutra) queda en `avatar/presentador-anterior-2026-11.png`. Para cambiarla basta con sustituir `avatar/presentador.png`.
 "Run workflow" de `voz-Nabd.yml` con avatar=si lo fuerza cualquier día; avatar=no lo apaga.
 
 ## Pasos de cada día
