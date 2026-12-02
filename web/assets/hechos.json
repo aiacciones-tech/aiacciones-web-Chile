@@ -1,6 +1,36 @@
 {
- "actualizado": "2026-12-01T10:10Z",
+ "actualizado": "2026-12-02T17:00Z",
  "items": [
+  {
+   "num": "2026120752514",
+   "id": "entel",
+   "ent": "EMPRESA NACIONAL DE TELECOMUNICACIONES S.A.",
+   "fecha": "2026-12-01 17:18",
+   "materias": [
+    "Otros"
+   ],
+   "url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=2e359df453d75f4310025de6aba3e0beVFdwQmVVNXFSWGxOUkdNeFRXcFZlRTVCUFQwPQ==&secuencia=-1&t=1796230801"
+  },
+  {
+   "num": "2026120752171",
+   "id": "sk",
+   "ent": "SIGDO KOPPERS S.A.",
+   "fecha": "2026-12-01 16:26",
+   "materias": [
+    "Reparto de utilidades (pago de dividendos)"
+   ],
+   "url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=687578ebb4d8487188267a55b3e65dbdVFdwQmVVNXFSWGxOUkdNeFRXcEZNMDFSUFQwPQ==&secuencia=-1&t=1796230801"
+  },
+  {
+   "num": "2026120750937",
+   "id": "cmpc",
+   "ent": "EMPRESAS CMPC S.A.",
+   "fecha": "2026-12-01 12:09",
+   "materias": [
+    "Otros"
+   ],
+   "url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=b8f537492e8b1d417c288c17c6a110e4VFdwQmVVNXFSWGxOUkdNeFRVUnJlazUzUFQwPQ==&secuencia=-1&t=1796230801"
+  },
   {
    "num": "2026110749815",
    "id": "entel",
@@ -9,7 +39,7 @@
    "materias": [
     "Junta extraordinaria de accionistas, citaciones, acuerdos y proposiciones"
    ],
-   "url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=c565bd009b5ad7992c810dcfba5d9c63VFdwQmVVNXFSWGhOUkdNd1QxUm5lRTVSUFQwPQ==&secuencia=-1&t=1796119801"
+   "url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=c565bd009b5ad7992c810dcfba5d9c63VFdwQmVVNXFSWGhOUkdNd1QxUm5lRTVSUFQwPQ==&secuencia=-1&t=1796230801"
   },
   {
    "num": "2026110744993",
@@ -19,7 +49,7 @@
    "materias": [
     "Colocaciones relacionadas"
    ],
-   "url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=2a225a8145fd32e7f8d568ee56f53bf5VFdwQmVVNXFSWGhOUkdNd1RrUnJOVTEzUFQwPQ==&secuencia=-1&t=1796119801"
+   "url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=2a225a8145fd32e7f8d568ee56f53bf5VFdwQmVVNXFSWGhOUkdNd1RrUnJOVTEzUFQwPQ==&secuencia=-1&t=1796230801"
   },
   {
    "num": "2026110742619",
@@ -29,7 +59,7 @@
    "materias": [
     "Colocación de valores en mercados internacionales y/o nacionales"
    ],
-   "url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=061c6d030c866039c195cb57d02439a7VFdwQmVVNXFSWGhOUkdNd1RXcFplRTlSUFQwPQ==&secuencia=-1&t=1796119801"
+   "url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=061c6d030c866039c195cb57d02439a7VFdwQmVVNXFSWGhOUkdNd1RXcFplRTlSUFQwPQ==&secuencia=-1&t=1796230801"
   },
   {
    "num": "2026110741071",
@@ -39,7 +69,7 @@
    "materias": [
     "Reparto de utilidades (pago de dividendos)"
    ],
-   "url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=9021dd25964da7fe67b4abe6b8c7f6c7VFdwQmVVNXFSWGhOUkdNd1RWUkJNMDFSUFQwPQ==&secuencia=-1&t=1796119801"
+   "url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=9021dd25964da7fe67b4abe6b8c7f6c7VFdwQmVVNXFSWGhOUkdNd1RWUkJNMDFSUFQwPQ==&secuencia=-1&t=1796230801"
   },
   {
    "num": "2026110741069",
@@ -49,7 +79,7 @@
    "materias": [
     "Reparto de utilidades (pago de dividendos)"
    ],
-   "url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=b4c9f25b819aada3fe4d4da796dfb94cVFdwQmVVNXFSWGhOUkdNd1RWUkJNazlSUFQwPQ==&secuencia=-1&t=1796119801"
+   "url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=b4c9f25b819aada3fe4d4da796dfb94cVFdwQmVVNXFSWGhOUkdNd1RWUkJNazlSUFQwPQ==&secuencia=-1&t=1796230801"
   },
   {
    "num": "2026110740783",
@@ -59,7 +89,7 @@
    "materias": [
     "Reparto de utilidades (pago de dividendos)"
    ],
-   "url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=0f3a5afb458bd362cf1282c1f44410b8VFdwQmVVNXFSWGhOUkdNd1RVUmpORTEzUFQwPQ==&secuencia=-1&t=1796119801"
+   "url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=0f3a5afb458bd362cf1282c1f44410b8VFdwQmVVNXFSWGhOUkdNd1RVUmpORTEzUFQwPQ==&secuencia=-1&t=1796230801"
   },
   {
    "num": "2026110739918",
@@ -69,7 +99,7 @@
    "materias": [
     "Reparto de utilidades (pago de dividendos)"
    ],
-   "url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=c1153b5fdaa4840ca1816e1bf4411583VFdwQmVVNXFSWGhOUkdONlQxUnJlRTlCUFQwPQ==&secuencia=-1&t=1796119801"
+   "url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=c1153b5fdaa4840ca1816e1bf4411583VFdwQmVVNXFSWGhOUkdONlQxUnJlRTlCUFQwPQ==&secuencia=-1&t=1796230801"
   },
   {
    "num": "2026110733352",
