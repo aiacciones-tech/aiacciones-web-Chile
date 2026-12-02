@@ -1,0 +1,103 @@
+{
+ "fecha": "2026-12-01",
+ "fecha_txt": "Dienstag, 1. Dezember 2026",
+ "elaborado": "2. Dezember 2026, 06:00 Uhr",
+ "titulo": "Bloom Energy +18 %: zweiter Sprung in Folge – Rendite über 5 % | Wall Street über Nacht (1.12.)",
+ "titulo_short": "Bloom Energy +18 % – schon wieder? #Shorts",
+ "resumen": "Der S&P 500 schloss am Dienstag, 1. Dezember 2026, bei 7.404,20 Punkten (+0,81 %; +59,47 Punkte). Der Nasdaq Composite stieg um 1,31 % auf 24.800,05, der Nasdaq 100 um 1,69 % auf 27.523,77, der Dow Jones um 0,22 % auf 50.935,33 und der Russell 2000 um 0,54 % auf 2.766,06. Laut Vista Partners die dritte Gewinnsitzung in Folge.",
+ "claves": [
+  "Konjunktur (laut Motley Fool): ISM Industrie 55,4 im November, leicht über den Erwartungen; offene Stellen im Oktober rund 7,74 Mio., höchster Stand seit Mai 2024.",
+  "Fed: Laut Vista Partners rund 92 % Wahrscheinlichkeit für eine Zinserhöhung um 0,25 Prozentpunkte am 9. Dezember.",
+  "Aktien: Bloom Energy +18,09 % (zweiter Tag in Folge; Berichte über SpaceX-Rechenzentrum), Nvidia +2,70 %, Tesla +2,59 % (Fusionsprüfung mit SpaceX laut Vista Partners), Marvell +6,03 % (Zahlen nach Börsenschluss), Cardinal Health −5,53 %.",
+  "Markt: Rendite 10-jähriger US-Anleihen 5,07 % (+11 Basispunkte); DXY 104,75; VIX 19,25 (−12,3 %); WTI 86,37 Dollar (+4,7 %); Gold 3.606 Dollar. EUR/USD 1,0918 (+0,33 %); S&P 500 in Euro +0,48 % (berechnet). DAX +0,73 %, Euro Stoxx 50 +0,77 %.",
+  "Charttechnik S&P 500 (berechnet): 0,6 % über der 200-Tage-Linie (7.360), RSI 14 bei 49,4. Das sind Daten, keine Kauf- oder Verkaufssignale.",
+  "Termine: heute Salesforce nach Börsenschluss; Donnerstag Jensen Huang vor dem Senat und Tesla-Hauptversammlung; Freitag Arbeitsmarktbericht (8:30 Uhr New Yorker Zeit); Fed am 9. Dezember."
+ ],
+ "claves_cortas": [
+  "Bloom Energy +18 % (2. Tag)",
+  "Rendite über 5 %",
+  "Freitag: Arbeitsmarkt"
+ ],
+ "linkedin": {
+  "datos": [
+   "S&P 500 7.404,20 (+0,81 %), dritter Gewinntag",
+   "Nasdaq Composite +1,31 %; Dow 50.935,33 (+0,22 %)",
+   "Bloom Energy +18,09 %, Nvidia +2,70 %",
+   "Rendite 10 Jahre 5,07 %, WTI +4,7 %"
+  ],
+  "conclusion": "Technologiewerte tragen die Erholung, doch steigende Renditen und die erwartete Fed-Erhöhung bleiben Gegenwind."
+ },
+ "fuentes": "TradingView; Motley Fool; Vista Partners; Rock & Turner; AskTraders; NYSE",
+ "x": "Wall Street über Nacht (1.12.):\nS&P 500 7.404,20 (+0,81 %)\nBloom Energy +18 % (2. Tag)\nUS-Rendite 10 J. 5,07 %",
+ "tiktok": "Wall Street am Dienstag, 1. Dezember 2026: dritter Gewinntag in Folge. Drei Punkte: Bloom Energy, die Rendite über 5 Prozent und die Charttechnik.",
+ "hashtags": "#WallStreet #Börse #Aktien #SP500 #Nasdaq #BloomEnergy #Börsennews",
+ "hashtags_short": "#WallStreet #Börse #Aktien #BloomEnergy #Shorts",
+ "tags": [
+  "Wall Street",
+  "US-Börse",
+  "Aktien",
+  "S&P 500",
+  "Nasdaq",
+  "Dow Jones",
+  "Bloom Energy",
+  "SpaceX",
+  "Nvidia",
+  "Tesla",
+  "Marvell",
+  "Cardinal Health",
+  "Anleihen",
+  "Fed",
+  "Charttechnik",
+  "Börsennews",
+  "Wall Street auf Deutsch",
+  "Der Tagesbericht",
+  "Wall Street über Nacht"
+ ],
+ "miniatura": {
+  "nombre": "Bloom Energy",
+  "cifra": "+18 %",
+  "logo": "BE",
+  "gancho": "Zweiter Sprung in Folge",
+  "indices": [
+   [
+    "S&P 500",
+    "+0,81 %",
+    null
+   ],
+   [
+    "Nasdaq",
+    "+1,31 %",
+    null
+   ]
+  ]
+ },
+ "shorts_extra": [
+  {
+   "n": 2,
+   "titulo": "Tesla +2,6 %: Fusion mit SpaceX in Prüfung? #Shorts",
+   "resumen": "Die Aktie des Tages an der Wall Street am 1. Dezember 2026: Tesla steigt um 2,59 Prozent auf 424,46 Dollar, laut Vista Partners der höchste Schluss seit Juli. Sonderausschüsse von Tesla und SpaceX prüfen laut Vista Partners eine Fusion per Aktientausch; Hauptversammlung am Donnerstag.",
+   "tiktok": "Aktie des Tages (Wall Street, 1. Dezember 2026): Tesla +2,59 % auf 424,46 $. Laut Vista Partners prüfen Sonderausschüsse eine Fusion mit SpaceX per Aktientausch.",
+   "hashtags": "#Tesla #SpaceX #WallStreet #Aktien #Shorts",
+   "tags": [
+    "Tesla",
+    "TSLA",
+    "SpaceX",
+    "Fusion",
+    "Aktie des Tages"
+   ]
+  },
+  {
+   "n": 3,
+   "titulo": "S&P 500: die Marken für heute (2. Dezember 2026) #Shorts",
+   "resumen": "Für die Sitzung heute: Widerstand, 20-Tage-Linie und 200-Tage-Linie im S&P 500, berechnet aus den Schlusskursen bis zum 1. Dezember 2026.",
+   "tiktok": "S&P 500 vor der Sitzung heute: Widerstand 7.417, 20-Tage-Linie 7.383, 200-Tage-Linie 7.360 (berechnet, Schluss 1. Dezember). Daten, keine Signale.",
+   "hashtags": "#SP500 #Charttechnik #WallStreet #Börse #Shorts",
+   "tags": [
+    "S&P 500",
+    "Charttechnik",
+    "Widerstand",
+    "200-Tage-Linie"
+   ]
+  }
+ ]
+}

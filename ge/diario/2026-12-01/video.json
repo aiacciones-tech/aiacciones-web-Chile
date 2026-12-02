@@ -1,0 +1,167 @@
+{
+ "fecha": "2026-12-01",
+ "titular": "Bloom Energy +18 %: zweiter Sprung in Folge",
+ "nombres": {
+  "MRVL": "Marvell Technology",
+  "CAH": "Cardinal Health"
+ },
+ "ticker": [
+  "S&P 500 +0,81 %, Nasdaq Composite +1,31 %",
+  "Bloom Energy +18,09 %, zweiter Tag in Folge",
+  "US-Rendite 10 Jahre über 5 %",
+  "Ölpreis WTI +4,7 %",
+  "VIX −12,3 % auf 19,25",
+  "Heute: Salesforce nach Börsenschluss"
+ ],
+ "voz": {
+  "s_title": "Willkommen zum Tagesbericht von Wall Street auf Deutsch, an diesem Mittwoch, dem 2. Dezember. Die Wall Street ist gestern mit Gewinnen in den Dezember gestartet. Der S&P 500 stieg um 0,81 Prozent auf 7.404 Punkte, der Nasdaq Composite um 1,31 Prozent. Vorn lagen erneut die Technologiewerte. Auffällig: Bloom Energy sprang zum zweiten Mal in Folge um 18 Prozent. Gleichzeitig stieg die Rendite der 10-jährigen US-Staatsanleihe über 5 Prozent.",
+  "s_indices": "Die großen Indizes im Überblick. Der S&P 500 schloss gestern bei 7.404,20 Punkten, ein Plus von 59 Punkten. Der Nasdaq 100 stieg um 1,69 Prozent auf 27.524 Punkte. Der Dow Jones gewann 112 Punkte oder 0,22 Prozent auf 50.935 Punkte, der Russell 2000 0,54 Prozent. Laut Vista Partners war es die dritte Gewinnsitzung in Folge. Die Breite war ausgeglichen: Im S&P 500 stiegen 252 Werte, 246 fielen, berechnet. Seit Wochenbeginn liegt der S&P 500 1,46 Prozent im Plus.",
+  "s_grandes": "Wer hat die Indizes bewegt? Bei den großen Werten im Nasdaq 100 stiegen Nvidia um 2,7 Prozent, Tesla um 2,6 Prozent und Meta um 2,3 Prozent. Microsoft fiel dagegen um 2,4 Prozent, Apple um 0,8 Prozent. Im Dow Jones lieferten Goldman Sachs rund 110 und Caterpillar rund 105 Punkte, berechnet aus den Tagesdaten. Microsoft kostete den Dow rund 70 Punkte, McDonald's rund 39.",
+  "s_news": "Was bewegte den Markt? Erstens: Konjunkturdaten. Laut Motley Fool lag der ISM-Index für die Industrie im November bei 55,4 Punkten, leicht über den Erwartungen. Die offenen Stellen stiegen im Oktober auf rund 7,74 Millionen, laut Motley Fool und Vista Partners der höchste Stand seit Mai 2024. Zweitens: die Fed. Laut Vista Partners preist der Markt für den 9. Dezember mit rund 92 Prozent Wahrscheinlichkeit eine Zinserhöhung um einen Viertelpunkt ein. Drittens: KI-Werte. Laut Vista Partners stiegen AMD um rund 8 Prozent und Palantir um rund 7 Prozent. Anthropic legte laut unseren Daten um 4 Prozent zu. Und nach Börsenschluss: Okta übertraf laut Vista Partners die Schätzungen, die Aktie fiel nachbörslich trotzdem um rund 8 Prozent.",
+  "s_sectores": "Zu den Sektoren. Technologie lag mit plus 2,28 Prozent vorn, Industrie gewann 1,84 Prozent und Energie 1,4 Prozent, gestützt vom Ölpreis. Am schwächsten war Gesundheit mit minus 1,37 Prozent; Finanzen blieben fast unverändert. Auf Wochensicht hat Technologie bereits 4,5 Prozent aufgeholt.",
+  "s_macro": "Zu Zinsen, Dollar und Rohstoffen. Die Rendite der 10-jährigen US-Staatsanleihe stieg um 11 Basispunkte auf 5,07 Prozent. Der Dollar-Index DXY legte um 0,31 Prozent auf 104,75 zu. Der VIX fiel um 12,3 Prozent auf 19,25 Punkte. Der US-Ölpreis WTI stieg um 4,7 Prozent auf 86,37 Dollar; laut Vista Partners schürten Spannungen zwischen Saudi-Arabien und den Huthi Sorgen um das Angebot. Gold gab um 0,6 Prozent nach. Für Anleger im Euroraum: Der Euro stieg um 0,33 Prozent auf 1,0918 Dollar, deshalb gewann der S&P 500 in Euro gerechnet nur 0,48 Prozent, berechnet. Und Europa? Der DAX schloss gestern mit plus 0,73 Prozent bei 25.559 Punkten, der Euro Stoxx 50 mit plus 0,77 Prozent. Der Xetra-Handel beginnt heute um 9 Uhr.",
+  "s_tech_spx": "Zur Charttechnik. Der S&P 500 schloss 0,6 Prozent über seiner 200-Tage-Linie bei rund 7.360 Punkten und knapp über der 20-Tage-Linie bei 7.383. Zur 50-Tage-Linie fehlen noch 2,4 Prozent. Der RSI stieg auf 49 und liegt im neutralen Bereich. Das Volumen lag 3 Prozent unter dem Zehn-Tage-Schnitt.",
+  "s_esc_spx": "Drei Szenarien für den S&P 500. Im positiven Szenario würde ein Schluss über dem Hoch von gestern bei rund 7.417 Punkten die Erholung bestätigen; die nächste Marke wäre die 50-Tage-Linie bei rund 7.582. Im neutralen Szenario pendelt der Index zwischen der 20-Tage-Linie bei 7.383 und dem Hoch von gestern. Im negativen Szenario würde ein Schluss unter der 20-Tage-Linie den Blick auf die 200-Tage-Linie und dann auf das Tief vom 25. November bei rund 6.970 lenken. Das sind Bedingungen, keine Prognosen.",
+  "s_tech_ndx": "Der Nasdaq 100 liegt 2,1 Prozent unter seiner 200-Tage-Linie und 4,8 Prozent unter der 50-Tage-Linie, aber 1,3 Prozent über der 20-Tage-Linie. Der RSI liegt bei 50. Zum Rekordhoch vom 6. Oktober fehlen gut 12 Prozent.",
+  "s_esc_ndx": "Für den Nasdaq 100 beginnt das positive Szenario über dem Hoch von gestern bei rund 27.571 Punkten; darüber wäre die 200-Tage-Linie bei rund 28.124 die nächste Marke. Im neutralen Szenario bleibt der Index zwischen der 20-Tage-Linie bei 27.184 und dem Hoch von gestern. Im negativen Szenario würde ein Schluss unter 27.184 Punkten den Blick auf das Tief vom 25. November bei 24.971 lenken.",
+  "s_agenda": "Was steht heute an? Die Wall Street öffnet um 9:30 Uhr New Yorker Zeit, 15:30 Uhr bei uns. Laut Rock and Turner berichtet Salesforce nach Börsenschluss, und Nvidias Chefjurist Tim Teter sagt hinter verschlossenen Türen im Kongress aus. Am Donnerstag folgt die öffentliche Anhörung von Jensen Huang vor dem Bankenausschuss des Senats, um 16 Uhr New Yorker Zeit die Hauptversammlung von Tesla. Am Freitag kommt um 8:30 Uhr New Yorker Zeit, 14:30 Uhr bei uns, der Arbeitsmarktbericht für November.",
+  "s_fin": "Unser Fazit: Die Wall Street ist mit einem dritten Gewinntag in den Dezember gestartet, getragen von Technologiewerten. Gleichzeitig steigen Renditen und Ölpreis, und der Markt rechnet mit einer Zinserhöhung der Fed. Der Arbeitsmarktbericht am Freitag wird zum nächsten Test. Folgen Sie uns kostenlos auf Telegram, der Link steht in der Videobeschreibung. Wichtiger Hinweis: Das ist keine Anlageberatung, sondern nur Information. Text, Stimme und Grafiken sind mit KI erstellt. Wir sehen uns morgen früh mit dem Bericht zur Mittwochssitzung, auf Wiedersehen."
+ },
+ "indices": {
+  "titulo": "Dritter Gewinntag · Nasdaq 100 +1,69 %"
+ },
+ "grandes": {
+  "titulo": "Nvidia +2,7 %, Microsoft −2,4 % · Goldman bringt 110 Punkte"
+ },
+ "noticias": {
+  "titulo": "Starke Konjunkturdaten, Fed-Erhöhung eingepreist",
+  "fuente": "Quellen: Motley Fool, Vista Partners (1. Dezember 2026).",
+  "items": [
+   [
+    "ISM Industrie",
+    "55,4 Punkte im November, leicht über den Erwartungen"
+   ],
+   [
+    "Offene Stellen",
+    "Rund 7,74 Mio. im Oktober · höchster Stand seit Mai 2024"
+   ],
+   [
+    "Fed",
+    "Rund 92 % für +0,25 Punkte am 9.12. (Vista Partners)"
+   ],
+   [
+    "KI-Werte",
+    "AMD rund +8 %, Palantir rund +7 % (Vista Partners)"
+   ]
+  ]
+ },
+ "sectores": {
+  "titulo": "Technologie +2,3 % vorn · Gesundheit −1,4 %",
+  "items": [
+   [
+    "Technologie vorn",
+    "Technologie +2,28 %; Industrie +1,84 %; Energie +1,40 %",
+    "teal"
+   ],
+   [
+    "Gesundheit hinten",
+    "Gesundheit −1,37 %; Finanzen −0,05 %",
+    "neg"
+   ]
+  ]
+ },
+ "acciones": [
+  {
+   "ticker": "BE",
+   "noticia": "Motley Fool: Berichte über eine Verbindung zu einem großen SpaceX-Rechenzentrum (Bloomberg).",
+   "lectura": "Zweiter Tag mit +18 %, 2-faches Volumen.",
+   "fuente": "Kurs und Volumen: TradingView. Meldung: Motley Fool, Vista Partners (1. Dezember 2026).",
+   "voz": "Die erste Aktie: Bloom Energy, ein Hersteller von Brennstoffzellen. Die Aktie stieg erneut um 18,09 Prozent auf 227,22 Dollar, umgerechnet rund 208 Euro, wie schon am Montag der beste Wert im S&P 500. Laut Motley Fool hielten die Berichte über eine Verbindung zu einem großen Rechenzentrum von SpaceX an. Bloomberg hatte berichtet, SpaceX wolle Systeme von Bloom für ein Rechenzentrum in Texas nutzen. Das Volumen war doppelt so hoch wie üblich."
+  },
+  {
+   "ticker": "NVDA",
+   "noticia": "Vista Partners: Huang sieht laut vorbereiteter Erklärung die Exportregeln eingehalten.",
+   "lectura": "Im November −25 %; Senatsanhörung am Donnerstag.",
+   "fuente": "Kurs und Volumen: TradingView. Meldung: Vista Partners (1. Dezember 2026).",
+   "voz": "Die zweite Aktie: Nvidia. Die Aktie stieg um 2,7 Prozent auf 156,67 Dollar. Laut Vista Partners erklärte Konzernchef Jensen Huang in seiner vorbereiteten Stellungnahme für den Kongress, Nvidia habe die Exportkontrollen eingehalten. Am Donnerstag folgt seine öffentliche Anhörung im Senat. Die letzten Quartalszahlen von Nvidia erklären wir in unserer Serie «Die Wall-Street-Giganten»."
+  },
+  {
+   "ticker": "TSLA",
+   "noticia": "Vista Partners: Sonderausschüsse von Tesla und SpaceX prüfen Fusion per Aktientausch.",
+   "lectura": "Höchster Schluss seit Juli (Vista Partners).",
+   "fuente": "Kurs und Volumen: TradingView. Meldung: Vista Partners (1. Dezember 2026).",
+   "voz": "Die dritte Aktie: Tesla. Die Aktie stieg um 2,59 Prozent auf 424,46 Dollar, laut Vista Partners der höchste Schluss seit Juli. Laut Vista Partners haben Tesla und SpaceX Sonderausschüsse eingesetzt, die eine Fusion per Aktientausch prüfen. Am Donnerstag hält Tesla seine Hauptversammlung ab."
+  },
+  {
+   "ticker": "MRVL",
+   "noticia": "Nach Börsenschluss: Quartalszahlen knapp über den Schätzungen, Ausblick darüber (Vista Partners).",
+   "lectura": "Schon vor den Zahlen +6 %, 1,5-faches Volumen.",
+   "fuente": "Kurs und Volumen: TradingView. Meldung: Vista Partners (1. Dezember 2026, nach Börsenschluss).",
+   "voz": "Die vierte Aktie: Marvell Technology, ein Chipentwickler für Rechenzentren. Schon vor den Zahlen stieg die Aktie um 6 Prozent auf 153,67 Dollar. Nach Börsenschluss legte Marvell sein Quartal vor. Laut Vista Partners lagen die Zahlen knapp über den Schätzungen, und der Ausblick übertraf die Erwartungen der Analysten. Eine Kursreaktion nachbörslich nannte die Quelle nicht."
+  },
+  {
+   "ticker": "CAH",
+   "noticia": "Keine eigene Meldung; laut Motley Fool Schwäche im Gesundheitssektor.",
+   "lectura": "Schwächster Wert im S&P 500, 2-faches Volumen.",
+   "fuente": "Kurs und Volumen: TradingView. Einordnung: Motley Fool (1. Dezember 2026).",
+   "voz": "Die fünfte Aktie: Cardinal Health, ein Großhändler für Arzneimittel. Gegen den Markt fiel die Aktie um 5,53 Prozent auf 265,27 Dollar, der schwächste Wert im S&P 500. Eine eigene Meldung fanden wir nicht. Laut Motley Fool fiel sie mit dem schwachen Gesundheitssektor; auch die Klinikbetreiber HCA und Universal Health Services verloren rund 5 Prozent."
+  }
+ ],
+ "macro": {
+  "titulo": "Rendite über 5 % · Öl +4,7 %",
+  "items": {
+   "TVC:US10Y": "Rendite steigt über 5 %",
+   "TVC:DXY": "Dollar fester",
+   "TVC:VIX": "Nervosität lässt nach",
+   "TVC:USOIL": "Ölpreis steigt deutlich",
+   "TVC:GOLD": "Gold etwas schwächer"
+  },
+  "europa": "DAX +0,73 % und Euro Stoxx 50 +0,77 %: Xetra öffnet heute um 9:00 Uhr."
+ },
+ "tecnico": {
+  "spx": {
+   "titulo": "0,6 % über der 200-Tage-Linie, RSI 49",
+   "rsi_txt": "neutral",
+   "leyenda": "lower left"
+  },
+  "ndx": {
+   "titulo": "2,1 % unter der 200-Tage-Linie, RSI 50",
+   "rsi_txt": "neutral",
+   "leyenda": "lower left"
+  }
+ },
+ "agenda": {
+  "titulo": "Heute: Salesforce · Freitag: Arbeitsmarkt",
+  "fuente": "Quellen: Rock & Turner (30. November 2026), Vista Partners, AskTraders; NYSE-Handelskalender. Deutsche Zeit berechnet.",
+  "filas": [
+   [
+    "2026-12-02",
+    "Salesforce (nach Börsenschluss)",
+    "16:00",
+    "geplant"
+   ],
+   [
+    "2026-12-03",
+    "Jensen Huang vor dem Senat",
+    "",
+    "geplant"
+   ],
+   [
+    "2026-12-03",
+    "Tesla-Hauptversammlung",
+    "16:00",
+    "geplant"
+   ],
+   [
+    "2026-12-04",
+    "Arbeitsmarktbericht November",
+    "08:30",
+    "geplant"
+   ]
+  ]
+ },
+ "fin": {
+  "titular": "Bloom Energy +18 %: zweiter Sprung in Folge",
+  "fuentes": "TradingView, Motley Fool, Vista Partners, Rock & Turner, AskTraders"
+ }
+}
