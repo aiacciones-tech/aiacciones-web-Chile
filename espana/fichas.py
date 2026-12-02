@@ -1867,4 +1867,63 @@ FICHAS = [
                 'stockanalysis.com (múltiplos actuales e históricos).',
      'fuentes_corto': 'Acciona Energía (CNMV), Energías Renovables, El Español, Europa Press, pcbolsa y stockanalysis.com',
      'elaborado': '13-nov-2026, 11:30'},
+    {'id': 'inditex',
+     'nombre': 'Inditex',
+     'ticker': 'ITX',
+     'sector': 'Consumo · moda (Zara, Bershka, Pull&Bear, Massimo Dutti, Stradivarius, Oysho, Zara Home, Lefties)',
+     'lede': 'Grupo gallego de moda, dueño de Zara, con 5.463 tiendas y presencia en 215 mercados. Su ejercicio va de febrero a enero: el ejercicio 2026 '
+             'termina el 31 de enero de 2027, y en diciembre publica los nueve primeros meses (febrero a octubre).',
+     'periodo': '9M 2026',
+     'periodo_largo': 'nueve primeros meses del ejercicio 2026 (1-feb a 31-oct-2026; 3T = ago-oct)',
+     'titular': 'Beneficio neto de 4.982 M€ en nueve meses (+7,8%) y de 2.002 M€ en el tercer trimestre (+9,3%), su primer trimestre por encima de 2.000 '
+                'M€. Ventas de 30.525 M€ (+8,4%; +9,3% a tipo constante), con un 3T de 10.769 M€ (+9,7%). Del 1 al 28 de noviembre, ventas +8% a tipo '
+                'constante (+10,6% hace un año).',
+     'precio': '59,46 €',
+     'precio_fecha': '2-dic-2026, 10:36',
+     'multiplos': [('PER 12 meses', '28,1x'),
+                   ('PER forward', '25,9x'),
+                   ('EV/EBITDA', '15,6x'),
+                   ('Precio / valor contable', '10,2x'),
+                   ('Rentab. dividendo', '2,9%'),
+                   ('FCF yield', '4,5%'),
+                   ('Capitalización', '~185.200 M€')],
+     'multiplos_nota': 'Precio intradía del 2-dic-2026 a las 10:36 (Bolsamanía; +3,05% frente al cierre previo de 57,70 €). PER 12 meses calculado con '
+                       'el beneficio de 12 meses a octubre (6.580 M€, calculado); rentabilidad por dividendo calculada con 1,75 € (2,0% solo con el '
+                       'ordinario de 1,20 €). PER forward, EV/EBITDA, precio / valor contable y FCF yield: stockanalysis.com con 58,64 € (27-nov-2026, '
+                       'antes de resultados). Al cierre de los ejercicios 2021 a 2025 (feb-ene) el PER fue 25,7x, 21,6x, 23,0x, 28,0x y 27,5x; el '
+                       'EV/EBITDA 14,3x, 12,5x, 14,4x, 17,8x y 17,6x; el precio / valor contable 5,29x, 5,23x, 6,62x, 8,35x y 8,40x; y la rentabilidad '
+                       'por dividendo 2,35%, 2,78%, 2,62%, 2,14% y 2,18%.',
+     'tabla_titulo': 'Millones de euros salvo BPA · 9M 2026 (feb-oct) y variación frente a 9M 2025',
+     'tabla': [('Ventas 9M', '30.525', '+8,4%'),
+               ('Ventas 3T (ago-oct)', '10.769', '+9,7%'),
+               ('Margen bruto 9M', '18.290', '+8,8%'),
+               ('EBITDA 9M', '8.985', '+8,2%'),
+               ('EBIT 9M', '6.431', '+8,2%'),
+               ('Beneficio neto 9M', '4.982', '+7,8%'),
+               ('Beneficio neto 3T', '2.002', '+9,3%'),
+               ('BPA 9M', '1,599 €', '+7,8%')],
+     'kpi': 'A tipo constante: ventas 9M +9,3% y 3T +9,4%. Ventas por trimestre: 1T 8.750 M€ (+5,8%), 2T 11.005 M€ (+9,1%), 3T 10.769 M€ (+9,7%). Margen '
+            'bruto 9M 59,9% (+25 pb); 3T 62,2% (-8 pb) por el transporte (disrupciones en Oriente Medio). Gastos operativos 9.252 M€ (+9,1%). Margen '
+            'EBITDA 9M 29,4% (29,5%). Caja neta 11.517 M€ a 31-oct (11.268 M€). Inventario 5.102 M€ (+13%). Tiendas 5.463 (-64 a/a; +19 frente a julio). '
+            'Frente al consenso de FactSet (Link Securities): ventas +0,4%, beneficio neto +0,1%.',
+     'guia': 'Guía del ejercicio 2026 (2-dic-2026): margen bruto estable (±50 pb), superficie bruta de tiendas +5% aprox., efecto divisa ≈ -1% en ventas '
+             'a tipos actuales, inversión ordinaria ~2.300 M€ y ~200 M€ extraordinarios en instalaciones corporativas. Ventas del 1 al 28-nov-2026: +8% '
+             'a tipo constante. Sin dividendo nuevo en este informe: el del ejercicio 2025 (1,75 € = 1,20 € ordinario + 0,55 € extraordinario) se pagó '
+             'en dos mitades de 0,875 € el 4-may y el 2-nov-2026.',
+     'positivos': ['Las ventas aceleran trimestre a trimestre (+5,8%, +9,1% y +9,7%) y crecen un 9,3% a tipo constante en nueve meses.',
+                   'Beneficio del 3T de 2.002 M€ (+9,3%), primer trimestre por encima de 2.000 M€; margen bruto de nueve meses +25 pb.',
+                   'Caja neta de 11.517 M€, sin deuda financiera neta.'],
+     'riesgos': ['El arranque del 4T (+8% del 1 al 28-nov) es más lento que el de hace un año (+10,6% del 1-nov al 1-dic-2025).',
+                 'El transporte encarece costes: gastos operativos +9,1%, por encima de las ventas, y margen bruto del 3T -8 pb.',
+                 'Inventario +13%, por encima de las ventas, y divisas que restarán en torno a un 1% a las ventas del año.'],
+     'videos': [('31x9pdSAAuM', 'Inditex gana 4.982 M€ en 9 meses (+7,8%) | 3T récord: 2.002 M€ y ventas +9,7%'),
+                ('pM2TQ-l1xhw', 'Inditex 9M 2026 en 60 segundos (Short)')],
+     'proximo': '2027-03-10',
+     'proximo_estimado': True,
+     'fuentes': 'Inditex, resultados de los nueve primeros meses del ejercicio 2026 (CNMV e inditex.com, 2-dic-2026); Europa Press vía El Progreso, '
+                'FashionUnited, El Folio, El Conciso y gcdiario (2-dic-2026); The Corner/Link Securities (consenso FactSet, 2-dic-2026); Investing.com '
+                '(presentación y conferencia, 2-dic-2026); Bolsamanía (cotización, 2-dic-2026); Estrategias de Inversión (3-dic-2025); stockanalysis.com '
+                '(múltiplos, 27-nov-2026).',
+     'fuentes_corto': 'Europa Press, FashionUnited, El Folio, El Conciso, Link Securities, Investing.com, Bolsamanía y stockanalysis.com',
+     'elaborado': '2-dic-2026, 11:00'},
 ]
