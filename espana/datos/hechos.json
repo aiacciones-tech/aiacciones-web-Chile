@@ -1,6 +1,44 @@
 {
- "actualizado": "2026-12-01T07:18Z",
+ "actualizado": "2026-12-02T04:44Z",
  "items": [
+  {
+   "id": "aea02a66-44f2-4f39-9869-73d953ba00b9",
+   "tipo": "OIR",
+   "fecha": "2026-12-01 17:56",
+   "entidad": "INDUSTRIA DE DISEÑO TEXTIL, S.A.",
+   "nif": "A",
+   "categoria": "Sobre negocio y situación financiera",
+   "titulo": "La Sociedad remite convocatoria de la presentación de resultados correspondientes a los nueve primeros meses del ejercicio 2026.",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7baea02a66-44f2-4f39-9869-73d953ba00b9%7d",
+   "ticker": "ITX",
+   "temas": [
+    "resultados"
+   ]
+  },
+  {
+   "id": "94ad2903-5725-4984-9789-dc19cc1554d7",
+   "tipo": "OIR",
+   "fecha": "2026-12-01 17:41",
+   "entidad": "IBERDROLA, S.A.",
+   "nif": "A",
+   "categoria": "Sobre instrumentos financieros",
+   "titulo": "Términos y condiciones de una emisión de obligaciones perpetuas subordinadas verdes por “Iberdrola Finanzas, S.A.” (Sociedad Unipersonal), con la garantía subordinada de “Iberdrola, S.A.”, por 1.000 millones de euros",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b94ad2903-5725-4984-9789-dc19cc1554d7%7d",
+   "ticker": "IBE",
+   "temas": []
+  },
+  {
+   "id": "b68fe8ae-29b2-423c-8814-314c2fc5035d",
+   "tipo": "OIR",
+   "fecha": "2026-12-01 17:36",
+   "entidad": "GRIFOLS, S.A.",
+   "nif": "A58389123",
+   "categoria": "Sobre Gobierno corporativo",
+   "titulo": "El Consejo de Administración de la Sociedad comunica que ha acordado por unanimidad, y de común acuerdo con D. José Ignacio Abia Buenache, no renovar su contrato como consejero delegado, cuyo vencimiento tendrá lugar el próximo 31 de marzo de 2027.",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7bb68fe8ae-29b2-423c-8814-314c2fc5035d%7d",
+   "ticker": "GRF",
+   "temas": []
+  },
   {
    "id": "1e86b76a-c660-4b9a-a94e-328cdd6608b8",
    "tipo": "OIR",

@@ -1,0 +1,32 @@
+{
+ "fecha": "2026-12-01",
+ "cabecera": "DAX am Abend · 1. Dezember 2026",
+ "out": "dax-2026-12-01-GE.mp4",
+ "fuente": "Quellen: TradingView (Xetra-Schlusskurse), dpa-AFX\nüber finanzen.net (1. Dezember 2026).",
+ "titulo_yt": "DAX +0,7 % zum Dezemberstart: Siemens Energy und Bayer vorn, Airbus und SAP schwach",
+ "resumen": "Der DAX schließt am Dienstag, 1. Dezember, 0,73 % höher bei 25.558,80 Punkten. Der Einkaufsmanagerindex der Industrie in der Eurozone steigt im November auf den höchsten Wert seit viereinhalb Jahren (dpa-AFX).",
+ "claves": ["Siemens Energy +3,89 % nach einer Windkraft-Studie der Bank of America, Bayer +3,31 %",
+            "Airbus −1,59 %, SAP −1,34 %; 27 von 40 DAX-Werten im Plus",
+            "MDAX +1,07 %, Euro Stoxx 50 +0,77 %",
+            "DAX 2,2 % über der 200-Tage-Linie, 5,3 % unter dem Rekordhoch (berechnet)"],
+ "tags": ["Siemens Energy", "Bayer", "Airbus", "SAP", "Einkaufsmanagerindex"],
+ "escenas": [
+  {"tipo": "titulo", "kicker": "DAX · Handelstag vom", "fecha": "Di., 1. Dezember 2026",
+   "indices": [["DAX", "+0,73 %", "25.558,80", "teal"], ["MDAX", "+1,07 %", "29.993,71", "teal"]],
+   "pregunta": "Dezember startet im Plus",
+   "voz": "DAX, Dienstag, 1. Dezember. Der Dezember startet im Plus. Drei Punkte."},
+  {"tipo": "cifra", "n": 1, "label": "Das Wichtigste", "big": "+0,73 %", "delta": "DAX schließt bei 25.559 Punkten", "color": "teal",
+   "nota": "Einkaufsmanagerindex der Industrie\nin der Eurozone auf dem höchsten\nStand seit 4,5 Jahren (dpa-AFX).",
+   "voz": "Eins. Der DAX steigt um 0,7 Prozent auf 25.559 Punkte. Die Stimmung in der Industrie der Eurozone ist so gut wie seit viereinhalb Jahren nicht mehr."},
+  {"tipo": "cifra", "n": 2, "label": "Gewinner und Verlierer", "big": "+3,89 %", "delta": "Siemens Energy vorn", "color": "teal",
+   "barras": [["Siemens Energy", 3.89], ["Bayer", 3.31], ["SAP", -1.34], ["Airbus", -1.59]],
+   "nota": "27 von 40 DAX-Werten im Plus.\nSiemens Energy nach Windkraft-Studie\nder Bank of America.",
+   "voz": "Zwei. Siemens Energy steigt nach einer Windkraft-Studie der Bank of America um 3,9 Prozent, Bayer um 3,3 Prozent. Airbus und SAP verlieren je rund 1,5 Prozent."},
+  {"tipo": "kpis", "n": 3, "label": "Charttechnik DAX",
+   "items": [["49", "RSI 14", "blue"], ["+2,2 %", "über der 200-Tage-Linie (berechnet)", "teal"], ["−5,3 %", "unter dem Rekordhoch vom 12. November", "neg"]],
+   "nota": "Das sind Daten, keine Kauf- oder Verkaufssignale.",
+   "voz": "Drei. Der DAX liegt 2,2 Prozent über seiner 200-Tage-Linie und 5,3 Prozent unter dem Rekordhoch vom 12. November."},
+  {"tipo": "fin", "nombre": "Wall Street auf Deutsch", "titular": "Morgen früh:\nWall Street", "cta": "Tagesbericht vor Börsenstart",
+   "voz": "Den Tagesbericht zur Wall Street gibt es morgen früh auf unserem Kanal. Keine Anlageberatung."}
+ ]
+}

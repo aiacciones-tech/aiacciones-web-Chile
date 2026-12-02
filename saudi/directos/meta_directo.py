@@ -34,7 +34,8 @@ try:
 except Exception:
     largo_x = lambda s: len(re.sub(r"https?://\S+", "x" * 23, s))
 URL = "https://youtu.be/XXXXXXXXXXX"
-x = f"🔴 بث مباشر اليوم الساعة {HORA} (الرياض)\n{I['x']}\n\n▶️ {{youtube}}\n{AVISO_C}"
+CUANDO = "اليوم" if INI.astimezone(RIAD).date() == dt.datetime.now(RIAD).date() else ("غدا" if (INI.astimezone(RIAD).date() - dt.datetime.now(RIAD).date()).days == 1 else VJ["fecha_ar"])
+x = f"🔴 بث مباشر {CUANDO} الساعة {HORA} (الرياض)\n{I['x']}\n\n▶️ {{youtube}}\n{AVISO_C}"
 xc = x.replace(AVISO_C, f"{canal_linea}\n{AVISO_C}")
 if largo_x(xc.replace("{youtube}", URL)) <= 280: x = xc
 assert largo_x(x.replace("{youtube}", URL)) <= 280, largo_x(x.replace("{youtube}", URL))

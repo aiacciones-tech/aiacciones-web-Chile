@@ -295,9 +295,9 @@
    "empresa": "Inditex",
    "ticker": "ITX",
    "sector": "Textil",
-   "estado": "Estimada",
-   "nota": "Ejercicio feb-ene: en diciembre publica 9M (feb-oct), no el 3T calendario.",
-   "fuente": "PcBolsa (3T25: inicios de diciembre)"
+   "estado": "Publicada",
+   "nota": "Ejercicio feb-ene: publicó sus resultados de nueve meses (feb-oct 2026) el 2-dic-2026 (CNMV).",
+   "fuente": "Inditex, CNMV, 2-dic-2026"
   },
   {
    "fecha": null,
