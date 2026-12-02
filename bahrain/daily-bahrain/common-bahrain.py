@@ -88,7 +88,7 @@ def clean(ax):
     ax.tick_params(colors=MUTED, labelsize=16, length=0)
 
 
-TTS = ["--length-scale", os.environ.get("LENGTH_SCALE", "0.8"), "--noise-scale", "0.6", "--noise-w-scale", "0.7", "--sentence-silence", "0.12"]
+TTS = ["--length-scale", os.environ.get("LENGTH_SCALE", "0.76"), "--noise-scale", "0.6", "--noise-w-scale", "0.7", "--sentence-silence", "0.12"]
 
 
 def voz(texto, wav):
