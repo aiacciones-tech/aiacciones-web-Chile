@@ -1,0 +1,58 @@
+{
+ "cabecera": "Aktie des Tages · 2. Dezember 2026",
+ "out": "short-2-bolsa-2026-12-02-GE.mp4",
+ "fuente": "Quellen: TradingView\nund Yahoo Finance (2. Dezember 2026).",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "kicker": "Aktie des Tages · Wall Street",
+   "fecha": "Mi., 2. Dezember 2026",
+   "indices": [
+    [
+     "Ford",
+     "−6,90 %",
+     "11,47 $",
+     "neg"
+    ]
+   ],
+   "pregunta": "Großer Rückruf",
+   "voz": "Die Aktie des Tages an der Wall Street, Mittwoch, 2. Dezember: Ford."
+  },
+  {
+   "tipo": "cifra",
+   "n": 1,
+   "label": "Was ist passiert?",
+   "big": "−6,90 %",
+   "delta": "Schluss 11,47 $",
+   "color": "neg",
+   "nota": "Laut Yahoo Finance: Rückruf wegen\nKohlenmonoxid im Innenraum.",
+   "voz": "Eins. Ford fällt um 6,9 Prozent. Laut Yahoo Finance ruft der Konzern Geländewagen zurück, weil Kohlenmonoxid in den Innenraum gelangen kann."
+  },
+  {
+   "tipo": "kpis",
+   "n": 2,
+   "label": "Die Zahlen",
+   "items": [
+    [
+     "704.152",
+     "Bronco Sport und Escape",
+     "neg"
+    ],
+    [
+     "2",
+     "Todesfälle laut Bericht",
+     "neg"
+    ]
+   ],
+   "nota": "Yahoo Finance (2. Dezember 2026).\nDas sind Daten, keine Kauf- oder Verkaufssignale.",
+   "voz": "Zwei. Betroffen sind 704.152 Fahrzeuge. Laut dem Bericht gab es zwei Todesfälle; eine Lösung wird entwickelt."
+  },
+  {
+   "tipo": "fin",
+   "nombre": "Wall Street auf Deutsch",
+   "titular": "Jeden Morgen:\nDer Tagesbericht",
+   "cta": "Das ganze Video auf dem Kanal",
+   "voz": "Den ganzen Tagesbericht finden Sie auf unserem Kanal. Keine Anlageberatung."
+  }
+ ]
+}
