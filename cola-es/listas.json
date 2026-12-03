@@ -147,6 +147,10 @@
   "guias": {
    "id": "PLGVffN682pkk",
    "titulo": "Guías de la bolsa española: dividendos, IBEX 35 y empresas"
+  },
+  "empresa-inditex": {
+   "id": "PLftgmUAA4-rg",
+   "titulo": "Inditex: resultados y análisis en vídeo"
   }
  },
  "añadidos": {
@@ -737,6 +741,26 @@
    "shorts"
   ],
   "bolsa-2026-11-30-short2": [
+   "shorts"
+  ],
+  "inditex-3T26": [
+   "empresa-inditex",
+   "resultados-3T26"
+  ],
+  "inditex-3T26-short": [
+   "empresa-inditex",
+   "shorts"
+  ],
+  "bolsa-2026-12-02": [
+   "diario"
+  ],
+  "bolsa-2026-12-02-short": [
+   "shorts"
+  ],
+  "bolsa-2026-12-01-short2": [
+   "shorts"
+  ],
+  "bolsa-2026-12-02-short2": [
    "shorts"
   ]
  }
