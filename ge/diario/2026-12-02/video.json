@@ -1,0 +1,167 @@
+{
+ "fecha": "2026-12-02",
+ "titular": "Nvidia −3,2 %: Kritik im Kongress",
+ "nombres": {
+  "SWKS": "Skyworks Solutions",
+  "F": "Ford"
+ },
+ "ticker": [
+  "S&P 500 −0,04 %, Nasdaq Composite −0,45 %",
+  "Dow Jones +0,63 %: siebter Gewinntag in Folge",
+  "Nvidia −3,16 %, Alphabet −2,78 %",
+  "Ford −6,90 %: Rückruf von 704.152 SUVs",
+  "Gesundheit +1,69 %: Moderna +5,93 %",
+  "Heute: Jensen Huang im Senat"
+ ],
+ "voz": {
+  "s_title": "Willkommen zum Tagesbericht von Wall Street auf Deutsch, an diesem Donnerstag, dem 3. Dezember. Die Wall Street zeigte gestern zwei Gesichter. Der Dow Jones stieg um 0,63 Prozent, laut Yahoo Finance der siebte Gewinntag in Folge. Der S&P 500 blieb praktisch unverändert bei 7.401 Punkten, der Nasdaq Composite fiel um 0,45 Prozent. Belastet wurde der Markt von Nvidia mit minus 3,2 Prozent; Gesundheitswerte waren dagegen gefragt.",
+  "s_indices": "Die großen Indizes im Überblick. Der S&P 500 schloss gestern bei 7.401,26 Punkten, ein Minus von 3 Punkten. Der Nasdaq 100 verlor 0,57 Prozent auf 27.368 Punkte. Der Dow Jones gewann 322 Punkte auf 51.257 Punkte, der Russell 2000 0,55 Prozent. Die Breite war deutlich besser als der Index: Im S&P 500 stiegen 321 Werte, nur 175 fielen, berechnet. Seit Wochenbeginn liegt der S&P 500 1,4 Prozent im Plus. Laut AP stand er gut 5 Prozent unter seinem Rekordhoch.",
+  "s_grandes": "Wer hat die Indizes bewegt? Nvidia fiel um 3,2 Prozent und Alphabet um 2,8 Prozent. Laut Yahoo Finance verlor Alphabet damit rund 100 Milliarden Dollar an Börsenwert. Apple, Amazon, Tesla und Microsoft blieben fast unverändert. Im Dow Jones lieferte Amgen rund 94 Punkte, UnitedHealth 51 und Visa 48 Punkte, berechnet aus den Tagesdaten. Alphabet kostete rund 50, Nvidia rund 29 Punkte.",
+  "s_news": "Was bewegte den Markt? Erstens: Chipwerte. Laut Yahoo Finance fiel der Halbleiterindex der Börse Philadelphia um mehr als 2 Prozent. Zweitens: Konjunktur. Laut ADP schufen private Unternehmen im November 76.000 Stellen, erwartet waren 80.000. Nach den Daten stiegen laut Yahoo Finance die Renditen. Drittens: die Fed. Laut Yahoo Finance sehen Händler nach dem CME-Fedwatch eine Wahrscheinlichkeit von 90 Prozent für eine Zinserhöhung um einen Viertelpunkt in der kommenden Woche. Und eine Nachricht aus Omaha: Laut Yahoo Finance und AP ist Warren Buffett am Dienstag im Alter von 96 Jahren gestorben. Die Berkshire-Aktie stieg laut AP um 0,4 Prozent. Bei den Quartalszahlen: Marvell fiel laut Yahoo Finance vorbörslich um mehr als 6 Prozent, wegen Sorgen um die Übernahme von Lumentum, schloss aber leicht im Plus. GitLab stieg laut AP nach starken Zahlen um 12,9 Prozent.",
+  "s_sectores": "Zu den Sektoren. Gesundheit lag mit plus 1,69 Prozent vorn; laut Yahoo Finance gewannen auch Eli Lilly, Merck und Amgen. Energie stieg um 0,87 Prozent, Finanzen um 0,65 Prozent. Am schwächsten war Technologie mit minus 0,89 Prozent. Auf Wochensicht liegt Technologie trotzdem fast 9 Prozent im Plus.",
+  "s_macro": "Zu Zinsen, Dollar und Rohstoffen. Die Rendite der 10-jährigen US-Staatsanleihe blieb bei 5,07 Prozent. Der Dollar-Index DXY legte leicht auf 104,85 zu. Der VIX fiel um 4,6 Prozent auf 18,37 Punkte, laut Yahoo Finance der tiefste Schluss seit dem 11. November. Der US-Ölpreis WTI stieg um 1,4 Prozent auf 87,50 Dollar, Gold um 1,5 Prozent auf rund 3.660 Dollar. Für Anleger im Euroraum: Der Euro gab um 0,17 Prozent auf 1,0838 Dollar nach, deshalb gewann der S&P 500 in Euro gerechnet 0,13 Prozent, berechnet. Und Europa? Der DAX schloss gestern mit plus 0,95 Prozent bei 25.801 Punkten, der Euro Stoxx 50 mit plus 1,17 Prozent. Der Xetra-Handel beginnt heute um 9 Uhr.",
+  "s_tech_spx": "Zur Charttechnik. Der S&P 500 liegt 0,5 Prozent über seiner 200-Tage-Linie bei rund 7.362 Punkten und 0,4 Prozent über der 20-Tage-Linie bei 7.375. Zur 50-Tage-Linie fehlen 2,3 Prozent. Das Tageshoch lag bei 7.427 Punkten. Der RSI liegt bei 49 im neutralen Bereich. Das Volumen lag 16 Prozent unter dem Zehn-Tage-Schnitt.",
+  "s_esc_spx": "Drei Szenarien für den S&P 500. Im positiven Szenario würde ein Schluss über dem Hoch von gestern bei rund 7.427 Punkten die Erholung bestätigen; die nächste Marke wäre die 50-Tage-Linie bei rund 7.575. Im neutralen Szenario pendelt der Index zwischen der 20-Tage-Linie bei 7.375 und dem Hoch von gestern. Im negativen Szenario würde ein Schluss unter der 20-Tage-Linie den Blick auf die 200-Tage-Linie und dann auf das Tief vom 25. November bei rund 6.970 lenken. Das sind Bedingungen, keine Prognosen.",
+  "s_tech_ndx": "Der Nasdaq 100 liegt 2,7 Prozent unter seiner 200-Tage-Linie und 5,1 Prozent unter der 50-Tage-Linie, aber 0,8 Prozent über der 20-Tage-Linie. Der RSI liegt bei 48. Das Volumen lag 27 Prozent unter dem Zehn-Tage-Schnitt.",
+  "s_esc_ndx": "Für den Nasdaq 100 beginnt das positive Szenario über dem Hoch vom 1. Dezember bei rund 27.571 Punkten; darüber wäre die 200-Tage-Linie bei rund 28.138 die nächste Marke. Im neutralen Szenario bleibt der Index zwischen der 20-Tage-Linie bei 27.143 und 27.571 Punkten. Im negativen Szenario würde ein Schluss unter 27.143 Punkten den Blick auf das Tief vom 25. November bei 24.971 lenken.",
+  "s_agenda": "Was steht heute an? Die Wall Street öffnet um 9:30 Uhr New Yorker Zeit, 15:30 Uhr bei uns. Im Mittelpunkt steht die öffentliche Anhörung von Nvidia-Chef Jensen Huang im Senat. Laut Rock and Turner legen vor Börsenbeginn Kroger und Dollar General Zahlen vor, nach Börsenschluss Ulta Beauty und Cooper Companies. Um 16 Uhr New Yorker Zeit, 22 Uhr bei uns, hält Tesla seine Hauptversammlung ab. Am Freitag kommt um 8:30 Uhr New Yorker Zeit, 14:30 Uhr bei uns, der Arbeitsmarktbericht für November.",
+  "s_fin": "Unser Fazit: Ein gespaltener Tag. Die Chipwerte bremsten den Nasdaq, doch die Mehrheit der Aktien stieg, und der Dow setzte seine Serie fort. Die Anhörung von Jensen Huang heute und der Arbeitsmarktbericht am Freitag sind die nächsten Tests vor der Fed-Sitzung. Folgen Sie uns kostenlos auf Telegram, der Link steht in der Videobeschreibung. Wichtiger Hinweis: Das ist keine Anlageberatung, sondern nur Information. Text, Stimme und Grafiken sind mit KI erstellt. Wir sehen uns morgen früh mit dem Bericht zur Donnerstagssitzung, auf Wiedersehen."
+ },
+ "indices": {
+  "titulo": "Dow +0,63 %, S&P 500 unverändert, Nasdaq −0,45 %"
+ },
+ "grandes": {
+  "titulo": "Nvidia −3,2 %, Alphabet −2,8 % · Amgen bringt 94 Punkte"
+ },
+ "noticias": {
+  "titulo": "Chips schwach, ADP knapp verfehlt, Fed-Erhöhung erwartet",
+  "fuente": "Quellen: Yahoo Finance, AP, ADP (2. Dezember 2026).",
+  "items": [
+   [
+    "Chipwerte",
+    "Halbleiterindex SOX mehr als −2 % (Yahoo Finance)"
+   ],
+   [
+    "ADP",
+    "+76.000 Stellen im November · erwartet 80.000"
+   ],
+   [
+    "Fed",
+    "CME Fedwatch: 90 % für +0,25 Punkte nächste Woche"
+   ],
+   [
+    "Berkshire",
+    "Warren Buffett mit 96 gestorben (Yahoo Finance, AP)"
+   ]
+  ]
+ },
+ "sectores": {
+  "titulo": "Gesundheit +1,7 % vorn · Technologie −0,9 %",
+  "items": [
+   [
+    "Gesundheit vorn",
+    "Gesundheit +1,69 %; Energie +0,87 %; Finanzen +0,65 %",
+    "teal"
+   ],
+   [
+    "Technologie hinten",
+    "Technologie −0,89 %; Zyklischer Konsum −0,04 %",
+    "neg"
+   ]
+  ]
+ },
+ "acciones": [
+  {
+   "ticker": "NVDA",
+   "noticia": "AP/Yahoo: Abgeordneter Mast wirft Huang nach der Anhörung «vorsätzliche Blindheit» vor.",
+   "lectura": "Größte Last für den S&P 500 (AP).",
+   "fuente": "Kurs und Volumen: TradingView. Meldung: AP, Yahoo Finance (2. Dezember 2026).",
+   "voz": "Die erste Aktie: Nvidia. Die Aktie fiel um 3,16 Prozent auf 151,72 Dollar, umgerechnet rund 140 Euro; laut AP die größte Last für den S&P 500. Nach rund zwölf Stunden Anhörung von Jensen Huang hinter verschlossenen Türen warf ihm der Ausschussvorsitzende Brian Mast laut AP «vorsätzliche Blindheit» bei Risiken für die nationale Sicherheit vor. Laut Yahoo Finance wurde Nvidia im Verfahren zum Chipschmuggel nach China vom Justizministerium als Zeuge vorgeladen, nicht als Beschuldigter. Die letzten Quartalszahlen von Nvidia erklären wir in unserer Serie «Die Wall-Street-Giganten»."
+  },
+  {
+   "ticker": "F",
+   "noticia": "Rückruf von 704.152 Bronco Sport und Escape: Kohlenmonoxid kann in den Innenraum gelangen (Yahoo Finance).",
+   "lectura": "Schwächster Autowert; GM −4,39 %.",
+   "fuente": "Kurs und Volumen: TradingView. Meldung: Yahoo Finance (2. Dezember 2026).",
+   "voz": "Die zweite Aktie: Ford. Die Aktie fiel um 6,9 Prozent auf 11,47 Dollar. Laut Yahoo Finance ruft Ford 704.152 Geländewagen der Modelle Bronco Sport und Escape zurück, weil Kohlenmonoxid in den Innenraum gelangen kann. Laut dem Bericht gab es zwei Todesfälle. Eine Lösung wird laut Ford entwickelt. Auch General Motors verlor 4,4 Prozent."
+  },
+  {
+   "ticker": "MRNA",
+   "noticia": "Keine eigene Meldung; Gesundheit bester Sektor, Moderna unter den Top-Werten (Yahoo Finance).",
+   "lectura": "Bester Wert im S&P 500; im Jahr +747 %.",
+   "fuente": "Kurs und Volumen: TradingView. Einordnung: Yahoo Finance (2. Dezember 2026).",
+   "voz": "Die dritte Aktie: Moderna. Die Aktie stieg um 5,93 Prozent auf 252,67 Dollar, der beste Wert im S&P 500. Eine eigene Meldung fanden wir nicht; laut Yahoo Finance war Gesundheit der stärkste Sektor. Seit Jahresbeginn hat sich die Aktie laut unseren Daten fast verneunfacht."
+  },
+  {
+   "ticker": "AMGN",
+   "noticia": "Keine eigene Meldung; Pharmawerte wie Eli Lilly und Merck ebenfalls höher (Yahoo Finance).",
+   "lectura": "Größter Beitrag zum Dow: rund 94 Punkte.",
+   "fuente": "Kurs und Volumen: TradingView. Einordnung: Yahoo Finance (2. Dezember 2026). Dow-Beitrag berechnet.",
+   "voz": "Die vierte Aktie: Amgen. Die Aktie stieg um 3,38 Prozent auf 482,40 Dollar und lieferte dem Dow Jones rund 94 Punkte, berechnet. Eine eigene Meldung fanden wir nicht. Laut Yahoo Finance stiegen auch Eli Lilly und Merck."
+  },
+  {
+   "ticker": "SWKS",
+   "noticia": "Keine eigene Meldung; Chipindex SOX mehr als 2 % im Minus (Yahoo Finance).",
+   "lectura": "Analog Devices −4,72 % im Sog.",
+   "fuente": "Kurs und Volumen: TradingView. Einordnung: Yahoo Finance (2. Dezember 2026).",
+   "voz": "Die fünfte Aktie: Skyworks Solutions, ein Hersteller von Funkchips für Smartphones. Die Aktie fiel um 8,36 Prozent auf 77,30 Dollar. Eine eigene Meldung fanden wir nicht. Laut Yahoo Finance gaben die Chipwerte insgesamt nach; auch Analog Devices verlor 4,7 Prozent."
+  }
+ ],
+ "macro": {
+  "titulo": "VIX auf 18,37 · Öl und Gold steigen",
+  "items": {
+   "TVC:US10Y": "Rendite bleibt über 5 %",
+   "TVC:DXY": "Dollar leicht fester",
+   "TVC:VIX": "Tiefster Schluss seit 11. Nov.",
+   "TVC:USOIL": "Ölpreis steigt",
+   "TVC:GOLD": "Gold steigt"
+  },
+  "europa": "DAX +0,95 % und Euro Stoxx 50 +1,17 %: Xetra öffnet heute um 9:00 Uhr."
+ },
+ "tecnico": {
+  "spx": {
+   "titulo": "0,5 % über der 200-Tage-Linie, RSI 49",
+   "rsi_txt": "neutral",
+   "leyenda": "lower left"
+  },
+  "ndx": {
+   "titulo": "2,7 % unter der 200-Tage-Linie, RSI 48",
+   "rsi_txt": "neutral",
+   "leyenda": "lower left"
+  }
+ },
+ "agenda": {
+  "titulo": "Heute: Huang im Senat · Tesla-Hauptversammlung",
+  "fuente": "Quellen: Yahoo Finance (2. Dezember 2026), Rock & Turner (30. November 2026), Vista Partners; NYSE-Handelskalender. Deutsche Zeit berechnet.",
+  "filas": [
+   [
+    "2026-12-03",
+    "Jensen Huang: Anhörung im Senat",
+    "",
+    "geplant"
+   ],
+   [
+    "2026-12-03",
+    "Ulta Beauty, Cooper (nach Börsenschluss)",
+    "16:00",
+    "geplant"
+   ],
+   [
+    "2026-12-03",
+    "Tesla-Hauptversammlung",
+    "16:00",
+    "geplant"
+   ],
+   [
+    "2026-12-04",
+    "Arbeitsmarktbericht November",
+    "08:30",
+    "geplant"
+   ]
+  ]
+ },
+ "fin": {
+  "titular": "Nvidia −3,2 %: Kritik im Kongress",
+  "fuentes": "TradingView, Yahoo Finance, AP, ADP, Rock & Turner, Vista Partners"
+ }
+}

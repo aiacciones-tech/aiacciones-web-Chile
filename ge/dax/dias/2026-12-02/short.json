@@ -1,0 +1,32 @@
+{
+ "fecha": "2026-12-02",
+ "cabecera": "DAX am Abend · 2. Dezember 2026",
+ "out": "dax-2026-12-02-GE.mp4",
+ "fuente": "Quellen: TradingView (Xetra-Schlusskurse), dpa-AFX\nüber finanzen.at (2. Dezember 2026).",
+ "titulo_yt": "DAX +0,95 % auf 25.801 Punkte: Airbus +6,4 %, Volkswagen schwach",
+ "resumen": "Der DAX schließt am Mittwoch, 2. Dezember, 0,95 % höher bei 25.801,24 Punkten und setzt die Erholung fort. Airbus steigt um 6,4 % nach einem Bericht der Zeitung La Tribune zu den Auslieferungen im November (dpa-AFX).",
+ "claves": ["Airbus +6,41 %, Daimler Truck +3,18 % (Citigroup nimmt die Aktie auf ihre Liste für 2027)",
+            "Volkswagen −2,85 %, Porsche SE −1,83 %; 27 von 40 DAX-Werten im Plus",
+            "MDAX +1,06 %, Euro Stoxx 50 +1,17 %",
+            "DAX 3,2 % über der 200-Tage-Linie, 4,5 % unter dem Rekordhoch (berechnet)"],
+ "tags": ["Airbus", "Daimler Truck", "Volkswagen", "Porsche SE", "MDAX"],
+ "escenas": [
+  {"tipo": "titulo", "kicker": "DAX · Handelstag vom", "fecha": "Mi., 2. Dezember 2026",
+   "indices": [["DAX", "+0,95 %", "25.801,24", "teal"], ["MDAX", "+1,06 %", "30.311,77", "teal"]],
+   "pregunta": "Die Erholung geht weiter",
+   "voz": "DAX, Mittwoch, 2. Dezember. Die Erholung geht weiter. Drei Punkte."},
+  {"tipo": "cifra", "n": 1, "label": "Das Wichtigste", "big": "+0,95 %", "delta": "DAX schließt bei 25.801 Punkten", "color": "teal",
+   "nota": "Zweiter Plustag in Folge.\nEuro Stoxx 50 steigt um 1,2 %.",
+   "voz": "Eins. Der DAX steigt um knapp ein Prozent auf 25.801 Punkte. Das ist der zweite Plustag in Folge. Auch der Euro Stoxx 50 legt 1,2 Prozent zu."},
+  {"tipo": "cifra", "n": 2, "label": "Gewinner und Verlierer", "big": "+6,41 %", "delta": "Airbus vorn", "color": "teal",
+   "barras": [["Airbus", 6.41], ["Daimler Truck", 3.18], ["Porsche SE", -1.83], ["Volkswagen", -2.85]],
+   "nota": "27 von 40 DAX-Werten im Plus.\nAirbus: Bericht zu Auslieferungen\n(La Tribune, laut dpa-AFX).",
+   "voz": "Zwei. Airbus steigt um 6,4 Prozent. Ein Zeitungsbericht weckt Hoffnung auf gute Auslieferungszahlen für November. Daimler Truck gewinnt 3,2 Prozent. Volkswagen verliert 2,9 Prozent."},
+  {"tipo": "kpis", "n": 3, "label": "Charttechnik DAX",
+   "items": [["52", "RSI 14", "blue"], ["+3,2 %", "über der 200-Tage-Linie (berechnet)", "teal"], ["−4,5 %", "unter dem Rekordhoch vom 12. November", "neg"]],
+   "nota": "Das sind Daten, keine Kauf- oder Verkaufssignale.",
+   "voz": "Drei. Der RSI steht bei 52. Der DAX liegt 3,2 Prozent über seiner 200-Tage-Linie und 4,5 Prozent unter dem Rekordhoch vom 12. November."},
+  {"tipo": "fin", "nombre": "Wall Street auf Deutsch", "titular": "Morgen früh:\nWall Street", "cta": "Tagesbericht vor Börsenstart",
+   "voz": "Den Tagesbericht zur Wall Street gibt es morgen früh auf unserem Kanal. Keine Anlageberatung."}
+ ]
+}

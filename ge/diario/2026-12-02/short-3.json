@@ -1,0 +1,59 @@
+{
+ "cabecera": "Die Marken für heute · 3. Dezember 2026",
+ "out": "short-3-bolsa-2026-12-02-GE.mp4",
+ "fuente": "Quellen: TradingView, eigene Berechnungen\n(Schlusskurse bis 2. Dezember 2026).",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "kicker": "Vor der US-Sitzung · S&P 500",
+   "fecha": "Do., 3. Dezember 2026",
+   "indices": [
+    [
+     "S&P 500 (Schluss Mi.)",
+     "7.401,26",
+     "−0,04 %",
+     "neg"
+    ]
+   ],
+   "pregunta": "Drei Marken für heute",
+   "voz": "Für die Sitzung heute: drei Marken im S&P 500."
+  },
+  {
+   "tipo": "cifra",
+   "n": 1,
+   "label": "Widerstand",
+   "big": "7.427,36",
+   "delta": "Hoch von gestern (+0,35 %, berechnet)",
+   "color": "neg",
+   "nota": "Schließt der S&P 500 darüber,\nliegt er über dem Hoch von gestern.",
+   "voz": "Eins. Der Widerstand liegt beim Hoch von gestern, 7.427 Punkte."
+  },
+  {
+   "tipo": "cifra",
+   "n": 2,
+   "label": "20-Tage-Linie",
+   "big": "7.374,96",
+   "delta": "0,36 % unter dem Schluss (berechnet)",
+   "color": "blue",
+   "nota": "Der Index schloss knapp darüber.",
+   "voz": "Zwei. Die 20-Tage-Linie verläuft bei 7.375 Punkten."
+  },
+  {
+   "tipo": "cifra",
+   "n": 3,
+   "label": "200-Tage-Linie",
+   "big": "7.362,46",
+   "delta": "0,52 % unter dem Schluss (berechnet)",
+   "color": "teal",
+   "nota": "Das sind Daten, keine Kauf- oder Verkaufssignale.",
+   "voz": "Drei. Die 200-Tage-Linie liegt bei 7.362 Punkten, gut ein halbes Prozent unter dem Schlusskurs."
+  },
+  {
+   "tipo": "fin",
+   "nombre": "Wall Street auf Deutsch",
+   "titular": "Heute:\nHandel ab 15:30 Uhr",
+   "cta": "Das ganze Video auf dem Kanal",
+   "voz": "Heute öffnet New York um 15:30 Uhr unserer Zeit. Mehr im Tagesbericht auf unserem Kanal. Keine Anlageberatung."
+  }
+ ]
+}

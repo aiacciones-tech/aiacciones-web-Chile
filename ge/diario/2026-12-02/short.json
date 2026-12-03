@@ -1,0 +1,79 @@
+{
+ "cabecera": "Wall Street über Nacht · 2. Dezember 2026",
+ "out": "short-bolsa-2026-12-02-GE.mp4",
+ "fuente": "Quellen: TradingView, Yahoo Finance\nund AP (2. Dezember 2026).",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "kicker": "Wall Street · Sitzung vom",
+   "fecha": "Mi., 2. Dezember 2026",
+   "indices": [
+    [
+     "Dow Jones",
+     "+0,63 %",
+     "51.257,32",
+     "teal"
+    ],
+    [
+     "Nasdaq",
+     "−0,45 %",
+     "24.689,01",
+     "neg"
+    ]
+   ],
+   "pregunta": "Zwei Gesichter",
+   "voz": "Wall Street, Mittwoch, 2. Dezember. Ein gespaltener Tag. Drei Punkte."
+  },
+  {
+   "tipo": "cifra",
+   "n": 1,
+   "label": "Nvidia",
+   "big": "−3,16 %",
+   "delta": "Schluss 151,72 $",
+   "color": "neg",
+   "nota": "Laut AP größte Last für den S&P 500;\nKritik nach Huangs Anhörung.",
+   "voz": "Eins. Nvidia fällt um 3,2 Prozent nach Kritik im Kongress an Jensen Huang."
+  },
+  {
+   "tipo": "cifra",
+   "n": 2,
+   "label": "Ford",
+   "big": "−6,90 %",
+   "delta": "Rückruf von 704.152 SUVs",
+   "color": "neg",
+   "nota": "Kohlenmonoxid-Gefahr bei Bronco Sport\nund Escape (Yahoo Finance).",
+   "voz": "Zwei. Ford fällt um 6,9 Prozent nach einem Rückruf von über 700.000 Geländewagen."
+  },
+  {
+   "tipo": "kpis",
+   "n": 3,
+   "label": "Breite im S&P 500",
+   "items": [
+    [
+     "321",
+     "Gewinner",
+     "teal"
+    ],
+    [
+     "175",
+     "Verlierer",
+     "neg"
+    ],
+    [
+     "+1,69 %",
+     "Gesundheit",
+     "teal"
+    ]
+   ],
+   "nota": "Berechnet aus den Tagesdaten.\nDas sind Daten, keine Kauf- oder Verkaufssignale.",
+   "voz": "Drei. Der S&P 500 bleibt flach, doch fast doppelt so viele Aktien steigen wie fallen."
+  },
+  {
+   "tipo": "fin",
+   "nombre": "Wall Street auf Deutsch",
+   "titular": "Heute:\nHuang im Senat",
+   "cta": "Das ganze Video auf dem Kanal",
+   "voz": "Heute sagt Jensen Huang im Senat aus. Das ganze Video finden Sie auf unserem Kanal. Keine Anlageberatung."
+  }
+ ]
+}
