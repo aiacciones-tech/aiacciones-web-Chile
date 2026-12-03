@@ -35,7 +35,7 @@ el script avisa si la última vela tiene más de 10 días: entonces usa otra acc
   `short`: 4 escenas (titulo, grafico, grafico, fin), < 59 s. `info`: titulo, titulo_short, resumen, fuentes, hashtags, hashtags_short, tags, x, tiktok, linkedin {datos, conclusion}.
 - `levels-bahrain.py <velas-bahrain.json> [ventana] [tolerancia %] [sesiones]`: pivotes y zonas candidatas, para escribir el guion.
 - `make-lesson-bahrain.py <carpeta> [preview]` y `make-lesson-short-bahrain.py <carpeta> [preview]` (con `AUD`, `VELAS`): voz Piper
-  ar_JO-kareem del canal (`/mnt/project-files/bahrain-pipeline/voice/`), ~560 palabras ≈ 6 min; el Short ~70 palabras ≈ 47 s.
+  ar_JO-kareem del canal (`/mnt/project-files/bahrain-pipeline/voice/`), ~560 palabras ≈ 6 min; el Short ~70 palabras ≈ 47 s. Desde el 2-dic-2026 Piper va un 5% más rápido (`LENGTH_SCALE` 0.76, en `common-bahrain.py`): esas cifras quedan en ~5:40 y ~45 s.
 - `make-lesson-meta-bahrain.py <carpeta>` (con `VELAS`): metadatos de YouTube y del Short, posts de las 7 redes y miniatura.
 - `enqueue-lesson-bahrain.sh <carpeta>`: `cola-bahrain/lesson-<base>/` y `-short/` en `youtube-cola` (clon disperso, solo `cola-bahrain`); desde ahí todo se publica solo.
   Dependencias: `pip install piper-tts "matplotlib>=3.11" imageio-ffmpeg pillow numpy arabic-reshaper python-bidi`.
