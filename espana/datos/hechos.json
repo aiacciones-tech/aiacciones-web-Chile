@@ -1,6 +1,18 @@
 {
- "actualizado": "2026-12-04T14:29Z",
+ "actualizado": "2026-12-04T22:10Z",
  "items": [
+  {
+   "id": "8a966bbb-7134-41a6-9abc-ab2381633521",
+   "tipo": "OIR",
+   "fecha": "2026-12-04 19:16",
+   "entidad": "BANCO BILBAO VIZCAYA ARGENTARIA, S.A.",
+   "nif": "A48265169",
+   "categoria": "Programas de recompra de acciones, estabilización y autocartera",
+   "titulo": "La Sociedad comunica información sobre la ejecución parcial del acuerdo de reducción de capital por amortización de las acciones propias adquiridas a través del programa de recompra.",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b8a966bbb-7134-41a6-9abc-ab2381633521%7d",
+   "ticker": "BBVA",
+   "temas": []
+  },
   {
    "id": "d844e1f0-24f1-4f81-ba4f-bc14cac6b4bb",
    "tipo": "OIR",
