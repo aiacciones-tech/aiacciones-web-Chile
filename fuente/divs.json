@@ -167,13 +167,13 @@
 {
 "n": "Quiñenco",
 "t": "QUINENCO",
-"monto": "Ref. $60,14 (dic-2025)",
+"monto": "$60,00",
 "tipo": "Provisorio",
-"limite": "Por anunciar",
-"pago": "Diciembre",
-"st": "E",
+"limite": "17 dic 2026",
+"pago": "23 dic 2026",
+"st": "C",
 "nota": "",
-"sort": "2026-12-18"
+"sort": "2026-12-23"
 },
 {
 "n": "AFP Provida",
