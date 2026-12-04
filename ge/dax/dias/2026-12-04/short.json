@@ -1,0 +1,32 @@
+{
+ "fecha": "2026-12-04",
+ "cabecera": "DAX am Abend · 4. Dezember 2026",
+ "out": "dax-2026-12-04-GE.mp4",
+ "fuente": "Quellen: TradingView (Xetra-Schlusskurse), dpa-AFX\nüber finanzen.net (4. Dezember 2026).",
+ "titulo_yt": "DAX +0,4 % trotz KI-Sorgen: Rheinmetall +4,6 % nach Bundeswehr-Auftrag",
+ "resumen": "Der DAX schließt am Freitag, 4. Dezember, 0,40 % höher bei 25.917,05 Punkten; auf Wochensicht steht ein Plus von 1,9 %. Laut dpa-AFX dämpft ein schwacher US-Arbeitsmarktbericht die Zinssorgen, während KI- und Techwerte unter Druck stehen.",
+ "claves": ["Rheinmetall +4,55 % nach einem Bundeswehr-Auftrag für Übungsmunition (dpa-AFX), SAP +2,71 %",
+            "Hochtief −3,3 % als Schlusslicht (dpa-AFX), Siemens Energy −2,50 %",
+            "MDAX +0,36 %, Euro Stoxx 50 −0,31 %",
+            "DAX 3,6 % über der 200-Tage-Linie, 4,0 % unter dem Rekordhoch (berechnet)"],
+ "tags": ["Rheinmetall", "SAP", "Hochtief", "Siemens Energy", "US-Arbeitsmarkt"],
+ "escenas": [
+  {"tipo": "titulo", "kicker": "DAX · Handelstag vom", "fecha": "Fr., 4. Dezember 2026",
+   "indices": [["DAX", "+0,40 %", "25.917,05", "teal"], ["MDAX", "+0,36 %", "30.545,04", "teal"]],
+   "pregunta": "DAX trotzt KI-Sorgen",
+   "voz": "DAX, Freitag, 4. Dezember. Der DAX trotzt den KI-Sorgen. Drei Punkte."},
+  {"tipo": "cifra", "n": 1, "label": "Das Wichtigste", "big": "+1,9 %", "delta": "DAX auf Wochensicht", "color": "teal",
+   "nota": "Schwacher US-Arbeitsmarktbericht\ndämpft die Zinssorgen (dpa-AFX).",
+   "voz": "Eins. Der DAX steigt um 0,4 Prozent auf 25.917 Punkte, in der Woche sind es fast 2 Prozent. Laut dpa-AFX dämpft ein schwacher US-Arbeitsmarktbericht die Zinssorgen."},
+  {"tipo": "cifra", "n": 2, "label": "Gewinner und Verlierer", "big": "+4,55 %", "delta": "Rheinmetall vorn", "color": "teal",
+   "barras": [["Rheinmetall", 4.55], ["SAP", 2.71], ["Siemens Energy", -2.5], ["Hochtief", -3.3]],
+   "nota": "Rheinmetall: Bundeswehr-Auftrag\nfür Übungsmunition (dpa-AFX).",
+   "voz": "Zwei. Rheinmetall steigt nach einem Bundeswehr-Auftrag für Übungsmunition um 4,6 Prozent, SAP um 2,7 Prozent. Hochtief verliert 3,3 Prozent, Siemens Energy 2,5 Prozent."},
+  {"tipo": "kpis", "n": 3, "label": "Charttechnik DAX",
+   "items": [["54", "RSI 14", "blue"], ["+3,6 %", "über der 200-Tage-Linie (berechnet)", "teal"], ["−4,0 %", "unter dem Rekordhoch vom 12. November", "neg"]],
+   "nota": "Das sind Daten, keine Kauf- oder Verkaufssignale.",
+   "voz": "Drei. Der RSI steht bei 54. Der DAX liegt 3,6 Prozent über seiner 200-Tage-Linie und 4 Prozent unter dem Rekordhoch vom 12. November."},
+  {"tipo": "fin", "nombre": "Wall Street auf Deutsch", "titular": "Samstag früh:\nWall Street", "cta": "Tagesbericht am Samstag",
+   "voz": "Den Tagesbericht zur Wall Street gibt es am Samstagmorgen auf unserem Kanal. Keine Anlageberatung."}
+ ]
+}
