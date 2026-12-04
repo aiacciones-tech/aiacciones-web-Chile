@@ -1,6 +1,42 @@
 {
- "actualizado": "2026-12-04T05:46Z",
+ "actualizado": "2026-12-04T14:29Z",
  "items": [
+  {
+   "id": "d844e1f0-24f1-4f81-ba4f-bc14cac6b4bb",
+   "tipo": "OIR",
+   "fecha": "2026-12-04 09:09",
+   "entidad": "CAIXABANK, S.A.",
+   "nif": "A08663619",
+   "categoria": "Programas de recompra de acciones, estabilización y autocartera",
+   "titulo": "La Sociedad remite información relativa a la ejecución de su Programa de recompra de acciones propias.",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7bd844e1f0-24f1-4f81-ba4f-bc14cac6b4bb%7d",
+   "ticker": "CABK",
+   "temas": []
+  },
+  {
+   "id": "79630c67-bbfc-4ebe-9fd6-138ae6dd9248",
+   "tipo": "OIR",
+   "fecha": "2026-12-04 08:59",
+   "entidad": "REDEIA CORPORACION, S.A.",
+   "nif": "A",
+   "categoria": "Otra información relevante",
+   "titulo": "Reiteración de la comunicación de la compañía",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b79630c67-bbfc-4ebe-9fd6-138ae6dd9248%7d",
+   "ticker": "RED",
+   "temas": []
+  },
+  {
+   "id": "31802d0f-0f18-4ece-8c88-0e38dad76a62",
+   "tipo": "OIR",
+   "fecha": "2026-12-04 08:00",
+   "entidad": "BANCO SANTANDER, S.A.",
+   "nif": "A39000013",
+   "categoria": "Sobre negocio y situación financiera",
+   "titulo": "Actualización del reporte de EE. UU. y mayor desglose de los negocios globales",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b31802d0f-0f18-4ece-8c88-0e38dad76a62%7d",
+   "ticker": "SAN",
+   "temas": []
+  },
   {
    "id": "f0e1d4d5-2673-4384-b164-50594db46286",
    "tipo": "OIR",
