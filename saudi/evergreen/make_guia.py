@@ -171,6 +171,13 @@ def s_grafico(i, e, t):
         d = fecha_v(v["t"])
         if d.month != prev: tk.append((j, ar(MESES[d.month - 1]) + (f"\n{d.year}" if d.month == 1 or not tk else ""))); prev = d.month
     step = 1 if len(tk) <= 9 else 2; ax.set_xticks([p[0] for p in tk[::step]], [p[1] for p in tk[::step]])
+    pos = {fecha_v(v["t"]).isoformat(): j for j, v in enumerate(V)}
+    for k, m in enumerate(e.get("marcas", [])):  # opcional: [{fecha, texto}] línea vertical punteada con etiqueta arriba
+        j = pos.get(m["fecha"]); b = ease((t - 0.4 - k * 0.08) / 0.25)
+        if j is None or j >= rev: continue
+        ax.axvline(j, color=GOLD, lw=1.6, ls="--", alpha=0.8 * b)
+        ax.text(j, ymax + pad * (1.2 if k % 2 == 0 else 0.15), ar(m["texto"]), color=GOLD, fontsize=17, weight="bold", ha="center", va="bottom", alpha=b,
+                bbox=dict(boxstyle="round,pad=0.25", fc=BG, ec="none", alpha=0.85 * b))
     T(f, XR, 0.785, f"{VJ['nombre']} · شموع يومية", MUTED, 19, "bold")
     if e.get("nota"): T(f, 0.06, 0.785, e["nota"], GOLD, 21, "bold", ha="left", alpha=ease((t - 0.5) / 0.4))
     fuente(f, f"البيانات: {FUENTE_DATOS} ({VJ['simbolo']}، حتى {fecha_ar(ULT)}).")
