@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-03T21:10Z",
+ "actualizado": "2026-12-04T10:47Z",
  "acciones": {
   "andina-a": {
    "t": "ANDINA-A",
@@ -327,13 +327,13 @@
   }
  },
  "fwd": {
-  "v": 11.42,
+  "v": 10.44,
   "cobertura": 92,
   "empresas": 30,
   "fecha": "2026-12-03"
  },
  "wpe": {
-  "pe": 12.14,
+  "pe": 12.13,
   "avg5": 10.04,
   "avg10": 12.97,
   "fecha": "2026-12-03",
