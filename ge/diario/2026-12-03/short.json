@@ -1,0 +1,65 @@
+{
+ "cabecera": "Wall Street über Nacht · 3. Dezember 2026",
+ "out": "short-bolsa-2026-12-03-GE.mp4",
+ "fuente": "Quellen: TradingView, Motley Fool\nund Unusual Whales (3. Dezember 2026).",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "kicker": "Wall Street · Sitzung vom",
+   "fecha": "Do., 3. Dezember 2026",
+   "indices": [
+    [
+     "S&P 500",
+     "+0,06 %",
+     "7.405,85",
+     "teal"
+    ],
+    [
+     "Dow Jones",
+     "−0,20 %",
+     "51.156,46",
+     "neg"
+    ]
+   ],
+   "pregunta": "Alarm bei der Verschlüsselung",
+   "voz": "Wall Street, Donnerstag, 3. Dezember. Eine Warnung zur Verschlüsselung bewegt den Markt. Drei Punkte."
+  },
+  {
+   "tipo": "cifra",
+   "n": 1,
+   "label": "Palo Alto Networks",
+   "big": "+14,47 %",
+   "delta": "Schluss 463,14 $",
+   "color": "teal",
+   "nota": "US-Behörden fordern schnellen Umstieg\nauf neue Verschlüsselung (Motley Fool).",
+   "voz": "Eins. Palo Alto Networks steigt um 14,5 Prozent; die ganze Cybersecurity-Branche springt an."
+  },
+  {
+   "tipo": "cifra",
+   "n": 2,
+   "label": "Bitcoin",
+   "big": "rund −12 %",
+   "delta": "etwa 52.100 $",
+   "color": "neg",
+   "nota": "Laut Motley Fool binnen 24 Stunden;\nCoinbase −10,21 %.",
+   "voz": "Zwei. Bitcoin fällt laut Motley Fool um rund 12 Prozent, Coinbase um gut 10 Prozent."
+  },
+  {
+   "tipo": "cifra",
+   "n": 3,
+   "label": "Biogen",
+   "big": "+18,68 %",
+   "delta": "Schluss 308,18 $",
+   "color": "teal",
+   "nota": "Lupus-Studie erreicht Hauptziel\n(Unusual Whales). Keine Kaufsignale.",
+   "voz": "Drei. Biogen steigt um 18,7 Prozent nach einer erfolgreichen Studie bei Hautlupus."
+  },
+  {
+   "tipo": "fin",
+   "nombre": "Wall Street auf Deutsch",
+   "titular": "Heute:\nArbeitsmarktbericht",
+   "cta": "Das ganze Video auf dem Kanal",
+   "voz": "Heute um 14:30 Uhr kommt der Arbeitsmarktbericht. Das ganze Video finden Sie auf unserem Kanal. Keine Anlageberatung."
+  }
+ ]
+}
