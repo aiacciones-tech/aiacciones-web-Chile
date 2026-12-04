@@ -1,0 +1,161 @@
+{
+ "fecha": "2026-12-03",
+ "titular": "Cyber-Aktien springen, Bitcoin −12 %",
+ "nombres": {
+  "COIN": "Coinbase",
+  "PANW": "Palo Alto Networks"
+ },
+ "ticker": [
+  "S&P 500 +0,06 %, Nasdaq 100 +0,80 %",
+  "Dow Jones −0,20 %: Serie nach sieben Tagen beendet",
+  "Palo Alto +14,47 %, CrowdStrike +13,64 %",
+  "Bitcoin rund −12 %: Coinbase −10,21 %",
+  "Biogen +18,68 % nach Lupus-Studie",
+  "Heute: Arbeitsmarktbericht um 14:30 Uhr"
+ ],
+ "voz": {
+  "s_title": "Willkommen zum Tagesbericht von Wall Street auf Deutsch, an diesem Freitag, dem 4. Dezember. Ein Thema beherrschte gestern die Wall Street: die Verschlüsselung. Nach einer Warnung von US-Behörden sprangen Cybersecurity-Aktien zweistellig nach oben, während Bitcoin laut Motley Fool rund 12 Prozent verlor. Der S&P 500 schloss knapp im Plus, der Nasdaq 100 stieg um 0,8 Prozent, und der Dow Jones beendete seine Gewinnserie.",
+  "s_indices": "Die großen Indizes im Überblick. Der S&P 500 schloss gestern bei 7.405,85 Punkten, ein Plus von knapp 5 Punkten oder 0,06 Prozent. Der Nasdaq Composite gewann 0,30 Prozent auf 24.762 Punkte, der Nasdaq 100 0,80 Prozent auf 27.586 Punkte. Der Dow Jones verlor 101 Punkte auf 51.156 Punkte; laut MSN endete damit eine Serie von sieben Gewinntagen. Im S&P 500 stiegen 259 Werte, 238 fielen, berechnet. Seit Wochenbeginn liegt der S&P 500 1,5 Prozent im Plus.",
+  "s_grandes": "Wer hat die Indizes bewegt? Die großen Namen bremsten eher. Microsoft fiel um 2,0 Prozent, Amazon um 1,4 und Apple um 1,3 Prozent. Nvidia verlor knapp 1 Prozent. Dass der Nasdaq 100 trotzdem zulegte, lag an Cybersecurity- und Chipwerten. Im Dow Jones lieferte IBM rund 133 Punkte und Caterpillar 64 Punkte, berechnet aus den Tagesdaten. Microsoft und Salesforce kosteten je rund 58 Punkte, American Express rund 45.",
+  "s_news": "Was bewegte den Markt? Erstens: eine Warnung zur Verschlüsselung. Laut Motley Fool erklärten die NSA, die Cybersicherheitsbehörde CISA und das Büro des Nationalen Cyber-Direktors am Mittwoch, amerikanische KI-Firmen hätten Entdeckungen gemeldet, die die Sicherheit mancher heute genutzter Verschlüsselung betreffen. Eine unmittelbare und breite Gefahr sehen die Behörden nicht, sie rufen aber zu einem schnellen Umstieg auf. Amazon, Anthropic, Apple, Google, Microsoft, OpenAI, Oracle und Cloudflare unterstützten den Aufruf, auf Verschlüsselung umzustellen, die auch Quantencomputern standhält. Zweitens: Bitcoin. Laut Motley Fool fiel die Kryptowährung binnen 24 Stunden um rund 12 Prozent auf etwa 52.100 Dollar. Drittens: Konjunktur. Laut Vista Partners lag der ISM-Index für Dienstleister bei 55,8 Punkten, erwartet waren 54,7. Die Erstanträge auf Arbeitslosenhilfe fielen auf 181.000, den tiefsten Stand seit 1969. Und Nvidia: Laut Vista Partners sagte Jensen Huang vor dem Bankenausschuss des Senats zu, die Umleitung von Chips nach China zu stoppen.",
+  "s_sectores": "Zu den Sektoren. Technologie lag mit plus 1,62 Prozent vorn; laut Vista Partners stiegen auch AMD und Micron um 6 bis 7 Prozent. Industrie gewann 0,89 Prozent. Am schwächsten war Energie mit minus 1,19 Prozent, gefolgt von Finanzen mit minus 1,03 Prozent. Auf Wochensicht liegt Technologie mehr als 10 Prozent im Plus.",
+  "s_macro": "Zu Zinsen, Dollar und Rohstoffen. Die Rendite der 10-jährigen US-Staatsanleihe stieg um 2,5 Basispunkte auf 5,09 Prozent. Der Dollar-Index DXY legte um 0,2 Prozent auf 105,06 zu. Der US-Ölpreis WTI fiel um 3,7 Prozent auf 84,25 Dollar, Gold stieg um 2,2 Prozent auf rund 3.740 Dollar. Für Anleger im Euroraum: Der Euro gab um 0,24 Prozent auf 1,0812 Dollar nach, deshalb gewann der S&P 500 in Euro gerechnet 0,30 Prozent, berechnet. Und Europa? Der DAX schloss gestern mit plus 0,04 Prozent bei 25.813 Punkten, der Euro Stoxx 50 mit plus 0,17 Prozent. Der Xetra-Handel beginnt heute um 9 Uhr.",
+  "s_tech_spx": "Zur Charttechnik. Der S&P 500 liegt 0,6 Prozent über seiner 20-Tage-Linie bei rund 7.361 Punkten und 0,6 Prozent über der 200-Tage-Linie bei 7.365. Im Tagesverlauf rutschte er kurz bis 7.345 Punkte, also unter beide Linien, und erholte sich dann. Zur 50-Tage-Linie fehlen 2,2 Prozent. Der RSI liegt bei 50 im neutralen Bereich.",
+  "s_esc_spx": "Drei Szenarien für den S&P 500. Im positiven Szenario würde ein Schluss über dem Hoch vom Mittwoch bei rund 7.427 Punkten die Erholung bestätigen; die nächste Marke wäre die 50-Tage-Linie bei rund 7.569. Im neutralen Szenario pendelt der Index zwischen der 200-Tage-Linie bei 7.365 und 7.427 Punkten. Im negativen Szenario würde ein Schluss unter der 200-Tage-Linie den Blick auf das Tief vom 27. November bei rund 7.211 lenken. Das sind Bedingungen, keine Prognosen.",
+  "s_tech_ndx": "Der Nasdaq 100 liegt 2,0 Prozent unter seiner 200-Tage-Linie und 4,1 Prozent unter der 50-Tage-Linie, aber 1,8 Prozent über der 20-Tage-Linie. Der RSI liegt bei 50. Das Volumen lag 31 Prozent unter dem Zehn-Tage-Schnitt.",
+  "s_esc_ndx": "Für den Nasdaq 100 beginnt das positive Szenario über dem Hoch von gestern bei rund 27.747 Punkten; darüber wäre die 200-Tage-Linie bei rund 28.151 die nächste Marke. Im neutralen Szenario bleibt der Index zwischen der 20-Tage-Linie bei 27.101 und 27.747 Punkten. Im negativen Szenario würde ein Schluss unter 27.101 Punkten den Blick auf das Tief vom 27. November bei 26.167 lenken.",
+  "s_agenda": "Was steht heute an? Um 8:30 Uhr New Yorker Zeit, 14:30 Uhr bei uns, kommt der Arbeitsmarktbericht für November. Laut einer Bloomberg-Umfrage, zitiert von Vista Partners, werden 90.000 neue Stellen erwartet, nach 165.000 im Oktober, bei einer Arbeitslosenquote von 4,1 Prozent. Die Wall Street öffnet um 9:30 Uhr New Yorker Zeit, 15:30 Uhr bei uns. Am Mittwoch, dem 9. Dezember, entscheidet die Fed; laut Vista Partners preisen die Terminmärkte eine Zinserhöhung um einen Viertelpunkt mit rund 92 Prozent ein. Am 10. Dezember folgen die Verbraucherpreise.",
+  "s_fin": "Unser Fazit: Die Indizes bewegten sich kaum, darunter aber viel. Eine Warnung zur Verschlüsselung trieb Cybersecurity-Aktien und belastete Bitcoin. Der Arbeitsmarktbericht heute ist der letzte große Test vor der Fed-Sitzung. Folgen Sie uns kostenlos auf Telegram, der Link steht in der Videobeschreibung. Wichtiger Hinweis: Das ist keine Anlageberatung, sondern nur Information. Text, Stimme und Grafiken sind mit KI erstellt. Wir sehen uns morgen früh mit dem Bericht zur Freitagssitzung, auf Wiedersehen."
+ },
+ "indices": {
+  "titulo": "S&P 500 +0,06 %, Nasdaq 100 +0,80 %, Dow −0,20 %"
+ },
+ "grandes": {
+  "titulo": "Microsoft −2,0 % · IBM bringt 133 Dow-Punkte"
+ },
+ "noticias": {
+  "titulo": "Warnung zur Verschlüsselung: Cyber hoch, Bitcoin tief",
+  "fuente": "Quellen: Motley Fool, Vista Partners (3. Dezember 2026).",
+  "items": [
+   [
+    "Behörden",
+    "NSA, CISA, ONCD: schneller Umstieg der Verschlüsselung"
+   ],
+   [
+    "Bitcoin",
+    "rund −12 % auf etwa 52.100 $ (Motley Fool)"
+   ],
+   [
+    "Konjunktur",
+    "ISM Dienste 55,8 · Erstanträge 181.000"
+   ],
+   [
+    "Nvidia",
+    "Huang im Senat: Chips nicht nach China umleiten"
+   ]
+  ]
+ },
+ "sectores": {
+  "titulo": "Technologie +1,6 % vorn · Energie −1,2 %",
+  "items": [
+   [
+    "Technologie vorn",
+    "Technologie +1,62 %; Industrie +0,89 %",
+    "teal"
+   ],
+   [
+    "Energie hinten",
+    "Energie −1,19 %; Finanzen −1,03 %; Gesundheit −0,78 %",
+    "neg"
+   ]
+  ]
+ },
+ "acciones": [
+  {
+   "ticker": "PANW",
+   "noticia": "Behörden fordern schnellen Umstieg auf neue Verschlüsselung (Motley Fool).",
+   "lectura": "Cyber-Rallye: CrowdStrike +13,6 %.",
+   "fuente": "Kurs und Volumen: TradingView. Meldung: Motley Fool, Vista Partners (3. Dezember 2026).",
+   "voz": "Die erste Aktie: Palo Alto Networks. Die Aktie stieg um 14,47 Prozent auf 463,14 Dollar, umgerechnet rund 428 Euro. Eine eigene Meldung des Konzerns gab es nicht; Auslöser war laut Motley Fool die Warnung der Behörden zur Verschlüsselung. Auch CrowdStrike stieg um 13,6 Prozent, Fortinet um 11,3 und Okta um 10,5 Prozent. Laut Motley Fool hat Cloudflare seinen eigenen Umstieg auf 2027 vorgezogen, zwei Jahre früher als geplant."
+  },
+  {
+   "ticker": "BIIB",
+   "noticia": "Litifilimab erreicht Hauptziel in Studie zu Hautlupus; zwei Studien zu systemischem Lupus verfehlt (Unusual Whales).",
+   "lectura": "Bester Wert im S&P 500.",
+   "fuente": "Kurs und Volumen: TradingView. Meldung: Unusual Whales (3. Dezember 2026).",
+   "voz": "Die zweite Aktie: Biogen. Die Aktie stieg um 18,68 Prozent auf 308,18 Dollar, der beste Wert im S&P 500. Laut Unusual Whales erreichte das Mittel Litifilimab in der späten Studie AMETHYST bei Hautlupus sein Hauptziel und alle wichtigen Nebenziele. Die zwei Studien zum systemischen Lupus verfehlten dagegen ihr Hauptziel."
+  },
+  {
+   "ticker": "COIN",
+   "noticia": "Bitcoin rund −12 % nach Warnung zur Verschlüsselung (Motley Fool).",
+   "lectura": "Strategy laut Vista Partners rund −17 %.",
+   "fuente": "Kurs und Volumen: TradingView. Einordnung: Motley Fool, Vista Partners (3. Dezember 2026).",
+   "voz": "Die dritte Aktie: Coinbase, die größte Kryptobörse der USA. Die Aktie fiel um 10,21 Prozent auf 97,06 Dollar. Laut Motley Fool fürchtet der Markt, dass Bitcoin keine schnelle Lösung parat hat: Die Kryptowährung beruht auf Verschlüsselung, die ein ausreichend starker Quantencomputer theoretisch knacken könnte, und ein Umstieg bräuchte eine breite Einigung im dezentralen Netzwerk. Strategy verlor laut Vista Partners rund 17 Prozent."
+  },
+  {
+   "ticker": "DXCM",
+   "noticia": "Medicare schlägt Erstattung für bestimmte Typ-2-Diabetiker ohne Insulin vor, aber mit Einschränkungen (urgent.news).",
+   "lectura": "Schwächster Wert im S&P 500.",
+   "fuente": "Kurs und Volumen: TradingView. Meldung: urgent.news, mit Bezug auf Motley Fool und Nasdaq (3. Dezember 2026).",
+   "voz": "Die vierte Aktie: DexCom, ein Hersteller von Zuckermessgeräten. Die Aktie fiel um 16,48 Prozent auf 71,06 Dollar, der schwächste Wert im S&P 500. Laut urgent.news schlägt Medicare vor, Messgeräte auch für bestimmte Typ-2-Diabetiker ohne Insulin zu erstatten, aber nur, wenn ihre Zuckerwerte nach mindestens drei Monaten Medikamenten nicht im Ziel liegen. Der Vorschlag ist noch nicht endgültig."
+  },
+  {
+   "ticker": "CRM",
+   "noticia": "Ausblick für das vierte Quartal unter den Erwartungen; Umsatz im dritten Quartal +13 % auf 11,63 Mrd. $ (Vista Partners).",
+   "lectura": "Kostete den Dow rund 58 Punkte.",
+   "fuente": "Kurs und Volumen: TradingView. Meldung: Vista Partners (3. Dezember 2026). Dow-Beitrag berechnet.",
+   "voz": "Die fünfte Aktie: Salesforce. Die Aktie fiel um 5,03 Prozent auf 182,70 Dollar und kostete den Dow Jones rund 58 Punkte, berechnet. Laut Vista Partners stieg der Umsatz im dritten Quartal um 13 Prozent auf 11,63 Milliarden Dollar, der Ausblick für das vierte Quartal lag aber unter den Erwartungen."
+  }
+ ],
+ "macro": {
+  "titulo": "Öl −3,7 %, Gold +2,2 % · Rendite 5,09 %",
+  "items": {
+   "TVC:US10Y": "Rendite steigt leicht",
+   "TVC:DXY": "Dollar fester",
+   "TVC:VIX": "Fast unverändert",
+   "TVC:USOIL": "Ölpreis fällt",
+   "TVC:GOLD": "Gold steigt"
+  },
+  "europa": "DAX +0,04 % und Euro Stoxx 50 +0,17 %: Xetra öffnet heute um 9:00 Uhr."
+ },
+ "tecnico": {
+  "spx": {
+   "titulo": "0,6 % über der 200-Tage-Linie, RSI 50",
+   "rsi_txt": "neutral",
+   "leyenda": "lower left"
+  },
+  "ndx": {
+   "titulo": "2,0 % unter der 200-Tage-Linie, RSI 50",
+   "rsi_txt": "neutral",
+   "leyenda": "lower left"
+  }
+ },
+ "agenda": {
+  "titulo": "Heute: Arbeitsmarktbericht · 9. Dezember: Fed",
+  "fuente": "Quellen: Vista Partners (3. Dezember 2026), Bloomberg-Umfrage; NYSE-Handelskalender. Deutsche Zeit berechnet.",
+  "filas": [
+   [
+    "2026-12-04",
+    "Arbeitsmarktbericht November (erw. 90.000)",
+    "08:30",
+    "geplant"
+   ],
+   [
+    "2026-12-09",
+    "Fed-Zinsentscheid",
+    "14:00",
+    "geplant"
+   ],
+   [
+    "2026-12-10",
+    "Verbraucherpreise November",
+    "08:30",
+    "geplant"
+   ]
+  ]
+ },
+ "fin": {
+  "titular": "Cyber-Aktien springen, Bitcoin −12 %",
+  "fuentes": "TradingView, Motley Fool, Vista Partners, Unusual Whales, urgent.news, MSN"
+ }
+}
