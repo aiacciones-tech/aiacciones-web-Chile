@@ -1,0 +1,36 @@
+{
+ "slug": "bolsa-2026-12-03",
+ "videoId": "JBDlxeZZyNc",
+ "que": "ambos",
+ "variantes": {
+  "A": {
+   "estilo": "fecha",
+   "titulo": "الأسهم السعودية اليوم (3 ديسمبر 2026): تاسي +0.15% إلى 10,224 نقطة | تحليل فني موسع"
+  },
+  "B": {
+   "estilo": "gancho",
+   "titulo": "تاسي يربح 3% في الأسبوع وخامس جلسة صاعدة | الأسهم السعودية اليوم 3 ديسمبر 2026"
+  }
+ },
+ "orden": "BA",
+ "inicio": "2026-12-03",
+ "mostrada": "B",
+ "contadores": {},
+ "cambios": [
+  {
+   "variante": "A",
+   "utc": "2026-12-03T13:30:38+00:00"
+  },
+  {
+   "variante": "B",
+   "utc": "2026-12-04T16:53:26+00:00"
+  }
+ ],
+ "dias": [
+  {
+   "fecha": "2026-12-04",
+   "variante": "B",
+   "vistas": null
+  }
+ ]
+}

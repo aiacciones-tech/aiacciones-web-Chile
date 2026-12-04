@@ -1,0 +1,26 @@
+{
+ "slug": "guide-eg-04-dividend-eligibility",
+ "videoId": "C5KaCDBI8Bk",
+ "que": "ambos",
+ "variantes": {
+  "A": {
+   "estilo": "guia",
+   "titulo": "أحقية توزيع الأرباح: متى يجب أن تشتري السهم لتستحق التوزيع؟ (مثال أرامكو)"
+  },
+  "B": {
+   "estilo": "gancho",
+   "titulo": "اشتريت قبل صرف الأرباح ولم يصلك التوزيع؟ يوم الأحقية بالتفصيل"
+  }
+ },
+ "orden": "AB",
+ "inicio": "2026-12-04",
+ "mostrada": "A",
+ "contadores": {},
+ "cambios": [
+  {
+   "variante": "A",
+   "utc": "2026-12-04T09:54:30+00:00"
+  }
+ ],
+ "dias": []
+}
