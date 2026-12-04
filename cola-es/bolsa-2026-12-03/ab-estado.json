@@ -1,0 +1,32 @@
+{
+ "slug": "bolsa-2026-12-03",
+ "videoId": "VtzZV2C2PkM",
+ "que": "ambos",
+ "variantes": {
+  "A": {
+   "estilo": "fecha",
+   "titulo": "IBEX 35 hoy (3-dic-2026): -0,29%; la banca corta la racha e Indra sube | Técnico y fundamental"
+  },
+  "B": {
+   "estilo": "gancho",
+   "titulo": "IBEX 35 -0,29%: la banca corta cinco sesiones sin pérdidas | Bolsa española hoy (3-dic-2026)"
+  }
+ },
+ "orden": "AB",
+ "inicio": "2026-12-03",
+ "mostrada": "A",
+ "contadores": {},
+ "cambios": [
+  {
+   "variante": "A",
+   "utc": "2026-12-03T17:25:42+00:00"
+  }
+ ],
+ "dias": [
+  {
+   "fecha": "2026-12-04",
+   "variante": "A",
+   "vistas": null
+  }
+ ]
+}
