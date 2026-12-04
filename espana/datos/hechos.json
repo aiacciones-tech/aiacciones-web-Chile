@@ -1,6 +1,44 @@
 {
- "actualizado": "2026-12-02T04:44Z",
+ "actualizado": "2026-12-04T05:46Z",
  "items": [
+  {
+   "id": "f0e1d4d5-2673-4384-b164-50594db46286",
+   "tipo": "OIR",
+   "fecha": "2026-12-03 18:29",
+   "entidad": "BANCO DE SABADELL, S.A.",
+   "nif": "A08000143",
+   "categoria": "Comunicación de operaciones vinculadas",
+   "titulo": "Banco Sabadell comunica operaciones vinculadas con Puig Brands, S.A.",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7bf0e1d4d5-2673-4384-b164-50594db46286%7d",
+   "ticker": "SAB",
+   "temas": []
+  },
+  {
+   "id": "c3311f77-0d34-46ac-9a05-46920fbae569",
+   "tipo": "OIR",
+   "fecha": "2026-12-03 18:27",
+   "entidad": "INDRA SISTEMAS, S.A.",
+   "nif": "A",
+   "categoria": "Programas de recompra de acciones, estabilización y autocartera",
+   "titulo": "Operaciones realizadas en el marco del Programa de Recompra de acciones",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7bc3311f77-0d34-46ac-9a05-46920fbae569%7d",
+   "ticker": "IDR",
+   "temas": []
+  },
+  {
+   "id": "ec5b8225-5deb-4c60-a299-3d48b24b0cc2",
+   "tipo": "OIR",
+   "fecha": "2026-12-03 18:05",
+   "entidad": "FERROVIAL N.V.",
+   "nif": "N0119863I",
+   "categoria": "Otra información relevante",
+   "titulo": "Ferrovial informa de la ratio y el número de acciones a entregar en el segundo dividendo flexible de 2026",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7bec5b8225-5deb-4c60-a299-3d48b24b0cc2%7d",
+   "ticker": "FER",
+   "temas": [
+    "dividendos"
+   ]
+  },
   {
    "id": "aea02a66-44f2-4f39-9869-73d953ba00b9",
    "tipo": "OIR",
