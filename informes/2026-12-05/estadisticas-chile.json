@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-05T15:08:56.957121+00:00",
+ "generado": "2026-12-05T15:12:35.580462+00:00",
  "dias": 28,
  "scope": "https://www.googleapis.com/auth/youtube.readonly https://www.googleapis.com/auth/yt-analytics.readonly",
  "canal": {
@@ -5483,7 +5483,8 @@
   }
  },
  "buffer": {
-  "linkedin": {
+  "linkedin · aiacciones-españa": {
+   "clave": "BUFFER_API_KEY",
    "cuenta": "aiacciones-españa",
    "desconectado": false,
    "posts": [
@@ -6020,7 +6021,15 @@
       "reach": 1,
       "shares": 0
      }
-    },
+    }
+   ],
+   "error": null
+  },
+  "linkedin · aiacciones-chile": {
+   "clave": "BUFFER_API_KEY",
+   "cuenta": "aiacciones-chile",
+   "desconectado": false,
+   "posts": [
     {
      "texto": "📊 IPSA | La Bolsa de Santiago hoy (viernes 4 de diciembre de 2026)",
      "fecha": "2026-12-04T21:54:45.830Z",
@@ -6536,7 +6545,8 @@
    ],
    "error": null
   },
-  "twitter": {
+  "twitter · aiacciones": {
+   "clave": "BUFFER_API_KEY",
    "cuenta": "aiacciones",
    "desconectado": false,
    "posts": [
@@ -6993,6 +7003,2186 @@
       "reposts": 0,
       "impressions": 10,
       "clicks": 0
+     }
+    }
+   ],
+   "error": null
+  },
+  "tiktok · aiaccionesespana": {
+   "clave": "BUFFER_API_KEY_ES",
+   "cuenta": "aiaccionesespana",
+   "desconectado": false,
+   "posts": [
+    {
+     "texto": "IBEX 35 hoy: -0,63%, pero +0,4% en la semana. Tres claves del viernes 4 de dicie",
+     "fecha": "2026-12-04T17:29:22.105Z",
+     "enlace": "https://www.tiktok.com/@aiaccionesespana/video/7715501831425772806?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 122,
+      "shares": 0,
+      "reach": 0,
+      "totalTimeWatched": 12.72,
+      "averageTimeWatched": 4.99
+     }
+    },
+    {
+     "texto": "IBEX 35 hoy: -0,29% y fin de la racha. Tres claves del jueves 3 de diciembre: la",
+     "fecha": "2026-12-03T17:26:35.259Z",
+     "enlace": "https://www.tiktok.com/@aiaccionesespana/video/7715130295770418452?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+     "metricas": {
+      "reactions": 3,
+      "comments": 0,
+      "engagementRate": 2.42,
+      "views": 124,
+      "shares": 0,
+      "reach": 72,
+      "totalTimeWatched": 8.73,
+      "averageTimeWatched": 3.43
+     }
+    },
+    {
+     "texto": "IBEX 35 hoy: +0,91% y cinco sesiones sin pérdidas. Tres claves del miércoles 2 d",
+     "fecha": "2026-12-02T17:24:34.041Z",
+     "enlace": "https://www.tiktok.com/@aiaccionesespana/video/7714758691899149589?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 106,
+      "shares": 0,
+      "reach": 105,
+      "totalTimeWatched": 4.77,
+      "averageTimeWatched": 2.54
+     }
+    },
+    {
+     "texto": "Inditex ganó 4.982 M€ en los nueve primeros meses de su ejercicio, de febrero a ",
+     "fecha": "2026-12-02T10:15:19.621Z",
+     "enlace": "https://www.tiktok.com/@aiaccionesespana/video/7714646954394799361?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 98,
+      "shares": 0,
+      "reach": 98,
+      "totalTimeWatched": 7.72,
+      "averageTimeWatched": 4.1
+     }
+    },
+    {
+     "texto": "IBEX 35 hoy: +0,39%. Tres claves del martes 1 de diciembre: la inflación del eur",
+     "fecha": "2026-12-01T17:24:55.547Z",
+     "enlace": "https://www.tiktok.com/@aiaccionesespana/video/7714387392169331976?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 117,
+      "shares": 0,
+      "reach": 117,
+      "totalTimeWatched": 13.6,
+      "averageTimeWatched": 5.17
+     }
+    },
+    {
+     "texto": "IBEX 35 hoy: +0,04% tras las elecciones. Tres claves del lunes 30 de noviembre: ",
+     "fecha": "2026-11-30T17:26:39.663Z",
+     "enlace": "https://www.tiktok.com/@aiaccionesespana/video/7714016804703620360?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 110,
+      "shares": 0,
+      "reach": 110,
+      "totalTimeWatched": 12.5,
+      "averageTimeWatched": 4.9
+     }
+    },
+    {
+     "texto": "📅 Calendario de resultados: del 30 de noviembre al 4 de diciembre. • Mié 2 · Ind",
+     "fecha": "2026-11-29T17:12:15.389Z",
+     "enlace": "https://www.tiktok.com/@aiaccionesespana/video/7713641984275025160?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+     "metricas": {
+      "reactions": 2,
+      "comments": 0,
+      "engagementRate": 1.83,
+      "views": 109,
+      "shares": 0,
+      "reach": 109,
+      "totalTimeWatched": 7.58,
+      "averageTimeWatched": 3.93
+     }
+    },
+    {
+     "texto": "Las 5 acciones del IBEX 35 con más rentabilidad por dividendo en 2026: Logista 5",
+     "fecha": "2026-11-28T18:44:46.808Z",
+     "enlace": "https://www.tiktok.com/@aiaccionesespana/video/7713294776803527937?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 100,
+      "shares": 0,
+      "reach": 100,
+      "totalTimeWatched": 7.07,
+      "averageTimeWatched": 3.93
+     }
+    },
+    {
+     "texto": "IBEX 35 hoy: +1,72% y +2,7% en la semana. Tres claves del viernes 27 de noviembr",
+     "fecha": "2026-11-27T17:26:03.583Z",
+     "enlace": "https://www.tiktok.com/@aiaccionesespana/video/7712903642721848596?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+     "metricas": {
+      "reactions": 2,
+      "comments": 0,
+      "engagementRate": 2.2,
+      "views": 91,
+      "shares": 0,
+      "reach": 91,
+      "totalTimeWatched": 6.15,
+      "averageTimeWatched": 2.91
+     }
+    },
+    {
+     "texto": "IBEX 35 hoy: +2,26% y recupera los 19.000. Tres claves del jueves 26 de noviembr",
+     "fecha": "2026-11-26T17:24:36.542Z",
+     "enlace": "https://www.tiktok.com/@aiaccionesespana/video/7712531925461749012?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+     "metricas": {
+      "reactions": 3,
+      "comments": 0,
+      "engagementRate": 2.52,
+      "views": 119,
+      "shares": 0,
+      "reach": 119,
+      "totalTimeWatched": 12.43,
+      "averageTimeWatched": 4.1
+     }
+    },
+    {
+     "texto": "Cómo leer un informe de resultados: seis cifras en orden (ventas, EBITDA, benefi",
+     "fecha": "2026-11-26T09:25:52.376Z",
+     "enlace": "https://www.tiktok.com/@aiaccionesespana/video/7712408534029176082?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+     "metricas": {
+      "reactions": 1,
+      "comments": 0,
+      "engagementRate": 1.23,
+      "views": 81,
+      "shares": 0,
+      "reach": 81,
+      "totalTimeWatched": 4.7,
+      "averageTimeWatched": 1.93
+     }
+    },
+    {
+     "texto": "IBEX 35 hoy: -2% y mínimos desde junio. Tres claves del miércoles 25 de noviembr",
+     "fecha": "2026-11-25T17:25:07.661Z",
+     "enlace": "https://www.tiktok.com/@aiaccionesespana/video/7712160999540804872?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+     "metricas": {
+      "reactions": 3,
+      "comments": 0,
+      "engagementRate": 3.26,
+      "views": 92,
+      "shares": 0,
+      "reach": 92,
+      "totalTimeWatched": 4.63,
+      "averageTimeWatched": 1.9
+     }
+    },
+    {
+     "texto": "El IBEX 35 en un minuto: 35 empresas elegidas por liquidez y tamaño, que pesan s",
+     "fecha": "2026-11-25T14:46:31.939Z",
+     "enlace": "https://www.tiktok.com/@aiaccionesespana/video/7712120378893831445?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 96,
+      "shares": 0,
+      "reach": 96,
+      "totalTimeWatched": 6.3,
+      "averageTimeWatched": 2.45
+     }
+    },
+    {
+     "texto": "Los seis bancos del IBEX 35 comparados con sus resultados hasta septiembre de 20",
+     "fecha": "2026-11-25T09:35:39.986Z",
+     "enlace": "https://www.tiktok.com/@aiaccionesespana/video/7712040009288650036?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 87,
+      "shares": 0,
+      "reach": 87,
+      "totalTimeWatched": 6.35,
+      "averageTimeWatched": 2.72
+     }
+    },
+    {
+     "texto": "IBEX 35 hoy: -0,86% y mantiene los 19.000. Tres claves del martes 24 de noviembr",
+     "fecha": "2026-11-24T17:33:39.278Z",
+     "enlace": "https://www.tiktok.com/@aiaccionesespana/video/7711791248536784129?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+     "metricas": {
+      "reactions": 3,
+      "comments": 0,
+      "engagementRate": 3.33,
+      "views": 90,
+      "shares": 0,
+      "reach": 90,
+      "totalTimeWatched": 5.5,
+      "averageTimeWatched": 2.34
+     }
+    },
+    {
+     "texto": "Los dividendos del IBEX 35 ya anunciados de aquí a junio de 2027: Grifols, IAG, ",
+     "fecha": "2026-11-24T14:38:24.278Z",
+     "enlace": "https://www.tiktok.com/@aiaccionesespana/video/7711746924365253895?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+     "metricas": {
+      "reactions": 3,
+      "comments": 0,
+      "engagementRate": 3.61,
+      "views": 83,
+      "shares": 0,
+      "reach": 83,
+      "totalTimeWatched": 4.75,
+      "averageTimeWatched": 2.07
+     }
+    },
+    {
+     "texto": "Inditex antes de sus resultados del 2 de diciembre: 2.980 millones de beneficio ",
+     "fecha": "2026-11-24T14:15:44.692Z",
+     "enlace": "https://www.tiktok.com/@aiaccionesespana/video/7711741062104026388?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+     "metricas": {
+      "reactions": 1,
+      "comments": 0,
+      "engagementRate": 1.06,
+      "views": 94,
+      "shares": 0,
+      "reach": 94,
+      "totalTimeWatched": 5.4,
+      "averageTimeWatched": 2.36
+     }
+    },
+    {
+     "texto": "IBEX 35 hoy: +1,63% y recupera los 19.000. Tres claves del lunes 23 de noviembre",
+     "fecha": "2026-11-23T17:25:19.741Z",
+     "enlace": "https://www.tiktok.com/@aiaccionesespana/video/7711419075209006343?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+     "metricas": {
+      "reactions": 4,
+      "comments": 0,
+      "engagementRate": 2.86,
+      "views": 140,
+      "shares": 0,
+      "reach": 140,
+      "totalTimeWatched": 9.57,
+      "averageTimeWatched": 2.72
+     }
+    },
+    {
+     "texto": "📅 Calendario de resultados: semana del 23 al 27 de noviembre de 2026. • Mar 24 ·",
+     "fecha": "2026-11-22T17:11:36.093Z",
+     "enlace": "https://www.tiktok.com/@aiaccionesespana/video/7711044246215642389?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+     "metricas": {
+      "reactions": 4,
+      "comments": 0,
+      "engagementRate": 3.39,
+      "views": 118,
+      "shares": 0,
+      "reach": 118,
+      "totalTimeWatched": 9.3,
+      "averageTimeWatched": 3.51
+     }
+    },
+    {
+     "texto": "IBEX 35 hoy: -1,63% y la peor semana desde marzo (-5,7%). Tres claves del vierne",
+     "fecha": "2026-11-20T17:23:55.850Z",
+     "enlace": "https://www.tiktok.com/@aiaccionesespana/video/7710305183888198918?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+     "metricas": {
+      "reactions": 3,
+      "comments": 0,
+      "engagementRate": 3.15,
+      "views": 127,
+      "shares": 1,
+      "reach": 127,
+      "totalTimeWatched": 8.28,
+      "averageTimeWatched": 2.55
+     }
+    },
+    {
+     "texto": "IBEX 35 hoy: -0,97% y cuarta caída seguida. Tres claves del jueves 19 de noviemb",
+     "fecha": "2026-11-19T17:25:29.047Z",
+     "enlace": "https://www.tiktok.com/@aiaccionesespana/video/7709934546019454216?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 109,
+      "shares": 0,
+      "reach": 109,
+      "totalTimeWatched": 5.08,
+      "averageTimeWatched": 1.86
+     }
+    },
+    {
+     "texto": "IBEX 35 hoy: -1,28% y tercera caída seguida. Tres claves del miércoles 18 de nov",
+     "fecha": "2026-11-18T17:25:32.290Z",
+     "enlace": "https://www.tiktok.com/@aiaccionesespana/video/7709563491438447893?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+     "metricas": {
+      "reactions": 3,
+      "comments": 0,
+      "engagementRate": 4.41,
+      "views": 68,
+      "shares": 0,
+      "reach": 68,
+      "totalTimeWatched": 4.5,
+      "averageTimeWatched": 2.7
+     }
+    },
+    {
+     "texto": "IBEX 35 hoy: -1,61% y solo 4 valores al alza. Tres claves del martes 17 de novie",
+     "fecha": "2026-11-17T17:22:05.647Z",
+     "enlace": "https://www.tiktok.com/@aiaccionesespana/video/7709191487866686728?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+     "metricas": {
+      "reactions": 1,
+      "comments": 0,
+      "engagementRate": 1.15,
+      "views": 87,
+      "shares": 0,
+      "reach": 86,
+      "totalTimeWatched": 3.1,
+      "averageTimeWatched": 2
+     }
+    },
+    {
+     "texto": "IBEX 35 hoy: -0,37% y pierde los 20.000. Tres claves del lunes 16 de noviembre: ",
+     "fecha": "2026-11-16T17:29:09.250Z",
+     "enlace": "https://www.tiktok.com/@aiaccionesespana/video/7708822493749873938?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 73,
+      "shares": 0,
+      "reach": 73,
+      "totalTimeWatched": 3.78,
+      "averageTimeWatched": 2.44
+     }
+    },
+    {
+     "texto": "IBEX 35 hoy: +0,27%, de nuevo sobre los 20.000 y +3,4% en la semana. Tres claves",
+     "fecha": "2026-11-13T17:24:48.239Z",
+     "enlace": "https://www.tiktok.com/@aiaccionesespana/video/7707707852730666292?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+     "metricas": {
+      "reactions": 1,
+      "comments": 0,
+      "engagementRate": 1.16,
+      "views": 86,
+      "shares": 0,
+      "reach": 86,
+      "totalTimeWatched": 2.95,
+      "averageTimeWatched": 1.88
+     }
+    },
+    {
+     "texto": "Acciona Energía publica su informe de tendencias hasta septiembre (una actualiza",
+     "fecha": "2026-11-13T10:22:27.406Z",
+     "enlace": "https://www.tiktok.com/@aiaccionesespana/video/7707598341575691572?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+     "metricas": {
+      "reactions": 1,
+      "comments": 0,
+      "engagementRate": 1.32,
+      "views": 76,
+      "shares": 0,
+      "reach": 76,
+      "totalTimeWatched": 3.33,
+      "averageTimeWatched": 2.33
+     }
+    },
+    {
+     "texto": "Merlin Properties eleva su FFO (beneficio operativo recurrente) un 11,9% hasta s",
+     "fecha": "2026-11-12T22:34:10.050Z",
+     "enlace": "https://www.tiktok.com/@aiaccionesespana/video/7707416721002417416?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 79,
+      "shares": 0,
+      "reach": 79,
+      "totalTimeWatched": 3,
+      "averageTimeWatched": 2.12
+     }
+    },
+    {
+     "texto": "Acciona publica su informe de tendencias del 3T26 (una actualización de negocio,",
+     "fecha": "2026-11-12T22:25:32.837Z",
+     "enlace": "https://www.tiktok.com/@aiaccionesespana/video/7707414488663870726?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 84,
+      "shares": 0,
+      "reach": 84,
+      "totalTimeWatched": 4.23,
+      "averageTimeWatched": 2.73
+     }
+    },
+    {
+     "texto": "IBEX 35 hoy: -0,31% y pierde los 20.000. Tres claves del jueves 12 de noviembre:",
+     "fecha": "2026-11-12T19:50:03.666Z",
+     "enlace": "https://www.tiktok.com/@aiaccionesespana/video/7707374488756800788?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+     "metricas": {
+      "reactions": 1,
+      "comments": 0,
+      "engagementRate": 1.33,
+      "views": 75,
+      "shares": 0,
+      "reach": 75,
+      "totalTimeWatched": 5.05,
+      "averageTimeWatched": 3.48
+     }
+    },
+    {
+     "texto": "Telefónica vuelve a beneficios: gana 464 M€ hasta septiembre, frente a pérdidas ",
+     "fecha": "2026-11-12T10:14:43.163Z",
+     "enlace": "https://www.tiktok.com/@aiaccionesespana/video/7707225979932151061?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 78,
+      "shares": 0,
+      "reach": 78,
+      "totalTimeWatched": 4.32,
+      "averageTimeWatched": 3.08
+     }
+    },
+    {
+     "texto": "ACS gana 789 M€ hasta septiembre, un 20,5% más; sin extraordinarios, el benefici",
+     "fecha": "2026-11-11T22:22:45.411Z",
+     "enlace": "https://www.tiktok.com/@aiaccionesespana/video/7707042692802399540?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 79,
+      "shares": 0,
+      "reach": 74,
+      "totalTimeWatched": 23.32,
+      "averageTimeWatched": 16.08
+     }
+    },
+    {
+     "texto": "IBEX 35 hoy: +0,46% y de nuevo sobre los 20.000, en plena huelga general. Tres c",
+     "fecha": "2026-11-11T17:26:15.571Z",
+     "enlace": "https://www.tiktok.com/@aiaccionesespana/video/7706966064604728596?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+     "metricas": {
+      "reactions": 2,
+      "comments": 0,
+      "engagementRate": 2.53,
+      "views": 79,
+      "shares": 0,
+      "reach": 79,
+      "totalTimeWatched": 4.03,
+      "averageTimeWatched": 2.85
+     }
+    },
+    {
+     "texto": "IBEX 35 hoy: +0,98%; tocó los 20.000 y cedió tras la inflación de EE. UU. Tres c",
+     "fecha": "2026-11-10T17:25:49.759Z",
+     "enlace": "https://www.tiktok.com/@aiaccionesespana/video/7706594913726500116?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+     "metricas": {
+      "reactions": 1,
+      "comments": 0,
+      "engagementRate": 1.22,
+      "views": 82,
+      "shares": 0,
+      "reach": 82,
+      "totalTimeWatched": 3.95,
+      "averageTimeWatched": 2.39
+     }
+    },
+    {
+     "texto": "IBEX 35 hoy: +1,93% y 33 valores al alza. Tres claves del lunes 9 de noviembre: ",
+     "fecha": "2026-11-09T17:21:27.834Z",
+     "enlace": "https://www.tiktok.com/@aiaccionesespana/video/7706222677735869717?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+     "metricas": {
+      "reactions": 2,
+      "comments": 0,
+      "engagementRate": 2.63,
+      "views": 76,
+      "shares": 0,
+      "reach": 76,
+      "totalTimeWatched": 7.28,
+      "averageTimeWatched": 5.2
+     }
+    },
+    {
+     "texto": "Cellnex más que duplica su flujo de caja libre hasta septiembre: 474 M€, frente ",
+     "fecha": "2026-11-07T22:23:36.408Z",
+     "enlace": "https://www.tiktok.com/@aiaccionesespana/video/7705558347851828532?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 80,
+      "shares": 0,
+      "reach": 80,
+      "totalTimeWatched": 2.3,
+      "averageTimeWatched": 1.53
+     }
+    },
+    {
+     "texto": "IBEX 35 hoy: -0,60% por las tecnológicas, pero su mejor semana desde abril (+3,8",
+     "fecha": "2026-11-07T08:24:32.259Z",
+     "enlace": "https://www.tiktok.com/@aiaccionesespana/video/7705342135142305032?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 0,
+      "shares": 0,
+      "reach": 0,
+      "totalTimeWatched": 0,
+      "averageTimeWatched": 0
+     }
+    }
+   ],
+   "error": null
+  },
+  "tiktok · aiaccioneschile": {
+   "clave": "BUFFER_API_KEY_ES",
+   "cuenta": "aiaccioneschile",
+   "desconectado": false,
+   "posts": [
+    {
+     "texto": "IPSA hoy: -0,55% el viernes 4 de diciembre, en un día de caídas globales; en la ",
+     "fecha": "2026-12-04T21:56:17.697Z",
+     "enlace": "https://tiktok.com/@aiaccioneschile/video/7715570612613270804",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 0,
+      "shares": 0,
+      "reach": 0,
+      "totalTimeWatched": 0,
+      "averageTimeWatched": 0
+     }
+    },
+    {
+     "texto": "IPSA hoy: +0,91% el jueves 3 de diciembre, rebota tras dos bajas. Tres claves: W",
+     "fecha": "2026-12-03T21:53:16.238Z",
+     "enlace": "https://www.tiktok.com/@aiaccioneschile/video/7715198996892896520?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 0,
+      "shares": 0,
+      "reach": 0,
+      "totalTimeWatched": 0,
+      "averageTimeWatched": 0
+     }
+    },
+    {
+     "texto": "IPSA hoy: -0,76% el miércoles 2 de diciembre, su segunda baja seguida. Tres clav",
+     "fecha": "2026-12-02T21:54:19.044Z",
+     "enlace": "https://www.tiktok.com/@aiaccioneschile/video/7714828188240678145?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 0,
+      "shares": 0,
+      "reach": 0,
+      "totalTimeWatched": 0,
+      "averageTimeWatched": 0
+     }
+    },
+    {
+     "texto": "Cenco Malls (Cencosud Shopping) ganó 26% más en el 3T 2026, pero cerca de la mit",
+     "fecha": "2026-12-02T09:57:08.176Z",
+     "enlace": "https://www.tiktok.com/@aiaccioneschile/video/7714643130443697428?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 0,
+      "shares": 0,
+      "reach": 0,
+      "totalTimeWatched": 0,
+      "averageTimeWatched": 0
+     }
+    },
+    {
+     "texto": "Pehuenche, la hidroeléctrica del Maule, ganó US$29,5 millones en el 3T 2026: 8% ",
+     "fecha": "2026-12-02T09:50:48.580Z",
+     "enlace": "https://www.tiktok.com/@aiaccioneschile/video/7714641513149369621?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 0,
+      "shares": 0,
+      "reach": 0,
+      "totalTimeWatched": 0,
+      "averageTimeWatched": 0
+     }
+    },
+    {
+     "texto": "IPSA hoy: -0,68% el martes 1 de diciembre, tras subir 0,7% en la mañana. Tres cl",
+     "fecha": "2026-12-01T21:53:37.677Z",
+     "enlace": "https://www.tiktok.com/@aiaccioneschile/video/7714456638295493940?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 0,
+      "shares": 0,
+      "reach": 0,
+      "totalTimeWatched": 0,
+      "averageTimeWatched": 0
+     }
+    },
+    {
+     "texto": "IPSA hoy: +1,45% el lunes 30 de noviembre, y noviembre cierra con +6%, su mejor ",
+     "fecha": "2026-11-30T21:55:58.281Z",
+     "enlace": "https://www.tiktok.com/@aiaccioneschile/video/7714086385585638664?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 0,
+      "shares": 0,
+      "reach": 0,
+      "totalTimeWatched": 0,
+      "averageTimeWatched": 0
+     }
+    },
+    {
+     "texto": "Quiñenco subió su utilidad 15% en el 3T 2026, a $248.794 millones, porque Hapag-",
+     "fecha": "2026-11-28T02:54:43.739Z",
+     "enlace": "https://www.tiktok.com/@aiaccioneschile/video/7713049523454528775?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 0,
+      "shares": 0,
+      "reach": 0,
+      "totalTimeWatched": 0,
+      "averageTimeWatched": 0
+     }
+    },
+    {
+     "texto": "CGE subió su EBITDA 33% en el 3T 2026, pero el costo de su deuda la dejó con una",
+     "fecha": "2026-11-28T02:43:16.795Z",
+     "enlace": "https://www.tiktok.com/@aiaccioneschile/video/7713047221104659730?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 0,
+      "shares": 0,
+      "reach": 0,
+      "totalTimeWatched": 0,
+      "averageTimeWatched": 0
+     }
+    },
+    {
+     "texto": "Sigdo Koppers vendió 14% más en el 3T 2026, pero su utilidad cayó 34%, a US$23,5",
+     "fecha": "2026-11-28T02:35:17.697Z",
+     "enlace": "https://www.tiktok.com/@aiaccioneschile/video/7713044919534767378?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 0,
+      "shares": 0,
+      "reach": 0,
+      "totalTimeWatched": 0,
+      "averageTimeWatched": 0
+     }
+    },
+    {
+     "texto": "IPSA hoy: +1,68% el viernes 27 de noviembre, y su mejor semana desde junio. Tres",
+     "fecha": "2026-11-27T21:53:29.092Z",
+     "enlace": "https://www.tiktok.com/@aiaccioneschile/video/7712972489936145672?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 0,
+      "shares": 0,
+      "reach": 0,
+      "totalTimeWatched": 0,
+      "averageTimeWatched": 0
+     }
+    },
+    {
+     "texto": "IAM, dueña del 50,1% de Aguas Andinas, ganó $13.460 millones en el 3T 2026, 30% ",
+     "fecha": "2026-11-27T02:38:59.497Z",
+     "enlace": "https://www.tiktok.com/@aiaccioneschile/video/7712674772840189192?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 0,
+      "shares": 0,
+      "reach": 0,
+      "totalTimeWatched": 0,
+      "averageTimeWatched": 0
+     }
+    },
+    {
+     "texto": "Aguas Andinas ganó $27.732 millones en el 3T 2026, 29% más que hace un año: tari",
+     "fecha": "2026-11-27T02:31:31.694Z",
+     "enlace": "https://www.tiktok.com/@aiaccioneschile/video/7712673116803091733?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 0,
+      "shares": 0,
+      "reach": 0,
+      "totalTimeWatched": 0,
+      "averageTimeWatched": 0
+     }
+    },
+    {
+     "texto": "IPSA hoy: +1,20% el jueves 26 de noviembre, su mayor alza desde el 4-nov, con Wa",
+     "fecha": "2026-11-26T21:55:59.971Z",
+     "enlace": "https://www.tiktok.com/@aiaccioneschile/video/7712601831083494664?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 0,
+      "shares": 0,
+      "reach": 0,
+      "totalTimeWatched": 0,
+      "averageTimeWatched": 0
+     }
+    },
+    {
+     "texto": "IPSA hoy: +0,82% el miércoles 25 de noviembre, tras caer en la mañana a su menor",
+     "fecha": "2026-11-25T21:55:12.725Z",
+     "enlace": "https://www.tiktok.com/@aiaccioneschile/video/7712230829153324309?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 0,
+      "shares": 0,
+      "reach": 0,
+      "totalTimeWatched": 0,
+      "averageTimeWatched": 0
+     }
+    },
+    {
+     "texto": "IPSA hoy: -1,13% el martes 24 de noviembre, su cierre más bajo desde el 30-oct. ",
+     "fecha": "2026-11-24T22:02:20.493Z",
+     "enlace": "https://www.tiktok.com/@aiaccioneschile/video/7711858214895111430?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 0,
+      "shares": 0,
+      "reach": 0,
+      "totalTimeWatched": 0,
+      "averageTimeWatched": 0
+     }
+    },
+    {
+     "texto": "IPSA hoy: +0,96% el lunes 23 de noviembre, su mayor alza desde el 4-nov, en un d",
+     "fecha": "2026-11-23T21:56:48.256Z",
+     "enlace": "https://www.tiktok.com/@aiaccioneschile/video/7711489063152389397?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 0,
+      "shares": 0,
+      "reach": 0,
+      "totalTimeWatched": 0,
+      "averageTimeWatched": 0
+     }
+    },
+    {
+     "texto": "Esta semana reportan Dell, Deere, Analog Devices, Medtronic y, en Chile, Aguas A",
+     "fecha": "2026-11-22T21:12:05.757Z",
+     "enlace": "https://www.tiktok.com/@aiaccioneschile/video/7711106473039826196?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 0,
+      "shares": 0,
+      "reach": 0,
+      "totalTimeWatched": 0,
+      "averageTimeWatched": 0
+     }
+    },
+    {
+     "texto": "Vapores (CSAV) ganó US$291 millones en el 3T 2026, más de seis veces lo de hace ",
+     "fecha": "2026-11-21T02:42:53.399Z",
+     "enlace": "https://www.tiktok.com/@aiaccioneschile/video/7710448532548848897?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 0,
+      "shares": 0,
+      "reach": 0,
+      "totalTimeWatched": 0,
+      "averageTimeWatched": 0
+     }
+    },
+    {
+     "texto": "IPSA hoy: +0,16% el viernes 20 de noviembre; corta cuatro bajas aunque Wall Stre",
+     "fecha": "2026-11-20T21:54:27.550Z",
+     "enlace": "https://www.tiktok.com/@aiaccioneschile/video/7710375204718939413?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 0,
+      "shares": 0,
+      "reach": 0,
+      "totalTimeWatched": 0,
+      "averageTimeWatched": 0
+     }
+    },
+    {
+     "texto": "Ripley subió su utilidad 53% en el 3T 2026, a $5.787 millones, pero quedó bajo l",
+     "fecha": "2026-11-20T02:31:49.865Z",
+     "enlace": "https://www.tiktok.com/@aiaccioneschile/video/7710075362889272597?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 0,
+      "shares": 0,
+      "reach": 0,
+      "totalTimeWatched": 0,
+      "averageTimeWatched": 0
+     }
+    },
+    {
+     "texto": "IPSA hoy: -0,28% el jueves 19 de noviembre, su cuarta baja seguida, aunque resis",
+     "fecha": "2026-11-19T21:54:39.406Z",
+     "enlace": "https://www.tiktok.com/@aiaccioneschile/video/7710004171998530817?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 0,
+      "shares": 0,
+      "reach": 0,
+      "totalTimeWatched": 0,
+      "averageTimeWatched": 0
+     }
+    },
+    {
+     "texto": "SQM triplicó su utilidad en el 3T 2026 frente a hace un año, a US$544 millones, ",
+     "fecha": "2026-11-19T02:33:08.316Z",
+     "enlace": "https://www.tiktok.com/@aiaccioneschile/video/7709704613892558101?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 0,
+      "shares": 0,
+      "reach": 0,
+      "totalTimeWatched": 0,
+      "averageTimeWatched": 0
+     }
+    },
+    {
+     "texto": "IPSA hoy: -1,09% el miércoles 18 de noviembre, con el desplome del cobre, un PIB",
+     "fecha": "2026-11-18T21:53:56.935Z",
+     "enlace": "https://www.tiktok.com/@aiaccioneschile/video/7709632673441975558?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 0,
+      "shares": 0,
+      "reach": 0,
+      "totalTimeWatched": 0,
+      "averageTimeWatched": 0
+     }
+    },
+    {
+     "texto": "IPSA hoy: -0,46% el martes 17 de noviembre, con Wall Street y Europa a la baja a",
+     "fecha": "2026-11-17T21:52:12.946Z",
+     "enlace": "https://www.tiktok.com/@aiaccioneschile/video/7709261386441854229?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 0,
+      "shares": 0,
+      "reach": 0,
+      "totalTimeWatched": 0,
+      "averageTimeWatched": 0
+     }
+    },
+    {
+     "texto": "IPSA hoy: -1,27% el lunes 16 de noviembre, arrastrado por Wall Street y las mate",
+     "fecha": "2026-11-16T21:55:31.029Z",
+     "enlace": "https://www.tiktok.com/@aiaccioneschile/video/7708891144654032146?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 0,
+      "shares": 0,
+      "reach": 0,
+      "totalTimeWatched": 0,
+      "averageTimeWatched": 0
+     }
+    },
+    {
+     "texto": "IPSA hoy: +0,33% el viernes 13 de noviembre, con Entel subiendo otro 12% tras co",
+     "fecha": "2026-11-13T21:57:06.250Z",
+     "enlace": "https://www.tiktok.com/@aiaccioneschile/video/7707778304488606996?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 0,
+      "shares": 0,
+      "reach": 0,
+      "totalTimeWatched": 0,
+      "averageTimeWatched": 0
+     }
+    },
+    {
+     "texto": "IPSA hoy: +0,69% el jueves 12 de noviembre, con Entel disparada 10,8% por la pos",
+     "fecha": "2026-11-12T21:55:00.207Z",
+     "enlace": "https://www.tiktok.com/@aiaccioneschile/video/7707406670531497237?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 0,
+      "shares": 0,
+      "reach": 0,
+      "totalTimeWatched": 0,
+      "averageTimeWatched": 0
+     }
+    },
+    {
+     "texto": "Falabella subió su utilidad 18,3% en el 3T 2026, a $190.309 millones, por sobre ",
+     "fecha": "2026-11-12T02:33:55.233Z",
+     "enlace": "https://www.tiktok.com/@aiaccioneschile/video/7707107139742993665?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 0,
+      "shares": 0,
+      "reach": 0,
+      "totalTimeWatched": 0,
+      "averageTimeWatched": 0
+     }
+    },
+    {
+     "texto": "IPSA hoy: -0,43% el miércoles 11 de noviembre, con 23 acciones a la baja, aunque",
+     "fecha": "2026-11-11T21:53:45.983Z",
+     "enlace": "https://www.tiktok.com/@aiaccioneschile/video/7707035264287427860?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 0,
+      "shares": 0,
+      "reach": 0,
+      "totalTimeWatched": 0,
+      "averageTimeWatched": 0
+     }
+    },
+    {
+     "texto": "IPSA hoy: +0,07% el martes 10 de noviembre, casi plano tras la inflación de EE. ",
+     "fecha": "2026-11-10T21:56:19.583Z",
+     "enlace": "https://www.tiktok.com/@aiaccioneschile/video/7706664579195030804?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 0,
+      "shares": 0,
+      "reach": 0,
+      "totalTimeWatched": 0,
+      "averageTimeWatched": 0
+     }
+    },
+    {
+     "texto": "SMU, la dueña de Unimarc, vendió 3,1% más en el 3T 2026, pero pasó a una pérdida",
+     "fecha": "2026-11-10T02:41:22.907Z",
+     "enlace": "https://www.tiktok.com/@aiaccioneschile/video/7706366963580161288?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 0,
+      "shares": 0,
+      "reach": 0,
+      "totalTimeWatched": 0,
+      "averageTimeWatched": 0
+     }
+    },
+    {
+     "texto": "Empresas CMPC vendió 3,6% más en el 3T 2026, US$1.932 millones, pero tuvo una pé",
+     "fecha": "2026-11-10T02:35:19.897Z",
+     "enlace": "https://www.tiktok.com/@aiaccioneschile/video/7706365395606850837?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 0,
+      "shares": 0,
+      "reach": 0,
+      "totalTimeWatched": 0,
+      "averageTimeWatched": 0
+     }
+    },
+    {
+     "texto": "IPSA hoy: +0,50% el lunes 9 de noviembre, con el rebote de Wall Street y el cobr",
+     "fecha": "2026-11-09T21:54:01.839Z",
+     "enlace": "https://www.tiktok.com/@aiaccioneschile/video/7706292912807529748?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 0,
+      "shares": 0,
+      "reach": 0,
+      "totalTimeWatched": 0,
+      "averageTimeWatched": 0
+     }
+    },
+    {
+     "texto": "IPSA hoy: +0,68% el viernes 6 de noviembre y +2,75% en la semana. Cencosud lider",
+     "fecha": "2026-11-07T09:16:51.318Z",
+     "enlace": "https://www.tiktok.com/@aiaccioneschile/video/7705355639878356276?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 0,
+      "shares": 0,
+      "reach": 0,
+      "totalTimeWatched": 0,
+      "averageTimeWatched": 0
+     }
+    },
+    {
+     "texto": "CAP perdió US$71 millones en el 3T 2026, mucho más que los ~US$14 millones que e",
+     "fecha": "2026-11-07T08:12:09.670Z",
+     "enlace": "https://www.tiktok.com/@aiaccioneschile/video/7705338952558939399?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 0,
+      "shares": 0,
+      "reach": 0,
+      "totalTimeWatched": 0,
+      "averageTimeWatched": 0
+     }
+    }
+   ],
+   "error": null
+  },
+  "twitter · AIAccionesES": {
+   "clave": "BUFFER_API_KEY_ES",
+   "cuenta": "AIAccionesES",
+   "desconectado": false,
+   "posts": [
+    {
+     "texto": "IBEX 35 (4-dic): -0,63%, hasta 19.466, por las dudas sobre la IA y Wall Street; ",
+     "fecha": "2026-12-04T17:32:11.603Z",
+     "enlace": "https://x.com/2110008520913354752/status/2128905216502169650",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "reposts": 0,
+      "impressions": 0,
+      "clicks": 0
+     }
+    },
+    {
+     "texto": "IBEX 35 (3-dic): -0,29%, hasta 19.590; la banca corta una racha de cinco sesione",
+     "fecha": "2026-12-03T17:32:16.907Z",
+     "enlace": "https://x.com/2110008520913354752/status/2128542850870567395",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "reposts": 0,
+      "impressions": 0,
+      "clicks": 0
+     }
+    },
+    {
+     "texto": "IBEX 35 (2-dic): +0,91%, hasta 19.647,1; quinta sesión sin pérdidas. Inditex gan",
+     "fecha": "2026-12-02T17:45:24.401Z",
+     "enlace": "https://x.com/2110008520913354752/status/2128183766052974667",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "reposts": 0,
+      "impressions": 24,
+      "clicks": 0
+     }
+    },
+    {
+     "texto": "Inditex 9M26 (feb-oct): beneficio 4.982 M€ (+7,8%). 3T: 2.002 M€ (+9,3%), ventas",
+     "fecha": "2026-12-02T10:17:45.163Z",
+     "enlace": "https://x.com/2110008520913354752/status/2128071110252015660",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "reposts": 0,
+      "impressions": 1,
+      "clicks": 0
+     }
+    },
+    {
+     "texto": "IBEX 35 (1-dic): +0,39%, hasta 19.469,3; cuarta sesión sin pérdidas. La inflació",
+     "fecha": "2026-12-01T17:25:34.844Z",
+     "enlace": "https://x.com/2110008520913354752/status/2127816388722966842",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "reposts": 0,
+      "impressions": 31,
+      "clicks": 0
+     }
+    },
+    {
+     "texto": "IBEX 35 (30-nov): +0,04%, hasta 19.394,1. Tras la victoria del PP (186 escaños c",
+     "fecha": "2026-11-30T17:32:08.087Z",
+     "enlace": "https://x.com/2110008520913354752/status/2127455650334576897",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "reposts": 0,
+      "impressions": 4,
+      "clicks": 0
+     }
+    },
+    {
+     "texto": "📅 Resultados de la semana (30 nov-4 dic): Inditex (mié 2).",
+     "fecha": "2026-11-29T17:14:55.495Z",
+     "enlace": "https://x.com/2110008520913354752/status/2127088931476783169",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "reposts": 0,
+      "impressions": 4,
+      "clicks": 0
+     }
+    },
+    {
+     "texto": "Top 5 rentabilidad por dividendo del IBEX 35 en 2026 (calculado, cierre 27-nov):",
+     "fecha": "2026-11-28T18:49:10.916Z",
+     "enlace": "https://x.com/2110008520913354752/status/2126750264166154438",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 4.17,
+      "reposts": 0,
+      "impressions": 24,
+      "clicks": 1
+     }
+    },
+    {
+     "texto": "IBEX 35 (27-nov): +1,72%, hasta 19.386,6; +2,72% en la semana. El IPC de noviemb",
+     "fecha": "2026-11-27T17:28:53.144Z",
+     "enlace": "https://x.com/2110008520913354752/status/2126367669091778953",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "reposts": 0,
+      "impressions": 2,
+      "clicks": 0
+     }
+    },
+    {
+     "texto": "IBEX 35 (26-nov): +2,26%, hasta 19.057,9; recupera los 19.000 y la media de 200 ",
+     "fecha": "2026-11-26T17:25:59.992Z",
+     "enlace": "https://x.com/2110008520913354752/status/2126004555036889115",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 16.67,
+      "reposts": 0,
+      "impressions": 6,
+      "clicks": 1
+     }
+    },
+    {
+     "texto": "Cómo leer un informe de resultados en 5 minutos:",
+     "fecha": "2026-11-26T09:27:26.423Z",
+     "enlace": "https://x.com/2110008520913354752/status/2125884121532518591",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "reposts": 0,
+      "impressions": 2,
+      "clicks": 0
+     }
+    },
+    {
+     "texto": "IBEX 35 (25-nov): -2,00%, hasta 18.635,8, mínimos desde junio y bajo su media de",
+     "fecha": "2026-11-25T17:26:47.798Z",
+     "enlace": "https://x.com/2110008520913354752/status/2125642367692574737",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "reposts": 0,
+      "impressions": 5,
+      "clicks": 0
+     }
+    },
+    {
+     "texto": "Qué es el IBEX 35, con sus reglas oficiales:",
+     "fecha": "2026-11-25T14:48:37.214Z",
+     "enlace": "https://x.com/2110008520913354752/status/2125602561235284385",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 12.5,
+      "reposts": 0,
+      "impressions": 8,
+      "clicks": 1
+     }
+    },
+    {
+     "texto": "Bancos del IBEX 35, enero-septiembre de 2026:",
+     "fecha": "2026-11-25T09:38:26.201Z",
+     "enlace": "https://x.com/2110008520913354752/status/2125524500678603225",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "reposts": 0,
+      "impressions": 3,
+      "clicks": 0
+     }
+    },
+    {
+     "texto": "IBEX 35 (24-nov): -0,86%, hasta 19.015,8; mantiene por poco los 19.000. Recogida",
+     "fecha": "2026-11-24T17:33:42.088Z",
+     "enlace": "https://x.com/2110008520913354752/status/2125281717409739186",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "reposts": 0,
+      "impressions": 9,
+      "clicks": 0
+     }
+    },
+    {
+     "texto": "10 dividendos del IBEX 35 ya anunciados:",
+     "fecha": "2026-11-24T14:49:15.582Z",
+     "enlace": "https://x.com/2110008520913354752/status/2125240334246457639",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "reposts": 0,
+      "impressions": 24,
+      "clicks": 0
+     }
+    },
+    {
+     "texto": "Inditex antes de sus resultados de 9 meses (2-dic):",
+     "fecha": "2026-11-24T14:16:31.796Z",
+     "enlace": "https://x.com/2110008520913354752/status/2125232097535078844",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "reposts": 0,
+      "impressions": 6,
+      "clicks": 0
+     }
+    },
+    {
+     "texto": "IBEX 35 (23-nov): +1,63%, hasta 19.181,1; recupera los 19.000 tras cinco caídas.",
+     "fecha": "2026-11-23T17:28:16.114Z",
+     "enlace": "https://x.com/2110008520913354752/status/2124917962310053950",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "reposts": 0,
+      "impressions": 6,
+      "clicks": 0
+     }
+    },
+    {
+     "texto": "📅 Resultados de la semana (23-27 nov): Compass Group (mar 24), Medtronic (mar 24",
+     "fecha": "2026-11-22T17:13:16.315Z",
+     "enlace": "https://x.com/2110008520913354752/status/2124551800439132402",
+     "metricas": {
+      "reactions": 1,
+      "comments": 0,
+      "engagementRate": 4.44,
+      "reposts": 0,
+      "impressions": 45,
+      "clicks": 0
+     }
+    },
+    {
+     "texto": "IBEX 35 (20-nov): -1,63%, hasta 18.873,1; pierde los 19.000 y cae un 5,7% en la ",
+     "fecha": "2026-11-20T17:24:59.111Z",
+     "enlace": "https://x.com/2110008520913354752/status/2123829972410171677",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 20,
+      "reposts": 0,
+      "impressions": 5,
+      "clicks": 1
+     }
+    },
+    {
+     "texto": "IBEX 35 (19-nov): -0,97%, hasta 19.186,2; cuarta caída seguida (-4,2% desde el v",
+     "fecha": "2026-11-19T17:26:29.711Z",
+     "enlace": "https://x.com/2110008520913354752/status/2123467964603118026",
+     "metricas": {
+      "reactions": 2,
+      "comments": 0,
+      "engagementRate": 22.22,
+      "reposts": 0,
+      "impressions": 9,
+      "clicks": 0
+     }
+    },
+    {
+     "texto": "IBEX 35 (18-nov): -1,28%, hasta 19.373,3; tercera caída y solo 2 valores al alza",
+     "fecha": "2026-11-18T17:26:59.304Z",
+     "enlace": "https://x.com/2110008520913354752/status/2123105700775670017",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "reposts": 0,
+      "impressions": 2,
+      "clicks": 0
+     }
+    },
+    {
+     "texto": "IBEX 35 (17-nov): -1,61%, hasta 19.625,3; solo 4 valores suben. Indra -6,4% por ",
+     "fecha": "2026-11-17T17:22:29.312Z",
+     "enlace": "https://x.com/2110008520913354752/status/2122742180544458778",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "reposts": 0,
+      "impressions": 6,
+      "clicks": 0
+     }
+    },
+    {
+     "texto": "IBEX 35 (16-nov): -0,37%, hasta 19.946,6; pierde los 20.000. Solaria -5,4%, Ende",
+     "fecha": "2026-11-16T17:32:05.023Z",
+     "enlace": "https://x.com/2110008520913354752/status/2122382207004057848",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "reposts": 0,
+      "impressions": 6,
+      "clicks": 0
+     }
+    },
+    {
+     "texto": "IBEX 35 (13-nov): +0,27%, hasta 20.020,1; recupera los 20.000 y gana un 3,4% en ",
+     "fecha": "2026-11-13T17:27:09.019Z",
+     "enlace": "https://x.com/2110008520913354752/status/2121293802258284637",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "reposts": 0,
+      "impressions": 7,
+      "clicks": 0
+     }
+    },
+    {
+     "texto": "Acciona Energía (tendencias 9M26): produce +3,9%, pero a 57,3 €/MWh (-8,1%); man",
+     "fecha": "2026-11-13T10:23:38.284Z",
+     "enlace": "https://x.com/2110008520913354752/status/2121187221780799659",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "reposts": 0,
+      "impressions": 16,
+      "clicks": 0
+     }
+    },
+    {
+     "texto": "Merlin 9M26: FFO 274,5 M€ (+11,9%); por acción 0,44 € (+1,7%). Centros de datos:",
+     "fecha": "2026-11-12T22:36:14.684Z",
+     "enlace": "https://x.com/2110008520913354752/status/2121009200595624277",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 33.33,
+      "reposts": 0,
+      "impressions": 3,
+      "clicks": 1
+     }
+    },
+    {
+     "texto": "Acciona (tendencias 3T26): EBITDA 2026 en la parte alta de 2.800-3.100 M€; conce",
+     "fecha": "2026-11-12T22:27:37.392Z",
+     "enlace": "https://x.com/2110008520913354752/status/2121007030773199334",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 4.17,
+      "reposts": 0,
+      "impressions": 24,
+      "clicks": 1
+     }
+    },
+    {
+     "texto": "IBEX 35 (12-nov): -0,31%, hasta 19.965,5; pierde los 20.000. Telefónica -0,7% tr",
+     "fecha": "2026-11-12T19:48:59.401Z",
+     "enlace": "https://x.com/2110008520913354752/status/2120967109555433872",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "reposts": 0,
+      "impressions": 10,
+      "clicks": 0
+     }
+    },
+    {
+     "texto": "Telefónica 9M26: beneficio neto 464 M€ (9M25: -1.080 M€). EBITDA aj. +4,6%; deud",
+     "fecha": "2026-11-12T10:15:52.326Z",
+     "enlace": "https://x.com/2110008520913354752/status/2120822879658914170",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "reposts": 0,
+      "impressions": 1,
+      "clicks": 0
+     }
+    },
+    {
+     "texto": "ACS 9M26: beneficio neto 789 M€ (+20,5%); ordinario +35%. Cartera récord: 110.99",
+     "fecha": "2026-11-11T22:25:22.382Z",
+     "enlace": "https://x.com/2110008520913354752/status/2120644076521370112",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "reposts": 0,
+      "impressions": 2,
+      "clicks": 0
+     }
+    },
+    {
+     "texto": "IBEX 35 (11-nov): +0,46%, hasta 20.027,9: primer cierre sobre 20.000 desde el 7 ",
+     "fecha": "2026-11-11T17:26:46.668Z",
+     "enlace": "https://x.com/2110008520913354752/status/2120568932629135608",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "reposts": 0,
+      "impressions": 6,
+      "clicks": 0
+     }
+    },
+    {
+     "texto": "IBEX 35 (10-nov): +0,98%, hasta 19.936,4. Tocó 20.058 con la banca y el Brent ba",
+     "fecha": "2026-11-10T17:26:18.448Z",
+     "enlace": "https://x.com/2110008520913354752/status/2120206426391879917",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "reposts": 0,
+      "impressions": 3,
+      "clicks": 0
+     }
+    },
+    {
+     "texto": "IBEX 35 (9-nov): +1,93%, hasta 19.742,5; 33 valores al alza. El Brent cae por la",
+     "fecha": "2026-11-09T17:21:20.156Z",
+     "enlace": "https://x.com/2110008520913354752/status/2119842787491287524",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 8.33,
+      "reposts": 0,
+      "impressions": 12,
+      "clicks": 1
+     }
+    },
+    {
+     "texto": "Cellnex 9M26: flujo de caja libre 474 M€ (x2,5), ingresos 3.008 M€ (+2,4%) y pér",
+     "fecha": "2026-11-07T22:24:20.196Z",
+     "enlace": "https://x.com/2110008520913354752/status/2119194264420700182",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "reposts": 0,
+      "impressions": 15,
+      "clicks": 0
+     }
+    },
+    {
+     "texto": "IBEX 35 (6-nov): -0,60%, hasta 19.369,5, por la caída de las tecnológicas de EE.",
+     "fecha": "2026-11-07T08:23:57.214Z",
+     "enlace": "https://x.com/2110008520913354752/status/2118982774996480256",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "reposts": 0,
+      "impressions": 6,
+      "clicks": 0
+     }
+    }
+   ],
+   "error": null
+  },
+  "instagram · aiacciones.chile": {
+   "clave": "BUFFER_API_KEY_ES2",
+   "cuenta": "aiacciones.chile",
+   "desconectado": false,
+   "posts": [
+    {
+     "texto": "📅 Calendario de resultados · 23 al 27 de noviembre",
+     "fecha": "2026-11-22T21:12:10.158Z",
+     "enlace": "https://www.instagram.com/reel/DgDvZ6lB1R-/",
+     "metricas": {
+      "reactions": 1,
+      "comments": 0,
+      "engagementRate": 1.9,
+      "views": 118,
+      "shares": 0,
+      "saves": 1,
+      "totalTimeWatched": 8.81,
+      "averageTimeWatched": 4.89,
+      "reach": 105
+     }
+    }
+   ],
+   "error": null
+  },
+  "instagram · aiacciones.espana": {
+   "clave": "BUFFER_API_KEY_ES2",
+   "cuenta": "aiacciones.espana",
+   "desconectado": false,
+   "posts": [
+    {
+     "texto": "IBEX 35 hoy: -0,63%, pero +0,4% en la semana. Tres claves del viernes 4 de dicie",
+     "fecha": "2026-12-04T17:28:24.157Z",
+     "enlace": "https://www.instagram.com/reel/DgiPUYhhaOd/",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 1,
+      "shares": 0,
+      "saves": 0,
+      "totalTimeWatched": 0.01,
+      "averageTimeWatched": 0.68,
+      "reach": 1
+     }
+    },
+    {
+     "texto": "IBEX 35 hoy: -0,29% y fin de la racha. Tres claves del jueves 3 de diciembre: la",
+     "fecha": "2026-12-03T17:26:28.582Z",
+     "enlace": "https://www.instagram.com/reel/DgfqUeYx8E7/",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 10,
+      "shares": 0,
+      "saves": 0,
+      "totalTimeWatched": 0.3,
+      "averageTimeWatched": 1.79,
+      "reach": 9
+     }
+    },
+    {
+     "texto": "IBEX 35 hoy: +0,91% y cinco sesiones sin pérdidas. Tres claves del miércoles 2 d",
+     "fecha": "2026-12-02T17:24:27.392Z",
+     "enlace": "https://www.instagram.com/reel/DgdFS0CtuVL/",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 19,
+      "shares": 0,
+      "saves": 0,
+      "totalTimeWatched": 2.77,
+      "averageTimeWatched": 11.07,
+      "reach": 15
+     }
+    },
+    {
+     "texto": "Inditex ganó 4.982 M€ en los nueve primeros meses de su ejercicio, de febrero a ",
+     "fecha": "2026-12-02T10:14:12.449Z",
+     "enlace": "https://www.instagram.com/reel/DgcUDyFIplq/",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 11,
+      "shares": 0,
+      "saves": 0,
+      "totalTimeWatched": 0.47,
+      "averageTimeWatched": 3.15,
+      "reach": 8
+     }
+    },
+    {
+     "texto": "IBEX 35 hoy: +0,39%. Tres claves del martes 1 de diciembre: la inflación del eur",
+     "fecha": "2026-12-01T17:23:47.124Z",
+     "enlace": "https://www.instagram.com/reel/DgagbD4ztuN/",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 19,
+      "shares": 0,
+      "saves": 0,
+      "totalTimeWatched": 1.38,
+      "averageTimeWatched": 4.37,
+      "reach": 20
+     }
+    },
+    {
+     "texto": "IBEX 35 hoy: +0,04% tras las elecciones. Tres claves del lunes 30 de noviembre: ",
+     "fecha": "2026-11-30T17:25:34.360Z",
+     "enlace": "https://www.instagram.com/reel/DgX70-whZJd/",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 23,
+      "shares": 0,
+      "saves": 0,
+      "totalTimeWatched": 2.82,
+      "averageTimeWatched": 7.69,
+      "reach": 23
+     }
+    },
+    {
+     "texto": "📅 Calendario de resultados: del 30 de noviembre al 4 de diciembre.",
+     "fecha": "2026-11-29T17:11:12.844Z",
+     "enlace": "https://www.instagram.com/reel/DgVVY6wP5rU/",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 21,
+      "shares": 0,
+      "saves": 0,
+      "totalTimeWatched": 1.03,
+      "averageTimeWatched": 3.1,
+      "reach": 19
+     }
+    },
+    {
+     "texto": "Las 5 acciones del IBEX 35 con más rentabilidad por dividendo en 2026: Logista 5",
+     "fecha": "2026-11-28T18:45:42.603Z",
+     "enlace": "https://www.instagram.com/reel/DgS7OclMa9M/",
+     "metricas": {
+      "reactions": 1,
+      "comments": 0,
+      "engagementRate": 0.98,
+      "views": 108,
+      "shares": 0,
+      "saves": 0,
+      "totalTimeWatched": 12.65,
+      "averageTimeWatched": 7.37,
+      "reach": 102
+     }
+    },
+    {
+     "texto": "IBEX 35 hoy: +1,72% y +2,7% en la semana. Tres claves del viernes 27 de noviembr",
+     "fecha": "2026-11-27T17:25:55.002Z",
+     "enlace": "https://www.instagram.com/reel/DgQNfaYhQCM/",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 0,
+      "shares": 0,
+      "saves": 0,
+      "totalTimeWatched": 0,
+      "averageTimeWatched": 0,
+      "reach": 0
+     }
+    },
+    {
+     "texto": "IBEX 35 hoy: +2,26% y recupera los 19.000. Tres claves del jueves 26 de noviembr",
+     "fecha": "2026-11-26T17:23:29.199Z",
+     "enlace": "https://www.instagram.com/reel/DgNoad1MRBr/",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 0,
+      "shares": 0,
+      "saves": 0,
+      "totalTimeWatched": 0,
+      "averageTimeWatched": 0,
+      "reach": 0
+     }
+    },
+    {
+     "texto": "Cómo leer un informe de resultados: seis cifras en orden (ventas, EBITDA, benefi",
+     "fecha": "2026-11-26T09:24:44.505Z",
+     "enlace": "https://www.instagram.com/reel/DgMxoFnsOQr/",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 2,
+      "shares": 0,
+      "saves": 0,
+      "totalTimeWatched": 0.09,
+      "averageTimeWatched": 2.74,
+      "reach": 2
+     }
+    },
+    {
+     "texto": "IBEX 35 hoy: -2% y mínimos desde junio. Tres claves del miércoles 25 de noviembr",
+     "fecha": "2026-11-25T17:24:00.399Z",
+     "enlace": "https://www.instagram.com/reel/DgLDrdJRGMv/",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 0,
+      "shares": 0,
+      "saves": 0,
+      "totalTimeWatched": 0,
+      "averageTimeWatched": 0,
+      "reach": 0
+     }
+    },
+    {
+     "texto": "El IBEX 35 en un minuto: 35 empresas elegidas por liquidez y tamaño, que pesan s",
+     "fecha": "2026-11-25T14:46:40.646Z",
+     "enlace": "https://www.instagram.com/reel/DgKxqrxSEwP/",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 4,
+      "shares": 0,
+      "saves": 0,
+      "totalTimeWatched": 0.06,
+      "averageTimeWatched": 0.91,
+      "reach": 4
+     }
+    },
+    {
+     "texto": "Los seis bancos del IBEX 35 comparados con sus resultados hasta septiembre de 20",
+     "fecha": "2026-11-25T09:34:33.087Z",
+     "enlace": "https://www.instagram.com/reel/DgKN9Brhy6W/",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 8,
+      "shares": 0,
+      "saves": 0,
+      "totalTimeWatched": 0.15,
+      "averageTimeWatched": 1.28,
+      "reach": 7
+     }
+    },
+    {
+     "texto": "IBEX 35 hoy: -0,86% y mantiene los 19.000. Tres claves del martes 24 de noviembr",
+     "fecha": "2026-11-24T17:32:14.576Z",
+     "enlace": "https://www.instagram.com/reel/DgIf14cAaPp/",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 10,
+      "shares": 0,
+      "saves": 0,
+      "totalTimeWatched": 0.21,
+      "averageTimeWatched": 1.24,
+      "reach": 10
+     }
+    },
+    {
+     "texto": "Los dividendos del IBEX 35 ya anunciados de aquí a junio de 2027: Grifols, IAG, ",
+     "fecha": "2026-11-24T14:37:09.477Z",
+     "enlace": "https://www.instagram.com/reel/DgILyjvE6Tl/",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 54,
+      "shares": 0,
+      "saves": 0,
+      "totalTimeWatched": 2.97,
+      "averageTimeWatched": 3.71,
+      "reach": 48
+     }
+    },
+    {
+     "texto": "Inditex antes de sus resultados del 2 de diciembre: 2.980 millones de beneficio ",
+     "fecha": "2026-11-24T14:14:29.782Z",
+     "enlace": "https://www.instagram.com/reel/DgIJMX-gKWc/",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 4,
+      "shares": 0,
+      "saves": 0,
+      "totalTimeWatched": 0.11,
+      "averageTimeWatched": 1.65,
+      "reach": 4
+     }
+    },
+    {
+     "texto": "IBEX 35 hoy: +1,63% y recupera los 19.000. Tres claves del lunes 23 de noviembre",
+     "fecha": "2026-11-23T17:27:03.769Z",
+     "enlace": "https://www.instagram.com/reel/DgF6Qd2gHfv/",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 1,
+      "shares": 0,
+      "saves": 0,
+      "totalTimeWatched": 0.42,
+      "averageTimeWatched": 25.15,
+      "reach": 1
+     }
+    },
+    {
+     "texto": "📅 Calendario de resultados: semana del 23 al 27 de noviembre de 2026.",
+     "fecha": "2026-11-22T17:10:27.413Z",
+     "enlace": "https://www.instagram.com/reel/DgDTvynjex6/",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 0,
+      "shares": 0,
+      "saves": 0,
+      "totalTimeWatched": 0,
+      "averageTimeWatched": 0,
+      "reach": 0
+     }
+    },
+    {
+     "texto": "IBEX 35 hoy: -1,63% y la peor semana desde marzo (-5,7%). Tres claves del vierne",
+     "fecha": "2026-11-20T17:24:46.573Z",
+     "enlace": "https://www.instagram.com/reel/Df-Lp1NEnws/",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 32,
+      "shares": 0,
+      "saves": 0,
+      "totalTimeWatched": 2.39,
+      "averageTimeWatched": 4.77,
+      "reach": 29
+     }
+    },
+    {
+     "texto": "IBEX 35 hoy: -0,97% y cuarta caída seguida. Tres claves del jueves 19 de noviemb",
+     "fecha": "2026-11-19T17:24:19.027Z",
+     "enlace": "https://www.instagram.com/reel/Df7m8vgjzpG/",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 0,
+      "shares": 0,
+      "saves": 0,
+      "totalTimeWatched": 0,
+      "averageTimeWatched": 0,
+      "reach": 0
+     }
+    },
+    {
+     "texto": "IBEX 35 hoy: -1,28% y tercera caída seguida. Tres claves del miércoles 18 de nov",
+     "fecha": "2026-11-18T17:26:23.995Z",
+     "enlace": "https://www.instagram.com/reel/Df5CNwXFPvq/",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 0,
+      "shares": 0,
+      "saves": 0,
+      "totalTimeWatched": 0,
+      "averageTimeWatched": 0,
+      "reach": 0
+     }
+    },
+    {
+     "texto": "IBEX 35 hoy: -1,61% y solo 4 valores al alza. Tres claves del martes 17 de novie",
+     "fecha": "2026-11-17T17:21:00.549Z",
+     "enlace": "https://www.instagram.com/reel/Df2c-IrmeKL/",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 0,
+      "shares": 0,
+      "saves": 0,
+      "totalTimeWatched": 0,
+      "averageTimeWatched": 0,
+      "reach": 0
+     }
+    },
+    {
+     "texto": "IBEX 35 hoy: -0,37% y pierde los 20.000. Tres claves del lunes 16 de noviembre: ",
+     "fecha": "2026-11-16T17:31:04.346Z",
+     "enlace": "https://www.instagram.com/reel/Dfz5NrlFP4m/",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 34,
+      "shares": 0,
+      "saves": 0,
+      "totalTimeWatched": 2.08,
+      "averageTimeWatched": 3.67,
+      "reach": 31
+     }
+    },
+    {
+     "texto": "IBEX 35 hoy: +0,27%, de nuevo sobre los 20.000 y +3,4% en la semana. Tres claves",
+     "fecha": "2026-11-13T17:24:40.551Z",
+     "enlace": "https://www.instagram.com/reel/DfsKN4DkUjY/",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 56,
+      "shares": 0,
+      "saves": 0,
+      "totalTimeWatched": 0.79,
+      "averageTimeWatched": 0.87,
+      "reach": 54
+     }
+    },
+    {
+     "texto": "Acciona Energía publica su informe de tendencias hasta septiembre (una actualiza",
+     "fecha": "2026-11-13T10:21:19.958Z",
+     "enlace": "https://www.instagram.com/reel/DfrZxXiAli1/",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 2,
+      "shares": 0,
+      "saves": 0,
+      "totalTimeWatched": 0.02,
+      "averageTimeWatched": 0.65,
+      "reach": 2
+     }
+    },
+    {
+     "texto": "Merlin Properties eleva su FFO (beneficio operativo recurrente) un 11,9% hasta s",
+     "fecha": "2026-11-12T22:36:08.104Z",
+     "enlace": "https://www.instagram.com/reel/DfqI3mBDzNy/",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 11,
+      "shares": 0,
+      "saves": 0,
+      "totalTimeWatched": 0.42,
+      "averageTimeWatched": 2.49,
+      "reach": 10
+     }
+    },
+    {
+     "texto": "Acciona publica su informe de tendencias del 3T26 (una actualización de negocio,",
+     "fecha": "2026-11-12T22:27:27.333Z",
+     "enlace": "https://www.instagram.com/reel/DfqH8aPm07z/",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 17,
+      "shares": 0,
+      "saves": 0,
+      "totalTimeWatched": 0.59,
+      "averageTimeWatched": 2.22,
+      "reach": 14
+     }
+    },
+    {
+     "texto": "IBEX 35 hoy: -0,31% y pierde los 20.000. Tres claves del jueves 12 de noviembre:",
+     "fecha": "2026-11-12T19:51:58.987Z",
+     "enlace": "https://www.instagram.com/reel/Dfp2D8xAihc/",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 0,
+      "shares": 0,
+      "saves": 0,
+      "totalTimeWatched": 0,
+      "averageTimeWatched": 0,
+      "reach": 0
+     }
+    },
+    {
+     "texto": "Telefónica vuelve a beneficios: gana 464 M€ hasta septiembre, frente a pérdidas ",
+     "fecha": "2026-11-12T10:13:37.763Z",
+     "enlace": "https://www.instagram.com/reel/Dfo0FlUCfLx/",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 9,
+      "shares": 0,
+      "saves": 0,
+      "totalTimeWatched": 0.18,
+      "averageTimeWatched": 1.35,
+      "reach": 8
+     }
+    },
+    {
+     "texto": "ACS gana 789 M€ hasta septiembre, un 20,5% más; sin extraordinarios, el benefici",
+     "fecha": "2026-11-11T22:24:37.244Z",
+     "enlace": "https://www.instagram.com/reel/Dfniy2nk6W4/",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 20,
+      "shares": 0,
+      "saves": 0,
+      "totalTimeWatched": 0.32,
+      "averageTimeWatched": 1.02,
+      "reach": 17
+     }
+    },
+    {
+     "texto": "IBEX 35 hoy: +0,46% y de nuevo sobre los 20.000, en plena huelga general. Tres c",
+     "fecha": "2026-11-11T17:25:07.283Z",
+     "enlace": "https://www.instagram.com/reel/DfnArVlDLhg/",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 0,
+      "shares": 0,
+      "saves": 0,
+      "totalTimeWatched": 0,
+      "averageTimeWatched": 0,
+      "reach": 0
+     }
+    },
+    {
+     "texto": "IBEX 35 hoy: +0,98%; tocó los 20.000 y cedió tras la inflación de EE. UU. Tres c",
+     "fecha": "2026-11-10T17:24:42.261Z",
+     "enlace": "https://www.instagram.com/reel/Dfkb1aykbqk/",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 0,
+      "shares": 0,
+      "saves": 0,
+      "totalTimeWatched": 0,
+      "averageTimeWatched": 0,
+      "reach": 0
+     }
+    },
+    {
+     "texto": "IBEX 35 hoy: +1,93% y 33 valores al alza. Tres claves del lunes 9 de noviembre: ",
+     "fecha": "2026-11-09T17:20:20.029Z",
+     "enlace": "https://www.instagram.com/reel/Dfh2iovk2Ef/",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 0,
+      "shares": 0,
+      "saves": 0,
+      "totalTimeWatched": 0,
+      "averageTimeWatched": 0,
+      "reach": 0
+     }
+    },
+    {
+     "texto": "Cellnex más que duplica su flujo de caja libre hasta septiembre: 474 M€, frente ",
+     "fecha": "2026-11-07T22:22:39.061Z",
+     "enlace": "https://www.instagram.com/reel/DfdPjOfDsdQ/",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 0,
+      "shares": 0,
+      "saves": 0,
+      "totalTimeWatched": 0,
+      "averageTimeWatched": 0,
+      "reach": 0
+     }
+    },
+    {
+     "texto": "IBEX 35 hoy: -0,60% por las tecnológicas, pero su mejor semana desde abril (+3,8",
+     "fecha": "2026-11-07T08:23:35.496Z",
+     "enlace": "https://www.instagram.com/reel/DfbvhWOjBP8/",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 0,
+      "shares": 0,
+      "saves": 0,
+      "totalTimeWatched": 0,
+      "averageTimeWatched": 0,
+      "reach": 0
      }
     }
    ],
