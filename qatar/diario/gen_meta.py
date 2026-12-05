@@ -4,8 +4,22 @@
 import json, sys, os, re
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 from comun import *
-D = sys.argv[1]; I = json.load(open(f"{D}/info.json")); T = dict(json.load(open(f"{D}/times.json")))
+D = sys.argv[1]; I = json.load(open(f"{D}/info.json")); T = dict(json.load(open(f"{D}/times.json"))) if os.path.exists(f"{D}/times.json") else {}
 slug = f"bolsa-{I['fecha']}"; F = I["fecha"]
+import datetime as dt
+# Plan de crecimiento (Daniel, 5-dic-2026): vídeo largo solo los jueves (resumen semanal); de domingo a miércoles solo Shorts.
+VIDEO = os.path.exists(f"{D}/video-bolsa-{F}-qatar.mp4")
+SEMANAL = VIDEO and json.load(open(f"{D}/video.json")).get("semanal", False) if os.path.exists(f"{D}/video.json") else False
+d0 = dt.date.fromisoformat(F); jueves = d0 - dt.timedelta(days=(d0.weekday() - 3) % 7 or 7)  # jueves anterior (resumen semanal ya subido)
+SLUG_VIDEO = slug if VIDEO else f"bolsa-{jueves.isoformat()}"
+MESES_RE = "يناير|فبراير|مارس|أبريل|أغسطس|إبريل|مايو|يونيو|يوليو|سبتمبر|أكتوبر|نوفمبر|ديسمبر"
+def gancho_ok(t, campo):
+    """Títulos con gancho (plan del 5-dic-2026): la fecha no va en los primeros 30 caracteres ni el título empieza con «بورصة قطر اليوم»."""
+    ini = t[:30]
+    assert not t.startswith("بورصة قطر اليوم") and not re.search(rf"\d{{1,2}} ({MESES_RE})", ini), \
+        f"{campo}: el título debe empezar con el gancho (cifra o frase fuerte), no con la fecha: {t}"
+gancho_ok(I["titulo_short"], "titulo_short")
+if VIDEO: gancho_ok(I["titulo"], "titulo")
 mmss = lambda s: f"{int(s) // 60}:{int(s) % 60:02d}"
 AVISO = f"""إخلاء مسؤولية مهم
 • أعدّته قناة Qatar AI Stocks (أسهم قطر بالذكاء الاصطناعي) في {I['elaborado']} (بتوقيت الدوحة) ببيانات جلسة {I['fecha_txt']}، ويُنشر بعد إغلاق كل يوم تداول.
@@ -15,13 +29,14 @@ AVISO = f"""إخلاء مسؤولية مهم
 • تضارب المصالح: لا تملك القناة ولا معدّوها مراكز في الأسهم المذكورة، ولا يتلقون أي مقابل من الشركات، ولم يُرسل المحتوى إلى أي شركة قبل نشره.
 • المخاطر: الاستثمار في الأسهم ينطوي على مخاطر قد تصل إلى خسارة رأس المال كاملًا، والأداء السابق لا يضمن النتائج المستقبلية. قد تحتوي البيانات على أخطاء، فتحقق منها في مصادرها الأصلية.
 • الإنتاج: النص والرسوم والصوت (صوت اصطناعي) من إعداد أدوات الذكاء الاصطناعي، ومراجعة مع المصادر المذكورة."""
-cap = "\n".join(f"{mmss(T[k]) if i else '0:00'} {t}" for i, (k, t) in enumerate(I["capitulos"]))
+cap = "\n".join(f"{mmss(T[k]) if i else '0:00'} {t}" for i, (k, t) in enumerate(I["capitulos"])) if VIDEO else ""
 CTA_TXT = CTA_DESC + "\n\n" if cta_activa() else ""  # campaña de comentarios y suscripción, 8 al 22-nov-2026 (ver comun.py)
 desc = (f"{CTA_TXT}{I['resumen']}\n\n" + "\n\n".join("• " + c for c in I["claves"]) +
         f"\n\nالفصول\n{cap}\n\nالمصادر: {I['fuentes']}. لا نملك مراكز في الأسهم المذكورة.\n\n{AVISO}\n\n{I['hashtags']}\n\nاشترك في القناة: {CANAL}")
-assert len(I["titulo"]) <= 100 and "<" not in desc and ">" not in desc and len(desc) < 5000, (len(I["titulo"]), len(desc))
-json.dump({"title": I["titulo"], "description": desc, "tags": I["tags"], "language": "ar", "privacy": "public"}, open(f"{D}/meta-youtube-{F}-qatar.json", "w"), ensure_ascii=False, indent=1)
-sd = (f"{CTA_TXT}{I['resumen']}\nالفيديو الكامل (الأخبار والتحليل الأساسي والفني): {{video:{slug}}}\n"
+assert not VIDEO or len(I["titulo"]) <= 100 and "<" not in desc and ">" not in desc and len(desc) < 5000, (len(I["titulo"]), len(desc))
+if VIDEO: json.dump({"title": I["titulo"], "description": desc, "tags": I["tags"], "language": "ar", "privacy": "public"}, open(f"{D}/meta-youtube-{F}-qatar.json", "w"), ensure_ascii=False, indent=1)
+sd = (f"{CTA_TXT}{I['resumen']}\n" + (f"الفيديو الكامل (الأخبار والتحليل الأساسي والفني): {{video:{slug}}}\n" if VIDEO else
+       f"ملخص الأسبوع الكامل (فيديو كل خميس): {{video:{SLUG_VIDEO}}}\n") +
       f"المصادر: {I['fuentes']}. أعدّته Qatar AI Stocks في {I['elaborado']} (بتوقيت الدوحة). محتوى تعليمي وإعلامي فقط ولا يُعد نصيحة استثمارية. "
       f"التحليل الفني بيانات وليس إشارات شراء أو بيع. لا نملك مراكز في الأسهم المذكورة. الاستثمار ينطوي على مخاطر.\nاشترك في القناة: {CANAL}\n#Shorts #أسهم_قطر #بورصة_قطر #قطر")
 assert len(I["titulo_short"]) <= 100 and len(sd) < 5000
@@ -42,7 +57,7 @@ open(f"{D}/post-threads-{F}-qatar.txt", "w").write(th_post)
 CL = list(I["claves"])
 while True:  # LinkedIn admite ~3000 caracteres: con el vídeo de 5 min hay más claves técnicas; se quitan desde la penúltima hasta que quepa
     li = (f"أسهم قطر | ملخص جلسة بورصة قطر {I['fecha_txt']}\n\n{I['resumen']}\n\n" + "\n\n".join("• " + c for c in CL) +
-          f"\n\n▶️ الفيديو الكامل (5 دقائق): {{youtube}}\n{canal_linea}\n\n"
+          (f"\n\n▶️ ملخص الأسبوع الكامل: {{youtube}}\n{canal_linea}\n\n" if SEMANAL else f"\n\n▶️ الفيديو الكامل (5 دقائق): {{youtube}}\n{canal_linea}\n\n" if VIDEO else f"\n\n▶️ الفيديو: {{youtube}}\n{canal_linea}\n\n") +
           f"المصادر: {I['fuentes']}.\nمحتوى تعليمي وإعلامي فقط ولا يُعد نصيحة استثمارية. التحليل الفني يصف بيانات وليس إشارات شراء أو بيع. لا نملك مراكز في الأسهم المذكورة. الاستثمار ينطوي على مخاطر.\n\n" + I["hashtags"])
     if len(li.replace("{youtube}", "https://youtu.be/XXXXXXXXXXX")) <= 2950 or len(CL) <= 2: break
     CL.pop(-2)
@@ -51,15 +66,39 @@ open(f"{D}/post-linkedin-{F}-qatar.txt", "w").write(li)
 tk = f"{I['tiktok']}\n{canal_linea}\nمحتوى تعليمي وإعلامي فقط ولا يُعد نصيحة استثمارية. لا نملك مراكز في الأسهم المذكورة. الاستثمار ينطوي على مخاطر.\n{I['hashtags_short']}"
 open(f"{D}/post-tiktok-{F}-qatar.txt", "w").write(tk); open(f"{D}/post-instagram-{F}-qatar.txt", "w").write(tk)
 tg = (f"📊 أسهم قطر | بورصة قطر {I['fecha_txt']}\n\n{I['resumen']}\n\n" + "\n".join("• " + c for c in I["claves_cortas"]) +
-      f"\n\n▶️ الفيديو الكامل: {{youtube}}\n{canal_linea}\n\nمحتوى تعليمي وليس نصيحة استثمارية. لا نملك مراكز في الأسهم المذكورة.")
+      f"\n\n▶️ {'الفيديو الكامل' if VIDEO else 'الفيديو'}: {{youtube}}\n{canal_linea}\n\nمحتوى تعليمي وليس نصيحة استثمارية. لا نملك مراكز في الأسهم المذكورة.")
 open(f"{D}/post-telegram-{F}-qatar.txt", "w").write(tg)
 
-# Miniatura 1280x720: la fecha de la sesión en destacado y el cierre de los dos índices
+def accion_meta():
+    """Short «سهم اليوم» (plan del 5-dic-2026): short-accion-<fecha>-qatar.mp4 + info.json "accion" {titulo, resumen, tiktok, ticker}
+    -> meta-accion-<fecha>-qatar.json y post-tiktok/instagram-accion-<fecha>-qatar.txt (encolar.sh: cola-qa/accion-<fecha>-short/)."""
+    A_ = I.get("accion")
+    if not A_ or not os.path.exists(f"{D}/short-accion-{F}-qatar.mp4"): return
+    gancho_ok(A_["titulo"], "accion.titulo"); assert len(A_["titulo"]) <= 100
+    ad = (f"{A_['resumen']}\nملخص الجلسة: {{video:{slug}-short}}\n"
+          f"المصادر: {A_.get('fuentes', I['fuentes'])}. أعدّته Qatar AI Stocks في {I['elaborado']} (بتوقيت الدوحة). محتوى تعليمي وإعلامي فقط ولا يُعد نصيحة استثمارية. "
+          f"التحليل الفني بيانات وليس إشارات شراء أو بيع. لا نملك مراكز في الأسهم المذكورة. الاستثمار ينطوي على مخاطر.\nاشترك في القناة: {CANAL}\n#Shorts #أسهم_قطر #بورصة_قطر #{A_['nombre'].replace(' ', '_')}")
+    assert len(ad) < 5000 and "<" not in ad and ">" not in ad
+    json.dump({"title": A_["titulo"], "description": ad, "tags": [A_["nombre"], A_.get("ticker", "")] + I["tags"][:5] + ["Shorts"], "language": "ar", "privacy": "public"},
+              open(f"{D}/meta-accion-{F}-qatar.json", "w"), ensure_ascii=False, indent=1)
+    tk_ = f"{A_['tiktok']}\n{canal_linea}\nمحتوى تعليمي وإعلامي فقط ولا يُعد نصيحة استثمارية. لا نملك مراكز في الأسهم المذكورة. الاستثمار ينطوي على مخاطر.\n{I['hashtags_short']}"
+    open(f"{D}/post-tiktok-accion-{F}-qatar.txt", "w").write(tk_); open(f"{D}/post-instagram-accion-{F}-qatar.txt", "w").write(tk_)
+    print("ok accion", A_["titulo"])
+
+
+# Miniatura 1280x720 (solo si hay vídeo largo). Con "gancho" en info.json → miniatura: la frase gancho en grande en la franja dorada
+# y la fecha pequeña (plan del 5-dic-2026); sin él, el formato antiguo con la fecha en destacado.
+if not VIDEO:
+    print("ok (solo Short)", slug, "x", largo_x(x.replace("{youtube}", "https://youtu.be/XXXXXXXXXXX"))); accion_meta(); sys.exit()
 th = I["miniatura"]; f = fig(1280, 720)
 TT = lambda x, y, s, c, fs, w="bold", ha="right", **k: f.text(x, y, ar(s), color=c, fontsize=fs, weight=w, ha=ha, **k)
 f.patches.append(plt.Rectangle((0, 0.70), 1.0, 0.30, transform=f.transFigure, color=GOLD, figure=f))
-TT(0.955, 0.905, "بورصة قطر · جلسة", BG, 26, va="center")
-TT(0.955, 0.775, th["fecha"], BG, 50, va="center")
+if th.get("gancho"):
+    TT(0.955, 0.905, "بورصة قطر · " + th["fecha"], BG, 24, va="center")
+    TT(0.955, 0.785, th["gancho"], BG, 58 if len(th["gancho"]) <= 22 else 46, va="center")
+else:
+    TT(0.955, 0.905, "بورصة قطر · جلسة", BG, 26, va="center")
+    TT(0.955, 0.775, th["fecha"], BG, 50, va="center")
 for i, (nom, big, c) in enumerate(th["indices"]):
     xx = 0.955 - i * 0.47
     TT(xx, 0.56, nom, MUTED, 28)
@@ -69,4 +108,5 @@ TT(0.955, 0.17, th["sub"], FG, 28)
 TT(0.955, 0.05, th["pie"], BLUE, 22)
 p = f"{D}/miniatura-{F}-qatar.png"; f.savefig(p, dpi=100, facecolor=BG); plt.close(f)
 im = Image.open(p).convert("RGBA"); lg = Image.open(LOGO).convert("RGBA").resize((190, 190), Image.LANCZOS); im.alpha_composite(lg, (25, 12)); im.convert("RGB").save(p)
+accion_meta()
 print("ok", slug, "desc", len(desc), "li", len(li), "x", largo_x(x.replace("{youtube}", "https://youtu.be/XXXXXXXXXXX")))

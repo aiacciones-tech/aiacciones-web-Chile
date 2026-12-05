@@ -141,18 +141,45 @@ def amplitud(D, extra=None):
             "grandes": [fila(t, v) for t, v in g]}
 
 
-def movers(D, extra=None):
+def movers(D, extra=None, campo="change"):
+    """5 que más suben y 5 que más bajan entre los valores líquidos. campo="Perf.W" da los de la semana (vídeo semanal de los jueves)."""
     nom = dict(NOMBRES, **(extra or {}))
-    L = sorted([(v["change"], k.split(":")[1], v["exchange"]) for k, v in D.get("acciones", {}).items()
-                if v.get("change") is not None and (v.get("Value.Traded") or 0) >= MIN_VALOR])
+    L = sorted([(v[campo], k.split(":")[1], v["exchange"]) for k, v in D.get("acciones", {}).items()
+                if v.get(campo) is not None and (v.get("Value.Traded") or 0) >= MIN_VALOR])
     f = lambda x: {"ticker": x[1], "mercado": x[2], "nombre": nom.get(x[1], x[1]), "cambio": round(x[0], 2)}
     return [f(x) for x in L[::-1][:5]], [f(x) for x in L[:5]]
 
 
-def calc(D, extra=None):
+VALOR_ACCION = 5e6  # «la acción del día»: solo valores con más de 5 millones de riales negociados (si no hay ninguno, basta 1 millón)
+
+
+def accion_del_dia(D, extra=None):
+    """Candidata al Short «سهم اليوم» (Daniel, 5-dic-2026): el valor líquido con el mayor movimiento absoluto del día,
+    con sus técnicos del escáner. La rutina puede elegir otro (p. ej. uno con noticia) si lo explica."""
+    nom = dict(NOMBRES, **(extra or {}))
+    acc = [(k.split(":")[1], v) for k, v in D.get("acciones", {}).items() if v.get("change") is not None and v.get("close")]
+    for minimo in (VALOR_ACCION, MIN_VALOR):
+        L = [(t, v) for t, v in acc if (v.get("Value.Traded") or 0) >= minimo]
+        if L: break
+    if not L: return None
+    t, v = max(L, key=lambda x: abs(x[1]["change"]))
+    r1 = lambda x: None if x is None else round(x, 1)
+    return {"ticker": t, "nombre": nom.get(t, t), "cierre": v["close"], "cambio": round(v["change"], 2),
+            "valor_negociado_qar": round(v.get("Value.Traded") or 0), "rsi": r1(v.get("RSI")),
+            "vs_sma50": r1(v["close"] / v["SMA50"] * 100 - 100) if v.get("SMA50") else None,
+            "vs_sma200": r1(v["close"] / v["SMA200"] * 100 - 100) if v.get("SMA200") else None,
+            "vs_max52": r1(v["close"] / v["price_52_week_high"] * 100 - 100) if v.get("price_52_week_high") else None,
+            "vs_min52": r1(v["close"] / v["price_52_week_low"] * 100 - 100) if v.get("price_52_week_low") else None,
+            "perf_semana": r1(v.get("Perf.W")), "perf_1m": r1(v.get("Perf.1M")), "perf_ytd": r1(v.get("Perf.YTD")), "sector": v.get("sector")}
+
+
+def calc(D, extra=None, semanal=False):
     R = {k: calc_indice(D, k) for k in ("qe",)}
     A = {k: R[k][1] for k in R}; R = {k: R[k][0] for k in R}
     R["mejores"], R["peores"] = movers(D, extra)
+    R["mejores_semana"], R["peores_semana"] = movers(D, extra, "Perf.W")
+    if semanal: R["mejores"], R["peores"] = R["mejores_semana"], R["peores_semana"]
+    R["accion_dia"] = accion_del_dia(D, extra)
     R["amplitud"] = amplitud(D, extra)
     R["fecha"] = R["qe"]["fecha"]
     R["contexto"] = {k: {"close": v.get("close"), "change": None if v.get("change") is None else round(v["change"], 2)} for k, v in D.get("tv", {}).items()}
