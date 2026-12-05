@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-05T13:24:34.746336+00:00",
- "dias": 90,
+ "generado": "2026-12-05T14:01:16.005917+00:00",
+ "dias": 28,
  "scope": "https://www.googleapis.com/auth/youtube",
  "canal": {
   "id": "UCRU3n034y5dJBEGnhAKjhfQ",
@@ -11,11 +11,54 @@
   "keywords": "\"الأسهم الأمريكية\" \"وول ستريت\" \"السوق الأمريكي\" ناسداك \"داو جونز\" \"إس آند بي 500\" \"راسل 2000\" \"الاستثمار في الأسهم\" \"الاستثمار الحلال\" \"أسهم حلال\" \"صناديق المؤشرات\" ETF \"الاستثمار للمبتدئين\" الفيدرالي \"نتائج الشركات\" \"الاستثمار من السعودية\" \"الاستثمار من الإمارات\" \"US stocks Arabic\" \"Wall Street Arabic\" \"halal investing\" Nasdaq \"S&P 500\" \"Dow Jones\" \"Russell 2000\"",
   "suscriptores": 3,
   "vistas": 1315,
-  "num_videos": 67,
+  "num_videos": 68,
   "creado": "2026-11-08T19:45:45.050412Z",
-  "playlists": []
+  "playlists": [
+   {
+    "titulo": "وول ستريت في دقيقة | Shorts",
+    "videos": 8
+   },
+   {
+    "titulo": "التقرير اليومي لوول ستريت | ناسداك وإس آند بي 500 وداو جونز",
+    "videos": 20
+   }
+  ]
  },
  "videos": [
+  {
+   "id": "ODgVNDvpDuc",
+   "titulo": "سهم مايكروسوفت = 23 سنة من الأرباح؟ #Shorts",
+   "fecha": "2026-12-05T13:46:42Z",
+   "seg": 40,
+   "vistas": 1,
+   "megusta": 0,
+   "comentarios": 0,
+   "privacidad": "public",
+   "ninos": false,
+   "idioma": "ar",
+   "idioma_audio": "ar",
+   "categoria": "27",
+   "etiquetas": 9,
+   "desc_len": 713,
+   "desc_inicio": "الحلقة الثالثة من سلسلة «التحليل الأساسي ببساطة»: مكرر الربحية، التاريخي والمستقبلي، وكيف تحسبه من ربحية السهم وتقرؤه وتقارنه، على الأرقام الحقيقية لشركة مايكروسوفت في الربع الأول من سنتها المالية 202"
+  },
+  {
+   "id": "_DOGX2lZeTU",
+   "titulo": "كم سنة من الأرباح تدفع؟ مكرر الربحية بأرقام مايكروسوفت | التحليل الأساسي ببساطة 3",
+   "fecha": "2026-12-05T13:46:42Z",
+   "seg": 330,
+   "vistas": 0,
+   "megusta": 0,
+   "comentarios": 0,
+   "privacidad": "public",
+   "ninos": false,
+   "idioma": "ar",
+   "idioma_audio": "ar",
+   "categoria": "27",
+   "etiquetas": 16,
+   "desc_len": 2142,
+   "desc_inicio": "الحلقة الثالثة من سلسلة «التحليل الأساسي ببساطة»: مكرر الربحية، التاريخي والمستقبلي، وكيف تحسبه من ربحية السهم وتقرؤه وتقارنه، على الأرقام الحقيقية لشركة مايكروسوفت في الربع الأول من سنتها المالية 202"
+  },
   {
    "id": "vE2eWCwBduc",
    "titulo": "وول ستريت اليوم (4 ديسمبر 2026): أوبن إيه آي تضغط على التكنولوجيا وإنفيديا -7.81% وناسداك 100 -2.59%",
@@ -38,7 +81,7 @@
    "titulo": "وول ستريت 4 ديسمبر 2026: إنفيديا وأوراكل تهبطان والوظائف تخيّب #Shorts",
    "fecha": "2026-12-04T22:16:47Z",
    "seg": 54,
-   "vistas": 19,
+   "vistas": 18,
    "megusta": 0,
    "comentarios": 0,
    "privacidad": "public",
@@ -1157,41 +1200,1116 @@
   }
  ],
  "analytics": {
-  "total": null,
-  "dia": null,
-  "video": null,
-  "trafico": null,
-  "trafico_tipo": null,
-  "tipo": null,
-  "pais": null,
-  "demografia": null,
-  "dispositivo": null,
-  "busquedas": null,
-  "sugeridos": null,
+  "total": {
+   "cols": [
+    "views",
+    "estimatedMinutesWatched",
+    "averageViewDuration",
+    "averageViewPercentage",
+    "subscribersGained",
+    "subscribersLost",
+    "likes",
+    "shares",
+    "comments"
+   ],
+   "filas": [
+    [
+     1215,
+     123,
+     19,
+     18.47,
+     5,
+     2,
+     5,
+     1,
+     0
+    ]
+   ]
+  },
+  "dia": {
+   "cols": [
+    "day",
+    "views",
+    "estimatedMinutesWatched",
+    "subscribersGained",
+    "subscribersLost"
+   ],
+   "filas": [
+    [
+     "2026-11-07",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "2026-11-08",
+     6,
+     0,
+     0,
+     0
+    ],
+    [
+     "2026-11-09",
+     6,
+     0,
+     1,
+     0
+    ],
+    [
+     "2026-11-10",
+     6,
+     0,
+     0,
+     0
+    ],
+    [
+     "2026-11-11",
+     4,
+     0,
+     0,
+     0
+    ],
+    [
+     "2026-11-12",
+     8,
+     0,
+     0,
+     0
+    ],
+    [
+     "2026-11-13",
+     147,
+     14,
+     0,
+     0
+    ],
+    [
+     "2026-11-14",
+     15,
+     3,
+     0,
+     0
+    ],
+    [
+     "2026-11-15",
+     3,
+     0,
+     0,
+     0
+    ],
+    [
+     "2026-11-16",
+     58,
+     5,
+     1,
+     1
+    ],
+    [
+     "2026-11-17",
+     58,
+     5,
+     0,
+     0
+    ],
+    [
+     "2026-11-18",
+     33,
+     5,
+     0,
+     0
+    ],
+    [
+     "2026-11-19",
+     43,
+     5,
+     0,
+     0
+    ],
+    [
+     "2026-11-20",
+     59,
+     8,
+     0,
+     0
+    ],
+    [
+     "2026-11-21",
+     50,
+     19,
+     0,
+     0
+    ],
+    [
+     "2026-11-22",
+     27,
+     1,
+     2,
+     0
+    ],
+    [
+     "2026-11-23",
+     76,
+     8,
+     1,
+     0
+    ],
+    [
+     "2026-11-24",
+     213,
+     12,
+     0,
+     1
+    ],
+    [
+     "2026-11-25",
+     100,
+     9,
+     0,
+     0
+    ],
+    [
+     "2026-11-26",
+     23,
+     1,
+     0,
+     0
+    ],
+    [
+     "2026-11-27",
+     33,
+     5,
+     0,
+     0
+    ],
+    [
+     "2026-11-28",
+     31,
+     2,
+     0,
+     0
+    ],
+    [
+     "2026-11-29",
+     8,
+     2,
+     0,
+     0
+    ],
+    [
+     "2026-11-30",
+     17,
+     1,
+     0,
+     0
+    ],
+    [
+     "2026-12-01",
+     33,
+     1,
+     0,
+     0
+    ],
+    [
+     "2026-12-02",
+     158,
+     8,
+     0,
+     0
+    ]
+   ]
+  },
+  "video": {
+   "cols": [
+    "video",
+    "views",
+    "estimatedMinutesWatched",
+    "averageViewDuration",
+    "averageViewPercentage",
+    "subscribersGained",
+    "likes",
+    "shares",
+    "comments"
+   ],
+   "filas": [
+    [
+     "m0iwnAagkp8",
+     184,
+     12,
+     21,
+     48.65,
+     1,
+     0,
+     1,
+     0
+    ],
+    [
+     "Rz0TqDrZSTs",
+     130,
+     7,
+     25,
+     58.440000000000005,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Yo9-l2OEHRY",
+     129,
+     3,
+     6,
+     17.22,
+     0,
+     1,
+     0,
+     0
+    ],
+    [
+     "mTwKatBiBm4",
+     112,
+     9,
+     16,
+     41.64,
+     0,
+     1,
+     0,
+     0
+    ],
+    [
+     "dtkJU1Gd2nY",
+     58,
+     6,
+     14,
+     31.4,
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     "Li03ZScv8KA",
+     57,
+     3,
+     10,
+     24.31,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "cVc5SUn0Mzg",
+     57,
+     7,
+     17,
+     39.11,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "k_uGkJY4rsM",
+     57,
+     2,
+     12,
+     20.51,
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     "L-zU4VeVkVY",
+     56,
+     4,
+     13,
+     27.02,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "1aqONXmkDs0",
+     45,
+     1,
+     14,
+     37.19,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Cf5ZPSs2C7Y",
+     45,
+     6,
+     26,
+     57.830000000000005,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "wJu-iaFBx3U",
+     42,
+     4,
+     20,
+     44.7,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "tvt91rL3KlY",
+     38,
+     6,
+     17,
+     41.77,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "xyURRIApNbE",
+     38,
+     7,
+     22,
+     58.53,
+     0,
+     2,
+     0,
+     0
+    ],
+    [
+     "n-2MjMxix_M",
+     26,
+     1,
+     10,
+     29.160000000000004,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Ry1GYdGkgBs",
+     25,
+     1,
+     11,
+     25.45,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "XfWpzEB-ZKA",
+     25,
+     1,
+     9,
+     22.96,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Ee7Wl9_mSUc",
+     8,
+     0,
+     4,
+     9.55,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "3p9S_4Bg2kA",
+     7,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "rbGHHmuoITc",
+     6,
+     15,
+     114,
+     33.08,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "1G8T5VGgbPs",
+     5,
+     0,
+     1,
+     1.02,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "gKLKwrLm6Og",
+     5,
+     0,
+     13,
+     30.990000000000002,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "GdkUWEDpvC4",
+     4,
+     0,
+     11,
+     6.36,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "I2U_PKqjp-0",
+     4,
+     0,
+     4,
+     0.71,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "NnJJgK1Xhvw",
+     4,
+     0,
+     9,
+     1.6399999999999997,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "PeX-OL_3FTc",
+     4,
+     0,
+     17,
+     40.95,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "RoaaNDFXJXs",
+     4,
+     0,
+     16,
+     8.85,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "hU3GozeSL_U",
+     4,
+     1,
+     30,
+     14.360000000000001,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "GkJ5ANQOh0g",
+     3,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Gw4PYMkgyWE",
+     3,
+     4,
+     140,
+     22.3,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "MYBdYP-BE-Q",
+     3,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "p6ZSHspdIhw",
+     3,
+     0,
+     14,
+     2.53,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "99TOsr3AFR0",
+     2,
+     0,
+     15,
+     2.45,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Z64YIZAXGMk",
+     2,
+     0,
+     13,
+     2.43,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "bV3FfgcdP4o",
+     2,
+     0,
+     14,
+     2.4,
+     0,
+     1,
+     0,
+     0
+    ],
+    [
+     "kwqLNM5Qx4c",
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "vboONAPxHX0",
+     2,
+     0,
+     13,
+     2.22,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "w_Q5LNLFeL8",
+     2,
+     0,
+     15,
+     2.72,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "4dcpyeAL45w",
+     1,
+     0,
+     27,
+     13.37,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "4tTlt7Waifw",
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "WUDuqxaxqOc",
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "_MamKaBXrAc",
+     1,
+     0,
+     30,
+     5.24,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "_rnzSr8SX7s",
+     1,
+     1,
+     74,
+     13.37,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "baUJGCu-wIM",
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "ebegPrLDsNI",
+     1,
+     0,
+     13,
+     2.27,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "oC3DhIR9xOs",
+     1,
+     3,
+     188,
+     99.76,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "rzLH4m1qUIo",
+     1,
+     0,
+     2,
+     1.25,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "uCEVKW6eNGI",
+     1,
+     0,
+     13,
+     7.249999999999999,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "xAUMWLJibP8",
+     1,
+     0,
+     22,
+     3.74,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "xui9fWAbZjE",
+     1,
+     0,
+     11,
+     2.03,
+     0,
+     0,
+     0,
+     0
+    ]
+   ]
+  },
+  "trafico": {
+   "cols": [
+    "insightTrafficSourceType",
+    "views",
+    "estimatedMinutesWatched"
+   ],
+   "filas": [
+    [
+     "SHORTS",
+     1083,
+     77
+    ],
+    [
+     "YT_SEARCH",
+     84,
+     18
+    ],
+    [
+     "EXT_URL",
+     20,
+     9
+    ],
+    [
+     "RELATED_VIDEO",
+     16,
+     17
+    ],
+    [
+     "NO_LINK_OTHER",
+     3,
+     0
+    ],
+    [
+     "YT_OTHER_PAGE",
+     3,
+     0
+    ],
+    [
+     "PLAYLIST",
+     3,
+     0
+    ],
+    [
+     "SUBSCRIBER",
+     2,
+     0
+    ],
+    [
+     "YT_CHANNEL",
+     1,
+     0
+    ]
+   ]
+  },
+  "trafico_tipo": {
+   "cols": [
+    "creatorContentType",
+    "insightTrafficSourceType",
+    "views"
+   ],
+   "filas": [
+    [
+     "shorts",
+     "SHORTS",
+     1083
+    ],
+    [
+     "shorts",
+     "YT_SEARCH",
+     64
+    ],
+    [
+     "videoOnDemand",
+     "YT_SEARCH",
+     20
+    ],
+    [
+     "videoOnDemand",
+     "EXT_URL",
+     20
+    ],
+    [
+     "videoOnDemand",
+     "RELATED_VIDEO",
+     16
+    ],
+    [
+     "shorts",
+     "YT_OTHER_PAGE",
+     3
+    ],
+    [
+     "shorts",
+     "PLAYLIST",
+     3
+    ],
+    [
+     "videoOnDemand",
+     "NO_LINK_OTHER",
+     3
+    ],
+    [
+     "videoOnDemand",
+     "SUBSCRIBER",
+     2
+    ],
+    [
+     "videoOnDemand",
+     "YT_CHANNEL",
+     1
+    ]
+   ]
+  },
+  "tipo": {
+   "cols": [
+    "creatorContentType",
+    "views",
+    "estimatedMinutesWatched",
+    "averageViewDuration",
+    "averageViewPercentage",
+    "subscribersGained"
+   ],
+   "filas": [
+    [
+     "creatorContentTypeUnspecified",
+     0,
+     0,
+     0,
+     0,
+     2
+    ],
+    [
+     "shorts",
+     1153,
+     90,
+     16,
+     38.97,
+     3
+    ],
+    [
+     "videoOnDemand",
+     62,
+     33,
+     34,
+     8,
+     0
+    ]
+   ]
+  },
+  "pais": {
+   "cols": [
+    "country",
+    "views",
+    "estimatedMinutesWatched",
+    "subscribersGained"
+   ],
+   "filas": [
+    [
+     "DZ",
+     0,
+     0,
+     0
+    ],
+    [
+     "IQ",
+     0,
+     0,
+     0
+    ],
+    [
+     "JO",
+     0,
+     0,
+     0
+    ],
+    [
+     "MA",
+     0,
+     0,
+     0
+    ],
+    [
+     "SA",
+     0,
+     0,
+     0
+    ],
+    [
+     "YE",
+     0,
+     0,
+     0
+    ]
+   ]
+  },
+  "demografia": {
+   "cols": [
+    "ageGroup",
+    "gender",
+    "viewerPercentage"
+   ],
+   "filas": []
+  },
+  "dispositivo": {
+   "cols": [
+    "deviceType",
+    "views"
+   ],
+   "filas": [
+    [
+     "MOBILE",
+     1106
+    ],
+    [
+     "TABLET",
+     60
+    ],
+    [
+     "DESKTOP",
+     34
+    ],
+    [
+     "TV",
+     15
+    ]
+   ]
+  },
+  "busquedas": {
+   "cols": [
+    "insightTrafficSourceDetail",
+    "views"
+   ],
+   "filas": [
+    [
+     "وول ستريت",
+     3
+    ],
+    [
+     "حيدر العبدالله",
+     1
+    ],
+    [
+     "يغمش",
+     1
+    ]
+   ]
+  },
+  "sugeridos": {
+   "cols": [
+    "insightTrafficSourceDetail",
+    "views"
+   ],
+   "filas": [
+    [
+     "7GIPXcgPLnc",
+     2
+    ],
+    [
+     "GhLpHsCqByY",
+     2
+    ],
+    [
+     "VnzV4bGLNJA",
+     2
+    ],
+    [
+     "YD7XrZAR1zU",
+     2
+    ],
+    [
+     "d7fZ66D3d2o",
+     2
+    ],
+    [
+     "7uqqwQxREQA",
+     1
+    ],
+    [
+     "F7LsABjCvwI",
+     1
+    ],
+    [
+     "Gh9ipR6qt5Y",
+     1
+    ],
+    [
+     "K3BiXi8RgBU",
+     1
+    ],
+    [
+     "zteAseVAsmA",
+     1
+    ]
+   ]
+  },
   "suscrito": null,
   "impresiones": null,
   "retencion": {
-   "vE2eWCwBduc": null,
-   "RqDEFK-tws8": null,
-   "xAUMWLJibP8": null
+   "_DOGX2lZeTU": {
+    "cols": [
+     "elapsedVideoTimeRatio",
+     "audienceWatchRatio",
+     "relativeRetentionPerformance"
+    ],
+    "filas": []
+   },
+   "vE2eWCwBduc": {
+    "cols": [
+     "elapsedVideoTimeRatio",
+     "audienceWatchRatio",
+     "relativeRetentionPerformance"
+    ],
+    "filas": []
+   },
+   "RqDEFK-tws8": {
+    "cols": [
+     "elapsedVideoTimeRatio",
+     "audienceWatchRatio",
+     "relativeRetentionPerformance"
+    ],
+    "filas": []
+   }
   }
  },
  "errores": {
-  "total": "HTTP 403: {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"YouTube Analytics API has not been used in project 1049708915697 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/youtubeanalytics.googleapis.com/overview?project=1049708915697 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry.\",\n    \"err",
-  "dia": "HTTP 403: {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"YouTube Analytics API has not been used in project 1049708915697 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/youtubeanalytics.googleapis.com/overview?project=1049708915697 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry.\",\n    \"err",
-  "video": "HTTP 403: {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"YouTube Analytics API has not been used in project 1049708915697 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/youtubeanalytics.googleapis.com/overview?project=1049708915697 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry.\",\n    \"err",
-  "trafico": "HTTP 403: {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"YouTube Analytics API has not been used in project 1049708915697 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/youtubeanalytics.googleapis.com/overview?project=1049708915697 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry.\",\n    \"err",
-  "trafico_tipo": "HTTP 403: {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"YouTube Analytics API has not been used in project 1049708915697 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/youtubeanalytics.googleapis.com/overview?project=1049708915697 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry.\",\n    \"err",
-  "tipo": "HTTP 403: {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"YouTube Analytics API has not been used in project 1049708915697 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/youtubeanalytics.googleapis.com/overview?project=1049708915697 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry.\",\n    \"err",
-  "pais": "HTTP 403: {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"YouTube Analytics API has not been used in project 1049708915697 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/youtubeanalytics.googleapis.com/overview?project=1049708915697 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry.\",\n    \"err",
-  "demografia": "HTTP 403: {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"YouTube Analytics API has not been used in project 1049708915697 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/youtubeanalytics.googleapis.com/overview?project=1049708915697 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry.\",\n    \"err",
-  "dispositivo": "HTTP 403: {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"YouTube Analytics API has not been used in project 1049708915697 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/youtubeanalytics.googleapis.com/overview?project=1049708915697 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry.\",\n    \"err",
-  "busquedas": "HTTP 403: {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"YouTube Analytics API has not been used in project 1049708915697 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/youtubeanalytics.googleapis.com/overview?project=1049708915697 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry.\",\n    \"err",
-  "sugeridos": "HTTP 403: {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"YouTube Analytics API has not been used in project 1049708915697 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/youtubeanalytics.googleapis.com/overview?project=1049708915697 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry.\",\n    \"err",
-  "suscrito": "HTTP 403: {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"YouTube Analytics API has not been used in project 1049708915697 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/youtubeanalytics.googleapis.com/overview?project=1049708915697 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry.\",\n    \"err",
-  "impresiones": "HTTP 403: {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"YouTube Analytics API has not been used in project 1049708915697 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/youtubeanalytics.googleapis.com/overview?project=1049708915697 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry.\",\n    \"err",
-  "retencion_vE2eWCwBduc": "HTTP 403: {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"YouTube Analytics API has not been used in project 1049708915697 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/youtubeanalytics.googleapis.com/overview?project=1049708915697 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry.\",\n    \"err",
-  "retencion_RqDEFK-tws8": "HTTP 403: {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"YouTube Analytics API has not been used in project 1049708915697 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/youtubeanalytics.googleapis.com/overview?project=1049708915697 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry.\",\n    \"err",
-  "retencion_xAUMWLJibP8": "HTTP 403: {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"YouTube Analytics API has not been used in project 1049708915697 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/youtubeanalytics.googleapis.com/overview?project=1049708915697 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry.\",\n    \"err"
+  "suscrito": "HTTP 500: {\n  \"error\": {\n    \"code\": 500,\n    \"message\": \"An internal error has occurred.\",\n    \"errors\": [\n      {\n        \"message\": \"An internal error has occurred.\",\n        \"domain\": \"global\",\n        \"reason\": \"internalError\"\n      }\n    ]\n  }\n}\n",
+  "impresiones": "HTTP 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The query is not supported. Check the documentation at https://developers.google.com/youtube/analytics/v2/available_reports for a list of supported queries.\",\n    \"errors\": [\n      {\n        \"message\": \"The query is not supported. Check the documentation at https://developers.google.com/youtube/analytics/v2/available_reports for a list of supported q"
  }
 }
