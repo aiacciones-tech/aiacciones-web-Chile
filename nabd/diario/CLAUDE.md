@@ -31,8 +31,8 @@ coste y saldo de HeyGen (`saldo_antes`/`saldo_despues` de `avatar.json`). Si no 
 - Vídeos evergreen de búsqueda (2 por semana): van aparte, en `nabd/evergreen/` (no son parte de esta tarea).
 
 **Hora de publicación (Daniel, 5-dic-2026): mañana del Golfo.** `encolar.sh` ya NO sube al momento: deja el video y el Short en
-`espera-nabd/` de youtube-cola y termina enseguida («programado»). `liberar-Nabd.yml` sube el video a las ~7:30 de Riad (04:00 UTC) y el
-Short a las ~13:00 (09:45 UTC); Telegram y Buffer salen a esas horas. Por eso en el paso 7 **no** esperes resultado.json ni lances
+`espera-nabd/` de youtube-cola y termina enseguida («programado»). `liberar-Nabd.yml` (cada 20 min) sube cada pieza a su hora de `publicar.txt`: video 7:30 de Riad,
+Shorts 13:00, 16:45 y 21:00; Telegram y Buffer salen a esas horas. Por eso en el paso 7 **no** esperes resultado.json ni lances
 youtube-Nabd.yml modo=subir (eso lo publicaría de madrugada). En el resumen y en el correo del avatar pon «programado: video 7:30, Shorts
 13:00, 16:45 y 21:00 de Riad» y el enlace del canal (https://www.youtube.com/@nabdwallstreet) en lugar del enlace del video.
 
