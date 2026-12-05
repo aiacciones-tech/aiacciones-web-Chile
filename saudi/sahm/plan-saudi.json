@@ -1,0 +1,230 @@
+{
+ "_nota": "Orden de los Shorts «سهم X» (saudi/sahm/CLAUDE.md). Primero las acciones que la gente busca en YouTube (Analytics 1-nov a 4-dic-2026: سهم جرير، سابك، سهم الانماء، سهم ارامكو، تحليل سهم الراجحي، سهم معادن); después, por tamaño. Al terminar la vuelta se empieza otra. 'hechos' guarda fecha e ID de YouTube.",
+ "acciones": [
+  {
+   "id": "jarir",
+   "ticker": 4190,
+   "nombre": "جرير",
+   "nombre_completo": "جرير",
+   "latino": "Jarir",
+   "busqueda": "سهم جرير",
+   "hechos": []
+  },
+  {
+   "id": "sabic",
+   "ticker": 2010,
+   "nombre": "سابك",
+   "nombre_completo": "سابك",
+   "latino": "SABIC",
+   "busqueda": "سهم سابك",
+   "hechos": []
+  },
+  {
+   "id": "alinma",
+   "ticker": 1150,
+   "nombre": "الإنماء",
+   "nombre_completo": "مصرف الإنماء",
+   "latino": "Alinma Bank",
+   "busqueda": "سهم الإنماء",
+   "hechos": []
+  },
+  {
+   "id": "aramco",
+   "ticker": 2222,
+   "nombre": "أرامكو",
+   "nombre_completo": "أرامكو السعودية",
+   "latino": "Saudi Aramco",
+   "busqueda": "سهم أرامكو",
+   "hechos": []
+  },
+  {
+   "id": "alrajhi",
+   "ticker": 1120,
+   "nombre": "الراجحي",
+   "nombre_completo": "مصرف الراجحي",
+   "latino": "Al Rajhi Bank",
+   "busqueda": "سهم الراجحي",
+   "hechos": []
+  },
+  {
+   "id": "maaden",
+   "ticker": 1211,
+   "nombre": "معادن",
+   "nombre_completo": "معادن",
+   "latino": "Ma'aden",
+   "busqueda": "سهم معادن",
+   "hechos": []
+  },
+  {
+   "id": "acwa",
+   "ticker": 2082,
+   "nombre": "أكوا",
+   "nombre_completo": "أكوا باور",
+   "latino": "ACWA Power",
+   "busqueda": "سهم أكوا",
+   "hechos": []
+  },
+  {
+   "id": "snb",
+   "ticker": 1180,
+   "nombre": "الأهلي",
+   "nombre_completo": "البنك الأهلي السعودي",
+   "latino": "Saudi National Bank",
+   "busqueda": "سهم الأهلي",
+   "hechos": []
+  },
+  {
+   "id": "stc",
+   "ticker": 7010,
+   "nombre": "إس تي سي",
+   "nombre_completo": "إس تي سي",
+   "latino": "stc",
+   "busqueda": "سهم إس تي سي",
+   "hechos": []
+  },
+  {
+   "id": "almarai",
+   "ticker": 2280,
+   "nombre": "المراعي",
+   "nombre_completo": "المراعي",
+   "latino": "Almarai",
+   "busqueda": "سهم المراعي",
+   "hechos": []
+  },
+  {
+   "id": "riyadbank",
+   "ticker": 1010,
+   "nombre": "الرياض",
+   "nombre_completo": "بنك الرياض",
+   "latino": "Riyad Bank",
+   "busqueda": "سهم الرياض",
+   "hechos": []
+  },
+  {
+   "id": "elm",
+   "ticker": 7203,
+   "nombre": "علم",
+   "nombre_completo": "علم",
+   "latino": "Elm",
+   "busqueda": "سهم علم",
+   "hechos": []
+  },
+  {
+   "id": "sab",
+   "ticker": 1060,
+   "nombre": "الأول",
+   "nombre_completo": "البنك السعودي الأول",
+   "latino": "SAB",
+   "busqueda": "سهم الأول",
+   "hechos": []
+  },
+  {
+   "id": "bsf",
+   "ticker": 1050,
+   "nombre": "الفرنسي",
+   "nombre_completo": "البنك السعودي الفرنسي",
+   "latino": "Banque Saudi Fransi",
+   "busqueda": "سهم الفرنسي",
+   "hechos": []
+  },
+  {
+   "id": "habib",
+   "ticker": 4013,
+   "nombre": "الحبيب",
+   "nombre_completo": "سليمان الحبيب",
+   "latino": "Dr. Sulaiman Al Habib",
+   "busqueda": "سهم الحبيب",
+   "hechos": []
+  },
+  {
+   "id": "mouwasat",
+   "ticker": 4002,
+   "nombre": "المواساة",
+   "nombre_completo": "المواساة",
+   "latino": "Mouwasat",
+   "busqueda": "سهم المواساة",
+   "hechos": []
+  },
+  {
+   "id": "sabicagri",
+   "ticker": 2020,
+   "nombre": "سابك للمغذيات",
+   "nombre_completo": "سابك للمغذيات الزراعية",
+   "latino": "SABIC Agri-Nutrients",
+   "busqueda": "سهم سابك للمغذيات",
+   "hechos": []
+  },
+  {
+   "id": "sec",
+   "ticker": 5110,
+   "nombre": "الكهرباء",
+   "nombre_completo": "الكهرباء السعودية",
+   "latino": "Saudi Electricity",
+   "busqueda": "سهم الكهرباء",
+   "hechos": []
+  },
+  {
+   "id": "bupa",
+   "ticker": 8210,
+   "nombre": "بوبا",
+   "nombre_completo": "بوبا العربية",
+   "latino": "Bupa Arabia",
+   "busqueda": "سهم بوبا",
+   "hechos": []
+  },
+  {
+   "id": "tawuniya",
+   "ticker": 8010,
+   "nombre": "التعاونية",
+   "nombre_completo": "التعاونية",
+   "latino": "Tawuniya",
+   "busqueda": "سهم التعاونية",
+   "hechos": []
+  },
+  {
+   "id": "mobily",
+   "ticker": 7020,
+   "nombre": "موبايلي",
+   "nombre_completo": "موبايلي",
+   "latino": "Mobily",
+   "busqueda": "سهم موبايلي",
+   "hechos": []
+  },
+  {
+   "id": "zain",
+   "ticker": 7030,
+   "nombre": "زين",
+   "nombre_completo": "زين السعودية",
+   "latino": "Zain KSA",
+   "busqueda": "سهم زين",
+   "hechos": []
+  },
+  {
+   "id": "luberef",
+   "ticker": 2223,
+   "nombre": "لوبريف",
+   "nombre_completo": "لوبريف",
+   "latino": "Luberef",
+   "busqueda": "سهم لوبريف",
+   "hechos": []
+  },
+  {
+   "id": "daralarkan",
+   "ticker": 4300,
+   "nombre": "دار الأركان",
+   "nombre_completo": "دار الأركان",
+   "latino": "Dar Al Arkan",
+   "busqueda": "سهم دار الأركان",
+   "hechos": []
+  },
+  {
+   "id": "saudicement",
+   "ticker": 3030,
+   "nombre": "الإسمنت السعودية",
+   "nombre_completo": "الإسمنت السعودية",
+   "latino": "Saudi Cement",
+   "busqueda": "سهم الإسمنت السعودية",
+   "hechos": []
+  }
+ ]
+}

@@ -1,0 +1,7 @@
+acciones/*/*.mp4
+acciones/*/*.png
+acciones/*/post-*
+acciones/*/meta-*
+acciones/*/times.json
+acciones/*/velas.json
+acciones/*/ids.txt

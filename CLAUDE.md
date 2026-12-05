@@ -62,3 +62,5 @@
 - **Nabd Wall Street, crecimiento (5-dic-2026, Daniel):** diario de ~5 min, 3 Shorts al día y publicación a horas del Golfo (`espera-nabd/` +
   `liberar-Nabd.yml`; ver `nabd/diario/CLAUDE.md`). Vídeos evergreen de búsqueda martes y viernes 19:00 Riad: lee `nabd/evergreen/CLAUDE.md`
   (prevalece sobre el texto de su tarea programada). Playlists automáticas: `scripts/playlists-Nabd.py`.
+- **Arabia Saudita, Shorts «سهم X» por acción (`saudi/sahm/`, desde el 6-dic-2026):** cada Short analiza una de las 25 empresas y su título empieza por
+  «سهم X» (búsquedas reales del canal). Antes de cada uno lee `saudi/sahm/CLAUDE.md`: prevalece sobre el texto de su tarea programada.
