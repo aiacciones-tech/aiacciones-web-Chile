@@ -1,4 +1,4 @@
-# Diagnóstico Wall Street auf Deutsch (2026-12-05 13:36 UTC, últimos 60 días)
+# Diagnóstico Wall Street auf Deutsch (2026-12-05 14:02 UTC, últimos 60 días)
 
 Canal Wall Street auf Deutsch (@wallstreetaufdeutsch): **2 suscriptores**, 2359 vistas, 55 videos.
 
@@ -8,13 +8,13 @@ Privacidad: {'public': 55} · para niños: {False: 55} · idioma: {'de': 55} · 
 
 Playlists: []
 
-- Shorts: 35 videos, 2531 vistas, media 72.3
+- Shorts: 35 videos, 2540 vistas, media 72.6
 - Largos: 20 videos, 100 vistas, media 5.0
 
 ## Top 15 por vistas
 
 - 228 · 28s · 2026-11-25 · Aktie des Tages: Dell −11,8 %, dann Umsatz +103 % #Shorts
-- 129 · 28s · 2026-12-04 · Biogen +18,7 %: Erfolg bei Lupus-Studie #Shorts
+- 131 · 28s · 2026-12-04 · Biogen +18,7 %: Erfolg bei Lupus-Studie #Shorts
 - 115 · 38s · 2026-11-25 · S&P 500: die Marken für heute (25. November 2026) #Shorts
 - 108 · 33s · 2026-11-16 · Wall Street am 16. November 2026: Tech-Ausverkauf vor Nvidia-Zahlen #Shorts
 - 102 · 35s · 2026-11-28 · S&P 500: die Marken für Montag (30. November 2026) #Shorts
@@ -33,8 +33,8 @@ Playlists: []
 
 - 2026-12-05T08:39 · 0 vistas · 340s · public · Handelsvolumen erklärt am Beispiel AMD | Charttechnik, Folge 4
 - 2026-12-05T04:40 · 0 vistas · 570s · public · Nvidia −7,8 %: KI-Ausverkauf – US-Jobs überraschend −6.000 | Wall Street über Nacht (4.12.)
-- 2026-12-05T04:40 · 40 vistas · 33s · public · Nvidia −8 %, Jobs im Minus – was ist los? #Shorts
-- 2026-12-04T17:58 · 129 vistas · 28s · public · Biogen +18,7 %: Erfolg bei Lupus-Studie #Shorts
+- 2026-12-05T04:40 · 47 vistas · 33s · public · Nvidia −8 %, Jobs im Minus – was ist los? #Shorts
+- 2026-12-04T17:58 · 131 vistas · 28s · public · Biogen +18,7 %: Erfolg bei Lupus-Studie #Shorts
 - 2026-12-04T17:58 · 64 vistas · 34s · public · S&P 500: die Marken für heute (4. Dezember 2026) #Shorts
 - 2026-12-04T17:28 · 18 vistas · 53s · public · DAX +0,4 % trotz KI-Sorgen: Rheinmetall +4,6 % nach Bundeswehr-Auftrag #Shorts
 - 2026-12-04T04:48 · 6 vistas · 594s · public · Cyber-Aktien springen: Palo Alto +14,5 % – Bitcoin −12 % | Wall Street über Nacht (3.12.)
@@ -72,69 +72,103 @@ Playlists: []
 - 2026-11-23T22:20 · 4 vistas · 546s · public · Wall Street heute (23. November 2026): S&P 500 +4,73 %, Nasdaq +6,51 % | Der Tagesbericht
 - 2026-11-23T22:20 · 98 vistas · 35s · public · Wall Street am 23. November 2026: Nvidia +31 %, S&P 500 +4,7 % #Shorts
 
+## total
+
+['views', 'estimatedMinutesWatched', 'averageViewDuration', 'averageViewPercentage', 'subscribersGained', 'subscribersLost', 'likes', 'shares', 'comments']
+[2130, 365, 38, 60.260000000000005, 2, 0, 4, 0, 0]
+
+## tipo
+
+['creatorContentType', 'views', 'estimatedMinutesWatched', 'averageViewDuration', 'averageViewPercentage', 'subscribersGained']
+['creatorContentTypeUnspecified', 0, 0, 0, 0, 1]
+['shorts', 2049, 307, 34, 88.74, 1]
+['videoOnDemand', 82, 58, 102, 23.77, 0]
+
+## trafico
+
+['insightTrafficSourceType', 'views', 'estimatedMinutesWatched']
+['SHORTS', 1808, 278]
+['YT_SEARCH', 233, 46]
+['YT_OTHER_PAGE', 45, 6]
+['EXT_URL', 30, 30]
+['SUBSCRIBER', 8, 0]
+['YT_CHANNEL', 2, 1]
+['NO_LINK_OTHER', 1, 0]
+
+## trafico_tipo
+
+['creatorContentType', 'insightTrafficSourceType', 'views']
+['shorts', 'SHORTS', 1808]
+['shorts', 'YT_SEARCH', 179]
+['videoOnDemand', 'YT_SEARCH', 54]
+['shorts', 'YT_OTHER_PAGE', 45]
+['videoOnDemand', 'EXT_URL', 20]
+['shorts', 'EXT_URL', 10]
+['videoOnDemand', 'SUBSCRIBER', 7]
+['shorts', 'NO_LINK_OTHER', 1]
+['shorts', 'SUBSCRIBER', 1]
+['shorts', 'YT_CHANNEL', 1]
+['videoOnDemand', 'YT_CHANNEL', 1]
+
+## pais
+
+['country', 'views', 'estimatedMinutesWatched', 'subscribersGained']
+['DE', 1464, 181, 0]
+
+## dispositivo
+
+['deviceType', 'views']
+['MOBILE', 1649]
+['DESKTOP', 223]
+['TABLET', 206]
+['TV', 48]
+
+## busquedas
+
+['insightTrafficSourceDetail', 'views']
+['wallstreet', 8]
+['bloom energy aktie', 5]
+['broadcom aktie', 5]
+['wallstreet boys', 5]
+['wallstreet online', 5]
+['aktien kanal', 4]
+['bloom energy', 4]
+['rheinmetall aktie', 4]
+['aktien', 3]
+['amazon aktie', 3]
+['oracle aktie', 3]
+['aktien dezember 2026', 2]
+['atlassian aktie', 2]
+['commerzbank aktie', 2]
+['daniela esposito', 2]
+['dax trading', 2]
+['s&p 500', 2]
+['the trade desk aktie', 2]
+['wallstreet live', 2]
+['aixtron', 1]
+['alibaba aktie', 1]
+['börse aktuell', 1]
+['constellation energy aktie', 1]
+['dax', 1]
+['dax analyse', 1]
+
+## demografia
+
+['ageGroup', 'gender', 'viewerPercentage']
+
+
 ## Errores
 
-- total: HTTP 403: {
+- suscrito: HTTP 500: {
   "error": {
-    "code": 403,
-    "message": "YouTube Analytics API has not been used in project 1049708915697 before or it is disabled. Enable it by visiting https://console.developers.go
-- dia: HTTP 403: {
+    "code": 500,
+    "message": "An internal error has occurred.",
+    "errors": [
+      {
+        "message": "An internal error has occurred.",
+        "domain": "global",
+  
+- impresiones: HTTP 400: {
   "error": {
-    "code": 403,
-    "message": "YouTube Analytics API has not been used in project 1049708915697 before or it is disabled. Enable it by visiting https://console.developers.go
-- video: HTTP 403: {
-  "error": {
-    "code": 403,
-    "message": "YouTube Analytics API has not been used in project 1049708915697 before or it is disabled. Enable it by visiting https://console.developers.go
-- trafico: HTTP 403: {
-  "error": {
-    "code": 403,
-    "message": "YouTube Analytics API has not been used in project 1049708915697 before or it is disabled. Enable it by visiting https://console.developers.go
-- trafico_tipo: HTTP 403: {
-  "error": {
-    "code": 403,
-    "message": "YouTube Analytics API has not been used in project 1049708915697 before or it is disabled. Enable it by visiting https://console.developers.go
-- tipo: HTTP 403: {
-  "error": {
-    "code": 403,
-    "message": "YouTube Analytics API has not been used in project 1049708915697 before or it is disabled. Enable it by visiting https://console.developers.go
-- pais: HTTP 403: {
-  "error": {
-    "code": 403,
-    "message": "YouTube Analytics API has not been used in project 1049708915697 before or it is disabled. Enable it by visiting https://console.developers.go
-- demografia: HTTP 403: {
-  "error": {
-    "code": 403,
-    "message": "YouTube Analytics API has not been used in project 1049708915697 before or it is disabled. Enable it by visiting https://console.developers.go
-- dispositivo: HTTP 403: {
-  "error": {
-    "code": 403,
-    "message": "YouTube Analytics API has not been used in project 1049708915697 before or it is disabled. Enable it by visiting https://console.developers.go
-- busquedas: HTTP 403: {
-  "error": {
-    "code": 403,
-    "message": "YouTube Analytics API has not been used in project 1049708915697 before or it is disabled. Enable it by visiting https://console.developers.go
-- sugeridos: HTTP 403: {
-  "error": {
-    "code": 403,
-    "message": "YouTube Analytics API has not been used in project 1049708915697 before or it is disabled. Enable it by visiting https://console.developers.go
-- suscrito: HTTP 403: {
-  "error": {
-    "code": 403,
-    "message": "YouTube Analytics API has not been used in project 1049708915697 before or it is disabled. Enable it by visiting https://console.developers.go
-- impresiones: HTTP 403: {
-  "error": {
-    "code": 403,
-    "message": "YouTube Analytics API has not been used in project 1049708915697 before or it is disabled. Enable it by visiting https://console.developers.go
-- retencion_kkkOwTcN_H4: HTTP 403: {
-  "error": {
-    "code": 403,
-    "message": "YouTube Analytics API has not been used in project 1049708915697 before or it is disabled. Enable it by visiting https://console.developers.go
-- retencion_oITrVyb6Ds4: HTTP 403: {
-  "error": {
-    "code": 403,
-    "message": "YouTube Analytics API has not been used in project 1049708915697 before or it is disabled. Enable it by visiting https://console.developers.go
-- retencion_oIAjALJAtyk: HTTP 403: {
-  "error": {
-    "code": 403,
-    "message": "YouTube Analytics API has not been used in project 1049708915697 before or it is disabled. Enable it by visiting https://console.developers.go
+    "code": 400,
+    "message": "The query is not supported. Check the documentation at https://developers.google.com/youtube/analytics/v2/available_reports for a list of supp
