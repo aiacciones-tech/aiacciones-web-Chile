@@ -6,33 +6,34 @@ YouTube no ofrece "Test & Compare" en la API, así que la prueba se hace por tur
        "B": {"title": "...", "miniatura": "miniatura-b.png"},
        "estilos": {"A": "fecha", "B": "gancho"}}
     La variante A es la de siempre (meta.json + miniatura.png), con la que se sube el video.
-  * Los días se cuentan en hora del Pacífico (los días de YouTube Analytics). El día 0 es el de la subida.
-    Días 1 a 4: A, B, A, B (orden "AB") o B, A, B, A (orden "BA"); el orden se alterna entre videos para que
-    la caída natural de vistas con los días no favorezca siempre a la misma variante. El día 0 (incompleto) no cuenta y muestra la A.
-  * Cada día, justo después de la medianoche del Pacífico, se guarda el contador de vistas (Data API): vistas del día d = contador(d+1) - contador(d).
-  * El día 5 se suman las vistas de cada variante, se deja puesta la que tiene más (empate: la A) y se cierra la prueba.
-  * Si hay un token con permiso yt-analytics.readonly (YT_STATS_REFRESH_TOKEN), desde el día 8 (los datos de Analytics
-    tardan 2-3 días) se piden impresiones y CTR de la miniatura por día; si las dos variantes tienen impresiones, manda el CTR
-    y, si gana la otra, se cambia.
+  * Los días se cuentan en hora del Pacífico (los días de YouTube Analytics). El día 0 es el de la subida y muestra la A.
+    Después se alterna A/B por días (orden "AB" o "BA", alternado entre videos). Los cron de GitHub llegan con horas de retraso,
+    así que cada cambio se apunta en "cambios" y solo cuenta un día "limpio": aquel en que una variante estuvo puesta >= 80 % del día.
+  * Cuando cada variante tiene 2 días limpios (o se llega al día 10) se deja la A, se esperan 3 días a que lleguen los datos y se decide:
+    por CTR de la miniatura (Reporting API, informe channel_reach_basic_a1) si las dos tienen >= 30 impresiones; si no, por vistas
+    por día (YouTube Analytics). Necesita YT_STATS_REFRESH_TOKEN con yt-analytics.readonly; sin él solo se alterna.
+  * Las pruebas que la versión anterior cerró "sin datos" (5-dic-2026: los contadores de medianoche nunca llegaban) se reevalúan solas.
 El estado de cada prueba queda en cola-sa/<slug>/ab-estado.json (el workflow lo sube a la rama youtube-cola).
 Para pausar una prueba (p. ej. si se usa Test & Compare de YouTube Studio en ese video): "pausado": true en ab-estado.json.
 
-  python3 scripts/ab-saudi.py rotar cola-sa     # cambia variantes, guarda contadores y cierra pruebas
+  python3 scripts/ab-saudi.py rotar cola-sa     # cambia variantes, mide y cierra pruebas
   python3 scripts/ab-saudi.py resumen cola-sa   # tabla en Markdown con todas las pruebas
 
 Credenciales: YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN (el de subida, permiso youtube) y, opcional, YT_STATS_REFRESH_TOKEN.
 Solo usa la biblioteca estándar de Python.
 """
-import json, os, sys, urllib.parse, urllib.request
+import csv, io, json, os, sys, urllib.parse, urllib.request
 from datetime import date, datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 
 API = "https://www.googleapis.com"
 PT = ZoneInfo("America/Los_Angeles")
-DIAS_PRUEBA = 4          # días 1..4
-DIA_ANALYTICS = 8        # desde este día se piden impresiones y CTR
+MIN_LIMPIOS = 2          # días "limpios" que necesita cada variante
+DIAS_MAX = 10            # si para entonces no hay días limpios suficientes, se deja de alternar
+LIMPIO = 0.8             # un día es de una variante si estuvo puesta al menos el 80 % del día
+ESPERA_DATOS = 3         # días que tardan Analytics y la Reporting API en tener el dato
+MIN_IMPRESIONES = 30     # con menos impresiones por variante, se decide por vistas por día
 PUEDE_TITULO = True       # False si el token solo tiene permiso de subida (youtube.upload): entonces solo se prueba la miniatura
-HORA_CONTADOR = 3        # el contador del día se guarda solo si en el Pacífico son menos de las 03:00
 
 
 class Falla(Exception):
@@ -138,20 +139,106 @@ def analytics(ts, vid, desde, hasta):
 
 # ---------- Rotación ----------
 
-def calcular(est):
-    """Vistas por día de prueba (contadores de medianoche a medianoche) y totales por variante."""
-    ini = date.fromisoformat(est["inicio"]); c = est.get("contadores", {}); dias = []
-    for k in range(1, DIAS_PRUEBA + 1):
-        d0, d1 = (ini + timedelta(days=k)).isoformat(), (ini + timedelta(days=k + 1)).isoformat()
-        n = c[d1]["vistas"] - c[d0]["vistas"] if d0 in c and d1 in c else None
-        dias.append({"fecha": d0, "variante": variante_del_dia(est["orden"], k), "vistas": n})
-    res = {v: {"vistas": sum(d["vistas"] for d in dias if d["variante"] == v and d["vistas"] is not None),
-               "dias": sum(1 for d in dias if d["variante"] == v and d["vistas"] is not None)} for v in "AB"}
-    return dias, res
+def fraccion_a(est, d):
+    """Parte del día d (fecha del Pacífico) en que estuvo puesta la variante A, según el registro de cambios.
+    Hace falta porque los cron de GitHub llegan con horas de retraso: el cambio casi nunca cae a medianoche."""
+    ini = datetime.combine(d, datetime.min.time(), PT).astimezone(timezone.utc)
+    fin = datetime.combine(d + timedelta(days=1), datetime.min.time(), PT).astimezone(timezone.utc)
+    cambios = sorted((datetime.fromisoformat(c["utc"].replace("Z", "+00:00")), c["variante"]) for c in est.get("cambios", []))
+    actual, a = "A", 0.0
+    t = ini
+    for cuando, v in cambios:
+        if cuando <= ini:
+            actual = v
+            continue
+        if cuando >= fin:
+            break
+        if actual == "A":
+            a += (cuando - t).total_seconds()
+        t, actual = cuando, v
+    if actual == "A":
+        a += (fin - t).total_seconds()
+    return a / (fin - ini).total_seconds()
+
+
+def dias_limpios(est, hasta):
+    """Días de prueba ya terminados (1..) en que una variante estuvo puesta al menos el 80 % del día: [(fecha, variante)]."""
+    ini = date.fromisoformat(est["inicio"]); res = []
+    for k in range(1, DIAS_MAX + 1):
+        d = ini + timedelta(days=k)
+        if d >= hasta:
+            break
+        fa = fraccion_a(est, d)
+        if fa >= LIMPIO:
+            res.append((d, "A"))
+        elif fa <= 1 - LIMPIO:
+            res.append((d, "B"))
+    return res
+
+
+_CTR = {}
+
+
+def ctr_por_dia(ts, desde):
+    """{(video, fecha): [impresiones, clics]} de la Reporting API (informe channel_reach_basic_a1, ver scripts/impacto_saudi.py)."""
+    if "datos" in _CTR:
+        return _CTR["datos"]
+    datos = {}
+    try:
+        cab = {"Authorization": f"Bearer {ts}"}
+        jobs = json.loads(pedir("https://youtubereporting.googleapis.com/v1/jobs", headers=cab)).get("jobs", [])
+        job = next((j for j in jobs if j.get("reportTypeId") == "channel_reach_basic_a1"), None)
+        pagina = ""
+        while job:
+            r = json.loads(pedir(f"https://youtubereporting.googleapis.com/v1/jobs/{job['id']}/reports?" + urllib.parse.urlencode(
+                {"startTimeAtOrAfter": desde.isoformat() + "T00:00:00Z", **({"pageToken": pagina} if pagina else {})}), headers=cab))
+            for rep in r.get("reports", []):
+                texto = pedir(rep["downloadUrl"], headers=cab).decode("utf-8", "replace")
+                for f in csv.DictReader(io.StringIO(texto)):
+                    imp = float(f.get("video_thumbnail_impressions") or 0)
+                    c = float(f.get("video_thumbnail_impressions_ctr") or 0)
+                    c = c / 100 if c > 1 else c
+                    d = f.get("date", ""); d = f"{d[:4]}-{d[4:6]}-{d[6:8]}" if len(d) == 8 else d
+                    x = datos.setdefault((f.get("video_id"), d), [0.0, 0.0]); x[0] += imp; x[1] += imp * c
+            pagina = r.get("nextPageToken")
+            if not pagina:
+                break
+    except Falla as e:
+        print(f"CTR (Reporting API): {e}")
+    _CTR["datos"] = datos
+    return datos
+
+
+def evaluar(est, ts, limpios):
+    """Suma vistas (Analytics) e impresiones/CTR (Reporting API) de los días limpios de cada variante."""
+    filas = analytics(ts, est["videoId"], limpios[0][0], limpios[-1][0])
+    ctrs = ctr_por_dia(ts, date.fromisoformat(est["inicio"]))
+    tot = {v: {"vistas": 0, "dias": 0, "impresiones": 0.0, "clics": 0.0} for v in "AB"}
+    dias = []
+    for d, v in limpios:
+        n = (filas.get(d.isoformat(), {}).get("views") or 0)
+        imp, clics = ctrs.get((est["videoId"], d.isoformat()), [0.0, 0.0])
+        tot[v]["vistas"] += n; tot[v]["dias"] += 1; tot[v]["impresiones"] += imp; tot[v]["clics"] += clics
+        dias.append({"fecha": d.isoformat(), "variante": v, "vistas": n, "impresiones": round(imp)})
+    for v in "AB":
+        tot[v]["ctr"] = round(tot[v]["clics"] / tot[v]["impresiones"], 5) if tot[v]["impresiones"] else None
+    if tot["A"]["impresiones"] >= MIN_IMPRESIONES and tot["B"]["impresiones"] >= MIN_IMPRESIONES:
+        g, metrica = ("B" if tot["B"]["ctr"] > tot["A"]["ctr"] else "A"), "ctr"
+    elif tot["A"]["dias"] and tot["B"]["dias"]:
+        # vistas por día (puede haber distinto número de días limpios de cada variante)
+        g = "B" if tot["B"]["vistas"] / tot["B"]["dias"] > tot["A"]["vistas"] / tot["A"]["dias"] else "A"
+        metrica = "vistas por día"
+    else:
+        g, metrica = "A", "sin datos (se deja la A)"
+    est["dias"] = dias
+    est["resultado"] = {v: {"vistas": tot[v]["vistas"], "dias": tot[v]["dias"]} for v in "AB"}
+    est["analytics"] = {v: {"vistas": tot[v]["vistas"], "impresiones": round(tot[v]["impresiones"]), "ctr": tot[v]["ctr"]} for v in "AB"}
+    est["analytics_hecho"] = ahora_utc()
+    return g, metrica
 
 
 def rotar(base):
-    hoy = datetime.now(PT).date(); medianoche = datetime.now(PT).hour < HORA_CONTADOR
+    hoy = datetime.now(PT).date()
     carpetas = []
     for d in sorted(os.listdir(base)):
         c = os.path.join(base, d)
@@ -171,10 +258,12 @@ def rotar(base):
         try:
             ts, permisos = token(os.environ["YT_STATS_REFRESH_TOKEN"])
             if "https://www.googleapis.com/auth/yt-analytics.readonly" not in permisos:
-                print("El token de estadísticas no tiene yt-analytics.readonly: se mide solo con vistas.")
+                print("El token de estadísticas no tiene yt-analytics.readonly: no se puede medir.")
                 ts = None
         except Falla as e:
             print(f"Token de estadísticas: {e}")
+    if not ts:
+        print("Sin YT_SAUDI_STATS_REFRESH_TOKEN las pruebas alternan variantes pero no se pueden medir.")
     estados = {}
     for c in carpetas:
         res = leer(os.path.join(c, "resultado.json")); ab = leer(os.path.join(c, "ab.json"))
@@ -184,11 +273,9 @@ def rotar(base):
                    "variantes": {"A": {"estilo": ab.get("estilos", {}).get("A", "A"), "titulo": leer(os.path.join(c, "meta.json"), {}).get("title")},
                                  "B": {"estilo": ab.get("estilos", {}).get("B", "B"), "titulo": ab["B"].get("title")}},
                    "orden": "AB" if n_previas % 2 == 0 else "BA", "inicio": fecha_pt(res["subido"]).isoformat(),
-                   "mostrada": "A", "contadores": {}, "cambios": [{"variante": "A", "utc": res["subido"]}]}
+                   "mostrada": "A", "cambios": [{"variante": "A", "utc": res["subido"]}]}
             n_previas += 1
         estados[c] = (est, ab)
-    activos = [e["videoId"] for e, _ in estados.values() if not e.get("pausado") and not e.get("analytics_hecho")]
-    conteo = vistas(t, activos) if activos and medianoche else {}
     limite = False
     for c, (est, ab) in estados.items():
         if est.get("pausado"):
@@ -196,49 +283,43 @@ def rotar(base):
         k = (hoy - date.fromisoformat(est["inicio"])).days
         if k < 0:
             continue
-        if est["videoId"] in conteo and hoy.isoformat() not in est["contadores"] and k <= DIAS_PRUEBA + 1:
-            est["contadores"][hoy.isoformat()] = {"vistas": conteo[est["videoId"]], "utc": ahora_utc()}
         try:
+            # Pruebas cerradas sin datos con la versión anterior (contadores de medianoche que nunca llegaban): se reevalúan.
+            if est.get("cerrado") and str(est.get("metrica", "")).startswith("sin datos") and not est.get("reevaluado") and ts:
+                limpios = dias_limpios(est, min(hoy, fecha_pt(est["cerrado"])))
+                if any(v == "A" for _, v in limpios) and any(v == "B" for _, v in limpios) and (hoy - limpios[-1][0]).days >= ESPERA_DATOS:
+                    est["ganador"], est["metrica"] = evaluar(est, ts, limpios)
+                    est["reevaluado"] = ahora_utc()
+                    print(f"{est['slug']}: reevaluada con {len(limpios)} días limpios -> {est['ganador']} ({est['metrica']})")
+                elif k > DIAS_MAX + ESPERA_DATOS:
+                    est["reevaluado"] = ahora_utc()  # no hay días limpios de las dos: se queda la A
             if not est.get("cerrado"):
-                fin = (date.fromisoformat(est["inicio"]) + timedelta(days=DIAS_PRUEBA + 1)).isoformat()
-                if k <= DIAS_PRUEBA or (k == DIAS_PRUEBA + 1 and fin not in est["contadores"]):
-                    # el día 5 se cierra con el contador de su medianoche; hasta tenerlo sigue la variante del día 4
-                    objetivo = variante_del_dia(est["orden"], min(k, DIAS_PRUEBA))
+                limpios = dias_limpios(est, date.fromisoformat(est["fin_alternancia"]) if est.get("fin_alternancia") else hoy)
+                na = sum(1 for _, v in limpios if v == "A"); nb = len(limpios) - na
+                if (na >= MIN_LIMPIOS and nb >= MIN_LIMPIOS) or k > DIAS_MAX:
+                    # ya no se alterna: se deja la A mientras llegan los datos (2-3 días) y luego se decide
+                    objetivo = "A"
+                    est.setdefault("fin_alternancia", hoy.isoformat())
+                    if not ts or (limpios and (hoy - limpios[-1][0]).days >= ESPERA_DATOS) or not limpios:
+                        if ts and limpios:
+                            est["ganador"], est["metrica"] = evaluar(est, ts, limpios)
+                        else:
+                            est["ganador"], est["metrica"] = "A", "sin datos (se deja la A)"
+                        est["cerrado"] = ahora_utc(); objetivo = est["ganador"]
+                        r = est.get("resultado") or {}
+                        print(f"{est['slug']}: prueba cerrada -> {objetivo} ({est['metrica']}) {json.dumps(est.get('analytics', {}))}")
                 else:
-                    est["dias"], est["resultado"] = calcular(est)
-                    a, b = est["resultado"]["A"], est["resultado"]["B"]
-                    est["ganador"] = "B" if b["dias"] and a["dias"] and b["vistas"] > a["vistas"] else "A"
-                    est["metrica"] = "vistas" if a["dias"] and b["dias"] else "sin datos (se deja la A)"
-                    est["cerrado"] = ahora_utc(); objetivo = est["ganador"]
-                    print(f"{est['slug']}: prueba cerrada, A {a['vistas']} vistas / B {b['vistas']} vistas -> {objetivo}")
-                if not est.get("cerrado"):
-                    est["dias"] = calcular(est)[0][:max(k, 0)]  # días de prueba ya empezados (el informe semanal los cuenta)
+                    # alterna por días; si una variante ya tiene sus días limpios, se pone la otra
+                    objetivo = variante_del_dia(est["orden"], k)
+                    if na >= MIN_LIMPIOS:
+                        objetivo = "B"
+                    elif nb >= MIN_LIMPIOS:
+                        objetivo = "A"
+                    est["dias"] = [{"fecha": d.isoformat(), "variante": v, "vistas": None} for d, v in limpios]
                 if objetivo != est["mostrada"] and not limite:
                     aplicar(t, c, ab, est, objetivo)
                     print(f"{est['slug']}: día {k}, variante {objetivo}")
-            elif ts and k >= DIA_ANALYTICS and not est.get("analytics_hecho"):
-                ini = date.fromisoformat(est["inicio"])
-                filas = analytics(ts, est["videoId"], ini + timedelta(days=1), ini + timedelta(days=DIAS_PRUEBA))
-                tot = {v: {"vistas": 0, "impresiones": 0, "clics": 0.0} for v in "AB"}
-                for k2 in range(1, DIAS_PRUEBA + 1):
-                    f = filas.get((ini + timedelta(days=k2)).isoformat(), {}); v = variante_del_dia(est["orden"], k2)
-                    tot[v]["vistas"] += f.get("views", 0) or 0
-                    imp = f.get("videoThumbnailImpressions") or 0
-                    tot[v]["impresiones"] += imp; tot[v]["clics"] += imp * (f.get("videoThumbnailImpressionsClickRate") or 0)
-                for v in "AB":
-                    tot[v]["ctr"] = round(tot[v]["clics"] / tot[v]["impresiones"], 5) if tot[v]["impresiones"] else None
-                est["analytics"] = tot; est["analytics_hecho"] = ahora_utc()
-                if tot["A"]["impresiones"] and tot["B"]["impresiones"]:
-                    g = "B" if tot["B"]["ctr"] > tot["A"]["ctr"] else "A"
-                    est["metrica"] = "ctr"
-                    if g != est["ganador"]:
-                        est["ganador"] = g
-                        if not limite:
-                            aplicar(t, c, ab, est, g)
-                    print(f"{est['slug']}: CTR A {tot['A']['ctr']} / B {tot['B']['ctr']} -> {g}")
-                elif est["mostrada"] != est["ganador"] and not limite:
-                    aplicar(t, c, ab, est, est["ganador"])
-            elif est.get("mostrada") != est.get("ganador") and not limite:  # reintento tras un 429
+            elif est.get("mostrada") != est.get("ganador") and not limite:  # reintento tras un 429 o reevaluación
                 aplicar(t, c, ab, est, est["ganador"])
         except Falla as e:
             print(f"{est['slug']}: {e}")
@@ -255,13 +336,13 @@ def resumen(base):
         est = leer(os.path.join(base, d, "ab-estado.json"))
         if not est:
             continue
-        r = est.get("resultado") or calcular(est)[1]
+        r = est.get("resultado") or {"A": {"vistas": 0}, "B": {"vistas": 0}}
         an = est.get("analytics") or {}
         ctr = lambda v: f"{an[v]['ctr'] * 100:.1f}%" if an.get(v, {}).get("ctr") is not None else "—"
         estado = "pausada" if est.get("pausado") else (f"gana {est['ganador']} ({est.get('metrica')})" if est.get("cerrado") else f"en curso ({est['mostrada']})")
         filas.append(f"| {est['slug']} | {est['que']} | {est['variantes']['A']['estilo']} / {est['variantes']['B']['estilo']} | {est['orden']} | "
                      f"{r['A']['vistas']} / {r['B']['vistas']} | {ctr('A')} / {ctr('B')} | {estado} |")
-        if est.get("cerrado") and not est.get("pausado"):
+        if est.get("cerrado") and not est.get("pausado") and not str(est.get("metrica", "")).startswith("sin datos"):
             par = f"{est['variantes']['A']['estilo']} vs {est['variantes']['B']['estilo']}"
             g = ganadas.setdefault(par, {"A": 0, "B": 0, "n": 0}); g["n"] += 1; g[est["ganador"]] += 1
             t2 = tot.setdefault(par, {"A": 0, "B": 0}); t2["A"] += r["A"]["vistas"]; t2["B"] += r["B"]["vistas"]

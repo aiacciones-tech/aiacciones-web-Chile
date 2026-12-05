@@ -23,3 +23,18 @@ En `info.json` escribe también:
 - `miniatura.gancho` (≤26 caracteres si es posible): la frase grande de la miniatura B (la variación de TASI va debajo, enorme).
 Si faltan, `gen_meta.py` los saca de `miniatura.sub`. `gen_meta.py` escribe `miniatura-b-<fecha>-SA.png` y `ab-<fecha>-SA.json`;
 `encolar.sh` los copia a la cola (`miniatura-b.png`, `ab.json`). Mira también la miniatura B antes de encolar.
+
+## Crecimiento: arranque y títulos de búsqueda (desde el 6-dic-2026, Daniel eligió el plan del 5-dic)
+YouTube Analytics (1-nov a 4-dic) mostró que el vídeo largo pierde a la mitad del público en el primer 10 % y que la gente que llega
+por búsqueda escribe «تحليل السوق السعودي اليوم», «تحليل الاسهم السعودية», «تحليل المؤشر العام للسوق السعودي», «تاسي», «الاسهم السعودية».
+Por eso, cada día:
+1. **Primera frase = la conclusión del día** (en `voz.s_title`, y lo mismo en la primera escena del Short): qué hizo TASI, la cifra y el porqué
+   en una sola frase, sin saludo ni fecha delante. Después, en una frase, qué viene en el vídeo («وفي نهاية الفيديو: المستويات الفنية التي
+   تحدد اتجاه الجلسة القادمة»). La fecha va después, no al principio.
+   Antes: «السوق السعودية، جلسة الخميس الثالث من ديسمبر، آخر جلسات الأسبوع. ارتفع مؤشر تاسي…»
+   Ahora: «تاسي يرتفع للجلسة الخامسة على التوالي ويختم الأسبوع بمكاسب ثلاثة في المئة، بقيادة أكوا والبنوك. وفي نهاية الفيديو، المستويات
+   الفنية التي تحدد اتجاه الأسبوع القادم. جلسة الخميس، الثالث من ديسمبر…»
+2. **Título A** (`info.titulo`, ≤100 caracteres) empieza por la búsqueda: `تحليل السوق السعودي اليوم <día> <mes> <año>: تاسي <±x.xx%> إلى <nivel> | <titular corto>`.
+   El título B (estilo «gancho») sigue igual. **Título del Short**: `تحليل السوق السعودي اليوم <día> <mes>: <titular> #Shorts`.
+3. **Etiquetas**: incluye siempre «تحليل السوق السعودي اليوم», «تحليل الاسهم السعودية», «تحليل المؤشر العام للسوق السعودي», «تاسي», «الاسهم السعودية».
+Mismos datos de siempre: nada inventado, la cifra del título debe coincidir con la del vídeo.
