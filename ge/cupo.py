@@ -5,13 +5,13 @@ las ya subidas (cola-ge/*/resultado.json con «subido» de las últimas 24 h) m�
 Cada tipo de vídeo tiene una prioridad; las de menos prioridad dejan sitio libre para las de más:
   alta  (Tagesbericht y su Short 1, serie de resultados de las 20 grandes): puede llegar a 9
   media (Short del DAX, Charttechnik de los sábados, calendario de los domingos): hasta 7 (deja 2 para el Tagesbericht)
-  baja  (Shorts extra del Tagesbericht, cola-espera-GE.yml): hasta 5 (deja sitio para la serie, el DAX y el Tagesbericht)
+  baja  (Shorts extra del Tagesbericht, cola-espera-GE.yml): hasta 6 (deja sitio para la serie, el DAX y el Tagesbericht; 5 hasta el 5-dic-2026)
 Uso (desde la raíz de un clon de youtube-cola):  python3 <repo>/ge/cupo.py <prioridad> <n>
 Sale con 0 si caben <n> subidas más con esa prioridad; si no, con 1 (y lo explica). `python3 cupo.py <prioridad>` imprime cuántas caben."""
 import json, glob, os, sys, datetime as dt
 
 LIMITE = 9
-TOPE = {"alta": LIMITE, "media": LIMITE - 2, "baja": LIMITE - 4}
+TOPE = {"alta": LIMITE, "media": LIMITE - 2, "baja": LIMITE - 3}   # baja 6 desde el 5-dic-2026 (Daniel: que los Shorts 2 y 3 salgan siempre)
 
 
 def usadas(base="cola-ge", ahora=None):
