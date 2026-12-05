@@ -1,0 +1,84 @@
+{
+ "listas": {
+  "calendario": {
+   "id": "PLLpmy-2TAtAw",
+   "titulo": "تقويم النتائج الأسبوعي: بورصة قطر"
+  },
+  "empresa-qnb": {
+   "id": "PLPQsBzETt8Uo",
+   "titulo": "سهم QNB: النتائج والتحليل"
+  },
+  "resultados-3T26": {
+   "id": "PLGt8L2qWDywc",
+   "titulo": "نتائج الربع الثالث 2026: شركات بورصة قطر"
+  },
+  "empresa-qib": {
+   "id": "PLENHWxQfzbak",
+   "titulo": "سهم مصرف قطر الإسلامي: النتائج والتحليل"
+  },
+  "empresa-cbq": {
+   "id": "PLZfquSAUpkaw",
+   "titulo": "سهم البنك التجاري: النتائج والتحليل"
+  },
+  "empresa-qiib": {
+   "id": "PLFthmckw1Oow",
+   "titulo": "سهم بنك قطر الدولي الإسلامي: النتائج والتحليل"
+  },
+  "empresa-vodafone": {
+   "id": "PLaIMPWv5CVq4",
+   "titulo": "سهم فودافون قطر: النتائج والتحليل"
+  },
+  "empresa-nebras": {
+   "id": "PLEgj2dbMYp3w",
+   "titulo": "سهم نبراس للطاقة: النتائج والتحليل"
+  }
+ },
+ "añadidos": {
+  "calendario-3T26": [
+   "calendario"
+  ],
+  "qnb-3T26": [
+   "empresa-qnb",
+   "resultados-3T26"
+  ],
+  "qnb-3T26-short": [
+   "empresa-qnb",
+   "resultados-3T26"
+  ],
+  "qib-3T26": [
+   "empresa-qib",
+   "resultados-3T26"
+  ],
+  "qib-3T26-short": [
+   "empresa-qib",
+   "resultados-3T26"
+  ],
+  "cbq-3T26": [
+   "empresa-cbq",
+   "resultados-3T26"
+  ],
+  "cbq-3T26-short": [
+   "empresa-cbq",
+   "resultados-3T26"
+  ],
+  "qiib-3T26": [
+   "empresa-qiib",
+   "resultados-3T26"
+  ],
+  "qiib-3T26-short": [
+   "empresa-qiib",
+   "resultados-3T26"
+  ],
+  "vodafone-3T26": [
+   "empresa-vodafone",
+   "resultados-3T26"
+  ],
+  "vodafone-3T26-short": [
+   "empresa-vodafone",
+   "resultados-3T26"
+  ],
+  "nebras-3T26": [
+   "empresa-nebras"
+  ]
+ }
+}
