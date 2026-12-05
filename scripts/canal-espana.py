@@ -107,6 +107,8 @@ def nombres_empresas():
 
 
 def periodo_txt(p):
+    if p.startswith("FY"):  # resultados anuales: "FY26" -> "anuales 2026"
+        return "anuales 20" + p[-2:]
     return {"T": f"{p[0]}T", "S": f"{p[0]}S"}.get(p[1], p[:2]) + " 20" + p[-2:]
 
 
