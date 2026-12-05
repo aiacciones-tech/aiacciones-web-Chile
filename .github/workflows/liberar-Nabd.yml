@@ -44,7 +44,8 @@ jobs:
               except Exception:
                   pass
           libres = 9 - usadas; movidos = set()
-          for d in sorted(glob.glob('espera-nabd/*/publicar.txt')):
+          # por hora de publicación (el video antes que su Short aunque «-short/» se ordene antes que «/»)
+          for d in sorted(glob.glob('espera-nabd/*/publicar.txt'), key=lambda d: (open(d).read().strip(), d)):
               c = os.path.dirname(d); slug = os.path.basename(c)
               if os.path.exists(os.path.join(c, 'caducado.txt')) or os.path.exists(os.path.join('cola-nabd', slug)): continue
               t = dt.datetime.fromisoformat(open(d).read().strip())
