@@ -9,6 +9,11 @@ on:
   push:
     branches: [youtube-cola]
     paths: ['cola-nabd/**/meta.json']
+  # Cada día 23:40 UTC (tras la subida del diario) y 13:40 UTC rellena las playlists: el push a youtube-cola usa la copia vieja
+  # de este workflow que hay en esa rama, sin el paso de playlists.
+  schedule:
+    - cron: '40 23 * * *'
+    - cron: '40 13 * * *'
   workflow_dispatch:
     inputs:
       modo:
@@ -26,7 +31,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: ${{ (github.event_name == 'push' || inputs.modo == 'subir' || inputs.modo == 'miniaturas' || inputs.modo == 'playlists') && 'youtube-cola' || github.ref }}
+          ref: ${{ (github.event_name == 'push' || github.event_name == 'schedule' || inputs.modo == 'subir' || inputs.modo == 'miniaturas' || inputs.modo == 'playlists') && 'youtube-cola' || github.ref }}
       - name: Revisar que el token de Nabd esté cargado
         run: test -n "$YT_REFRESH_TOKEN" || { echo "Falta el secreto YT_NABD_REFRESH_TOKEN"; exit 1; }
       - name: Verificar credenciales
@@ -55,7 +60,7 @@ jobs:
               print(r, d["videoId"], d["miniatura"][:80])
           PY
       - name: Añadir los videos a sus playlists (diario, Shorts, serie, educativo, calendario)
-        if: github.event_name == 'push' || inputs.modo == 'subir' || inputs.modo == 'playlists'
+        if: github.event_name == 'push' || github.event_name == 'schedule' || inputs.modo == 'subir' || inputs.modo == 'playlists'
         # No frena la subida: si falla, el siguiente push lo reintenta. El script sale de main (youtube-cola guarda copias viejas).
         continue-on-error: true
         run: |
@@ -63,7 +68,7 @@ jobs:
           git show FETCH_HEAD:scripts/playlists-Nabd.py > "$RUNNER_TEMP/playlists.py" || { echo "playlists-Nabd.py aún no está en main"; exit 0; }
           python3 "$RUNNER_TEMP/playlists.py" cola-nabd playlists-nabd.json --presupuesto 1500
       - name: Guardar IDs de YouTube
-        if: github.event_name == 'push' || inputs.modo == 'subir' || inputs.modo == 'miniaturas' || inputs.modo == 'playlists'
+        if: github.event_name == 'push' || github.event_name == 'schedule' || inputs.modo == 'subir' || inputs.modo == 'miniaturas' || inputs.modo == 'playlists'
         run: |
           git config user.name "aiacciones-bot"
           git config user.email "aiacciones-bot@users.noreply.github.com"
