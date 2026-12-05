@@ -38,22 +38,17 @@
  "dias": [
   {
    "fecha": "2026-12-01",
-   "variante": "B",
+   "variante": "A",
    "vistas": null
   },
   {
    "fecha": "2026-12-02",
-   "variante": "A",
+   "variante": "B",
    "vistas": null
   },
   {
    "fecha": "2026-12-03",
    "variante": "B",
-   "vistas": null
-  },
-  {
-   "fecha": "2026-12-04",
-   "variante": "A",
    "vistas": null
   }
  ]
