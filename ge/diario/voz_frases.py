@@ -6,9 +6,21 @@ VOZ = os.environ.get("AZURE_VOZ", "de-DE-ConradNeural")   # de-DE-ConradNeural (
 MAX_PALABRAS = 14  # el alemán tiene palabras largas: una frase más larga se parte en la coma más cercana a la mitad
 
 
-def frases(texto):
+MESES_DE = ("Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August", "September", "Oktober", "November", "Dezember")
+
+
+def _trozos(texto):
+    """Parte en finales de frase, pero no tras un día con punto antes del mes («am 6. Oktober» no es un final de frase)."""
     out = []
     for f in re.split(r"(?<=[.!?])\s+", " ".join(str(texto).split())):
+        if out and re.search(r"(^|\s)\d{1,2}\.$", out[-1]) and f.split()[0].rstrip(".,;:") in MESES_DE: out[-1] += " " + f
+        else: out.append(f)
+    return out
+
+
+def frases(texto):
+    out = []
+    for f in _trozos(texto):
         f = f.strip()
         if not f: continue
         pend = [f]
