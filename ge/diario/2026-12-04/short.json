@@ -1,0 +1,79 @@
+{
+ "cabecera": "Wall Street über Nacht · 4. Dezember 2026",
+ "out": "short-bolsa-2026-12-04-GE.mp4",
+ "fuente": "Quellen: TradingView, Forbes, Unusual Whales\nund StockAnalysis (4. Dezember 2026).",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "kicker": "Wall Street · Sitzung vom",
+   "fecha": "Fr., 4. Dezember 2026",
+   "indices": [
+    [
+     "S&P 500",
+     "−1,47 %",
+     "7.297,07",
+     "neg"
+    ],
+    [
+     "Nasdaq 100",
+     "−2,59 %",
+     "26.895,39",
+     "neg"
+    ]
+   ],
+   "pregunta": "KI-Ausverkauf",
+   "voz": "Wall Street, Freitag, 4. Dezember. Ausverkauf bei KI-Werten. Drei Punkte."
+  },
+  {
+   "tipo": "cifra",
+   "n": 1,
+   "label": "Nvidia",
+   "big": "−7,81 %",
+   "delta": "Schluss 138,81 $",
+   "color": "neg",
+   "nota": "Semafor: Quartalsbericht an die SEC\nwohl verspätet (Unusual Whales).",
+   "voz": "Eins. Nvidia fällt um 7,8 Prozent; laut einem Bericht kommt der Quartalsbericht an die SEC wohl verspätet."
+  },
+  {
+   "tipo": "cifra",
+   "n": 2,
+   "label": "US-Arbeitsmarkt",
+   "big": "−6.000",
+   "delta": "Stellen im November",
+   "color": "neg",
+   "nota": "Erwartet: +86.000 (StockAnalysis).\nArbeitslosenquote sinkt auf 4,0 %.",
+   "voz": "Zwei. Überraschung am Arbeitsmarkt: 6.000 Stellen weniger statt eines Plus."
+  },
+  {
+   "tipo": "kpis",
+   "n": 3,
+   "label": "Breite im S&P 500",
+   "items": [
+    [
+     "274",
+     "Gewinner",
+     "teal"
+    ],
+    [
+     "222",
+     "Verlierer",
+     "neg"
+    ],
+    [
+     "+1,57 %",
+     "Gesundheit",
+     "teal"
+    ]
+   ],
+   "nota": "Berechnet aus den Tagesdaten.\nDas sind Daten, keine Kauf- oder Verkaufssignale.",
+   "voz": "Drei. Trotz des Minus stiegen mehr Aktien als fielen; Gesundheit war gefragt."
+  },
+  {
+   "tipo": "fin",
+   "nombre": "Wall Street auf Deutsch",
+   "titular": "Mittwoch:\nFed-Entscheid",
+   "cta": "Das ganze Video auf dem Kanal",
+   "voz": "Am Mittwoch entscheidet die Fed. Das ganze Video finden Sie auf unserem Kanal. Keine Anlageberatung."
+  }
+ ]
+}

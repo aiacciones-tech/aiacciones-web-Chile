@@ -1,0 +1,49 @@
+{
+ "cabecera": "Aktie des Tages · 4. Dezember 2026",
+ "out": "short-2-bolsa-2026-12-04-GE.mp4",
+ "fuente": "Quellen: TradingView\nund Forbes (4. Dezember 2026).",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "kicker": "Aktie des Tages · Wall Street",
+   "fecha": "Fr., 4. Dezember 2026",
+   "indices": [
+    [
+     "Oracle",
+     "−9,44 %",
+     "97,52 $",
+     "neg"
+    ]
+   ],
+   "pregunta": "Unter 100 Dollar",
+   "voz": "Die Aktie des Tages an der Wall Street, Freitag, 4. Dezember: Oracle."
+  },
+  {
+   "tipo": "cifra",
+   "n": 1,
+   "label": "Was ist passiert?",
+   "big": "−9,44 %",
+   "delta": "Schluss 97,52 $",
+   "color": "neg",
+   "nota": "Laut Forbes tiefster Stand\nseit Mai 2023.",
+   "voz": "Eins. Oracle fällt um 9,4 Prozent unter 100 Dollar, laut Forbes der tiefste Stand seit Mai 2023."
+  },
+  {
+   "tipo": "cifra",
+   "n": 2,
+   "label": "Der Auslöser",
+   "big": "50 Mrd. $",
+   "delta": "OpenAI-Umsatz, aufs Jahr gerechnet",
+   "color": "gold",
+   "nota": "WSJ laut Forbes: Ziele im 4. Quartal\nverfehlt. Keine Kaufsignale.",
+   "voz": "Zwei. Laut einem Bericht verfehlt OpenAI seine Umsatzziele; Oracle baut Rechenzentren für OpenAI."
+  },
+  {
+   "tipo": "fin",
+   "nombre": "Wall Street auf Deutsch",
+   "titular": "Zahlen am\n14. Dezember",
+   "cta": "Das ganze Video auf dem Kanal",
+   "voz": "Oracle legt am 14. Dezember Zahlen vor. Den ganzen Tagesbericht finden Sie auf unserem Kanal. Keine Anlageberatung."
+  }
+ ]
+}

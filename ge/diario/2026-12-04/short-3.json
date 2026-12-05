@@ -1,0 +1,59 @@
+{
+ "cabecera": "Die Marken für Montag · 7. Dezember 2026",
+ "out": "short-3-bolsa-2026-12-04-GE.mp4",
+ "fuente": "Quellen: TradingView, eigene Berechnungen\n(Schlusskurse bis 4. Dezember 2026).",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "kicker": "Vor der US-Sitzung · S&P 500",
+   "fecha": "Mo., 7. Dezember 2026",
+   "indices": [
+    [
+     "S&P 500 (Schluss Fr.)",
+     "7.297,07",
+     "−1,47 %",
+     "neg"
+    ]
+   ],
+   "pregunta": "Drei Marken für Montag",
+   "voz": "Für die Sitzung am Montag: drei Marken im S&P 500."
+  },
+  {
+   "tipo": "cifra",
+   "n": 1,
+   "label": "200-Tage-Linie",
+   "big": "7.367,26",
+   "delta": "0,96 % über dem Schluss (berechnet)",
+   "color": "neg",
+   "nota": "Am Freitag nach unten durchbrochen.",
+   "voz": "Eins. Die 200-Tage-Linie liegt bei 7.367 Punkten; der Index fiel am Freitag darunter."
+  },
+  {
+   "tipo": "cifra",
+   "n": 2,
+   "label": "20-Tage-Linie",
+   "big": "7.358,00",
+   "delta": "0,84 % über dem Schluss (berechnet)",
+   "color": "blue",
+   "nota": "Schließt der S&P 500 darüber,\nliegt er wieder über dieser Linie.",
+   "voz": "Zwei. Die 20-Tage-Linie verläuft knapp darunter, bei 7.358 Punkten."
+  },
+  {
+   "tipo": "cifra",
+   "n": 3,
+   "label": "Unterstützung",
+   "big": "7.269,20",
+   "delta": "Tief vom Freitag (−0,38 %, berechnet)",
+   "color": "teal",
+   "nota": "Das sind Daten, keine Kauf- oder Verkaufssignale.",
+   "voz": "Drei. Die Unterstützung liegt beim Tief vom Freitag, 7.269 Punkte."
+  },
+  {
+   "tipo": "fin",
+   "nombre": "Wall Street auf Deutsch",
+   "titular": "Montag:\nHandel ab 15:30 Uhr",
+   "cta": "Das ganze Video auf dem Kanal",
+   "voz": "Am Montag öffnet New York um 15:30 Uhr unserer Zeit. Mehr im Tagesbericht auf unserem Kanal. Keine Anlageberatung."
+  }
+ ]
+}
