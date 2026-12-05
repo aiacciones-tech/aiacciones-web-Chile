@@ -1,0 +1,20 @@
+# Diagnóstico puntual de crecimiento del canal saudí (solo lectura de YouTube Analytics). Se lanza con un push a su rama.
+name: Diagnóstico crecimiento (Arabia Saudita)
+on:
+  push:
+    branches: [claude/diagnostico-crecimiento-saudi]
+jobs:
+  diag:
+    runs-on: ubuntu-latest
+    env:
+      YT_CLIENT_ID: ${{ secrets.YT_SAUDI_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_SAUDI_CLIENT_SECRET }}
+      YT_REFRESH_TOKEN: ${{ secrets.YT_SAUDI_STATS_REFRESH_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 saudi/crecimiento/diagnostico-saudi.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: diag
+          path: diag/
+          retention-days: 3
