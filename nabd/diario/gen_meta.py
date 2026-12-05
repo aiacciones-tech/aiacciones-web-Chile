@@ -86,6 +86,25 @@ tg = (f"📊 نبض وول ستريت | {I['fecha_txt']}\n\n{I['resumen']}\n\n" 
       f"\n\n▶️ الفيديو الكامل: {{youtube}}\n{cta_post}{canal_linea}\n\nمحتوى تعليمي وليس نصيحة استثمارية. لا نملك مراكز في الأسهم المذكورة.")
 open(f"{D}/post-telegram-{F}-Nabd.txt", "w").write(tg)
 
+# Shorts extra del mismo guion (Daniel, 5-dic-2026: 2-3 Shorts al día): info.json → "shorts_extra":
+#   [{"n": 2, "titulo": "... #Shorts", "resumen": "...", "tiktok": "...", "hashtags": "#... #Shorts", "tags": [...]}, {"n": 3, ...}]
+# Salen meta-short<n>-<fecha>-Nabd.json y post-tiktok/instagram-short<n>-<fecha>-Nabd.txt; encolar.sh los deja en espera-nabd/ con su hora.
+for X in I.get("shorts_extra", []):
+    n = X["n"]; X["titulo"] = gancho_primero(X["titulo"], True); assert n in (2, 3) and len(X["titulo"]) <= 100, X.get("titulo")
+    sx = (f"{X['resumen']}\nالفيديو الكامل (الأخبار والتحليل الأساسي والفني): {{video:{slug}}}\n"
+          f"المصادر: {I['fuentes']}. أعدّته نبض وول ستريت في {I['elaborado']} (بتوقيت الرياض). محتوى تعليمي وإعلامي فقط ولا يُعد نصيحة استثمارية. "
+          f"التحليل الفني بيانات وليس إشارات شراء أو بيع، والسيناريوهات مشروطة وليست توقعات. لا نملك مراكز في الأسهم المذكورة. الاستثمار ينطوي على مخاطر.\n"
+          f"{cta_post}اشترك في القناة: {CANAL}\n{X.get('hashtags', '#Shorts #وول_ستريت #الأسهم_الأمريكية')}")
+    assert len(sx) < 5000 and "<" not in sx and ">" not in sx
+    json.dump({"title": X["titulo"], "description": sx, "tags": (X.get("tags") or I["tags"])[:8] + ["Shorts"], "privacy": "public", "language": "ar", "categoryId": "27"},
+              open(f"{D}/meta-short{n}-{F}-Nabd.json", "w"), ensure_ascii=False, indent=1)
+    tx = " ".join(t for t in X.get("hashtags", I["hashtags_short"]).split() if t.lower() != "#shorts")
+    tx = ("#نبض_وول_ستريت " + tx).strip() if "#نبض_وول_ستريت" not in tx else tx
+    tkx = (f"{X['tiktok']}\n{cta_post}{canal_linea}\n🤖 فيديو من إعداد الذكاء الاصطناعي (نص وصوت ورسوم).\n"
+           f"محتوى تعليمي وإعلامي فقط ولا يُعد نصيحة استثمارية. لا نملك مراكز في الأسهم المذكورة. الاستثمار ينطوي على مخاطر.\n{tx}")
+    assert len(tkx) <= 2200, len(tkx)
+    open(f"{D}/post-tiktok-short{n}-{F}-Nabd.txt", "w").write(tkx); open(f"{D}/post-instagram-short{n}-{F}-Nabd.txt", "w").write(tkx)
+
 # Miniatura 1280x720 (rediseño 5-dic-2026): el gancho de la sesión en grande arriba (antes era la fecha), las dos cifras clave
 # y la fecha pequeña. "gancho" en info.json["miniatura"] es opcional (2-4 palabras); si falta, sale de la primera parte de "sub".
 th = I["miniatura"]; f = fig(1280, 720)
