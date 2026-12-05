@@ -23,7 +23,9 @@ SUELTOS = ["name", "description", "close", "currency", "fundamental_currency_cod
            "price_sales_current", "enterprise_value_current", "enterprise_value_ebitda_ttm", "dividends_yield", "dividends_yield_current",
            "dividend_yield_recent", "earnings_release_date", "earnings_release_next_date", "fiscal_period_end", "fy_end", "sector", "industry",
            "number_of_employees", "float_shares_outstanding", "total_shares_outstanding", "Perf.Y", "Perf.5Y", "Perf.YTD", "price_52_week_high",
-           "price_52_week_low", "beta_1_year", "fiscal_period_fq_h", "fiscal_period_fy_h", "fiscal_period_end_fq_h", "fiscal_period_end_fy_h"]
+           "price_52_week_low", "beta_1_year", "fiscal_period_fq_h", "fiscal_period_fy_h", "fiscal_period_end_fq_h", "fiscal_period_end_fy_h",
+           "earnings_per_share_forecast_next_fq", "earnings_per_share_forecast_next_fy", "earnings_per_share_forecast_fy",
+           "revenue_forecast_next_fy", "price_earnings_forward_fy", "non_gaap_price_to_earnings_per_share_forecast_next_fy"]
 
 
 def scan(sym, cols):

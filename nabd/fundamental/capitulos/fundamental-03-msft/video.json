@@ -1,0 +1,11 @@
+{
+ "base": "fundamental-03-msft",
+ "capitulo_n": 3,
+ "simbolo": "NASDAQ:MSFT",
+ "simbolos_extra": ["NASDAQ:AAPL", "NASDAQ:NVDA", "NYSE:JPM", "NASDAQ:WMT", "NYSE:XOM"],
+ "documentos": [
+  {"id": "fy27-q1-nota", "url": "https://www.microsoft.com/en-us/Investor/earnings/FY-2027-Q1/press-release-webcast"},
+  {"id": "fy26-q4-nota", "url": "https://www.microsoft.com/en-us/Investor/earnings/FY-2026-Q4/press-release-webcast"}
+ ],
+ "escenas": []
+}
