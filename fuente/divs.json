@@ -284,5 +284,16 @@
 "st": "C",
 "nota": "",
 "sort": "2026-12-17"
+},
+{
+"n": "SM SAAM",
+"t": "SMSAAM",
+"monto": "US$0,00411",
+"tipo": "Provisorio",
+"limite": "21 dic 2026",
+"pago": "28 dic 2026",
+"st": "C",
+"nota": "Monto en pesos por fijar.",
+"sort": "2026-12-28"
 }
 ]
