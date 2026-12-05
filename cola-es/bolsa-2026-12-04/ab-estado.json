@@ -1,0 +1,29 @@
+{
+ "slug": "bolsa-2026-12-04",
+ "videoId": "nTjGx6Ev4IY",
+ "que": "ambos",
+ "variantes": {
+  "A": {
+   "estilo": "fecha",
+   "titulo": "IBEX 35 hoy (4-dic-2026): -0,63% por las dudas sobre la IA; semana en verde | Técnico y fundamental"
+  },
+  "B": {
+   "estilo": "gancho",
+   "titulo": "IBEX 35 -0,63%: la IA y Wall Street pesan; semana en positivo | Bolsa española hoy (4-dic-2026)"
+  }
+ },
+ "orden": "BA",
+ "inicio": "2026-12-04",
+ "mostrada": "B",
+ "cambios": [
+  {
+   "variante": "A",
+   "utc": "2026-12-04T17:25:45+00:00"
+  },
+  {
+   "variante": "B",
+   "utc": "2026-12-05T17:07:38+00:00"
+  }
+ ],
+ "dias": []
+}
