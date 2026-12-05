@@ -7,8 +7,8 @@ jobs:
   diag:
     runs-on: ubuntu-latest
     env:
-      YT_CLIENT_ID: ${{ secrets.YT_SAUDI_CLIENT_ID }}
-      YT_CLIENT_SECRET: ${{ secrets.YT_SAUDI_CLIENT_SECRET }}
+      YT_CLIENT_ID: ${{ secrets.YT_SAUDI_CLIENT_ID || secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_SAUDI_CLIENT_SECRET || secrets.YT_CLIENT_SECRET }}
       YT_REFRESH_TOKEN: ${{ secrets.YT_SAUDI_STATS_REFRESH_TOKEN }}
     steps:
       - uses: actions/checkout@v4
