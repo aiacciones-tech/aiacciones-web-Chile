@@ -9,6 +9,10 @@ concurrency: ab-saudi
 on:
   schedule:
     - cron: '10 8 * * *'
+    # los cron de GitHub llegan con horas de retraso: varias horas de respaldo (el script no repite un cambio ya hecho)
+    - cron: '40 8 * * *'
+    - cron: '20 9 * * *'
+    - cron: '50 9 * * *'
   workflow_dispatch:
     inputs:
       modo:

@@ -8,6 +8,7 @@
   sin modificarlos. Sus secretos de GitHub terminan en `_GE`.
 - **Arabia Saudita (@SaudiArabiaAIStocks, `saudi/diario/`), vídeo diario:** desde el 18-nov-2026 la voz es Azure `ar-SA-HamedNeural` (workflow `voz-saudi.yml`,
   rama `voz-saudi`, `VOZ_DIR`). Antes de empezar, lee `saudi/diario/CLAUDE.md`: prevalece sobre el texto de la tarea programada donde difieran.
+  Desde el 6-dic-2026 la primera frase es la conclusión del día y el título empieza por «تحليل السوق السعودي اليوم» (sección «Crecimiento» de ese archivo).
 - **Voz de AIAcciones Chile (diario IPSA, videos de resultados y Shorts):** desde el 18-nov-2026 es Azure `es-CL-LorenzoNeural` (elección de Daniel);
   Piper solo de respaldo. Antes de renderizar, lee `voz-cl/README.md`: `bash voz-cl/pedir.sh <id> <dir> <fuentes>` y luego el render de siempre con
   `PYTHONPATH=<repo>/voz-cl/shim VOZ_DIR=<dir>`. Prevalece sobre "voz Piper" en el texto de las tareas programadas de Chile.
@@ -61,3 +62,5 @@
 - **Nabd Wall Street, crecimiento (5-dic-2026, Daniel):** diario de ~5 min, 3 Shorts al día y publicación a horas del Golfo (`espera-nabd/` +
   `liberar-Nabd.yml`; ver `nabd/diario/CLAUDE.md`). Vídeos evergreen de búsqueda martes y viernes 19:00 Riad: lee `nabd/evergreen/CLAUDE.md`
   (prevalece sobre el texto de su tarea programada). Playlists automáticas: `scripts/playlists-Nabd.py`.
+- **Arabia Saudita, Shorts «سهم X» por acción (`saudi/sahm/`, desde el 6-dic-2026):** cada Short analiza una de las 25 empresas y su título empieza por
+  «سهم X» (búsquedas reales del canal). Antes de cada uno lee `saudi/sahm/CLAUDE.md`: prevalece sobre el texto de su tarea programada.

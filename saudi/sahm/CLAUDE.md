@@ -1,0 +1,31 @@
+# Shorts «سهم X» de Saudi Arabia AI Stocks: instrucciones (plan de crecimiento elegido por Daniel el 5-dic-2026)
+
+Por qué: YouTube Analytics (1-nov a 4-dic-2026) mostró que la búsqueda es lo único que trae público saudí, y lo que la gente escribe son
+nombres de acciones («سهم جرير», «سابك», «سهم الانماء», «سهم ارامكو», «تحليل سهم الراجحي», «سهم معادن»). Los Shorts virales del feed
+venían de Irak y Siria y no dejaban suscriptores. Así que cada Short analiza **una** de las 25 empresas y su título empieza por «سهم X».
+
+Short vertical de 40-59 s, voz Azure ar-SA-HamedNeural (+8 %), ~95-110 palabras. Valen las reglas del canal: archivos en inglés terminados
+en `-saudi`; contenido en árabe; cada post enlaza https://www.youtube.com/@SaudiArabiaAIStocks; LinkedIn lleva el Short como vídeo nativo con
+3-4 datos + «الخلاصة» + «فيديو من إعداد قناة Saudi Arabia AI Stocks» + enlace del canal al final; Instagram como Reel; Facebook y Telegram también.
+
+## Contenido (cuatro escenas)
+1. `gancho`: «سهم X: <pregunta>», precio de cierre y variación en semana, mes y año (de `ficha.json`).
+2. `grafico`: velas de ~6 meses (125), medias de 50 y 200 sesiones, un soporte y una resistencia. `datos_sahm.py` sugiere niveles (pivotes);
+   **mira el gráfico** y elige los que se ven de verdad. Dilo como lectura del gráfico, nunca como predicción.
+3. `cifras`: hasta 4 cajas. Al menos un dato fundamental **verificado**: último resultado trimestral (carpeta del proyecto
+   `saudi-pipeline/companies/<id>/3T26/` o, desde enero, FY26), o en Argaam (`argaam.com/en/company/...` con curl). Más PER (TradingView),
+   rentabilidad por dividendo si la hay, rango de 52 semanas. Fuente en `fuente`.
+4. `fin`: `resumen` en 2 líneas cortas (las cifras al principio de línea se ven mal en árabe) + voz «الخلاصة… تابع القناة… محتوى تعليمي وليس توصية استثمارية».
+Locución con cifras en palabras («ستة عشر ريالا وهللة واحدة»). Prohibido: «اشتر», precio objetivo, «فرصة», recomendar. `make_sahm.py` rechaza palabras.
+Título: `سهم <X>: تحليل فني وأساسي | <dato clave> #Shorts` (≤100; `meta_sahm.py` exige que empiece por la búsqueda). Tags: «سهم X», «تحليل سهم X».
+
+## Pasos de cada Short
+1. Siguiente acción de `plan-saudi.json` (la que lleva más tiempo sin Short). `python3 saudi/sahm/datos_sahm.py <ticker> <scratch>/<id>` → velas + ficha.
+2. Escribe `acciones/<id>-<fecha de publicación>/short.json` (ejemplo: `acciones/jarir-2026-12-06/`). `ultima_vela` = último cierre.
+3. Preview: `AUD=<scratch> VELAS=<scratch>/<id>/velas.json python3 saudi/sahm/make_sahm.py <carpeta> preview` y mira los 4 PNG.
+4. Commit y push del short.json a una rama `claude/**` → `sahm-saudi.yml` hace la voz (~1 min) en la rama `voz-saudi-sahm`.
+   `git clone -q --depth 1 -b voz-saudi-sahm <repo> <scratch>/voz`.
+5. Render con `VOZ_DIR=<scratch>/voz/<carpeta>` y `VELAS=...`; `meta_sahm.py <carpeta>` (con `VELAS`).
+6. `SCRATCH=<scratch> bash saudi/sahm/encolar.sh <carpeta>` → `cola-sa/stock-<id>-<fecha>-short/`; entra solo en la playlist de la empresa.
+   Copia mp4, portada, metadatos y posts a `/mnt/project-files/saudi-sahm/<base>/`. Apunta fecha e ID en `hechos` de `plan-saudi.json`.
+No subas `velas.json` al repo (se regenera). La cuota de Azure es compartida con Nabd: ~700 caracteres por Short.

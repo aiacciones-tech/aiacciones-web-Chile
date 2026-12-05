@@ -90,6 +90,8 @@ def clasificar(slug, empresas):
         return "tecnico", partes[-1] if partes[-1] in empresas else None, short
     if base.startswith("guide-"):
         return "guia", None, short
+    if base.startswith("stock-"):  # Shorts «سهم X» (saudi/sahm/): stock-<empresa>-<fecha>
+        return "sahm", partes[1] if len(partes) > 1 and partes[1] in empresas else None, short
     if base.startswith("calendar-") or base.startswith("earnings-calendar"):
         return "calendario", None, short
     if partes[0] in empresas and len(partes) > 1:
