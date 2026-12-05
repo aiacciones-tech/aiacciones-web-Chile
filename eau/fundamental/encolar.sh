@@ -1,11 +1,11 @@
 #!/bin/bash
 # bash encolar.sh <carpeta del capítulo>: encola un capítulo de la serie «التحليل الأساسي ببساطة» (vídeo y Short) en cola-eau/<base>[-short]/
-# de la rama youtube-cola. Después: youtube-eau.yml sube a YouTube (@AIStocksUAE), buffer.yml publica en X y Facebook (carpeta del vídeo)
+# de la rama youtube-cola. Después: youtube-eau.yml sube a YouTube (@AIStocksUAE), buffer.yml publica en X (carpeta del vídeo; Facebook deshabilitado desde el 27-nov-2026, se marca omitido)
 # y en LinkedIn (Short como vídeo nativo), TikTok e Instagram (carpeta del Short), y telegram-eau.yml en Telegram. Igual que eau/diario/encolar.sh.
 set -e
 B=$(cd "$1" && pwd); BASE=$(python3 -c "import json;print(json.load(open('$B/video.json'))['base'])"); S=${SCRATCH:-/tmp/eau-scratch}; mkdir -p $S
 for f in $BASE-UAE.mp4 short-$BASE-UAE.mp4 meta-youtube-$BASE-UAE.json meta-short-$BASE-UAE.json miniatura-$BASE-UAE.png post-x-$BASE-UAE.txt \
-         post-facebook-$BASE-UAE.txt post-telegram-$BASE-UAE.txt post-linkedin-$BASE-UAE.txt post-tiktok-$BASE-UAE.txt post-instagram-$BASE-UAE.txt; do
+         post-telegram-$BASE-UAE.txt post-linkedin-$BASE-UAE.txt post-tiktok-$BASE-UAE.txt post-instagram-$BASE-UAE.txt; do
   test -s "$B/$f" || { echo "falta $B/$f"; exit 1; }
 done
 grep -q "youtube.com/@AIStocksUAE" $B/meta-youtube-$BASE-UAE.json || { echo "falta el enlace del canal"; exit 1; }
@@ -33,7 +33,7 @@ TZ=Asia/Dubai date +%F' '%H:%M > $C/encolado.txt
 git add cola-eau; git commit -qm "Cola EAU: serie fundamental, $BASE (vídeo y Short)"
 for i in 1 2 3 4; do git pull -q --rebase origin youtube-cola 2>/dev/null; git push -q origin HEAD:youtube-cola 2>/dev/null && break; sleep $((2**i)); done
 # Los posts van en un segundo push, con el vídeo ya en la rama (Buffer toma el vídeo del Short desde GitHub).
-cp $B/post-x-$BASE-UAE.txt $C/post-x.txt; cp $B/post-facebook-$BASE-UAE.txt $C/post-facebook.txt; cp $B/post-telegram-$BASE-UAE.txt $C/post-telegram.txt
+cp $B/post-x-$BASE-UAE.txt $C/post-x.txt; echo '{"omitido": "Facebook deshabilitado (Daniel, 2026-11-27)"}' > $C/buffer-facebook.json; cp $B/post-telegram-$BASE-UAE.txt $C/post-telegram.txt
 cp $B/post-linkedin-$BASE-UAE.txt $CS/post-linkedin.txt
 echo '{"omitido": "Facebook va en la carpeta del vídeo largo (post-facebook.txt)"}' > $CS/buffer-facebook.json
 cp $B/post-tiktok-$BASE-UAE.txt $CS/post-tiktok.txt; cp $B/post-instagram-$BASE-UAE.txt $CS/post-instagram.txt
