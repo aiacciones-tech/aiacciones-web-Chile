@@ -1,12 +1,12 @@
 # Informe semanal · Qatar AI Stocks · 2026-12-05
 
-Semana del 2026-11-28 al 2026-12-05 (UTC). Comparado con el informe del 2026-12-04.
+Semana del 2026-11-28 al 2026-12-05 (UTC). Comparado con el informe del 2026-12-05.
 
 ## Resumen
 
 | Red | Seguidores | Esta semana |
 |---|---|---|
-| YouTube | — | 13 videos nuevos · 2 vistas |
+| YouTube | 5 | 13 videos nuevos · 411 vistas |
 | Instagram | — | 7 posts · 52 alcance · 56 vistas |
 | LinkedIn | — | 6 posts · 7 impresiones · 3 alcance |
 | Threads | — | 7 posts · 5 vistas |
@@ -17,36 +17,39 @@ Semana del 2026-11-28 al 2026-12-05 (UTC). Comparado con el informe del 2026-12-
 
 ## YouTube
 
+- Canal: 5 suscriptores, 2.898 vistas en total, 96 videos.
+- Del 2026-11-28 al 2026-12-04 (YouTube Analytics): 411 vistas, 46 minutos vistos, 17 s de duración media, +0 / −0 suscriptores, 0 me gusta, 0 comentarios, 0 compartidos.
+- De dónde vienen las vistas: SHORTS 349, YT_SEARCH 43, NOTIFICATION 7, YT_CHANNEL 6, EXT_URL 5, RELATED_VIDEO 1.
 
-**Videos largos: los 10 con más vistas** (7 en total, 14 vistas)
-
-| Video | Publicado | Vistas | Semana | Me gusta | Coment. |
-|---|---|---|---|---|---|
-| [بورصة قطر اليوم (1 ديسمبر 2026): المؤشر -0.23% وفوق متوسط 20](https://youtu.be/IK8TZmYkDmU) | 2026-12-01 | 4 | +1 | 0 | — |
-| [بورصة قطر اليوم (30 نوفمبر 2026): المؤشر +2.26% وأعلى إغلاق ](https://youtu.be/O693IkNxvvg) | 2026-11-30 | 3 | +1 | 0 | — |
-| [بورصة قطر اليوم (2 ديسمبر 2026): المؤشر +0.34% وأعلى إغلاق م](https://youtu.be/S8d-4j6lEtU) | 2026-12-02 | 2 | +1 | 0 | — |
-| [بورصة قطر اليوم (29 نوفمبر 2026): المؤشر +0.04% قبل اجتماع أ](https://youtu.be/JUW2yOkHZuw) | 2026-11-29 | 2 | +0 | 0 | — |
-| [هوامش الربح ببساطة: كم يبقى من كل ريال؟ بلدنا بالأرقام / الت](https://youtu.be/JdIHwPNXP58) | 2026-11-28 | 2 | +0 | 0 | — |
-| [بورصة قطر اليوم (3 ديسمبر 2026): المؤشر +0.26% وأعلى إغلاق م](https://youtu.be/cLdiizAL3OQ) | 2026-12-03 | 1 | +0 | 0 | — |
-| [مكرر الربحية ببساطة: كم ندفع مقابل كل ريال ربح؟ أريد بالأرقا](https://youtu.be/MvaZ1Xfe5pU) | 2026-12-05 | 0 | nuevo | 0 | — |
-
-**Shorts: los 10 con más vistas** (8 en total, 499 vistas)
+**Videos largos: los 10 con más vistas** (21 en total, 81 vistas)
 
 | Video | Publicado | Vistas | Semana | Me gusta | Coment. |
 |---|---|---|---|---|---|
-| [بورصة قطر 2 ديسمبر 2026: أعلى إغلاق منذ يوليو #Shorts](https://youtu.be/bsv0MEUQqXU) | 2026-12-02 | 241 | +0 | 0 | — |
-| [بورصة قطر 3 ديسمبر 2026: أسبوع رابح +2.69% #Shorts](https://youtu.be/foClpJ9LunM) | 2026-12-03 | 89 | -2 | 0 | — |
-| [بورصة قطر 30 نوفمبر 2026: قفزة 2.26% وتداول ملياري #Shorts](https://youtu.be/T-j0p3H_atI) | 2026-11-30 | 69 | +0 | 0 | — |
-| [بورصة قطر 1 ديسمبر 2026: تراجع طفيف بعد القفزة #Shorts](https://youtu.be/Xg02UPUq7UM) | 2026-12-01 | 28 | +0 | 0 | — |
-| [بورصة قطر 29 نوفمبر 2026: جلسة هادئة قبل أوبك+ #Shorts](https://youtu.be/CXqBFijlMxw) | 2026-11-29 | 27 | +0 | 0 | — |
-| [هامش بلدنا الصافي أعلى من الإجمالي… كيف؟ #Shorts](https://youtu.be/4sYfq7Nt23A) | 2026-11-28 | 27 | +1 | 0 | — |
-| [تقويم النتائج الأسبوعي: سيلزفورس و4 شركات أخرى (29 نوفمبر - ](https://youtu.be/Yb_KbUdH3UE) | 2026-11-28 | 18 | +0 | 0 | — |
-| [مكرر أريد 11.7… ماذا يعني؟ #Shorts](https://youtu.be/PIda4TBLKig) | 2026-12-05 | 0 | nuevo | 0 | — |
+| [بورصة قطر اليوم (12 نوفمبر 2026): المؤشر -0.95% ويغلق فوق 10](https://youtu.be/wWLRFxA-2_I) | 2026-11-12 | 14 | — | 0 | 0 |
+| [بورصة قطر اليوم (18 نوفمبر 2026): إغلاق مستقر فوق 10 آلاف / ](https://youtu.be/JJoSkrX-T2s) | 2026-11-18 | 7 | — | 0 | 0 |
+| [بورصة قطر اليوم (16 نوفمبر 2026): المؤشر +2.63% ويعود فوق 10](https://youtu.be/maKdm57SXvk) | 2026-11-16 | 7 | — | 0 | 0 |
+| [تقويم نتائج الربع الثالث 2026 والتوزيعات القادمة / بورصة قطر](https://youtu.be/KynsARFo3qk) | 2026-10-31 | 7 | — | 0 | 0 |
+| [بورصة قطر اليوم (26 نوفمبر 2026): المؤشر -0.04% و-0.42% في ا](https://youtu.be/YiWfYKN7cL8) | 2026-11-26 | 6 | — | 0 | 0 |
+| [بورصة قطر اليوم (17 نوفمبر 2026): المؤشر -0.27% في جلسة هادئ](https://youtu.be/m0ymPvMzLCI) | 2026-11-17 | 6 | — | 0 | 0 |
+| [بورصة قطر اليوم (1 ديسمبر 2026): المؤشر -0.23% وفوق متوسط 20](https://youtu.be/IK8TZmYkDmU) | 2026-12-01 | 4 | +0 | 0 | 0 |
+| [بورصة قطر اليوم (23 نوفمبر 2026): المؤشر +0.76% وتقاطع هابط ](https://youtu.be/WoZ14eutTLk) | 2026-11-23 | 4 | — | 0 | 0 |
+| [بورصة قطر اليوم (15 نوفمبر 2026): المؤشر -1.80% ودون 10 آلاف](https://youtu.be/tT2OjKUMUEk) | 2026-11-15 | 4 | — | 0 | 0 |
+| [بورصة قطر اليوم (30 نوفمبر 2026): المؤشر +2.26% وأعلى إغلاق ](https://youtu.be/O693IkNxvvg) | 2026-11-30 | 3 | +0 | 0 | 0 |
 
-> No se pudo pedir el token de YouTube (HTTP 401: {
-  "error": "unauthorized_client",
-  "error_description": "Unauthorized"
-}).
+**Shorts: los 10 con más vistas** (76 en total, 2.821 vistas)
+
+| Video | Publicado | Vistas | Semana | Me gusta | Coment. |
+|---|---|---|---|---|---|
+| [وقود: صافي ربح 852 مليون ريال في 9 أشهر 2026 #Shorts](https://youtu.be/aMf4c3azTj4) | 2026-11-05 | 353 | — | 6 | 0 |
+| [بورصة قطر 2 ديسمبر 2026: أعلى إغلاق منذ يوليو #Shorts](https://youtu.be/bsv0MEUQqXU) | 2026-12-02 | 241 | +0 | 0 | 0 |
+| [قامكو: صافي ربح 276 مليون ريال في 9 أشهر 2026 #Shorts](https://youtu.be/OBY8mmMwVcc) | 2026-11-05 | 141 | — | 0 | 0 |
+| [ناقلات: صافي ربح 1.29 مليار ريال في 9 أشهر 2026 #Shorts](https://youtu.be/r1yFsWVSi2M) | 2026-11-04 | 132 | — | 0 | 0 |
+| [قطر للتأمين: صافي ربح 562 مليون ريال في 9 أشهر 2026 #Shorts](https://youtu.be/v_V_e30NiD4) | 2026-11-07 | 113 | — | 0 | 0 |
+| [مصرف الريان: صافي ربح 978 مليون ريال في 9 أشهر 2026 #Shorts](https://youtu.be/G6AT60CaO5Y) | 2026-11-03 | 103 | — | 0 | 0 |
+| [البنك التجاري: صافي ربح 1.54 مليار ريال في 9 أشهر 2026 #Shor](https://youtu.be/x_DYla6GdfU) | 2026-11-02 | 97 | — | 0 | 0 |
+| [بورصة قطر 3 ديسمبر 2026: أسبوع رابح +2.69% #Shorts](https://youtu.be/foClpJ9LunM) | 2026-12-03 | 89 | +0 | 0 | 0 |
+| [بورصة قطر 18 نوفمبر 2026: نزول دون 10 آلاف ثم إغلاق مستقر #S](https://youtu.be/CNc7LxbXjQo) | 2026-11-18 | 75 | — | 0 | 0 |
+| [بورصة قطر 15 نوفمبر 2026: ثالث تراجع على التوالي #Shorts](https://youtu.be/UlHw1RW7FCw) | 2026-11-15 | 74 | — | 0 | 0 |
 
 ## X, Facebook, Instagram, TikTok y Threads (vía Buffer)
 
@@ -118,4 +121,4 @@ Buffer no devuelve métricas de estos posts (puede que el plan gratis no las inc
 - @QatarAIStocks: 2 suscriptores (+0).
 
 ---
-Fuente de YouTube: publico · permisos del token: ninguno
+Fuente de YouTube: api · permisos del token: youtube.readonly, yt-analytics.readonly
