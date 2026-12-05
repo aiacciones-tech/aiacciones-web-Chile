@@ -2,7 +2,7 @@
  "base": "charttechnik-04",
  "folge": 4,
  "simbolo": "NASDAQ:TSLA",
- "simbolos_extra": ["NASDAQ:NVDA", "NASDAQ:AMD", "NASDAQ:AAPL", "NASDAQ:MSFT", "NASDAQ:AMZN", "NASDAQ:META", "NASDAQ:GOOGL", "NASDAQ:NFLX", "NASDAQ:AVGO", "NYSE:WMT", "NYSE:JPM", "NASDAQ:COST", "NASDAQ:PLTR", "NYSE:ORCL"],
+ "simbolos_extra": ["NASDAQ:NVDA", "NASDAQ:AMD", "NASDAQ:AAPL", "NASDAQ:MSFT", "NASDAQ:AMZN", "NASDAQ:META", "NASDAQ:GOOGL", "NASDAQ:NFLX", "NASDAQ:AVGO", "NASDAQ:WMT", "NYSE:JPM", "NASDAQ:COST", "NASDAQ:PLTR", "NYSE:ORCL"],
  "velas_n": 700,
  "ticker": "TSLA",
  "nombre": "Tesla",
