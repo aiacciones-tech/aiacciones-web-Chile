@@ -28,6 +28,11 @@ coste y saldo de HeyGen (`saldo_antes`/`saldo_despues` de `avatar.json`). Si no 
   usa siempre las del día). `gen_meta.py` escribe `meta-short<n>-…` y los posts de TikTok/Instagram; `encolar.sh` los deja en espera con su hora.
   Ejecuta `make_short.py` para los tres JSON (preview primero) y copia los tres Shorts a /mnt/project-files/nabd-diario/<fecha>/.
 - **Títulos de Shorts**: gancho + cifra + pregunta o contraste, ≤ 70 caracteres más « #Shorts».
+- **Primeros segundos (datos de YouTube Analytics, 5-dic-2026):** en el diario la gente se iba a los ~14 s (2 % visto) y los Shorts se ven
+  un 39 % de media (los mejores, 58 %, abren con la cifra). Por eso: `s_title` **empieza por el gancho con la cifra más fuerte** («إنفيديا تقفز
+  واحدًا وثلاثين في المئة…»), y el saludo y la fecha van después, en una frase corta («…هذا هو التقرير اليومي من نبض وول ستريت لجلسة…»). En los
+  tres Shorts, la primera frase de la primera escena es el gancho con la cifra (nada de «وول ستريت، جلسة…» delante) y la pregunta del título se
+  responde en la escena 1.
 - Vídeos evergreen de búsqueda (2 por semana): van aparte, en `nabd/evergreen/` (no son parte de esta tarea).
 
 **Hora de publicación (Daniel, 5-dic-2026): mañana del Golfo.** `encolar.sh` ya NO sube al momento: deja el video y el Short en
