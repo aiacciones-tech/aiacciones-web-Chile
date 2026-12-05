@@ -20,7 +20,7 @@ La sesión del lunes sale el martes por la mañana; la del viernes, el sábado p
   um 15:30 Uhr unserer Zeit». Los sábados: «am Montag».
 - Se pueden citar resultados y noticias publicados **después del cierre** (after hours, p. ej. resultados tras la campana) con su fuente y hora;
   no hay datos de futuros ni de premarket en `mercado.json`: no inventes cifras de futuros.
-- Títulos: nunca «Wall Street heute (…)»; gancho y cifra primero (ver «Títulos y miniaturas»), p. ej. «Nvidia +31 %: Huang ist zurück – S&P 500 +4,7 % | Wall Street über Nacht (23.11.)». Se publica automáticamente y en público, sin revisión previa, como Nabd.
+- Títulos: nunca «Wall Street heute (…)»; gancho y cifra primero (ver «Títulos y miniaturas»), p. ej. «Nvidia Aktie +31 %: Huang ist zurück – S&P 500 +4,7 % | Wall Street über Nacht (23.11.)». Se publica automáticamente y en público, sin revisión previa, como Nabd.
 El nombre del programa no puede ser «Wall Street Daily» (marca existente).
 Antes de publicar el primer vídeo, el canal debe estar verificado por teléfono (si no, las miniaturas fallan).
 
@@ -98,19 +98,24 @@ Plantilla con ejemplo real: `ejemplo-shorts-extra/` (`short-2.json`, `short-3.js
 
 | Short | Archivo | Sale | Contenido |
 |---|---|---|---|
-| 1 «Wall Street über Nacht» | `short.json` → `short-bolsa-<fecha>-GE.mp4` | con el vídeo (~07:00) | El de siempre: índices y tres puntos. YouTube, TikTok, Instagram y LinkedIn. |
+| 1 «Wall Street über Nacht» | `short.json` → `short-bolsa-<fecha>-GE.mp4` | con el vídeo (~07:00) | **Desde el 6-dic-2026, protagonizado por una acción**: la de la miniatura (escena `titulo` con esa acción, como en el Short 2; los índices pasan a una escena `cifra`/`kpis`). Solo un índice de protagonista si el día no tiene una acción clara. YouTube, TikTok, Instagram y LinkedIn. |
 | 2 «Aktie des Tages» | `short-2.json` → `short-2-bolsa-<fecha>-GE.mp4` | 12:15 Berlín | La acción más llamativa de las 5 del vídeo (no repetir la del Short 1 si hay otra con noticia): qué pasó, cifras, fuente. |
 | 3 «Die Marken für heute» | `short-3.json` → `short-3-bolsa-<fecha>-GE.mp4` | 15:05 Berlín (antes de la apertura de NY, 15:30) | Resistencia, 200-Tage-Linie (o GD 50) y soporte del S&P 500 o del Nasdaq 100 de `tecnico.py`, «berechnet»; escenarios solo como condiciones («Schließt der S&P 500 über …, dann liegt er …»), nunca previsiones. Sábados: «für Montag». |
 
 - `info.json` → `shorts_extra`: `[{"n": 2, "titulo": "… #Shorts" (≤ 100), "resumen", "tiktok", "hashtags", "tags"}, {"n": 3, …}]`.
   `gen_meta.py` escribe `meta-short<n>-<fecha>-GE.json` y `post-tiktok/instagram-short<n>-<fecha>-GE.txt` (enlazan al vídeo largo).
+- **Pregunta al público al final de cada Short (desde el 6-dic-2026):** en la escena `fin` de `short.json`, `short-2.json` y `short-3.json`
+  pon `"pregunta"` (≤ 2 líneas de ~32 caracteres, con «\n»; sale en dorado sobre el «▶ …») y di **la misma pregunta al principio de la `voz` de `fin`**,
+  seguida de «Schreiben Sie es in die Kommentare.». Preguntas abiertas sobre la noticia o la experiencia del espectador, nunca de compra o venta
+  ni de previsión de precio: «Haben Sie Oracle im Depot?», «Überrascht Sie der Absturz?», «Welche Aktie sollen wir uns morgen ansehen?».
+  Prohibido: «Kaufen oder verkaufen?», «Wo steht die Aktie in einem Jahr?». `make_short.py` avisa si falta.
 - La voz: `voz-GE.yml` genera con Azure las frases de `short*.json` (sube los tres JSON a la rama `claude/ge-diario-<fecha>` junto con `video.json`).
 - `encolar.sh` deja los Shorts 2 y 3 en `cola-ge-espera/bolsa-<fecha>-short<n>/` (rama `youtube-cola`) con `publicar.txt` (hora UTC).
   `cola-espera-GE.yml` (cada 20 min de 09 a 16 UTC) los pasa a `cola-ge/` a su hora, lanza `youtube-GE.yml` y luego `buffer-GE.yml`
   (TikTok e Instagram; sin LinkedIn ni X para no saturar). Con más de 8 h de retraso no se publican (`caducado.txt`).
 - **Límite de YouTube: nunca se pasa** (regla de Daniel, 24-nov-2026). `ge/cupo.py` cuenta las subidas del canal en 24 h (subidas + encoladas)
   con tope 9 y prioridades: **alta** (Tagesbericht + Short 1, serie de las 20 grandes) hasta 9, esperando hasta 3 h si no caben;
-  **media** (DAX, Charttechnik, calendario) hasta 7, y si no cabe ese día no se publica; **baja** (Shorts 2 y 3) hasta 5, y si no caben esperan
+  **media** (DAX, Charttechnik, calendario) hasta 7, y si no cabe ese día no se publica; **baja** (Shorts 2 y 3) hasta 6 (desde el 5-dic-2026; antes 5), y si no caben esperan
   y caducan a las 8 h. Todos los `encolar.sh` de `ge/` y `cola-espera-GE.yml` lo usan: no quites esa comprobación.
 
 ## Reglas (Alemania / UE)
@@ -139,9 +144,14 @@ deben decir **qué pasó y cuánto** en un vistazo.
   define un índice (p. ej. S&P 500 −3,7 % sin una acción clara), `nombre` «S&P 500», `logo` null (sale la insignia «S&P»), y `insignia` no hace falta.
   Logos: rama `datos-extra-ge` (`datos-extra-GE.yml`, cada domingo; ~900 de EE. UU.); si falta, sale una insignia con el ticker (no es un error).
   Nada de caras de personas (derechos de imagen; y nada de rostros hechos con IA).
-- **Título del vídeo** (≤ 100 caracteres; lo importante en los primeros ~50): `<Empresa o índice> <cifra>: <gancho> – <segundo dato> | Wall Street über Nacht (<d.m.>)` (nunca «heute»: el vídeo sale a la mañana siguiente).
-  Ej.: «Nvidia +31 %: Huang ist zurück – S&P 500 +4,7 % | Wall Street über Nacht (23.11.)». Días sin protagonista: «S&P 500 −3,7 %: Chip-Ausverkauf trifft den Nasdaq | Wall Street über Nacht (20.11.)».
-- **Título del Short**: gancho + cifra + pregunta o contraste, ≤ 70 caracteres más «#Shorts». Ej.: «Nvidia +31 % an einem Tag – was steckt dahinter? #Shorts».
+- **Título del vídeo** (≤ 100 caracteres; lo importante en los primeros ~50): `<Empresa> Aktie <cifra>: <gancho> – <segundo dato> | Wall Street über Nacht (<d.m.>)` (con `<Índice> <cifra>` si no hay empresa protagonista; nunca «heute»: el vídeo sale a la mañana siguiente).
+  Ej.: «Nvidia Aktie +31 %: Huang ist zurück – S&P 500 +4,7 % | Wall Street über Nacht (23.11.)». Días sin protagonista: «S&P 500 −3,7 %: Chip-Ausverkauf trifft den Nasdaq | Wall Street über Nacht (20.11.)».
+- **Título del Short**: «<Empresa> Aktie <cifra>» + pregunta o contraste, ≤ 70 caracteres más «#Shorts». Ej.: «Nvidia Aktie +31 % an einem Tag – was steckt dahinter? #Shorts».
+- **«<Empresa> Aktie» en el título (desde el 6-dic-2026, Daniel aprobó el plan de crecimiento):** YouTube Analytics muestra que la búsqueda trae vistas
+  con «bloom energy aktie», «broadcom aktie», «rheinmetall aktie», «oracle aktie»… Por eso los títulos del vídeo y de los tres Shorts empiezan, cuando el
+  protagonista es una empresa, por **«<Nombre corriente> Aktie <cifra>»** (sin guion: «Nvidia Aktie», no «Nvidia-Aktie»; «Alphabet Aktie», «Bloom Energy Aktie»).
+  Vídeo: «Nvidia Aktie −7,8 %: KI-Ausverkauf – US-Jobs −6.000 | Wall Street über Nacht (4.12.)». En `info.json` → `tags`, añade también
+  «<Empresa> Aktie» de las 5 acciones del vídeo. La primera frase de `resumen` (inicio de la descripción) nombra la acción protagonista con «Aktie».
 - **Serie de resultados**: `video.json` → `miniatura` con `cifra` (lo más llamativo: crecimiento o reacción de la acción), `gancho` («188,8 Mrd. $ Umsatz · Prognose angehoben»)
   y `chips` opcionales; título «Walmart: Umsatz +5,2 %, Prognose angehoben | Quartalszahlen erklärt».
 - Límites (MAR/WpHG y honestidad): cada cifra del título y la miniatura sale tal cual en el vídeo; nada de «Jetzt kaufen?», «Kursziel», «Geheimtipp»,

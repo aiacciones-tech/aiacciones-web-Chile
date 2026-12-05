@@ -39,3 +39,10 @@ Plan de temas (orden propuesto): 1 Unterstützung und Widerstand (NVDA) · 2 Gle
 3. `AUD=<scratch> VELAS=<clon>/<base>/velas.json python3 make_leccion.py <carpeta> preview`: mira TODOS los PNG.
 4. Sube `video.json` otra vez (genera la voz, 2-4 min); `git pull` del clon; render con `VOZ_DIR=<clon>/<base>`; `meta_leccion.py`.
 5. `SCRATCH=<scratch> bash encolar.sh <carpeta>`; copia mp4, miniatura, meta, guion y posts a `/mnt/project-files/ge-educativo/<base>/`.
+
+## Títulos para la búsqueda (desde el 6-dic-2026, plan de crecimiento aprobado por Daniel)
+La serie es lo que mejor retiene del canal (44-58 % visto), pero casi nadie la encuentra. En YouTube se busca «<término> erklärt», «Chartanalyse»,
+«Charttechnik für Anfänger» y «<empresa> Aktie». `info.titulo` (≤ 100 caracteres): **«<Término> einfach erklärt: <Empresa> Aktie im Chart | Charttechnik für Anfänger (Folge N)»**,
+p. ej. «RSI einfach erklärt: Microsoft Aktie im Chart | Charttechnik für Anfänger (Folge 5)». `info.tags` incluye «<Término> erklärt», «<Término> Indikator»
+(si lo es), «Chartanalyse», «Charttechnik für Anfänger», «technische Analyse lernen» y «<Empresa> Aktie». La primera frase de `info.resumen` dice qué
+aprenderá el espectador con esas palabras.
