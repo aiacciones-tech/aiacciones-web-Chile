@@ -123,6 +123,8 @@ def main():
                          filters="insightTrafficSourceType==YT_SEARCH", sort="-views", maxResults="25")
     a["sugeridos"] = ana(cab, "sugeridos", ini, fin, "views", dimensions="insightTrafficSourceDetail",
                          filters="insightTrafficSourceType==RELATED_VIDEO", sort="-views", maxResults="25")
+    a["externos"] = ana(cab, "externos", ini, fin, "views,estimatedMinutesWatched", dimensions="insightTrafficSourceDetail",
+                        filters="insightTrafficSourceType==EXT_URL", sort="-views", maxResults="25")
     a["suscrito"] = ana(cab, "suscrito", ini, fin, "views,estimatedMinutesWatched", dimensions="subscribedStatus")
     a["impresiones"] = ana(cab, "impresiones", ini, fin, "videoThumbnailImpressions,videoThumbnailImpressionsClickRate,views",
                            dimensions="video", sort="-videoThumbnailImpressions", maxResults="200")
@@ -163,7 +165,7 @@ def main():
             p(f"| {f[c.index('views')]} | {f[c.index('estimatedMinutesWatched')]} | {f[c.index('averageViewPercentage')]:.0f}% | "
               f"{f[c.index('subscribersGained')]} | {'—' if im is None else im} | {'—' if cr is None else f'{cr:.1f}%'} | "
               f"{'Short' if seg <= 180 else 'Largo'} | {t[:70]} |")
-    for k in ("total", "tipo", "trafico", "pais", "suscrito", "dispositivo"):
+    for k in ("total", "tipo", "trafico", "externos", "busquedas", "pais", "suscrito", "dispositivo"):
         if a.get(k):
             p(f"\n## {k}\n\n{a[k]['cols']}\n" + "\n".join(str(f) for f in a[k]["filas"][:25]))
     if errores:
