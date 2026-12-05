@@ -1,0 +1,48 @@
+# Qatar AI Stocks, diario: plan de crecimiento (Daniel, 5-dic-2026)
+
+Prevalece sobre el texto de la tarea programada «Vídeo diario de la Bolsa de Qatar» y sobre el README donde difieran.
+Motivo (datos de YouTube Analytics, semana 28-nov a 4-dic): el 97% de las vistas son Shorts, el 85% llega desde el feed de Shorts,
+la duración media es de 17 s y los 20 vídeos largos diarios sumaban 76 vistas. Los Shorts con cifra o frase fuerte en el título
+(Woqod 353 vistas, «أعلى إغلاق منذ يوليو» 241) superan con mucho a los que empiezan con la fecha (20-70).
+
+## Qué sale cada día de sesión
+| Día (Doha) | YouTube | Redes |
+|---|---|---|
+| Domingo a miércoles | Short del día (`short.json`) + Short «سهم اليوم» (`short-accion.json`) | X, Threads, LinkedIn, Telegram, TikTok e Instagram con el Short del día; TikTok e Instagram también con el de la acción |
+| Jueves | **Resumen semanal largo** (`video.json` con `"semanal": true`, ~5 min) + Short del día + Short «سهم اليوم» | Igual, con el vídeo largo en X, Threads, LinkedIn y Telegram |
+
+De domingo a miércoles **no se hace `video.json` ni se ejecuta `make_video.py`**. `gen_meta.py` y `encolar.sh` lo detectan solos (no hay
+`video-bolsa-<fecha>-qatar.mp4`): los posts de X, Threads, LinkedIn y Telegram van en la carpeta del Short y la descripción del Short enlaza el
+último resumen semanal (`{video:bolsa-<jueves anterior>}`). `info.json` sigue necesitando `resumen`, `claves`, `claves_cortas`, `x`, `tiktok`, etc.
+(no `titulo` ni `capitulos`). Las noticias y los motivos se siguen buscando cada día para el Short y los posts.
+
+## Títulos con gancho (obligatorio, `gen_meta.py` lo comprueba)
+- Empiezan con la cifra o la frase fuerte del día; la fecha NO va en los primeros 30 caracteres ni el título empieza con «بورصة قطر اليوم».
+  La fecha va en la descripción. Ejemplos: «قطر تسجل أعلى إغلاق منذ يوليو #Shorts», «مقدام القابضة +7.23% اليوم: ماذا تقول الأرقام؟ #Shorts»,
+  resumen semanal: «بورصة قطر تربح +2.69% في أسبوع وتغلق عند أعلى مستوى منذ يوليو | ملخص الأسبوع 29 نوفمبر - 3 ديسمبر».
+- Si el día no tiene titular fuerte, usa el valor que más se movió o el nivel técnico más claro (cruce, máximo de N meses). Nunca clickbait falso.
+
+## Primeros 3 segundos
+- Short: la primera escena lleva `"gancho"` (1-2 líneas, ≤16 caracteres por línea) que se ve EN GRANDE desde el primer fotograma; la fecha va
+  pequeña arriba. La voz empieza por el gancho, no por «بورصة قطر، جلسة ...». Sin `"pregunta"` (el gancho la sustituye).
+- Vídeo semanal: `video.json` → `"gancho"` (frase corta con la cifra, ≤40 caracteres) y `"semana_txt"` («29 نوفمبر - 3 ديسمبر 2026»);
+  la voz de `s_title` abre con el gancho y adelanta qué viene, en ≤ 25 palabras. `info.json` → `miniatura.gancho` (≤22 caracteres).
+- Pantalla final del Short: una sola frase de voz (≈5 s en total), p. ej. «ملخص الأسبوع الكامل على قناتنا. محتوى تعليمي، وليس نصيحة استثمارية.»
+
+## Short «سهم اليوم» (`short-accion.json`, mismo formato de escenas que `short.json`)
+- Candidata: `tecnico.py` → `accion_dia` (mayor movimiento absoluto con más de 5 millones de riales negociados). Puedes elegir otra con noticia
+  del día si es más interesante; nunca un valor con menos de 1 millón negociado.
+- Escenas: `titulo` (con `gancho`, p. ej. «+7.23% في جلسة\nواحدة: لماذا؟»; `indices` = [[nombre (ticker), cambio, «X.XX ريال», color]]),
+  `cifra` (hoy / semana / mes del escáner), `kpis` (RSI, distancia a SMA50 o SMA200, distancia al máximo de 52 semanas), `fin`.
+  Motivo solo si está publicado ese día; si no, «لم نجد خبرًا محددًا في الصحافة». Datos, no señales; nada de comprar/vender.
+- `out`: `short-accion-<fecha>-qatar.mp4`. `info.json` → `"accion": {nombre, ticker, titulo (con #Shorts), resumen, tiktok, fuentes}`.
+  `gen_meta.py` escribe `meta-accion-*` y `post-tiktok/instagram-accion-*`; `encolar.sh` lo sube después del Short del día (`cola-qa/accion-<fecha>-short`).
+
+## Resumen semanal de los jueves
+- `"semanal": true`: la portada muestra la variación de la semana en grande; `s_movers` usa el rendimiento de la semana (`Perf.W` del escáner).
+  Revisa los 5 y 5: `Perf.W` puede salir distorsionado por ampliaciones o acciones gratuitas (p. ej. Baladna, 2-dic-2026); explícalo en `motivos`.
+- Noticias, factores y agenda: los de la semana (no solo del jueves). Mismas 10 escenas y tope de 300 s. Ejemplo: `ejemplo-2026-12-03-semanal/`.
+
+## Listas de reproducción
+`listas-qatar.yml` (cada día 13:07 UTC) mete los vídeos de `cola-qa/` en sus listas (`scripts/listas-qatar.py`). Las carpetas nuevas deben
+seguir los nombres que allí se listan (`bolsa-<fecha>[-short]`, `accion-<fecha>-short`, ...).

@@ -64,3 +64,6 @@
   (prevalece sobre el texto de su tarea programada). Playlists automáticas: `scripts/playlists-Nabd.py`.
 - **Arabia Saudita, Shorts «سهم X» por acción (`saudi/sahm/`, desde el 6-dic-2026):** cada Short analiza una de las 25 empresas y su título empieza por
   «سهم X» (búsquedas reales del canal). Antes de cada uno lee `saudi/sahm/CLAUDE.md`: prevalece sobre el texto de su tarea programada.
+- **Qatar AI Stocks, crecimiento del canal (5-dic-2026, Daniel):** de domingo a miércoles solo Shorts (el del día + «سهم اليوم»); el vídeo largo pasa a
+  resumen semanal los jueves; títulos con gancho, sin la fecha al inicio; listas automáticas (`listas-qatar.yml`). Antes del diario de Qatar lee
+  `qatar/diario/CLAUDE.md`: prevalece sobre el texto de su tarea programada y sobre el README donde difieran.

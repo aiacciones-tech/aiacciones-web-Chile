@@ -1,5 +1,8 @@
 # Video diario en árabe de la Bolsa de Qatar (índice QE General)
 
+> **Desde el 6-dic-2026 (plan de crecimiento de Daniel):** de domingo a miércoles solo Shorts (el del día y «سهم اليوم»); el vídeo largo es el resumen
+> semanal de los jueves; títulos con gancho. Lee `CLAUDE.md` de esta carpeta: prevalece sobre este README donde difieran.
+
 Cada día de sesión de la QSE (domingo a jueves), después del cierre (13:15 en Doha, 10:15 UTC): un video de unos 5 minutos (máximo 300 s) con énfasis en el análisis técnico, y su Short
 para @QatarAIStocks, todo en árabe (voz, textos en pantalla, título, descripción y posts), con posts en X y Threads (Buffer 1; Facebook cerró la cuenta el 12-nov-2026), LinkedIn,
 TikTok e Instagram (Buffer 2) y Telegram. Adaptado del video diario de España (`espana/diario/`) a partir de su versión árabe de EAU (`eau/diario/`).

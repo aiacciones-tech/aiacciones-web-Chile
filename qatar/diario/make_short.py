@@ -1,6 +1,7 @@
 # YouTube Short vertical (1080x1920, < 60 s) del video diario en árabe de @QatarAIStocks (Bolsa de Qatar), con voz Piper y logo.
 # Uso: AUD=<scratch> python3 make_short.py <carpeta del día>/short.json [preview]
-# Escenas: titulo (fecha de la sesión EN GRANDE y el índice QE), cifra, kpis, fin. "out" relativo a la carpeta del JSON.
+# Escenas: titulo (gancho EN GRANDE si short.json lo trae, si no la fecha; y el índice QE o la acción del día), cifra, kpis, fin.
+# También sirve para el Short «سهم اليوم» (short-accion.json, mismo formato de escenas). "out" relativo a la carpeta del JSON.
 # Zonas seguras de Shorts: arriba ~8 % (búsqueda), abajo ~22 % (título, canal) y franja derecha (botones): el texto va entre y=0.25 y 0.90
 # y alineado a la derecha en x=0.86 para no quedar bajo los botones.
 import os, sys, json, numpy as np
@@ -24,16 +25,27 @@ def top(f, e):
 
 
 def s_titulo(e, t):
-    f = fig(W, H); a = ease(t / 0.5)
-    T(f, XR, 0.80, e["kicker"], GOLD, 36, "bold", alpha=a)
-    f.patches.append(plt.Rectangle((0, 0.665), 1.0, 0.115, transform=f.transFigure, color=GOLD, alpha=a, figure=f))
-    T(f, XR, 0.722, e["fecha"], BG, 76 if len(e["fecha"]) <= 19 else 64, "bold", va="center", alpha=a)
+    """Primera pantalla. Con "gancho" (desde 6-dic-2026, plan de crecimiento): la frase gancho va EN GRANDE en la franja dorada desde el
+    primer fotograma (sin animación de entrada, para el feed de Shorts) y la fecha pasa a la línea pequeña de arriba. Sin "gancho": formato antiguo (fecha en grande)."""
+    f = fig(W, H); g = e.get("gancho"); a = 1.0 if g else ease(t / 0.5)
+    if g:
+        T(f, XR, 0.80, e["kicker"] + " · " + e["fecha"], GOLD, 34, "bold")
+        n = g.count("\n") + 1; h = 0.075 * n + 0.04
+        f.patches.append(plt.Rectangle((0, 0.775 - h), 1.0, h, transform=f.transFigure, color=GOLD, figure=f))
+        T(f, XR, 0.775 - h / 2, g, BG, 72 if max(len(x) for x in g.split("\n")) <= 16 else 60, "bold", va="center", linespacing=1.15)
+        y0 = 0.775 - h - 0.075
+    else:
+        T(f, XR, 0.80, e["kicker"], GOLD, 36, "bold", alpha=a)
+        f.patches.append(plt.Rectangle((0, 0.665), 1.0, 0.115, transform=f.transFigure, color=GOLD, alpha=a, figure=f))
+        T(f, XR, 0.722, e["fecha"], BG, 76 if len(e["fecha"]) <= 19 else 64, "bold", va="center", alpha=a)
+        y0 = 0.57
     for i, (nom, big, sub, c) in enumerate(e["indices"]):
-        b = ease((t - 0.15 - i * 0.15) / 0.5); y = 0.57 - i * 0.165
+        b = 1.0 if g else ease((t - 0.15 - i * 0.15) / 0.5); y = y0 - i * 0.165
         T(f, XR, y, nom, MUTED, 38, "bold", alpha=b)
         f.text(XR, y - 0.075, big, color=col(c), fontsize=110, weight="bold", ha="right", alpha=b)
         f.text(0.10, y - 0.06, sub, color=FG, fontsize=40, weight="bold", ha="left", alpha=b)
-    if e.get("pregunta"): T(f, XR, 0.295, e["pregunta"], BLUE, 38, "bold", alpha=ease((t - 0.4) / 0.5), va="top", linespacing=1.4)
+    if e.get("pregunta"):
+        T(f, XR, min(0.295, y0 - len(e["indices"]) * 0.165 - 0.02), e["pregunta"], BLUE, 38, "bold", alpha=ease((t - 0.4) / 0.5), va="top", linespacing=1.4)
     return with_logo(to_arr(f), LG, x=90, y=150)
 
 
@@ -93,7 +105,7 @@ if __name__ == "__main__":
     if cta_activa(): E[-1]["voz"] = CTA_VOZ["short"] + " " + E[-1]["voz"]
     clips = [voz(e["voz"], os.path.join(AUD, f"short_{i}.wav")) for i, e in enumerate(E)]; sr = clips[0][1]
     LEAD, TAIL = 0.10, 0.35
-    durs = [LEAD + len(a) / sr + TAIL for a, _ in clips]; durs[-1] += 1.0
+    durs = [LEAD + len(a) / sr + TAIL for a, _ in clips]; durs[-1] += 0.4  # pantalla final corta (~5 s con su voz de una frase), plan del 5-dic-2026
     print("duración prevista", round(sum(durs), 1), [round(d, 1) for d in durs])
     if sum(durs) > MAXDUR: sys.exit(f"Short demasiado largo: {sum(durs):.1f} s (máx {MAXDUR}). Acorta la voz.")
     times, t0 = render([lambda t, e=e: frame(e, t) for e in E], durs, ([a for a, _ in clips], [LEAD] * len(E)), sr, W, H, FPS, S["out"],
