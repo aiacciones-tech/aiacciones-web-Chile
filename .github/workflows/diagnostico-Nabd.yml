@@ -1,0 +1,43 @@
+# Diagnóstico de crecimiento del canal Nabd Wall Street (YouTube Data + Analytics API) con scripts/diagnostico-Nabd.py.
+# Guarda diagnostico-Nabd.json en la rama estadisticas-nabd (diagnosticos/AAAA-MM-DD/) y el resumen en la ejecución.
+# Corre los lunes 06:15 UTC (para seguir la evolución) y con "Run workflow" (dias=N cambia el período).
+name: Diagnóstico del canal (Nabd)
+concurrency: diagnostico-nabd
+on:
+  schedule:
+    - cron: '15 6 * * 1'
+  workflow_dispatch:
+    inputs:
+      dias:
+        description: "Días que cubre el diagnóstico"
+        default: "90"
+permissions:
+  contents: write
+jobs:
+  diagnostico:
+    runs-on: ubuntu-latest
+    env:
+      YT_CLIENT_ID: ${{ secrets.YT_NABD_CLIENT_ID || secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_NABD_CLIENT_SECRET || secrets.YT_CLIENT_SECRET }}
+      YT_REFRESH_TOKEN: ${{ secrets.YT_NABD_REFRESH_TOKEN }}
+      DIAS: ${{ inputs.dias || '90' }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Traer la rama estadisticas-nabd
+        run: |
+          if git fetch --depth 1 origin estadisticas-nabd; then
+            git worktree add informes FETCH_HEAD && git -C informes checkout -B estadisticas-nabd
+          else
+            git worktree add --orphan -b estadisticas-nabd informes
+          fi
+      - name: Generar el diagnóstico
+        run: python3 scripts/diagnostico-Nabd.py "informes/diagnosticos/$(date -u +%F)" | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Guardar en la rama estadisticas-nabd
+        run: |
+          cd informes
+          git config user.name "aiacciones-bot"
+          git config user.email "aiacciones-bot@users.noreply.github.com"
+          git add diagnosticos
+          git diff --cached --quiet && exit 0
+          git commit -m "Diagnóstico Nabd $(date -u +%F)"
+          for i in 1 2 3; do git push origin estadisticas-nabd && exit 0; sleep 5; git pull --rebase -q origin estadisticas-nabd; done; exit 1
