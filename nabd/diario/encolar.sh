@@ -8,6 +8,9 @@
 # El post de TikTok (post-tiktok-<fecha>-Nabd.txt) va como post-tiktok.txt del Short: buffer-Nabd.yml sube el Short a TikTok con ese texto.
 # El de Instagram (post-instagram-<fecha>-Nabd.txt) va como post-instagram.txt del Short: buffer-Nabd.yml lo publica como Reel.
 # El resto se queda en la carpeta del día.
+# Hora de publicación (Daniel, 5-dic-2026): por defecto NO se sube al momento. Deja el video y el Short en espera-nabd/ de youtube-cola
+# y liberar-Nabd.yml los pasa a cola-nabd/ y los sube: el video a las 7:30 de Riad (04:00 UTC) y el Short a las 13:00 (09:45 UTC);
+# Telegram, X, LinkedIn, TikTok e Instagram salen a esas horas. NABD_INMEDIATO=1 bash encolar.sh ... sube al momento como antes.
 set -e
 B=$(cd "$1" && pwd); F=$(python3 -c "import json;print(json.load(open('$B/info.json'))['fecha'])"); S=${SCRATCH:-/tmp/nabd-scratch}; mkdir -p $S
 for f in video-bolsa-$F-Nabd.mp4 short-bolsa-$F-Nabd.mp4 meta-youtube-$F-Nabd.json meta-short-$F-Nabd.json miniatura-$F-Nabd.png; do
@@ -26,8 +29,9 @@ for p in glob.glob('cola-nabd/*/resultado.json'):
     if now-s<dt.timedelta(hours=24): n+=1
 print('subidas a YouTube (Nabd) en 24 h:',n); assert n<=8, 'límite de YouTube (~10/24 h por canal): espera antes de encolar'
 PY
-C=cola-nabd/bolsa-$F; CS=cola-nabd/bolsa-$F-short
-[ -f $C/resultado.json ] && { echo "ya subido: $C"; exit 1; }
+Q=${NABD_INMEDIATO:+cola-nabd}; Q=${Q:-espera-nabd}
+C=$Q/bolsa-$F; CS=$Q/bolsa-$F-short
+[ -f cola-nabd/bolsa-$F/resultado.json ] && { echo "ya subido: cola-nabd/bolsa-$F"; exit 1; }
 mkdir -p $C $CS
 cp $B/video-bolsa-$F-Nabd.mp4 $C/video.mp4; cp $B/meta-youtube-$F-Nabd.json $C/meta.json; cp $B/miniatura-$F-Nabd.png $C/miniatura.png
 [ -s $B/post-telegram-$F-Nabd.txt ] && cp $B/post-telegram-$F-Nabd.txt $C/post-telegram.txt
@@ -36,8 +40,11 @@ cp $B/short-bolsa-$F-Nabd.mp4 $CS/video.mp4; cp $B/meta-short-$F-Nabd.json $CS/m
 [ -s $B/post-linkedin-$F-Nabd.txt ] && cp $B/post-linkedin-$F-Nabd.txt $CS/post-linkedin.txt
 [ -s $B/post-tiktok-$F-Nabd.txt ] && cp $B/post-tiktok-$F-Nabd.txt $CS/post-tiktok.txt
 [ -s $B/post-instagram-$F-Nabd.txt ] && cp $B/post-instagram-$F-Nabd.txt $CS/post-instagram.txt
-git add cola-nabd; git commit -qm "Cola Nabd: video diario de Wall Street $F (video y Short)"
+git add $Q; git commit -qm "Cola Nabd: video diario de Wall Street $F (video y Short)"
 for i in 1 2 3 4; do git pull -q --rebase origin youtube-cola 2>/dev/null; git push -q origin HEAD:youtube-cola 2>/dev/null && break; sleep $((2**i)); done
+if [ "$Q" = espera-nabd ]; then
+  echo "diario Nabd $F: programado (video 7:30 y Short 13:00 de Riad, liberar-Nabd.yml)" | tee -a $B/ids.txt; exit 0
+fi
 for i in $(seq 80); do git pull -q origin youtube-cola 2>/dev/null; [ -f $C/resultado.json ] && [ -f $CS/resultado.json ] && break; sleep 15; done
 V=$(python3 -c "import json;print(json.load(open('$C/resultado.json'))['videoId'])"); SH=$(python3 -c "import json;print(json.load(open('$CS/resultado.json'))['videoId'])")
 echo "diario Nabd $F: YouTube $V, Short $SH" | tee -a $B/ids.txt

@@ -1,0 +1,53 @@
+# Publica el diario de Nabd Wall Street a la hora del Golfo (Daniel, 5-dic-2026): encolar.sh deja el video y el Short en
+# espera-nabd/ de la rama youtube-cola; este workflow los pasa a cola-nabd/ y lanza youtube-Nabd.yml (modo=subir).
+#   04:00 UTC (7:00-7:30 de Riad con la subida): el video largo.   09:45 UTC (~13:00 de Riad): el Short (solo si su video ya salió).
+# Al terminar la subida, telegram-Nabd.yml y buffer-Nabd.yml publican solos (workflow_run), así que las redes salen a esas horas.
+# "Run workflow" con que=video, short o todo lo hace en el momento.
+name: Liberar el diario a su hora (Nabd)
+concurrency: liberar-nabd
+on:
+  schedule:
+    - cron: '0 4 * * *'
+    - cron: '45 9 * * *'
+  workflow_dispatch:
+    inputs:
+      que:
+        description: "video, short o todo"
+        default: todo
+permissions:
+  contents: write
+  actions: write
+jobs:
+  liberar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: youtube-cola
+      - name: Pasar de espera-nabd/ a cola-nabd/
+        id: m
+        run: |
+          QUE="${{ inputs.que }}"
+          if [ -z "$QUE" ]; then [ "${{ github.event.schedule }}" = '0 4 * * *' ] && QUE=video || QUE=short; fi
+          echo "Liberar: $QUE"
+          n=0
+          for d in espera-nabd/*/; do
+            [ -d "$d" ] || continue; s=$(basename "$d")
+            case "$s" in
+              *-short) [ "$QUE" = video ] && continue
+                       [ -f "cola-nabd/${s%-short}/meta.json" ] || [ -d "espera-nabd/${s%-short}" -a "$QUE" = todo ] || { echo "espera: $s (su video aún no salió)"; continue; } ;;
+              *) [ "$QUE" = short ] && continue ;;
+            esac
+            [ -e "cola-nabd/$s" ] && { echo "ya existe cola-nabd/$s"; git rm -rq "$d"; continue; }
+            mkdir -p cola-nabd; git mv "$d" "cola-nabd/$s"; echo "liberado: $s"; n=$((n+1))
+          done
+          echo "n=$n" >> "$GITHUB_OUTPUT"
+          git config user.name "aiacciones-bot"; git config user.email "aiacciones-bot@users.noreply.github.com"
+          git diff --cached --quiet && exit 0
+          git commit -qm "Nabd: liberar $QUE $(date -u +%F)"
+          for i in 1 2 3; do git push -q origin HEAD:youtube-cola && exit 0; sleep 5; git pull -q --rebase origin youtube-cola; done; exit 1
+      - name: Subir a YouTube (youtube-Nabd.yml modo=subir)
+        if: steps.m.outputs.n != '0'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/$GITHUB_REPOSITORY/actions/workflows/youtube-Nabd.yml/dispatches" -f ref=main -f 'inputs[modo]=subir'
