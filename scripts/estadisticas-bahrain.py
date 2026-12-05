@@ -18,7 +18,7 @@ Variables de entorno (todas opcionales; lo que falte sale como "sin acceso" en e
   TELEGRAM_BOT_TOKEN, TELEGRAM_CHANNEL                bot y canal de Telegram
   YT_CANAL_BAHRAIN   ID del canal (UC...), para el feed público si el token no puede leer el canal
   DIAS          días que cubre el informe (por defecto 7)
-Solo usa la biblioteca estándar de Python.
+Solo usa la biblioteca estándar de Python. Token de Analytics: secreto YT_BAHRAIN_STATS_REFRESH_TOKEN.
 """
 import json, os, re, sys, urllib.parse, urllib.request
 from datetime import datetime, timedelta, timezone
