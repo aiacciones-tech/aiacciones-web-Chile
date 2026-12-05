@@ -1,0 +1,14 @@
+{
+ "base": "fundamental-03-ooredoo",
+ "capitulo_n": 3,
+ "simbolo": "QSE:ORDS",
+ "simbolos_extra": ["QSE:QNBK", "QSE:BLDN", "QSE:QFLS", "QSE:IQCD", "QSE:QIBK", "QSE:QEWS"],
+ "documentos": [
+  {"id": "er-9m26", "url": "https://www.ooredoo.com/wp-content/uploads/2026/10/ORDS_Earnings-Release_9M-2026_EN_FINAL.pdf"},
+  {"id": "nw-9m26", "url": "https://www.ooredoo.com/en/media/news_view/ooredoo-combines-strong-operational-momentum-with-strategic-execution-in-9m-2026/"},
+  {"id": "zw-fy25", "url": "https://www.zawya.com/en/press-release/companies-news/ooredoo-group-fy-2025-reported-net-profit-reached-a-record-high-wd4pgti3"},
+  {"id": "qna-fy25", "url": "https://qna.org.qa/en/News-Area/News/2026-2/10/ooredoo-2025-profits-rise-1247-yoy"},
+  {"id": "tr-agm", "url": "https://www.qatar-tribune.com/article/223408/business/ooredoo-agm-approves-qr075-per-share-dividend-as-profit-surpasses-1-billion/amp"}
+ ],
+ "escenas": []
+}
