@@ -94,6 +94,48 @@ def ana(cab, nombre, ini, fin, metrics, **extra):
         return None
 
 
+def buffer(ini_iso, fin_iso):
+    """Posts enviados por Buffer (X, TikTok, LinkedIn...) en el período y sus métricas, con BUFFER_API_KEY (Chile)."""
+    clave = os.environ.get("BUFFER_API_KEY", "").strip()
+    if not clave:
+        return {"nota": "sin BUFFER_API_KEY"}
+
+    def gql(q):
+        r = pedir("https://api.buffer.com", json.dumps({"query": q}).encode(),
+                  {"Content-Type": "application/json", "Authorization": f"Bearer {clave}"})
+        if r.get("errors"):
+            raise RuntimeError(json.dumps(r["errors"], ensure_ascii=False)[:300])
+        return r["data"]
+
+    rango = '{start: %s, end: %s}' % (json.dumps(ini_iso), json.dumps(fin_iso))
+    redes = {}
+    try:
+        for org in gql("query { account { organizations { id } } }")["account"]["organizations"]:
+            oid = json.dumps(org["id"])
+            for ch in gql("query { channels(input: {organizationId: %s}) { id name service isDisconnected } }" % oid)["channels"]:
+                r = redes.setdefault(ch["service"], {"cuenta": ch["name"], "desconectado": ch["isDisconnected"], "posts": [], "error": None})
+                for campos in ("id text sentAt externalLink metrics { type value }", "id text sentAt externalLink"):
+                    try:
+                        despues, posts = None, []
+                        while True:
+                            q = ("query { posts(first: 50%s, input: {organizationId: %s, filter: {channelIds: [%s], status: [sent], dueAt: %s}}) "
+                                 "{ edges { node { %s } } pageInfo { hasNextPage endCursor } } }") % (
+                                f", after: {json.dumps(despues)}" if despues else "", oid, json.dumps(ch["id"]), rango, campos)
+                            pg = gql(q)["posts"]
+                            posts += [e["node"] for e in pg["edges"]]
+                            if not pg["pageInfo"]["hasNextPage"]:
+                                break
+                            despues = pg["pageInfo"]["endCursor"]
+                        r["posts"] += [{"texto": (n["text"] or "").split("\n")[0][:80], "fecha": n.get("sentAt"), "enlace": n.get("externalLink"),
+                                        "metricas": {m["type"]: m["value"] for m in (n.get("metrics") or [])}} for n in posts]
+                        break
+                    except RuntimeError as e:
+                        r["error"] = str(e)
+    except RuntimeError as e:
+        errores["buffer"] = str(e)
+    return redes
+
+
 def main():
     salida = sys.argv[1] if len(sys.argv) > 1 else "."
     os.makedirs(salida, exist_ok=True)
@@ -123,8 +165,11 @@ def main():
                          filters="insightTrafficSourceType==YT_SEARCH", sort="-views", maxResults="25")
     a["sugeridos"] = ana(cab, "sugeridos", ini, fin, "views", dimensions="insightTrafficSourceDetail",
                          filters="insightTrafficSourceType==RELATED_VIDEO", sort="-views", maxResults="25")
-    a["externos"] = ana(cab, "externos", ini, fin, "views,estimatedMinutesWatched", dimensions="insightTrafficSourceDetail",
+    a["externos"] = ana(cab, "externos", ini, fin, "views", dimensions="insightTrafficSourceDetail",
                         filters="insightTrafficSourceType==EXT_URL", sort="-views", maxResults="25")
+    if a["externos"] is None:  # a veces da error 500: probar sin orden ni límite
+        a["externos"] = ana(cab, "externos2", ini, fin, "views", dimensions="insightTrafficSourceDetail",
+                            filters="insightTrafficSourceType==EXT_URL", maxResults="25")
     a["suscrito"] = ana(cab, "suscrito", ini, fin, "views,estimatedMinutesWatched", dimensions="subscribedStatus")
     a["impresiones"] = ana(cab, "impresiones", ini, fin, "videoThumbnailImpressions,videoThumbnailImpressionsClickRate,views",
                            dimensions="video", sort="-videoThumbnailImpressions", maxResults="200")
@@ -134,7 +179,8 @@ def main():
     for v in largos:
         a["retencion"][v["id"]] = ana(cab, "retencion_" + v["id"], ini, fin, "audienceWatchRatio,relativeRetentionPerformance",
                                       dimensions="elapsedVideoTimeRatio", filters=f"video=={v['id']}")
-    datos = {"generado": AHORA.isoformat(), "dias": DIAS, "scope": scope, "canal": canal, "videos": vids, "analytics": a, "errores": errores}
+    bf = buffer(ini + "T00:00:00Z", AHORA.isoformat(timespec="seconds").replace("+00:00", "Z"))
+    datos = {"generado": AHORA.isoformat(), "dias": DIAS, "scope": scope, "canal": canal, "videos": vids, "analytics": a, "buffer": bf, "errores": errores}
     json.dump(datos, open(os.path.join(salida, "estadisticas-chile.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
     # Resumen en Markdown
@@ -168,6 +214,17 @@ def main():
     for k in ("total", "tipo", "trafico", "externos", "busquedas", "pais", "suscrito", "dispositivo"):
         if a.get(k):
             p(f"\n## {k}\n\n{a[k]['cols']}\n" + "\n".join(str(f) for f in a[k]["filas"][:25]))
+    if isinstance(bf, dict) and bf and "nota" not in bf:
+        p("\n## Buffer (posts enviados en el período)\n")
+        for red, r in sorted(bf.items()):
+            tot = {}
+            for x in r["posts"]:
+                for k, v in x["metricas"].items():
+                    if k != "engagementRate" and isinstance(v, (int, float)):
+                        tot[k] = tot.get(k, 0) + v
+            con = sum(1 for x in r["posts"] if x["metricas"])
+            p(f"- {red} ({r['cuenta']}{', DESCONECTADO' if r['desconectado'] else ''}): {len(r['posts'])} posts, {con} con métricas"
+              + (f" · {tot}" if tot else "") + (f" · error: {r['error'][:120]}" if r["error"] and not r["posts"] else ""))
     if errores:
         p("\n## Errores\n")
         for k, e in errores.items():

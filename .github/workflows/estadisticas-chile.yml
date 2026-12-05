@@ -26,6 +26,7 @@ jobs:
       YT_CLIENT_ID: ${{ secrets.YT_STATS_CLIENT_ID || secrets.YT_CLIENT_ID }}
       YT_CLIENT_SECRET: ${{ secrets.YT_STATS_CLIENT_SECRET || secrets.YT_CLIENT_SECRET }}
       YT_REFRESH_TOKEN: ${{ secrets.YT_STATS_REFRESH_TOKEN || secrets.YT_REFRESH_TOKEN }}
+      BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
       DIAS: ${{ inputs.dias || '28' }}
     steps:
       - uses: actions/checkout@v4
