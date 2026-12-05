@@ -7,6 +7,9 @@ concurrency: diagnostico-ge
 on:
   schedule:
     - cron: '30 6 * * 1'
+  push:   # para probarlo desde la rama del PR antes de fusionar
+    branches: ['claude/project-thread-0949o1']
+    paths: ['ge/diagnostico/**']
   workflow_dispatch:
     inputs:
       dias:

@@ -18,7 +18,7 @@ import json, os, re, sys, urllib.error, urllib.parse, urllib.request
 from datetime import datetime, timedelta, timezone
 
 AHORA = datetime.now(timezone.utc)
-DIAS = int(os.environ.get("DIAS") or 90)
+DIAS = int(os.environ.get("DIAS") or 60)
 API = "https://www.googleapis.com/youtube/v3"
 ANA = "https://youtubeanalytics.googleapis.com/v2/reports?"
 errores = {}
