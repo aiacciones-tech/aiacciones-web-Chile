@@ -1,0 +1,171 @@
+# Estadísticas AIAcciones España (2026-12-05 15:47 UTC, últimos 60 días)
+
+Canal AI Acciones España (@aiaccionesespana): **27 suscriptores**, 5246 vistas, 170 videos.
+
+Permisos del token: `https://www.googleapis.com/auth/youtube https://www.googleapis.com/auth/yt-analytics.readonly`
+
+- Shorts: 92 videos, 3309 vistas, media 36.0
+- Largos: 78 videos, 2091 vistas, media 26.8
+
+## Top 15 por vistas
+
+- 139 · 47s · 2026-11-11 · ACS 3T26: beneficio ordinario +35% y cartera récord de 110.994 M€ #Shorts
+- 136 · 47s · 2026-11-02 · Grifols 3T26: gana 390 M€ (+28,4%), deuda en 3,98x y dividendo de 0,15 € #Shorts
+- 116 · 367s · 2026-10-21 · Iberdrola resultados 3T 2026: beneficio +9,6% y eleva la guía a +10% o más | Redes +14,9%
+- 113 · 177s · 2026-11-07 · IBEX 35 hoy (6-nov-2026): -0,60% por las tecnológicas | Análisis técnico y fundamental
+- 112 · 45s · 2026-10-29 · Repsol 3T26: resultado ajustado +184% por el refino y tercera recompra de 950 M€ #Shorts
+- 96 · 449s · 2026-11-11 · ACS resultados 3T 2026: beneficio 789 M€ (+20,5%), ordinario +35% | Cartera récord de 110.994 M€
+- 89 · 46s · 2026-10-14 · Banco Sabadell 1S26: beneficio 971 M€ con TSB; recurrente -14,1% #Shorts
+- 83 · 48s · 2026-10-12 · Redeia 1S26: beneficio +4%, en línea con lo esperado, y deuda -465 M€ #Shorts
+- 74 · 48s · 2026-11-12 · Acciona 3T26: EBITDA hacia 3.100 M€ y concesiones récord #Shorts
+- 73 · 49s · 2026-11-06 · IAG 3T26: gana 2.264 M€ (-16,2%) por el combustible y sube el dividendo un 10% #Shorts
+- 70 · 52s · 2026-11-12 · Merlin 3T26: FFO +11,9% y previsión de 0,58 € por acción; centros de datos x2,4 #Shorts
+- 68 · 48s · 2026-11-06 · Amadeus 3T26: beneficio del trimestre +5,7% y guía 2026 en la parte baja #Shorts
+- 65 · 48s · 2026-12-04 · IBEX 35 en el gráfico (3-dic): sobre sus medias pese a la caída #Shorts
+- 65 · 261s · 2026-11-17 · IBEX 35 hoy (17-nov-2026): -1,61%; Indra se hunde y la tecnología cae | Técnico y fundamental
+- 61 · 49s · 2026-10-21 · Iberdrola 3T26: beneficio +9,6%, redes +14,9% y guía 2026 a +10% o más #Shorts
+
+## Por video (Analytics, top 25)
+
+| Vistas | Min. vistos | % medio visto | Subs + | Impresiones | CTR | Tipo | Título |
+|---|---|---|---|---|---|---|---|
+| 139 | 9 | 55% | 0 | — | — | Short | ACS 3T26: beneficio ordinario +35% y cartera récord de 110.994 M€ #Sho |
+| 136 | 11 | 56% | 0 | — | — | Short | Grifols 3T26: gana 390 M€ (+28,4%), deuda en 3,98x y dividendo de 0,15 |
+| 116 | 94 | 30% | 1 | — | — | Largo | Iberdrola resultados 3T 2026: beneficio +9,6% y eleva la guía a +10% o |
+| 113 | 58 | 21% | 0 | — | — | Short | IBEX 35 hoy (6-nov-2026): -0,60% por las tecnológicas | Análisis técni |
+| 112 | 8 | 58% | 0 | — | — | Short | Repsol 3T26: resultado ajustado +184% por el refino y tercera recompra |
+| 89 | 10 | 76% | 0 | — | — | Short | Banco Sabadell 1S26: beneficio 971 M€ con TSB; recurrente -14,1% #Shor |
+| 86 | 109 | 40% | 0 | — | — | Largo | ACS resultados 3T 2026: beneficio 789 M€ (+20,5%), ordinario +35% | Ca |
+| 83 | 9 | 59% | 1 | — | — | Short | Redeia 1S26: beneficio +4%, en línea con lo esperado, y deuda -465 M€  |
+| 74 | 6 | 45% | 0 | — | — | Short | Acciona 3T26: EBITDA hacia 3.100 M€ y concesiones récord #Shorts |
+| 73 | 6 | 68% | 0 | — | — | Short | IAG 3T26: gana 2.264 M€ (-16,2%) por el combustible y sube el dividend |
+| 70 | 4 | 48% | 0 | — | — | Short | Merlin 3T26: FFO +11,9% y previsión de 0,58 € por acción; centros de d |
+| 68 | 4 | 36% | 1 | — | — | Short | Amadeus 3T26: beneficio del trimestre +5,7% y guía 2026 en la parte ba |
+| 65 | 40 | 52% | 0 | — | — | Largo | IBEX 35 hoy (17-nov-2026): -1,61%; Indra se hunde y la tecnología cae  |
+| 60 | 23 | 30% | 1 | — | — | Short | IBEX 35 hoy (9-nov-2026): +1,93% con la banca y el petróleo a la baja  |
+| 59 | 15 | 23% | 0 | — | — | Largo | IBEX 35 hoy (10-nov-2026): +0,98%, toca los 20.000 y cede tras el IPC  |
+| 58 | 29 | 32% | 0 | — | — | Largo | IBEX 35 hoy (24-nov-2026): -0,86%; recogida de beneficios y el acero c |
+| 55 | 42 | 36% | 0 | — | — | Largo | Banco Santander resultados 1S 2026: beneficio ordinario récord +15%; e |
+| 55 | 9 | 58% | 0 | — | — | Short | IBEX 35 (17-nov): -1,61%; Indra cae un 6,4% y solo 4 valores suben #Sh |
+| 54 | 39 | 33% | 0 | — | — | Largo | IBEX 35 hoy (13-nov-2026): +0,27%, recupera los 20.000; Acciona -8% |  |
+| 52 | 60 | 26% | 0 | — | — | Largo | Acciona Energía 3T 2026: produce +3,9%, cobra -8,1% | Informe de tende |
+| 52 | 21 | 78% | 1 | — | — | Short | Las 5 acciones del IBEX 35 que más dividendo pagan en 2026 #Shorts |
+| 51 | 19 | 28% | 0 | — | — | Largo | IBEX 35 hoy (23-nov-2026): +1,63%, rebota con la vuelta de Huang a Nvi |
+| 49 | 7 | 61% | 0 | — | — | Short | Iberdrola 3T26: beneficio +9,6%, redes +14,9% y guía 2026 a +10% o más |
+| 46 | 38 | 19% | 0 | — | — | Largo | Grifols resultados 1S 2026: beneficio +28,7%, hasta 227 M€ | Inmunoglo |
+| 46 | 58 | 42% | 1 | — | — | Largo | Merlin resultados 3T 2026: FFO +11,9% y previsión de 0,58 € | Centros  |
+
+## total
+
+['views', 'estimatedMinutesWatched', 'averageViewDuration', 'averageViewPercentage', 'subscribersGained', 'subscribersLost', 'likes', 'shares', 'comments']
+[5116, 2446, 77, 36.39, 25, 2, 39, 5, 4]
+
+## tipo
+
+['creatorContentType', 'views', 'estimatedMinutesWatched', 'averageViewDuration', 'averageViewPercentage', 'subscribersGained']
+['creatorContentTypeUnspecified', 0, 0, 0, 0, 10]
+['shorts', 2960, 436, 29, 63.190000000000005, 7]
+['videoOnDemand', 2157, 2009, 113, 33.56, 8]
+
+## trafico
+
+['insightTrafficSourceType', 'views', 'estimatedMinutesWatched']
+['YT_SEARCH', 2021, 1183]
+['SHORTS', 1849, 171]
+['SUBSCRIBER', 548, 218]
+['RELATED_VIDEO', 287, 447]
+['EXT_URL', 203, 162]
+['YT_CHANNEL', 126, 201]
+['NO_LINK_OTHER', 38, 25]
+['YT_OTHER_PAGE', 28, 21]
+['NOTIFICATION', 11, 4]
+['PLAYLIST', 7, 9]
+
+## externos
+
+['insightTrafficSourceDetail', 'views']
+['Google Search', 49]
+['org.telegram.messenger', 16]
+['com.sec.android.app.launcher', 10]
+['twitter.com', 9]
+['Yahoo Search', 6]
+['bing.com', 4]
+['Google', 3]
+['linkedin.com', 2]
+['YouTube', 1]
+['android.googlequicksearchbox', 1]
+['localhost', 1]
+['org.mozilla.firefox', 1]
+['qwant.com', 1]
+['reddit.com', 1]
+['reddit.frontpage', 1]
+
+## busquedas
+
+['insightTrafficSourceDetail', 'views']
+['ibex 35', 99]
+['ibex 35 hoy', 88]
+['grifols', 34]
+['acs', 16]
+['iberdrola resultados', 12]
+['ferrovial', 11]
+['naturgy', 11]
+['banco sabadell', 10]
+['rovi', 10]
+['acciona', 9]
+['merlin properties', 9]
+['bankinter', 8]
+['bolsa hoy', 7]
+['indra', 7]
+['repsol', 7]
+['redeia', 6]
+['iberdrola', 5]
+['mapfre', 5]
+['resultados telefonica', 5]
+['aena', 4]
+['banco santander', 4]
+['inditex', 4]
+['solaria bolsa', 4]
+['xtb españa', 4]
+['acerinox', 3]
+
+## pais
+
+['country', 'views', 'estimatedMinutesWatched', 'subscribersGained']
+['ES', 1695, 1151, 0]
+['US', 266, 21, 0]
+['IL', 24, 4, 0]
+['PE', 22, 12, 0]
+['AR', 11, 16, 0]
+['CL', 0, 0, 0]
+['MX', 0, 0, 0]
+['PY', 0, 0, 0]
+
+## suscrito
+
+['subscribedStatus', 'views', 'estimatedMinutesWatched']
+['UNSUBSCRIBED', 4786, 2050]
+['SUBSCRIBED', 332, 396]
+
+## dispositivo
+
+['deviceType', 'views']
+['MOBILE', 3611]
+['DESKTOP', 856]
+['TV', 502]
+['TABLET', 145]
+
+## Buffer (posts enviados en el período)
+
+- instagram · aiacciones.chile (aiacciones.chile): 2 posts, 2 con métricas · {'reactions': 1, 'comments': 0, 'views': 118, 'shares': 0, 'saves': 1, 'totalTimeWatched': 8.81, 'averageTimeWatched': 4.89, 'reach': 105, 'follows': 0}
+- instagram · aiacciones.espana (aiacciones.espana): 66 posts, 66 con métricas · {'reactions': 2, 'comments': 0, 'views': 760, 'shares': 0, 'saves': 0, 'totalTimeWatched': 48.190000000000005, 'averageTimeWatched': 172.32000000000002, 'reach': 691}
+- tiktok · aiaccioneschile (aiaccioneschile): 58 posts, 58 con métricas · {'reactions': 0, 'comments': 0, 'views': 0, 'shares': 0, 'reach': 0, 'totalTimeWatched': 0, 'averageTimeWatched': 0}
+- tiktok · aiaccionesespana (aiaccionesespana): 66 posts, 66 con métricas · {'reactions': 45, 'comments': 0, 'views': 3394, 'shares': 1, 'reach': 3213, 'totalTimeWatched': 252.67000000000002, 'averageTimeWatched': 127.89}
+- twitter · AIAccionesES (AIAccionesES): 80 posts, 80 con métricas · {'reactions': 12, 'comments': 0, 'reposts': 0, 'impressions': 484, 'clicks': 9}
+
+## Errores
+
+- impresiones: HTTP 400: {
+  "error": {
+    "code": 400,
+    "message": "The query is not supported. Check the documentation at https://developers.google.com/youtube/analytics/v2/available_reports for a list of supp
