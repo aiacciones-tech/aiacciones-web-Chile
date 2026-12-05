@@ -3,10 +3,10 @@
 # Solo lee: no cambia ningún video ni la cadena de publicación.
 name: Diagnóstico del canal (Wall Street auf Deutsch)
 concurrency: diagnostico-ge
+# Corre los lunes 06:30 UTC para seguir la evolución semana a semana.
 on:
-  push:
-    branches: ['claude/project-thread-0949o1']
-    paths: ['ge/diagnostico/**', '.github/workflows/diagnostico-GE.yml']
+  schedule:
+    - cron: '30 6 * * 1'
   workflow_dispatch:
     inputs:
       dias:
