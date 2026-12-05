@@ -37,21 +37,28 @@ def scan(sym, cols):
 def fundamentales(sym):
     out, sin = {}, []
     for c in SUELTOS + [b + s for b in BASES for s in SUF]:
-        try:
-            v = scan(sym, [c])
-            if v.get(c) is not None: out[c] = v[c]
-        except Exception:
-            sin.append(c)
-        time.sleep(0.15)
+        for intento in range(3):   # TradingView limita la frecuencia: si rechaza, espera y reintenta
+            try:
+                v = scan(sym, [c])
+                if v.get(c) is not None: out[c] = v[c]
+                break
+            except Exception:
+                if intento == 2: sin.append(c)
+                else: time.sleep(4 * (intento + 1))
+        time.sleep(0.25)
     return out, sin
 
 
 def main():
     VJ = json.load(open(sys.argv[1])); outd = sys.argv[2]; os.makedirs(outd, exist_ok=True); p = os.path.join(outd, "datos.json")
-    if os.path.exists(p) and not os.environ.get("REFRESCAR"):
-        print("datos ya congelados:", p); return
     D = {"generado": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"), "fuente": "TradingView", "empresas": {}}
-    for s in [VJ["simbolo"]] + VJ.get("simbolos_extra", []):
+    if os.path.exists(p) and not os.environ.get("REFRESCAR"):
+        D = json.load(open(p))   # congelados; solo se vuelven a pedir las empresas que TradingView rechazó (límite de frecuencia)
+    pend = [s for s in [VJ["simbolo"]] + VJ.get("simbolos_extra", [])
+            if s not in D["empresas"] or len(D["empresas"][s].get("sin_campo", [])) > 100]
+    if not pend: print("datos ya congelados:", p); return
+    for s in pend:
+        if s != pend[0]: time.sleep(20)
         f, sin = fundamentales(s); e = {"campos": f, "sin_campo": sin}
         try:
             e["velas_semanales"] = tv_velas(s, "1W", 270)["velas"]
