@@ -1,0 +1,53 @@
+# Estadísticas del canal YouTube @aiaccioneschile (YouTube Data + Analytics API, SOLO LECTURA) con scripts/estadisticas-chile.py.
+# No toca la subida de videos (youtube.yml sigue con YT_REFRESH_TOKEN).
+# Guarda estadisticas-chile.json + resumen.md en la rama estadisticas-chile (informes/AAAA-MM-DD/) y el resumen en la ejecución.
+# Corre cada día 10:30 UTC (07:30 Santiago) con los últimos 28 días; "Run workflow" con dias=N cambia el período.
+# Token: YT_STATS_REFRESH_TOKEN (youtube.readonly + yt-analytics.readonly, de la cuenta del canal); si no existe, el de subida.
+# Cliente OAuth: YT_STATS_CLIENT_ID/_SECRET si existen (cuando el token se crea con otro cliente); si no, YT_CLIENT_ID/_SECRET.
+name: Estadísticas del canal (Chile)
+concurrency: estadisticas-chile
+on:
+  schedule:
+    - cron: '30 10 * * *'
+  push:   # para que Claude lo pueda lanzar desde la rama de su hilo
+    branches: ['claude/project-thread-avgcox']
+    paths: ['estadisticas-cl/pedir.txt']
+  workflow_dispatch:
+    inputs:
+      dias:
+        description: "Días que cubre el informe"
+        default: "28"
+permissions:
+  contents: write
+jobs:
+  estadisticas:
+    runs-on: ubuntu-latest
+    env:
+      YT_CLIENT_ID: ${{ secrets.YT_STATS_CLIENT_ID || secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_STATS_CLIENT_SECRET || secrets.YT_CLIENT_SECRET }}
+      YT_REFRESH_TOKEN: ${{ secrets.YT_STATS_REFRESH_TOKEN || secrets.YT_REFRESH_TOKEN }}
+      DIAS: ${{ inputs.dias || '28' }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Traer la rama estadisticas-chile
+        run: |
+          if git fetch --depth 1 origin estadisticas-chile; then
+            git worktree add informes FETCH_HEAD && git -C informes checkout -B estadisticas-chile
+          else
+            git worktree add --orphan -b estadisticas-chile informes
+          fi
+      - name: Generar el informe
+        run: |
+          d="informes/informes/$(date -u +%F)"
+          mkdir -p "$d"
+          python3 scripts/estadisticas-chile.py "$d" > "$d/resumen.md"
+          cat "$d/resumen.md" >> "$GITHUB_STEP_SUMMARY"
+      - name: Guardar en la rama estadisticas-chile
+        run: |
+          cd informes
+          git config user.name "aiacciones-bot"
+          git config user.email "aiacciones-bot@users.noreply.github.com"
+          git add informes
+          git diff --cached --quiet && exit 0
+          git commit -m "Estadísticas Chile $(date -u +%F)"
+          for i in 1 2 3; do git push origin estadisticas-chile && exit 0; sleep 5; git pull --rebase -q origin estadisticas-chile; done; exit 1
