@@ -22,7 +22,8 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          n=$(gh api "repos/$GITHUB_REPOSITORY/contents/espera-nabd?ref=youtube-cola" --jq 'length' 2>/dev/null || echo 0)
+          # Sin carpeta espera-nabd/ la API da 404: n=0 y no se baja la rama (tiene los mp4 de la cola)
+          if gh api "repos/$GITHUB_REPOSITORY/contents/espera-nabd?ref=youtube-cola" > /tmp/e.json 2>/dev/null; then n=$(jq length /tmp/e.json); else n=0; fi
           echo "En espera: $n"; echo "n=$n" >> "$GITHUB_OUTPUT"
       - uses: actions/checkout@v4
         if: steps.hay.outputs.n != '0'
