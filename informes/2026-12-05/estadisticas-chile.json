@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-05T15:07:54.764549+00:00",
+ "generado": "2026-12-05T15:08:56.957121+00:00",
  "dias": 28,
  "scope": "https://www.googleapis.com/auth/youtube.readonly https://www.googleapis.com/auth/yt-analytics.readonly",
  "canal": {
@@ -10,7 +10,7 @@
   "pais": "CL",
   "keywords": "\"ACCIONES CHILENAS\" \"REPORTES TRIMESTRALES\" \"AI Acciones\" \"acciones chilenas\" \"bolsa de Santiago\" \"invertir en acciones Chile\" \"resultados trimestrales\" \"estados financieros\" IPSA dividendos AFP \"acciones de bancos\" \"Banco de Chile\" \"Santander Chile\" BCI Itaú SQM Copec CMPC CAP Andina Enel \"análisis técnico\" \"análisis fundamental\" \"valoración de empresas\" \"hechos esenciales\" CMF \"mercado bursátil\" inversión \"finanzas personales\" \"educación financiera\" \"inteligencia artificial\"",
   "suscriptores": 57,
-  "vistas": 7078,
+  "vistas": 7037,
   "num_videos": 171,
   "creado": "2026-09-25T11:12:21.162141Z",
   "playlists": []
@@ -5395,7 +5395,46 @@
     ]
    ]
   },
-  "externos": null,
+  "externos": {
+   "cols": [
+    "insightTrafficSourceDetail",
+    "views"
+   ],
+   "filas": [
+    [
+     "Google Search",
+     26
+    ],
+    [
+     "org.telegram.messenger",
+     15
+    ],
+    [
+     "twitter.com",
+     9
+    ],
+    [
+     "com.sec.android.app.launcher",
+     5
+    ],
+    [
+     "Google",
+     3
+    ],
+    [
+     "bing.com",
+     1
+    ],
+    [
+     "com.samsung.android.app.galaxyfinder",
+     1
+    ],
+    [
+     "telegram.org",
+     1
+    ]
+   ]
+  },
   "suscrito": {
    "cols": [
     "subscribedStatus",
@@ -5443,8 +5482,1524 @@
    }
   }
  },
+ "buffer": {
+  "linkedin": {
+   "cuenta": "aiacciones-españa",
+   "desconectado": false,
+   "posts": [
+    {
+     "texto": "IBEX 35 | Viernes 4 de diciembre de 2026",
+     "fecha": "2026-12-04T17:27:50.644Z",
+     "enlace": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7534669810677489664",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "impressions": 26,
+      "reach": 23,
+      "shares": 0,
+      "views": 7,
+      "totalTimeWatched": 1.03,
+      "viewers": 7
+     }
+    },
+    {
+     "texto": "IBEX 35 | Jueves 3 de diciembre de 2026",
+     "fecha": "2026-12-03T17:27:04.793Z",
+     "enlace": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7534307229689135104",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "impressions": 2,
+      "reach": 2,
+      "shares": 0,
+      "views": 2,
+      "totalTimeWatched": 0.2,
+      "viewers": 2
+     }
+    },
+    {
+     "texto": "IBEX 35 | Miércoles 2 de diciembre de 2026",
+     "fecha": "2026-12-02T17:24:02.867Z",
+     "enlace": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7533944079085215744",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "impressions": 6,
+      "reach": 5,
+      "shares": 0,
+      "views": 3,
+      "totalTimeWatched": 0.38,
+      "viewers": 3
+     }
+    },
+    {
+     "texto": "Inditex (ITX) | Resultados de los nueve primeros meses del ejercicio 2026",
+     "fecha": "2026-12-02T10:13:47.628Z",
+     "enlace": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7533835802196250624",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "impressions": 3,
+      "reach": 3,
+      "shares": 0,
+      "views": 1,
+      "totalTimeWatched": 0.08,
+      "viewers": 1
+     }
+    },
+    {
+     "texto": "IBEX 35 | Martes 1 de diciembre de 2026",
+     "fecha": "2026-12-01T17:23:22.886Z",
+     "enlace": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7533581523992637440",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "impressions": 6,
+      "reach": 3,
+      "shares": 0,
+      "views": 2,
+      "totalTimeWatched": 0.28,
+      "viewers": 2
+     }
+    },
+    {
+     "texto": "IBEX 35 | Lunes 30 de noviembre de 2026",
+     "fecha": "2026-11-30T17:25:08.802Z",
+     "enlace": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7533219579511115776",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "impressions": 2,
+      "reach": 2,
+      "shares": 0
+     }
+    },
+    {
+     "texto": "Calendario de resultados | Del 30 de noviembre al 4 de diciembre",
+     "fecha": "2026-11-29T17:10:43.928Z",
+     "enlace": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7532853564474523648",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "impressions": 3,
+      "reach": 2,
+      "shares": 0,
+      "views": 1,
+      "totalTimeWatched": 0.13,
+      "viewers": 1
+     }
+    },
+    {
+     "texto": "Top 5 dividendos del IBEX 35",
+     "fecha": "2026-11-28T18:43:15.299Z",
+     "enlace": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7532514460503089152",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "impressions": 2,
+      "reach": 2,
+      "shares": 0
+     }
+    },
+    {
+     "texto": "IBEX 35 | Viernes 27 de noviembre de 2026",
+     "fecha": "2026-11-27T17:25:32.454Z",
+     "enlace": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7532132515621449728",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "impressions": 1,
+      "reach": 1,
+      "shares": 0,
+      "views": 1,
+      "totalTimeWatched": 0.11,
+      "viewers": 1
+     }
+    },
+    {
+     "texto": "IBEX 35 | Jueves 26 de noviembre de 2026",
+     "fecha": "2026-11-26T17:23:05.870Z",
+     "enlace": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7531769512937865217",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "impressions": 2,
+      "reach": 2,
+      "shares": 0
+     }
+    },
+    {
+     "texto": "Cómo leer un informe de resultados",
+     "fecha": "2026-11-26T09:24:20.648Z",
+     "enlace": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7531649030301450240",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "impressions": 2,
+      "reach": 2,
+      "shares": 0,
+      "views": 1,
+      "totalTimeWatched": 0.07,
+      "viewers": 1
+     }
+    },
+    {
+     "texto": "IBEX 35 | Miércoles 25 de noviembre de 2026",
+     "fecha": "2026-11-25T17:23:36.101Z",
+     "enlace": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7531407252369637377",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "impressions": 0,
+      "reach": 0,
+      "shares": 0
+     }
+    },
+    {
+     "texto": "Qué es el IBEX 35",
+     "fecha": "2026-11-25T14:46:01.074Z",
+     "enlace": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7531367595258875908",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "impressions": 1,
+      "reach": 1,
+      "shares": 0
+     }
+    },
+    {
+     "texto": "Los bancos del IBEX 35",
+     "fecha": "2026-11-25T09:34:08.709Z",
+     "enlace": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7531289108846153728",
+     "metricas": {
+      "reactions": 0,
+      "comments": 1,
+      "engagementRate": 10,
+      "impressions": 10,
+      "reach": 10,
+      "shares": 0,
+      "views": 9,
+      "totalTimeWatched": 2.32,
+      "viewers": 6
+     }
+    },
+    {
+     "texto": "IBEX 35 | Martes 24 de noviembre de 2026",
+     "fecha": "2026-11-24T17:31:46.110Z",
+     "enlace": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7531046919381475330",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "impressions": 35,
+      "reach": 30,
+      "shares": 0,
+      "views": 7,
+      "totalTimeWatched": 0.94,
+      "viewers": 7
+     }
+    },
+    {
+     "texto": "Dividendos del IBEX 35",
+     "fecha": "2026-11-24T14:36:44.723Z",
+     "enlace": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7531002873128615938",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 2.4390243902439024,
+      "impressions": 41,
+      "reach": 34,
+      "shares": 0,
+      "views": 15,
+      "totalTimeWatched": 3.2,
+      "viewers": 15
+     }
+    },
+    {
+     "texto": "Inditex en cifras",
+     "fecha": "2026-11-24T14:14:03.784Z",
+     "enlace": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7530997165201006592",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "impressions": 33,
+      "reach": 30,
+      "shares": 0,
+      "views": 7,
+      "totalTimeWatched": 2.29,
+      "viewers": 7
+     }
+    },
+    {
+     "texto": "IBEX 35 | Lunes 23 de noviembre de 2026",
+     "fecha": "2026-11-23T17:24:39.745Z",
+     "enlace": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7530682742682898432",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "impressions": 30,
+      "reach": 25,
+      "shares": 0,
+      "views": 6,
+      "totalTimeWatched": 1.01,
+      "viewers": 6
+     }
+    },
+    {
+     "texto": "Calendario de resultados | Semana del 23 al 27 de noviembre de 2026",
+     "fecha": "2026-11-22T17:10:04.651Z",
+     "enlace": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7530316684595830784",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "impressions": 3,
+      "reach": 2,
+      "shares": 0,
+      "views": 3,
+      "totalTimeWatched": 0.35,
+      "viewers": 3
+     }
+    },
+    {
+     "texto": "IBEX 35 | Viernes 20 de noviembre de 2026",
+     "fecha": "2026-11-20T17:22:23.050Z",
+     "enlace": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7529595005636767745",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "impressions": 1,
+      "reach": 1,
+      "shares": 0
+     }
+    },
+    {
+     "texto": "IBEX 35 | Jueves 19 de noviembre de 2026",
+     "fecha": "2026-11-19T17:23:58.390Z",
+     "enlace": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7529233018146881536",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "impressions": 2,
+      "reach": 1,
+      "shares": 0,
+      "views": 1,
+      "totalTimeWatched": 0.11,
+      "viewers": 1
+     }
+    },
+    {
+     "texto": "IBEX 35 | Miércoles 18 de noviembre de 2026",
+     "fecha": "2026-11-18T17:23:59.954Z",
+     "enlace": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7528870636614680576",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "impressions": 0,
+      "reach": 0,
+      "shares": 0
+     }
+    },
+    {
+     "texto": "IBEX 35 | Martes 17 de noviembre de 2026",
+     "fecha": "2026-11-17T17:20:34.591Z",
+     "enlace": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7528507387578589184",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 100,
+      "impressions": 1,
+      "reach": 1,
+      "shares": 0
+     }
+    },
+    {
+     "texto": "IBEX 35 | Lunes 16 de noviembre de 2026",
+     "fecha": "2026-11-16T17:28:38.281Z",
+     "enlace": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7528147028363767808",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "impressions": 1,
+      "reach": 1,
+      "shares": 0,
+      "views": 1,
+      "totalTimeWatched": 0.22,
+      "viewers": 1
+     }
+    },
+    {
+     "texto": "IBEX 35 | Viernes 13 de noviembre de 2026",
+     "fecha": "2026-11-13T17:24:16.743Z",
+     "enlace": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7527058768539336704",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "impressions": 55,
+      "reach": 46,
+      "shares": 0,
+      "views": 14,
+      "totalTimeWatched": 1.83,
+      "viewers": 13
+     }
+    },
+    {
+     "texto": "Acciona Energía | Informe de Tendencias de Negocio 9M 2026",
+     "fecha": "2026-11-13T10:20:54.711Z",
+     "enlace": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7526952223755649024",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "impressions": 19,
+      "reach": 16,
+      "shares": 0,
+      "views": 5,
+      "totalTimeWatched": 0.95,
+      "viewers": 5
+     }
+    },
+    {
+     "texto": "Merlin Properties | Resultados 3T 2026 (nueve meses)",
+     "fecha": "2026-11-12T22:33:39.649Z",
+     "enlace": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7526774238217928704",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "impressions": 1,
+      "reach": 1,
+      "shares": 0
+     }
+    },
+    {
+     "texto": "Acciona | Informe de Tendencias de Negocio 3T 2026",
+     "fecha": "2026-11-12T22:25:02.044Z",
+     "enlace": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7526772067946409984",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "impressions": 1,
+      "reach": 1,
+      "shares": 0,
+      "views": 2,
+      "totalTimeWatched": 0.66,
+      "viewers": 2
+     }
+    },
+    {
+     "texto": "IBEX 35 | Jueves 12 de noviembre de 2026",
+     "fecha": "2026-11-12T19:49:33.227Z",
+     "enlace": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7526732939896799233",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "impressions": 0,
+      "reach": 0,
+      "shares": 0
+     }
+    },
+    {
+     "texto": "Telefónica | Resultados 3T 2026 (nueve meses)",
+     "fecha": "2026-11-12T10:13:11.321Z",
+     "enlace": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7526587892391936001",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "impressions": 1,
+      "reach": 1,
+      "shares": 0,
+      "views": 1,
+      "totalTimeWatched": 0.07,
+      "viewers": 1
+     }
+    },
+    {
+     "texto": "ACS | Resultados 3T 2026 (nueve meses)",
+     "fecha": "2026-11-11T22:22:14.315Z",
+     "enlace": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7526408975941046272",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "impressions": 3,
+      "reach": 1,
+      "shares": 0,
+      "views": 1,
+      "totalTimeWatched": 0.27,
+      "viewers": 1
+     }
+    },
+    {
+     "texto": "IBEX 35 | Miércoles 11 de noviembre de 2026",
+     "fecha": "2026-11-11T17:24:42.208Z",
+     "enlace": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7526334099729334273",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "impressions": 0,
+      "reach": 0,
+      "shares": 0
+     }
+    },
+    {
+     "texto": "IBEX 35 | Martes 10 de noviembre de 2026",
+     "fecha": "2026-11-10T17:24:18.255Z",
+     "enlace": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7525971610634469376",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "impressions": 3,
+      "reach": 1,
+      "shares": 0
+     }
+    },
+    {
+     "texto": "IBEX 35 | Lunes 9 de noviembre de 2026",
+     "fecha": "2026-11-09T17:19:57.162Z",
+     "enlace": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7525608127606562816",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "impressions": 3,
+      "reach": 1,
+      "shares": 0,
+      "views": 1,
+      "totalTimeWatched": 0.2,
+      "viewers": 1
+     }
+    },
+    {
+     "texto": "Cellnex (CLNX) | Resultados 3T 2026 (nueve meses)",
+     "fecha": "2026-11-07T22:24:19.446Z",
+     "enlace": "https://www.linkedin.com/feed/update/urn:li:share:7524959949299343362",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "impressions": 1,
+      "reach": 1,
+      "shares": 0
+     }
+    },
+    {
+     "texto": "IBEX 35 | La bolsa española hoy (viernes 6 de noviembre de 2026)",
+     "fecha": "2026-11-07T08:23:56.454Z",
+     "enlace": "https://www.linkedin.com/feed/update/urn:li:share:7524748459539906560",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "impressions": 1,
+      "reach": 1,
+      "shares": 0
+     }
+    },
+    {
+     "texto": "📊 IPSA | La Bolsa de Santiago hoy (viernes 4 de diciembre de 2026)",
+     "fecha": "2026-12-04T21:54:45.830Z",
+     "enlace": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7534736983311552512",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "impressions": 3,
+      "reach": 2,
+      "shares": 0
+     }
+    },
+    {
+     "texto": "📊 IPSA | La Bolsa de Santiago hoy (jueves 3 de diciembre de 2026)",
+     "fecha": "2026-12-03T21:52:44.290Z",
+     "enlace": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7534374085619953664",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "impressions": 4,
+      "reach": 3,
+      "shares": 0,
+      "views": 5,
+      "totalTimeWatched": 0.42,
+      "viewers": 4
+     }
+    },
+    {
+     "texto": "📊 IPSA | La Bolsa de Santiago hoy (miércoles 2 de diciembre de 2026)",
+     "fecha": "2026-12-02T21:53:47.703Z",
+     "enlace": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7534011962607726594",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "impressions": 5,
+      "reach": 3,
+      "shares": 0,
+      "views": 6,
+      "totalTimeWatched": 0.74,
+      "viewers": 6
+     }
+    },
+    {
+     "texto": "Cencosud Shopping (CENCOMALLS) | Resultados 3T26",
+     "fecha": "2026-12-02T09:55:37.172Z",
+     "enlace": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7533831228823900160",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "impressions": 1,
+      "reach": 1,
+      "shares": 0
+     }
+    },
+    {
+     "texto": "Empresa Eléctrica Pehuenche (PEHUENCHE) | Resultados 3T26",
+     "fecha": "2026-12-02T09:49:16.998Z",
+     "enlace": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7533829633444753408",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "impressions": 7,
+      "reach": 5,
+      "shares": 0,
+      "views": 4,
+      "totalTimeWatched": 0.38,
+      "viewers": 4
+     }
+    },
+    {
+     "texto": "📊 IPSA | La Bolsa de Santiago hoy (martes 1 de diciembre de 2026)",
+     "fecha": "2026-12-01T21:52:06.465Z",
+     "enlace": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7533649150865887234",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "impressions": 1,
+      "reach": 1,
+      "shares": 0,
+      "views": 9,
+      "totalTimeWatched": 1.84,
+      "viewers": 6
+     }
+    },
+    {
+     "texto": "📊 IPSA | La Bolsa de Santiago hoy (lunes 30 de noviembre de 2026)",
+     "fecha": "2026-11-30T21:55:27.533Z",
+     "enlace": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7533287605602537472",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "impressions": 1,
+      "reach": 1,
+      "shares": 0,
+      "views": 4,
+      "totalTimeWatched": 0.39,
+      "viewers": 3
+     }
+    },
+    {
+     "texto": "Quiñenco (QUINENCO) | Resultados 3T26",
+     "fecha": "2026-11-28T02:54:12.869Z",
+     "enlace": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7532275626557239296",
+     "metricas": {
+      "reactions": 1,
+      "comments": 0,
+      "engagementRate": 8.333333333333332,
+      "impressions": 12,
+      "reach": 10,
+      "shares": 0,
+      "views": 6,
+      "totalTimeWatched": 1.34,
+      "viewers": 6
+     }
+    },
+    {
+     "texto": "CGE (CGE) | Resultados 3T26",
+     "fecha": "2026-11-28T02:42:46.383Z",
+     "enlace": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7532272746991484928",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "impressions": 48,
+      "reach": 39,
+      "shares": 0,
+      "views": 8,
+      "totalTimeWatched": 1.98,
+      "viewers": 8
+     }
+    },
+    {
+     "texto": "Sigdo Koppers (SK) | Resultados 3T26",
+     "fecha": "2026-11-28T02:33:46.041Z",
+     "enlace": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7532270481710727168",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "impressions": 50,
+      "reach": 43,
+      "shares": 0,
+      "views": 17,
+      "totalTimeWatched": 2.65,
+      "viewers": 16
+     }
+    },
+    {
+     "texto": "📊 IPSA | La Bolsa de Santiago hoy (viernes 27 de noviembre de 2026)",
+     "fecha": "2026-11-27T21:52:58.396Z",
+     "enlace": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7532199816475557888",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "impressions": 27,
+      "reach": 23,
+      "shares": 0,
+      "views": 7,
+      "totalTimeWatched": 1.03,
+      "viewers": 7
+     }
+    },
+    {
+     "texto": "Inversiones Aguas Metropolitanas (IAM) | Resultados 3T26",
+     "fecha": "2026-11-27T02:37:28.092Z",
+     "enlace": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7531909024590528512",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "impressions": 1,
+      "reach": 1,
+      "shares": 0,
+      "views": 1,
+      "totalTimeWatched": 0.09,
+      "viewers": 1
+     }
+    },
+    {
+     "texto": "Aguas Andinas (AGUAS-A) | Resultados 3T26",
+     "fecha": "2026-11-27T02:31:00.213Z",
+     "enlace": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7531907398069063680",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "impressions": 1,
+      "reach": 1,
+      "shares": 0
+     }
+    },
+    {
+     "texto": "📊 IPSA | La Bolsa de Santiago hoy (jueves 26 de noviembre de 2026)",
+     "fecha": "2026-11-26T21:54:28.746Z",
+     "enlace": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7531837808030969856",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "impressions": 2,
+      "reach": 1,
+      "shares": 0,
+      "views": 3,
+      "totalTimeWatched": 0.51,
+      "viewers": 3
+     }
+    },
+    {
+     "texto": "📊 IPSA | La Bolsa de Santiago hoy (miércoles 25 de noviembre de 2026)",
+     "fecha": "2026-11-25T21:54:42.040Z",
+     "enlace": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7531475475664216064",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "impressions": 1,
+      "reach": 1,
+      "shares": 0,
+      "views": 2,
+      "totalTimeWatched": 0.35,
+      "viewers": 2
+     }
+    },
+    {
+     "texto": "📊 IPSA | La Bolsa de Santiago hoy (martes 24 de noviembre de 2026)",
+     "fecha": "2026-11-24T21:52:43.190Z",
+     "enlace": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7531112589209018368",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "impressions": 1,
+      "reach": 1,
+      "shares": 0,
+      "views": 3,
+      "totalTimeWatched": 0.52,
+      "viewers": 3
+     }
+    },
+    {
+     "texto": "📊 IPSA | La Bolsa de Santiago hoy (lunes 23 de noviembre de 2026)",
+     "fecha": "2026-11-23T21:56:16.630Z",
+     "enlace": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7530751096613478401",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "impressions": 3,
+      "reach": 3,
+      "shares": 0,
+      "views": 4,
+      "totalTimeWatched": 0.37,
+      "viewers": 4
+     }
+    },
+    {
+     "texto": "CSAV (VAPORES) | Resultados 3T26",
+     "fecha": "2026-11-21T02:39:21.460Z",
+     "enlace": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7529735172880093184",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "impressions": 1,
+      "reach": 1,
+      "shares": 0
+     }
+    },
+    {
+     "texto": "📊 IPSA | La Bolsa de Santiago hoy (viernes 20 de noviembre de 2026)",
+     "fecha": "2026-11-20T21:53:55.921Z",
+     "enlace": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7529663343180095488",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "impressions": 1,
+      "reach": 1,
+      "shares": 0,
+      "views": 1,
+      "totalTimeWatched": 0.22,
+      "viewers": 1
+     }
+    },
+    {
+     "texto": "Ripley Corp (RIPLEY) | Resultados 3T26",
+     "fecha": "2026-11-20T02:30:18.300Z",
+     "enlace": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7529370506743943170",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "impressions": 2,
+      "reach": 2,
+      "shares": 0,
+      "views": 2,
+      "totalTimeWatched": 0.18,
+      "viewers": 1
+     }
+    },
+    {
+     "texto": "📊 IPSA | La Bolsa de Santiago hoy (jueves 19 de noviembre de 2026)",
+     "fecha": "2026-11-19T21:54:08.699Z",
+     "enlace": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7529301009211449344",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "impressions": 1,
+      "reach": 1,
+      "shares": 0,
+      "views": 4,
+      "totalTimeWatched": 0.45,
+      "viewers": 3
+     }
+    },
+    {
+     "texto": "SQM (SQM-B) | Resultados 3T26",
+     "fecha": "2026-11-19T02:31:36.712Z",
+     "enlace": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7529008447581757442",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "impressions": 1,
+      "reach": 1,
+      "shares": 0
+     }
+    },
+    {
+     "texto": "📊 IPSA | La Bolsa de Santiago hoy (miércoles 18 de noviembre de 2026)",
+     "fecha": "2026-11-18T21:52:26.657Z",
+     "enlace": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7528938192545337345",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "impressions": 0,
+      "reach": 0,
+      "shares": 0
+     }
+    },
+    {
+     "texto": "📊 IPSA | La Bolsa de Santiago hoy (martes 17 de noviembre de 2026)",
+     "fecha": "2026-11-17T21:51:41.653Z",
+     "enlace": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7528575616296861696",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "impressions": 42,
+      "reach": 38,
+      "shares": 0,
+      "views": 15,
+      "totalTimeWatched": 2.39,
+      "viewers": 15
+     }
+    },
+    {
+     "texto": "📊 IPSA | La Bolsa de Santiago hoy (lunes 16 de noviembre de 2026)",
+     "fecha": "2026-11-16T21:54:59.941Z",
+     "enlace": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7528214059490496512",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "impressions": 9,
+      "reach": 8,
+      "shares": 0,
+      "views": 7,
+      "totalTimeWatched": 1.04,
+      "viewers": 7
+     }
+    },
+    {
+     "texto": "📊 IPSA | La Bolsa de Santiago hoy (viernes 13 de noviembre de 2026)",
+     "fecha": "2026-11-13T21:56:36.387Z",
+     "enlace": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7527127301742850049",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "impressions": 0,
+      "reach": 0,
+      "shares": 0
+     }
+    },
+    {
+     "texto": "📊 IPSA | La Bolsa de Santiago hoy (jueves 12 de noviembre de 2026)",
+     "fecha": "2026-11-12T21:54:29.626Z",
+     "enlace": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7526764381255168000",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "impressions": 0,
+      "reach": 0,
+      "shares": 0
+     }
+    },
+    {
+     "texto": "Falabella (FALABELLA) | Resultados 3T26",
+     "fecha": "2026-11-12T02:32:23.468Z",
+     "enlace": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7526471928975433729",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "impressions": 0,
+      "reach": 0,
+      "shares": 0
+     }
+    },
+    {
+     "texto": "📊 IPSA | La Bolsa de Santiago hoy (miércoles 11 de noviembre de 2026)",
+     "fecha": "2026-11-11T21:53:14.868Z",
+     "enlace": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7526401680154935296",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "impressions": 0,
+      "reach": 0,
+      "shares": 0
+     }
+    },
+    {
+     "texto": "📊 IPSA | La Bolsa de Santiago hoy (martes 10 de noviembre de 2026)",
+     "fecha": "2026-11-10T21:54:48.752Z",
+     "enlace": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7526039685345857536",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "impressions": 0,
+      "reach": 0,
+      "shares": 0
+     }
+    },
+    {
+     "texto": "SMU (Unimarc, Alvi y Super10) cerró el tercer trimestre de 2026 con una pérdida ",
+     "fecha": "2026-11-10T02:39:51.461Z",
+     "enlace": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7525749032766390272",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "impressions": 0,
+      "reach": 0,
+      "shares": 0
+     }
+    },
+    {
+     "texto": "Empresas CMPC (CMPC) | Resultados 3T26",
+     "fecha": "2026-11-10T02:33:47.963Z",
+     "enlace": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7525747507620933632",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "impressions": 0,
+      "reach": 0,
+      "shares": 0
+     }
+    },
+    {
+     "texto": "📊 IPSA | La Bolsa de Santiago hoy (lunes 9 de noviembre de 2026)",
+     "fecha": "2026-11-09T21:52:30.525Z",
+     "enlace": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7525676718158774274",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "impressions": 0,
+      "reach": 0,
+      "shares": 0
+     }
+    },
+    {
+     "texto": "IPSA | La Bolsa de Santiago hoy (viernes 6 de noviembre de 2026)",
+     "fecha": "2026-11-07T09:37:51.082Z",
+     "enlace": "https://www.linkedin.com/feed/update/urn:li:share:7524767060019539968",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "impressions": 0,
+      "reach": 0,
+      "shares": 0
+     }
+    },
+    {
+     "texto": "CAP (CAP) | Resultados 3T26",
+     "fecha": "2026-11-07T08:10:24.751Z",
+     "enlace": "https://www.linkedin.com/feed/update/urn:li:share:7524745055908028416",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "impressions": 0,
+      "reach": 0,
+      "shares": 0
+     }
+    }
+   ],
+   "error": null
+  },
+  "twitter": {
+   "cuenta": "aiacciones",
+   "desconectado": false,
+   "posts": [
+    {
+     "texto": "IPSA (4-dic): -0,55%, a 10.755,8, en un día de caídas globales: empleo de EE.UU.",
+     "fecha": "2026-12-04T21:58:36.546Z",
+     "enlace": "https://x.com/2104144004854018048/status/2128972262220890480",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "reposts": 0,
+      "impressions": 3,
+      "clicks": 0
+     }
+    },
+    {
+     "texto": "IPSA (3-dic): +0,91%, a 10.815,7, rebota tras dos bajas y vuelve sobre su media ",
+     "fecha": "2026-12-03T21:57:14.150Z",
+     "enlace": "https://x.com/2104144004854018048/status/2128609528711119169",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "reposts": 0,
+      "impressions": 8,
+      "clicks": 0
+     }
+    },
+    {
+     "texto": "IPSA (2-dic): -0,76%, a 10.718,0, segunda baja seguida. Bancos -2,0%, CAP -4,3%,",
+     "fecha": "2026-12-02T21:57:16.764Z",
+     "enlace": "https://x.com/2104144004854018048/status/2128247151742292442",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 14.29,
+      "reposts": 0,
+      "impressions": 7,
+      "clicks": 1
+     }
+    },
+    {
+     "texto": "📊 Cencosud Shopping (CENCOMALLS) 3T26: utilidad +26%, con revalorizaciones",
+     "fecha": "2026-12-02T09:55:13.970Z",
+     "enlace": "https://x.com/2104144004854018048/status/2128065442933514457",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "reposts": 0,
+      "impressions": 9,
+      "clicks": 0
+     }
+    },
+    {
+     "texto": "📊 Pehuenche (PEHUENCHE) 3T26: utilidad −8% a/a, +9% vs 2T",
+     "fecha": "2026-12-02T09:48:54.119Z",
+     "enlace": "https://x.com/2104144004854018048/status/2128063849702035892",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 33.33,
+      "reposts": 0,
+      "impressions": 3,
+      "clicks": 0
+     }
+    },
+    {
+     "texto": "IPSA (1-dic): -0,68%, a 10.799,7, tras subir 0,7% en la mañana; corta 4 alzas. B",
+     "fecha": "2026-12-01T21:54:29.536Z",
+     "enlace": "https://x.com/2104144004854018048/status/2127884062475911455",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "reposts": 0,
+      "impressions": 5,
+      "clicks": 0
+     }
+    },
+    {
+     "texto": "IPSA (30-nov): +1,45%, a 10.873,8, cuarta alza seguida. Vuelve sobre sus medias ",
+     "fecha": "2026-11-30T22:03:32.809Z",
+     "enlace": "https://x.com/2104144004854018048/status/2127523953182691685",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 4.76,
+      "reposts": 0,
+      "impressions": 21,
+      "clicks": 1
+     }
+    },
+    {
+     "texto": "📊 Quiñenco 3T26: utilidad +15,4% ($248.794 MM)",
+     "fecha": "2026-11-28T02:53:49.598Z",
+     "enlace": "https://x.com/2104144004854018048/status/2126509840956530935",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 15.38,
+      "reposts": 0,
+      "impressions": 13,
+      "clicks": 2
+     }
+    },
+    {
+     "texto": "📊 CGE (CGE) 3T26: EBITDA +33%, pero cierra en pérdida",
+     "fecha": "2026-11-28T02:42:22.990Z",
+     "enlace": "https://x.com/2104144004854018048/status/2126506961092886556",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "reposts": 0,
+      "impressions": 7,
+      "clicks": 0
+     }
+    },
+    {
+     "texto": "📊 Sigdo Koppers (SK) 3T26: vende más, pero utilidad −34%",
+     "fecha": "2026-11-28T02:33:23.177Z",
+     "enlace": "https://x.com/2104144004854018048/status/2126504697125085662",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "reposts": 0,
+      "impressions": 13,
+      "clicks": 0
+     }
+    },
+    {
+     "texto": "IPSA (27-nov): +1,68%, a 10.718,6, tercera alza seguida y mejor semana desde jun",
+     "fecha": "2026-11-27T21:56:44.662Z",
+     "enlace": "https://x.com/2104144004854018048/status/2126435077731098790",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "reposts": 0,
+      "impressions": 4,
+      "clicks": 0
+     }
+    },
+    {
+     "texto": "📊 IAM 3T26: utilidad atribuible +29,7% ($13.460 MM)",
+     "fecha": "2026-11-27T02:37:05.019Z",
+     "enlace": "https://x.com/2104144004854018048/status/2126143239744815591",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "reposts": 0,
+      "impressions": 14,
+      "clicks": 0
+     }
+    },
+    {
+     "texto": "📊 Aguas Andinas (AGUAS-A) 3T26: utilidad +28,8%, a $27.732 MM",
+     "fecha": "2026-11-27T02:30:37.374Z",
+     "enlace": "https://x.com/2104144004854018048/status/2126141613801971931",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "reposts": 0,
+      "impressions": 13,
+      "clicks": 0
+     }
+    },
+    {
+     "texto": "IPSA (26-nov): +1,20%, a 10.541,0, su mayor alza desde el 4-nov, con Wall Street",
+     "fecha": "2026-11-26T21:57:33.811Z",
+     "enlace": "https://x.com/2104144004854018048/status/2126072896212668637",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "reposts": 0,
+      "impressions": 15,
+      "clicks": 0
+     }
+    },
+    {
+     "texto": "IPSA (25-nov): +0,82%, a 10.416,2, tras caer en la mañana a su menor nivel intra",
+     "fecha": "2026-11-25T21:57:25.298Z",
+     "enlace": "https://x.com/2104144004854018048/status/2125710472540234234",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "reposts": 0,
+      "impressions": 9,
+      "clicks": 0
+     }
+    },
+    {
+     "texto": "IPSA (24-nov): -1,13%, a 10.331,2, su cierre más bajo desde el 30-oct. El cobre ",
+     "fecha": "2026-11-24T21:54:36.376Z",
+     "enlace": "https://x.com/2104144004854018048/status/2125347376252457444",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 14.29,
+      "reposts": 0,
+      "impressions": 7,
+      "clicks": 0
+     }
+    },
+    {
+     "texto": "IPSA (23-nov): +0,96%, a 10.449,6; su mayor alza desde el 4-nov, en el rebote gl",
+     "fecha": "2026-11-23T22:00:41.462Z",
+     "enlace": "https://x.com/2104144004854018048/status/2124986519664406640",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "reposts": 0,
+      "impressions": 11,
+      "clicks": 0
+     }
+    },
+    {
+     "texto": "📊 Vapores (CSAV) 3T26: utilidad US$291 MM (x6 a/a)",
+     "fecha": "2026-11-21T02:38:58.283Z",
+     "enlace": "https://x.com/2104144004854018048/status/2123969387648446870",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 6.25,
+      "reposts": 0,
+      "impressions": 16,
+      "clicks": 1
+     }
+    },
+    {
+     "texto": "IPSA (20-nov): +0,16%, a 10.350,4; corta cuatro bajas. Tocó su menor nivel intra",
+     "fecha": "2026-11-20T21:56:33.757Z",
+     "enlace": "https://x.com/2104144004854018048/status/2123898317125886135",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "reposts": 0,
+      "impressions": 8,
+      "clicks": 0
+     }
+    },
+    {
+     "texto": "📊 Ripley (RIPLEY) 3T26: utilidad +53%, pero bajo lo esperado",
+     "fecha": "2026-11-20T02:29:54.985Z",
+     "enlace": "https://x.com/2104144004854018048/status/2123604720891658498",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 9.38,
+      "reposts": 0,
+      "impressions": 32,
+      "clicks": 1
+     }
+    },
+    {
+     "texto": "IPSA (19-nov): -0,28%, a 10.333,8, cuarta baja seguida y cierre más bajo desde e",
+     "fecha": "2026-11-19T21:57:53.605Z",
+     "enlace": "https://x.com/2104144004854018048/status/2123536263902855678",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 5.88,
+      "reposts": 0,
+      "impressions": 17,
+      "clicks": 1
+     }
+    },
+    {
+     "texto": "📊 SQM (SQM-B) 3T26: utilidad x3 a/a, pero bajo lo esperado",
+     "fecha": "2026-11-19T02:31:13.334Z",
+     "enlace": "https://x.com/2104144004854018048/status/2123242661691674897",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "reposts": 0,
+      "impressions": 17,
+      "clicks": 0
+     }
+    },
+    {
+     "texto": "IPSA (18-nov): -1,09%, a 10.362,7, su cierre más bajo desde el 30-oct. Cobre -5%",
+     "fecha": "2026-11-18T21:54:17.348Z",
+     "enlace": "https://x.com/2104144004854018048/status/2123172969232932981",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "reposts": 0,
+      "impressions": 15,
+      "clicks": 0
+     }
+    },
+    {
+     "texto": "IPSA (17-nov): -0,46%, a 10.477,2, su cierre más bajo desde el 5-nov; queda en -",
+     "fecha": "2026-11-17T21:53:04.363Z",
+     "enlace": "https://x.com/2104144004854018048/status/2122810275136970769",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "reposts": 0,
+      "impressions": 21,
+      "clicks": 0
+     }
+    },
+    {
+     "texto": "IPSA (16-nov): -1,27%, a 10.525,3, su mayor caída desde el 5-nov, con Wall Stree",
+     "fecha": "2026-11-16T21:58:29.810Z",
+     "enlace": "https://x.com/2104144004854018048/status/2122449252425077094",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "reposts": 0,
+      "impressions": 13,
+      "clicks": 0
+     }
+    },
+    {
+     "texto": "IPSA (13-nov): +0,33%, a 10.660,3, su mejor cierre desde el 28-oct y 2ª semana a",
+     "fecha": "2026-11-13T21:59:56.269Z",
+     "enlace": "https://x.com/2104144004854018048/status/2121362451367149988",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 18.75,
+      "reposts": 0,
+      "impressions": 16,
+      "clicks": 3
+     }
+    },
+    {
+     "texto": "IPSA (12-nov): +0,69%, a 10.625,2, su mejor cierre desde el 4-nov. Entel +10,84%",
+     "fecha": "2026-11-12T21:58:05.651Z",
+     "enlace": "https://x.com/2104144004854018048/status/2120999599544406438",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 6.9,
+      "reposts": 0,
+      "impressions": 29,
+      "clicks": 1
+     }
+    },
+    {
+     "texto": "📊 Falabella (FALABELLA) 3T26: utilidad +18%, sobre lo esperado",
+     "fecha": "2026-11-12T02:32:00.213Z",
+     "enlace": "https://x.com/2104144004854018048/status/2120706143290810761",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 2.78,
+      "reposts": 0,
+      "impressions": 36,
+      "clicks": 0
+     }
+    },
+    {
+     "texto": "IPSA (11-nov): -0,43%, a 10.552,0, con 23 acciones a la baja pese al alza de Wal",
+     "fecha": "2026-11-11T21:55:23.370Z",
+     "enlace": "https://x.com/2104144004854018048/status/2120636530918121793",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 2.27,
+      "reposts": 0,
+      "impressions": 44,
+      "clicks": 0
+     }
+    },
+    {
+     "texto": "IPSA (10-nov): +0,07%, a 10.597,2, casi plano tras la inflación de EE. UU.; el d",
+     "fecha": "2026-11-10T21:57:14.401Z",
+     "enlace": "https://x.com/2104144004854018048/status/2120274608884457634",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 20,
+      "reposts": 0,
+      "impressions": 15,
+      "clicks": 0
+     }
+    },
+    {
+     "texto": "📊 SMU (SMU) 3T26: vende más, pero pasa a pérdida",
+     "fecha": "2026-11-10T02:39:28.637Z",
+     "enlace": "https://x.com/2104144004854018048/status/2119983248398836029",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 7.14,
+      "reposts": 0,
+      "impressions": 14,
+      "clicks": 1
+     }
+    },
+    {
+     "texto": "📊 Empresas CMPC (CMPC) 3T26: pérdida de US$7 MM, bajo lo esperado",
+     "fecha": "2026-11-10T02:33:25.355Z",
+     "enlace": "https://x.com/2104144004854018048/status/2119981724373299295",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "reposts": 0,
+      "impressions": 31,
+      "clicks": 0
+     }
+    },
+    {
+     "texto": "IPSA (9-nov): +0,50%, a 10.589,7, con el rebote de Wall Street y el cobre. LATAM",
+     "fecha": "2026-11-09T21:53:49.655Z",
+     "enlace": "https://x.com/2104144004854018048/status/2119911362306465989",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "reposts": 0,
+      "impressions": 9,
+      "clicks": 0
+     }
+    },
+    {
+     "texto": "IPSA (6-nov): +0,68%, a 10.536,5, con el retail a la cabeza; +2,75% en la semana",
+     "fecha": "2026-11-07T09:37:52.003Z",
+     "enlace": "https://x.com/2104144004854018048/status/2119001375778521288",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "reposts": 0,
+      "impressions": 23,
+      "clicks": 0
+     }
+    },
+    {
+     "texto": "📊 CAP (CAP) 3T26: pérdida de US$71 MM, peor de lo esperado",
+     "fecha": "2026-11-07T08:10:25.694Z",
+     "enlace": "https://x.com/2104144004854018048/status/2118979371172086113",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "reposts": 0,
+      "impressions": 10,
+      "clicks": 0
+     }
+    }
+   ],
+   "error": null
+  }
+ },
  "errores": {
-  "externos": "HTTP 500: {\n  \"error\": {\n    \"code\": 500,\n    \"message\": \"Internal error encountered.\",\n    \"errors\": [\n      {\n        \"message\": \"Internal error encountered.\",\n        \"domain\": \"global\",\n        \"reason\": \"backendError\"\n      }\n    ],\n    \"status\": \"INTERNAL\"\n  }\n}\n",
   "impresiones": "HTTP 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The query is not supported. Check the documentation at https://developers.google.com/youtube/analytics/v2/available_reports for a list of supported queries.\",\n    \"errors\": [\n      {\n        \"message\": \"The query is not supported. Check the documentation at https://developers.google.com/youtube/analytics/v2/available_reports for a list of supported q"
  }
 }

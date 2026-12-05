@@ -1,6 +1,6 @@
-# Estadísticas AIAcciones Chile (2026-12-05 15:07 UTC, últimos 28 días)
+# Estadísticas AIAcciones Chile (2026-12-05 15:08 UTC, últimos 28 días)
 
-Canal Ai Acciones Chile (@aiaccioneschile): **57 suscriptores**, 7078 vistas, 171 videos.
+Canal Ai Acciones Chile (@aiaccioneschile): **57 suscriptores**, 7037 vistas, 171 videos.
 
 Permisos del token: `https://www.googleapis.com/auth/youtube.readonly https://www.googleapis.com/auth/yt-analytics.readonly`
 
@@ -81,6 +81,18 @@ Permisos del token: `https://www.googleapis.com/auth/youtube.readonly https://ww
 ['RELATED_VIDEO', 26, 51]
 ['PLAYLIST', 5, 7]
 
+## externos
+
+['insightTrafficSourceDetail', 'views']
+['Google Search', 26]
+['org.telegram.messenger', 15]
+['twitter.com', 9]
+['com.sec.android.app.launcher', 5]
+['Google', 3]
+['bing.com', 1]
+['com.samsung.android.app.galaxyfinder', 1]
+['telegram.org', 1]
+
 ## busquedas
 
 ['insightTrafficSourceDetail', 'views']
@@ -135,17 +147,13 @@ Permisos del token: `https://www.googleapis.com/auth/youtube.readonly https://ww
 ['TV', 291]
 ['TABLET', 87]
 
+## Buffer (posts enviados en el período)
+
+- linkedin (aiacciones-españa): 71 posts, 71 con métricas · {'reactions': 1, 'comments': 1, 'impressions': 526, 'reach': 444, 'shares': 0, 'views': 199, 'totalTimeWatched': 33.589999999999996, 'viewers': 187}
+- twitter (aiacciones): 35 posts, 35 con métricas · {'reactions': 0, 'comments': 0, 'reposts': 0, 'impressions': 528, 'clicks': 12}
+
 ## Errores
 
-- externos: HTTP 500: {
-  "error": {
-    "code": 500,
-    "message": "Internal error encountered.",
-    "errors": [
-      {
-        "message": "Internal error encountered.",
-        "domain": "global",
-        "r
 - impresiones: HTTP 400: {
   "error": {
     "code": 400,
