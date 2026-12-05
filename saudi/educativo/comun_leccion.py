@@ -1,6 +1,6 @@
 """Piezas de la serie educativa «التحليل الفني ببساطة» que no están en saudi/diario/comun.py: voz frase a frase (Azure con VOZ_DIR,
 Piper de respaldo), subtítulos (tira_texto, pegar) y render() con overlay. El resto (marca, colores, ar(), logo) viene de saudi/diario/comun.py."""
-import os, sys, subprocess, wave, tempfile, numpy as np
+import os, sys, subprocess, wave, tempfile, numpy as np, datetime as dt
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE); sys.path.insert(0, os.path.join(HERE, "..", "diario"))
 from comun import *
 from voz_leccion import frases, clave
@@ -116,3 +116,20 @@ def render(frames, durs, clips, sr, W, H, FPS, out, silent, wav, loud=-16, ANIM=
     subprocess.run([ff, "-y", "-i", silent, "-i", wav, "-af", AF, "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-shortest", "-movflags", "+faststart", out],
                    check=True, stderr=subprocess.DEVNULL)
     return times, t0
+
+
+def lineas_rango(velas, V, lineas):
+    """Líneas de tendencia y de canal de la escena, en las velas V (subconjunto contiguo de velas).
+    Cada línea: {p1: [fecha, precio], p2: [fecha, precio] | paralela: <índice de otra línea>, texto, color, desde?, hasta?, ls?}.
+    La pendiente va por sesiones (velas), no por días de calendario; la línea se dibuja de «desde» (por defecto p1) a «hasta» (por defecto el final)."""
+    fv = lambda t: dt.datetime.fromtimestamp(t, dt.timezone.utc).date().isoformat()
+    gi = {fv(v["t"]): k for k, v in enumerate(velas)}; i0 = gi[fv(V[0]["t"])]; g = np.arange(i0, i0 + len(V))
+    fechas = np.array([fv(v["t"]) for v in V]); out = []
+    for L in lineas:
+        g1, y1 = gi[L["p1"][0]], float(L["p1"][1])
+        if "paralela" in L: m = out[L["paralela"]]["m"]
+        else: m = (float(L["p2"][1]) - y1) / (gi[L["p2"][0]] - g1)
+        y = y1 + m * (g - g1)
+        y[(fechas < L.get("desde", L["p1"][0])) | (fechas > L.get("hasta", "9999"))] = np.nan
+        out.append({"m": m, "y": y, "texto": L.get("texto", ""), "color": col(L.get("color", "gold")), "ls": L.get("ls", "-")})
+    return out
