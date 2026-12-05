@@ -23,7 +23,9 @@ SUELTOS = ["name", "description", "close", "currency", "fundamental_currency_cod
            "price_sales_current", "enterprise_value_current", "enterprise_value_ebitda_ttm", "dividends_yield", "dividends_yield_current",
            "dividend_yield_recent", "earnings_release_date", "earnings_release_next_date", "fiscal_period_end", "fy_end", "sector", "industry",
            "number_of_employees", "float_shares_outstanding", "total_shares_outstanding", "Perf.Y", "Perf.5Y", "Perf.YTD", "price_52_week_high",
-           "price_52_week_low", "beta_1_year", "fiscal_period_fq_h", "fiscal_period_fy_h", "fiscal_period_end_fq_h", "fiscal_period_end_fy_h"]
+           "price_52_week_low", "beta_1_year", "fiscal_period_fq_h", "fiscal_period_fy_h", "fiscal_period_end_fq_h", "fiscal_period_end_fy_h",
+           "earnings_per_share_forecast_next_fq", "earnings_per_share_forecast_next_fy", "earnings_per_share_forecast_fy",
+           "revenue_forecast_next_fy", "price_earnings_forward_fy", "non_gaap_price_to_earnings_per_share_forecast_next_fy"]
 
 
 def scan(sym, cols):
@@ -35,21 +37,28 @@ def scan(sym, cols):
 def fundamentales(sym):
     out, sin = {}, []
     for c in SUELTOS + [b + s for b in BASES for s in SUF]:
-        try:
-            v = scan(sym, [c])
-            if v.get(c) is not None: out[c] = v[c]
-        except Exception:
-            sin.append(c)
-        time.sleep(0.15)
+        for intento in range(3):   # TradingView limita la frecuencia: si rechaza, espera y reintenta
+            try:
+                v = scan(sym, [c])
+                if v.get(c) is not None: out[c] = v[c]
+                break
+            except Exception:
+                if intento == 2: sin.append(c)
+                else: time.sleep(4 * (intento + 1))
+        time.sleep(0.25)
     return out, sin
 
 
 def main():
     VJ = json.load(open(sys.argv[1])); outd = sys.argv[2]; os.makedirs(outd, exist_ok=True); p = os.path.join(outd, "datos.json")
-    if os.path.exists(p) and not os.environ.get("REFRESCAR"):
-        print("datos ya congelados:", p); return
     D = {"generado": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"), "fuente": "TradingView", "empresas": {}}
-    for s in [VJ["simbolo"]] + VJ.get("simbolos_extra", []):
+    if os.path.exists(p) and not os.environ.get("REFRESCAR"):
+        D = json.load(open(p))   # congelados; solo se vuelven a pedir las empresas que TradingView rechazó (límite de frecuencia)
+    pend = [s for s in [VJ["simbolo"]] + VJ.get("simbolos_extra", [])
+            if s not in D["empresas"] or len(D["empresas"][s].get("sin_campo", [])) > 100]
+    if not pend: print("datos ya congelados:", p); return
+    for s in pend:
+        if s != pend[0]: time.sleep(20)
         f, sin = fundamentales(s); e = {"campos": f, "sin_campo": sin}
         try:
             e["velas_semanales"] = tv_velas(s, "1W", 270)["velas"]
