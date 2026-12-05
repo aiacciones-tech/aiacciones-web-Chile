@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-05T14:46:46.556464+00:00",
+ "generado": "2026-12-05T15:07:54.764549+00:00",
  "dias": 28,
  "scope": "https://www.googleapis.com/auth/youtube.readonly https://www.googleapis.com/auth/yt-analytics.readonly",
  "canal": {
@@ -10,7 +10,7 @@
   "pais": "CL",
   "keywords": "\"ACCIONES CHILENAS\" \"REPORTES TRIMESTRALES\" \"AI Acciones\" \"acciones chilenas\" \"bolsa de Santiago\" \"invertir en acciones Chile\" \"resultados trimestrales\" \"estados financieros\" IPSA dividendos AFP \"acciones de bancos\" \"Banco de Chile\" \"Santander Chile\" BCI Itaú SQM Copec CMPC CAP Andina Enel \"análisis técnico\" \"análisis fundamental\" \"valoración de empresas\" \"hechos esenciales\" CMF \"mercado bursátil\" inversión \"finanzas personales\" \"educación financiera\" \"inteligencia artificial\"",
   "suscriptores": 57,
-  "vistas": 7037,
+  "vistas": 7078,
   "num_videos": 171,
   "creado": "2026-09-25T11:12:21.162141Z",
   "playlists": []
@@ -4884,6 +4884,17 @@
      0,
      0,
      0
+    ],
+    [
+     "_YAkrNKyGyM",
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
     ]
    ]
   },
@@ -5384,6 +5395,7 @@
     ]
    ]
   },
+  "externos": null,
   "suscrito": {
    "cols": [
     "subscribedStatus",
@@ -5432,6 +5444,7 @@
   }
  },
  "errores": {
+  "externos": "HTTP 500: {\n  \"error\": {\n    \"code\": 500,\n    \"message\": \"Internal error encountered.\",\n    \"errors\": [\n      {\n        \"message\": \"Internal error encountered.\",\n        \"domain\": \"global\",\n        \"reason\": \"backendError\"\n      }\n    ],\n    \"status\": \"INTERNAL\"\n  }\n}\n",
   "impresiones": "HTTP 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The query is not supported. Check the documentation at https://developers.google.com/youtube/analytics/v2/available_reports for a list of supported queries.\",\n    \"errors\": [\n      {\n        \"message\": \"The query is not supported. Check the documentation at https://developers.google.com/youtube/analytics/v2/available_reports for a list of supported q"
  }
 }

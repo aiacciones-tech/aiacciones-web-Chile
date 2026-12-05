@@ -1,6 +1,6 @@
-# Estadísticas AIAcciones Chile (2026-12-05 14:46 UTC, últimos 28 días)
+# Estadísticas AIAcciones Chile (2026-12-05 15:07 UTC, últimos 28 días)
 
-Canal Ai Acciones Chile (@aiaccioneschile): **57 suscriptores**, 7037 vistas, 171 videos.
+Canal Ai Acciones Chile (@aiaccioneschile): **57 suscriptores**, 7078 vistas, 171 videos.
 
 Permisos del token: `https://www.googleapis.com/auth/youtube.readonly https://www.googleapis.com/auth/yt-analytics.readonly`
 
@@ -81,6 +81,35 @@ Permisos del token: `https://www.googleapis.com/auth/youtube.readonly https://ww
 ['RELATED_VIDEO', 26, 51]
 ['PLAYLIST', 5, 7]
 
+## busquedas
+
+['insightTrafficSourceDetail', 'views']
+['ipsa', 35]
+['cencosud', 22]
+['copec', 14]
+['vapores', 10]
+['inversor chileno', 8]
+['aguas andinas', 7]
+['acciones chilenas', 6]
+['ltm', 4]
+['bci', 3]
+['smu', 3]
+['banco bci', 2]
+['cenco malls', 2]
+['cge', 2]
+['cmpc', 2]
+['schwager', 2]
+['banco de chile', 1]
+['canciones', 1]
+['cap', 1]
+['cencosud scotiabank', 1]
+['como instalar jarvis en android', 1]
+['engie', 1]
+['entel', 1]
+['epm341', 1]
+['habitat', 1]
+['itaú', 1]
+
 ## pais
 
 ['country', 'views', 'estimatedMinutesWatched', 'subscribersGained']
@@ -108,6 +137,15 @@ Permisos del token: `https://www.googleapis.com/auth/youtube.readonly https://ww
 
 ## Errores
 
+- externos: HTTP 500: {
+  "error": {
+    "code": 500,
+    "message": "Internal error encountered.",
+    "errors": [
+      {
+        "message": "Internal error encountered.",
+        "domain": "global",
+        "r
 - impresiones: HTTP 400: {
   "error": {
     "code": 400,
