@@ -63,7 +63,8 @@ jobs:
           for s in $(awk '$1=="MOVER"{print $2}' /tmp/mover.txt); do mkdir -p cola-nabd; git mv "espera-nabd/$s" "cola-nabd/$s"; rm -f "cola-nabd/$s/publicar.txt"; n=$((n+1)); done
           echo "n=$n" >> "$GITHUB_OUTPUT"
           git config user.name "aiacciones-bot"; git config user.email "aiacciones-bot@users.noreply.github.com"
-          git add -A espera-nabd cola-nabd
+          # espera-nabd/ desaparece al vaciarse: git add de una ruta que no existe daría error
+          git add -A cola-nabd 2>/dev/null || true; [ -d espera-nabd ] && git add -A espera-nabd || true
           git diff --cached --quiet && exit 0
           git commit -qm "Cola Nabd: publicar a su hora $(date -u +%FT%H:%M)"
           for i in 1 2 3 4; do git pull -q --rebase origin youtube-cola && git push -q origin HEAD:youtube-cola && exit 0; sleep $((2**i)); done
