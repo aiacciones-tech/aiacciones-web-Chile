@@ -58,3 +58,6 @@
 - **Bahrain AI Stocks, voz Piper (diario, Shorts, serie educativa, vídeos de resultados):** desde el 2-dic-2026 va un 5% más rápida (Daniel):
   `LENGTH_SCALE` 0.76 en `bahrain/daily-bahrain/common-bahrain.py` (antes 0.8) y 0.9 en el respaldo Piper del calendario y en los vídeos de resultados
   (antes 0.95). La voz Azure Ali del calendario semanal sigue en +15% (Daniel no quiso cambiarla).
+- **Nabd Wall Street, crecimiento (5-dic-2026, Daniel):** diario de ~5 min, 3 Shorts al día y publicación a horas del Golfo (`espera-nabd/` +
+  `liberar-Nabd.yml`; ver `nabd/diario/CLAUDE.md`). Vídeos evergreen de búsqueda martes y viernes 19:00 Riad: lee `nabd/evergreen/CLAUDE.md`
+  (prevalece sobre el texto de su tarea programada). Playlists automáticas: `scripts/playlists-Nabd.py`.

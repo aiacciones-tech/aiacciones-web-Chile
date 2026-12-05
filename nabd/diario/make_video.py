@@ -15,7 +15,7 @@ from tecnico import calc, accion, INDICE, INDICE_CORTO, MESES, DIAS, TZ, fecha_a
 DIR = os.path.abspath(sys.argv[1]); PREVIEW = len(sys.argv) > 2 and sys.argv[2] == "preview"
 W, H, FPS = 1920, 1080, 30
 AUD = os.environ.get("AUD", "aud")
-MIN_S, MAX_S = 450, 630   # duración: entre 7:30 y 10:30 (objetivo 8-10 minutos)
+MIN_S, MAX_S = 240, 400   # duración: entre 4:00 y 6:40 (objetivo ~5 minutos, Daniel 5-dic-2026; antes 8-10)
 M = json.load(open(f"{DIR}/mercado.json")); VJ = json.load(open(f"{DIR}/video.json"))
 R, A = calc(M, VJ.get("nombres")); NYZ = ZoneInfo("America/New_York"); FECHA = dt.date.fromisoformat(R["fecha"]); FECHA_TXT = fecha_ar(FECHA)
 OUT = f"{DIR}/video-bolsa-{R['fecha']}-Nabd.mp4"

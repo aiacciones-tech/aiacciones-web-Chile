@@ -1,0 +1,91 @@
+{
+ "serie": "دليل المستثمر الخليجي في الأسهم الأمريكية",
+ "calendario": "martes y viernes, 19:00 Riad (Daniel, 5-dic-2026)",
+ "excluidos": "fatwas o juicios halal/haram propios, tutoriales de una app o bróker concreto, recomendaciones de compra",
+ "guias": [
+  {
+   "numero": 1,
+   "base": "guia-01-invertir-desde-el-golfo",
+   "tema": "كيف تستثمر في الأسهم الأمريكية من السعودية والخليج",
+   "palabra_clave": "كيف اشتري اسهم امريكية من السعودية / الاستثمار في السوق الامريكي من الامارات",
+   "estado": "pendiente"
+  },
+  {
+   "numero": 2,
+   "base": "guia-02-que-es-sp500",
+   "tema": "ما هو مؤشر إس آند بي 500؟ شرح بسيط بالأرقام",
+   "palabra_clave": "ما هو مؤشر S&P 500 / الاستثمار في اس اند بي 500",
+   "estado": "pendiente"
+  },
+  {
+   "numero": 3,
+   "base": "guia-03-horario-mercado",
+   "tema": "أوقات تداول السوق الأمريكي بتوقيت السعودية والإمارات",
+   "palabra_clave": "وقت افتتاح السوق الامريكي بتوقيت السعودية / ما قبل الافتتاح وما بعد الإغلاق",
+   "estado": "pendiente"
+  },
+  {
+   "numero": 4,
+   "base": "guia-04-nasdaq-dow-sp",
+   "tema": "ناسداك وداو جونز وإس آند بي 500: ما الفرق؟",
+   "palabra_clave": "الفرق بين ناسداك وداو جونز / مؤشرات السوق الامريكي",
+   "estado": "pendiente"
+  },
+  {
+   "numero": 5,
+   "base": "guia-05-que-es-etf",
+   "tema": "ما هي صناديق المؤشرات ETF وكيف تعمل؟",
+   "palabra_clave": "ما هي صناديق ETF / صناديق المؤشرات للمبتدئين",
+   "estado": "pendiente"
+  },
+  {
+   "numero": 6,
+   "base": "guia-06-impuestos-w8ben",
+   "tema": "الضرائب على الأسهم الأمريكية للمستثمر الخليجي ونموذج W-8BEN",
+   "palabra_clave": "ضريبة الاسهم الامريكية للسعوديين / نموذج W-8BEN / ضريبة التوزيعات 30%",
+   "estado": "pendiente"
+  },
+  {
+   "numero": 7,
+   "base": "guia-07-dividendos-fechas",
+   "tema": "توزيعات الأرباح في الأسهم الأمريكية: تاريخ الاستحقاق والدفع",
+   "palabra_clave": "توزيعات الاسهم الامريكية / تاريخ الاستحقاق ex-dividend",
+   "estado": "pendiente"
+  },
+  {
+   "numero": 8,
+   "base": "guia-08-resultados-eps",
+   "tema": "كيف تقرأ نتائج شركة أمريكية؟ الإيرادات وربحية السهم والتوقعات",
+   "palabra_clave": "نتائج الشركات الامريكية / ربحية السهم EPS",
+   "estado": "pendiente"
+  },
+  {
+   "numero": 9,
+   "base": "guia-09-fed-tipos",
+   "tema": "ما هو الفيدرالي الأمريكي ولماذا تحرك الفائدة الأسهم؟",
+   "palabra_clave": "الفيدرالي الامريكي والفائدة / تأثير الفائدة على الاسهم",
+   "estado": "pendiente"
+  },
+  {
+   "numero": 10,
+   "base": "guia-10-etf-sharia",
+   "tema": "صناديق المؤشرات المتوافقة مع الشريعة في السوق الأمريكي: كيف تعمل معايير الفلترة",
+   "palabra_clave": "صناديق ETF حلال / اسهم امريكية متوافقة مع الشريعة",
+   "estado": "pendiente"
+  },
+  {
+   "numero": 11,
+   "base": "guia-11-split",
+   "tema": "ما هي تجزئة الأسهم (Stock Split) وماذا تعني للمستثمر؟",
+   "palabra_clave": "تجزئة الاسهم / سبليت السهم",
+   "estado": "pendiente"
+  },
+  {
+   "numero": 12,
+   "base": "guia-12-vix",
+   "tema": "ما هو مؤشر الخوف VIX وكيف تقرؤه؟",
+   "palabra_clave": "مؤشر الخوف VIX / مؤشر التقلب",
+   "estado": "pendiente"
+  }
+ ]
+}

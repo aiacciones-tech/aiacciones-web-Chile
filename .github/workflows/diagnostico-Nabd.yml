@@ -17,9 +17,11 @@ jobs:
   diagnostico:
     runs-on: ubuntu-latest
     env:
-      YT_CLIENT_ID: ${{ secrets.YT_NABD_CLIENT_ID || secrets.YT_CLIENT_ID }}
-      YT_CLIENT_SECRET: ${{ secrets.YT_NABD_CLIENT_SECRET || secrets.YT_CLIENT_SECRET }}
-      YT_REFRESH_TOKEN: ${{ secrets.YT_NABD_REFRESH_TOKEN }}
+      # Si existen, usa las credenciales de estadísticas (proyecto de Cloud propio de la cuenta del canal, con YouTube Analytics activada
+      # y token con youtube.readonly + yt-analytics.readonly); si no, las de subida (sin Analytics).
+      YT_CLIENT_ID: ${{ secrets.YT_NABD_STATS_CLIENT_ID || secrets.YT_NABD_CLIENT_ID || secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_NABD_STATS_CLIENT_SECRET || secrets.YT_NABD_CLIENT_SECRET || secrets.YT_CLIENT_SECRET }}
+      YT_REFRESH_TOKEN: ${{ secrets.YT_NABD_STATS_REFRESH_TOKEN || secrets.YT_NABD_REFRESH_TOKEN }}
       DIAS: ${{ inputs.dias || '90' }}
     steps:
       - uses: actions/checkout@v4
