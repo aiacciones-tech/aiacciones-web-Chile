@@ -1,0 +1,14 @@
+{
+ "base": "ta-02-alba",
+ "folge": 2,
+ "simbolo": "BAHRAIN:ALBH",
+ "ticker": "ALBH",
+ "nombre": "ألمنيوم البحرين (ألبا)",
+ "nombre_corto": "ألبا",
+ "tema": "المتوسطات المتحركة",
+ "ultima_vela": "2026-12-03",
+ "decimales": 3,
+ "velas_n": 800,
+ "escenas": [],
+ "short": []
+}
