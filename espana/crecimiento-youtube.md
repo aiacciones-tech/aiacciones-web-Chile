@@ -21,8 +21,9 @@ de resultados (`/mnt/project-files/espana/pipeline/`) y el calendario semanal (`
   en su `ab-estado.json` (o pídeselo a Claude) para que la rotación no la pise.
 
 ## 2. La conclusión en los primeros 15 segundos
-- **Diario:** la locución de `s_title` dice qué pasó, por qué (la causa principal) y el dato técnico clave, en **≤45 palabras** y sin
-  «veamos por qué». `make_video.py` (también al pedir la voz con `voz.sh`) se para si no se cumple. Ejemplo en `diario/ejemplo-2026-11-09/`.
+- **Diario (desde el 5-dic-2026, más corto):** la locución de `s_title` da el cierre y 3 cifras clave en ~10 s (**≤35 palabras**, sin
+  «veamos por qué») y `video.json` lleva `cifras` (3 [cifra, qué es] en pantalla); noticias ≤3 y ≤70 palabras. `make_video.py` se para
+  si no se cumple. Ejemplo en `diario/ejemplo-2026-11-09/`. Ver `diario/README.md`, «Arranque corto».
 - **Short:** la primera escena da ya la conclusión (cifra + causa), no solo el titular.
 - **Serie educativa:** la portada responde a la pregunta del capítulo en la primera frase («La media de 200 sesiones separa…»), y luego explica.
 - **Resultados:** la escena 1 dice el dato y si mejoró o empeoró frente al año anterior, antes de entrar en detalle.
