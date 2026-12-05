@@ -1,0 +1,71 @@
+# Informe semanal de estadísticas de Bahrain AI Stocks (YouTube, X, Facebook, Instagram, TikTok, Threads y Telegram).
+# Corre los viernes a las 09:30 de Manama (06:30 UTC) con scripts/estadisticas-bahrain.py y:
+#   1) guarda el informe en la rama estadisticas-bahrain (informes-bahrain/informe-AAAA-MM-DD-bahrain.md),
+#      junto con snapshot-bahrain.json para comparar con la semana anterior;
+#   2) abre un issue "Informe semanal Bahrain AAAA-MM-DD" con el informe (GitHub avisa por correo);
+#   3) lo muestra en el resumen de la ejecución.
+# YouTube: usa YT_BAHRAIN_STATS_REFRESH_TOKEN si existe (token con youtube.readonly + yt-analytics.readonly);
+# si no, el token de subida YT_BAHRAIN_REFRESH_TOKEN; y si ese no puede leer, el feed público del canal.
+# Guarda también datos-ultimo-bahrain.json (todo en bruto) para que Claude lo lea.
+# Buffer: BUFFER_ACCESS_TOKEN_BAHRAIN (2 y 3). Telegram: TELEGRAM_BOT_TOKEN_BAHRAIN y TELEGRAM_CHANNEL_BAHRAIN.
+# "Run workflow" lo genera en el momento (con dias=N cubre otro período).
+name: Informe semanal de estadísticas (Bahrain)
+concurrency: estadisticas-bahrain
+on:
+  schedule:
+    - cron: '30 6 * * 5'
+  push:  # prueba temporal desde la rama de Claude; se quita antes de fusionar
+    branches: [claude/project-thread-413xrh]
+    paths: ['.github/workflows/estadisticas-bahrain.yml', 'scripts/estadisticas-bahrain.py']
+  workflow_dispatch:
+    inputs:
+      dias:
+        description: "Días que cubre el informe"
+        default: "7"
+permissions:
+  contents: write
+  issues: write
+jobs:
+  informe:
+    runs-on: ubuntu-latest
+    env:
+      YT_CLIENT_ID: ${{ secrets.YT_BAHRAIN_CLIENT_ID || secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_BAHRAIN_CLIENT_SECRET || secrets.YT_CLIENT_SECRET }}
+      YT_REFRESH_TOKEN: ${{ secrets.YT_BAHRAIN_STATS_REFRESH_TOKEN || secrets.YT_BAHRAIN_REFRESH_TOKEN }}
+      BUFFER_API_KEY_BAHRAIN: ${{ secrets.BUFFER_ACCESS_TOKEN_BAHRAIN }}
+      BUFFER_API_KEY_BAHRAIN2: ${{ secrets.BUFFER_ACCESS_TOKEN_BAHRAIN2 }}
+      BUFFER_API_KEY_BAHRAIN3: ${{ secrets.BUFFER_ACCESS_TOKEN_BAHRAIN3 }}
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN_BAHRAIN }}
+      TELEGRAM_CHANNEL: ${{ secrets.TELEGRAM_CHANNEL_BAHRAIN || '@BahrainAIStocks' }}
+      DIAS: ${{ inputs.dias || (github.event_name == 'push' && '28') || '7' }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Traer los informes anteriores (rama estadisticas-bahrain)
+        run: |
+          if git fetch --depth 1 origin estadisticas-bahrain; then
+            git worktree add informes FETCH_HEAD
+            git -C informes checkout -B estadisticas-bahrain
+          else
+            git worktree add --orphan -b estadisticas-bahrain informes
+          fi
+      - name: Generar el informe
+        run: python3 scripts/estadisticas-bahrain.py informes/informes-bahrain > informe.md
+      - name: Mostrar el informe en el registro
+        run: cat informe.md informes/informes-bahrain/datos-ultimo-bahrain.json
+      - name: Guardar en la rama estadisticas-bahrain
+        if: github.event_name != 'push'
+        run: |
+          cd informes
+          git config user.name "aiacciones-bot"
+          git config user.email "aiacciones-bot@users.noreply.github.com"
+          git add informes-bahrain
+          git diff --cached --quiet && exit 0
+          git commit -m "Informe semanal Bahrain $(date -u +%F)"
+          git push origin estadisticas-bahrain
+      - name: Abrir el issue con el informe
+        if: github.event_name != 'push'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh issue create --repo "$GITHUB_REPOSITORY" --title "Informe semanal Bahrain $(date -u +%F)" --body-file informe.md
+          cat informe.md >> "$GITHUB_STEP_SUMMARY"
