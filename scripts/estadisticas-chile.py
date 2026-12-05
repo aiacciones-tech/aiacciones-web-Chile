@@ -99,6 +99,11 @@ def main():
     os.makedirs(salida, exist_ok=True)
     t, scope = token()
     cab = {"Authorization": f"Bearer {t}"}
+    permisos = set(scope.split())
+    if not permisos & {"https://www.googleapis.com/auth/youtube", "https://www.googleapis.com/auth/youtube.readonly"}:
+        print(f"# Estadísticas AIAcciones Chile: falta el token de estadísticas\n\nEl token actual solo tiene `{scope}` (subida). "
+              "Crea el secreto YT_STATS_REFRESH_TOKEN siguiendo estadisticas-cl/README.md.")
+        return
     canal, vids = data_api(cab)
     fin = (AHORA - timedelta(days=1)).date().isoformat()
     ini = (AHORA - timedelta(days=DIAS)).date().isoformat()
