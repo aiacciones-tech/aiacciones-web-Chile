@@ -14,11 +14,27 @@ con el conector de Gmail (`send_message`, a la dirección de su cuenta, la misma
 `Nabd: vídeo con avatar <fecha>` y en el cuerpo, en español: enlace de YouTube del vídeo, duración, segundos de la apertura con avatar,
 coste y saldo de HeyGen (`saldo_antes`/`saldo_despues` de `avatar.json`). Si no hay conector de Gmail, dilo en el resumen.
 
+**🆕 CAMBIO DE ENFOQUE (Daniel, 5-dic-2026) — prevalece sobre todo lo de abajo donde difiera:**
+- **Diario de ~5 minutos** (antes 8-10): `make_video.py` acepta 240-400 s. Objetivo 4:45-5:45 con Azure, unas **600-680 palabras** en total.
+  Mismas 17 escenas y 5 acciones, pero cada locución mucho más corta: una idea por escena, cifras clave, sin repetir lo que se ve en pantalla.
+  Escenarios: 1-2 frases por índice. Donde abajo diga «8-10 min», «950-1.050 palabras» o «7:30-10:30», vale esto.
+- **Tres Shorts al día** del mismo guion y datos (`make_short.py`, mismas escenas `titulo`/`cifra`/`kpis`/`fin`, < 59 s, ~80-100 palabras):
+  | Short | Archivo | Sale (Riad) | Contenido |
+  |---|---|---|---|
+  | 1 | `short.json` → `short-bolsa-<fecha>-Nabd.mp4` | 13:00 | El de siempre: índices y tres puntos. |
+  | 2 «سهم اليوم» | `short-2.json` → `short-2-bolsa-<fecha>-Nabd.mp4` | 21:00 | La acción más llamativa de las 5 (con noticia y fuente; no repetir la del Short 1 si hay otra). |
+  | 3 «مستويات اليوم» | `short-3.json` → `short-3-bolsa-<fecha>-Nabd.mp4` | 16:45 (antes de la apertura de NY, 17:30) | Resistencia, media de 200 (o 50) y soporte del S&P 500 o del Nasdaq 100 de `tecnico.py`, «محسوب»; escenarios solo como condiciones. La fecha es la del día de publicación. |
+  Plantilla: `ejemplo-shorts-extra/` (`short-2.json`, `short-3.json` y el bloque `shorts_extra` de `info.json`; sus cifras son solo ilustrativas:
+  usa siempre las del día). `gen_meta.py` escribe `meta-short<n>-…` y los posts de TikTok/Instagram; `encolar.sh` los deja en espera con su hora.
+  Ejecuta `make_short.py` para los tres JSON (preview primero) y copia los tres Shorts a /mnt/project-files/nabd-diario/<fecha>/.
+- **Títulos de Shorts**: gancho + cifra + pregunta o contraste, ≤ 70 caracteres más « #Shorts».
+- Vídeos evergreen de búsqueda (2 por semana): van aparte, en `nabd/evergreen/` (no son parte de esta tarea).
+
 **Hora de publicación (Daniel, 5-dic-2026): mañana del Golfo.** `encolar.sh` ya NO sube al momento: deja el video y el Short en
 `espera-nabd/` de youtube-cola y termina enseguida («programado»). `liberar-Nabd.yml` sube el video a las ~7:30 de Riad (04:00 UTC) y el
 Short a las ~13:00 (09:45 UTC); Telegram y Buffer salen a esas horas. Por eso en el paso 7 **no** esperes resultado.json ni lances
-youtube-Nabd.yml modo=subir (eso lo publicaría de madrugada). En el resumen y en el correo del avatar pon «programado: video 7:30 y Short
-13:00 de Riad» y el enlace del canal (https://www.youtube.com/@nabdwallstreet) en lugar del enlace del video.
+youtube-Nabd.yml modo=subir (eso lo publicaría de madrugada). En el resumen y en el correo del avatar pon «programado: video 7:30, Shorts
+13:00, 16:45 y 21:00 de Riad» y el enlace del canal (https://www.youtube.com/@nabdwallstreet) en lugar del enlace del video.
 
 **Títulos y miniatura (plan de crecimiento, 5-dic-2026):** el título empieza por el gancho (qué pasó, con la cifra más fuerte), no por
 «وول ستريت اليوم (fecha)». Escríbelo así en info.json: `"titulo": "<gancho con cifra> | وول ستريت <día> <mes>"` y
