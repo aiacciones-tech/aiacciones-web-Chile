@@ -1,0 +1,182 @@
+{
+ "base": "earnings-week-2026-12-06",
+ "semana": "6 – 11 ديسمبر 2026",
+ "publicar": "2026-12-05",
+ "datos_al": "2026-12-05",
+ "escenas": [
+  {
+   "id": "gancho",
+   "tipo": "gancho",
+   "estrella": "برودكوم",
+   "otras": "وأربع شركات أمريكية كبرى أخرى",
+   "lista": [
+    "أوتوزون",
+    "سينوبسيس",
+    "برودكوم",
+    "أدوبي",
+    "كوستكو"
+   ],
+   "voz": "هذا الأسبوع: برودكوم، وأربع شركات أمريكية أخرى."
+  },
+  {
+   "id": "tasi",
+   "tipo": "tasi",
+   "lineas": [
+    "لا نتائج مرتقبة هذا الأسبوع لكبرى الشركات التي نتابعها في تاسي",
+    "موسم نتائج التسعة أشهر انتهى",
+    "المهلة النظامية للنتائج السنوية 2026: حتى 31 مارس 2027"
+   ],
+   "voz": "في تداول، لا نتائج مرتقبة لكبرى الشركات."
+  },
+  {
+   "id": "azo",
+   "tipo": "empresa",
+   "nombre": "أوتوزون",
+   "latino": "AutoZone",
+   "ticker": "AZO",
+   "dia": "الثلاثاء 8 ديسمبر",
+   "hora": "قبل افتتاح السوق الأمريكية",
+   "eps": "35.35",
+   "ingresos": "4.94 مليار",
+   "voz": "الثلاثاء أوتوزون: السوق تتوقع خمسة وثلاثين دولارًا وخمسة وثلاثين سنتًا للسهم، وأربعة فاصل أربعة وتسعين مليارًا."
+  },
+  {
+   "id": "snps",
+   "tipo": "empresa",
+   "nombre": "سينوبسيس",
+   "latino": "Synopsys",
+   "ticker": "SNPS",
+   "dia": "الثلاثاء 8 ديسمبر",
+   "hora": "بعد إغلاق السوق الأمريكية",
+   "eps": "4.12",
+   "ingresos": "2.56 مليار",
+   "voz": "وبعد الإغلاق سينوبسيس: أربعة دولارات واثنا عشر سنتًا، واثنان فاصل ستة وخمسون مليارًا."
+  },
+  {
+   "id": "avgo",
+   "tipo": "empresa",
+   "nombre": "برودكوم",
+   "latino": "Broadcom",
+   "ticker": "AVGO",
+   "dia": "الأربعاء 9 ديسمبر",
+   "hora": "بعد إغلاق السوق الأمريكية",
+   "eps": "3.83",
+   "ingresos": "34.9 مليار",
+   "voz": "الأربعاء برودكوم: ثلاثة دولارات وثلاثة وثمانون سنتًا، وأربعة وثلاثون فاصل تسعة مليار."
+  },
+  {
+   "id": "adbe",
+   "tipo": "empresa",
+   "nombre": "أدوبي",
+   "latino": "Adobe",
+   "ticker": "ADBE",
+   "dia": "الأربعاء 9 ديسمبر",
+   "hora": "بعد إغلاق السوق الأمريكية",
+   "eps": "6.33",
+   "ingresos": "6.83 مليار",
+   "voz": "وأدوبي: ستة دولارات وثلاثة وثلاثون سنتًا، وستة فاصل ثلاثة وثمانون مليارًا."
+  },
+  {
+   "id": "cost",
+   "tipo": "empresa",
+   "nombre": "كوستكو",
+   "latino": "Costco",
+   "ticker": "COST",
+   "dia": "الخميس 10 ديسمبر",
+   "hora": "بعد إغلاق السوق الأمريكية",
+   "eps": "4.91",
+   "ingresos": "74.8 مليار",
+   "voz": "الخميس كوستكو: أربعة دولارات وواحد وتسعون سنتًا، وأربعة وسبعون فاصل ثمانية مليار."
+  },
+  {
+   "id": "fin",
+   "tipo": "fin",
+   "voz": "تابع القناة لتحليل كل تقرير، ولأخبار وول ستريت: قناة نبض وول ستريت. محتوى إعلامي، وليس توصية استثمارية."
+  }
+ ],
+ "fuentes": [
+  {
+   "dato": "AutoZone: 8-dic antes de la apertura",
+   "fuente": "AutoZone, nota de prensa 11-nov-2026",
+   "url": "https://finviz.com/news/421287/autozone-to-release-first-quarter-fiscal-2027-earnings-december-8-2026"
+  },
+  {
+   "dato": "AutoZone: BPA 35.35 / ingresos 4.94 mil M",
+   "fuente": "StockAnalysis (35.35 / 4.95); Futunn (35.30); MarketBeat vía El-Fondo (35.43 / 4.94); Defense World (35.24 / 4.94). Fuera: Barchart 36.06 (diluido)",
+   "url": "https://www.el-fondo.com/en/news/autozone-reports-first-quarter-results-on-tuesday"
+  },
+  {
+   "dato": "Synopsys: 8-dic tras el cierre",
+   "fuente": "Synopsys, PR Newswire 5-nov-2026",
+   "url": "https://www.morningstar.com/news/pr-newswire/20261105sf90474/synopsys-announces-earnings-release-date-for-fourth-quarter-and-fiscal-year-2026"
+  },
+  {
+   "dato": "Synopsys: BPA 4.12 / ingresos 2.56 mil M",
+   "fuente": "Zacks y MarketBeat (4.12 / 2.56); AlphaStreet (4.13); StockAnalysis (4.13 / 2.56); guía 4.10-4.16 y 2.53-2.58",
+   "url": "https://news.alphastreet.com/synopsys-snps-q4-2026-preview-eps-est-4-13-reports-december-8/"
+  },
+  {
+   "dato": "Broadcom: 9-dic tras el cierre",
+   "fuente": "Broadcom, nota de prensa 9-nov-2026",
+   "url": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announce-fourth-quarter-and-fiscal-year-2026"
+  },
+  {
+   "dato": "Broadcom: BPA 3.83 / ingresos 34.9 mil M",
+   "fuente": "AlphaStreet (3.83 / 34.89, 40 analistas); MarketBeat (34.90); StockAnalysis (3.83 / 34.89); guía 34.8 mil M. Nasdaq/Zacks 3.45 en otra base",
+   "url": "https://news.alphastreet.com/broadcom-avgo-q4-2026-preview-eps-est-3-83-reports-december-9/amp/"
+  },
+  {
+   "dato": "Adobe: 9-dic tras el cierre",
+   "fuente": "Adobe, Business Wire 30-nov-2026",
+   "url": "https://www.businesswire.com/news/home/20261130782590/en/Adobe-to-Announce-Q4-FY2026-Earnings-Results-on-Dec.-9-2026"
+  },
+  {
+   "dato": "Adobe: BPA 6.33 / ingresos 6.83 mil M",
+   "fuente": "TradingView (6.83); MarketBeat; StockAnalysis (6.33 / 6.83); guía 6.30-6.35 y 6.80-6.85",
+   "url": "https://www.tradingview.com/news/tradingview:6fd0ffe1d11ff:0-adbe-q4-26-earnings-revenue-estimate-is-6-83b-usd/"
+  },
+  {
+   "dato": "Costco: 10-dic, llamada 14:00 PT (resultados tras el cierre)",
+   "fuente": "Costco IR, evento Q1 2027",
+   "url": "https://investor.costco.com/events-and-presentations/events/event-details/2026/Q1-2027-Earnings-Call/default.aspx"
+  },
+  {
+   "dato": "Costco: BPA 4.91 / ingresos 74.8 mil M",
+   "fuente": "Fiscal.AI y TipRanks (4.91); StockAnalysis (4.91 / 74.85); Longbridge y Fiscal.AI (74.80); TipRanks 74.35 (dentro de ±1%)",
+   "url": "https://www.tipranks.com/news/costco-heads-into-q1-2027-earnings-heres-why-bernstein-expects-an-uneventful-quarter"
+  },
+  {
+   "dato": "FUERA: Oracle",
+   "fuente": "reporta el 14-dic (semana siguiente, Nasdaq)",
+   "url": "https://api.nasdaq.com/api/calendar/earnings?date=2026-12-14"
+  },
+  {
+   "dato": "Tadawul: ninguna de las 25 de calendar-FY26-saudi.json reporta; anuales FY26 hasta 31-mar-2027",
+   "fuente": "CMA; Argaam",
+   "url": "https://www.argaam.com/en/market-daily-financial-report/3/62944"
+  }
+ ],
+ "info": {
+  "titulo": "تقويم النتائج الأسبوعي: برودكوم وأدوبي وكوستكو وشركتان أخريان (6 – 11 ديسمبر) #Shorts",
+  "resumen": "من يعلن نتائجه هذا الأسبوع وماذا تنتظر السوق؟ في تداول لا نتائج مرتقبة لكبرى الشركات التي نتابعها (المهلة النظامية للنتائج السنوية حتى 31 مارس 2027). وفي وول ستريت: أوتوزون وسينوبسيس (الثلاثاء)، برودكوم وأدوبي (الأربعاء)، كوستكو (الخميس).",
+  "lineas": [
+   "أوتوزون (AZO) – الثلاثاء 8 ديسمبر قبل الافتتاح: ربحية متوقعة 35.35 دولار، إيرادات 4.94 مليار دولار",
+   "سينوبسيس (SNPS) – الثلاثاء 8 ديسمبر بعد الإغلاق: 4.12 دولار، إيرادات 2.56 مليار دولار",
+   "برودكوم (AVGO) – الأربعاء 9 ديسمبر بعد الإغلاق: 3.83 دولار، إيرادات 34.9 مليار دولار",
+   "أدوبي (ADBE) – الأربعاء 9 ديسمبر بعد الإغلاق: 6.33 دولار، إيرادات 6.83 مليار دولار",
+   "كوستكو (COST) – الخميس 10 ديسمبر بعد الإغلاق: 4.91 دولار، إيرادات 74.8 مليار دولار"
+  ],
+  "x": "📅 تقويم النتائج الأسبوعي\nتداول: لا نتائج مرتقبة لكبرى الشركات\nوول ستريت: أوتوزون وسينوبسيس (الثلاثاء)، برودكوم وأدوبي (الأربعاء)، كوستكو (الخميس)",
+  "linkedin": {
+   "titulo": "تقويم النتائج الأسبوعي | 6 – 11 ديسمبر 2026",
+   "datos": [
+    "تداول: لا نتائج مرتقبة هذا الأسبوع لكبرى الشركات التي نتابعها؛ المهلة النظامية للنتائج السنوية حتى 31 مارس 2027",
+    "الثلاثاء 8 ديسمبر: أوتوزون (ربحية متوقعة 35.35 دولار، إيرادات 4.94 مليار) وسينوبسيس (4.12 دولار، 2.56 مليار)",
+    "الأربعاء 9 ديسمبر: برودكوم (3.83 دولار، إيرادات 34.9 مليار، نحو ضعف العام الماضي) وأدوبي (6.33 دولار، 6.83 مليار)",
+    "الخميس 10 ديسمبر: كوستكو (4.91 دولار، إيرادات 74.8 مليار دولار)"
+   ],
+   "conclusion": "أسبوع محوره رقائق الذكاء الاصطناعي مع برودكوم، والبرمجيات مع أدوبي وسينوبسيس، والمستهلك الأمريكي مع كوستكو وأوتوزون، بينما تبقى السوق السعودية في هدوء ما بين موسمين."
+  },
+  "hashtags": "#تقويم_النتائج #وول_ستريت #تداول #أسهم_السعودية #برودكوم #كوستكو #Shorts"
+ }
+}
