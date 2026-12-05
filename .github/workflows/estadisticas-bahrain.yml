@@ -14,9 +14,6 @@ concurrency: estadisticas-bahrain
 on:
   schedule:
     - cron: '30 6 * * 5'
-  push:  # prueba temporal desde la rama de Claude; se quita antes de fusionar
-    branches: [claude/project-thread-413xrh]
-    paths: ['.github/workflows/estadisticas-bahrain.yml', 'scripts/estadisticas-bahrain.py']
   workflow_dispatch:
     inputs:
       dias:
@@ -37,7 +34,7 @@ jobs:
       BUFFER_API_KEY_BAHRAIN3: ${{ secrets.BUFFER_ACCESS_TOKEN_BAHRAIN3 }}
       TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN_BAHRAIN }}
       TELEGRAM_CHANNEL: ${{ secrets.TELEGRAM_CHANNEL_BAHRAIN || '@BahrainAIStocks' }}
-      DIAS: ${{ inputs.dias || (github.event_name == 'push' && '28') || '7' }}
+      DIAS: ${{ inputs.dias || '7' }}
     steps:
       - uses: actions/checkout@v4
       - name: Traer los informes anteriores (rama estadisticas-bahrain)
@@ -53,7 +50,6 @@ jobs:
       - name: Mostrar el informe en el registro
         run: cat informe.md informes/informes-bahrain/datos-ultimo-bahrain.json
       - name: Guardar en la rama estadisticas-bahrain
-        if: github.event_name != 'push'
         run: |
           cd informes
           git config user.name "aiacciones-bot"
@@ -63,7 +59,6 @@ jobs:
           git commit -m "Informe semanal Bahrain $(date -u +%F)"
           git push origin estadisticas-bahrain
       - name: Abrir el issue con el informe
-        if: github.event_name != 'push'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
