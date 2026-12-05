@@ -1,0 +1,59 @@
+# Estadísticas del canal YouTube @AIAccionesEspaña (YouTube Data + Analytics API, SOLO LECTURA) con scripts/estadisticas-espana.py.
+# No toca la subida de vídeos. Guarda estadisticas-espana.json + resumen.md en la rama estadisticas-espana (informes/AAAA-MM-DD-<dias>d/).
+# Corre cada lunes 07:30 UTC con los últimos 28 días; "Run workflow" con dias=N, o un push a espana/estadisticas/pedir.txt
+# (una línea con el número de días) desde una rama claude/**.
+# Token: YT_ES_STATS_REFRESH_TOKEN (youtube + yt-analytics.readonly) con el cliente OAuth de España YT_ES_CLIENT_ID/_SECRET.
+name: Estadísticas del canal (España)
+concurrency: estadisticas-espana
+on:
+  schedule:
+    - cron: '30 7 * * 1'
+  push:
+    branches: ['claude/**']
+    paths: ['espana/estadisticas/pedir.txt']
+  workflow_dispatch:
+    inputs:
+      dias:
+        description: "Días que cubre el informe"
+        default: "28"
+permissions:
+  contents: write
+jobs:
+  estadisticas:
+    runs-on: ubuntu-latest
+    env:
+      YT_CLIENT_ID: ${{ secrets.YT_ES_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_ES_CLIENT_SECRET }}
+      YT_REFRESH_TOKEN: ${{ secrets.YT_ES_STATS_REFRESH_TOKEN }}
+      BUFFER_API_KEY_ES: ${{ secrets.BUFFER_API_KEY_ES }}
+      BUFFER_API_KEY_ES2: ${{ secrets.BUFFER_API_KEY_ES2 }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Traer la rama estadisticas-espana
+        run: |
+          if git fetch --depth 1 origin estadisticas-espana; then
+            git worktree add informes FETCH_HEAD && git -C informes checkout -B estadisticas-espana
+          else
+            git worktree add --orphan -b estadisticas-espana informes
+          fi
+      - name: Generar los informes
+        run: |
+          if [ -n "${{ inputs.dias }}" ]; then L="${{ inputs.dias }}"
+          elif [ "${{ github.event_name }}" = push ]; then L="$(cat espana/estadisticas/pedir.txt)"
+          else L=28; fi
+          for DIAS in $L; do
+            export DIAS
+            d="informes/informes/$(date -u +%F)-${DIAS}d"
+            mkdir -p "$d"
+            python3 scripts/estadisticas-espana.py "$d" > "$d/resumen.md"
+            cat "$d/resumen.md" >> "$GITHUB_STEP_SUMMARY"
+          done
+      - name: Guardar en la rama estadisticas-espana
+        run: |
+          cd informes
+          git config user.name "aiacciones-bot"
+          git config user.email "aiacciones-bot@users.noreply.github.com"
+          git add informes
+          git diff --cached --quiet && exit 0
+          git commit -m "Estadísticas España $(date -u +%F)"
+          for i in 1 2 3; do git push origin estadisticas-espana && exit 0; sleep 5; git pull --rebase -q origin estadisticas-espana; done; exit 1
