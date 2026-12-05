@@ -90,6 +90,8 @@ def _zigzag(modo):
         pts = [(0, 30), (8, 58), (14, 36), (22, 60), (28, 40), (36, 82), (42, 62), (48, 61), (56, 92)]
     elif modo == "rollentausch_baja":
         pts = [(0, 70), (8, 42), (14, 64), (22, 40), (28, 60), (36, 18), (42, 38), (48, 39), (56, 8)]
+    elif modo == "tendencia":  # mínimos y máximos crecientes, en un canal (las líneas de s_esquema pasan por ellos)
+        pts = [(0, 22), (8, 45), (14, 33), (22, 56), (28, 44), (36, 67), (42, 55), (50, 78), (56, 70)]
     else:  # fehlausbruch
         pts = [(0, 40), (8, 76), (15, 35), (24, 79), (30, 50), (37, 86), (41, 72), (48, 45), (56, 38)]
     x = np.arange(0, 57); y = np.interp(x, [p[0] for p in pts], [p[1] for p in pts])
@@ -111,6 +113,10 @@ def s_esquema(i, e, t):
     elif modo == "rollentausch_baja":
         ax.axhspan(37, 43, color=GOLD, alpha=0.28 * za)
         lab(1, 30, "دعم أولًا…", TEAL, "left"); lab(57, 47, "…ثم مقاومة", NEG, a=ease((t - 0.6) / 0.3))
+    elif modo == "tendencia":
+        xx = np.array([-1, 58]); zb = ease((t - 0.6) / 0.3)
+        ax.plot(xx, 22 + 11 / 14 * xx - 1.5, color=TEAL, lw=3.2, alpha=za); ax.plot(xx, 38.71 + 11 / 14 * xx + 1.5, color=TEAL, lw=2.4, ls="--", alpha=zb)
+        lab(57, 24, "خط الاتجاه: يصل بين القيعان", TEAL); lab(1, 72, "خط موازٍ يصل بين القمم = قناة", TEAL, "left", zb)
     else:
         ax.axhspan(76, 81, color=NEG, alpha=0.25 * za)
         lab(1, 84, "مقاومة", NEG, "left")
@@ -141,6 +147,9 @@ def s_grafico(i, e, t):
     for z in e.get("zonas", []): ymin = min(ymin, z["de"]); ymax = max(ymax, z["a"])
     MED = medias_rango(VELAS, V, e.get("medias", []))
     for m in MED: ymin = min(ymin, np.nanmin(m["y"])); ymax = max(ymax, np.nanmax(m["y"]))
+    LIN = lineas_rango(VELAS, V, e.get("lineas", []))
+    for m in LIN:
+        if not np.all(np.isnan(m["y"])): ymin = min(ymin, np.nanmin(m["y"])); ymax = max(ymax, np.nanmax(m["y"]))
     pad = (ymax - ymin) * 0.08
     ax.set_ylim(ymin - pad * 2.0, ymax + pad * 1.8); ax.set_xlim(-1, n + (n * 0.25))
     ax.vlines(xs[:rev], lo[:rev], hi[:rev], color=[TEAL if u else NEG for u in up[:rev]], lw=1.1 if n > 160 else 1.6)
@@ -164,10 +173,27 @@ def s_grafico(i, e, t):
         ys_lab.append(yl)
         ax.text(n + n * 0.245, yl, ar(m["texto"]) + f"\n{num(m['y'][rev - 1], DEC)}", color=m["color"], fontsize=17, weight="bold", ha="right", va="center",
                 alpha=ma, linespacing=1.15, bbox=dict(boxstyle="round,pad=0.25", fc=BG, ec="none", alpha=0.85 * ma))
+    # líneas de tendencia y de canal (lección 3…): se trazan tras las velas, con su valor en la última sesión en la columna de etiquetas
+    for k, m in enumerate(LIN):
+        a = ease((t - 0.25 - k * 0.15) / 0.35); ok = ~np.isnan(m["y"])
+        ax.plot(xs[ok], m["y"][ok], color=m["color"], lw=3.0, ls=m["ls"], alpha=0.95 * a, solid_capstyle="round")
+        if not ok[-1] or not m["texto"]: continue
+        yl = m["y"][-1]
+        for y0 in ys_lab:
+            if abs(yl - y0) < (ymax - ymin) * 0.26: yl = y0 - (ymax - ymin) * 0.26
+        ys_lab.append(yl)
+        ax.text(n + n * 0.245, yl, ar(m["texto"]) + f"\n{num(m['y'][-1], DEC)}", color=m["color"], fontsize=17, weight="bold", ha="right", va="center",
+                alpha=a, linespacing=1.15, bbox=dict(boxstyle="round,pad=0.25", fc=BG, ec="none", alpha=0.85 * a))
     idx = {fecha_v(v["t"]).isoformat(): j for j, v in enumerate(V)}
     for k, m in enumerate(e.get("marcas", [])):
         j = idx.get(m["fecha"])
         if j is None: continue
+        if m.get("tipo") == "toque" and LIN:  # toque de una línea de tendencia: círculo sobre la línea m["linea"] (0 por defecto)
+            a = ease((t - 0.5 - k * 0.08) / 0.3); yv = LIN[m.get("linea", 0)]["y"][j]
+            ax.plot([j], [yv], marker="o", ms=17, mfc="none", mec=FG, mew=2.6, alpha=a)
+            if m.get("texto"): ax.text(j, yv + (ymax - ymin) * 0.09 * (1 if m.get("arriba", True) else -1), ar(m["texto"]), color=FG, fontsize=16, weight="bold",
+                                       ha="center", va="center", alpha=a, bbox=dict(boxstyle="round,pad=0.2", fc=BG, ec="none", alpha=0.8 * a))
+            continue
         if m.get("tipo") == "cruce" and MED:  # cruce de medias: círculo sobre la primera media
             a = ease((t - 0.5 - k * 0.07) / 0.3); yv = MED[0]["y"][j]; off = (ymax - ymin) * 0.09 * (1 if m.get("arriba", True) else -1)
             ax.plot([j], [yv], marker="o", ms=17, mfc="none", mec=FG, mew=2.6, alpha=a)

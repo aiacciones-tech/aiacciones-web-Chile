@@ -38,7 +38,7 @@ def s_titulo(e, t):
     f = fig(W, H); a = ease(t / 0.5)
     T(f, XR, 0.80, f"{SERIE} · الحلقة {VJ['folge']}", GOLD, 34, "bold", alpha=a)
     f.patches.append(plt.Rectangle((0, 0.64), 1.0, 0.13, transform=f.transFigure, color=GOLD, alpha=a, figure=f))
-    T(f, XR, 0.705, VJ["tema"], BG, 84 if len(VJ["tema"]) <= 16 else 62, "bold", va="center", alpha=a)
+    T(f, XR, 0.705, VJ["tema"], BG, 84 if len(VJ["tema"]) <= 16 else (62 if len(VJ["tema"]) <= 20 else 46), "bold", va="center", alpha=a)
     T(f, XR, 0.57, f"مثال: سهم {VJ['nombre']} ({VJ['ticker']})", FG, 44, "bold", alpha=ease((t - 0.15) / 0.5))
     if e.get("pregunta"): T(f, XR, 0.47, e["pregunta"], BLUE, 44, "bold", alpha=ease((t - 0.3) / 0.5))
     T(f, XR, 0.38, "محتوى تعليمي وليس توصية استثمارية", MUTED, 30, "bold", alpha=ease((t - 0.4) / 0.5))
@@ -59,7 +59,10 @@ def s_grafico(e, t):
     for z in g.get("zonas", []): ymin = min(ymin, z["de"]); ymax = max(ymax, z["a"])
     MED = medias_rango(VELAS, V, g.get("medias", []))
     for m in MED: ymin = min(ymin, np.nanmin(m["y"])); ymax = max(ymax, np.nanmax(m["y"]))
-    pad = (ymax - ymin) * 0.08; ax.set_ylim(ymin - pad * 1.5, ymax + pad * (2.5 + 1.6 * len(MED))); ax.set_xlim(-1, n + 1)
+    LIN = [m for m in lineas_rango(VELAS, V, g.get("lineas", [])) if not np.all(np.isnan(m["y"]))]
+    for m in LIN: ymin = min(ymin, np.nanmin(m["y"])); ymax = max(ymax, np.nanmax(m["y"]))
+    LEY = MED + [m for m in LIN if m["texto"]]  # leyenda arriba del gráfico
+    pad = (ymax - ymin) * 0.08; ax.set_ylim(ymin - pad * 1.5, ymax + pad * (2.5 + 1.6 * len(LEY))); ax.set_xlim(-1, n + 1)
     cc_ = [TEAL if u else NEG for u in up]
     ax.vlines(xs[:rev], lo[:rev], hi[:rev], color=cc_[:rev], lw=1.6); ax.bar(xs[:rev], np.maximum(np.abs(c - o), (ymax - ymin) * 0.003)[:rev], bottom=np.minimum(o, c)[:rev], width=0.7, color=cc_[:rev])
     for k, z in enumerate(g.get("zonas", [])):
@@ -71,10 +74,18 @@ def s_grafico(e, t):
     for k, m in enumerate(MED):
         ax.plot(xs[:rev], m["y"][:rev], color=m["color"], lw=3.4, alpha=0.95 * ma)
         ax.text(n * 0.99, ymax + pad * (2.3 + 1.6 * k), ar(m["texto"]) + f"  ━━", color=m["color"], fontsize=26, weight="bold", ha="right", va="top", alpha=ma)
+    for k, m in enumerate(LIN):
+        b = ease((t - 0.3 - k * 0.12) / 0.35); ok = ~np.isnan(m["y"])
+        ax.plot(xs[ok], m["y"][ok], color=m["color"], lw=3.6, ls=m["ls"], alpha=0.95 * b)
+    for k, m in enumerate([m for m in LIN if m["texto"]]):
+        ax.text(n * 0.99, ymax + pad * (2.3 + 1.6 * (len(MED) + k)), ar(m["texto"]) + ("  ╍╍" if m["ls"] != "-" else "  ━━"), color=m["color"], fontsize=26, weight="bold",
+                ha="right", va="top", alpha=ease((t - 0.3) / 0.35))
     idx = {fecha_v(v["t"]).isoformat(): j for j, v in enumerate(V)}
     for k, m in enumerate(g.get("marcas", [])):
         j = idx.get(m["fecha"]); b = ease((t - 0.5 - k * 0.06) / 0.3)
         if j is None: continue
+        if m.get("tipo") == "toque" and LIN:
+            ax.plot([j], [LIN[m.get("linea", 0)]["y"][j]], marker="o", ms=22, mfc="none", mec=FG, mew=3, alpha=b); continue
         if m.get("tipo") == "cruce" and MED:
             ax.plot([j], [MED[0]["y"][j]], marker="o", ms=22, mfc="none", mec=FG, mew=3, alpha=b); continue
         arriba = m.get("tipo") == "techo"; off = (ymax - ymin) * (0.05 if arriba else -0.05)
