@@ -8,6 +8,18 @@ from comun import *
 import campana
 D = sys.argv[1]; I = json.load(open(f"{D}/info.json")); T = dict(json.load(open(f"{D}/times.json")))
 slug = f"bolsa-{I['fecha']}"; F = I["fecha"]
+# Títulos con el gancho primero (plan de crecimiento, 5-dic-2026): YouTube corta el título en el móvil y el canal no crecía con
+# "وول ستريت اليوم (fecha): ..." delante. Si el título llega con el formato antiguo, se reordena solo: gancho | وول ستريت <día mes>.
+def gancho_primero(t, short=False):
+    m = re.match(r"^وول ستريت(?: اليوم)? \(?(\d{1,2} \S+)(?: \d{4})?\)?:\s*(.+?)(?:\s*\|\s*التقرير اليومي)?(\s*#Shorts)?$", t.strip())
+    if not m:
+        return t
+    dia, gancho, tag = m.group(1), m.group(2).strip(), " #Shorts" if (short or m.group(3)) else ""
+    for c in (f"{gancho} | وول ستريت {dia}{tag}", f"{gancho} | وول ستريت{tag}", f"{gancho}{tag}"):
+        if len(c) <= 100:
+            return c
+    return t
+I["titulo"] = gancho_primero(I["titulo"]); I["titulo_short"] = gancho_primero(I["titulo_short"], True)
 # Campaña de comentarios y suscripción (campana.py): se añade sola hasta campana.HASTA y luego desaparece.
 CTA = campana.activa()
 cta_desc = f"{campana.DESC}\n{CANAL}\n\n" if CTA else ""
@@ -74,18 +86,21 @@ tg = (f"📊 نبض وول ستريت | {I['fecha_txt']}\n\n{I['resumen']}\n\n" 
       f"\n\n▶️ الفيديو الكامل: {{youtube}}\n{cta_post}{canal_linea}\n\nمحتوى تعليمي وليس نصيحة استثمارية. لا نملك مراكز في الأسهم المذكورة.")
 open(f"{D}/post-telegram-{F}-Nabd.txt", "w").write(tg)
 
-# Miniatura 1280x720: la fecha de la sesión en destacado, TASI y Nomu
+# Miniatura 1280x720 (rediseño 5-dic-2026): el gancho de la sesión en grande arriba (antes era la fecha), las dos cifras clave
+# y la fecha pequeña. "gancho" en info.json["miniatura"] es opcional (2-4 palabras); si falta, sale de la primera parte de "sub".
 th = I["miniatura"]; f = fig(1280, 720)
 TT = lambda x, y, s, c, fs, w="bold", ha="right", **k: f.text(x, y, ar(s), color=c, fontsize=fs, weight=w, ha=ha, **k)
+partes = [p_.strip() for p_ in th["sub"].split("·")]
+gancho = th.get("gancho") or partes[0]
+resto = " · ".join(partes[1:]) if not th.get("gancho") else th["sub"]
 f.patches.append(plt.Rectangle((0, 0.70), 1.0, 0.30, transform=f.transFigure, color=GOLD, figure=f))
-TT(0.955, 0.905, "وول ستريت · جلسة", BG, 26, va="center")
-TT(0.955, 0.775, th["fecha"], BG, 50, va="center")
+TT(0.955, 0.905, f"وول ستريت · {th['fecha']}", BG, 24, va="center")
+TT(0.955, 0.775, gancho, BG, 52 if len(gancho) <= 24 else 42, va="center")
 for i, (nom, big, c) in enumerate(th["indices"]):
     xx = 0.955 - i * 0.47
-    TT(xx, 0.56, nom, MUTED, 26)
-    f.text(xx, 0.35, big, color=col(c), fontsize=78, weight="bold", ha="right")
-TT(0.955, 0.17, th["sub"], FG, 28)
-TT(0.955, 0.05, th["pie"], BLUE, 22)
+    TT(xx, 0.56, nom, FG, 30)
+    f.text(xx, 0.33, big, color=col(c), fontsize=88, weight="bold", ha="right")
+TT(0.955, 0.12, resto or th["pie"], FG, 30)
 p = f"{D}/miniatura-{F}-Nabd.png"; f.savefig(p, dpi=100, facecolor=BG); plt.close(f)
 im = Image.open(p).convert("RGBA"); lg = Image.open(LOGO).convert("RGBA").resize((190, 190), Image.LANCZOS); im.alpha_composite(lg, (25, 12)); im.convert("RGB").save(p)
 print("ok", slug, "desc", len(desc), "li", len(li), "x", largo_x(x.replace("{youtube}", "https://youtu.be/XXXXXXXXXXX")))
