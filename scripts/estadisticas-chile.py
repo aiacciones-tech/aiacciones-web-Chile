@@ -95,11 +95,17 @@ def ana(cab, nombre, ini, fin, metrics, **extra):
 
 
 def buffer(ini_iso, fin_iso):
-    """Posts enviados por Buffer (X, TikTok, LinkedIn...) en el período y sus métricas, con BUFFER_API_KEY (Chile)."""
-    clave = os.environ.get("BUFFER_API_KEY", "").strip()
-    if not clave:
-        return {"nota": "sin BUFFER_API_KEY"}
+    """Posts enviados por Buffer (X, TikTok, LinkedIn...) en el período y sus métricas. Claves: BUFFER_API_KEY (Chile) y las de
+    España (BUFFER_API_KEY_ES, _ES2), porque el TikTok aiaccioneschile está en la cuenta de Buffer de España. Clave = "servicio · cuenta"."""
+    redes = {}
+    for var in ("BUFFER_API_KEY", "BUFFER_API_KEY_ES", "BUFFER_API_KEY_ES2"):
+        clave = os.environ.get(var, "").strip()
+        if clave:
+            buffer_cuenta(clave, ini_iso, fin_iso, redes, var)
+    return redes
 
+
+def buffer_cuenta(clave, ini_iso, fin_iso, redes, var):
     def gql(q):
         r = pedir("https://api.buffer.com", json.dumps({"query": q}).encode(),
                   {"Content-Type": "application/json", "Authorization": f"Bearer {clave}"})
@@ -108,12 +114,13 @@ def buffer(ini_iso, fin_iso):
         return r["data"]
 
     rango = '{start: %s, end: %s}' % (json.dumps(ini_iso), json.dumps(fin_iso))
-    redes = {}
     try:
         for org in gql("query { account { organizations { id } } }")["account"]["organizations"]:
             oid = json.dumps(org["id"])
             for ch in gql("query { channels(input: {organizationId: %s}) { id name service isDisconnected } }" % oid)["channels"]:
-                r = redes.setdefault(ch["service"], {"cuenta": ch["name"], "desconectado": ch["isDisconnected"], "posts": [], "error": None})
+                if f'{ch["service"]} · {ch["name"]}' in redes:
+                    continue
+                r = redes.setdefault(f'{ch["service"]} · {ch["name"]}', {"clave": var, "cuenta": ch["name"], "desconectado": ch["isDisconnected"], "posts": [], "error": None})
                 for campos in ("id text sentAt externalLink metrics { type value }", "id text sentAt externalLink"):
                     try:
                         despues, posts = None, []
@@ -132,8 +139,7 @@ def buffer(ini_iso, fin_iso):
                     except RuntimeError as e:
                         r["error"] = str(e)
     except RuntimeError as e:
-        errores["buffer"] = str(e)
-    return redes
+        errores["buffer_" + var] = str(e)
 
 
 def main():
