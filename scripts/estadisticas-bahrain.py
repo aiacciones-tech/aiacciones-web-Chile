@@ -1,4 +1,4 @@
-"""Informe semanal de estadísticas de Bahrain AI Stocks (lo usa .github/workflows/estadisticas-bahrain.yml).
+"""Informe semanal de estadísticas de Bahrain AI Stocks (@BahrainAIStocks) (lo usa .github/workflows/estadisticas-bahrain.yml).
 
 Junta lo que se puede leer de cada red y escribe un informe en español (Markdown):
   YouTube   con OAuth: suscriptores, vistas y videos del canal, y estadísticas de cada video (Data API).
