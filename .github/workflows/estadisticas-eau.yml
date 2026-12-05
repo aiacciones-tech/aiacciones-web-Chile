@@ -1,0 +1,66 @@
+# Informe semanal de estadísticas de AI Stocks UAE (@AIStocksUAE): YouTube (Data + Analytics API, SOLO LECTURA),
+# X, Instagram, TikTok, LinkedIn y Threads (vía Buffer) y Telegram, con scripts/estadisticas-eau.py.
+# Corre los lunes a las 08:00 de Dubái (04:00 UTC) con los últimos 7 días y:
+#   1) guarda el informe en la rama estadisticas-eau (informes-eau/informe-AAAA-MM-DD-UAE.md) y snapshot-UAE.json
+#      para comparar con la semana anterior;
+#   2) abre un issue "Informe semanal EAU AAAA-MM-DD" (GitHub avisa por correo; no en las pruebas desde la rama de Claude);
+#   3) lo muestra en el resumen de la ejecución.
+# YouTube: usa YT_EAU_STATS_REFRESH_TOKEN si existe (youtube.readonly + yt-analytics.readonly, ver eau/estadisticas/README.md);
+# si no, el token de subida YT_EAU_REFRESH_TOKEN (que no se toca), y si ese no puede leer, el feed público del canal.
+# "Run workflow" lo genera en el momento (con dias=N cubre otro período, p. ej. 28).
+name: Informe semanal de estadísticas (EAU)
+concurrency: estadisticas-eau
+on:
+  schedule:
+    - cron: '0 4 * * 1'
+  push:   # para que Claude lo pueda lanzar desde la rama de su hilo
+    branches: ['claude/project-thread-1al5ch']
+    paths: ['eau/estadisticas/pedir.txt']
+  workflow_dispatch:
+    inputs:
+      dias:
+        description: "Días que cubre el informe"
+        default: "7"
+permissions:
+  contents: write
+  issues: write
+jobs:
+  informe:
+    runs-on: ubuntu-latest
+    env:
+      YT_CLIENT_ID: ${{ secrets.YT_EAU_CLIENT_ID || secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_EAU_CLIENT_SECRET || secrets.YT_CLIENT_SECRET }}
+      YT_REFRESH_TOKEN: ${{ secrets.YT_EAU_STATS_REFRESH_TOKEN || secrets.YT_EAU_REFRESH_TOKEN }}
+      BUFFER_API_KEY_EAU: ${{ secrets.BUFFER_ACCESS_TOKEN_EAU }}
+      BUFFER_API_KEY_EAU2: ${{ secrets.BUFFER_ACCESS_TOKEN_EAU2 }}
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN_EAU }}
+      TELEGRAM_CHANNEL: ${{ secrets.TELEGRAM_CHANNEL_EAU }}
+      DIAS: ${{ inputs.dias || '7' }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Traer los informes anteriores (rama estadisticas-eau)
+        run: |
+          if git fetch --depth 1 origin estadisticas-eau; then
+            git worktree add informes FETCH_HEAD
+            git -C informes checkout -B estadisticas-eau
+          else
+            git worktree add --orphan -b estadisticas-eau informes
+          fi
+      - name: Generar el informe
+        run: python3 scripts/estadisticas-eau.py informes/informes-eau > informe.md
+      - name: Guardar en la rama estadisticas-eau
+        run: |
+          cd informes
+          git config user.name "aiacciones-bot"
+          git config user.email "aiacciones-bot@users.noreply.github.com"
+          git add informes-eau
+          git diff --cached --quiet && exit 0
+          git commit -m "Informe semanal EAU $(date -u +%F)"
+          git push origin estadisticas-eau
+      - name: Mostrar el informe
+        run: cat informe.md >> "$GITHUB_STEP_SUMMARY"
+      - name: Abrir el issue con el informe
+        if: github.event_name != 'push'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh issue create --repo "$GITHUB_REPOSITORY" --title "Informe semanal EAU $(date -u +%F)" --body-file informe.md
