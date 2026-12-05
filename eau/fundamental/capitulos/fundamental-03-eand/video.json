@@ -1,0 +1,15 @@
+{
+ "base": "fundamental-03-eand",
+ "capitulo_n": 3,
+ "simbolo": "ADX:EAND",
+ "simbolos_extra": ["ADX:ADNOCDIST", "DFM:EMAAR"],
+ "documentos": [
+  {"id": "fs-2025", "url": "https://www.eand.com/content/dam/eand/assets/docs/financial-quarterly-reports/2025/etisalat-group-financial-report-q4-2025-en.pdf"},
+  {"id": "er-fy25", "url": "https://www.eand.com/content/dam/eand/assets/docs/earning-release/2025/earning-release-q4-2025-en.pdf"},
+  {"id": "er-3q26", "url": "https://apigateway.adx.ae/adx/cdn/1.0/content/download/5838134"},
+  {"id": "fs-3q26", "url": "https://www.eand.com/content/dam/eand/assets/docs/financial-quarterly-reports/2026/etisalat-group-financial-report-q3-2026.pdf"},
+  {"id": "er-3q26b", "url": "https://www.eand.com/content/dam/eand/assets/docs/earning-release/2026/earning-release-q3-2026-en.pdf"},
+  {"id": "ds-3q26", "url": "https://www.dubaistandard.com/e-reports-dh11-2-billion-in-q3-profit-boosted-by-vodafone-stake-sale/"}
+ ],
+ "escenas": []
+}
