@@ -27,7 +27,7 @@ serie = (f"«{SERIE}»: cada domingo, un concepto de análisis técnico explicad
 # Enlaces al siguiente vídeo (Daniel, 24-nov-2026; la API no permite pantallas finales): encolar.sh los resuelve o borra la línea.
 sigue = "▶️ Capítulo anterior: {ultimo:curso-at-}\n📺 Curso completo: {lista:curso}\n📈 La bolsa española cada día: {lista:diario}\n\n"
 desc = (f"{I['resumen']}\n\n{sigue}{cta_desc}" + "\n".join("• " + c for c in fin["claves"]) + f"\n\nCapítulos\n{cap}\n\n{serie}\n\n" +
-        (f"📊 Ficha de {VJ['nombre']}: {I['ficha']}\n" if I.get("ficha") else "") + f"📚 Aprende bolsa en la web: https://aiacciones.es/educacion/\n🛠️ Practica en TradingView (enlace de afiliado): https://aiacciones.es/herramientas/\n\n{AVISO}\n\n{I['hashtags']}\n\nSuscríbete: {CANAL}")
+        (f"📊 Ficha de {VJ['nombre']}: {I['ficha']}\n" if I.get("ficha") else "") + f"📚 Aprende bolsa en la web: https://aiacciones.es/educacion/\n🛠️ Practica en TradingView (enlace de afiliado): https://aiacciones.es/herramientas/?utm_source=youtube&utm_medium=descripcion&utm_campaign=herramientas\n\n{AVISO}\n\n{I['hashtags']}\n\nSuscríbete: {CANAL}")
 assert len(I["titulo"]) <= 100 and "<" not in desc and ">" not in desc and len(desc.encode()) + 180 < 5000, (len(I["titulo"]), len(desc.encode()))
 tags = list(dict.fromkeys(I.get("tags", []) + [SERIE, "AIAcciones España", "análisis técnico", VJ["nombre"], "IBEX 35"]))
 json.dump({"title": I["titulo"], "description": desc, "tags": tags, "privacy": "public", "language": "es", "categoryId": "27"},

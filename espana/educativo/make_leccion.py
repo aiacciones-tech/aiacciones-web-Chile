@@ -29,6 +29,11 @@ SER = VEL["series"][VJ["simbolo"]]
 VELAS = [v for v in SER["velas"] if not VJ.get("ultima_vela") or fecha_v(v["t"]).isoformat() <= VJ["ultima_vela"]]; ULT = fecha_v(VELAS[-1]["t"])
 IND = indicadores(VELAS); FECHAS = [fecha_v(v["t"]).isoformat() for v in VELAS]
 FUENTE_DATOS = SER.get("fuente", "TradingView")
+# Afiliados (Daniel, 6-dic-2026): una sola invitación breve al final, y solo si las velas salen de verdad de TradingView.
+TV_VOZ = "Las velas de este gráfico vienen de TradingView; tienes el enlace en la descripción."
+if FUENTE_DATOS == "TradingView" and "TradingView" not in ESC[-1]["voz"]:
+    _v = ESC[-1]["voz"]; _i = _v.find("Contenido")
+    ESC[-1]["voz"] = (_v[:_i] + TV_VOZ + " " + _v[_i:]) if _i > 0 else _v.rstrip() + " " + TV_VOZ
 FUENTE = (f"Datos: {FUENTE_DATOS} (velas diarias de {VJ['simbolo']}, hasta el cierre del {fecha_txt(ULT)}). "
           "Medias, indicadores y zonas: calculado por AIAcciones España.")
 DEC = VJ.get("decimales", 2)

@@ -1,0 +1,24 @@
+# Comentario con el enlace a aiacciones.es/herramientas/ (y el aviso de afiliado) en cada vídeo nuevo de @AIAccionesEspaña
+# (Daniel, 6-dic-2026). La API no permite fijarlo: se fija a mano en YouTube Studio si se quiere. Ver scripts/comentarios-espana.py.
+name: Comentario de herramientas en vídeos nuevos (España)
+concurrency: comentarios-espana
+on:
+  schedule:
+    - cron: '25 * * * *'
+  workflow_dispatch:
+    inputs:
+      modo:
+        description: "probar (no comenta) o aplicar"
+        default: probar
+permissions:
+  contents: read
+jobs:
+  comentar:
+    runs-on: ubuntu-latest
+    env:
+      YT_CLIENT_ID: ${{ secrets.YT_ES_CLIENT_ID || secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_ES_CLIENT_SECRET || secrets.YT_CLIENT_SECRET }}
+      YT_REFRESH_TOKEN: ${{ secrets.YT_ES_COMENTARIOS_REFRESH_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/comentarios-espana.py ${{ github.event_name == 'workflow_dispatch' && inputs.modo == 'probar' && 'probar' || '' }}

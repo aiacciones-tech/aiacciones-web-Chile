@@ -25,6 +25,12 @@ CTA_HASTA="2026-11-22"
 CTA=R["fecha"]<=CTA_HASTA
 CTA_VOZ=" Déjanos en los comentarios qué te ha parecido y qué te gustaría ver, y suscríbete al canal para no perderte el resumen de cada día."
 if CTA and "comentarios" not in VJ["voz"]["s_fin"]: VJ["voz"]["s_fin"]+=CTA_VOZ
+# Afiliados (Daniel, 6-dic-2026): se nombra solo la herramienta de afiliado que de verdad usamos (aquí TradingView: cotizaciones y
+# volumen del día), breve y sin que suene a recomendación. Si el guion no la nombra, se añade antes del aviso final.
+TV_VOZ="Las cotizaciones de este resumen las seguimos en TradingView; tienes el enlace en la descripción. "
+if "TradingView" not in VJ["voz"]["s_fin"]:
+    _v=VJ["voz"]["s_fin"]; _i=_v.find("Contenido informativo")
+    VJ["voz"]["s_fin"]=(_v[:_i]+TV_VOZ+_v[_i:]) if _i>=0 else _v.rstrip()+" "+TV_VOZ.strip()
 # Arranque corto (Daniel, 5-dic-2026; antes 15 s y 45 palabras): la apertura dice el cierre y 3 cifras clave en unos 10 s, es decir,
 # ≤35 palabras y sin «veamos por qué»; las 3 cifras salen también en pantalla (`cifras` en video.json: [cifra, qué es] x3).
 # Las noticias van después y cortas (≤3, voz ≤70 palabras): la retención del 1-dic caía al 46 % en el primer cuarto del vídeo.
@@ -260,6 +266,7 @@ def s_fin(t):
     f.text(0.06,0.47,Fn["titular"],color=ACC,fontsize=32,alpha=a)
     f.text(0.06,0.39,"Cada día de bolsa, este resumen · YouTube: @AIAccionesEspaña · aiacciones.es",color=MUTED,fontsize=28,alpha=a)
     if CTA: f.text(0.06,0.29,"Déjanos tu comentario  ·  Suscríbete al canal",color=ACC2,fontsize=34,weight="bold",alpha=ease((t-0.3)/0.5))
+    else: f.text(0.06,0.30,"Cotizaciones: TradingView  ·  Herramientas: aiacciones.es/herramientas (enlace de afiliado)",color=ACC2,fontsize=28,alpha=ease((t-0.3)/0.5))
     f.text(0.06,0.07,"Fuentes: "+Fn["fuentes"]+". Indicadores técnicos: calculados.\nContenido informativo: no es una recomendación de inversión ni asesoramiento personalizado. AIAcciones España no tiene posiciones en los valores citados.\nInvertir en bolsa conlleva riesgo de pérdida; las rentabilidades pasadas no garantizan las futuras. Aviso completo en la descripción.",color=MUTED,fontsize=17,linespacing=1.5)
     return with_logo(to_arr(f),LGB,x=110,y=110)
 

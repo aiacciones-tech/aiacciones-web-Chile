@@ -15,7 +15,7 @@ Además (regla permanente de Daniel, 6-dic-2026) añade a toda descripción, si 
 import json, os, re, sys
 
 YT = "https://www.youtube.com/"
-HERRAMIENTAS = "🛠️ Herramientas que usamos (con enlaces de afiliado): https://aiacciones.es/herramientas/"
+HERRAMIENTAS = "🛠️ Herramientas que usamos (con enlaces de afiliado): https://aiacciones.es/herramientas/?utm_source=youtube&utm_medium=descripcion&utm_campaign=herramientas"
 MARGEN = 180  # bytes para los {video:...} que resuelve scripts/youtube.py al subir
 
 

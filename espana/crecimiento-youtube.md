@@ -12,6 +12,25 @@ de resultados (`/mnt/project-files/espana/pipeline/`) y el calendario semanal (`
   vídeos de resultados de `pipeline/encolar.sh`), solo si aún no está y si cabe en los 5.000 bytes. Un vídeo nuevo que no pase por
   `enlaces_cola.py` tiene que llamarlo o poner la línea a mano.
 - **Directo de los viernes:** `directo/make_slides.py` deja en el guion la mención al cierre y el texto para la descripción, que pega Daniel.
+- **UTM:** el enlace lleva `?utm_source=youtube&utm_medium=descripcion&utm_campaign=herramientas` (en el comentario, `utm_medium=comentario`),
+  para ver los clics en Google Analytics (Adquisición > Campañas: «herramientas»).
+- **Comentario en cada vídeo nuevo** (Daniel, 6-dic-2026): `.github/workflows/comentarios-espana.yml` (cada hora, `scripts/comentarios-espana.py`)
+  comenta el enlace con el aviso «enlace de afiliado» en los vídeos públicos de los últimos 3 días que aún no lo tengan. La API no permite
+  **fijar** comentarios: Daniel lo fija a mano en Studio si quiere. Necesita el secreto `YT_ES_COMENTARIOS_REFRESH_TOKEN` (token del canal
+  con permiso `https://www.googleapis.com/auth/youtube.force-ssl`, creado en OAuth Playground con el cliente de YT_ES_CLIENT_ID); sin él, no comenta.
+- **Dentro del vídeo** (Daniel, 6-dic-2026), breve y natural, en narración y en pantalla: nombra **solo** las herramientas de afiliado
+  (TradingView y Stock Analysis) y **solo cuando de verdad salió de ahí**: «las cotizaciones las seguimos en TradingView», «los múltiplos
+  vienen de Stock Analysis». Nunca «este gráfico lo hice en TradingView» si el gráfico es nuestro (matplotlib). No nombres otras fuentes
+  como herramienta en la narración (las fuentes siguen citadas en pantalla y en la descripción: es obligatorio). Nunca debe sonar a
+  recomendación de inversión ni a «compra/contrata».
+  - Diario: `make_video.py` añade sola la frase de TradingView a la voz de `s_fin` (si el guion no la trae) y la línea en pantalla;
+    `make_short.py` pone «Datos: TradingView · aiacciones.es/herramientas (enlace de afiliado)» en la escena final.
+  - **Invitación** (Daniel, 6-dic-2026): una sola frase breve al **final** de cada vídeo largo, nunca a mitad ni repetida (sonaría a
+    anuncio y baja la retención): «… vienen de <herramienta>; tienes el enlace en la descripción». Shorts: solo el texto en pantalla.
+  - Serie educativa y fijos: `make_leccion.py` añade al final «Las velas de este gráfico vienen de TradingView; tienes el enlace en la
+    descripción» si las velas son de TradingView (si cayó a Yahoo, no se dice nada).
+  - Resultados: en la escena de valoración, si los múltiplos son de Stock Analysis, dilo así en la voz y cierra con «Los múltiplos de este análisis vienen de Stock Analysis; tienes el enlace en la descripción» (antes del aviso final); en el Short pon
+    `"herramienta": "Múltiplos: Stock Analysis"` en short.json. Si no se usó ninguna herramienta de afiliado, no se nombra ninguna.
 
 ## 1. Títulos y miniaturas con la cifra clave, y prueba A/B
 - **Título:** la cifra clave en los primeros 45 caracteres (diario: la variación del IBEX; resultados: el dato del trimestre,
