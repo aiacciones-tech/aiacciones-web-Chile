@@ -1,0 +1,32 @@
+# Agrega la línea de /herramientas/ (afiliados, Daniel 6-dic-2026) a las descripciones de los videos YA PUBLICADOS de
+# @aiaccioneschile con scripts/herramientas-yt-chile.py. Los videos nuevos ya la llevan (scripts/youtube.py).
+# Token: YT_EDIT_REFRESH_TOKEN (youtube.force-ssl, cuenta del canal). Sin él solo cuenta lo pendiente con el token de estadísticas.
+# Diario 13:10 UTC, máx. 90 ediciones (4.500 unidades de cuota); cuando no queda nada, no hace nada.
+name: Herramientas en videos publicados (Chile)
+concurrency: herramientas-yt-chile
+on:
+  schedule:
+    - cron: '10 13 * * *'
+  push:   # para que Claude lo pueda lanzar desde la rama de su hilo
+    branches: ['claude/project-thread-uxdvhl']
+    paths: ['herramientas-yt/pedir.txt']
+  workflow_dispatch:
+    inputs:
+      maximo:
+        description: "Máximo de videos a editar"
+        default: "90"
+permissions:
+  contents: read
+jobs:
+  editar:
+    runs-on: ubuntu-latest
+    env:
+      YT_CLIENT_ID: ${{ secrets.YT_STATS_CLIENT_ID || secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_STATS_CLIENT_SECRET || secrets.YT_CLIENT_SECRET }}
+      YT_EDIT_REFRESH_TOKEN: ${{ secrets.YT_EDIT_REFRESH_TOKEN }}
+      YT_REFRESH_TOKEN: ${{ secrets.YT_STATS_REFRESH_TOKEN }}
+      MAXIMO: ${{ inputs.maximo || '90' }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Editar descripciones
+        run: python3 scripts/herramientas-yt-chile.py | tee -a "$GITHUB_STEP_SUMMARY"

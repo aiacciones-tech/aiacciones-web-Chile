@@ -253,6 +253,14 @@ def espana(s):
     return s.replace('<button type="button" class="linkish" data-consent-open>', ES + '<button type="button" class="linkish" data-consent-open>', 1)
 
 
+def herramientas(s, rel):
+    """Enlace a /herramientas/ (afiliados, Daniel 6-dic-2026) en el pie de todas las páginas, antes de AIAcciones España."""
+    if '>Herramientas</a> · <a href="https://aiacciones.es/"' in s:
+        return s
+    pre = "../" * rel.count("/")
+    return s.replace(ES, f'<a href="{pre}herramientas/index.html">Herramientas</a> · ' + ES, 1)
+
+
 CSS = """/*mercado*/
 .hechos-l { list-style: none; margin: 0 0 8px; padding: 0; }
 .hechos-l li { padding: 8px 0; border-bottom: 1px solid var(--line); font-size: 15px; }
@@ -275,6 +283,15 @@ table.sortable th[aria-sort="descending"]::after { content: " ▼"; color: var(-
 .vals td.txt { min-width: 200px; font-size: 14px; }
 .byline { font-size: 14px; color: var(--muted); margin: 10px 0 0; }
 .byline a { color: inherit; text-decoration: underline; }
+.publi { padding: 12px 16px; border-left: 3px solid var(--copper); background: var(--copper-soft); font-size: 14px; max-width: 72ch; }
+.herr { margin: 28px 0; }
+.herr h3 { font-size: 16px; font-weight: 600; margin: 18px 0 6px; }
+.herr ul { padding-left: 18px; }
+.herr-banner { margin: 12px 0 20px; }
+.herr-banner img { display: block; max-width: 100%; height: auto; border: 1px solid var(--line); border-radius: 4px; }
+.aviso-cl { margin: 28px 0 12px; padding: 18px 20px; border: 1px dashed var(--line); border-radius: 4px; font-size: 14px; color: var(--muted); max-width: 80ch; }
+.aviso-cl h2 { font-size: 16px; margin: 0 0 8px; color: var(--ink); }
+.aviso-cl ul { margin: 0; padding-left: 18px; display: grid; gap: 6px; }
 /*/mercado*/"""
 
 for p in glob.glob(os.path.join(DIR, "**", "*.html"), recursive=True):
@@ -282,6 +299,7 @@ for p in glob.glob(os.path.join(DIR, "**", "*.html"), recursive=True):
     s0 = s = open(p, encoding="utf-8").read()
     s = tape(s)
     s = espana(s)
+    s = herramientas(s, rel)
     m = re.match(r"acciones/([\w-]+)/index\.html$", rel)
     if m:
         s = ficha(s, m.group(1))
