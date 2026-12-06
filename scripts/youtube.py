@@ -5,6 +5,7 @@ Cada video es una carpeta cola/<slug>/ con video.mp4, miniatura.png (opcional) y
 En la descripción, {video:<otro-slug>} se reemplaza por el enlace del video ya subido de cola/<otro-slug>/
 (sirve para que el Short de cola/<slug>-short/ enlace al video largo de cola/<slug>/, que se sube antes).
 Todo video de cola/ lleva enlace a la web: si la descripción no menciona aiacciones.cl, se agrega al final.
+Y la línea de /herramientas/ (afiliados) tras el primer enlace a aiacciones.cl, si falta y cabe.
 Al subir escribe cola/<slug>/resultado.json con el ID y el enlace, y no vuelve a subir esa carpeta.
 
   python3 scripts/youtube.py verificar   # solo prueba las credenciales y muestra el canal
@@ -64,11 +65,29 @@ def enlazar(texto, base):
 WEB = "https://aiacciones.cl/"
 
 
-def con_web(texto, base):
-    """Asegura el enlace a la web en los videos de Chile (cola/); cola-es/ tiene su propio sitio."""
-    if os.path.basename(os.path.normpath(base)) != "cola" or "aiacciones.cl" in texto:
+HERR = "🛠️ Herramientas que usamos (con enlaces de afiliado): https://aiacciones.cl/herramientas/"
+
+
+def con_herramientas(texto):
+    """Línea de la página de afiliados (Daniel, 6-dic-2026) en todos los videos de Chile: va justo después de la
+    primera línea que enlaza a aiacciones.cl, sin pasar el límite de 5.000 bytes de YouTube."""
+    if "aiacciones.cl/herramientas" in texto or len(texto.encode()) + len(HERR.encode()) + 1 > 5000:
         return texto
-    return texto.rstrip() + f"\n\nFichas y análisis de acciones chilenas: {WEB}"
+    lineas = texto.split("\n")
+    i = next((k for k, l in enumerate(lineas) if "aiacciones.cl" in l), None)
+    if i is None:
+        return texto.rstrip() + "\n" + HERR
+    lineas.insert(i + 1, HERR)
+    return "\n".join(lineas)
+
+
+def con_web(texto, base):
+    """Asegura el enlace a la web y a /herramientas/ en los videos de Chile (cola/); cola-es/ tiene su propio sitio."""
+    if os.path.basename(os.path.normpath(base)) != "cola":
+        return texto
+    if "aiacciones.cl" not in texto:
+        texto = texto.rstrip() + f"\n\nFichas y análisis de acciones chilenas: {WEB}"
+    return con_herramientas(texto)
 
 
 def subir_uno(t, carpeta):

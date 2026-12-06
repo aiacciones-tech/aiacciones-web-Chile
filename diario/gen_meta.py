@@ -19,11 +19,12 @@ AVISO=f"""AVISO IMPORTANTE
 • Riesgos: invertir en acciones implica riesgo de pérdida, incluso de todo el capital. Las rentabilidades pasadas no garantizan rentabilidades futuras. Los datos pueden contener errores; verifícalos en las fuentes originales.
 • Producción: guion, gráficos y locución (voz sintética) generados con herramientas de inteligencia artificial y revisados con las fuentes citadas."""
 cap="\n".join(f"{mmss(T[k]) if i else '0:00'} {t}" for i,(k,t) in enumerate(I["capitulos"]))
-desc=(f"{I['resumen']}\n📅 Calendario de resultados y dividendos: {CAL}{CAMP}\n\n"+"\n\n".join("• "+c for c in I["claves"])+
+HERR="\n🛠️ Herramientas que usamos (con enlaces de afiliado): https://aiacciones.cl/herramientas/"  # Daniel, 6-dic-2026
+desc=(f"{I['resumen']}\n📅 Calendario de resultados y dividendos: {CAL}{HERR}{CAMP}\n\n"+"\n\n".join("• "+c for c in I["claves"])+
       f"\n\nCapítulos\n{cap}\n\nFuentes: {I['fuentes']}. AIAcciones Chile no tiene posiciones en las acciones citadas.\n\nMás análisis de acciones chilenas: {WEB}\n\n{AVISO}\n\n{I['hashtags']}")
 assert len(I["titulo"])<=100 and "<" not in desc and ">" not in desc and len(desc.encode())<5000, (len(I["titulo"]),len(desc.encode()))
 json.dump({"title":I["titulo"],"description":desc,"tags":I["tags"],"privacy":"public"},open(f"{D}/meta-youtube.json","w"),ensure_ascii=False,indent=1)
-sd=(f"{I['resumen']}\nVideo completo (noticias, análisis fundamental y técnico): {{video:{slug}}}\n📅 {CAL}{CAMP}\n"
+sd=(f"{I['resumen']}\nVideo completo (noticias, análisis fundamental y técnico): {{video:{slug}}}\n📅 {CAL}{HERR}{CAMP}\n"
     f"Fuentes: {I['fuentes']}. Elaborado por AIAcciones Chile el {I['elaborado']} (hora de Chile). Contenido informativo: no es una recomendación de inversión ni asesoría personalizada. Análisis técnico: datos, no señales. Sin posiciones en las acciones citadas. Invertir conlleva riesgo de pérdida.\n#Shorts #IPSA #BolsaDeSantiago")
 assert len(I["titulo_short"])<=100
 json.dump({"title":I["titulo_short"],"description":sd,"tags":I["tags"][:6]+["Shorts"],"privacy":"public"},open(f"{D}/meta-short.json","w"),ensure_ascii=False,indent=1)
