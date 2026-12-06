@@ -20,7 +20,8 @@ Locución con cifras en palabras («ستة عشر ريالا وهللة واحد
 Título: `سهم <X>: تحليل فني وأساسي | <dato clave> #Shorts` (≤100; `meta_sahm.py` exige que empiece por la búsqueda). Tags: «سهم X», «تحليل سهم X».
 
 ## Pasos de cada Short
-1. Siguiente acción de `plan-saudi.json` (la que lleva más tiempo sin Short). `python3 saudi/sahm/datos_sahm.py <ticker> <scratch>/<id>` → velas + ficha.
+1. Siguiente acción de `plan-saudi.json`: la primera, en su orden, sin carpeta `cola-sa/stock-<id>-*-short/` en la rama `youtube-cola` en esta vuelta
+   (la cola manda: `hechos` puede ir por detrás de main si el PR de registro no está fusionado). `python3 saudi/sahm/datos_sahm.py <ticker> <scratch>/<id>` → velas + ficha.
 2. Escribe `acciones/<id>-<fecha de publicación>/short.json` (ejemplo: `acciones/jarir-2026-12-06/`). `ultima_vela` = último cierre.
 3. Preview: `AUD=<scratch> VELAS=<scratch>/<id>/velas.json python3 saudi/sahm/make_sahm.py <carpeta> preview` y mira los 4 PNG.
 4. Commit y push del short.json a una rama `claude/**` → `sahm-saudi.yml` hace la voz (~1 min) en la rama `voz-saudi-sahm`.
