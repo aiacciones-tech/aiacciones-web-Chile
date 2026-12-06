@@ -28,6 +28,9 @@ SIGUE=("▶️ Sesión anterior: {ultimo:bolsa-}\n📺 Todos los resúmenes diar
        "🎓 Curso «Análisis técnico, explicado fácil»: {lista:curso}\n\n")
 desc=(f"{I['resumen']}\n📊 Hechos relevantes del IBEX 35: https://aiacciones.es/hechos/\n\n"+SIGUE+CTA_TXT+"\n\n".join("• "+c for c in I["claves"])+
       f"\n\nCapítulos\n{cap}\n\nFuentes: {I['fuentes']}. AIAcciones España no tiene posiciones en los valores citados.\n\n{AVISO}\n\n{I['hashtags']}")
+# Página de afiliados (Daniel, 6-dic-2026): solo si cabe en el límite de 5.000 bytes de YouTube.
+HERR="🛠️ Herramientas que usamos (con enlaces de afiliado): https://aiacciones.es/herramientas/\n"
+if len(desc.encode())+len(HERR.encode())+180<5000: desc=desc.replace("aiacciones.es/hechos/\n\n","aiacciones.es/hechos/\n"+HERR+"\n",1)
 assert len(I["titulo"])<=100 and "<" not in desc and ">" not in desc and len(desc.encode())+180<5000, (len(I["titulo"]),len(desc.encode()))  # +180: los enlaces que resuelve encolar.sh
 json.dump({"title":I["titulo"],"description":desc,"tags":I["tags"],"privacy":"public"},open(f"{D}/meta-youtube.json","w"),ensure_ascii=False,indent=1)
 sd=(f"{I['resumen']}\n"+("💬 Déjanos tu comentario y 🔔 suscríbete al canal.\n" if CTA else "")+f"Vídeo completo (noticias, análisis fundamental y técnico): {{video:{slug}}}\n📊 https://aiacciones.es/hechos/\n"

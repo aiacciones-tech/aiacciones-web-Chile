@@ -142,7 +142,7 @@ def pagina(ruta, titulo, descripcion, cuerpo, actual=None, imagen=None, ld=None)
     </div>
     <div class="disclaimer">
       <p><b>Aviso.</b> Contenido informativo y educativo. No es una recomendación de inversión ni asesoramiento personalizado, y no emitimos precio objetivo ni opinión sobre si una acción está cara o barata. AIAcciones España no tiene posiciones en las empresas analizadas. Invertir en bolsa implica riesgo de pérdida, incluso de todo el capital. Verifica siempre las cifras en la <a href="https://www.cnmv.es" target="_blank" rel="noopener">CNMV</a>.</p>
-      <p><a href="{r}aviso-legal/index.html">Aviso legal</a> · <a href="{r}privacidad/index.html">Privacidad y cookies</a> · <a href="{r}metodologia/index.html">Metodología</a> · <a href="{r}quienes-somos/index.html">Quiénes somos</a> · <a href="{r}contacto/index.html">Contacto</a> · <a href="https://aiacciones.cl/" hreflang="es-CL">AIAcciones Chile</a> · <button class="linkish" type="button" data-cookies="config">Configurar cookies</button></p>
+      <p><a href="{r}aviso-legal/index.html">Aviso legal</a> · <a href="{r}privacidad/index.html">Privacidad y cookies</a> · <a href="{r}metodologia/index.html">Metodología</a> · <a href="{r}quienes-somos/index.html">Quiénes somos</a> · <a href="{r}herramientas/index.html">Herramientas</a> · <a href="{r}contacto/index.html">Contacto</a> · <a href="https://aiacciones.cl/" hreflang="es-CL">AIAcciones Chile</a> · <button class="linkish" type="button" data-cookies="config">Configurar cookies</button></p>
     </div>
   </div>
 </footer>
@@ -559,6 +559,69 @@ def quienes_somos():
     return pagina("quienes-somos", "Quiénes somos", "AIAcciones España es un proyecto de inteligencia artificial que entrega información confiable y rápida para analizar las empresas del IBEX 35.", cuerpo, "Quiénes somos")
 
 
+# Afiliados (Daniel, 4-dic-2026; luz verde 6-dic-2026). Página /herramientas/, enlazada desde las descripciones de los vídeos.
+# Solo herramientas que usamos. Cada enlace lleva rel="sponsored" y data-afiliado (app.js cuenta el clic en Analytics).
+TRADINGVIEW_AFF = "https://www.tradingview.com/?aff_id=1176842"
+STOCKANALYSIS_AFF = "https://stockanalysis.com/pro/?ref=danielES"  # Daniel, 6-dic-2026 (sin banners)
+
+
+def enlace_afiliado(url, programa, ubicacion, contenido, clase=""):
+    return (f'<a href="{e(url)}"{f" class={chr(34)}{clase}{chr(34)}" if clase else ""} target="_blank" rel="sponsored noopener" '
+            f'data-afiliado="{programa}" data-ubicacion="{ubicacion}">{contenido}</a>')
+
+
+def herramientas():
+    tv = TRADINGVIEW_AFF
+    banner = ('<picture><source media="(min-width: 760px)" srcset="../assets/afiliados/tradingview-728x90.jpg 1x, ../assets/afiliados/tradingview-1456x180.jpg 2x" width="728" height="90">'
+              '<img src="../assets/afiliados/tradingview-300x250.jpg" srcset="../assets/afiliados/tradingview-600x500.jpg 2x" width="300" height="250" '
+              'alt="TradingView: la manera más rápida de seguir los mercados. Abrir gráfico" loading="lazy"></picture>')
+    cuerpo = f"""<section class="page-head"><p class="eyebrow">Herramientas</p><h1>Herramientas para seguir la bolsa</h1>
+<p class="lede">Las herramientas que usamos para preparar nuestros vídeos y que puedes usar tú para seguir el IBEX 35 y practicar lo que explicamos.</p></section>
+<p class="publi"><b>Publicidad.</b> Esta página contiene enlaces de afiliado. Si contratas un plan de pago desde ellos, AIAcciones España puede recibir una comisión, sin coste adicional para ti. Solo incluimos herramientas que usamos, y la comisión no cambia nuestros análisis.</p>
+<section class="herr">
+<h2>TradingView</h2>
+<p class="herr-banner">{enlace_afiliado(tv, "tradingview", "banner", banner)}</p>
+<div class="prose">
+<p>TradingView es una plataforma de gráficos y datos de mercado que funciona en el navegador y en el móvil. De ella salen los datos de cotización de nuestro resumen diario del IBEX 35 y las velas de la serie <a href="../educacion/index.html">«Análisis técnico, explicado fácil»</a>.</p>
+<h3>Qué puedes hacer con ella</h3>
+<ul>
+<li>Ver el gráfico de cualquier empresa del IBEX 35 y del Mercado Continuo (por ejemplo, Inditex es <b>BME:ITX</b> y Santander es <b>BME:SAN</b>).</li>
+<li>Añadir los indicadores que explicamos en el curso: medias móviles, RSI, MACD, estocástico, bandas de Bollinger y volumen.</li>
+<li>Dibujar soportes, resistencias y líneas de tendencia, y guardar tus gráficos.</li>
+<li>Crear listas de seguimiento y alertas de precio.</li>
+</ul>
+<h3>Planes</h3>
+<p>Tiene un plan gratuito, suficiente para seguir nuestros vídeos, y planes de pago con más indicadores por gráfico, más alertas y datos sin retraso. Los precios y lo que incluye cada plan los fija TradingView y pueden cambiar: consúltalos en su web antes de contratar.</p>
+<p>{enlace_afiliado(tv, "tradingview", "boton", "Abrir TradingView", "btn")}</p>
+<h3>Cómo practicar el curso</h3>
+<p>Abre el gráfico diario de BME:ITX, añade la media móvil de 200 sesiones y el RSI de 14 y compáralo con lo que ves en el capítulo de la semana. El objetivo es entender el gráfico, no buscar señales de compra o venta.</p>
+</div>
+</section>
+<section class="herr">
+<h2>Stock Analysis</h2>
+<div class="prose">
+<p>Stock Analysis es una web de datos fundamentales de empresas cotizadas de todo el mundo, también las españolas. La usamos como fuente del precio y de los múltiplos de valoración (PER, EV/EBITDA) de nuestras <a href="../empresas/index.html">fichas de empresas</a>, siempre con la fecha del dato.</p>
+<h3>Qué puedes hacer con ella</h3>
+<ul>
+<li>Consultar la cuenta de resultados, el balance y el flujo de caja de cada empresa, con años y trimestres anteriores.</li>
+<li>Ver múltiplos de valoración y su evolución, y el historial de dividendos.</li>
+<li>Filtrar empresas con su buscador de acciones (screener) y comparar varias a la vez.</li>
+</ul>
+<h3>Planes</h3>
+<p>La web se puede usar gratis con límites. El plan de pago, Stock Analysis Pro, amplía el historial de datos, las descargas y el buscador. Los precios y lo que incluye cada plan los fija Stock Analysis y pueden cambiar: consúltalos en su web antes de contratar.</p>
+<p>{enlace_afiliado(STOCKANALYSIS_AFF, "stockanalysis", "boton", "Ver Stock Analysis Pro", "btn")}</p>
+</div>
+</section>
+<section class="aviso-es"><ul>
+<li>Publicidad: los enlaces de esta página son de afiliado. Ni TradingView ni Stock Analysis han revisado ni patrocinado nuestros vídeos ni nuestros análisis.</li>
+<li>Contenido informativo y educativo. No es una recomendación de inversión ni asesoramiento personalizado. Antes de invertir, consulta a una entidad autorizada por la <a href="https://www.cnmv.es" target="_blank" rel="noopener">CNMV</a>.</li>
+<li>TradingView es una herramienta de gráficos y datos. Si desde ella conectas un bróker para operar, comprueba antes en los registros de la CNMV que esa entidad está autorizada para prestar servicios de inversión en España.</li>
+<li>Invertir en bolsa implica riesgo de pérdida, incluso de todo el capital. Los productos apalancados, como los CFD, son complejos y conllevan un riesgo elevado de perder dinero rápidamente. Las rentabilidades pasadas no garantizan rentabilidades futuras, y el análisis técnico no predice la evolución del precio.</li>
+<li>Al pulsar un enlace pasas a la web del proveedor, que aplica su propia política de privacidad y de cookies. Más información en <a href="../privacidad/index.html#afiliados">Privacidad y cookies</a>.</li>
+</ul></section>"""
+    return pagina("herramientas", "Herramientas para seguir la bolsa", "Herramientas que usa AIAcciones España para seguir el IBEX 35, como TradingView y Stock Analysis, con avisos de publicidad y de riesgo.", cuerpo, "Herramientas")
+
+
 def correo_oculto():
     """Botón que arma el correo en el navegador al pulsarlo: el correo no aparece en el HTML (anti-spam)."""
     if not TITULAR["email"]:
@@ -585,6 +648,8 @@ def aviso_legal():
 <p>Múltiplos (PER, EV/EBITDA, rentabilidad por dividendo y por flujo libre) calculados con el precio de la fecha indicada y comparados con los de la propia empresa en años anteriores. Hipótesis: datos publicados, sin estimaciones propias de resultados futuros. Más detalle en <a href="../metodologia/index.html">Metodología</a>.</p>
 <h2>Conflictos de interés</h2>
 <p>AIAcciones España y sus autores no tienen posiciones en las empresas analizadas, no reciben pago de ellas y el contenido no se ha enviado a la empresa antes de publicarse. Cualquier cambio se indicará en esta página y en la ficha correspondiente.</p>
+<h2>Publicidad y enlaces de afiliado</h2>
+<p>La página de <a href="../herramientas/index.html">Herramientas</a> contiene enlaces de afiliado (TradingView y Stock Analysis), marcados como publicidad: si contratas un plan de pago desde ellos, AIAcciones España puede recibir una comisión, sin coste adicional para ti. Solo recomendamos herramientas que usamos, y la comisión no influye en nuestros análisis. El sitio también muestra anuncios de Google AdSense, que elige Google.</p>
 <h2>Riesgos</h2>
 <p>Invertir en bolsa implica riesgo de pérdida, incluso de todo el capital. Las rentabilidades pasadas no garantizan rentabilidades futuras. Los datos pueden contener errores; verifícalos en las fuentes originales.</p>
 <h2>Producción</h2>
@@ -617,6 +682,8 @@ def privacidad():
 <p>Mostramos anuncios de Google AdSense. Proveedores externos, incluido Google, usan cookies para mostrar anuncios basados en tus visitas anteriores a este y a otros sitios web. Las cookies de publicidad permiten a Google y a sus socios mostrarte anuncios según esas visitas. Solo se usan si das tu consentimiento; si no, Google puede mostrar anuncios no personalizados, que no usan tu historial de navegación. Puedes desactivar la publicidad personalizada en la <a href="https://adssettings.google.com" target="_blank" rel="noopener">configuración de anuncios de Google</a> y ver <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">cómo usa Google los datos de los sitios que usan sus servicios</a>. Base legal: tu consentimiento (art. 6.1.a del RGPD y art. 22.2 de la LSSI).</p>
 <p>Usamos el modo de consentimiento de Google: mientras no aceptes, las etiquetas de Google no guardan ni leen cookies en tu dispositivo y solo envían avisos técnicos sin identificadores (por ejemplo, que se ha visto una página), que Google usa de forma agregada. Si aceptas, se activan las cookies de la tabla.</p>
 {"<p>El aviso de consentimiento lo gestiona la plataforma de Google, certificada para el marco de transparencia y consentimiento de IAB Europe (TCF). Puedes cambiar tu elección cuando quieras con el botón «Configurar cookies» del pie de página.</p>" if CMP_GOOGLE else "<p>Tu elección se guarda en tu navegador (almacenamiento local, no es una cookie) y te la volvemos a pedir pasados 12 meses. Puedes cambiarla cuando quieras con el botón «Configurar cookies» del pie de página; si retiras el consentimiento, borramos las cookies de Google de este sitio.</p>"}
+<h3 id="afiliados">Enlaces de afiliado</h3>
+<p>Los enlaces de la página de <a href="../herramientas/index.html">Herramientas</a> llevan nuestro código de afiliado en la dirección, para que la plataforma sepa que llegas desde AIAcciones España. Este sitio no guarda cookies por ellos: al pulsarlos pasas a la web del proveedor (por ejemplo, TradingView), que aplica su propia política de privacidad y de cookies. Si has aceptado la analítica, Google Analytics cuenta el clic de forma agregada.</p>
 <p>Los vídeos se enlazan a YouTube sin incrustarlos: solo al abrir un vídeo pasas a YouTube, que aplica su propia política de privacidad.</p>
 </section>"""
     return pagina("privacidad", "Privacidad y cookies", "Política de privacidad y cookies de AIAcciones España.", cuerpo)
@@ -657,6 +724,10 @@ EXTRA_CSS = """
 .aviso-es { padding: 18px 20px; border: 1px dashed var(--line); border-radius: 4px; font-size: 14px; color: var(--muted); }
 .aviso-es ul { margin: 0; padding-left: 18px; display: grid; gap: 6px; }
 .prose ul { padding-left: 18px; }
+.publi { padding: 12px 16px; border-left: 3px solid var(--copper); background: rgba(0,0,0,.03); font-size: 14px; }
+.herr { margin: 28px 0; }
+.herr-banner { margin: 12px 0 20px; }
+.herr-banner img { display: block; max-width: 100%; height: auto; border: 1px solid var(--line); border-radius: 4px; }
 .contact .chk { display: flex; gap: 10px; align-items: flex-start; font-weight: 400; font-size: 14px; color: var(--muted); }
 .contact .chk input { margin-top: 4px; }
 .mail-btn { padding: 4px 10px; font-size: 14px; vertical-align: baseline; }
@@ -722,14 +793,16 @@ def main():
     escribir("dividendos/index.html", dividendos(cal))
     escribir("metodologia/index.html", metodologia())
     escribir("quienes-somos/index.html", quienes_somos())
+    escribir("herramientas/index.html", herramientas())
     escribir("aviso-legal/index.html", aviso_legal())
     escribir("privacidad/index.html", privacidad())
     escribir("contacto/index.html", contacto())
     for nombre, destino in (("enviar.php", "enviar.php"), ("actualizar.php", "actualizar.php"), ("app.js", "assets/app.js")):
         shutil.copyfile(AQUI / "extra" / nombre, WEB / destino)
+    shutil.copytree(AQUI / "extra" / "afiliados", WEB / "assets" / "afiliados", dirs_exist_ok=True)
     escribir("ads.txt", f"google.com, {ADSENSE_ID.removeprefix('ca-')}, DIRECT, f08c47fec0942fa0\n")
     if DOMINIO:
-        rutas = ["", "empresas/", "hechos/", "comparadores/", "educacion/", "educacion/valoracion/"] + [f"educacion/{x['id']}/" for x in SECTORES] + [f"comparadores/{c['id']}/" for c in COMPARADORES] + ["calendario/", "dividendos/", "metodologia/", "quienes-somos/", "aviso-legal/", "privacidad/", "contacto/"] + [f"empresas/{f['id']}/" for f in FICHAS]
+        rutas = ["", "empresas/", "hechos/", "comparadores/", "educacion/", "educacion/valoracion/"] + [f"educacion/{x['id']}/" for x in SECTORES] + [f"comparadores/{c['id']}/" for c in COMPARADORES] + ["calendario/", "dividendos/", "metodologia/", "quienes-somos/", "herramientas/", "aviso-legal/", "privacidad/", "contacto/"] + [f"empresas/{f['id']}/" for f in FICHAS]
         urls = "".join(f"<url><loc>{DOMINIO}/{r}</loc></url>" for r in rutas)
         escribir("sitemap.xml", f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{urls}</urlset>\n')
         escribir("robots.txt", f"User-agent: *\nAllow: /\nSitemap: {DOMINIO}/sitemap.xml\n")
