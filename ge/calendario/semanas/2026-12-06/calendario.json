@@ -65,7 +65,8 @@
    "eps": "",
    "estado": "",
    "nota": "Konsensschätzungen weichen stark voneinander ab,\ndaher hier nicht genannt.",
-   "voz": "Und ein Blick voraus: Am Montag, 14. Dezember, folgt Oracle, ebenfalls nach Börsenschluss. Die Schätzungen der Analysten gehen dort weit auseinander."
+   "voz": "Und ein Blick voraus: Am Montag, 14. Dezember, folgt Oracle, ebenfalls nach Börsenschluss. Die Schätzungen der Analysten gehen dort weit auseinander.",
+   "ausblick": true
   },
   {
    "tipo": "fin",
