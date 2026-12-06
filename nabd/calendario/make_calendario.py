@@ -63,12 +63,12 @@ def s_gancho(e, t):
     T(f, XR, 0.80, TITULO, GOLD, 50, "bold", alpha=a)
     T(f, XR, 0.765, "للأسهم الأمريكية التي نتابعها", MUTED, 34, "bold", alpha=a)
     f.patches.append(plt.Rectangle((0, 0.665), 1.0, 0.075, transform=f.transFigure, color=GOLD, alpha=a, figure=f))
-    T(f, XR, 0.703, ("الأسبوع القادم · " if S["modo"] == "semana" else "أسبوع ") + semana_txt(), BG, 46, "bold", va="center", alpha=a)
+    T(f, XR, 0.703, ("الأسبوع القادم · " if S["modo"] == "semana" else "أسبوع ") + semana_txt(), BG, 40 if S["modo"] == "semana" else 46, "bold", va="center", alpha=a)
     b = ease((t - 0.15) / 0.5)
     if S["modo"] == "semana":
         T(f, XR, 0.60, "يعلن نتائجه هذا الأسبوع", FG, 40, "bold", alpha=b)
         T(f, XR, 0.525, EM[0]["nombre"], GOLD, 96, "bold", alpha=b)
-        if len(EM) > 1: T(f, XR, 0.47, f"و{len(EM) - 1} " + ("سهم آخر" if len(EM) == 2 else "أسهم أخرى") + " من قائمتنا", FG, 40, "bold", alpha=b)
+        if len(EM) > 1: T(f, XR, 0.47, ("وسهم آخر" if len(EM) == 2 else f"و{len(EM) - 1} أسهم أخرى") + " من قائمتنا", FG, 40, "bold", alpha=b)
         y0, lab = 0.40, "بالترتيب الزمني:"
     else:
         T(f, XR, 0.60, "لا نتائج من قائمتنا هذا الأسبوع", FG, 46, "bold", alpha=b)
