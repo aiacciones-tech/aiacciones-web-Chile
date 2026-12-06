@@ -19,7 +19,7 @@ AVISO = f"""AVISO IMPORTANTE
 • Conflictos de interés: AIAcciones Chile y sus autores no tienen posiciones en las acciones citadas y no reciben pago de las empresas.
 • Riesgos: invertir en acciones implica riesgo de pérdida, incluso de todo el capital. Las rentabilidades pasadas no garantizan rentabilidades futuras. Los datos pueden contener errores; verifícalos en las fuentes originales.
 • Producción: guion, gráficos y locución (voz sintética) generados con herramientas de inteligencia artificial y revisados con las fuentes citadas."""
-HERR = "🛠️ Herramientas que usamos (con enlaces de afiliado): https://aiacciones.cl/herramientas/"  # Daniel, 6-dic-2026
+HERR = "🛠️ Herramientas que usamos (con enlaces de afiliado): https://aiacciones.cl/herramientas/?utm_source=youtube&utm_medium=descripcion&utm_campaign=herramientas"  # Daniel, 6-dic-2026
 serie_txt = f"Serie «{SERIE}»: un capítulo cada domingo, un concepto de análisis fundamental explicado con las cifras reales de una empresa del IPSA."
 desc = (f"{I['resumen']}{CTA}\n\n" + "\n".join("• " + c for c in fin["claves"]) + f"\n\nCapítulos\n{cap}\n\nFuentes: {I['fuentes']}.\n\n{serie_txt}"
         + (f" Próximo capítulo: {fin['siguiente']}." if fin.get("siguiente") else "") + f"\n\nMás análisis de acciones chilenas: {WEB}\n{HERR}\nCanal: {CANAL}\n\n{AVISO}\n\n{I['hashtags']}")
