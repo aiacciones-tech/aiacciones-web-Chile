@@ -1,5 +1,7 @@
 # Notas para sesiones de Claude: calendario semanal de resultados de @AIStocksUAE
 Lee `README.md` de esta carpeta: formato, fuentes y pasos. Prevalece sobre el texto de la tarea programada donde difieran.
+- Desde el 6-dic-2026 (Daniel, tras el análisis de Analytics): título con la cifra clave al inicio, la conclusión con su cifra en el gancho
+  (campo `cifra`) y suscripción con motivo concreto en el cierre. Detalles en `README.md`.
 - Solo datos verificados en la web; si un dato no se puede verificar, fuera del guion y de los posts.
 - Muestras para Daniel en `/mnt/project-files/aistocksuae/calendario-semanal/<fecha>/`, todas terminadas en `-UAE`, sin ZIP.
 - Con empresas de EE. UU., recomendar Nabd Wall Street (https://www.youtube.com/@NabdWallStreet) en el cierre y en los posts.
