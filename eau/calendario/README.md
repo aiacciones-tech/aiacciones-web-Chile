@@ -5,16 +5,25 @@ de Dubái** (las bolsas de EAU abren el lunes). Cuenta las 5-7 empresas más rel
 ADX y DFM y después las grandes de EE. UU. que más mueven el mercado, en orden cronológico.
 
 ## Guion (`<fecha del domingo>/short.json`, escenas de `make_short.py`)
-1. `gancho` (~3-4 s): «هذا الأسبوع تعلن [la empresa más importante] نتائجها، ومعها [N] شركات…».
+1. `gancho` (~3-5 s): **la conclusión primero** (Daniel, 6-dic-2026, tras el análisis de YouTube Analytics: la gente se va en los
+   primeros segundos). La voz dice el reporte más importante con su cifra clave: «أهم تقرير هذا الأسبوع: برودكوم، والمتوقع إيرادات
+   نحو خمسة وثلاثين مليارًا، ومعها ثلاث شركات أمريكية». En pantalla, el campo `cifra` del gancho (obligatorio; p. ej.
+   «إيرادات متوقعة 34.9 مليار$») va debajo del ticker.
 2. `local`: ADX y DFM. Si no hay resultados de empresas grandes (fuera de temporada), se dice y se añade algún hecho verificado de la semana
    (dividendos, juntas) del calendario de DFM/ADX. Nunca se inventa.
 3. `empresa` (una por compañía, 6-8 s): nombre y ticker, día y antes de la apertura / después del cierre (con la hora de EAU), BPA ajustado
    de consenso e ingresos de consenso. En pantalla van las dos cifras; en la voz, el BPA (y los ingresos solo de la principal) para no pasar de 60 s.
    Si falta una estimación verificada, se quita la línea; si la compañía solo da guía, se rotula «توجيه الشركة».
-4. `fin`: «تابع القناة لتحليل كل تقرير», canal, aviso «محتوى إعلامي، وليس توصية استثمارية.» y, si hay empresas de EE. UU.,
+4. `fin`: suscripción **con un motivo concreto** (Daniel, 6-dic-2026): `cta` «اشترك ليصلك تحليل كل تقرير فور صدوره» y en la voz
+   «اشترك ليصلك تقويم النتائج كل أحد وتحليل كل تقرير فور صدوره». `make_short.py` se niega a renderizar sin «اشترك» ni `cifra`. Canal, aviso «محتوى إعلامي، وليس توصية استثمارية.» y, si hay empresas de EE. UU.,
    recomendación de **Nabd Wall Street** https://www.youtube.com/@NabdWallStreet (Daniel, 22-nov-2026).
 
-Voz: ~90-95 palabras en total. Azure Hamdan a +12% lee ~1,7 palabras/s; 94 palabras ≈ 55-58 s con las pausas.
+Voz: ~90-95 palabras en total (el gancho con la cifra y el cierre con «اشترك» suman unas 35: las empresas van más cortas). Azure Hamdan a +12% lee ~1,7 palabras/s; 94 palabras ≈ 55-58 s con las pausas.
+
+## Título de YouTube (`titulo_short` en `info.json`)
+Con la **cifra clave al inicio** y sin empezar por la fecha ni por «تقويم» (Daniel, 6-dic-2026: los Shorts con la cifra en el título
+son los que más se ven). Plantilla: «[empresa principal] [cifra clave] [día] | تقويم النتائج [semana] #Shorts», p. ej.
+«برودكوم 34.9 مليار$ متوقعة الأربعاء | تقويم النتائج 7-11 ديسمبر #Shorts». `gen_meta.py` lo comprueba.
 
 ## Datos (solo verificados en la web)
 - Fechas y horas: comunicado de cada empresa (IR) o calendario de Nasdaq `https://api.nasdaq.com/api/calendar/earnings?date=AAAA-MM-DD`

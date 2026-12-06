@@ -19,7 +19,9 @@ desc = (f"تقويم النتائج الأسبوعي ({I['semana_txt']}): الش
         f"أولًا سوق أبوظبي وسوق دبي ثم كبرى الشركات الأمريكية.\n\n• {I['local']}\n{lista}\n• {I['nota_semana']}\n\n"
         f"التقديرات هي متوسط توقعات المحللين (الربحية المعدلة للسهم والإيرادات) كما نشرتها المصادر في {I['elaborado']}، وقد تتغير قبل الإعلان.\n"
         f"المصادر: {I['fuentes']}.\n\n{nabd}\n\n{AVISO} لا نملك مراكز في الأسهم المذكورة. الاستثمار ينطوي على مخاطر. "
-        f"النص والرسوم والصوت (صوت اصطناعي) من إعداد أدوات الذكاء الاصطناعي ومراجعة مع المصادر.\n\nاشترك في القناة: {CANAL}\n#Shorts {I['hashtags']}")
+        f"النص والرسوم والصوت (صوت اصطناعي) من إعداد أدوات الذكاء الاصطناعي ومراجعة مع المصادر.\n\nاشترك ليصلك تقويم النتائج كل أحد وتحليل كل تقرير فور صدوره: {CANAL}\n#Shorts {I['hashtags']}")
+# título con la cifra clave y sin empezar por la fecha ni por «تقويم» (Daniel, 6-dic-2026; ver README)
+assert any(c.isdigit() for c in I["titulo_short"].split("·")[0]) and not I["titulo_short"].startswith("تقويم"), "título sin cifra clave al inicio"
 assert len(I["titulo_short"]) <= 100 and "<" not in desc and ">" not in desc and len(desc) < 5000
 json.dump({"title": I["titulo_short"], "description": desc, "tags": I["tags"] + ["Shorts"], "privacy": "public"},
           open(f"{D}/meta-short-{F}-UAE.json", "w"), ensure_ascii=False, indent=1)
