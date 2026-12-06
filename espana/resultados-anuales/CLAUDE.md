@@ -43,4 +43,4 @@ para la mañana siguiente.
 ## Afiliados dentro del vídeo (Daniel, 6-dic-2026)
 Lee la sección «Regla permanente: enlace a la página de herramientas» de `espana/crecimiento-youtube.md`. En resumen: en la escena de
 valoración di brevemente «los múltiplos vienen de Stock Analysis» (solo si salen de ahí) y pon `"herramienta": "Múltiplos: Stock Analysis"`
-en el short.json; ninguna otra fuente se nombra como herramienta en la voz, y nunca suena a recomendación.
+en el short.json. Cierra la voz final, antes del aviso, con una sola invitación: «Los múltiplos de este análisis vienen de Stock Analysis; tienes el enlace en la descripción». Ninguna otra fuente se nombra como herramienta en la voz, y nunca suena a recomendación.

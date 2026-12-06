@@ -25,7 +25,11 @@ de resultados (`/mnt/project-files/espana/pipeline/`) y el calendario semanal (`
   recomendación de inversión ni a «compra/contrata».
   - Diario: `make_video.py` añade sola la frase de TradingView a la voz de `s_fin` (si el guion no la trae) y la línea en pantalla;
     `make_short.py` pone «Datos: TradingView · aiacciones.es/herramientas (enlace de afiliado)» en la escena final.
-  - Resultados: en la escena de valoración, si los múltiplos son de Stock Analysis, dilo así en la voz; en el Short pon
+  - **Invitación** (Daniel, 6-dic-2026): una sola frase breve al **final** de cada vídeo largo, nunca a mitad ni repetida (sonaría a
+    anuncio y baja la retención): «… vienen de <herramienta>; tienes el enlace en la descripción». Shorts: solo el texto en pantalla.
+  - Serie educativa y fijos: `make_leccion.py` añade al final «Las velas de este gráfico vienen de TradingView; tienes el enlace en la
+    descripción» si las velas son de TradingView (si cayó a Yahoo, no se dice nada).
+  - Resultados: en la escena de valoración, si los múltiplos son de Stock Analysis, dilo así en la voz y cierra con «Los múltiplos de este análisis vienen de Stock Analysis; tienes el enlace en la descripción» (antes del aviso final); en el Short pon
     `"herramienta": "Múltiplos: Stock Analysis"` en short.json. Si no se usó ninguna herramienta de afiliado, no se nombra ninguna.
 
 ## 1. Títulos y miniaturas con la cifra clave, y prueba A/B
