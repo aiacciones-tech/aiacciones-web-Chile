@@ -22,7 +22,7 @@ WEB = AQUI / "web"
 CHILE_CSS = AQUI.parent / "web" / "assets" / "styles.css"
 # Google Analytics 4 (Daniel, 13-oct-2026) con el modo de consentimiento de Google (16-oct-2026): la etiqueta está en todas las
 # páginas para que Google la detecte, pero sin cookies (analytics_storage denegado) hasta que el visitante pulsa «Aceptar».
-GA_ID = "G-YBK7SY7FN2"
+GA_ID = "G-L08V0V7XCX"  # propiedad nueva en la cuenta de Daniel (6-dic-2026); antes G-YBK7SY7FN2
 # Google AdSense (misma cuenta que aiacciones.cl). Se escribe ads.txt y la etiqueta va en todas las páginas para la revisión del sitio.
 ADSENSE_ID = "ca-pub-5018554010876151"
 # En España los anuncios exigen una plataforma de consentimiento certificada por Google (TCF). Cuando el mensaje de
