@@ -39,3 +39,8 @@ para la mañana siguiente.
 - Las tareas programadas de resultados (las de 3T26: 00:00 y 10:55 Madrid) usan el periodo 3T26: hay que pasarlas a FY26 con el visto
   bueno de Daniel (pregúntale en el hilo «Hacer crecer el canal de YouTube» o en el de la web).
 - La web (`espana/build.py`, `resumen_hechos.py`) lee `datos/calendario-3T26.json`: cambiarla a este calendario cuando haya fechas confirmadas.
+
+## Afiliados dentro del vídeo (Daniel, 6-dic-2026)
+Lee la sección «Regla permanente: enlace a la página de herramientas» de `espana/crecimiento-youtube.md`. En resumen: en la escena de
+valoración di brevemente «los múltiplos vienen de Stock Analysis» (solo si salen de ahí) y pon `"herramienta": "Múltiplos: Stock Analysis"`
+en el short.json; ninguna otra fuente se nombra como herramienta en la voz, y nunca suena a recomendación.

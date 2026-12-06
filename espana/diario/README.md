@@ -58,6 +58,7 @@ Daniel (8-nov-2026): hasta el 22-nov-2026 incluido, cada vídeo pide dejar un co
 En LinkedIn se publica el Short subido como vídeo, no como enlace (`encolar.sh` pone `post-linkedin.txt` en la carpeta `-short`). Texto: 3 o 4 datos clave (cifras y qué cambió) y una conclusión, sin relleno (`info.json` → `linkedin.datos` y `linkedin.conclusion`), «Vídeo elaborado por AIAcciones España (@AIAccionesEspaña)» y al final el enlace al canal. Telegram usa `post-telegram.txt` (texto largo con el enlace al vídeo completo).
 
 ## Reglas
+- Afiliados (Daniel, 6-dic-2026): en la voz solo se nombra TradingView como herramienta (lo añade `make_video.py` en `s_fin` si falta); no digas «según Yahoo Finance» ni otras herramientas en la voz. Ver `espana/crecimiento-youtube.md`.
 Nada de comprar/vender, precio objetivo ni "cara/barata". El análisis técnico se presenta como datos. Cada cifra con fuente; cálculos propios marcados "calculado".
 Aviso completo en la descripción. Español de España.
 
