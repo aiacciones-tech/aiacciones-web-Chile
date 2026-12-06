@@ -31,6 +31,30 @@
   "empresa-nebras": {
    "id": "PLEgj2dbMYp3w",
    "titulo": "سهم نبراس للطاقة: النتائج والتحليل"
+  },
+  "empresa-alrayan": {
+   "id": "PLfeMtHu03Vj8",
+   "titulo": "سهم مصرف الريان: النتائج والتحليل"
+  },
+  "empresa-mannai": {
+   "id": "PLdVnJ9LFxyAI",
+   "titulo": "سهم شركة مناعي: النتائج والتحليل"
+  },
+  "empresa-dukhan": {
+   "id": "PLBbgOA58IRfQ",
+   "titulo": "سهم بنك دخان: النتائج والتحليل"
+  },
+  "empresa-dohabank": {
+   "id": "PLJiKWaWTPeoM",
+   "titulo": "سهم بنك الدوحة: النتائج والتحليل"
+  },
+  "empresa-nakilat": {
+   "id": "PLYGMJNX945i0",
+   "titulo": "سهم ناقلات: النتائج والتحليل"
+  },
+  "empresa-woqod": {
+   "id": "PLHlgvqrh43UI",
+   "titulo": "سهم وقود: النتائج والتحليل"
   }
  },
  "añadidos": {
@@ -78,7 +102,55 @@
    "resultados-3T26"
   ],
   "nebras-3T26": [
-   "empresa-nebras"
+   "empresa-nebras",
+   "resultados-3T26"
+  ],
+  "nebras-3T26-short": [
+   "empresa-nebras",
+   "resultados-3T26"
+  ],
+  "alrayan-3T26": [
+   "empresa-alrayan",
+   "resultados-3T26"
+  ],
+  "alrayan-3T26-short": [
+   "empresa-alrayan",
+   "resultados-3T26"
+  ],
+  "mannai-3T26": [
+   "empresa-mannai",
+   "resultados-3T26"
+  ],
+  "mannai-3T26-short": [
+   "empresa-mannai",
+   "resultados-3T26"
+  ],
+  "dukhan-3T26": [
+   "empresa-dukhan",
+   "resultados-3T26"
+  ],
+  "dukhan-3T26-short": [
+   "empresa-dukhan",
+   "resultados-3T26"
+  ],
+  "dohabank-3T26": [
+   "empresa-dohabank",
+   "resultados-3T26"
+  ],
+  "dohabank-3T26-short": [
+   "empresa-dohabank",
+   "resultados-3T26"
+  ],
+  "nakilat-3T26": [
+   "empresa-nakilat",
+   "resultados-3T26"
+  ],
+  "nakilat-3T26-short": [
+   "empresa-nakilat",
+   "resultados-3T26"
+  ],
+  "woqod-3T26": [
+   "empresa-woqod"
   ]
  }
 }
