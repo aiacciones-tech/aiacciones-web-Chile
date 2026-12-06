@@ -1,0 +1,15 @@
+# Análisis puntual de visitas de Qatar AI Stocks (Daniel, 6-dic-2026). Solo corre al hacer push a esta rama; no se fusiona en main.
+name: Análisis de visitas (Qatar, puntual)
+on:
+  push:
+    branches: [analisis-visitas-qatar]
+jobs:
+  analisis:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tmp-analisis/analisis-qatar.py
+        env:
+          CID: ${{ secrets.YT_QA_CLIENT_ID }}
+          CS: ${{ secrets.YT_QA_CLIENT_SECRET }}
+          RT: ${{ secrets.YT_QA_STATS_REFRESH_TOKEN }}
