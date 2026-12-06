@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-06T17:06:00.430046+00:00",
+ "generado": "2026-12-06T17:11:00.394291+00:00",
  "dias": 28,
  "scope": "https://www.googleapis.com/auth/yt-analytics.readonly https://www.googleapis.com/auth/youtube",
  "canal": {
@@ -11,7 +11,7 @@
   "keywords": "\"IBEX 35\" \"bolsa española\" \"resultados empresariales\" \"resultados trimestrales\" \"acciones españolas\" Iberdrola Santander BBVA CaixaBank Inditex Repsol Telefónica \"análisis fundamental\" \"beneficio por acción\" PER dividendos CNMV",
   "suscriptores": 27,
   "vistas": 5497,
-  "num_videos": 172,
+  "num_videos": 174,
   "creado": "2026-10-12T06:35:10.582441Z",
   "playlists": [
    {
@@ -173,6 +173,23 @@
   ]
  },
  "videos": [
+  {
+   "id": "p4oiOsQ7RQc",
+   "titulo": "Dividendos de la semana (7-11 dic): Ferrovial 0,835 €, Fluidra, Merlin e IAG #Shorts",
+   "fecha": "2026-12-06T17:10:38Z",
+   "seg": 43,
+   "vistas": 0,
+   "megusta": 0,
+   "comentarios": 0,
+   "privacidad": "public",
+   "ninos": false,
+   "idioma": "es",
+   "idioma_audio": "es",
+   "categoria": "27",
+   "etiquetas": 8,
+   "desc_len": 1497,
+   "desc_inicio": "Esta semana (7-11 de diciembre de 2026) ninguna empresa española presenta resultados, pero cuatro del IBEX 35 reparten dividendo:\n🛠️ Herramientas que usamos (con enlaces de afiliado): https://aiaccion"
+  },
   {
    "id": "vn6oc9yCxE4",
    "titulo": "¿Qué es el cruce dorado? Medias móviles con Inditex en 1 minuto #Shorts",
@@ -1024,11 +1041,11 @@
    "desc_inicio": "El IBEX 35 cerró el jueves 19 de noviembre en 19.186,2 puntos (-0,97%; -187,1 puntos), en el mínimo del día. Es su cuarta caída seguida (-4,2% desde el viernes); solo subió Acerinox y Solaria (-5,41%)"
   },
   {
-   "id": "n1YeJuuj5yA",
-   "titulo": "IBEX 35 hoy (19-nov-2026): -0,97%, cuarta caída; Solaria se hunde | Técnico y fundamental",
-   "fecha": "2026-11-19T17:24:22Z",
-   "seg": 276,
-   "vistas": 27,
+   "id": "W6MjFjgz4Iw",
+   "titulo": "IBEX 35 (19-nov): -0,97%; cuarta caída y Solaria -5,4% #Shorts",
+   "fecha": "2026-11-19T17:24:15Z",
+   "seg": 38,
+   "vistas": 23,
    "megusta": 0,
    "comentarios": 0,
    "privacidad": "public",
@@ -1036,8 +1053,8 @@
    "idioma": "es",
    "idioma_audio": "es",
    "categoria": "27",
-   "etiquetas": 9,
-   "desc_len": 4772,
+   "etiquetas": 7,
+   "desc_len": 925,
    "desc_inicio": "El IBEX 35 cerró el jueves 19 de noviembre en 19.186,2 puntos (-0,97%; -187,1 puntos), en el mínimo del día. Es su cuarta caída seguida (-4,2% desde el viernes); solo subió Acerinox y Solaria (-5,41%)"
   },
   {
@@ -1232,7 +1249,7 @@
    "titulo": "Merlin resultados 3T 2026: FFO +11,9% y previsión de 0,58 € | Centros de datos x2,4",
    "fecha": "2026-11-12T22:33:13Z",
    "seg": 431,
-   "vistas": 49,
+   "vistas": 51,
    "megusta": 2,
    "comentarios": 0,
    "privacidad": "public",
@@ -1521,7 +1538,7 @@
    "titulo": "IBEX 35 hoy (6-nov-2026): -0,60% por las tecnológicas | Análisis técnico y fundamental",
    "fecha": "2026-11-07T08:23:21Z",
    "seg": 177,
-   "vistas": 114,
+   "vistas": 115,
    "megusta": 1,
    "comentarios": 0,
    "privacidad": "public",
@@ -2724,21 +2741,21 @@
    "desc_inicio": "Enagás (ENG), el gestor de la red de gas en España, ganó 126,9 millones de euros en el primer semestre de 2026 (-27,9%), porque el 1S 2025 incluía 46,3 M€ de plusvalías y revalorizaciones. El benefici"
   },
   {
-   "id": "4D2ENp-JfSE",
-   "titulo": "Enagás resultados 1S 2026: beneficio recurrente -8,6%, algo mejor que el consenso | Deuda -170 M€",
-   "fecha": "2026-10-16T12:18:15Z",
-   "seg": 329,
-   "vistas": 39,
-   "megusta": 1,
+   "id": "_jFDsjwBsQw",
+   "titulo": "Enagás 1S26: beneficio recurrente -8,6%, algo mejor que el consenso, y deuda -170 M€ #Shorts",
+   "fecha": "2026-10-16T12:18:07Z",
+   "seg": 48,
+   "vistas": 20,
+   "megusta": 0,
    "comentarios": 0,
    "privacidad": "public",
    "ninos": false,
    "idioma": "es",
    "idioma_audio": "es",
    "categoria": "27",
-   "etiquetas": 8,
-   "desc_len": 4588,
-   "desc_inicio": "Enagás (ENG), el gestor de la red de gas en España, ganó 126,9 millones de euros en el primer semestre de 2026 (-27,9%), porque el 1S 2025 incluía 46,3 M€ de plusvalías y revalorizaciones. El benefici"
+   "etiquetas": 5,
+   "desc_len": 641,
+   "desc_inicio": "Enagás ganó 118,6 M€ recurrentes en el primer semestre de 2026 (-8,6%), algo más que el consenso (117 M€, Capitalbolsa). EBITDA 314 M€ (-4,7%), por 30 M€ menos de ingresos regulados. Deuda neta 2.305 "
   },
   {
    "id": "LDjyCZImFpQ",
