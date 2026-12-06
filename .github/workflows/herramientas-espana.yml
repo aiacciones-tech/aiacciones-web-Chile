@@ -1,0 +1,28 @@
+# Enlace a aiacciones.es/herramientas/ en los vídeos ya publicados de @AIAccionesEspaña (regla de Daniel, 6-dic-2026).
+# Cada día a las 07:45 UTC (antes del reinicio de la cuota de YouTube a las 08:00 UTC) arregla hasta 80 vídeos; cuando ya
+# están todos, solo comprueba (unas pocas unidades de cuota). Ver scripts/herramientas-espana.py.
+name: Enlace a herramientas en vídeos publicados (España)
+concurrency: herramientas-espana
+on:
+  schedule:
+    - cron: '45 7 * * *'
+  workflow_dispatch:
+    inputs:
+      modo:
+        description: "probar (solo cuenta) o aplicar"
+        default: probar
+      limite:
+        description: "máximo de vídeos a cambiar"
+        default: "80"
+permissions:
+  contents: read
+jobs:
+  herramientas:
+    runs-on: ubuntu-latest
+    env:
+      YT_CLIENT_ID: ${{ secrets.YT_ES_CLIENT_ID || secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_ES_CLIENT_SECRET || secrets.YT_CLIENT_SECRET }}
+      YT_REFRESH_TOKEN: ${{ secrets.YT_ES_REFRESH_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/herramientas-espana.py ${{ github.event_name == 'schedule' && 'aplicar' || inputs.modo }} ${{ inputs.limite || '80' }}
