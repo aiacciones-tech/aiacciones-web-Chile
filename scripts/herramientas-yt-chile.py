@@ -48,7 +48,7 @@ def main():
         pagina = r.get("nextPageToken")
         if not pagina:
             break
-    pend = []
+    pend, nocabe = [], 0
     for k in range(0, len(ids), 50):
         r = pedir(f"{API}/videos?part=snippet,status&id={','.join(ids[k:k+50])}", cab=cab)
         for v in r.get("items", []):
@@ -57,9 +57,10 @@ def main():
             if n != d:
                 pend.append((v, n))
             elif "aiacciones.cl/herramientas" not in d:
+                nocabe += 1
                 print(f"- {v['id']} no cabe (descripción de {len(d.encode())} bytes): {v['snippet']['title']}")
     print(f"## Línea de herramientas en videos publicados de {canal['snippet']['title']}\n")
-    print(f"Videos del canal: {len(ids)} · ya la tienen: {len(ids) - len(pend)} · pendientes: {len(pend)}")
+    print(f"Videos del canal: {len(ids)} · ya la tienen: {len(ids) - len(pend) - nocabe} · pendientes: {len(pend)} · no caben: {nocabe}")
     if not puede:
         print("\nSolo lectura (falta el secreto YT_EDIT_REFRESH_TOKEN con youtube.force-ssl): no se editó nada.")
         return
