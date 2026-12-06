@@ -2,6 +2,8 @@
 # No toca la subida de vídeos. Guarda estadisticas-espana.json + resumen.md en la rama estadisticas-espana (informes/AAAA-MM-DD-<dias>d/).
 # Corre cada lunes 07:30 UTC con los últimos 28 días; "Run workflow" con dias=N, o un push a espana/estadisticas/pedir.txt
 # (una línea con el número de días) desde una rama claude/**.
+# Web aiacciones.es: scripts/analytics-web-espana.py (GA4, cuenta de servicio GA4_ES_CREDENTIALS + GA4_ES_PROPERTY_ID) añade su
+# sección al resumen.md y deja web-espana.json; si faltan los secretos, lo dice y el informe de YouTube sigue.
 # Token: YT_ES_STATS_REFRESH_TOKEN (youtube + yt-analytics.readonly) con el cliente OAuth de España YT_ES_CLIENT_ID/_SECRET.
 name: Estadísticas del canal (España)
 concurrency: estadisticas-espana
@@ -27,6 +29,8 @@ jobs:
       YT_REFRESH_TOKEN: ${{ secrets.YT_ES_STATS_REFRESH_TOKEN }}
       BUFFER_API_KEY_ES: ${{ secrets.BUFFER_API_KEY_ES }}
       BUFFER_API_KEY_ES2: ${{ secrets.BUFFER_API_KEY_ES2 }}
+      GA4_ES_CREDENTIALS: ${{ secrets.GA4_ES_CREDENTIALS }}
+      GA4_ES_PROPERTY_ID: ${{ secrets.GA4_ES_PROPERTY_ID }}
     steps:
       - uses: actions/checkout@v4
       - name: Traer la rama estadisticas-espana
@@ -46,6 +50,7 @@ jobs:
             d="informes/informes/$(date -u +%F)-${DIAS}d"
             mkdir -p "$d"
             python3 scripts/estadisticas-espana.py "$d" > "$d/resumen.md"
+            python3 scripts/analytics-web-espana.py "$d" >> "$d/resumen.md" || echo "Fallo en la sección de la web" >> "$d/resumen.md"
             cat "$d/resumen.md" >> "$GITHUB_STEP_SUMMARY"
           done
       - name: Guardar en la rama estadisticas-espana
