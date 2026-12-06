@@ -1,7 +1,7 @@
 {
- "generado": "2026-12-06T17:11:00.394291+00:00",
+ "generado": "2026-12-06T17:17:41.048871+00:00",
  "dias": 28,
- "scope": "https://www.googleapis.com/auth/yt-analytics.readonly https://www.googleapis.com/auth/youtube",
+ "scope": "https://www.googleapis.com/auth/youtube https://www.googleapis.com/auth/yt-analytics.readonly",
  "canal": {
   "id": "UCk2bRzjF3tHoFAWRZVIgKGg",
   "titulo": "AI Acciones España",
@@ -212,7 +212,7 @@
    "titulo": "Medias móviles: Inditex, un 9 % sobre su media de 200 | Análisis técnico fácil, cap. 1",
    "fecha": "2026-12-06T08:50:29Z",
    "seg": 369,
-   "vistas": 4,
+   "vistas": 5,
    "megusta": 0,
    "comentarios": 0,
    "privacidad": "public",
@@ -773,7 +773,7 @@
    "titulo": "Qué es el IBEX 35 y cómo se calcula: las 35 empresas, el capital flotante y quién decide",
    "fecha": "2026-11-25T14:45:53Z",
    "seg": 239,
-   "vistas": 10,
+   "vistas": 11,
    "megusta": 0,
    "comentarios": 0,
    "privacidad": "public",
@@ -1538,7 +1538,7 @@
    "titulo": "IBEX 35 hoy (6-nov-2026): -0,60% por las tecnológicas | Análisis técnico y fundamental",
    "fecha": "2026-11-07T08:23:21Z",
    "seg": 177,
-   "vistas": 115,
+   "vistas": 114,
    "megusta": 1,
    "comentarios": 0,
    "privacidad": "public",
@@ -2694,7 +2694,7 @@
    "titulo": "Aena resultados 1S 2026: beneficio 1.002 M€ (+12,1%), algo por debajo del consenso | Deuda 6.724 M€",
    "fecha": "2026-10-16T15:00:08Z",
    "seg": 378,
-   "vistas": 9,
+   "vistas": 10,
    "megusta": 0,
    "comentarios": 0,
    "privacidad": "public",
@@ -5003,6 +5003,17 @@
      0,
      0,
      0
+    ],
+    [
+     "LeooBZBPMXI",
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
     ]
    ]
   },
@@ -5462,23 +5473,23 @@
      1
     ],
     [
-     "0NgMB1lO1hg",
+     "9ap0ABIsxI8",
      1
     ],
     [
-     "0wslpfTnPkw",
+     "FbLXLzTMnd0",
      1
     ],
     [
-     "25VrOlP2PnA",
+     "Fj9qh-CmIkg",
      1
     ],
     [
-     "2XJhBK6VN24",
+     "O141MKpxQEo",
      1
     ],
     [
-     "348jJFeAx3M",
+     "TY7EjBGk6pg",
      1
     ]
    ]
@@ -7116,6 +7127,21 @@
    "desconectado": false,
    "posts": [
     {
+     "texto": "💶 Dividendos de la semana (7-11 dic):",
+     "fecha": "2026-12-06T17:11:24.140Z",
+     "enlace": "https://tiktok.com/@aiaccionesespana/video/7716239391429037318",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 0,
+      "shares": 0,
+      "reach": 0,
+      "totalTimeWatched": 0,
+      "averageTimeWatched": 0
+     }
+    },
+    {
      "texto": "Medias móviles en 1 minuto, con el gráfico real de Inditex: el cruce de la muert",
      "fecha": "2026-12-06T09:55:48.434Z",
      "enlace": "https://tiktok.com/@aiaccionesespana/video/7716110787282013458",
@@ -8182,6 +8208,19 @@
    "desconectado": false,
    "posts": [
     {
+     "texto": "💶 Dividendos de la semana (7-11 dic): IAG 0,053 € (lun), Fluidra 0,33 € (descuen",
+     "fecha": "2026-12-06T17:15:16.871Z",
+     "enlace": "https://x.com/2110008520913354752/status/2129625736180900268",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "reposts": 0,
+      "impressions": 0,
+      "clicks": 0
+     }
+    },
+    {
      "texto": "Análisis técnico, explicado fácil | Cap. 1: medias móviles",
      "fecha": "2026-12-06T08:55:12.682Z",
      "enlace": "https://x.com/2110008520913354752/status/2129499889503482034",
@@ -8668,6 +8707,12 @@
    "cuenta": "aiacciones.espana",
    "desconectado": false,
    "posts": [
+    {
+     "texto": "💶 Dividendos de la semana (7-11 dic):",
+     "fecha": "2026-12-06T17:13:27.551Z",
+     "enlace": "https://www.instagram.com/reel/DgnXMYsp3hY/",
+     "metricas": {}
+    },
     {
      "texto": "Medias móviles en 1 minuto, con el gráfico real de Inditex: el cruce de la muert",
      "fecha": "2026-12-06T08:51:18.097Z",

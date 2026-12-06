@@ -1,18 +1,18 @@
-# Estadísticas AIAcciones España (2026-12-06 17:11 UTC, últimos 28 días)
+# Estadísticas AIAcciones España (2026-12-06 17:17 UTC, últimos 28 días)
 
 Canal AI Acciones España (@aiaccionesespana): **27 suscriptores**, 5497 vistas, 174 videos.
 
-Permisos del token: `https://www.googleapis.com/auth/yt-analytics.readonly https://www.googleapis.com/auth/youtube`
+Permisos del token: `https://www.googleapis.com/auth/youtube https://www.googleapis.com/auth/yt-analytics.readonly`
 
-- Shorts: 95 videos, 3396 vistas, media 35.7
-- Largos: 79 videos, 2130 vistas, media 27.0
+- Shorts: 95 videos, 3395 vistas, media 35.7
+- Largos: 79 videos, 2133 vistas, media 27.0
 
 ## Top 15 por vistas
 
 - 139 · 47s · 2026-11-11 · ACS 3T26: beneficio ordinario +35% y cartera récord de 110.994 M€ #Shorts
 - 136 · 47s · 2026-11-02 · Grifols 3T26: gana 390 M€ (+28,4%), deuda en 3,98x y dividendo de 0,15 € #Shorts
 - 116 · 367s · 2026-10-21 · Iberdrola resultados 3T 2026: beneficio +9,6% y eleva la guía a +10% o más | Redes +14,9%
-- 115 · 177s · 2026-11-07 · IBEX 35 hoy (6-nov-2026): -0,60% por las tecnológicas | Análisis técnico y fundamental
+- 114 · 177s · 2026-11-07 · IBEX 35 hoy (6-nov-2026): -0,60% por las tecnológicas | Análisis técnico y fundamental
 - 112 · 45s · 2026-10-29 · Repsol 3T26: resultado ajustado +184% por el refino y tercera recompra de 950 M€ #Shorts
 - 99 · 449s · 2026-11-11 · ACS resultados 3T 2026: beneficio 789 M€ (+20,5%), ordinario +35% | Cartera récord de 110.994 M€
 - 89 · 46s · 2026-10-14 · Banco Sabadell 1S26: beneficio 971 M€ con TSB; recurrente -14,1% #Shorts
@@ -147,10 +147,10 @@ Permisos del token: `https://www.googleapis.com/auth/yt-analytics.readonly https
 ## Buffer (posts enviados en el período)
 
 - instagram · aiacciones.chile (aiacciones.chile): 1 posts, 1 con métricas · {'reactions': 1, 'comments': 0, 'views': 118, 'shares': 0, 'saves': 1, 'totalTimeWatched': 8.81, 'averageTimeWatched': 4.89, 'reach': 105}
-- instagram · aiacciones.espana (aiacciones.espana): 35 posts, 34 con métricas · {'reactions': 1, 'comments': 0, 'views': 484, 'shares': 0, 'saves': 0, 'totalTimeWatched': 32.46, 'averageTimeWatched': 94.28999999999999, 'reach': 443}
+- instagram · aiacciones.espana (aiacciones.espana): 36 posts, 34 con métricas · {'reactions': 1, 'comments': 0, 'views': 484, 'shares': 0, 'saves': 0, 'totalTimeWatched': 32.46, 'averageTimeWatched': 94.28999999999999, 'reach': 443}
 - tiktok · aiaccioneschile (aiaccioneschile): 35 posts, 35 con métricas · {'reactions': 0, 'comments': 0, 'views': 0, 'shares': 0, 'reach': 0, 'totalTimeWatched': 0, 'averageTimeWatched': 0}
-- tiktok · aiaccionesespana (aiaccionesespana): 35 posts, 35 con métricas · {'reactions': 44, 'comments': 0, 'views': 3235, 'shares': 1, 'reach': 3184, 'totalTimeWatched': 230.92000000000002, 'averageTimeWatched': 113.85999999999999}
-- twitter · AIAccionesES (AIAccionesES): 35 posts, 35 con métricas · {'reactions': 3, 'comments': 0, 'reposts': 0, 'impressions': 316, 'clicks': 7}
+- tiktok · aiaccionesespana (aiaccionesespana): 36 posts, 36 con métricas · {'reactions': 44, 'comments': 0, 'views': 3235, 'shares': 1, 'reach': 3184, 'totalTimeWatched': 230.92000000000002, 'averageTimeWatched': 113.85999999999999}
+- twitter · AIAccionesES (AIAccionesES): 36 posts, 36 con métricas · {'reactions': 3, 'comments': 0, 'reposts': 0, 'impressions': 316, 'clicks': 7}
 
 ## Errores
 
