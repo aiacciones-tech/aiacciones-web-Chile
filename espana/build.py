@@ -562,6 +562,7 @@ def quienes_somos():
 # Afiliados (Daniel, 4-dic-2026; luz verde 6-dic-2026). Página /herramientas/, enlazada desde las descripciones de los vídeos.
 # Solo herramientas que usamos. Cada enlace lleva rel="sponsored" y data-afiliado (app.js cuenta el clic en Analytics).
 TRADINGVIEW_AFF = "https://www.tradingview.com/?aff_id=1176842"
+STOCKANALYSIS_AFF = "https://stockanalysis.com/pro/?ref=danielES"  # Daniel, 6-dic-2026 (sin banners)
 
 
 def enlace_afiliado(url, programa, ubicacion, contenido, clase=""):
@@ -596,14 +597,29 @@ def herramientas():
 <p>Abre el gráfico diario de BME:ITX, añade la media móvil de 200 sesiones y el RSI de 14 y compáralo con lo que ves en el capítulo de la semana. El objetivo es entender el gráfico, no buscar señales de compra o venta.</p>
 </div>
 </section>
+<section class="herr">
+<h2>Stock Analysis</h2>
+<div class="prose">
+<p>Stock Analysis es una web de datos fundamentales de empresas cotizadas de todo el mundo, también las españolas. La usamos como fuente del precio y de los múltiplos de valoración (PER, EV/EBITDA) de nuestras <a href="../empresas/index.html">fichas de empresas</a>, siempre con la fecha del dato.</p>
+<h3>Qué puedes hacer con ella</h3>
+<ul>
+<li>Consultar la cuenta de resultados, el balance y el flujo de caja de cada empresa, con años y trimestres anteriores.</li>
+<li>Ver múltiplos de valoración y su evolución, y el historial de dividendos.</li>
+<li>Filtrar empresas con su buscador de acciones (screener) y comparar varias a la vez.</li>
+</ul>
+<h3>Planes</h3>
+<p>La web se puede usar gratis con límites. El plan de pago, Stock Analysis Pro, amplía el historial de datos, las descargas y el buscador. Los precios y lo que incluye cada plan los fija Stock Analysis y pueden cambiar: consúltalos en su web antes de contratar.</p>
+<p>{enlace_afiliado(STOCKANALYSIS_AFF, "stockanalysis", "boton", "Ver Stock Analysis Pro", "btn")}</p>
+</div>
+</section>
 <section class="aviso-es"><ul>
-<li>Publicidad: los enlaces de esta página son de afiliado. TradingView no ha revisado ni patrocinado nuestros vídeos ni nuestros análisis.</li>
+<li>Publicidad: los enlaces de esta página son de afiliado. Ni TradingView ni Stock Analysis han revisado ni patrocinado nuestros vídeos ni nuestros análisis.</li>
 <li>Contenido informativo y educativo. No es una recomendación de inversión ni asesoramiento personalizado. Antes de invertir, consulta a una entidad autorizada por la <a href="https://www.cnmv.es" target="_blank" rel="noopener">CNMV</a>.</li>
 <li>TradingView es una herramienta de gráficos y datos. Si desde ella conectas un bróker para operar, comprueba antes en los registros de la CNMV que esa entidad está autorizada para prestar servicios de inversión en España.</li>
 <li>Invertir en bolsa implica riesgo de pérdida, incluso de todo el capital. Los productos apalancados, como los CFD, son complejos y conllevan un riesgo elevado de perder dinero rápidamente. Las rentabilidades pasadas no garantizan rentabilidades futuras, y el análisis técnico no predice la evolución del precio.</li>
-<li>Al pulsar un enlace pasas a la web de TradingView, que aplica su propia política de privacidad y de cookies. Más información en <a href="../privacidad/index.html#afiliados">Privacidad y cookies</a>.</li>
+<li>Al pulsar un enlace pasas a la web del proveedor, que aplica su propia política de privacidad y de cookies. Más información en <a href="../privacidad/index.html#afiliados">Privacidad y cookies</a>.</li>
 </ul></section>"""
-    return pagina("herramientas", "Herramientas para seguir la bolsa", "Herramientas que usa AIAcciones España para seguir el IBEX 35, como TradingView, con avisos de publicidad y de riesgo.", cuerpo, "Herramientas")
+    return pagina("herramientas", "Herramientas para seguir la bolsa", "Herramientas que usa AIAcciones España para seguir el IBEX 35, como TradingView y Stock Analysis, con avisos de publicidad y de riesgo.", cuerpo, "Herramientas")
 
 
 def correo_oculto():
@@ -633,7 +649,7 @@ def aviso_legal():
 <h2>Conflictos de interés</h2>
 <p>AIAcciones España y sus autores no tienen posiciones en las empresas analizadas, no reciben pago de ellas y el contenido no se ha enviado a la empresa antes de publicarse. Cualquier cambio se indicará en esta página y en la ficha correspondiente.</p>
 <h2>Publicidad y enlaces de afiliado</h2>
-<p>La página de <a href="../herramientas/index.html">Herramientas</a> contiene enlaces de afiliado (por ejemplo, de TradingView), marcados como publicidad: si contratas un plan de pago desde ellos, AIAcciones España puede recibir una comisión, sin coste adicional para ti. Solo recomendamos herramientas que usamos, y la comisión no influye en nuestros análisis. El sitio también muestra anuncios de Google AdSense, que elige Google.</p>
+<p>La página de <a href="../herramientas/index.html">Herramientas</a> contiene enlaces de afiliado (TradingView y Stock Analysis), marcados como publicidad: si contratas un plan de pago desde ellos, AIAcciones España puede recibir una comisión, sin coste adicional para ti. Solo recomendamos herramientas que usamos, y la comisión no influye en nuestros análisis. El sitio también muestra anuncios de Google AdSense, que elige Google.</p>
 <h2>Riesgos</h2>
 <p>Invertir en bolsa implica riesgo de pérdida, incluso de todo el capital. Las rentabilidades pasadas no garantizan rentabilidades futuras. Los datos pueden contener errores; verifícalos en las fuentes originales.</p>
 <h2>Producción</h2>
