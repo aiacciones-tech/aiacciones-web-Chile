@@ -15,13 +15,27 @@ plt.rcParams.update({"font.family": ["Noto Naskh Arabic", "DejaVu Sans"], "text.
 LOGO = os.environ.get("LOGO", "/mnt/project-files/aistocksuae/logo-800x800.png")
 VOICE = os.environ.get("VOICE", "/mnt/project-files/aistocksuae/pipeline/voz/ar_JO-kareem-medium.onnx")
 CANAL = "https://www.youtube.com/@AIStocksUAE"
-# Campaña de Daniel (8-nov-2026): durante dos semanas, hasta el 22-nov-2026 incluido (fecha de la sesión), cada video y Short
-# pide un comentario para mejorar el canal e invita a suscribirse (voz, pantalla final y descripción). Después se apaga sola.
-CTA_HASTA = "2026-11-22"
-CTA_VOZ = "اترك لنا تعليقًا يساعدنا على تحسين القناة، واشترك ليصلك ملخص كل جلسة."
-CTA_TXT = "اترك تعليقًا يساعدنا على تحسين القناة · واشترك في القناة"  # sin emojis: la fuente no los tiene
-CTA_DESC = "💬 اترك لنا تعليقًا: ما الذي تريد أن نضيفه أو نحسّنه؟ ملاحظاتك تساعدنا على تحسين القناة.\n🔔 اشترك في القناة ليصلك ملخص كل جلسة: " + CANAL
-cta_activa = lambda fecha: str(fecha) <= CTA_HASTA
+# Campaña de Daniel (8-nov-2026): hasta el 22-nov-2026 incluido (fecha de la sesión), cada video y Short pedía un comentario y la suscripción.
+# Desde el 7-dic-2026 (análisis de YouTube Analytics, Daniel: «Aplica a todo») la suscripción se pide siempre, con un motivo concreto,
+# en la voz del cierre del video y del Short, en la pantalla final y al principio de la descripción.
+CTA_HASTA = "2026-11-22"; SUB_DESDE = "2026-12-07"
+_CTA_COMENT = ("اترك لنا تعليقًا يساعدنا على تحسين القناة، واشترك ليصلك ملخص كل جلسة.",
+               "اترك تعليقًا يساعدنا على تحسين القناة · واشترك في القناة",  # sin emojis: la fuente no los tiene
+               "💬 اترك لنا تعليقًا: ما الذي تريد أن نضيفه أو نحسّنه؟ ملاحظاتك تساعدنا على تحسين القناة.\n🔔 اشترك في القناة ليصلك ملخص كل جلسة: " + CANAL)
+_CTA_SUB = ("اشترك ليصلك بعد كل إغلاق ملخص أبوظبي ودبي ومستويات الدعم والمقاومة.",
+            "اشترك: ملخص أبوظبي ودبي بعد كل إغلاق · مع الدعم والمقاومة",
+            "🔔 اشترك ليصلك بعد كل إغلاق ملخص سوقي أبوظبي ودبي ومستويات الدعم والمقاومة في أقل من خمس دقائق: " + CANAL)
+def cta(fecha):
+    """(voz, texto en pantalla, descripción) de la llamada a la acción de esa sesión, o None."""
+    f = str(fecha)
+    return _CTA_COMENT if f <= CTA_HASTA else _CTA_SUB if f >= SUB_DESDE else None
+cta_activa = lambda fecha: cta(fecha) is not None
+# Conclusión primero (desde el 7-dic-2026): la mayoría se iba en los primeros 30 s del video largo. La primera frase es la conclusión
+# del día (video.json → "conclusion"), luego lo que viene al final del video, y después la fecha y el resto de la apertura.
+AVANCE = "وفي نهاية الفيديو: مستويات الدعم والمقاومة لمؤشري أبوظبي ودبي."
+# Búsqueda en YouTube (7 % de las vistas): términos que siempre van en las etiquetas.
+TAGS_BUSQUEDA = ["أسهم الإمارات اليوم", "سوق دبي المالي اليوم", "سوق أبوظبي اليوم", "مؤشر سوق دبي", "مؤشر سوق أبوظبي",
+                 "تحليل الأسهم الإماراتية", "بورصة دبي", "بورصة أبوظبي"]
 # Marca AI Stocks UAE: azul noche, oro, verde azulado
 BG = "#071725"; FG = "#F0F4F8"; MUTED = "#96AAB9"; GOLD = "#F1CF7A"; TEAL = "#2BB3A3"; NEG = "#EF6F6C"; DIM = "#2A4A63"; BLUE = "#6FA8F5"
 COLS = {"gold": GOLD, "teal": TEAL, "neg": NEG, "fg": FG, "muted": MUTED, "blue": BLUE, "acc": TEAL, "acc2": BLUE}

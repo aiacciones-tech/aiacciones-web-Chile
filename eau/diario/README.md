@@ -2,7 +2,7 @@
 
 Cada día hábil (lunes a viernes), después del cierre de ADX y DFM (15:00 en EAU, 11:00 UTC): un video de máximo 5 minutos (desde el 10-nov-2026; antes 3) y su Short
 para @AIStocksUAE, todo en árabe (voz, textos en pantalla, título, descripción y posts), con posts en X, LinkedIn, Facebook, TikTok,
-Instagram y Telegram. Adaptado del video diario de España (`espana/diario/`). Plantilla: sesión del martes 10-nov-2026 (`ejemplo-2026-11-10/`, formato de 5 minutos con más técnico). `ejemplo-2026-11-06/` es la muestra antigua de 3 minutos.
+Instagram y Telegram. Adaptado del video diario de España (`espana/diario/`). Plantilla: sesión del viernes 4-dic-2026 (`ejemplo-2026-12-04/`, con `conclusion` y el Short «سهم اليوم»; sin `mercado.json`, que sale de la rama de datos). Antes: sesión del martes 10-nov-2026 (`ejemplo-2026-11-10/`, formato de 5 minutos con más técnico). `ejemplo-2026-11-06/` es la muestra antigua de 3 minutos.
 
 ## Guion (9 escenas, `make_video.py`)
 
@@ -41,10 +41,32 @@ El volumen de DFM no viene en la vela del índice: se calcula sumando las accion
 
 Dependencias: `pip install piper-tts "matplotlib>=3.11" imageio-ffmpeg pillow numpy arabic-reshaper python-bidi`.
 
+## Crecimiento (desde la sesión del 7-dic-2026; Daniel, «Aplica a todo», 6-dic-2026)
+YouTube Analytics (27-oct a 5-dic): el 96 % de las vistas vienen de Shorts (sobre todo por empresa y con la cifra en el título), en los vídeos
+largos casi todos se van en los primeros 30 s, la búsqueda trae un 7 % y hay ~1 suscriptor por cada 1.000 vistas. Por eso, cada día:
+1. **Conclusión primero.** `video.json` → `"conclusion"`: una frase con la conclusión del día (qué hizo el mercado, la cifra y el porqué), sin fecha
+   ni saludo. `make_video.py` la pone al principio de `s_title`, seguida de `AVANCE` («وفي نهاية الفيديو: مستويات الدعم والمقاومة…»); la voz de
+   `s_title` empieza después por la fecha. Es obligatoria desde el 7-dic-2026 (el script se para sin ella). En el Short, `short.json` → `"conclusion"`
+   va antes de la voz de la primera escena (que entonces solo dice la fecha y «ثلاث نقاط»).
+2. **Cifra clave y búsqueda en los títulos.** `info.titulo` empieza por «أسهم الإمارات اليوم»; `info.titulo_short` lleva la cifra clave (con %) en
+   los primeros 45 caracteres y la fecha al final, p. ej. «بنك دبي الإسلامي +9.75% بعد صفقة الإمارات الإسلامي | بورصة الإمارات 26 نوفمبر #Shorts».
+   `gen_meta.py` lo comprueba y añade siempre las etiquetas de búsqueda `TAGS_BUSQUEDA` de `comun.py`.
+3. **El Short enlaza a su vídeo largo** en la primera línea de la descripción (`{video:bolsa-<fecha>}`, que `scripts/youtube.py` cambia por el enlace).
+4. **Suscripción con motivo** (`cta()` de `comun.py`): al final de la voz del vídeo y del Short, en la pantalla final y al principio de la descripción:
+   «اشترك ليصلك بعد كل إغلاق ملخص أبوظبي ودبي ومستويات الدعم والمقاومة». Con la conclusión y la suscripción la voz suma unos 12 s: el guion
+   queda en unas 400-415 palabras para no pasar de 300 s.
+5. **Short «سهم اليوم» por empresa** (opcional, uno al día como máximo, también fuera de la temporada de resultados): la acción del día con una
+   historia clara y con fuente (la mayor subida o bajada con noticia, o un valor grande con un movimiento llamativo). `short-sahm.json`
+   (mismo formato que `short.json`, `out: short-sahm-<fecha>-UAE.mp4`, escenas `cifra`/`kpis`/`fin`, con `conclusion`) y `info.json` → `"sahm"`:
+   `{"titulo": "سهم <empresa> <cifra%> … | سهم اليوم <día> <mes> #Shorts", "resumen", "tiktok", "tags"}`. Datos del valor en `mercado.json` →
+   `acciones` (`close`, `change`, `Value.Traded`, `Perf.W`, `Perf.1M`, `Perf.YTD`). Sin precio objetivo ni «barata/cara». `encolar.sh` lo sube como
+   `cola-eau/bolsa-<fecha>-sahm` (YouTube, TikTok e Instagram), con su descripción enlazando al vídeo largo, y cuenta 3 subidas en el límite de 10/24 h.
+   Si no hay una historia con fuente ese día, no se hace.
+
 ## Campaña de comentarios y suscripción (hasta el 22-nov-2026)
 Daniel (8-nov-2026): durante dos semanas cada video y Short pide un comentario para mejorar el canal e invita a suscribirse.
 Va solo (constantes `CTA_*` de `comun.py`): se añade a la voz del cierre del video y del Short, a la pantalla final y al principio de la descripción
-de YouTube. Se apaga sola para las sesiones posteriores al 22-nov-2026 (`CTA_HASTA`). Con ella la voz suma unos 5 s: deja el resto en unas 220 palabras.
+de YouTube. Se apagó sola para las sesiones posteriores al 22-nov-2026 (`CTA_HASTA`); desde el 7-dic-2026 la sustituye la suscripción con motivo (arriba). Con ella la voz suma unos 5 s: deja el resto en unas 220 palabras.
 
 ## LinkedIn (regla permanente de Daniel, 8-nov-2026)
 En LinkedIn va el Short subido como video (no como enlace): `encolar.sh` pone `post-linkedin.txt` en `cola-eau/bolsa-<fecha>-short/`.
