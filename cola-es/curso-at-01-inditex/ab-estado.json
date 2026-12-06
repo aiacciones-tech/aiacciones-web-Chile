@@ -1,0 +1,25 @@
+{
+ "slug": "curso-at-01-inditex",
+ "videoId": "0VoyoPxW-YM",
+ "que": "titulo",
+ "variantes": {
+  "A": {
+   "estilo": "serie",
+   "titulo": "Medias móviles: Inditex, un 9 % sobre su media de 200 | Análisis técnico fácil, cap. 1"
+  },
+  "B": {
+   "estilo": "pregunta",
+   "titulo": "¿Qué es el cruce dorado? Las medias móviles con el gráfico real de Inditex"
+  }
+ },
+ "orden": "AB",
+ "inicio": "2026-12-06",
+ "mostrada": "A",
+ "cambios": [
+  {
+   "variante": "A",
+   "utc": "2026-12-06T08:50:03+00:00"
+  }
+ ],
+ "dias": []
+}
