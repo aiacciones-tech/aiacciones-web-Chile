@@ -1,11 +1,11 @@
-# Estadísticas AIAcciones España (2026-12-06 13:19 UTC, últimos 60 días)
+# Estadísticas AIAcciones España (2026-12-06 15:46 UTC, últimos 60 días)
 
 Canal AI Acciones España (@aiaccionesespana): **27 suscriptores**, 5468 vistas, 172 videos.
 
-Permisos del token: `https://www.googleapis.com/auth/youtube https://www.googleapis.com/auth/yt-analytics.readonly`
+Permisos del token: `https://www.googleapis.com/auth/yt-analytics.readonly https://www.googleapis.com/auth/youtube`
 
 - Shorts: 92 videos, 3348 vistas, media 36.4
-- Largos: 81 videos, 2185 vistas, media 27.0
+- Largos: 81 videos, 2190 vistas, media 27.0
 
 ## Top 15 por vistas
 
@@ -172,4 +172,78 @@ Permisos del token: `https://www.googleapis.com/auth/youtube https://www.googlea
 
 # Web aiacciones.es (Google Analytics)
 
-Sin datos: faltan los secretos GA4_ES_CREDENTIALS y/o GA4_ES_PROPERTY_ID.
+Del 07-10-2026 al 05-12-2026 (60 días), comparado con los 60 días anteriores. Solo cuenta a quien acepta las cookies de analítica, así que la cifra real es algo mayor.
+
+| Métrica | Período | Anterior | Cambio |
+|---|---|---|---|
+| Usuarios | 39 | 3 | +1200% |
+| Usuarios nuevos | 36 | 3 | +1100% |
+| Sesiones | 127 | 22 | +477% |
+| Páginas vistas | 265 | 45 | +489% |
+| Tasa de interacción | 51% | 59% | -13% |
+| Duración media de la sesión | 174 s | 230 s | -24% |
+
+## Páginas más vistas
+
+| pagePath | screenPageViews | activeUsers |
+|---|---|---|
+| / | 43 | 14 |
+| /index.html | 26 | 10 |
+| /acciones/index.html | 23 | 15 |
+| /calendario/index.html | 20 | 6 |
+| /valoraciones/index.html | 17 | 12 |
+| /comparadores/index.html | 12 | 10 |
+| /acciones/habitat/index.html | 9 | 5 |
+| /nosotros/index.html | 9 | 6 |
+| /calendario/ | 8 | 3 |
+| /rankings/index.html | 8 | 7 |
+| /resultados/index.html | 8 | 6 |
+| /acciones/cmpc/index.html | 7 | 3 |
+| /acciones/andina-a/index.html | 5 | 2 |
+| /acciones/conchatoro/index.html | 5 | 2 |
+| /educacion/index.html | 5 | 4 |
+| /acciones/ltm/index.html | 4 | 4 |
+| /empresas/enagas/index.html | 4 | 2 |
+| /acciones/bci/index.html | 3 | 2 |
+| /acciones/cencomalls/ | 3 | 1 |
+| /analisis-tecnico/index.html | 3 | 3 |
+
+## Canales
+
+| sessionDefaultChannelGroup | sessions | activeUsers |
+|---|---|---|
+| Direct | 79 | 17 |
+| Organic Search | 24 | 14 |
+| AI Assistant | 14 | 7 |
+| Unassigned | 6 | 2 |
+| Referral | 3 | 1 |
+| Organic Video | 1 | 1 |
+
+## Fuentes (origen / medio)
+
+| sessionSourceMedium | sessions | activeUsers | engagementRate |
+|---|---|---|---|
+| (direct) / (none) | 79 | 17 | 46% |
+| chatgpt.com / ai-assistant | 12 | 6 | 75% |
+| bing / organic | 11 | 4 | 64% |
+| google / organic | 11 | 8 | 64% |
+| (not set) | 6 | 2 | 0% |
+| vertexaisearch.cloud.google / referral | 3 | 1 | 67% |
+| gemini.google.com / ai-assistant | 2 | 1 | 50% |
+| cl.search.yahoo.com / referral | 1 | 1 | 100% |
+| yahoo / organic | 1 | 1 | 100% |
+| youtube.com / referral | 1 | 1 | 100% |
+
+## Países
+
+| country | activeUsers | sessions |
+|---|---|---|
+| Chile | 34 | 64 |
+| Israel | 5 | 63 |
+
+## Dispositivos
+
+| deviceCategory | activeUsers | sessions |
+|---|---|---|
+| desktop | 25 | 95 |
+| mobile | 14 | 32 |
