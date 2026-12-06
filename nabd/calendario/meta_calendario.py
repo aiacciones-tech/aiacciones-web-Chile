@@ -34,7 +34,7 @@ def main():
         return s + (" · " + " · ".join(exp) if exp else "")
 
     if S["modo"] == "semana":
-        cab = f"📅 {TITULO} ({sem}): يعلن نتائجه {EM[0]['nombre']}" + (f" و{len(EM) - 1} من قائمتنا" if len(EM) > 1 else "") + "."
+        cab = f"📅 {TITULO} ({sem}): يعلن نتائجه {EM[0]['nombre']}" + (("، وسهم آخر من قائمتنا" if len(EM) == 2 else f"، و{len(EM) - 1} أسهم أخرى من قائمتنا") if len(EM) > 1 else "") + "."
         titulo = f"{TITULO}: {lista_n} · {sem}"
     else:
         cab = f"📅 {TITULO} ({sem}): لا نتائج من قائمتنا هذا الأسبوع. المواعيد القادمة بالترتيب الزمني:"
