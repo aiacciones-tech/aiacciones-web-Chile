@@ -7,12 +7,28 @@ vídeos y a las listas del canal. Este script resuelve, justo antes de encolar, 
   {lista:<clave>}     la lista de reproducción <clave> de cola-es/listas.json (la crea scripts/listas-espana.py).
 Si un marcador no se puede resolver (aún no hay vídeo anterior o la lista no existe), se borra la línea entera.
 {video:<slug>} no se toca: lo resuelve scripts/youtube.py al subir.
+Además (regla permanente de Daniel, 6-dic-2026) añade a toda descripción, si aún no la lleva, la línea de HERRAMIENTAS
+(aiacciones.es/herramientas/, con el aviso «con enlaces de afiliado») tras el primer párrafo, solo si cabe en los 5.000 bytes de YouTube.
 
   python3 espana/enlaces_cola.py <meta.json> <carpeta cola-es> <slug del vídeo que se encola>
 """
 import json, os, re, sys
 
 YT = "https://www.youtube.com/"
+HERRAMIENTAS = "🛠️ Herramientas que usamos (con enlaces de afiliado): https://aiacciones.es/herramientas/?utm_source=youtube&utm_medium=descripcion&utm_campaign=herramientas"
+MARGEN = 180  # bytes para los {video:...} que resuelve scripts/youtube.py al subir
+
+
+def con_herramientas(texto, margen=MARGEN):
+    """Pone la línea de HERRAMIENTAS después del primer párrafo (o de la primera línea si no hay párrafos), si no está y si cabe.
+    margen: bytes reservados para los {video:...} sin resolver (0 para vídeos ya publicados)."""
+    if "aiacciones.es/herramientas" in texto or len(texto.encode()) + len(HERRAMIENTAS.encode()) + 2 + margen > 5000:
+        return texto
+    cab, sep, resto = texto.partition("\n\n")
+    if not sep:
+        cab, sep, resto = texto.partition("\n")
+        sep = "\n" if sep else ""
+    return f"{cab}\n{HERRAMIENTAS}{sep}{resto}" if sep else f"{texto.rstrip()}\n{HERRAMIENTAS}"
 
 
 def resolver(texto, cola, slug):
@@ -44,7 +60,7 @@ def resolver(texto, cola, slug):
         ln2 = re.sub(r"\{(ultimo|lista):([\w.-]+)\}", sub, ln)
         if not vacio:
             lineas.append(ln2)
-    return re.sub(r"\n{3,}", "\n\n", "\n".join(lineas))
+    return con_herramientas(re.sub(r"\n{3,}", "\n\n", "\n".join(lineas)))
 
 
 if __name__ == "__main__":

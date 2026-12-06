@@ -15,6 +15,7 @@
 - [Comparadores](https://aiacciones.cl/comparadores/): Comparadores de acciones chilenas por sector: bancos, retail, energía, centros comerciales, AFP y más, con gráficos y resultados trimestrales.
 - [Contacto](https://aiacciones.cl/contacto/): Escríbenos para sugerir empresas, reportar un error o proponer una colaboración con AI Acciones Chile.
 - [Educación](https://aiacciones.cl/educacion/): Conceptos para analizar acciones explicados en simple: P/E, EBITDA, flujo de caja libre, dividend yield, deuda y más.
+- [Herramientas](https://aiacciones.cl/herramientas/): Herramientas que usa AI Acciones Chile para seguir la Bolsa de Santiago, como TradingView y Stock Analysis, con avisos de publicidad y de riesgo. Contiene enlaces de afiliado.
 - [Quiénes somos](https://aiacciones.cl/nosotros/): Quiénes somos: AI Acciones Chile explica en simple los resultados trimestrales de las empresas de la Bolsa de Santiago. Qué publicamos, de dónde salen las cifras y cómo hacemos cada análisis.
 - [Rankings](https://aiacciones.cl/rankings/): Ranking y filtro de acciones chilenas por P/E, crecimiento de utilidades, dividend yield y caída de precio.
 - [Resultados](https://aiacciones.cl/resultados/): Resultados trimestrales de empresas chilenas: ingresos, EBITDA y utilidad frente al año anterior y frente al consenso de analistas.

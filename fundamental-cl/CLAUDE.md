@@ -24,6 +24,7 @@ se corrige el «Próximo capítulo» del capítulo anterior solo si aún no se p
 - Voz: números en palabras (dos mil ciento doce millones); en pantalla, formato chileno (2.112,0). Repite en una frase el capítulo anterior
   y anuncia el siguiente con su fecha.
 - Todo lleva enlace a aiacciones.cl y al canal (reglas de Daniel); LinkedIn = el Short como video, con resumen y mención de AIAcciones Chile.
+- Descripciones con la línea de herramientas con UTM (Daniel, 6-dic-2026; lo pone meta_capitulo.py). En la narración, una frase breve tipo «Las cifras del gráfico salen de TradingView» donde sea verdad (ver herramientas-yt/mencion-herramientas.md; solo TradingView o Stock Analysis, nunca como recomendación).
   La campaña de comentarios (`diario/campana.py`, hasta el 22-nov-2026) se decide por la fecha `publicar` del capítulo: ya no aplica a la serie.
 
 ## Piezas

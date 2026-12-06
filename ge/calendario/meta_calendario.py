@@ -13,9 +13,10 @@ def main():
     d = os.path.abspath(sys.argv[1]); S = json.load(open(os.path.join(d, "calendario.json"))); F = S["fecha"]
     emp = [e for e in S["escenas"] if e["tipo"] == "empresa"]
     prox = S["modo"] == "proximos"
-    nombres = ", ".join(e["nombre"] for e in emp)
+    semana = [e for e in emp if not e.get("ausblick")]   # «ausblick»: avance de la semana siguiente, fuera del título
+    nombres = ", ".join(e["nombre"] for e in (semana or emp))
     def linea(e, corto=False):
-        s = f"{e['dia']}: {e['nombre']} ({e['ticker']}), {e['momento']}"
+        s = ("Ausblick: " if e.get("ausblick") else "") + f"{e['dia']}: {e['nombre']} ({e['ticker']}), {e['momento']}"
         if e.get("estado") == "voraussichtlich": s += " (voraussichtlich)"
         if not corto and (e.get("umsatz") or e.get("eps")):
             k = [x for x in (e.get("umsatz") and f"Umsatz {e['umsatz']}", e.get("eps") and f"Gewinn je Aktie {e['eps']}") if x]
