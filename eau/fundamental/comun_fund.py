@@ -11,6 +11,12 @@ SERIE = "التحليل الأساسي ببساطة"          # nombre de la ser
 SERIE_ES = "Análisis fundamental, fácil"
 MARCA = "AI Stocks UAE"
 NAVY = "#0D2236"
+# Suscripción con un motivo concreto (Daniel, 6-dic-2026, recomendaciones de YouTube Analytics): en la voz y la pantalla del cierre,
+# en las descripciones y en los Shorts. Permanente (sustituye al CTA temporal de comentarios, que terminó el 22-nov-2026).
+SUB_VOZ = "إذا أردت أن تقرأ أرقام الشركات بنفسك، اشترك في القناة: كل سبت مفهوم مالي جديد بأرقام شركة إماراتية حقيقية."
+SUB_TXT = "اشترك ليصلك كل سبت مفهوم مالي جديد بأرقام شركة إماراتية · youtube.com/@AIStocksUAE"
+SUB_DESC = "🔔 اشترك في القناة ليصلك كل سبت مفهوم مالي جديد مشروحًا بأرقام شركة إماراتية حقيقية: " + CANAL
+SUB_SHORT = "اشترك: كل سبت مفهوم مالي جديد"
 MAX_PALABRAS = 13
 VOZ_ID = os.environ.get("VOZ_ID", "piper-ar_JO-kareem-medium")
 _PIPER = None
