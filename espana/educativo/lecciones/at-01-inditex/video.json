@@ -6,7 +6,7 @@
  "nombre": "Inditex",
  "tema": "Las medias móviles",
  "velas_n": 760,
- "ultima_vela": "2026-11-19",
+ "ultima_vela": "2026-12-04",
  "publicacion": "2026-12-06",
  "decimales": 2,
  "escenas": [
@@ -14,8 +14,8 @@
    "id": "intro",
    "tipo": "portada",
    "capitulo": "Introducción",
-   "sub": "Qué son, cómo se calculan y cómo se leen las de 50 y 200 sesiones",
-   "voz": "Bienvenido a «Análisis técnico, explicado fácil», la nueva serie de AIAcciones España. Cada domingo explicamos un único concepto del análisis técnico, y lo hacemos sobre el gráfico real de Inditex, la mayor empresa del IBEX 35 por capitalización. En este primer capítulo vemos las medias móviles: qué son, cómo se calculan, qué son el cruce dorado y el cruce de la muerte, y por qué a veces fallan. Recuerda: es contenido educativo, no una recomendación de inversión. Inditex es solo un ejemplo."
+   "sub": "El precio medio de las últimas sesiones: la tendencia, sin el ruido diario",
+   "voz": "Una media móvil es el precio medio de las últimas sesiones, y sirve para ver la tendencia sin el ruido de cada día. Con ella se lee, por ejemplo, que Inditex cerró el viernes 4 de diciembre casi un 9 % por encima de su media de doscientas sesiones. Bienvenido a «Análisis técnico, explicado fácil», la nueva serie de AIAcciones España. Cada domingo explicamos un único concepto, sobre el gráfico real de Inditex, la mayor empresa del IBEX 35 por capitalización. Hoy: qué son las medias móviles, cómo se calculan, qué son el cruce dorado y el cruce de la muerte, y por qué a veces fallan. Es contenido educativo, no una recomendación de inversión."
   },
   {
    "id": "que_es",
@@ -256,7 +256,7 @@
    "tipo": "grafico",
    "capitulo": "La situación actual",
    "kicker": "Situación actual, como condiciones",
-   "titulo": "Inditex hoy: por encima de sus medias de 50 y 200",
+   "titulo": "Inditex hoy: un 9 % por encima de su media de 200",
    "desde": "2026-05-04",
    "panel": "",
    "lineas": [
@@ -279,7 +279,7 @@
     }
    ],
    "nota": "Datos, no señales",
-   "voz": "¿Y cómo está Inditex ahora? Al cierre del 19 de noviembre de 2026, la acción estaba en 58,44 euros. Su media de cincuenta sesiones, en 55,66, y la de doscientas, en 54,70. Es decir, el precio estaba un 5 % por encima de la primera y un 6,8 % por encima de la segunda, y las dos medias apuntaban hacia arriba. El precio está por encima de las dos desde el 15 de octubre, y la media de cincuenta lleva por encima de la de doscientas desde el cruce dorado de noviembre de 2025. El 16 de noviembre marcó un máximo de 60,80 euros. Lo planteamos como condiciones, no como previsión. Si el precio cerrara por debajo de la media de cincuenta, la lectura de medio plazo dejaría de ser alcista. Y si la media de cincuenta llegara a cruzar por debajo de la de doscientas, sería un cruce de la muerte. Mientras nada de eso ocurra, la lectura de las medias sigue siendo la misma."
+   "voz": "¿Y cómo está Inditex ahora? Al cierre del viernes 4 de diciembre de 2026, la acción estaba en 59,66 euros. Su media de cincuenta sesiones, en 56,89, y la de doscientas, en 54,76. Es decir, el precio estaba un 4,9 % por encima de la primera y un 8,9 % por encima de la segunda, y las dos medias apuntaban hacia arriba. El precio está por encima de las dos desde el 15 de octubre, y la media de cincuenta lleva por encima de la de doscientas desde el cruce dorado de noviembre de 2025. El 16 de noviembre marcó un máximo de 60,80 euros. Lo planteamos como condiciones, no como previsión. Si el precio cerrara por debajo de la media de cincuenta, la lectura de medio plazo dejaría de ser alcista. Y si la media de cincuenta llegara a cruzar por debajo de la de doscientas, sería un cruce de la muerte. Mientras nada de eso ocurra, la lectura de las medias sigue siendo la misma."
   },
   {
    "id": "fin",
@@ -300,7 +300,7 @@
    "id": "s_titulo",
    "tipo": "titulo",
    "pregunta": "¿Qué es el cruce dorado?",
-   "voz": "¿Qué es una media móvil y qué es el cruce dorado? Te lo explicamos en menos de un minuto, con el gráfico real de Inditex."
+   "voz": "Inditex cotiza casi un 9 % por encima de su media de doscientas sesiones. ¿Qué es una media móvil y qué es el cruce dorado? Te lo explicamos en un minuto."
   },
   {
    "id": "s_cruces",
@@ -313,8 +313,8 @@
    "id": "s_ahora",
    "tipo": "grafico",
    "grafico": "ahora",
-   "titulo": "Hoy: precio por encima de las dos",
-   "voz": "Hoy Inditex está en 58,44 euros, por encima de sus dos medias. Si cerrara por debajo de la de cincuenta, esa lectura cambiaría. Son condiciones, no previsiones."
+   "titulo": "Hoy: un 9 % sobre la media de 200",
+   "voz": "Al cierre del 4 de diciembre, Inditex estaba en 59,66 euros, por encima de sus dos medias. Si cerrara por debajo de la de cincuenta, esa lectura cambiaría. Son condiciones, no previsiones."
   },
   {
    "id": "s_fin",
@@ -323,10 +323,10 @@
   }
  ],
  "info": {
-  "titulo": "Medias móviles explicadas fácil: el gráfico real de Inditex | Análisis técnico, cap. 1",
+  "titulo": "Medias móviles: Inditex, un 9 % sobre su media de 200 | Análisis técnico fácil, cap. 1",
   "titulo_short": "¿Qué es el cruce dorado? Medias móviles con Inditex en 1 minuto #Shorts",
-  "resumen": "Primer capítulo de «Análisis técnico, explicado fácil», la serie semanal de AIAcciones España: qué es una media móvil, cómo se calcula, cómo se leen las de 50 y 200 sesiones, qué son el cruce dorado y el cruce de la muerte y por qué fallan en mercados laterales. Todo sobre el gráfico real de Inditex (ITX), la mayor empresa del IBEX 35, con velas diarias hasta el cierre del 19 de noviembre de 2026.",
-  "fuentes": "TradingView (velas diarias de Inditex, BME:ITX, hasta el cierre del 19 de noviembre de 2026); medias móviles: calculado",
+  "resumen": "Primer capítulo de «Análisis técnico, explicado fácil», la serie semanal de AIAcciones España: qué es una media móvil, cómo se calcula, cómo se leen las de 50 y 200 sesiones, qué son el cruce dorado y el cruce de la muerte y por qué fallan en mercados laterales. Todo sobre el gráfico real de Inditex (ITX), la mayor empresa del IBEX 35, con velas diarias hasta el cierre del 4 de diciembre de 2026.",
+  "fuentes": "TradingView (velas diarias de Inditex, BME:ITX, hasta el cierre del 4 de diciembre de 2026); medias móviles: calculado",
   "hashtags": "#AnálisisTécnico #MediasMóviles #Inditex #IBEX35 #Bolsa #AprenderBolsa",
   "hashtags_short": "#AnálisisTécnico #MediasMóviles #Inditex #IBEX35 #Shorts",
   "tags": [
@@ -341,17 +341,18 @@
    "IBEX 35",
    "bolsa española"
   ],
-  "x": "Análisis técnico, explicado fácil | Cap. 1: medias móviles\nInditex: cruce de la muerte el 8-abr-2025 y cruce dorado el 7-nov-2025. Hoy, 58,44 €, sobre sus medias de 50 (55,66) y 200 (54,70).",
+  "x": "Análisis técnico, explicado fácil | Cap. 1: medias móviles\nInditex: cruce de la muerte el 8-abr-2025 y cruce dorado el 7-nov-2025. Hoy, 59,66 €, sobre sus medias de 50 (56,89) y 200 (54,76).",
   "tiktok": "Medias móviles en 1 minuto, con el gráfico real de Inditex: el cruce de la muerte de abril de 2025, el cruce dorado de noviembre de 2025 y dónde está hoy el precio frente a sus medias de 50 y 200 sesiones. Condiciones, no previsiones.",
   "linkedin": {
    "datos": [
     "Cruce de la muerte en Inditex: la media de 50 sesiones cruzó por debajo de la de 200 el 8-abr-2025, con la acción en 44 €. Cruce dorado el 7-nov-2025, en 47,54 €.",
     "En 2025 el precio pasó casi siete meses por debajo de la media de 200 (11-mar a 30-sep), con un mínimo de 40,80 € el 4-ago.",
     "Entre el 10-abr y el 25-may-2026 el precio cruzó su media de 50 nueve veces: en mercados laterales las medias dan cruces falsos.",
-    "Al cierre del 19-nov-2026: 58,44 €, por encima de la media de 50 (55,66) y de la de 200 (54,70); máximo de 60,80 € el 16-nov."
+    "Al cierre del 4-dic-2026: 59,66 €, un 4,9 % por encima de la media de 50 (56,89) y un 8,9 % por encima de la de 200 (54,76); máximo de 60,80 € el 16-nov."
    ],
    "conclusion": "Las medias móviles describen la tendencia y la confirman tarde; no predicen. Por eso se leen junto a otras herramientas, que iremos explicando cada domingo."
-  }
+  },
+  "titulo_b": "¿Qué es el cruce dorado? Las medias móviles con el gráfico real de Inditex"
  },
  "miniatura": {
   "etiqueta": "ANÁLISIS TÉCNICO, EXPLICADO FÁCIL · CAP. 1",
