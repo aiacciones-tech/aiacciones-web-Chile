@@ -1,11 +1,11 @@
-# Estadísticas AIAcciones España (2026-12-06 16:24 UTC, últimos 28 días)
+# Estadísticas AIAcciones España (2026-12-06 17:06 UTC, últimos 28 días)
 
-Canal AI Acciones España (@aiaccionesespana): **27 suscriptores**, 5468 vistas, 172 videos.
+Canal AI Acciones España (@aiaccionesespana): **27 suscriptores**, 5497 vistas, 172 videos.
 
-Permisos del token: `https://www.googleapis.com/auth/youtube https://www.googleapis.com/auth/yt-analytics.readonly`
+Permisos del token: `https://www.googleapis.com/auth/yt-analytics.readonly https://www.googleapis.com/auth/youtube`
 
-- Shorts: 92 videos, 3349 vistas, media 36.4
-- Largos: 81 videos, 2192 vistas, media 27.1
+- Shorts: 92 videos, 3352 vistas, media 36.4
+- Largos: 81 videos, 2194 vistas, media 27.1
 
 ## Top 15 por vistas
 
