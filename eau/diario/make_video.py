@@ -12,8 +12,11 @@ AUD = os.environ.get("AUD", "aud")
 M = json.load(open(f"{DIR}/mercado.json")); VJ = json.load(open(f"{DIR}/video.json"))
 R, A = calc(M, VJ.get("nombres")); FECHA = dt.date.fromisoformat(R["fecha"]); FECHA_TXT = fecha_ar(FECHA)
 OUT = f"{DIR}/video-bolsa-{R['fecha']}-UAE.mp4"
-CTA = cta_activa(R["fecha"])
-if CTA: VJ["voz"]["s_fin"] = VJ["voz"]["s_fin"].rstrip() + " " + CTA_VOZ
+CTA = cta(R["fecha"])
+if CTA: VJ["voz"]["s_fin"] = VJ["voz"]["s_fin"].rstrip() + " " + CTA[0]
+# Conclusión primero (desde el 7-dic-2026): obligatoria en las sesiones nuevas.
+assert VJ.get("conclusion") or R["fecha"] < SUB_DESDE, "video.json: falta \"conclusion\" (la primera frase del video)"
+if VJ.get("conclusion"): VJ["voz"]["s_title"] = f'{VJ["conclusion"].rstrip()} {AVANCE} {VJ["voz"]["s_title"]}'
 SECS = ["الأخبار", "التحليل الأساسي", "الأسهم", "التحليل الفني", "الأجندة"]; NS = len(SECS)
 LG = load_logo(130); LGS = load_logo(95); LGB = load_logo(230)
 NB = 126  # unas 6 meses de sesiones
@@ -231,7 +234,7 @@ def s_fin(t):
     T(f, 0.94, 0.80, "أسهم الإمارات · " + FECHA_TXT, FG, 50, "bold", alpha=a)
     T(f, 0.94, 0.715, "\n".join(textwrap.wrap(Fn["titular"], 52)), GOLD, 32, "bold", alpha=a, linespacing=1.05, va="top")
     T(f, 0.94, 0.535, "ملخص يومي بعد إغلاق كل جلسة في سوقي أبوظبي ودبي", BLUE, 27, alpha=a)
-    if CTA: T(f, 0.94, 0.405, CTA_TXT, FG, 28, "bold", alpha=ease((t - 0.3) / 0.5))
+    if CTA: T(f, 0.94, 0.405, CTA[1], FG, 28, "bold", alpha=ease((t - 0.3) / 0.5))
     f.text(0.94, 0.475, CANAL.replace("https://www.", ""), color=BLUE, fontsize=27, ha="right", weight="bold", alpha=a)
     aviso = ("إخلاء مسؤولية: هذا المحتوى تعليمي وإعلامي فقط، ولا يُعد توصية استثمارية أو دعوة لشراء أو بيع أي ورقة مالية أو استشارة مالية شخصية، "
              "ولا يراعي وضعك أو أهدافك أو مدى تحملك للمخاطر. استشر جهة مرخصة من هيئة الأوراق المالية والسلع قبل أي قرار استثماري. "

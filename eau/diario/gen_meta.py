@@ -6,7 +6,15 @@ HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 from comun import *
 D = sys.argv[1]; I = json.load(open(f"{D}/info.json")); T = dict(json.load(open(f"{D}/times.json")))
 slug = f"bolsa-{I['fecha']}"; F = I["fecha"]
-CTA = (CTA_DESC + "\n\n") if cta_activa(F) else ""
+CTA = (cta(F)[2] + "\n\n") if cta(F) else ""
+NUEVO = F >= SUB_DESDE  # reglas de crecimiento (Analytics, Daniel 6-dic-2026)
+PCT = re.compile(r"[+\-−]?\d[\d.,]*\s?%")
+def etiquetas(base, extra=()):
+    """Etiquetas del día + términos de búsqueda fijos, sin repetir y dentro del límite de YouTube (~500 caracteres)."""
+    out = []
+    for t in list(base) + list(extra) + (TAGS_BUSQUEDA if NUEVO else []):
+        if t and t not in out and sum(len(x) + 3 for x in out) + len(t) + 3 <= 480: out.append(t)
+    return out
 mmss = lambda s: f"{int(s) // 60}:{int(s) % 60:02d}"
 AVISO = f"""إخلاء مسؤولية مهم
 • أعدّته قناة AI Stocks UAE في {I['elaborado']} (بتوقيت الإمارات) ببيانات جلسة {I['fecha_txt']}، ويُنشر بعد إغلاق كل يوم تداول.
@@ -20,12 +28,16 @@ cap = "\n".join(f"{mmss(T[k]) if i else '0:00'} {t}" for i, (k, t) in enumerate(
 desc = (f"{I['resumen']}\n\n{CTA}" + "\n\n".join("• " + c for c in I["claves"]) +
         f"\n\nالفصول\n{cap}\n\nالمصادر: {I['fuentes']}. لا نملك مراكز في الأسهم المذكورة.\n\n{AVISO}\n\n{I['hashtags']}\n\nاشترك في القناة: {CANAL}")
 assert len(I["titulo"]) <= 100 and "<" not in desc and ">" not in desc and len(desc) < 5000, (len(I["titulo"]), len(desc))
-json.dump({"title": I["titulo"], "description": desc, "tags": I["tags"], "privacy": "public"}, open(f"{D}/meta-youtube-{F}-UAE.json", "w"), ensure_ascii=False, indent=1)
-sd = (f"{I['resumen']}\n{CTA}الفيديو الكامل (الأخبار والتحليل الأساسي والفني): {{video:{slug}}}\n"
+if NUEVO:  # título de búsqueda y cifra clave al principio
+    assert I["titulo"].startswith("أسهم الإمارات اليوم"), "info.titulo debe empezar por «أسهم الإمارات اليوم»"
+    assert PCT.search(I["titulo_short"][:45]), "info.titulo_short: la cifra clave (con %) va al principio, antes de la fecha"
+json.dump({"title": I["titulo"], "description": desc, "tags": etiquetas(I["tags"]), "privacy": "public"}, open(f"{D}/meta-youtube-{F}-UAE.json", "w"), ensure_ascii=False, indent=1)
+# El Short enlaza a su video largo en la primera línea de la descripción (lo que se ve sin abrir «más»).
+sd = (f"▶️ التحليل الكامل لمؤشري أبوظبي ودبي (أقل من 5 دقائق): {{video:{slug}}}\n{I['resumen']}\n{CTA}"
       f"المصادر: {I['fuentes']}. أعدّته AI Stocks UAE في {I['elaborado']} (بتوقيت الإمارات). محتوى تعليمي وإعلامي فقط ولا يُعد نصيحة استثمارية. "
       f"التحليل الفني بيانات وليس إشارات شراء أو بيع. لا نملك مراكز في الأسهم المذكورة. الاستثمار ينطوي على مخاطر.\nاشترك في القناة: {CANAL}\n#Shorts #أسهم_الإمارات #سوق_دبي_المالي #سوق_أبوظبي")
 assert len(I["titulo_short"]) <= 100 and len(sd) < 5000
-json.dump({"title": I["titulo_short"], "description": sd, "tags": I["tags"][:6] + ["Shorts"], "privacy": "public"}, open(f"{D}/meta-short-{F}-UAE.json", "w"), ensure_ascii=False, indent=1)
+json.dump({"title": I["titulo_short"], "description": sd, "tags": etiquetas(I["tags"][:6] + ["Shorts"]), "privacy": "public"}, open(f"{D}/meta-short-{F}-UAE.json", "w"), ensure_ascii=False, indent=1)
 canal_linea = f"قناتنا على يوتيوب: {CANAL}"
 x = f"{I['x']}\n\n▶️ {{youtube}}\n{canal_linea}\n\nمحتوى تعليمي وليس نصيحة استثمارية."
 sys.path.insert(0, os.path.join(HERE, "..", "..", "scripts"))
@@ -55,6 +67,22 @@ open(f"{D}/post-tiktok-{F}-UAE.txt", "w").write(tk); open(f"{D}/post-instagram-{
 tg = (f"📊 أسهم الإمارات | {I['fecha_txt']}\n\n{I['resumen']}\n\n" + "\n".join("• " + c for c in I["claves_cortas"]) +
       f"\n\n▶️ الفيديو الكامل: {{youtube}}\n{canal_linea}\n\nمحتوى تعليمي وليس نصيحة استثمارية. لا نملك مراكز في الأسهم المذكورة.")
 open(f"{D}/post-telegram-{F}-UAE.txt", "w").write(tg)
+
+# Short «سهم اليوم» (opcional, desde el 7-dic-2026): un Short por empresa con la cifra clave en el título, también fuera de la temporada de
+# resultados. info.json → "sahm": {"titulo", "resumen", "tiktok", "tags"} y short-sahm.json renderizado a short-sahm-<fecha>-UAE.mp4.
+SA = I.get("sahm")
+if SA and os.path.exists(f"{D}/short-sahm-{F}-UAE.mp4"):
+    assert SA["titulo"].startswith("سهم ") and PCT.search(SA["titulo"][:60]) and len(SA["titulo"]) <= 100, "sahm.titulo: «سهم X» + cifra al principio, ≤100"
+    sad = (f"▶️ ملخص جلسة اليوم كاملًا لمؤشري أبوظبي ودبي: {{video:{slug}}}\n{SA['resumen']}\n{CTA}"
+           f"المصادر: {I['fuentes']}. أعدّته AI Stocks UAE في {I['elaborado']} (بتوقيت الإمارات). محتوى تعليمي وإعلامي فقط ولا يُعد نصيحة استثمارية. "
+           f"لا نحكم على أن السهم رخيص أو مرتفع الثمن ولا نصدر أسعارًا مستهدفة. لا نملك مراكز في الأسهم المذكورة. الاستثمار ينطوي على مخاطر.\n"
+           f"اشترك في القناة: {CANAL}\n#Shorts #أسهم_الإمارات #سهم_اليوم")
+    assert len(sad) < 5000 and "<" not in sad and ">" not in sad
+    json.dump({"title": SA["titulo"], "description": sad, "tags": etiquetas(SA.get("tags", []) + ["سهم اليوم", "Shorts"]), "privacy": "public"},
+              open(f"{D}/meta-sahm-{F}-UAE.json", "w"), ensure_ascii=False, indent=1)
+    st = f"{SA['tiktok']}\n{canal_linea}\nمحتوى تعليمي وإعلامي فقط ولا يُعد نصيحة استثمارية. لا نملك مراكز في الأسهم المذكورة.\n{I['hashtags_short']} #سهم_اليوم"
+    open(f"{D}/post-tiktok-sahm-{F}-UAE.txt", "w").write(st); open(f"{D}/post-instagram-sahm-{F}-UAE.txt", "w").write(st)
+    print("sahm", SA["titulo"])
 
 # Miniatura 1280x720: la fecha de la sesión en destacado y el cierre de los dos índices
 th = I["miniatura"]; f = fig(1280, 720)
