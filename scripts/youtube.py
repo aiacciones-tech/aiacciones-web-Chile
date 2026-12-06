@@ -65,7 +65,7 @@ def enlazar(texto, base):
 WEB = "https://aiacciones.cl/"
 
 
-HERR = "🛠️ Herramientas que usamos (con enlaces de afiliado): https://aiacciones.cl/herramientas/"
+HERR = "🛠️ Herramientas que usamos (con enlaces de afiliado): https://aiacciones.cl/herramientas/?utm_source=youtube&utm_medium=descripcion&utm_campaign=herramientas"
 
 
 def con_herramientas(texto):

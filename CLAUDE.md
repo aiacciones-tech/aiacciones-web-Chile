@@ -69,3 +69,8 @@
 - **Qatar AI Stocks, crecimiento del canal (5-dic-2026, Daniel):** de domingo a miércoles solo Shorts (el del día + «سهم اليوم»); el vídeo largo pasa a
   resumen semanal los jueves; títulos con gancho, sin la fecha al inicio; listas automáticas (`listas-qatar.yml`). Antes del diario de Qatar lee
   `qatar/diario/CLAUDE.md`: prevalece sobre el texto de su tarea programada y sobre el README donde difieran.
+- **AIAcciones Chile, herramientas de afiliado en los videos (6-dic-2026, Daniel, permanente):** en los videos de resultados, el diario IPSA y la serie
+  fundamental, una frase breve en la narración y una nota discreta en pantalla nombrando la herramienta usada, SOLO TradingView o Stock Analysis y solo
+  si el dato salió de ahí; nunca en tono de recomendación. Descripción con la línea de `aiacciones.cl/herramientas/` con UTM. Lee
+  `herramientas-yt/mencion-herramientas.md`: prevalece sobre el texto de las tareas programadas de Chile. El comentario con el enlace lo publica solo
+  `herramientas-yt-chile.yml` (la API no permite fijarlo).

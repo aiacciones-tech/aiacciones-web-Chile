@@ -19,7 +19,7 @@ AVISO=f"""AVISO IMPORTANTE
 • Riesgos: invertir en acciones implica riesgo de pérdida, incluso de todo el capital. Las rentabilidades pasadas no garantizan rentabilidades futuras. Los datos pueden contener errores; verifícalos en las fuentes originales.
 • Producción: guion, gráficos y locución (voz sintética) generados con herramientas de inteligencia artificial y revisados con las fuentes citadas."""
 cap="\n".join(f"{mmss(T[k]) if i else '0:00'} {t}" for i,(k,t) in enumerate(I["capitulos"]))
-HERR="\n🛠️ Herramientas que usamos (con enlaces de afiliado): https://aiacciones.cl/herramientas/"  # Daniel, 6-dic-2026
+HERR="\n🛠️ Herramientas que usamos (con enlaces de afiliado): https://aiacciones.cl/herramientas/?utm_source=youtube&utm_medium=descripcion&utm_campaign=herramientas"  # Daniel, 6-dic-2026
 desc=(f"{I['resumen']}\n📅 Calendario de resultados y dividendos: {CAL}{HERR}{CAMP}\n\n"+"\n\n".join("• "+c for c in I["claves"])+
       f"\n\nCapítulos\n{cap}\n\nFuentes: {I['fuentes']}. AIAcciones Chile no tiene posiciones en las acciones citadas.\n\nMás análisis de acciones chilenas: {WEB}\n\n{AVISO}\n\n{I['hashtags']}")
 assert len(I["titulo"])<=100 and "<" not in desc and ">" not in desc and len(desc.encode())<5000, (len(I["titulo"]),len(desc.encode()))
