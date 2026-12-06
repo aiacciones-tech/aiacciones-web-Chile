@@ -4,6 +4,15 @@ Pedido de Daniel (24-nov-2026): recomendaciones 1 a 7 para hacer crecer el canal
 sola y qué queda a mano. Vale para el vídeo diario (`espana/diario/`), la serie educativa (`espana/educativo/`), los vídeos
 de resultados (`/mnt/project-files/espana/pipeline/`) y el calendario semanal (`espana/semanal/`).
 
+## Regla permanente: enlace a la página de herramientas (Daniel, 6-dic-2026)
+- **Todos** los vídeos y Shorts de España llevan en la descripción, tras el primer párrafo:
+  `🛠️ Herramientas que usamos (con enlaces de afiliado): https://aiacciones.es/herramientas/` (TradingView y Stock Analysis).
+  El aviso «con enlaces de afiliado» es obligatorio: no lo quites ni pongas el enlace de afiliado directo en YouTube.
+- Lo añade sola `espana/enlaces_cola.py` al encolar (diario, Shorts, segundo Short, serie educativa, fijos, calendario semanal y
+  vídeos de resultados de `pipeline/encolar.sh`), solo si aún no está y si cabe en los 5.000 bytes. Un vídeo nuevo que no pase por
+  `enlaces_cola.py` tiene que llamarlo o poner la línea a mano.
+- **Directo de los viernes:** `directo/make_slides.py` deja en el guion la mención al cierre y el texto para la descripción, que pega Daniel.
+
 ## 1. Títulos y miniaturas con la cifra clave, y prueba A/B
 - **Título:** la cifra clave en los primeros 45 caracteres (diario: la variación del IBEX; resultados: el dato del trimestre,
   p. ej. «Iberdrola gana 4.512 M€ (+8%)…»). `diario/gen_meta.py` lo comprueba.
