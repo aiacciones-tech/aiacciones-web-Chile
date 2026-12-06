@@ -1,7 +1,7 @@
 {
- "generado": "2026-12-06T15:49:22.758810+00:00",
+ "generado": "2026-12-06T16:24:53.259567+00:00",
  "dias": 28,
- "propiedad": "G-L08V0V7XCX",
+ "propiedad": "567635479",
  "periodo": [
   {
    "startDate": "2026-11-08",
@@ -24,12 +24,12 @@
   "dispositivos": null
  },
  "errores": {
-  "total": "HTTP 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Invalid property ID: G-L08V0V7XCX. A numeric Property ID is required. To learn more about Property ID, see https://developers.google.com/analytics/devguides/reporting/data/v1/property-id.\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n",
-  "dia": "HTTP 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Invalid property ID: G-L08V0V7XCX. A numeric Property ID is required. To learn more about Property ID, see https://developers.google.com/analytics/devguides/reporting/data/v1/property-id.\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n",
-  "paginas": "HTTP 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Invalid property ID: G-L08V0V7XCX. A numeric Property ID is required. To learn more about Property ID, see https://developers.google.com/analytics/devguides/reporting/data/v1/property-id.\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n",
-  "fuentes": "HTTP 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Invalid property ID: G-L08V0V7XCX. A numeric Property ID is required. To learn more about Property ID, see https://developers.google.com/analytics/devguides/reporting/data/v1/property-id.\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n",
-  "canales": "HTTP 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Invalid property ID: G-L08V0V7XCX. A numeric Property ID is required. To learn more about Property ID, see https://developers.google.com/analytics/devguides/reporting/data/v1/property-id.\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n",
-  "paises": "HTTP 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Invalid property ID: G-L08V0V7XCX. A numeric Property ID is required. To learn more about Property ID, see https://developers.google.com/analytics/devguides/reporting/data/v1/property-id.\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n",
-  "dispositivos": "HTTP 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Invalid property ID: G-L08V0V7XCX. A numeric Property ID is required. To learn more about Property ID, see https://developers.google.com/analytics/devguides/reporting/data/v1/property-id.\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n"
+  "total": "HTTP 403: {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"User does not have sufficient permissions for this property. To learn more about Property ID, see https://developers.google.com/analytics/devguides/reporting/data/v1/property-id.\",\n    \"status\": \"PERMISSION_DENIED\"\n  }\n}\n",
+  "dia": "HTTP 403: {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"User does not have sufficient permissions for this property. To learn more about Property ID, see https://developers.google.com/analytics/devguides/reporting/data/v1/property-id.\",\n    \"status\": \"PERMISSION_DENIED\"\n  }\n}\n",
+  "paginas": "HTTP 403: {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"User does not have sufficient permissions for this property. To learn more about Property ID, see https://developers.google.com/analytics/devguides/reporting/data/v1/property-id.\",\n    \"status\": \"PERMISSION_DENIED\"\n  }\n}\n",
+  "fuentes": "HTTP 403: {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"User does not have sufficient permissions for this property. To learn more about Property ID, see https://developers.google.com/analytics/devguides/reporting/data/v1/property-id.\",\n    \"status\": \"PERMISSION_DENIED\"\n  }\n}\n",
+  "canales": "HTTP 403: {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"User does not have sufficient permissions for this property. To learn more about Property ID, see https://developers.google.com/analytics/devguides/reporting/data/v1/property-id.\",\n    \"status\": \"PERMISSION_DENIED\"\n  }\n}\n",
+  "paises": "HTTP 403: {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"User does not have sufficient permissions for this property. To learn more about Property ID, see https://developers.google.com/analytics/devguides/reporting/data/v1/property-id.\",\n    \"status\": \"PERMISSION_DENIED\"\n  }\n}\n",
+  "dispositivos": "HTTP 403: {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"User does not have sufficient permissions for this property. To learn more about Property ID, see https://developers.google.com/analytics/devguides/reporting/data/v1/property-id.\",\n    \"status\": \"PERMISSION_DENIED\"\n  }\n}\n"
  }
 }

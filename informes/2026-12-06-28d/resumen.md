@@ -1,11 +1,11 @@
-# Estadísticas AIAcciones España (2026-12-06 15:49 UTC, últimos 28 días)
+# Estadísticas AIAcciones España (2026-12-06 16:24 UTC, últimos 28 días)
 
 Canal AI Acciones España (@aiaccionesespana): **27 suscriptores**, 5468 vistas, 172 videos.
 
 Permisos del token: `https://www.googleapis.com/auth/youtube https://www.googleapis.com/auth/yt-analytics.readonly`
 
-- Shorts: 92 videos, 3346 vistas, media 36.4
-- Largos: 81 videos, 2190 vistas, media 27.0
+- Shorts: 92 videos, 3349 vistas, media 36.4
+- Largos: 81 videos, 2192 vistas, media 27.1
 
 ## Top 15 por vistas
 
@@ -166,59 +166,59 @@ Del 08-11-2026 al 05-12-2026 (28 días), comparado con los 28 días anteriores. 
 
 ## Errores de la web
 
-- total: HTTP 400: {
+- total: HTTP 403: {
   "error": {
-    "code": 400,
-    "message": "Invalid property ID: G-L08V0V7XCX. A numeric Property ID is required. To learn more about Property ID, see https://developers.google.com/analytics/devguides/reporting/data/v1/property-id.",
-    "status": "INVALID_ARGUMENT"
+    "code": 403,
+    "message": "User does not have sufficient permissions for this property. To learn more about Property ID, see https://developers.google.com/analytics/devguides/reporting/data/v1/property-id.",
+    "status": "PERMISSION_DENIED"
   }
 }
 
-- dia: HTTP 400: {
+- dia: HTTP 403: {
   "error": {
-    "code": 400,
-    "message": "Invalid property ID: G-L08V0V7XCX. A numeric Property ID is required. To learn more about Property ID, see https://developers.google.com/analytics/devguides/reporting/data/v1/property-id.",
-    "status": "INVALID_ARGUMENT"
+    "code": 403,
+    "message": "User does not have sufficient permissions for this property. To learn more about Property ID, see https://developers.google.com/analytics/devguides/reporting/data/v1/property-id.",
+    "status": "PERMISSION_DENIED"
   }
 }
 
-- paginas: HTTP 400: {
+- paginas: HTTP 403: {
   "error": {
-    "code": 400,
-    "message": "Invalid property ID: G-L08V0V7XCX. A numeric Property ID is required. To learn more about Property ID, see https://developers.google.com/analytics/devguides/reporting/data/v1/property-id.",
-    "status": "INVALID_ARGUMENT"
+    "code": 403,
+    "message": "User does not have sufficient permissions for this property. To learn more about Property ID, see https://developers.google.com/analytics/devguides/reporting/data/v1/property-id.",
+    "status": "PERMISSION_DENIED"
   }
 }
 
-- fuentes: HTTP 400: {
+- fuentes: HTTP 403: {
   "error": {
-    "code": 400,
-    "message": "Invalid property ID: G-L08V0V7XCX. A numeric Property ID is required. To learn more about Property ID, see https://developers.google.com/analytics/devguides/reporting/data/v1/property-id.",
-    "status": "INVALID_ARGUMENT"
+    "code": 403,
+    "message": "User does not have sufficient permissions for this property. To learn more about Property ID, see https://developers.google.com/analytics/devguides/reporting/data/v1/property-id.",
+    "status": "PERMISSION_DENIED"
   }
 }
 
-- canales: HTTP 400: {
+- canales: HTTP 403: {
   "error": {
-    "code": 400,
-    "message": "Invalid property ID: G-L08V0V7XCX. A numeric Property ID is required. To learn more about Property ID, see https://developers.google.com/analytics/devguides/reporting/data/v1/property-id.",
-    "status": "INVALID_ARGUMENT"
+    "code": 403,
+    "message": "User does not have sufficient permissions for this property. To learn more about Property ID, see https://developers.google.com/analytics/devguides/reporting/data/v1/property-id.",
+    "status": "PERMISSION_DENIED"
   }
 }
 
-- paises: HTTP 400: {
+- paises: HTTP 403: {
   "error": {
-    "code": 400,
-    "message": "Invalid property ID: G-L08V0V7XCX. A numeric Property ID is required. To learn more about Property ID, see https://developers.google.com/analytics/devguides/reporting/data/v1/property-id.",
-    "status": "INVALID_ARGUMENT"
+    "code": 403,
+    "message": "User does not have sufficient permissions for this property. To learn more about Property ID, see https://developers.google.com/analytics/devguides/reporting/data/v1/property-id.",
+    "status": "PERMISSION_DENIED"
   }
 }
 
-- dispositivos: HTTP 400: {
+- dispositivos: HTTP 403: {
   "error": {
-    "code": 400,
-    "message": "Invalid property ID: G-L08V0V7XCX. A numeric Property ID is required. To learn more about Property ID, see https://developers.google.com/analytics/devguides/reporting/data/v1/property-id.",
-    "status": "INVALID_ARGUMENT"
+    "code": 403,
+    "message": "User does not have sufficient permissions for this property. To learn more about Property ID, see https://developers.google.com/analytics/devguides/reporting/data/v1/property-id.",
+    "status": "PERMISSION_DENIED"
   }
 }
 
