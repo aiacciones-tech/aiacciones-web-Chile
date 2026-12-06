@@ -39,3 +39,5 @@ Calibrado 22-nov: 103 palabras = 55,9 s con Azure (≈ 9-10 s por empresa con 4 
 7. **A partir de las 18:00 de Berlín** (antes no): `SCRATCH=<scratch> bash ge/calendario/encolar.sh <dir>` → `cola-ge/calendario-<domingo>/`;
    `youtube-GE.yml` lo sube, `telegram-GE.yml` y `buffer-GE.yml` publican (Threads espera sin error si no está conectado en Buffer).
 8. Resumen corto en español para Daniel con el enlace.
+- Semana con pocas empresas (2) y Short por debajo de 45 s: se puede añadir la siguiente de las 22 como avance (`"ausblick": true`, sin consenso si
+  las fuentes no coinciden); queda fuera del título y en los textos sale como «Ausblick:» (6-dic-2026: Broadcom, Costco + Oracle).
