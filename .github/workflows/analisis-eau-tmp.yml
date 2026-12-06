@@ -1,0 +1,22 @@
+# Temporal (rama de Claude): volcado de YouTube Analytics de @AIStocksUAE a la rama estadisticas-eau (analisis/). Solo lectura.
+name: Análisis puntual YouTube (EAU)
+on:
+  push:
+    branches: ['claude/project-thread-1al5ch']
+    paths: ['eau/estadisticas/analisis_eau.py']
+permissions:
+  contents: write
+jobs:
+  volcado:
+    runs-on: ubuntu-latest
+    env:
+      YT_CLIENT_ID: ${{ secrets.YT_EAU_CLIENT_ID || secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_EAU_CLIENT_SECRET || secrets.YT_CLIENT_SECRET }}
+      YT_REFRESH_TOKEN: ${{ secrets.YT_EAU_STATS_REFRESH_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          git fetch --depth 1 origin estadisticas-eau && git worktree add informes FETCH_HEAD && git -C informes checkout -B estadisticas-eau
+          python3 eau/estadisticas/analisis_eau.py informes/analisis/analisis-$(date -u +%F)-UAE.json
+          cd informes && git config user.name aiacciones-bot && git config user.email aiacciones-bot@users.noreply.github.com
+          git add analisis && git commit -qm "Análisis YouTube EAU $(date -u +%F)" && git push origin estadisticas-eau
