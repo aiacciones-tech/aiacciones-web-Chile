@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-06T11:14:44.393282+00:00",
+ "generado": "2026-12-06T13:19:29.693375+00:00",
  "dias": 60,
  "scope": "https://www.googleapis.com/auth/youtube https://www.googleapis.com/auth/yt-analytics.readonly",
  "canal": {
@@ -174,7 +174,7 @@
    "titulo": "¿Qué es el cruce dorado? Medias móviles con Inditex en 1 minuto #Shorts",
    "fecha": "2026-12-06T08:50:30Z",
    "seg": 47,
-   "vistas": 4,
+   "vistas": 10,
    "megusta": 0,
    "comentarios": 0,
    "privacidad": "public",
@@ -191,7 +191,7 @@
    "titulo": "Medias móviles: Inditex, un 9 % sobre su media de 200 | Análisis técnico fácil, cap. 1",
    "fecha": "2026-12-06T08:50:29Z",
    "seg": 369,
-   "vistas": 0,
+   "vistas": 3,
    "megusta": 0,
    "comentarios": 0,
    "privacidad": "public",
@@ -242,7 +242,7 @@
    "titulo": "IBEX 35 (4-dic): -0,63% por la IA y Wall Street; ACS -3% #Shorts",
    "fecha": "2026-12-04T17:26:12Z",
    "seg": 47,
-   "vistas": 77,
+   "vistas": 80,
    "megusta": 2,
    "comentarios": 0,
    "privacidad": "public",
@@ -1347,7 +1347,7 @@
    "titulo": "ACS resultados 3T 2026: beneficio 789 M€ (+20,5%), ordinario +35% | Cartera récord de 110.994 M€",
    "fecha": "2026-11-11T22:22:51Z",
    "seg": 449,
-   "vistas": 98,
+   "vistas": 99,
    "megusta": 4,
    "comentarios": 0,
    "privacidad": "public",
@@ -7587,9 +7587,9 @@
       "engagementRate": 0,
       "views": 122,
       "shares": 0,
-      "reach": 0,
-      "totalTimeWatched": 12.72,
-      "averageTimeWatched": 4.99
+      "reach": 77,
+      "totalTimeWatched": 12.73,
+      "averageTimeWatched": 4.97
      }
     },
     {
@@ -7602,7 +7602,7 @@
       "engagementRate": 2.42,
       "views": 124,
       "shares": 0,
-      "reach": 72,
+      "reach": 124,
       "totalTimeWatched": 8.73,
       "averageTimeWatched": 3.43
      }
@@ -7617,7 +7617,7 @@
       "engagementRate": 0,
       "views": 106,
       "shares": 0,
-      "reach": 105,
+      "reach": 106,
       "totalTimeWatched": 4.77,
       "averageTimeWatched": 2.54
      }
@@ -7723,8 +7723,8 @@
       "views": 119,
       "shares": 0,
       "reach": 119,
-      "totalTimeWatched": 12.43,
-      "averageTimeWatched": 4.1
+      "totalTimeWatched": 7.37,
+      "averageTimeWatched": 2.29
      }
     },
     {
@@ -8575,6 +8575,21 @@
    "cuenta": "aiaccioneschile",
    "desconectado": false,
    "posts": [
+    {
+     "texto": "Análisis fundamental en simple · Capítulo 1: Ingresos y utilidad",
+     "fecha": "2026-12-06T11:44:46.225Z",
+     "enlace": "https://tiktok.com/@aiaccioneschile/video/7716154540822695169",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 0,
+      "shares": 0,
+      "reach": 0,
+      "totalTimeWatched": 0,
+      "averageTimeWatched": 0
+     }
+    },
     {
      "texto": "IPSA hoy: -0,55% el viernes 4 de diciembre, en un día de caídas globales; en la ",
      "fecha": "2026-12-04T21:56:17.697Z",

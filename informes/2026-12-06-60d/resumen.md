@@ -1,11 +1,11 @@
-# Estadísticas AIAcciones España (2026-12-06 11:14 UTC, últimos 60 días)
+# Estadísticas AIAcciones España (2026-12-06 13:19 UTC, últimos 60 días)
 
 Canal AI Acciones España (@aiaccionesespana): **27 suscriptores**, 5468 vistas, 172 videos.
 
 Permisos del token: `https://www.googleapis.com/auth/youtube https://www.googleapis.com/auth/yt-analytics.readonly`
 
-- Shorts: 92 videos, 3339 vistas, media 36.3
-- Largos: 81 videos, 2181 vistas, media 26.9
+- Shorts: 92 videos, 3348 vistas, media 36.4
+- Largos: 81 videos, 2185 vistas, media 27.0
 
 ## Top 15 por vistas
 
@@ -14,11 +14,11 @@ Permisos del token: `https://www.googleapis.com/auth/youtube https://www.googlea
 - 116 · 367s · 2026-10-21 · Iberdrola resultados 3T 2026: beneficio +9,6% y eleva la guía a +10% o más | Redes +14,9%
 - 114 · 177s · 2026-11-07 · IBEX 35 hoy (6-nov-2026): -0,60% por las tecnológicas | Análisis técnico y fundamental
 - 112 · 45s · 2026-10-29 · Repsol 3T26: resultado ajustado +184% por el refino y tercera recompra de 950 M€ #Shorts
-- 98 · 449s · 2026-11-11 · ACS resultados 3T 2026: beneficio 789 M€ (+20,5%), ordinario +35% | Cartera récord de 110.994 M€
+- 99 · 449s · 2026-11-11 · ACS resultados 3T 2026: beneficio 789 M€ (+20,5%), ordinario +35% | Cartera récord de 110.994 M€
 - 89 · 46s · 2026-10-14 · Banco Sabadell 1S26: beneficio 971 M€ con TSB; recurrente -14,1% #Shorts
 - 83 · 48s · 2026-10-12 · Redeia 1S26: beneficio +4%, en línea con lo esperado, y deuda -465 M€ #Shorts
+- 80 · 47s · 2026-12-04 · IBEX 35 (4-dic): -0,63% por la IA y Wall Street; ACS -3% #Shorts
 - 79 · 48s · 2026-12-04 · IBEX 35 en el gráfico (3-dic): sobre sus medias pese a la caída #Shorts
-- 77 · 47s · 2026-12-04 · IBEX 35 (4-dic): -0,63% por la IA y Wall Street; ACS -3% #Shorts
 - 74 · 48s · 2026-11-12 · Acciona 3T26: EBITDA hacia 3.100 M€ y concesiones récord #Shorts
 - 73 · 49s · 2026-11-06 · IAG 3T26: gana 2.264 M€ (-16,2%) por el combustible y sube el dividendo un 10% #Shorts
 - 70 · 52s · 2026-11-12 · Merlin 3T26: FFO +11,9% y previsión de 0,58 € por acción; centros de datos x2,4 #Shorts
@@ -159,8 +159,8 @@ Permisos del token: `https://www.googleapis.com/auth/youtube https://www.googlea
 
 - instagram · aiacciones.chile (aiacciones.chile): 2 posts, 2 con métricas · {'reactions': 1, 'comments': 0, 'views': 118, 'shares': 0, 'saves': 1, 'totalTimeWatched': 8.81, 'averageTimeWatched': 4.89, 'reach': 105, 'follows': 0}
 - instagram · aiacciones.espana (aiacciones.espana): 67 posts, 66 con métricas · {'reactions': 2, 'comments': 0, 'views': 768, 'shares': 0, 'saves': 0, 'totalTimeWatched': 48.42000000000001, 'averageTimeWatched': 173.67000000000002, 'reach': 696}
-- tiktok · aiaccioneschile (aiaccioneschile): 58 posts, 58 con métricas · {'reactions': 0, 'comments': 0, 'views': 0, 'shares': 0, 'reach': 0, 'totalTimeWatched': 0, 'averageTimeWatched': 0}
-- tiktok · aiaccionesespana (aiaccionesespana): 67 posts, 67 con métricas · {'reactions': 45, 'comments': 0, 'views': 3394, 'shares': 1, 'reach': 3213, 'totalTimeWatched': 252.67000000000002, 'averageTimeWatched': 127.89}
+- tiktok · aiaccioneschile (aiaccioneschile): 59 posts, 59 con métricas · {'reactions': 0, 'comments': 0, 'views': 0, 'shares': 0, 'reach': 0, 'totalTimeWatched': 0, 'averageTimeWatched': 0}
+- tiktok · aiaccionesespana (aiaccionesespana): 67 posts, 67 con métricas · {'reactions': 45, 'comments': 0, 'views': 3394, 'shares': 1, 'reach': 3343, 'totalTimeWatched': 247.62000000000003, 'averageTimeWatched': 126.05999999999999}
 - twitter · AIAccionesES (AIAccionesES): 81 posts, 81 con métricas · {'reactions': 12, 'comments': 0, 'reposts': 0, 'impressions': 484, 'clicks': 9}
 
 ## Errores
@@ -169,3 +169,7 @@ Permisos del token: `https://www.googleapis.com/auth/youtube https://www.googlea
   "error": {
     "code": 400,
     "message": "The query is not supported. Check the documentation at https://developers.google.com/youtube/analytics/v2/available_reports for a list of supp
+
+# Web aiacciones.es (Google Analytics)
+
+Sin datos: faltan los secretos GA4_ES_CREDENTIALS y/o GA4_ES_PROPERTY_ID.
