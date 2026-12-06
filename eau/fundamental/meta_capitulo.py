@@ -10,7 +10,11 @@ BASE = VJ["base"]; I = VJ["info"]; N = VJ["capitulo_n"]
 mmss = lambda s: f"{int(s) // 60}:{int(s) % 60:02d}"
 cap = "\n".join(f"{mmss(T_[e['id']]) if i else '0:00'} {e['capitulo']}" for i, e in enumerate(VJ["escenas"]) if e.get("capitulo") and e["id"] in T_)
 fin = next(e for e in VJ["escenas"] if e["tipo"] == "fin")
-CTA = (CTA_DESC + "\n\n") if cta_activa(VJ["publicar"]) else ""
+CTA = ((CTA_DESC if cta_activa(VJ["publicar"]) else SUB_DESC) + "\n\n")
+# Crecimiento (Daniel, 6-dic-2026): títulos con la palabra que se busca (el concepto) delante, y Shorts con la cifra clave en el título
+if N >= 4:
+    assert VJ["tema"] in I["titulo"][:50], "el título debe empezar por el concepto (p. ej. «الديون والرافعة المالية: …»)"
+    assert re.search(r"\d", I["titulo_short"]), "el título del Short lleva la cifra clave"
 canal_linea = f"قناتنا على يوتيوب: {CANAL}"
 dur = round(T_.get("_total", 0) / 60)
 AVISO = f"""إخلاء مسؤولية مهم
@@ -26,11 +30,20 @@ assert len(I["titulo"]) <= 100 and "<" not in desc and ">" not in desc and len(d
 tags = list(dict.fromkeys([SERIE, "التحليل الأساسي", "أسهم الإمارات", "AI Stocks UAE", VJ["nombre"], VJ["tema"]] + I.get("tags", [])))
 json.dump({"title": I["titulo"], "description": desc, "tags": tags, "privacy": "public", "language": "ar", "categoryId": "27"},
           open(f"{D}/meta-youtube-{BASE}-UAE.json", "w"), ensure_ascii=False, indent=1)
-sd = (f"{I['resumen']}\n{CTA}الحلقة كاملة ({dur} دقائق): {{video:{BASE}}}\nالمصادر: {I['fuentes']}. محتوى تعليمي وإعلامي فقط ولا يُعد نصيحة استثمارية. "
+sd = (f"▶️ الحلقة كاملة ({dur} دقائق): {{video:{BASE}}}\n{I['resumen']}\n{CTA}المصادر: {I['fuentes']}. محتوى تعليمي وإعلامي فقط ولا يُعد نصيحة استثمارية. "
       f"لا نملك مراكز في الأسهم المذكورة. الاستثمار ينطوي على مخاطر. مُعدّ بأدوات الذكاء الاصطناعي.\nاشترك في القناة: {CANAL}\n{I['hashtags_short']}")
 assert len(I["titulo_short"]) <= 100 and len(sd) < 5000
 json.dump({"title": I["titulo_short"], "description": sd, "tags": tags[:8] + ["Shorts"], "privacy": "public", "language": "ar", "categoryId": "27"},
           open(f"{D}/meta-short-{BASE}-UAE.json", "w"), ensure_ascii=False, indent=1)
+# Segundo Short del capítulo (Daniel, 6-dic-2026: más Shorts por empresa fuera de la temporada de resultados), otra cifra clave,
+# programado para el martes siguiente (encolar.sh lo deja en espera-eau/; liberar-EAU.yml lo publica a su hora). Enlaza al vídeo largo.
+SB = I.get("short_b")
+if SB:
+    assert re.search(r"\d", SB["titulo"]) and len(SB["titulo"]) <= 100, "Short B: título con cifra, ≤100"
+    sdb = (f"▶️ الحلقة كاملة ({dur} دقائق): {{video:{BASE}}}\n{SB['resumen']}\n{SUB_DESC}\n\nالمصادر: {I['fuentes']}. محتوى تعليمي وإعلامي فقط ولا يُعد نصيحة استثمارية. "
+           f"لا نملك مراكز في الأسهم المذكورة. الاستثمار ينطوي على مخاطر. مُعدّ بأدوات الذكاء الاصطناعي.\n{I['hashtags_short']}")
+    json.dump({"title": SB["titulo"], "description": sdb, "tags": tags[:8] + ["Shorts"], "privacy": "public", "language": "ar", "categoryId": "27"},
+              open(f"{D}/meta-short-b-{BASE}-UAE.json", "w"), ensure_ascii=False, indent=1)
 sys.path.insert(0, os.path.join(HERE, "..", "..", "scripts"))
 try:
     from buffer import largo_x
@@ -51,10 +64,14 @@ lk = (f"{SERIE} | الحلقة {N}: {VJ['tema']}\n\n" + "\n".join("• " + c for
       f"فيديو من إعداد قناة AI Stocks UAE.\n{CANAL}")
 assert len(lk) <= 2950 and "{youtube}" not in lk and lk.rstrip().endswith(CANAL)
 open(f"{D}/post-linkedin-{BASE}-UAE.txt", "w").write(lk)
-tk = (f"{SERIE} · الحلقة {N}: {VJ['tema']}\n{I['x']}\n▶️ الحلقة كاملة على يوتيوب: AI Stocks UAE\n{canal_linea}\n"
+tk = (f"{SERIE} · الحلقة {N}: {VJ['tema']}\n{I['x']}\n▶️ الحلقة كاملة على يوتيوب: AI Stocks UAE\n{canal_linea}\n🔔 {SUB_SHORT}\n"
       f"🤖 مُعدّ بأدوات الذكاء الاصطناعي (النص والصوت والرسوم). محتوى تعليمي وإعلامي فقط ولا يُعد نصيحة استثمارية. {VJ['nombre']} مجرد مثال. الاستثمار ينطوي على مخاطر.\n{I['hashtags_short']}")
 assert len(tk) <= 2200 and "{youtube}" not in tk
 open(f"{D}/post-tiktok-{BASE}-UAE.txt", "w").write(tk); open(f"{D}/post-instagram-{BASE}-UAE.txt", "w").write(tk)
+if SB:
+    tkb = tk.replace(I["x"], SB["x"])
+    assert len(tkb) <= 2200
+    open(f"{D}/post-tiktok-b-{BASE}-UAE.txt", "w").write(tkb); open(f"{D}/post-instagram-b-{BASE}-UAE.txt", "w").write(tkb)
 tg = (f"📚 {SERIE} | الحلقة {N}: {VJ['tema']} ({VJ['nombre']})\n\n{I['resumen']}\n\n" + "\n".join("• " + c for c in fin["claves"]) +
       f"\n\n▶️ الحلقة كاملة: {{youtube}}\n{canal_linea}\n\nمحتوى تعليمي وليس نصيحة استثمارية. لا نملك مراكز في الأسهم المذكورة.")
 assert len(tg) <= 1000, len(tg)
