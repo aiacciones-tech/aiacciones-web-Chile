@@ -64,7 +64,7 @@ def main():
     faltan = []
     for v in todos:
         d = v["snippet"].get("description", "")
-        nueva = enl.con_herramientas(d)
+        nueva = enl.con_herramientas(d, 0)  # ya publicado: los enlaces están resueltos
         if nueva != d:
             faltan.append((v, nueva))
     sin_sitio = sum(1 for v in todos if "aiacciones.es/herramientas" not in v["snippet"].get("description", "")) - len(faltan)

@@ -19,12 +19,16 @@ HERRAMIENTAS = "🛠️ Herramientas que usamos (con enlaces de afiliado): https
 MARGEN = 180  # bytes para los {video:...} que resuelve scripts/youtube.py al subir
 
 
-def con_herramientas(texto):
-    """Pone la línea de HERRAMIENTAS después del primer párrafo (o al final si no hay), si no está y si cabe."""
-    if "aiacciones.es/herramientas" in texto or len(texto.encode()) + len(HERRAMIENTAS.encode()) + 2 + MARGEN >= 5000:
+def con_herramientas(texto, margen=MARGEN):
+    """Pone la línea de HERRAMIENTAS después del primer párrafo (o de la primera línea si no hay párrafos), si no está y si cabe.
+    margen: bytes reservados para los {video:...} sin resolver (0 para vídeos ya publicados)."""
+    if "aiacciones.es/herramientas" in texto or len(texto.encode()) + len(HERRAMIENTAS.encode()) + 2 + margen > 5000:
         return texto
     cab, sep, resto = texto.partition("\n\n")
-    return f"{cab}\n{HERRAMIENTAS}{sep}{resto}" if sep else f"{texto.rstrip()}\n\n{HERRAMIENTAS}"
+    if not sep:
+        cab, sep, resto = texto.partition("\n")
+        sep = "\n" if sep else ""
+    return f"{cab}\n{HERRAMIENTAS}{sep}{resto}" if sep else f"{texto.rstrip()}\n{HERRAMIENTAS}"
 
 
 def resolver(texto, cola, slug):
