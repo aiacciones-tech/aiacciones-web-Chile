@@ -151,6 +151,10 @@
   "empresa-inditex": {
    "id": "PLftgmUAA4-rg",
    "titulo": "Inditex: resultados y análisis en vídeo"
+  },
+  "curso": {
+   "id": "PLFjz36LePTrA",
+   "titulo": "Análisis técnico, explicado fácil (curso)"
   }
  },
  "añadidos": {
@@ -779,6 +783,12 @@
    "shorts"
   ],
   "bolsa-2026-12-04-short2": [
+   "shorts"
+  ],
+  "curso-at-01-inditex": [
+   "curso"
+  ],
+  "curso-at-01-inditex-short": [
    "shorts"
   ]
  }
