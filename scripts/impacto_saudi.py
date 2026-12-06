@@ -310,6 +310,8 @@ def seccion(yt, imp, antes, vistas_sem):
                 cd, _ = ctr(a["ctr"], d0, fin, {vid})
             g = e.get("ganador") or e.get("ganadora")
             ganadora = g or "—"
+            if g and str(e.get("metrica", "")).startswith("sin datos"):
+                ganadora = "sin datos (queda A)"
             res, ana = e.get("resultado") or {}, e.get("analytics") or {}
             if g:
                 partes = []
@@ -326,7 +328,7 @@ def seccion(yt, imp, antes, vistas_sem):
                 "en pausa" if e.get("pausado") else f"día {len(e.get('dias', []))}")
             L.append(f"| [{t}](https://youtu.be/{vid}) | {str(e.get('inicio', ''))[:10]} | {e.get('que', '—')} | {estado} | "
                      f"{ganadora} | {_pct(cb)} | {_pct(cd)} |")
-        cerradas = [e for e in imp["ab"] if e.get("ganador") or e.get("ganadora")]
+        cerradas = [e for e in imp["ab"] if (e.get("ganador") or e.get("ganadora")) and not str(e.get("metrica", "")).startswith("sin datos")]
         gana = {}
         for e in cerradas:
             g = e.get("ganador") or e.get("ganadora")

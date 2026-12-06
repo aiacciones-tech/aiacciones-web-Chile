@@ -6,7 +6,7 @@ todo lo que ve o escucha el público va en **alemán** (Hochdeutsch, trato de «
 
 Cada día de sesión en Nueva York (lunes a viernes; cierre a las 16:00 ET = **22:00 en Berlín** casi todo el año; 21:00 en las
 semanas de marzo y de octubre/noviembre en que EE. UU. y Europa cambian de hora en fechas distintas; sin vídeo en festivos de EE. UU.):
-un vídeo de **8 a 10 minutos** («Der Tagesbericht») y **tres Shorts** para el canal Wall Street auf Deutsch (https://www.youtube.com/channel/UC23KiHTq_lULliZwAM3dEpA).
+un vídeo de **unos 5 minutos** («Der Tagesbericht»; 8-10 min hasta el 5-dic-2026) y **tres Shorts** para el canal Wall Street auf Deutsch (https://www.youtube.com/channel/UC23KiHTq_lULliZwAM3dEpA).
 Público: Alemania, Austria y Suiza (DACH).
 
 **Horario (desde el 25-nov-2026, Daniel aprobó el 24-nov):** el Tagesbericht ya **no sale de noche** sino **a la mañana siguiente, antes de la apertura
@@ -20,9 +20,26 @@ La sesión del lunes sale el martes por la mañana; la del viernes, el sábado p
   um 15:30 Uhr unserer Zeit». Los sábados: «am Montag».
 - Se pueden citar resultados y noticias publicados **después del cierre** (after hours, p. ej. resultados tras la campana) con su fuente y hora;
   no hay datos de futuros ni de premarket en `mercado.json`: no inventes cifras de futuros.
-- Títulos: nunca «Wall Street heute (…)»; gancho y cifra primero (ver «Títulos y miniaturas»), p. ej. «Nvidia +31 %: Huang ist zurück – S&P 500 +4,7 % | Wall Street über Nacht (23.11.)». Se publica automáticamente y en público, sin revisión previa, como Nabd.
+- Títulos: nunca «Wall Street heute (…)»; gancho y cifra primero (ver «Títulos y miniaturas»), p. ej. «Nvidia Aktie +31 %: Huang ist zurück – S&P 500 +4,7 % | Wall Street über Nacht (23.11.)». Se publica automáticamente y en público, sin revisión previa, como Nabd.
 El nombre del programa no puede ser «Wall Street Daily» (marca existente).
 Antes de publicar el primer vídeo, el canal debe estar verificado por teléfono (si no, las miniaturas fallan).
+
+## 🆕 Tagesbericht de ~5 minutos con gancho (Daniel, 5-dic-2026) — prevalece sobre todo lo de abajo donde difiera
+YouTube Analytics (5-dic): la gente veía 1:42 de 9:30 de media y en el Tagesbericht se iba a los **30-45 s**. Daniel eligió acortarlo y pidió «mejor enganche».
+- **Duración ~5 min:** `make_video.py` acepta 240-400 s. **600-680 palabras** en total (Conrad ≈ 128 palabras/min con pausas). Mismas secciones y
+  5 acciones, pero una idea por escena y sin leer lo que ya se ve en pantalla. Guía de palabras: `s_gancho` 20-28, `s_title` 35-45, `s_indices` 35-45,
+  `s_grandes` 30-40, `s_news` 55-65, `s_sectores` 35-45, cada acción 30-40, `s_macro` 50-60 (con la frase del euro), cada `s_tech_*` 35-45,
+  cada `s_esc_*` 25-35 (una frase por escenario, solo el positivo y el negativo con su nivel), `s_agenda` 30-40, `s_fin` 25-35.
+  Donde abajo diga «~30 s», «~90 s», «~120 s» por sección, reparte en proporción a esto.
+- **Gancho (escena nueva `s_gancho`, primera del vídeo):** en `video.json` → `voz` pon **`"s_gancho"`** (20-28 palabras, 6-10 s). En pantalla sale la
+  miniatura del día (la misma cifra y logo que vio quien hizo clic, con zoom lento): `make_video.py` la genera de `info.json` → `miniatura` (ten
+  `info.json` listo antes de renderizar y `LOGOS_DIR` exportado). La voz: **la cifra más fuerte y la pregunta o el contraste que responde el vídeo,
+  sin saludo ni fecha**, y una promesa concreta. Ej.: «Nvidia minus 7,8 Prozent, und der US-Arbeitsmarkt verliert überraschend 6.000 Stellen.
+  Was hinter dem KI-Ausverkauf steckt – in fünf Minuten.» Nada de «Willkommen…» aquí.
+- **`s_title` va justo después y es corto:** «Willkommen zum Tagesbericht von Wall Street auf Deutsch, Sitzung vom Freitag, 4. Dezember.» y **la conclusión
+  del día en una frase** (por qué pasó). Así, en los primeros 15-20 s ya está dicho qué pasó, cuánto y por qué.
+- **Ritmo:** sin frases de relleno («Schauen wir uns nun … an», «Kommen wir zu …»). Cada escena abre con su dato más fuerte.
+- Los Shorts no cambian de duración; su primera frase también es el gancho con la cifra (nada de «Wall Street, Sitzung vom …» delante).
 
 ## Guion (8 secciones, 17 escenas, `make_video.py`)
 Las claves de escena son las mismas que en Nabd; solo cambia el idioma y la sección 5 (Europa en vez del Golfo).
@@ -41,10 +58,10 @@ Las claves de escena son las mismas que en Nabd; solo cambia el idioma y la secc
 En todas: ticker inferior (índices, macro, sectores y titulares de `video.json` → `ticker`) y subtítulos alemanes frase a frase.
 `make_video.py` hace el **control de calidad** antes de renderizar (fecha de las velas, sesiones suficientes para la media de 200,
 sectores y macro presentes, las 5 acciones en los datos y con noticia/lectura/voz, agenda posterior a la sesión) y escribe
-`guion-<fecha>-GE.md` y `datos-<fecha>-GE.csv`. Duración aceptada: 450-630 s. Las tarjetas de escenarios de tres líneas pasan solas a 58 caracteres y letra 18 (arreglo de Nabd del 11-nov).
+`guion-<fecha>-GE.md` y `datos-<fecha>-GE.csv`. Duración aceptada: 240-400 s (antes 450-630). Las tarjetas de escenarios de tres líneas pasan solas a 58 caracteres y letra 18 (arreglo de Nabd del 11-nov).
 
 **Longitud de la locución:** calibrado el 16-nov-2026 con el ejemplo del 9-nov y Azure de-DE-ConradNeural: 1.086 palabras dieron
-8:30 (510 s), unas **128 palabras por minuto** con pausas. Objetivo: **1.100-1.250 palabras** para 8:40-9:50.
+8:30 (510 s), unas **128 palabras por minuto** con pausas. Objetivo desde el 6-dic-2026: **600-680 palabras** para 4:45-5:30 (antes 1.100-1.250).
 
 ## Idioma y estilo (alemán)
 - Registro de noticiero económico (estilo Börse/Handelsblatt, frases cortas), tratamiento «Sie». Nada de anglicismos innecesarios,
@@ -85,7 +102,7 @@ las 8 grandes del Nasdaq 100 y las candidatas.
 3. Copiar la plantilla del día (`ejemplo-2026-11-09/`, sin mercado.json ni salidas; en `video.json` → `macro.europa` va la frase de Europa) a
    `ge/diario/<fecha>/`, poner el `mercado.json` y reescribir `video.json`, `info.json` y `short.json` (< 59 s; fecha en la primera escena).
 4. Subir `video.json` a `claude/ge-diario-<fecha>`: `voz-GE.yml` genera la voz (2-4 min); clonar la rama `voz-ge`.
-5. `AUD=<scratch> python3 make_video.py <dir> preview` (mirar TODOS los PNG), luego `AUD=<scratch> VOZ_DIR=<voz>/<fecha> python3 make_video.py <dir>`.
+5. `LOGOS_DIR=<clon de datos-extra-ge>/logos AUD=<scratch> python3 make_video.py <dir> preview` (mirar TODOS los PNG, también `prev_s_gancho.png`), luego `LOGOS_DIR=… AUD=<scratch> VOZ_DIR=<voz>/<fecha> python3 make_video.py <dir>`.
 6. `AUD=<scratch> VOZ_DIR=<voz>/<fecha> python3 make_short.py <dir>/<x>.json` para `short.json`, `short-2.json` y `short-3.json` (preview primero),
    y `LOGOS_DIR=<clon de datos-extra-ge>/logos python3 gen_meta.py <dir>` (mira la miniatura: logo correcto y cifra legible).
 7. `SCRATCH=<scratch> bash encolar.sh <dir>`: encola en `cola-ge/bolsa-<fecha>` y `-short` de `youtube-cola`; `youtube-GE.yml`
@@ -98,19 +115,24 @@ Plantilla con ejemplo real: `ejemplo-shorts-extra/` (`short-2.json`, `short-3.js
 
 | Short | Archivo | Sale | Contenido |
 |---|---|---|---|
-| 1 «Wall Street über Nacht» | `short.json` → `short-bolsa-<fecha>-GE.mp4` | con el vídeo (~07:00) | El de siempre: índices y tres puntos. YouTube, TikTok, Instagram y LinkedIn. |
+| 1 «Wall Street über Nacht» | `short.json` → `short-bolsa-<fecha>-GE.mp4` | con el vídeo (~07:00) | **Desde el 6-dic-2026, protagonizado por una acción**: la de la miniatura (escena `titulo` con esa acción, como en el Short 2; los índices pasan a una escena `cifra`/`kpis`). Solo un índice de protagonista si el día no tiene una acción clara. YouTube, TikTok, Instagram y LinkedIn. |
 | 2 «Aktie des Tages» | `short-2.json` → `short-2-bolsa-<fecha>-GE.mp4` | 12:15 Berlín | La acción más llamativa de las 5 del vídeo (no repetir la del Short 1 si hay otra con noticia): qué pasó, cifras, fuente. |
 | 3 «Die Marken für heute» | `short-3.json` → `short-3-bolsa-<fecha>-GE.mp4` | 15:05 Berlín (antes de la apertura de NY, 15:30) | Resistencia, 200-Tage-Linie (o GD 50) y soporte del S&P 500 o del Nasdaq 100 de `tecnico.py`, «berechnet»; escenarios solo como condiciones («Schließt der S&P 500 über …, dann liegt er …»), nunca previsiones. Sábados: «für Montag». |
 
 - `info.json` → `shorts_extra`: `[{"n": 2, "titulo": "… #Shorts" (≤ 100), "resumen", "tiktok", "hashtags", "tags"}, {"n": 3, …}]`.
   `gen_meta.py` escribe `meta-short<n>-<fecha>-GE.json` y `post-tiktok/instagram-short<n>-<fecha>-GE.txt` (enlazan al vídeo largo).
+- **Pregunta al público al final de cada Short (desde el 6-dic-2026):** en la escena `fin` de `short.json`, `short-2.json` y `short-3.json`
+  pon `"pregunta"` (≤ 2 líneas de ~32 caracteres, con «\n»; sale en dorado sobre el «▶ …») y di **la misma pregunta al principio de la `voz` de `fin`**,
+  seguida de «Schreiben Sie es in die Kommentare.». Preguntas abiertas sobre la noticia o la experiencia del espectador, nunca de compra o venta
+  ni de previsión de precio: «Haben Sie Oracle im Depot?», «Überrascht Sie der Absturz?», «Welche Aktie sollen wir uns morgen ansehen?».
+  Prohibido: «Kaufen oder verkaufen?», «Wo steht die Aktie in einem Jahr?». `make_short.py` avisa si falta.
 - La voz: `voz-GE.yml` genera con Azure las frases de `short*.json` (sube los tres JSON a la rama `claude/ge-diario-<fecha>` junto con `video.json`).
 - `encolar.sh` deja los Shorts 2 y 3 en `cola-ge-espera/bolsa-<fecha>-short<n>/` (rama `youtube-cola`) con `publicar.txt` (hora UTC).
   `cola-espera-GE.yml` (cada 20 min de 09 a 16 UTC) los pasa a `cola-ge/` a su hora, lanza `youtube-GE.yml` y luego `buffer-GE.yml`
   (TikTok e Instagram; sin LinkedIn ni X para no saturar). Con más de 8 h de retraso no se publican (`caducado.txt`).
 - **Límite de YouTube: nunca se pasa** (regla de Daniel, 24-nov-2026). `ge/cupo.py` cuenta las subidas del canal en 24 h (subidas + encoladas)
   con tope 9 y prioridades: **alta** (Tagesbericht + Short 1, serie de las 20 grandes) hasta 9, esperando hasta 3 h si no caben;
-  **media** (DAX, Charttechnik, calendario) hasta 7, y si no cabe ese día no se publica; **baja** (Shorts 2 y 3) hasta 5, y si no caben esperan
+  **media** (DAX, Charttechnik, calendario) hasta 7, y si no cabe ese día no se publica; **baja** (Shorts 2 y 3) hasta 6 (desde el 5-dic-2026; antes 5), y si no caben esperan
   y caducan a las 8 h. Todos los `encolar.sh` de `ge/` y `cola-espera-GE.yml` lo usan: no quites esa comprobación.
 
 ## Reglas (Alemania / UE)
@@ -139,9 +161,14 @@ deben decir **qué pasó y cuánto** en un vistazo.
   define un índice (p. ej. S&P 500 −3,7 % sin una acción clara), `nombre` «S&P 500», `logo` null (sale la insignia «S&P»), y `insignia` no hace falta.
   Logos: rama `datos-extra-ge` (`datos-extra-GE.yml`, cada domingo; ~900 de EE. UU.); si falta, sale una insignia con el ticker (no es un error).
   Nada de caras de personas (derechos de imagen; y nada de rostros hechos con IA).
-- **Título del vídeo** (≤ 100 caracteres; lo importante en los primeros ~50): `<Empresa o índice> <cifra>: <gancho> – <segundo dato> | Wall Street über Nacht (<d.m.>)` (nunca «heute»: el vídeo sale a la mañana siguiente).
-  Ej.: «Nvidia +31 %: Huang ist zurück – S&P 500 +4,7 % | Wall Street über Nacht (23.11.)». Días sin protagonista: «S&P 500 −3,7 %: Chip-Ausverkauf trifft den Nasdaq | Wall Street über Nacht (20.11.)».
-- **Título del Short**: gancho + cifra + pregunta o contraste, ≤ 70 caracteres más «#Shorts». Ej.: «Nvidia +31 % an einem Tag – was steckt dahinter? #Shorts».
+- **Título del vídeo** (≤ 100 caracteres; lo importante en los primeros ~50): `<Empresa> Aktie <cifra>: <gancho> – <segundo dato> | Wall Street über Nacht (<d.m.>)` (con `<Índice> <cifra>` si no hay empresa protagonista; nunca «heute»: el vídeo sale a la mañana siguiente).
+  Ej.: «Nvidia Aktie +31 %: Huang ist zurück – S&P 500 +4,7 % | Wall Street über Nacht (23.11.)». Días sin protagonista: «S&P 500 −3,7 %: Chip-Ausverkauf trifft den Nasdaq | Wall Street über Nacht (20.11.)».
+- **Título del Short**: «<Empresa> Aktie <cifra>» + pregunta o contraste, ≤ 70 caracteres más «#Shorts». Ej.: «Nvidia Aktie +31 % an einem Tag – was steckt dahinter? #Shorts».
+- **«<Empresa> Aktie» en el título (desde el 6-dic-2026, Daniel aprobó el plan de crecimiento):** YouTube Analytics muestra que la búsqueda trae vistas
+  con «bloom energy aktie», «broadcom aktie», «rheinmetall aktie», «oracle aktie»… Por eso los títulos del vídeo y de los tres Shorts empiezan, cuando el
+  protagonista es una empresa, por **«<Nombre corriente> Aktie <cifra>»** (sin guion: «Nvidia Aktie», no «Nvidia-Aktie»; «Alphabet Aktie», «Bloom Energy Aktie»).
+  Vídeo: «Nvidia Aktie −7,8 %: KI-Ausverkauf – US-Jobs −6.000 | Wall Street über Nacht (4.12.)». En `info.json` → `tags`, añade también
+  «<Empresa> Aktie» de las 5 acciones del vídeo. La primera frase de `resumen` (inicio de la descripción) nombra la acción protagonista con «Aktie».
 - **Serie de resultados**: `video.json` → `miniatura` con `cifra` (lo más llamativo: crecimiento o reacción de la acción), `gancho` («188,8 Mrd. $ Umsatz · Prognose angehoben»)
   y `chips` opcionales; título «Walmart: Umsatz +5,2 %, Prognose angehoben | Quartalszahlen erklärt».
 - Límites (MAR/WpHG y honestidad): cada cifra del título y la miniatura sale tal cual en el vídeo; nada de «Jetzt kaufen?», «Kursziel», «Geheimtipp»,
@@ -155,7 +182,7 @@ general**, nunca asesoría (ni de inversión ni fiscal), y todo cálculo propio 
   Sin `fx.json` de la sesión, el vídeo sale como antes (avisa en stderr).
 - **En la voz**: (1) en la primera acción, el precio también en euros («165 Dollar, umgerechnet rund 142 Euro»); (2) una frase en `s_macro`:
   «Für Anleger im Euroraum: Der Euro legte 0,5 Prozent zu, deshalb gewann der S&P 500 in Euro gerechnet nur 4,3 Prozent.» (o «… zusätzlich gewann», si el euro cae).
-  Unas 40 palabras más: recorta en otra sección para seguir en 1.100-1.250 palabras.
+  Unas 20-30 palabras: recorta en otra sección para seguir en 600-680 palabras.
 - **Impuestos y brókers, solo cuando encaje** (dividendos, splits, recompras, un ETF, una OPI, la serie de resultados con dividendo), como máximo una vez por vídeo
   y con «Allgemeine Information, keine Steuerberatung.». Datos permitidos (comprueba si cambian por ley):
   · Deutschland: Abgeltungsteuer 25 % + Solidaritätszuschlag (5,5 % davon) = 26,375 %, ggf. Kirchensteuer; Sparerpauschbetrag 1.000 € (2.000 € bei Zusammenveranlagung).

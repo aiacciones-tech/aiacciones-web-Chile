@@ -1,0 +1,58 @@
+{
+ "cabecera": "Aktie des Tages · 3. Dezember 2026",
+ "out": "short-2-bolsa-2026-12-03-GE.mp4",
+ "fuente": "Quellen: TradingView\nund Unusual Whales (3. Dezember 2026).",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "kicker": "Aktie des Tages · Wall Street",
+   "fecha": "Do., 3. Dezember 2026",
+   "indices": [
+    [
+     "Biogen",
+     "+18,68 %",
+     "308,18 $",
+     "teal"
+    ]
+   ],
+   "pregunta": "Erfolg bei Lupus",
+   "voz": "Die Aktie des Tages an der Wall Street, Donnerstag, 3. Dezember: Biogen."
+  },
+  {
+   "tipo": "cifra",
+   "n": 1,
+   "label": "Was ist passiert?",
+   "big": "+18,68 %",
+   "delta": "Bester Wert im S&P 500",
+   "color": "teal",
+   "nota": "Laut Unusual Whales: Litifilimab\nerreicht Hauptziel bei Hautlupus.",
+   "voz": "Eins. Biogen steigt um 18,7 Prozent. Laut Unusual Whales erreichte das Mittel Litifilimab in einer späten Studie zu Hautlupus sein Hauptziel."
+  },
+  {
+   "tipo": "kpis",
+   "n": 2,
+   "label": "Die Studien",
+   "items": [
+    [
+     "1",
+     "Studie erfolgreich",
+     "teal"
+    ],
+    [
+     "2",
+     "Studien verfehlt",
+     "neg"
+    ]
+   ],
+   "nota": "Unusual Whales (3. Dezember 2026).\nDas sind Daten, keine Kauf- oder Verkaufssignale.",
+   "voz": "Zwei. Die zwei Studien zum systemischen Lupus verfehlten dagegen ihr Hauptziel."
+  },
+  {
+   "tipo": "fin",
+   "nombre": "Wall Street auf Deutsch",
+   "titular": "Jeden Morgen:\nDer Tagesbericht",
+   "cta": "Das ganze Video auf dem Kanal",
+   "voz": "Den ganzen Tagesbericht finden Sie auf unserem Kanal. Keine Anlageberatung."
+  }
+ ]
+}

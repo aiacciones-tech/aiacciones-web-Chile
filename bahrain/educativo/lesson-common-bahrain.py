@@ -62,6 +62,28 @@ def voz_frases(texto, wav_dir, gap=0.28):
     return np.concatenate(out[:-1]), sr, marcas
 
 
+def sma(cierres, n):
+    """Simple moving average of n sessions over the closes (NaN until there are n closes). Computed by the channel («محسوب»)."""
+    c = np.asarray(cierres, dtype=float); o = np.full(len(c), np.nan)
+    if len(c) >= n: o[n - 1:] = np.convolve(c, np.ones(n) / n, "valid")
+    return o
+
+
+COL_MEDIAS = {20: "#C792EA", 50: "#6FB6F5", 100: "#F2A65A", 200: "#E3C45E"}
+
+
+def medias_rango(velas, V, medias):
+    """For each moving average of a scene ({n, texto?, color?}), its values on the candles V (a contiguous slice of velas)."""
+    if not medias: return []
+    i0 = next(k for k, v in enumerate(velas) if v["t"] == V[0]["t"]); c = [v["c"] for v in velas]
+    out = []
+    for m in medias:
+        n = m["n"] if isinstance(m, dict) else int(m); m = m if isinstance(m, dict) else {}
+        out.append({"n": n, "texto": m.get("texto", f"متوسط {n} جلسة"), "color": col(m.get("color", COL_MEDIAS.get(n, "#9DB5AA"))),
+                    "y": sma(c, n)[i0:i0 + len(V)]})
+    return out
+
+
 def tira_texto(s, color, fs, H, w="bold"):
     """RGBA image of one line of text (Arabic, joined letters, RTL) cut to its width, for the subtitles."""
     W_ = max(400, int(len(str(s)) * fs * 1.2) + 160)

@@ -24,6 +24,10 @@ y los Shorts extra del diario a las 12:15 y 15:05: el DAX de la tarde no choca c
 4. `kpis` 3 «Charttechnik DAX»: RSI 14, distancia a la 200-Tage-Linie y al Rekordhoch (de `dax.py`, «berechnet»). Nota: «Das sind Daten, keine Kauf- oder Verkaufssignale.»
 5. `fin`: `titular` breve (p. ej. «Morgen früh:\nWall Street») y `cta` «Tagesbericht vor Börsenstart» (máx. ~28 caracteres o se corta; notas de 40 caracteres por línea como mucho). Voz: «Den Tagesbericht zur Wall Street
    gibt es morgen früh auf unserem Kanal. Keine Anlageberatung.» (Viernes: «am Samstagmorgen».)
+   **Desde el 6-dic-2026:** además `"pregunta"` en `fin` (≤ 2 líneas de ~32 caracteres) y la voz de `fin` empieza por esa pregunta y
+   «Schreiben Sie es in die Kommentare.», p. ej. «Überrascht Sie das Rheinmetall-Plus?». Nunca preguntas de compra/venta ni de previsión
+   (reglas en `ge/diario/CLAUDE.md`, «Shorts extra»). Recorta otra frase para seguir en 59 s. Títulos con «<Empresa> Aktie» cuando el gancho
+   sea una acción («Rheinmetall Aktie +4,6 %: Bundeswehr-Auftrag – DAX +0,4 %»).
 Unas 95-115 palabras de voz en total (Azure ≈ 128 palabras/min más pausas). `make_short.py` corta si pasa de 59 s.
 Campos extra de `short.json` para `meta_dax.py`: `fecha` (ISO), `titulo_yt` (≤ 90 caracteres, p. ej. «DAX schließt 0,9 % tiefer: Rheinmetall vorn, SAP schwach»),
 `resumen`, `claves` (3-4), `tags` (empresas citadas) y `fuente`.

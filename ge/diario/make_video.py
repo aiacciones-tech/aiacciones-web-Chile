@@ -1,4 +1,4 @@
-# Vídeo diario largo (8-10 min) en alemán de Wall Street para Wall Street auf Deutsch (portado de nabd/diario/make_video.py):
+# Vídeo diario (~5 min desde el 6-dic-2026; antes 8-10) en alemán de Wall Street para Wall Street auf Deutsch (portado de nabd/diario/make_video.py):
 # 8 secciones (Einstieg, die großen Indizes, Sektoren, fünf Aktien, Makro, Charttechnik mit Szenarien, Termine und Fazit mit Telegram),
 # ticker inferior con cotizaciones y titulares, y subtítulos alemanes frase a frase. 1080p, de izquierda a derecha, logo arriba a la derecha.
 # Voz: Azure de-DE-ConradNeural si VOZ_DIR tiene sus wav (voz-GE.yml); si no, Piper de_DE-thorsten.
@@ -14,7 +14,7 @@ from tecnico import calc, accion, INDICE, INDICE_CORTO, MESES, DIAS, TZ, BERLIN,
 DIR = os.path.abspath(sys.argv[1]); PREVIEW = len(sys.argv) > 2 and sys.argv[2] == "preview"
 W, H, FPS = 1920, 1080, 30
 AUD = os.environ.get("AUD", "aud")
-MIN_S, MAX_S = 450, 630   # duración: entre 7:30 y 10:30 (objetivo 8-10 minutos)
+MIN_S, MAX_S = 240, 400   # duración: entre 4:00 y 6:40 (objetivo ~5 minutos, Daniel 5-dic-2026; antes 450-630)
 M = json.load(open(f"{DIR}/mercado.json")); VJ = json.load(open(f"{DIR}/video.json"))
 R, A = calc(M, VJ.get("nombres")); NYZ = ZoneInfo("America/New_York"); FECHA = dt.date.fromisoformat(R["fecha"]); FECHA_TXT = fecha_de(FECHA)
 # «Deutscher Blick» (24-nov-2026): EUR/USD al cierre de Nueva York (<día>/fx.json de la rama datos-extra-ge). Sin él, el vídeo sale como antes.
@@ -403,13 +403,41 @@ def s_fin(t):
     return with_logo(to_arr(f), LGB, x=W - 230 - 110, y=70)
 
 
+# ---------- 0. Gancho (desde el 6-dic-2026) ----------
+# Analytics (5-dic): la gente se iba del Tagesbericht a los 30-45 s. El vídeo abre ahora con la miniatura (misma cifra y logo que vio
+# el espectador al hacer clic) y una frase de gancho en la voz (video.json → voz.s_gancho, 6-10 s). Sin voz.s_gancho, no hay escena.
+_GANCHO = {}
+def s_gancho(t):
+    if "img" not in _GANCHO:
+        I = json.load(open(f"{DIR}/info.json")) if os.path.exists(f"{DIR}/info.json") else {}
+        th = I.get("miniatura") or {}
+        img = None
+        if th.get("cifra"):
+            import miniatura as MN
+            y_, m_, d_ = R["fecha"].split("-"); p = os.path.join(AUD, "gancho-miniatura.png"); os.makedirs(AUD, exist_ok=True)
+            MN.miniatura(p, th.get("etiqueta", f"DER TAGESBERICHT · {d_}.{m_}.{y_}"), th["nombre"], th["cifra"], th.get("color"),
+                         th.get("gancho", ""), th.get("logo"), [tuple(x) for x in th.get("indices", [])])
+            img = Image.open(p).convert("RGB").resize((W, H), Image.LANCZOS)
+        _GANCHO["img"] = img
+    img = _GANCHO["img"]
+    if img is None:   # sin miniatura con cifra: el titular en grande
+        f = fig(W, H); a = ease(t / 0.4)
+        T(f, 0.06, 0.62, MARCA + " · " + PROGRAMA, GOLD, 30, "bold", alpha=a)
+        T(f, 0.06, 0.50, "\n".join(textwrap.wrap(VJ.get("titular", ""), 32)), FG, 64, "bold", alpha=a, va="top", linespacing=1.1)
+        return to_arr(f)
+    z = 1.0 + 0.05 * min(1.0, t / 8.0)   # zoom lento
+    w, h = int(W * z), int(H * z); im = img.resize((w, h), Image.BILINEAR)
+    x0, y0 = (w - W) // 2, (h - H) // 2
+    return np.asarray(im.crop((x0, y0, x0 + W, y0 + H)))
+
+
 # ---------- Secuencia ----------
-ESC = [("s_title", 1, s_title), ("s_indices", 2, s_indices), ("s_grandes", 2, s_grandes), ("s_news", 2, s_news), ("s_sectores", 3, s_sectores)]
+ESC = ([("s_gancho", 1, s_gancho)] if (VJ.get("voz") or {}).get("s_gancho") else []) + [("s_title", 1, s_title), ("s_indices", 2, s_indices), ("s_grandes", 2, s_grandes), ("s_news", 2, s_news), ("s_sectores", 3, s_sectores)]
 ESC += [(f"s_accion_{i + 1}", 4, (lambda t, i=i: s_accion(i, t))) for i in range(len(VJ.get("acciones", [])))]
 ESC += [("s_macro", 5, s_macro), ("s_tech_spx", 6, lambda t: s_tech("spx", t)), ("s_esc_spx", 6, lambda t: s_esc("spx", t)),
         ("s_tech_ndx", 6, lambda t: s_tech("ndx", t)), ("s_esc_ndx", 6, lambda t: s_esc("ndx", t)), ("s_agenda", 7, s_agenda), ("s_fin", 8, s_fin)]
-BIG = {"s_title", "s_fin"}
-VISUAL = {"s_title": "Título del programa y fecha, cierre del S&P 500 y curva intradía, Nasdaq 100, Dow Jones y Russell 2000",
+BIG = {"s_gancho", "s_title", "s_fin"}
+VISUAL = {"s_gancho": "Miniatura del vídeo (cifra grande y logo) con zoom lento: el gancho", "s_title": "Título del programa y fecha, cierre del S&P 500 y curva intradía, Nasdaq 100, Dow Jones y Russell 2000",
           "s_indices": "Tabla comparativa animada: cierre, día, semana, distancia al máximo, a la 200-Tage-Linie y tendencia",
           "s_grandes": "Barras: grandes del Nasdaq 100 y aportación en puntos de los valores del Dow Jones", "s_news": "Noticias principales y motivos del movimiento con fuentes",
           "s_sectores": "Barras del día de los seis ETF sectoriales con la semana", "s_macro": "Tarjetas con línea de 15 sesiones y franja de Europa (DAX, Euro Stoxx 50)",
@@ -453,6 +481,7 @@ def control():
         except (KeyError, IndexError): err.append(f"falta la locución de {nombre}")
     for row in VJ.get("agenda", {}).get("filas", []):
         if re.match(r"\d{4}-\d{2}-\d{2}$", row[0]) and dt.date.fromisoformat(row[0]) <= FECHA: err.append(f"agenda: {row[0]} no es posterior a la sesión")
+    if not (VJ.get("voz") or {}).get("s_gancho"): aviso.append("sin voz.s_gancho: el vídeo empieza sin la escena de gancho (ver «Tagesbericht de ~5 minutos» en CLAUDE.md)")
     for x in aviso: print("aviso:", x)
     if err: sys.exit("CONTROL DE CALIDAD:\n- " + "\n- ".join(err))
 

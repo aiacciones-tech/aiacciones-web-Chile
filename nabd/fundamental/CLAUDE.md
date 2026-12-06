@@ -32,7 +32,7 @@ Plan de 10 temas en `plan.json` (empresa sugerida, se puede cambiar si otra ense
   `cascada` (pasos [{t, v, tipo total|resta|suma}], de derecha a izquierda), `barras` (categorias, series), `kpis` (≤4 {big, label, sub, color}),
   `formula` (formula, ejemplo [[texto, resultado]], nota ≤110 caracteres), `fin` (claves ≤4, siguiente). `capitulo` = capítulo de YouTube y tramo de la barra.
 - `.github/workflows/datos-fundamental-Nabd.yml`: al subir `video.json` a una rama `claude/**` pide a TradingView las cifras (`datos_fundamental.py`,
-  ~3 min, se congelan; series anuales `_fy_h`) y descarga los `documentos` (`docs_fundamental.py`) a `<base>/` de la rama `datos-fundamental-nabd`.
+  ~3 min por empresa, se congelan; series anuales `_fy_h`; si TradingView limita la frecuencia y rechaza una empresa, relanzar el workflow solo vuelve a pedir esa) y descarga los `documentos` (`docs_fundamental.py`) a `<base>/` de la rama `datos-fundamental-nabd`.
 - Voz: `voz-Nabd.yml` (workflow_dispatch, modo=generar, fecha=`nabd/fundamental/capitulos/<base>`, avatar=no) → `<base>/` de la rama `voz-nabd`
   (`nabd/diario/voz_frases.py` lee las `escenas`). Esa rama la reescribe cada ejecución (también el diario desde las 21:47 UTC y la serie 20):
   si al clonarla falta tu carpeta, vuelve a lanzarlo. Solo pide a Azure las frases nuevas.

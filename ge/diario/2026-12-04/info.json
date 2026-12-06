@@ -1,0 +1,103 @@
+{
+ "fecha": "2026-12-04",
+ "fecha_txt": "Freitag, 4. Dezember 2026",
+ "elaborado": "5. Dezember 2026, 06:00 Uhr",
+ "titulo": "Nvidia −7,8 %: KI-Ausverkauf – US-Jobs überraschend −6.000 | Wall Street über Nacht (4.12.)",
+ "titulo_short": "Nvidia −8 %, Jobs im Minus – was ist los? #Shorts",
+ "resumen": "Der S&P 500 schloss am Freitag, 4. Dezember 2026, bei 7.297,07 Punkten (−1,47 %; −108,91 Punkte). Der Nasdaq Composite fiel um 2,37 % auf 24.186,78, der Nasdaq 100 um 2,59 % auf 26.895,39. Der Dow Jones verlor 0,77 % auf 50.760,79, der Russell 2000 0,21 % auf 2.772,90.",
+ "claves": [
+  "KI-Ausverkauf: Laut Forbes und Unusual Whales berichtete das Wall Street Journal, dass OpenAI seine internen Umsatzziele für das vierte Quartal verfehlt (aufs Jahr gerechnet rund 50 Mrd. Dollar Ende November, Forbes). Laut Semafor (via Unusual Whales) dürfte Nvidia seinen Quartalsbericht an die SEC verspätet einreichen.",
+  "Nvidia −7,81 %, AMD −8,01 %, Broadcom −7,82 %, Oracle −9,44 % (laut Forbes tiefster Stand seit Mai 2023), Microsoft −3,66 %. Fortinet +8,31 % (laut Unusual Whales von Scotiabank hochgestuft).",
+  "Arbeitsmarkt (BLS): −6.000 Stellen im November (erwartet +86.000 laut StockAnalysis), Arbeitslosenquote 4,0 %, Stundenlöhne +0,2 %. Laut Unusual Whales wird weiter eine Fed-Zinserhöhung am 9. Dezember erwartet.",
+  "Markt: Rendite 10-jähriger US-Anleihen 5,02 % (−7,7 Basispunkte); DXY 104,94; VIX 21,66 (+17,4 %); WTI 83,08 Dollar (−1,5 %); Gold 3.795 Dollar (+1,6 %). EUR/USD 1,0827 (+0,09 %); S&P 500 in Euro −1,56 % (berechnet). DAX +0,40 %, Euro Stoxx 50 −0,31 %.",
+  "Charttechnik S&P 500 (berechnet): unter 200-Tage-Linie (7.367) und 20-Tage-Linie (7.358), RSI 14 bei 44,7. Im S&P 500 stiegen 274 Werte, 222 fielen. Das sind Daten, keine Kauf- oder Verkaufssignale.",
+  "Termine: Mittwoch, 9. Dezember, Fed-Zinsentscheid (14 Uhr New Yorker Zeit, 20 Uhr deutscher Zeit) und Broadcom-Zahlen; Donnerstag, 10. Dezember, Verbraucherpreise (8:30 Uhr) und Costco."
+ ],
+ "claves_cortas": [
+  "Nvidia −7,8 %",
+  "Jobs −6.000",
+  "Oracle unter 100 $"
+ ],
+ "linkedin": {
+  "datos": [
+   "S&P 500 7.297,07 (−1,47 %)",
+   "Nasdaq 100 −2,59 %, Dow Jones −0,77 %",
+   "Nvidia −7,81 %, Oracle −9,44 %",
+   "US-Arbeitsmarkt: −6.000 Stellen im November"
+  ],
+  "conclusion": "KI-Schwergewichte unter Druck, doch die Mehrheit der Aktien steigt; am Mittwoch entscheidet die Fed."
+ },
+ "fuentes": "TradingView; Forbes; Unusual Whales; StockAnalysis; BLS; NYSE",
+ "x": "Wall Street über Nacht (4.12.):\nS&P 500 7.297,07 (−1,47 %)\nNasdaq 100 −2,59 %, Dow −0,77 %\nNvidia −7,8 %, Oracle −9,4 %",
+ "tiktok": "Wall Street am Freitag, 4. Dezember 2026: Ausverkauf bei KI-Werten. Drei Punkte: Nvidia, der Arbeitsmarktbericht und die Marktbreite.",
+ "hashtags": "#WallStreet #Börse #Aktien #SP500 #Nvidia #Arbeitsmarkt #Börsennews",
+ "hashtags_short": "#WallStreet #Börse #Aktien #Nvidia #Shorts",
+ "tags": [
+  "Wall Street",
+  "US-Börse",
+  "Aktien",
+  "S&P 500",
+  "Nasdaq",
+  "Dow Jones",
+  "Nvidia",
+  "OpenAI",
+  "Oracle",
+  "Broadcom",
+  "AMD",
+  "Fortinet",
+  "Microsoft",
+  "Arbeitsmarktbericht",
+  "Fed",
+  "Charttechnik",
+  "Börsennews",
+  "Wall Street auf Deutsch",
+  "Der Tagesbericht",
+  "Wall Street über Nacht"
+ ],
+ "miniatura": {
+  "nombre": "Nvidia",
+  "cifra": "−7,8 %",
+  "logo": "NVDA",
+  "gancho": "KI-Ausverkauf",
+  "indices": [
+   [
+    "S&P 500",
+    "−1,47 %",
+    null
+   ],
+   [
+    "Nasdaq 100",
+    "−2,59 %",
+    null
+   ]
+  ]
+ },
+ "shorts_extra": [
+  {
+   "n": 2,
+   "titulo": "Oracle −9,4 %: unter 100 Dollar #Shorts",
+   "resumen": "Die Aktie des Tages an der Wall Street am 4. Dezember 2026: Oracle fällt um 9,44 Prozent auf 97,52 Dollar, laut Forbes der tiefste Stand seit Mai 2023. Auslöser war ein Bericht des Wall Street Journal (laut Forbes), wonach OpenAI seine Umsatzziele verfehlt.",
+   "tiktok": "Aktie des Tages (Wall Street, 4. Dezember 2026): Oracle −9,44 % auf 97,52 $, laut Forbes tiefster Stand seit Mai 2023. Zahlen am 14. Dezember.",
+   "hashtags": "#Oracle #OpenAI #WallStreet #Aktien #Shorts",
+   "tags": [
+    "Oracle",
+    "ORCL",
+    "OpenAI",
+    "Aktie des Tages"
+   ]
+  },
+  {
+   "n": 3,
+   "titulo": "S&P 500: die Marken für Montag (7. Dezember 2026) #Shorts",
+   "resumen": "Für die Sitzung am Montag: 200-Tage-Linie, 20-Tage-Linie und Unterstützung im S&P 500, berechnet aus den Schlusskursen bis zum 4. Dezember 2026.",
+   "tiktok": "S&P 500 vor der Sitzung am Montag: 200-Tage-Linie 7.367, 20-Tage-Linie 7.358, Unterstützung 7.269 (berechnet, Schluss 4. Dezember). Daten, keine Signale.",
+   "hashtags": "#SP500 #Charttechnik #WallStreet #Börse #Shorts",
+   "tags": [
+    "S&P 500",
+    "Charttechnik",
+    "Unterstützung",
+    "200-Tage-Linie"
+   ]
+  }
+ ]
+}

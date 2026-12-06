@@ -78,10 +78,13 @@ DIVIDENDOS = [
      "ex": "2026-11-20", "pago": "2026-12-10",
      "fuente": "Merlin Properties, dividendo a cuenta 2026 (CNMV, 12-nov-2026)",
      "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b307a6e46-0305-42c3-ab72-10e6a93a2537%7d"},
+    {"ticker": "FER", "importe": "0,835 €", "tipo": "Segundo dividendo flexible 2026 (scrip): en acciones nuevas o venta de derechos a Ferrovial",
+     "ex": "2026-11-05", "pago": "2026-12-10",
+     "fuente": "Ferrovial, resultados de 9M 2026 (calendario) y comunicación de la ratio y acciones a entregar (CNMV, 3-dic-2026); Europa Press vía PressDigital (3-nov-2026)",
+     "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7bec5b8225-5deb-4c60-a299-3d48b24b0cc2%7d"},
 ]
 
 # Dividendos que la empresa ha anunciado sin importe o sin fecha todavía (texto de su última comunicación).
 POR_ANUNCIAR = [
     ("ENG", "Dividendo de 1 € por acción con cargo a 2026; falta el calendario del pago a cuenta.", "Enagás, resultados de 9M 2026"),
-    ("FER", "Nuevo dividendo flexible (scrip) de 600 M€: el importe por acción se conocerá el 3-nov, ex-dividendo el 5-nov y pago desde el 10-dic de 2026.", "Ferrovial, resultados de 9M 2026"),
 ]

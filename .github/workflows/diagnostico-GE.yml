@@ -1,0 +1,48 @@
+# Diagnóstico de crecimiento del canal Wall Street auf Deutsch (YouTube Data + Analytics API, solo lectura) con ge/diagnostico/diagnostico-GE.py.
+# Guarda diagnostico-GE.json en la rama estadisticas-ge (diagnosticos/AAAA-MM-DD/) y el resumen en la ejecución.
+# Solo lee: no cambia ningún video ni la cadena de publicación.
+name: Diagnóstico del canal (Wall Street auf Deutsch)
+concurrency: diagnostico-ge
+# Corre los lunes 06:30 UTC para seguir la evolución semana a semana.
+on:
+  schedule:
+    - cron: '30 6 * * 1'
+  push:   # para probarlo desde la rama del PR antes de fusionar
+    branches: ['claude/project-thread-0949o1']
+    paths: ['ge/diagnostico/**']
+  workflow_dispatch:
+    inputs:
+      dias:
+        description: "Días que cubre el diagnóstico"
+        default: "60"
+permissions:
+  contents: write
+jobs:
+  diagnostico:
+    runs-on: ubuntu-latest
+    env:
+      YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID_GE || secrets.YT_NABD_CLIENT_ID || secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET_GE || secrets.YT_NABD_CLIENT_SECRET || secrets.YT_CLIENT_SECRET }}
+      YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN_GE }}
+      DIAS: ${{ inputs.dias || '60' }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Traer la rama estadisticas-ge
+        run: |
+          if git fetch --depth 1 origin estadisticas-ge; then
+            git worktree add informes FETCH_HEAD && git -C informes checkout -B estadisticas-ge
+          else
+            git worktree add --orphan -b estadisticas-ge informes
+          fi
+      - name: Generar el diagnóstico
+        run: python3 ge/diagnostico/diagnostico-GE.py "informes/diagnosticos/$(date -u +%F)" | tee -a "$GITHUB_STEP_SUMMARY" "informes/resumen.md"
+      - name: Guardar en la rama estadisticas-ge
+        run: |
+          mv informes/resumen.md "informes/diagnosticos/$(date -u +%F)/resumen.md"
+          cd informes
+          git config user.name "aiacciones-bot"
+          git config user.email "aiacciones-bot@users.noreply.github.com"
+          git add diagnosticos
+          git diff --cached --quiet && exit 0
+          git commit -m "Diagnóstico GE $(date -u +%F)"
+          for i in 1 2 3; do git push origin estadisticas-ge && exit 0; sleep 5; git pull --rebase -q origin estadisticas-ge; done; exit 1

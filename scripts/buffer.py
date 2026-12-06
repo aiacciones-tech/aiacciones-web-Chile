@@ -435,8 +435,20 @@ def programar(base):
             # todo post de Chile lleva la web (en TikTok/Instagram no es clicable, pero se ve)
             texto += "\n\nFicha completa en aiacciones.cl"
         con_short = bool(r.get("video_short") and slug.endswith("-short"))
-        if pais == "chile" and (red == "tiktok" or con_short) and CANAL_CL.lower() not in texto.lower():
-            # todo video de Chile en TikTok lleva el enlace al canal de YouTube (Daniel, 6-nov-2026)
+        if pais == "chile" and red == "tiktok":
+            # TikTok Chile: sin URLs (5-dic-2026). Con "youtube.com/..." y "aiacciones.cl/acciones/..." los 36 videos de
+            # nov-dic tuvieron 0 vistas, mientras España (mención simple, sin URL) tenía ~100 por video.
+            texto = re.sub(r"\n?▶️ Video completo en YouTube: \S+", "", texto)
+            texto = re.sub(r"(?:https?://)?(?:www\.)?youtube\.com/\S*", "", texto)
+            texto = re.sub(r"\n?Ficha completa en aiacciones\.cl\S*", "", texto)
+            texto = re.sub(r"aiacciones\.cl/\S+", "aiacciones.cl", texto)
+            texto = re.sub(r"\n{3,}", "\n\n", texto).strip()
+            if "@aiaccioneschile" not in texto:
+                linea = "Análisis completo en YouTube (@aiaccioneschile) y en aiacciones.cl."
+                i = texto.find("Contenido informativo")
+                texto = (texto[:i].rstrip() + "\n\n" + linea + "\n\n" + texto[i:]) if i > 0 else texto + "\n\n" + linea
+        elif pais == "chile" and con_short and CANAL_CL.lower() not in texto.lower():
+            # todo Short de Chile lleva el enlace al canal de YouTube (Daniel, 6-nov-2026)
             texto += f"\n▶️ Video completo en YouTube: {CANAL_CL}"
         canal_yt = PROPIOS[pais][1] if pais in PROPIOS else None
         if canal_yt and canal_yt.lower() not in texto.lower():

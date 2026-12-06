@@ -1,0 +1,21 @@
+# Descripción e idioma del canal Wall Street auf Deutsch (ge/canal/descripcion.txt) con ge/canal/descripcion-GE.py.
+# Corre al cambiar descripcion.txt (en main o en la rama del PR del plan de crecimiento) o a mano. La descripción anterior queda en el log.
+name: Descripción del canal (Wall Street auf Deutsch)
+concurrency: youtube-ge
+on:
+  push:
+    branches: [main, 'claude/project-thread-0949o1']
+    paths: ['ge/canal/descripcion.txt']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  canal:
+    runs-on: ubuntu-latest
+    env:
+      YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID_GE || secrets.YT_NABD_CLIENT_ID || secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET_GE || secrets.YT_NABD_CLIENT_SECRET || secrets.YT_CLIENT_SECRET }}
+      YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN_GE }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 ge/canal/descripcion-GE.py

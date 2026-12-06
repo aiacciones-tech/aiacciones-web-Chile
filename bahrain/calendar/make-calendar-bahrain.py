@@ -156,7 +156,7 @@ def main():
             d = max(3.0, len(sl["voice"]) / 14.0)
             subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "lavfi", "-i", "anullsrc=r=24000:cl=mono", "-t", f"{d:.2f}", wav], check=True)
         elif piper:
-            subprocess.run([sys.executable, "-m", "piper", "-m", PIPER_VOICE, "-f", wav, "--length-scale", "0.95"],
+            subprocess.run([sys.executable, "-m", "piper", "-m", PIPER_VOICE, "-f", wav, "--length-scale", os.environ.get("LENGTH_SCALE", "0.9")],
                            input=sl["voice"].encode(), check=True, capture_output=True)
         else:
             shutil.copy(os.path.join(vd, clave(sl["voice"]) + ".wav"), wav)

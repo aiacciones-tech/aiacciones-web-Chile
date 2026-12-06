@@ -4,8 +4,8 @@ Cada día hábil, después del cierre (17:35 en Madrid): un vídeo de hasta 5 mi
 con posts en X, LinkedIn, TikTok, Instagram y Telegram. Formato aprobado por Daniel el 7-nov-2026.
 
 ## Guion (11 escenas, `make_video.py`)
-1. **Apertura** (`s_title`): fecha de la sesión EN GRANDE, cierre, variación en % y puntos, curva intradía. La voz da ya la conclusión (≤45 palabras).
-2. **Noticias del día** (`s_news`): 3-4 noticias con fuente (CNMV, resultados, operaciones, BCE/macro).
+1. **Apertura** (`s_title`): fecha de la sesión EN GRANDE, cierre, variación en % y puntos, curva intradía y **3 cifras clave** (`cifras`). La voz dice el cierre y esas 3 cifras en ~10 s (≤35 palabras).
+2. **Noticias del día** (`s_news`): como mucho 3 noticias con fuente (CNMV, resultados, operaciones, BCE/macro), voz ≤70 palabras.
 3. **Por qué se movió** (`s_fact`): bolsas del mundo + 4 factores (Wall Street, macro, bancos centrales, bono/prima, euro, petróleo).
 4. **Valores** (`s_movers`): 5 que más suben y 5 que más bajan (automático) con motivo de la prensa. Sin motivo publicado: "sin noticia concreta en prensa"; nunca se inventa.
 5. **Técnico 1** (`s_tech1`): velas de 6 meses, medias de 50 y 200 sesiones, soportes y resistencias.
@@ -36,8 +36,11 @@ Locución: unas 700-750 palabras en total (máx. 300 s; la de ejemplo da 4:15). 
 Dependencias: voz neuronal en GitHub Actions (`voz_neural.py`, edge-tts); de reserva, `pip install piper-tts matplotlib imageio-ffmpeg pillow numpy`; voz Piper `es_ES-davefx-medium` (variable `VOICE`), logo (`LOGO`).
 
 ## Crecimiento del canal (Daniel, 24-nov-2026; detalles en `espana/crecimiento-youtube.md`)
-- **Primeros 15 segundos:** la locución de `s_title` es la conclusión del día: qué pasó (cifra), por qué (la causa principal) y el dato
-  técnico clave, en **≤45 palabras** y sin «veamos por qué». `make_video.py` se para si no. La primera escena del Short, igual.
+- **Arranque corto (Daniel, 5-dic-2026; sustituye a «15 segundos/45 palabras»):** la locución de `s_title` da el cierre y 3 cifras clave
+  en unos 10 s (**≤35 palabras**, sin «veamos por qué»), y `video.json` lleva `cifras`: 3 pares [cifra, qué es] que salen en pantalla
+  (p. ej. el valor que más mueve el índice, el factor externo del día y el nivel técnico clave; no repitas la variación del IBEX, que ya
+  está en grande). Noticias: **≤3** y voz **≤70 palabras**. `make_video.py` se para si no se cumple. Motivo: en el diario del 1-dic la
+  audiencia caía al 46 % en el primer cuarto del vídeo. La primera escena del Short sigue dando la conclusión (cifra + causa).
 - **Título:** la cifra clave (la variación del IBEX, `miniatura.big`) en los primeros 45 caracteres; `gen_meta.py` lo comprueba.
 - **Prueba A/B:** `info.miniatura.gancho` (2-4 palabras, p. ej. «La banca tira») e `info.titulo_b` (opcional: el gancho delante, la cifra
   en los primeros 45 caracteres, la fecha al final). `gen_meta.py` hace `miniatura-youtube-b.png` y `ab.json`; `ab-espana.yml` las alterna.

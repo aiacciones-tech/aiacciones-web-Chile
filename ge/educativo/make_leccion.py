@@ -151,8 +151,8 @@ def medias(e):
 
 def s_grafico(i, e, t):
     f = base(i, e["kicker"], e["titulo"]); V = _rango(e); n = len(V)
-    vol = e.get("volumen", True)
-    ax = f.add_axes([0.06, 0.325 if vol else 0.24, 0.80, 0.445 if vol else 0.53]); clean(ax)
+    vol = e.get("volumen", True); vg = vol and e.get("vol_grande")   # vol_grande: panel de volumen alto (lección de volumen)
+    ax = f.add_axes([0.06, 0.445, 0.80, 0.325] if vg else [0.06, 0.325 if vol else 0.24, 0.80, 0.445 if vol else 0.53]); clean(ax)
     rev = n if not e.get("animar_velas") else max(2, int(n * ease(t * 1.15)))
     o = np.array([v["o"] for v in V]); hi = np.array([v["h"] for v in V]); lo = np.array([v["l"] for v in V]); c = np.array([v["c"] for v in V])
     up = c >= o; xs = np.arange(n); wd = 0.65 if n < 160 else 0.75
@@ -224,12 +224,28 @@ def s_grafico(i, e, t):
     step = 1 if len(tk) <= 8 else 2
     ax.set_xticks([p[0] for p in tk[::step]], [p[1] for p in tk[::step]] if not vol else [])
     if vol:
-        av = f.add_axes([0.06, 0.235, 0.80, 0.08]); clean(av)
+        av = f.add_axes([0.06, 0.235, 0.80, 0.19 if vg else 0.08]); clean(av)
         vv = np.array([v["v"] or 0 for v in V]) / 1e6
         av.bar(xs[:rev], vv[:rev], color=[TEAL if u else NEG for u in up[:rev]], width=wd, alpha=0.55)
-        av.set_xlim(ax.get_xlim()); av.set_yticks([]); av.set_ylim(0, vv.max() * 1.1)
+        vtop = vv.max() * (1.32 if e.get("vol_marcas") else 1.1)
+        av.set_xlim(ax.get_xlim()); av.set_yticks([]); av.set_ylim(0, vtop)
         av.set_xticks([p[0] for p in tk[::step]], [p[1] for p in tk[::step]]); av.tick_params(labelsize=15)
-        T(f, 0.86, 0.318, "Handelsvolumen", MUTED, 14, ha="right")
+        mv = None
+        if e.get("vol_media"):   # media móvil simple del volumen (berechnet), con las sesiones previas
+            S_, a0, b0 = _rango(e, True); m = e["vol_media"]; va_ = np.array([v["v"] or 0 for v in S_], float) / 1e6
+            cs = np.cumsum(np.insert(va_, 0, 0)); mv = np.full(len(va_), np.nan); mv[m - 1:] = (cs[m:] - cs[:-m]) / m; mv = mv[a0:b0]
+            a = ease((t - 0.2) / 0.35)
+            if a > 0:
+                av.plot(xs[:rev], mv[:rev], color=GOLD, lw=2.6, alpha=a)
+                av.text(n + n * 0.02, mv[-1], f"Ø {m} Tage\n(berechnet)", color=GOLD, fontsize=14, weight="bold", va="center", alpha=a, linespacing=1.1)
+        vi = {fecha_v(v["t"]).isoformat(): j for j, v in enumerate(V)}
+        for k, m in enumerate(e.get("vol_marcas", [])):   # barras de volumen destacadas con su texto (p. ej. «4,6-fach»)
+            j = vi.get(m["fecha"]); a = ease((t - 0.4 - k * 0.08) / 0.3)
+            if j is None or a <= 0 or j >= rev: continue
+            av.bar([j], [vv[j]], color=GOLD, width=max(wd, n * 0.006), alpha=a)
+            av.text(j, max(vv[j], 0 if mv is None or np.isnan(mv[j]) else mv[j]) + vtop * 0.04, m["texto"], color=GOLD, fontsize=15, weight="bold", ha="center", va="bottom", alpha=a,
+                    bbox=dict(boxstyle="round,pad=0.15", fc=BG, ec="none", alpha=0.8 * a))
+        T(f, 0.86, 0.43 if vg else 0.318, "Handelsvolumen (Mio. Aktien)" if vg else "Handelsvolumen", MUTED, 14, ha="right")
     T(f, 0.06, 0.785, f"{e.get('nombre', VJ['nombre'])} ({e.get('ticker', VJ['ticker'])}) · Tageskerzen · US-Dollar" +
       ("".join(f" · GD {m}" for m in e.get("medias", [])) + " (gleitende Durchschnitte, berechnet)" if e.get("medias") else ""), MUTED, 18, "bold")
     if e.get("nota"):
@@ -305,7 +321,7 @@ def control():
                 for fch in [L["de"][0], L["a"][0]] + ([L["paralela"][0]] if L.get("paralela") else []):
                     if fch not in todas: err.append(f"escena {k}: línea con fecha {fch} sin vela")
                 if L.get("hasta") and L["hasta"] not in fechas: err.append(f"escena {k}: «hasta» {L['hasta']} fuera del rango")
-            for m in e.get("marcas", []):
+            for m in e.get("marcas", []) + e.get("vol_marcas", []):
                 if m["fecha"] not in fechas: err.append(f"escena {k}: marca {m['fecha']} sin vela")
     if VJ.get("ultima_vela") and VJ["ultima_vela"] != ULT.isoformat(): err.append(f"velas.json acaba el {ULT}, video.json espera {VJ['ultima_vela']}")
     if err: sys.exit("CONTROL DE CALIDAD:\n- " + "\n- ".join(err))

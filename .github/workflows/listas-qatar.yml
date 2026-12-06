@@ -1,0 +1,48 @@
+# Listas de reproducción de Qatar AI Stocks (plan de crecimiento de Daniel, 5-dic-2026). Cada día a las 13:07 UTC (16:07 en Doha,
+# después de los Shorts del día) mete los vídeos nuevos de cola-qa/ en sus listas (diario, Shorts, resultados, empresas, series, calendario)
+# con scripts/listas-qatar.py, con tope de operaciones por la cuota de la API. Estado: cola-qa/listas.json en youtube-cola.
+name: Listas de reproducción (Qatar)
+concurrency: youtube-qatar
+on:
+  schedule:
+    - cron: '7 13 * * *'
+  workflow_dispatch:
+    inputs:
+      maximo:
+        description: "máximo de operaciones en esta ejecución (50 unidades de cuota cada una)"
+        default: "30"
+permissions:
+  contents: write
+jobs:
+  listas:
+    runs-on: ubuntu-latest
+    env:
+      YT_CLIENT_ID: ${{ secrets.YT_QA_CLIENT_ID || secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_QA_CLIENT_SECRET || secrets.YT_CLIENT_SECRET }}
+      YT_REFRESH_TOKEN: ${{ secrets.YT_QA_REFRESH_TOKEN }}
+      MAXIMO: ${{ inputs.maximo || '30' }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: scripts
+      - uses: actions/checkout@v4
+        with:
+          ref: youtube-cola
+          path: cola
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            cola-qa/*.json
+            cola-qa/*/*.json
+      - name: Listas de reproducción
+        run: python3 scripts/listas-qatar.py cola "$MAXIMO" | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Guardar en youtube-cola
+        if: always()
+        working-directory: cola
+        run: |
+          git config user.name "aiacciones-bot"
+          git config user.email "aiacciones-bot@users.noreply.github.com"
+          git add --sparse cola-qa/listas.json 2>/dev/null || exit 0
+          git diff --cached --quiet && exit 0
+          git commit -m "Listas de reproducción Qatar $(date -u +%F)"
+          for i in 1 2 3 4; do git pull --rebase -q origin youtube-cola && git push origin HEAD:youtube-cola && exit 0; sleep $((5 * i)); done; exit 1

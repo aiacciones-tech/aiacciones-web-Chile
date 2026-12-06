@@ -12,7 +12,8 @@ DIR = os.path.abspath(sys.argv[1]); PREVIEW = len(sys.argv) > 2 and sys.argv[2] 
 W, H, FPS = 1920, 1080, 30
 AUD = os.environ.get("AUD", "aud")
 M = json.load(open(f"{DIR}/mercado.json")); VJ = json.load(open(f"{DIR}/video.json"))
-R, A = calc(M, VJ.get("nombres")); FECHA = dt.date.fromisoformat(R["fecha"]); FECHA_TXT = fecha_ar(FECHA)
+SEMANAL = bool(VJ.get("semanal"))  # desde 6-dic-2026 el vídeo largo es el resumen semanal de los jueves (Daniel); valores = rendimiento de la semana
+R, A = calc(M, VJ.get("nombres"), SEMANAL); FECHA = dt.date.fromisoformat(R["fecha"]); FECHA_TXT = fecha_ar(FECHA)
 OUT = f"{DIR}/video-bolsa-{R['fecha']}-qatar.mp4"
 SECS = ["الأخبار", "التحليل الأساسي", "الأسهم", "التحليل الفني", "الأجندة"]; NS = len(SECS)
 LG = load_logo(130); LGS = load_logo(95); LGB = load_logo(230)
@@ -39,14 +40,28 @@ def base_fig(n, kicker, title, sub):
 
 def s_title(t):
     f = fig(W, H); a = ease(t / 0.6); k = "qe"; r = R[k]; up = r["var_pct"] >= 0; cc = TEAL if up else NEG
-    T(f, 0.94, 0.89, "أسهم قطر · ملخص جلسة التداول في بورصة قطر", GOLD, 28, "bold", alpha=a)
-    f.patches.append(plt.Rectangle((0, 0.70), 1.0, 0.14, transform=f.transFigure, color=GOLD, alpha=a, figure=f))
-    T(f, 0.94, 0.77, "جلسة " + FECHA_TXT, BG, 66, "bold", va="center", alpha=a)
+    g = VJ.get("gancho")  # plan de crecimiento (5-dic-2026): la frase gancho en grande desde el primer fotograma; la fecha, en la línea de arriba
+    kick = "أسهم قطر · " + ("ملخص الأسبوع في بورصة قطر" if SEMANAL else "ملخص جلسة التداول في بورصة قطر")
+    if g:
+        T(f, 0.94, 0.89, kick + " · " + ("أسبوع " + VJ["semana_txt"] if SEMANAL and VJ.get("semana_txt") else FECHA_TXT), GOLD, 28, "bold")
+        f.patches.append(plt.Rectangle((0, 0.70), 1.0, 0.14, transform=f.transFigure, color=GOLD, figure=f))
+        T(f, 0.94, 0.77, g, BG, 66 if len(g) <= 34 else 54, "bold", va="center")
+    else:
+        T(f, 0.94, 0.89, kick, GOLD, 28, "bold", alpha=a)
+        f.patches.append(plt.Rectangle((0, 0.70), 1.0, 0.14, transform=f.transFigure, color=GOLD, alpha=a, figure=f))
+        T(f, 0.94, 0.77, "جلسة " + FECHA_TXT, BG, 66, "bold", va="center", alpha=a)
     T(f, 0.94, 0.615, INDICE[k], MUTED, 30, "bold", alpha=a)
+    if g: a = 1.0
     f.text(0.94, 0.48, num(r["cierre"]), color=FG, fontsize=96, weight="bold", ha="right", alpha=a)
-    f.text(0.94, 0.39, f"{pct(r['var_pct'])}   ({r['var_pts']:+,.2f})", color=cc, fontsize=46, weight="bold", ha="right", alpha=a)
-    if r.get("semana_pct") is not None and r["semana_pct"] != r["var_pct"]:  # el domingo (primera sesión de la semana) no se repite
-        T(f, 0.94, 0.31, f"في الأسبوع: {pct(r['semana_pct'])}", FG, 30, "bold", alpha=ease((t - 0.2) / 0.5))
+    if SEMANAL and r.get("semana_pct") is not None:  # resumen semanal: la variación de la semana en grande y la del día debajo
+        cw = TEAL if r["semana_pct"] >= 0 else NEG
+        f.text(0.94, 0.39, f"{pct(r['semana_pct'])}", color=cw, fontsize=46, weight="bold", ha="right", alpha=a)
+        T(f, 0.80, 0.405, "في الأسبوع", FG, 30, "bold", alpha=a)
+        T(f, 0.94, 0.31, f"جلسة اليوم: {pct(r['var_pct'])}", FG, 30, "bold", alpha=ease((t - 0.2) / 0.5))
+    else:
+        f.text(0.94, 0.39, f"{pct(r['var_pct'])}   ({r['var_pts']:+,.2f})", color=cc, fontsize=46, weight="bold", ha="right", alpha=a)
+        if r.get("semana_pct") is not None and r["semana_pct"] != r["var_pct"]:  # el domingo (primera sesión de la semana) no se repite
+            T(f, 0.94, 0.31, f"في الأسبوع: {pct(r['semana_pct'])}", FG, 30, "bold", alpha=ease((t - 0.2) / 0.5))
     I = [v for v in M[f"{k}_intradia"]["velas"] if dt.datetime.fromtimestamp(v["t"], TZ).date() == FECHA]
     IC = np.array([v["c"] for v in I]); prev = r["anterior"]
     if len(IC) > 2:
@@ -101,7 +116,7 @@ def s_fact(t):
 
 def s_movers(t):
     V_ = VJ["valores"]; MOT = V_.get("motivos", {}); sub = R["qe"]["suben"]; baj = R["qe"]["bajan"]
-    f = base_fig(3, "الأسهم الأكثر ارتفاعًا وانخفاضًا", V_.get("titulo") or f"ارتفع {sub} سهمًا وانخفض {baj}", V_["fuente"])
+    f = base_fig(3, "الأسهم الأكثر ارتفاعًا وانخفاضًا" + (" في الأسبوع" if SEMANAL else ""), V_.get("titulo") or f"ارتفع {sub} سهمًا وانخفض {baj}", V_["fuente"])
     mx = max(abs(x["cambio"]) for x in R["mejores"] + R["peores"])
     for xr, lst, cc, title in [(0.94, R["mejores"], TEAL, "الأكثر ارتفاعًا"), (0.48, R["peores"], NEG, "الأكثر انخفاضًا")]:
         T(f, xr, 0.715, title, cc, 26, "bold")
@@ -300,7 +315,7 @@ def s_fin(t):
     Fn = VJ["fin"]; f = fig(W, H); a = ease(t / 0.5)
     T(f, 0.94, 0.80, "أسهم قطر · " + FECHA_TXT, FG, 50, "bold", alpha=a)
     T(f, 0.94, 0.715, "\n".join(textwrap.wrap(Fn["titular"], 52)), GOLD, 32, "bold", alpha=a, linespacing=1.35, va="top")
-    T(f, 0.94, 0.56, "ملخص يومي بعد إغلاق كل جلسة في بورصة قطر (من الأحد إلى الخميس)", BLUE, 27, alpha=a)
+    T(f, 0.94, 0.56, "ملخص أسبوعي كل خميس، وفيديوهات قصيرة بعد كل جلسة في بورصة قطر" if SEMANAL else "ملخص يومي بعد إغلاق كل جلسة في بورصة قطر (من الأحد إلى الخميس)", BLUE, 27, alpha=a)
     f.text(0.94, 0.505, CANAL.replace("https://www.", ""), color=BLUE, fontsize=27, ha="right", weight="bold", alpha=a)
     cta = cta_activa()
     if cta:  # campaña de comentarios y suscripción (comun.py); el aviso se achica un poco para dejarle sitio

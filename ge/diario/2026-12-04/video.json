@@ -1,0 +1,167 @@
+{
+ "fecha": "2026-12-04",
+ "titular": "Nvidia −7,8 %: KI-Ausverkauf",
+ "nombres": {
+  "ORCL": "Oracle",
+  "AVGO": "Broadcom"
+ },
+ "ticker": [
+  "S&P 500 −1,47 %, Nasdaq 100 −2,59 %",
+  "Nvidia −7,81 %, AMD −8,01 %, Broadcom −7,82 %",
+  "Oracle −9,44 %: unter 100 Dollar",
+  "US-Arbeitsmarkt: −6.000 Stellen im November",
+  "VIX +17 % auf 21,66",
+  "Mittwoch: Fed-Zinsentscheid"
+ ],
+ "voz": {
+  "s_title": "Willkommen zum Tagesbericht von Wall Street auf Deutsch, an diesem Samstag, dem 5. Dezember. Die Wall Street hat die Woche gestern mit einem Ausverkauf bei KI-Werten beendet. Nvidia fiel um 7,8 Prozent, auch AMD, Broadcom und Oracle brachen ein. Der S&P 500 verlor 1,5 Prozent, der Nasdaq 100 2,6 Prozent. Dazu kam ein überraschend schwacher Arbeitsmarktbericht.",
+  "s_indices": "Die großen Indizes im Überblick. Der S&P 500 schloss gestern bei 7.297,07 Punkten, ein Minus von 109 Punkten oder 1,47 Prozent. Damit war das Wochenplus aufgebraucht: Auf Wochensicht steht der Index praktisch unverändert. Der Nasdaq Composite fiel um 2,37 Prozent auf 24.187 Punkte, der Nasdaq 100 um 2,59 Prozent auf 26.895 Punkte. Der Dow Jones verlor 0,77 Prozent auf 50.761 Punkte, der Russell 2000 nur 0,21 Prozent. Bemerkenswert: Im S&P 500 stiegen 274 Werte, nur 222 fielen, berechnet. Die Verluste konzentrierten sich laut Unusual Whales auf die schwersten Indexwerte.",
+  "s_grandes": "Wer hat die Indizes bewegt? Nvidia fiel um 7,8 Prozent, Microsoft um 3,7 und Tesla um 3,3 Prozent. Alphabet verlor 2,2 Prozent, Amazon 1,7 Prozent. Apple und Meta hielten sich fast stabil. Im Dow Jones kostete Goldman Sachs rund 137 Punkte, Microsoft rund 102 und Nvidia rund 70 Punkte, berechnet aus den Tagesdaten. Amgen lieferte dagegen rund 47 Punkte.",
+  "s_news": "Was bewegte den Markt? Erstens: KI-Sorgen. Laut Forbes und Unusual Whales berichtete das Wall Street Journal unter Berufung auf Insider, dass OpenAI seine internen Umsatzziele für das vierte Quartal verfehlt. Laut Forbes lag der aufs Jahr hochgerechnete Umsatz Ende November bei 50 Milliarden Dollar, etwa so hoch wie im September. Zweitens: Nvidia. Laut Unusual Whales berichtete Semafor, dass der Konzern seinen Quartalsbericht an die Börsenaufsicht SEC verspätet einreichen dürfte. Gründe nannte der Bericht laut den Quellen nicht. Drittens: der Arbeitsmarkt. Laut dem US-Arbeitsministerium gingen im November 6.000 Stellen verloren; laut StockAnalysis hatten Ökonomen ein Plus von 86.000 erwartet. Die Arbeitslosenquote sank aber auf 4,0 Prozent. Die Löhne stiegen um 0,2 Prozent zum Vormonat. Laut Unusual Whales erwarten Anleger trotzdem weiter eine Zinserhöhung der Fed in der kommenden Woche.",
+  "s_sectores": "Zu den Sektoren. Gesundheit lag mit plus 1,57 Prozent vorn, Energie gewann 0,13 Prozent. Am schwächsten war Technologie mit minus 3,76 Prozent, gefolgt von Industrie mit minus 0,96 Prozent. Laut Unusual Whales stiegen auch Immobilien und Basiskonsum um rund 1 Prozent: Anleger schichteten in defensive Branchen um.",
+  "s_macro": "Zu Zinsen, Dollar und Rohstoffen. Die Rendite der 10-jährigen US-Staatsanleihe fiel nach dem Arbeitsmarktbericht um 7,7 Basispunkte auf 5,02 Prozent. Der Dollar-Index DXY gab leicht auf 104,94 nach. Der Volatilitätsindex VIX sprang um 17 Prozent auf 21,66 Punkte. Der US-Ölpreis WTI fiel um 1,5 Prozent auf 83,08 Dollar, Gold stieg um 1,6 Prozent auf rund 3.795 Dollar. Für Anleger im Euroraum: Der Euro legte um 0,09 Prozent auf 1,0827 Dollar zu, deshalb verlor der S&P 500 in Euro gerechnet sogar 1,56 Prozent, berechnet. Und Europa? Der DAX schloss gestern mit plus 0,40 Prozent bei 25.917 Punkten, der Euro Stoxx 50 mit minus 0,31 Prozent. Der Xetra-Handel beginnt am Montag um 9 Uhr.",
+  "s_tech_spx": "Zur Charttechnik. Der S&P 500 hat gestern seine 200-Tage-Linie bei rund 7.367 Punkten und die 20-Tage-Linie bei 7.358 nach unten durchbrochen. Er liegt jetzt knapp 1 Prozent unter der 200-Tage-Linie und 3,5 Prozent unter der 50-Tage-Linie. Das Tagestief lag bei 7.269 Punkten. Der RSI fiel auf 45, noch im neutralen Bereich. Das Volumen lag 9 Prozent unter dem Zehn-Tage-Schnitt.",
+  "s_esc_spx": "Drei Szenarien für den S&P 500. Im positiven Szenario würde ein Schluss über der 20-Tage-Linie bei rund 7.358 Punkten den Rückschlag relativieren; die nächste Marke wäre das Hoch vom 2. Dezember bei rund 7.427. Im neutralen Szenario pendelt der Index zwischen dem Tief von gestern bei 7.269 und der 20-Tage-Linie. Im negativen Szenario würde ein Schluss unter 7.269 Punkten den Blick auf das Tief vom 20. November bei rund 6.883 lenken. Das sind Bedingungen, keine Prognosen.",
+  "s_tech_ndx": "Der Nasdaq 100 liegt 4,5 Prozent unter seiner 200-Tage-Linie, 6,3 Prozent unter der 50-Tage-Linie und jetzt auch 0,8 Prozent unter der 20-Tage-Linie. Der RSI liegt bei 45. Auf Wochensicht bleibt trotz des Freitags ein kleines Plus von 0,6 Prozent.",
+  "s_esc_ndx": "Für den Nasdaq 100 beginnt das positive Szenario über der 20-Tage-Linie bei rund 27.115 Punkten; darüber wäre das Hoch vom 3. Dezember bei 27.747 die nächste Marke. Im neutralen Szenario bleibt der Index zwischen dem Tief von gestern bei 26.792 und 27.115 Punkten. Im negativen Szenario würde ein Schluss unter 26.792 Punkten den Blick auf das Tief vom 20. November bei 24.910 lenken.",
+  "s_agenda": "Was steht in der neuen Woche an? Die Wall Street öffnet am Montag um 9:30 Uhr New Yorker Zeit, 15:30 Uhr bei uns. Der wichtigste Termin ist am Mittwoch, dem 9. Dezember: Die Fed entscheidet um 14 Uhr New Yorker Zeit, 20 Uhr bei uns, über den Leitzins. Am selben Tag legt laut unseren Daten Broadcom Quartalszahlen vor. Am Donnerstag folgen um 8:30 Uhr New Yorker Zeit, 14:30 Uhr bei uns, die Verbraucherpreise für November und die Zahlen von Costco.",
+  "s_fin": "Unser Fazit: Eine Woche mit Gewinnen endete mit einem Rückschlag bei den KI-Schwergewichten. Gleichzeitig stieg die Mehrheit der Aktien, und die Rendite fiel. Die Fed-Sitzung am Mittwoch ist jetzt der nächste große Test. Folgen Sie uns kostenlos auf Telegram, der Link steht in der Videobeschreibung. Wichtiger Hinweis: Das ist keine Anlageberatung, sondern nur Information. Text, Stimme und Grafiken sind mit KI erstellt. Wir sehen uns am Dienstag früh mit dem Bericht zur Montagssitzung, auf Wiedersehen."
+ },
+ "indices": {
+  "titulo": "S&P 500 −1,47 %, Nasdaq 100 −2,59 %, Dow −0,77 %"
+ },
+ "grandes": {
+  "titulo": "Nvidia −7,8 %, Microsoft −3,7 % · Goldman kostet 137 Punkte"
+ },
+ "noticias": {
+  "titulo": "OpenAI-Bericht, Nvidia-Meldung, Jobs-Überraschung",
+  "fuente": "Quellen: Forbes, Unusual Whales, StockAnalysis, BLS (4. Dezember 2026).",
+  "items": [
+   [
+    "OpenAI",
+    "WSJ: interne Umsatzziele im 4. Quartal verfehlt"
+   ],
+   [
+    "Nvidia",
+    "Semafor: Quartalsbericht an die SEC wohl verspätet"
+   ],
+   [
+    "Jobs",
+    "−6.000 Stellen im November · erwartet +86.000"
+   ],
+   [
+    "Arbeitslosenquote",
+    "sinkt auf 4,0 % · Löhne +0,2 %"
+   ]
+  ]
+ },
+ "sectores": {
+  "titulo": "Gesundheit +1,6 % vorn · Technologie −3,8 %",
+  "items": [
+   [
+    "Gesundheit vorn",
+    "Gesundheit +1,57 %; Energie +0,13 %",
+    "teal"
+   ],
+   [
+    "Technologie hinten",
+    "Technologie −3,76 %; Industrie −0,96 %; Konsum −0,68 %",
+    "neg"
+   ]
+  ]
+ },
+ "acciones": [
+  {
+   "ticker": "NVDA",
+   "noticia": "Semafor: Quartalsbericht an die SEC wohl verspätet; dazu WSJ-Bericht zu OpenAI (Unusual Whales).",
+   "lectura": "Größter Umsatz des Tages im S&P 500.",
+   "fuente": "Kurs und Volumen: TradingView. Meldung: Unusual Whales, Forbes (4. Dezember 2026).",
+   "voz": "Die erste Aktie: Nvidia. Die Aktie fiel um 7,81 Prozent auf 138,81 Dollar, umgerechnet rund 128 Euro. Gehandelt wurden fast 346 Millionen Aktien. Laut Unusual Whales berichtete Semafor, dass Nvidia seinen Quartalsbericht an die SEC verspätet einreichen dürfte. Dazu kam der Bericht über die Umsätze von OpenAI, einem wichtigen Kunden der Chipbranche. Laut Forbes verlor Jensen Huang an einem Tag rund 10 Milliarden Dollar an Vermögen. Die letzten Quartalszahlen von Nvidia erklären wir in unserer Serie «Die Wall-Street-Giganten»."
+  },
+  {
+   "ticker": "ORCL",
+   "noticia": "Laut Forbes unter 100 Dollar, tiefster Stand seit Mai 2023.",
+   "lectura": "Zweitschwächster Wert im S&P 500.",
+   "fuente": "Kurs und Volumen: TradingView. Meldung: Forbes, Unusual Whales (4. Dezember 2026).",
+   "voz": "Die zweite Aktie: Oracle. Die Aktie fiel um 9,44 Prozent auf 97,52 Dollar. Laut Forbes ist das der tiefste Stand seit Mai 2023. Oracle baut Rechenzentren für KI-Anwendungen, unter anderem für OpenAI; der Bericht über OpenAI traf die Aktie daher besonders. Oracle legt am 14. Dezember Quartalszahlen vor."
+  },
+  {
+   "ticker": "AVGO",
+   "noticia": "Im Sog des KI-Ausverkaufs; Zahlen am 9. Dezember (Forbes).",
+   "lectura": "Zahlen am Mittwoch, 9. Dezember.",
+   "fuente": "Kurs und Volumen: TradingView. Einordnung: Forbes (4. Dezember 2026). Termin: TradingView.",
+   "voz": "Die dritte Aktie: Broadcom. Die Aktie fiel um 7,82 Prozent auf 317,18 Dollar. Eine eigene Meldung fanden wir nicht; laut Forbes gehörte Broadcom zu den großen Verlierern des KI-Ausverkaufs. Am Mittwoch legt der Konzern Quartalszahlen vor, und wir erklären sie in unserer Serie «Die Wall-Street-Giganten»."
+  },
+  {
+   "ticker": "AMD",
+   "noticia": "Laut Forbes am frühen Nachmittag −7,8 %; Chipwerte breit unter Druck.",
+   "lectura": "Chipwerte: Coherent −9,5 %.",
+   "fuente": "Kurs und Volumen: TradingView. Einordnung: Forbes, Unusual Whales (4. Dezember 2026).",
+   "voz": "Die vierte Aktie: AMD. Die Aktie fiel um 8,01 Prozent auf 451,14 Dollar. Eine eigene Meldung fanden wir nicht. Laut Unusual Whales verloren viele KI-Werte zweistellig, etwa Cerebras mit fast 18 Prozent und CoreWeave mit 12 Prozent."
+  },
+  {
+   "ticker": "FTNT",
+   "noticia": "Laut Unusual Whales vor Börsenbeginn von Scotiabank hochgestuft.",
+   "lectura": "Bester Wert im S&P 500.",
+   "fuente": "Kurs und Volumen: TradingView. Meldung: Unusual Whales (4. Dezember 2026).",
+   "voz": "Die fünfte Aktie: Fortinet. Die Aktie stieg um 8,31 Prozent auf 178,25 Dollar, der beste Wert im S&P 500. Laut Unusual Whales stufte die Bank Scotiabank die Aktie vor Börsenbeginn hoch. Schon am Donnerstag waren Cybersecurity-Werte nach der Warnung von US-Behörden zur Verschlüsselung gestiegen."
+  }
+ ],
+ "macro": {
+  "titulo": "VIX +17 % auf 21,66 · Rendite fällt auf 5,02 %",
+  "items": {
+   "TVC:US10Y": "Rendite fällt nach Jobdaten",
+   "TVC:DXY": "Dollar leicht schwächer",
+   "TVC:VIX": "Volatilität springt",
+   "TVC:USOIL": "Ölpreis fällt",
+   "TVC:GOLD": "Gold steigt"
+  },
+  "europa": "DAX +0,40 %, Euro Stoxx 50 −0,31 %: Xetra öffnet am Montag um 9:00 Uhr."
+ },
+ "tecnico": {
+  "spx": {
+   "titulo": "1,0 % unter der 200-Tage-Linie, RSI 45",
+   "rsi_txt": "neutral",
+   "leyenda": "lower left"
+  },
+  "ndx": {
+   "titulo": "4,5 % unter der 200-Tage-Linie, RSI 45",
+   "rsi_txt": "neutral",
+   "leyenda": "lower left"
+  }
+ },
+ "agenda": {
+  "titulo": "Mittwoch: Fed · Donnerstag: Verbraucherpreise",
+  "fuente": "Quellen: Unusual Whales, StockAnalysis (4. Dezember 2026); Termine der Quartalszahlen: TradingView; NYSE-Handelskalender. Deutsche Zeit berechnet.",
+  "filas": [
+   [
+    "2026-12-09",
+    "Fed-Zinsentscheid",
+    "14:00",
+    "geplant"
+   ],
+   [
+    "2026-12-09",
+    "Broadcom: Quartalszahlen",
+    "",
+    "geplant"
+   ],
+   [
+    "2026-12-10",
+    "Verbraucherpreise November",
+    "08:30",
+    "geplant"
+   ],
+   [
+    "2026-12-10",
+    "Costco: Quartalszahlen",
+    "",
+    "geplant"
+   ]
+  ]
+ },
+ "fin": {
+  "titular": "Nvidia −7,8 %: KI-Ausverkauf",
+  "fuentes": "TradingView, Forbes, Unusual Whales, StockAnalysis, BLS"
+ }
+}

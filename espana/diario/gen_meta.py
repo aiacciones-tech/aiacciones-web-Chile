@@ -80,8 +80,9 @@ f.text(0.05,0.60,"\n".join(gl),color=FG,fontsize=66 if max(len(x) for x in gl)<=
 f.text(0.05,0.10,th["big"],color=COLB,fontsize=170,weight="bold")
 f.text(0.97,0.06,th.get("fecha_corta",I["fecha_corta"]),color=MUTED,fontsize=30,weight="bold",ha="right")
 pb=f"{D}/miniatura-youtube-b.png"; f.savefig(pb,dpi=100,facecolor=BG); plt.close(f); con_logo(pb)
-# Título B: el gancho delante y la fecha al final; la cifra clave sigue al principio.
-tb=I.get("titulo_b") or f"IBEX 35 {th['big']}: {g} | Bolsa española hoy ({I['fecha_corta']})"
+# Título B: el gancho delante y la fecha al final; la cifra clave sigue al principio. Siempre empieza por "IBEX 35 hoy":
+# es la segunda búsqueda que más vistas trae al canal (estadísticas del 5-dic-2026).
+tb=I.get("titulo_b") or f"IBEX 35 hoy {th['big']}: {g} | Bolsa española ({I['fecha_corta']})"
 assert len(tb)<=100 and th["big"] in tb[:45], ("titulo_b", len(tb))
 json.dump({"que":"ambos","B":{"title":tb,"miniatura":"miniatura-b.png"},"estilos":{"A":"fecha","B":"gancho"}},
           open(f"{D}/ab.json","w"),ensure_ascii=False,indent=1)

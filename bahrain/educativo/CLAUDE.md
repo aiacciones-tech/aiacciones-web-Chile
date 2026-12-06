@@ -32,10 +32,12 @@ el script avisa si la última vela tiene más de 10 días: entonces usa otra acc
   ultima_vela, decimales (3), escenas, short, info, miniatura. Mismos tipos de escena que la serie saudí (ver `saudi/educativo/CLAUDE.md`):
   `portada`, `esquema` (sr / rollentausch / rollentausch_baja / fehlausbruch), `puntos`, `grafico` (desde, hasta, zonas, marcas, nota, volumen,
   animar_velas), `fin`. Para medias, RSI, MACD, Bollinger… añade una opción a `s_grafico` (líneas calculadas de las velas) y su equivalente en el Short.
+  Medias móviles (desde la lección 2): `"medias": [50, 200]` o `[{"n": 50, "texto": …}]` en una escena `grafico` (vídeo, Short y miniatura);
+  marca `{"tipo": "cruce", "texto": …, "arriba": false}` = círculo sobre la primera media. Pon `"velas_n": 800` para tener 200 sesiones previas.
   `short`: 4 escenas (titulo, grafico, grafico, fin), < 59 s. `info`: titulo, titulo_short, resumen, fuentes, hashtags, hashtags_short, tags, x, tiktok, linkedin {datos, conclusion}.
 - `levels-bahrain.py <velas-bahrain.json> [ventana] [tolerancia %] [sesiones]`: pivotes y zonas candidatas, para escribir el guion.
 - `make-lesson-bahrain.py <carpeta> [preview]` y `make-lesson-short-bahrain.py <carpeta> [preview]` (con `AUD`, `VELAS`): voz Piper
-  ar_JO-kareem del canal (`/mnt/project-files/bahrain-pipeline/voice/`), ~560 palabras ≈ 6 min; el Short ~70 palabras ≈ 47 s.
+  ar_JO-kareem del canal (`/mnt/project-files/bahrain-pipeline/voice/`), ~560 palabras ≈ 6 min; el Short ~70 palabras ≈ 47 s. Desde el 2-dic-2026 Piper va un 5% más rápido (`LENGTH_SCALE` 0.76, en `common-bahrain.py`): esas cifras quedan en ~5:40 y ~45 s.
 - `make-lesson-meta-bahrain.py <carpeta>` (con `VELAS`): metadatos de YouTube y del Short, posts de las 7 redes y miniatura.
 - `enqueue-lesson-bahrain.sh <carpeta>`: `cola-bahrain/lesson-<base>/` y `-short/` en `youtube-cola` (clon disperso, solo `cola-bahrain`); desde ahí todo se publica solo.
   Dependencias: `pip install piper-tts "matplotlib>=3.11" imageio-ffmpeg pillow numpy arabic-reshaper python-bidi`.
@@ -49,3 +51,5 @@ el script avisa si la última vela tiene más de 10 días: entonces usa otra acc
 4. `SCRATCH=<scratch> bash enqueue-lesson-bahrain.sh <carpeta>`; después `rm -rf <scratch>`. Copia mp4, Short, miniatura, metadatos, guion y posts
    a `/mnt/project-files/bahrain-pipeline/lessons-bahrain/<base>/` (no subas los mp4 al repo).
 5. Actualiza `plan-lessons-bahrain.json` (estado `publicada`, fecha, IDs) y abre o actualiza el PR. Si era la lección 10, avisa a Daniel.
+   Rama: el force-push para reiniciar `claude/project-thread-ascalf` está bloqueado; si su PR ya se fusionó, trabaja en una rama nueva
+   `claude/bahrain-lesson-NN-<timestamp>` desde main (también dispara `educativo-bahrain.yml`).

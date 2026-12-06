@@ -90,6 +90,12 @@ if g.get("lineas"):   # líneas de tendencia (eingezeichnet) y su paralela, con 
             lo_, hi_ = min(lo_, *(yy + off)), max(hi_, *(yy + off))
         lo_, hi_ = min(lo_, *yy), max(hi_, *yy)
 ax.set_xlim(-1, len(V)); ax.set_ylim(lo_ * 0.98, hi_ * 1.01)
+if g.get("vol_grande"):   # lección de volumen: precio arriba, barras de volumen abajo y las destacadas en dorado
+    ax.set_position([0.04, 0.20, 0.92, 0.31])
+    av = f.add_axes([0.04, 0.03, 0.92, 0.16]); clean(av); av.set_xticks([]); av.set_yticks([])
+    vv = np.array([v["v"] or 0 for v in V], float); dv = {fv(v["t"]): j for j, v in enumerate(V)}
+    vc = list(cc); [vc.__setitem__(dv[m["fecha"]], GOLD) for m in g.get("vol_marcas", []) if m["fecha"] in dv]
+    av.bar(xs, vv, color=vc, width=0.7); av.set_xlim(-1, len(V)); av.set_ylim(0, vv.max() * 1.05)
 p = f"{D}/miniatura-{BASE}-GE.png"; f.savefig(p, dpi=100, facecolor=BG); plt.close(f)
 im = Image.open(p).convert("RGBA"); lg = Image.open(LOGO).convert("RGBA").resize((150, 150), Image.LANCZOS); im.alpha_composite(lg, (1280 - 170, 4)); im.convert("RGB").save(p)
 print("ok", BASE, "desc", len(desc), "tg", len(tg), "titulo", len(titulo))

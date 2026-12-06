@@ -29,6 +29,9 @@ Plan de temas (orden propuesto): 1 Unterstützung und Widerstand (NVDA) · 2 Gle
 - Escena `grafico`: `medias` [20, 50, 200] (GD simples, berechnet) y `simbolo`+`nombre`+`ticker` para otra acción (añádela a `simbolos_extra`; pide `velas_n` 700 para la GD 200).
 - Escena `grafico`: `lineas` [{de:[fecha,precio], a:[fecha,precio], hasta, paralela:[fecha,precio], color, texto}]: línea de tendencia entre dos
   anclas (pueden caer antes de `desde`), prolongada a trazos hasta `hasta`; `paralela` dibuja el canal. Las anclas deben existir en velas.json.
+- Escena `grafico`, volumen (Folge 4): `vol_grande` (panel de volumen alto), `vol_media` 50 (media del volumen, berechnet, con sesiones previas)
+  y `vol_marcas` [{fecha, texto}] (barra dorada con su texto, p. ej. «4,6-fach»). La miniatura dibuja el volumen si la escena lleva `vol_grande`.
+- Voz: `ge/diario/voz_frases.py` ya no parte la frase en «am 6. Oktober» (día con punto + mes); no hace falta escribir las fechas con letras.
 - `make_leccion.py <carpeta> [preview]` (con `AUD`, `VELAS`, `VOZ_DIR`): 4-9 min, control de calidad, escribe mp4, times.json y guion.
 - `meta_leccion.py <carpeta>`: meta de YouTube (language de), posts de Telegram, X, LinkedIn, TikTok e Instagram (Reel), miniatura (gráfico de la escena `miniatura.grafico`).
 - `encolar.sh <carpeta>`: `cola-ge/<base>/` en `youtube-cola`; `youtube-GE.yml` sube, `telegram-GE.yml` y `buffer-GE.yml` publican.
@@ -39,3 +42,10 @@ Plan de temas (orden propuesto): 1 Unterstützung und Widerstand (NVDA) · 2 Gle
 3. `AUD=<scratch> VELAS=<clon>/<base>/velas.json python3 make_leccion.py <carpeta> preview`: mira TODOS los PNG.
 4. Sube `video.json` otra vez (genera la voz, 2-4 min); `git pull` del clon; render con `VOZ_DIR=<clon>/<base>`; `meta_leccion.py`.
 5. `SCRATCH=<scratch> bash encolar.sh <carpeta>`; copia mp4, miniatura, meta, guion y posts a `/mnt/project-files/ge-educativo/<base>/`.
+
+## Títulos para la búsqueda (desde el 6-dic-2026, plan de crecimiento aprobado por Daniel)
+La serie es lo que mejor retiene del canal (44-58 % visto), pero casi nadie la encuentra. En YouTube se busca «<término> erklärt», «Chartanalyse»,
+«Charttechnik für Anfänger» y «<empresa> Aktie». `info.titulo` (≤ 100 caracteres): **«<Término> einfach erklärt: <Empresa> Aktie im Chart | Charttechnik für Anfänger (Folge N)»**,
+p. ej. «RSI einfach erklärt: Microsoft Aktie im Chart | Charttechnik für Anfänger (Folge 5)». `info.tags` incluye «<Término> erklärt», «<Término> Indikator»
+(si lo es), «Chartanalyse», «Charttechnik für Anfänger», «technische Analyse lernen» y «<Empresa> Aktie». La primera frase de `info.resumen` dice qué
+aprenderá el espectador con esas palabras.

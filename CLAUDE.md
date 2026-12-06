@@ -4,10 +4,11 @@
   diaria, lee `nabd/diario/CLAUDE.md`: sus instrucciones sustituyen a las del texto de la tarea programada donde difieran
   (ya no valen "~230 palabras / máx. 180 s" ni `ejemplo-2026-11-06/` como plantilla; la plantilla es `nabd/diario/ejemplo-2026-11-09/`).
 - **Wall Street auf Deutsch (canal alemán, código `ge`), vídeo diario:** las instrucciones vigentes están en `ge/diario/CLAUDE.md` y prevalecen
-  sobre el texto de su tarea programada. Desde el 25-nov-2026 sale por la mañana (Berlín) con la sesión de la noche anterior, más 2 Shorts extra a las 12:15 y 15:05. Ese canal solo toca `ge/`, sus workflows `*-GE.yml` y `cola-ge/`; lee los datos de `datos-diario-nabd`
+  sobre el texto de su tarea programada. Desde el 25-nov-2026 sale por la mañana (Berlín) con la sesión de la noche anterior, más 2 Shorts extra a las 12:15 y 15:05. Desde el 6-dic-2026 dura ~5 min (600-680 palabras) y abre con la escena de gancho `s_gancho`. Ese canal solo toca `ge/`, sus workflows `*-GE.yml` y `cola-ge/`; lee los datos de `datos-diario-nabd`
   sin modificarlos. Sus secretos de GitHub terminan en `_GE`.
 - **Arabia Saudita (@SaudiArabiaAIStocks, `saudi/diario/`), vídeo diario:** desde el 18-nov-2026 la voz es Azure `ar-SA-HamedNeural` (workflow `voz-saudi.yml`,
   rama `voz-saudi`, `VOZ_DIR`). Antes de empezar, lee `saudi/diario/CLAUDE.md`: prevalece sobre el texto de la tarea programada donde difieran.
+  Desde el 6-dic-2026 la primera frase es la conclusión del día y el título empieza por «تحليل السوق السعودي اليوم» (sección «Crecimiento» de ese archivo).
 - **Voz de AIAcciones Chile (diario IPSA, videos de resultados y Shorts):** desde el 18-nov-2026 es Azure `es-CL-LorenzoNeural` (elección de Daniel);
   Piper solo de respaldo. Antes de renderizar, lee `voz-cl/README.md`: `bash voz-cl/pedir.sh <id> <dir> <fuentes>` y luego el render de siempre con
   `PYTHONPATH=<repo>/voz-cl/shim VOZ_DIR=<dir>`. Prevalece sobre "voz Piper" en el texto de las tareas programadas de Chile.
@@ -40,6 +41,8 @@
   enlaces al siguiente vídeo. Lee `espana/crecimiento-youtube.md` antes de cualquier vídeo de España: prevalece sobre las tareas programadas.
 - **AIAcciones España, directo «El IBEX de la semana, en directo» (viernes 17:45 Madrid, lo emite Daniel):** diapositivas y guion con
   `espana/directo/make_slides.py`. Antes de cada viernes lee `espana/directo/CLAUDE.md`: prevalece sobre el texto de su tarea programada.
+- **AIAcciones España, resultados anuales 2026 (enero-marzo de 2027, periodo `FY26`):** calendario e instrucciones en `espana/resultados-anuales/`.
+  Lee `espana/resultados-anuales/CLAUDE.md` antes de cada vídeo de resultados anuales: prevalece sobre el texto de las tareas programadas de resultados.
 - **AIAcciones España, Short semanal «Calendario semanal de resultados» (domingos 18:00-20:00 Madrid, `espana/semanal/`):** antes de cada
   edición lee `espana/semanal/CLAUDE.md`: prevalece sobre el texto de su tarea programada donde difieran.
 - **Wall Street auf Deutsch, Short diario «DAX am Abend» (prueba desde el 24-nov-2026, `ge/dax/`):** L-V tras el cierre de Xetra (18:30-20:00 Berlín).
@@ -55,3 +58,14 @@
   `saudi/evergreen/CLAUDE.md` (prevalecen sobre el texto de su tarea programada). Plan de 12 temas en `saudi/evergreen/plan-saudi.json`.
 - **Qatar AI Stocks, vídeos de resultados por empresa (desde la temporada de enero de 2027):** llevan interpretación (motores, lectura,
   valoración frente al sector y riesgos). Antes de cada empresa lee `qatar/resultados/instrucciones-qatar.md` y el README del pipeline del proyecto.
+- **Bahrain AI Stocks, voz Piper (diario, Shorts, serie educativa, vídeos de resultados):** desde el 2-dic-2026 va un 5% más rápida (Daniel):
+  `LENGTH_SCALE` 0.76 en `bahrain/daily-bahrain/common-bahrain.py` (antes 0.8) y 0.9 en el respaldo Piper del calendario y en los vídeos de resultados
+  (antes 0.95). La voz Azure Ali del calendario semanal sigue en +15% (Daniel no quiso cambiarla).
+- **Nabd Wall Street, crecimiento (5-dic-2026, Daniel):** diario de ~5 min, 3 Shorts al día y publicación a horas del Golfo (`espera-nabd/` +
+  `liberar-Nabd.yml`; ver `nabd/diario/CLAUDE.md`). Vídeos evergreen de búsqueda martes y viernes 19:00 Riad: lee `nabd/evergreen/CLAUDE.md`
+  (prevalece sobre el texto de su tarea programada). Playlists automáticas: `scripts/playlists-Nabd.py`.
+- **Arabia Saudita, Shorts «سهم X» por acción (`saudi/sahm/`, desde el 6-dic-2026):** cada Short analiza una de las 25 empresas y su título empieza por
+  «سهم X» (búsquedas reales del canal). Antes de cada uno lee `saudi/sahm/CLAUDE.md`: prevalece sobre el texto de su tarea programada.
+- **Qatar AI Stocks, crecimiento del canal (5-dic-2026, Daniel):** de domingo a miércoles solo Shorts (el del día + «سهم اليوم»); el vídeo largo pasa a
+  resumen semanal los jueves; títulos con gancho, sin la fecha al inicio; listas automáticas (`listas-qatar.yml`). Antes del diario de Qatar lee
+  `qatar/diario/CLAUDE.md`: prevalece sobre el texto de su tarea programada y sobre el README donde difieran.

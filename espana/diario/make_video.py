@@ -13,7 +13,7 @@ from tecnico import calc, MESES
 DIR=os.path.abspath(sys.argv[1]); PREVIEW=len(sys.argv)>2 and sys.argv[2]=="preview"
 W,H,FPS=1920,1080,30
 MAXDUR=300  # hasta 5 minutos, con más peso del análisis técnico (Daniel, 10-nov-2026)
-BG="#0B1E3A"; FG="#FFFFFF"; MUTED="#9FB3CC"; ACC="#2FB7A3"; ACC2="#4C8DF0"; NEG="#F2A541"; DIM="#3A5378"; PUR="#C38BF2"
+BG="#0B1E3A"; FG="#FFFFFF"; MUTED="#9FB3CC"; ACC="#2FB7A3"; ACC2="#4C8DF0"; NEG="#F2A541"; DIM="#3A5378"; PUR="#C38BF2"; PANEL="#142B4D"
 COLS={"acc":ACC,"acc2":ACC2,"neg":NEG,"fg":FG,"muted":MUTED,"pur":PUR}
 LOGO=os.environ.get("LOGO","/mnt/project-files/espana/marca/logo-aiacciones-espana.png")
 VOICE=os.environ.get("VOICE","/mnt/project-files/espana/voz/vits-piper-es_ES-davefx-medium/es_ES-davefx-medium.onnx")
@@ -25,11 +25,15 @@ CTA_HASTA="2026-11-22"
 CTA=R["fecha"]<=CTA_HASTA
 CTA_VOZ=" Déjanos en los comentarios qué te ha parecido y qué te gustaría ver, y suscríbete al canal para no perderte el resumen de cada día."
 if CTA and "comentarios" not in VJ["voz"]["s_fin"]: VJ["voz"]["s_fin"]+=CTA_VOZ
-# La conclusión en los primeros 15 segundos (Daniel, 24-nov-2026): la apertura dice qué pasó, por qué y el dato técnico clave,
-# en 45 palabras como mucho (~15 s con la voz del canal) y sin «veamos por qué» (la respuesta va ya en la apertura).
-_AP=VJ["voz"]["s_title"]; _NP=len(_AP.split())
-if not PREVIEW and (_NP>45 or "veamos" in _AP.lower()):
-    sys.exit(f"Apertura (s_title) con {_NP} palabras: deja la conclusión del día en ≤45 palabras y sin «veamos» (ver README, «Primeros 15 segundos»).")
+# Arranque corto (Daniel, 5-dic-2026; antes 15 s y 45 palabras): la apertura dice el cierre y 3 cifras clave en unos 10 s, es decir,
+# ≤35 palabras y sin «veamos por qué»; las 3 cifras salen también en pantalla (`cifras` en video.json: [cifra, qué es] x3).
+# Las noticias van después y cortas (≤3, voz ≤70 palabras): la retención del 1-dic caía al 46 % en el primer cuarto del vídeo.
+_AP=VJ["voz"]["s_title"]; _NP=len(_AP.split()); _NN=len(VJ["voz"]["s_news"].split())
+if not PREVIEW and (_NP>35 or "veamos" in _AP.lower() or len(VJ.get("cifras") or [])!=3):
+    sys.exit(f"Apertura (s_title) con {_NP} palabras y {len(VJ.get('cifras') or [])} cifras: deja el cierre y 3 cifras clave en ≤35 palabras, "
+             "sin «veamos», y `cifras` con 3 [cifra, qué es] (ver README, «Arranque corto»).")
+if not PREVIEW and (_NN>70 or len(VJ["noticias"]["items"])>3):
+    sys.exit(f"Noticias con {_NN} palabras y {len(VJ['noticias']['items'])} titulares: como mucho 3 y ≤70 palabras de voz (README, «Arranque corto»).")
 FIN_MIN=20.0  # la última escena dura al menos 20 s: hueco para la pantalla final de YouTube (fuera del límite de MAXDUR)
 OUT=f"{DIR}/youtube-bolsa-espana-{R['fecha']}.mp4"
 FECHA_TXT=VJ["fecha_txt"].upper()
@@ -78,7 +82,16 @@ def s_title(t):
     f.text(0.06,0.47,"Cierre: "+es(c[-1]),color=FG,fontsize=72,weight="bold",alpha=a)
     f.text(0.06,0.40,f"{pc(R['var_pct'])} ({'+' if up else ''}{es(R['var_pts'])} puntos)",color=ACC if up else NEG,fontsize=44,weight="bold",alpha=a)
     if VJ.get("titular"): f.text(0.06,0.33,VJ["titular"],color=ACC2,fontsize=32,weight="bold",alpha=ease((t-0.3)/0.5))
-    f.text(0.06,0.26,"Noticias · Por qué se movió · Análisis técnico · Agenda",color=MUTED,fontsize=26,alpha=a)
+    if VJ.get("cifras"):  # las 3 cifras clave del día, una tras otra en los primeros segundos
+        for i,(cif,que) in enumerate(VJ["cifras"][:3]):
+            b=ease((t-0.15-i*0.12)/0.3)
+            if b<=0: continue
+            x0=0.06+i*0.185
+            f.patches.append(plt.Rectangle((x0,0.13),0.175,0.13,transform=f.transFigure,color=PANEL,alpha=b,figure=f))
+            f.text(x0+0.012,0.205,cif,color=NEG if cif.strip().startswith(("-","−")) else ACC,fontsize=34 if len(cif)<=9 else 27,weight="bold",alpha=b)
+            f.text(x0+0.012,0.155,que,color=MUTED,fontsize=19 if len(que)<=22 else 16,alpha=b)
+    else:
+        f.text(0.06,0.26,"Noticias · Por qué se movió · Análisis técnico · Agenda",color=MUTED,fontsize=26,alpha=a)
     if len(IC)>2:
         ax=f.add_axes([0.62,0.17,0.33,0.30]); clean(ax)
         n=max(2,int(len(IC)*ease(t))); x=np.arange(len(IC))

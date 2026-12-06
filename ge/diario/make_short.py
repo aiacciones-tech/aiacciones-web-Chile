@@ -72,7 +72,10 @@ def s_fin(e, t):
     f = fig(W, H); a = ease(t / 0.5)
     T(f, XL, 0.70, e["nombre"], FG, 44, "bold", alpha=a)
     T(f, XL, 0.655, e["titular"], GOLD, 40, "bold", alpha=a, linespacing=1.05, va="top")
-    if CTA:  # campaña de comentarios y suscripción (campana.py), hasta campana.HASTA
+    if e.get("pregunta"):  # pregunta al público (desde el 6-dic-2026): más comentarios; la voz de «fin» la dice
+        T(f, XL, 0.555, e["pregunta"], GOLD, 38, "bold", alpha=ease((t - 0.1) / 0.5), linespacing=1.15, va="top")
+        T(f, XL, 0.468, "Schreiben Sie es in die Kommentare", TEAL, 30, "bold", alpha=ease((t - 0.15) / 0.5))
+    elif CTA:  # campaña de comentarios y suscripción (campana.py), hasta campana.HASTA
         T(f, XL, 0.518, campana.CORTA1, GOLD, 34, "bold", alpha=ease((t - 0.1) / 0.5))
         T(f, XL, 0.482, campana.CORTA2, TEAL, 34, "bold", alpha=ease((t - 0.1) / 0.5))
     T(f, XL, 0.43, "▶ " + e["cta"], FG, 42, "bold", alpha=ease((t - 0.2) / 0.5))
@@ -90,7 +93,9 @@ if __name__ == "__main__":
     if len(sys.argv) > 2 and sys.argv[2] == "preview":
         for i, e in enumerate(E): Image.fromarray(frame(e, 1.0)).save(os.path.join(AUD, f"short_prev_{i}.png"))
         sys.exit()
-    voz_de = lambda e: (campana.VOZ_CORTA + " " + e["voz"]) if CTA and e["tipo"] == "fin" else e["voz"]
+    if not any(e.get("pregunta") for e in E if e["tipo"] == "fin"):
+        print("AVISO: la escena fin no tiene «pregunta» para los comentarios (ver ge/diario/CLAUDE.md, «Shorts extra»)")
+    voz_de = lambda e: (campana.VOZ_CORTA + " " + e["voz"]) if CTA and e["tipo"] == "fin" and not e.get("pregunta") else e["voz"]
     vd = os.environ.get("VOZ_DIR")
     if vd and not all(os.path.exists(os.path.join(vd, clave_frase(x) + ".wav")) for e in E for x in frases(voz_de(e))):
         print("VOZ_DIR no tiene todas las frases del Short: sale entero con Piper (no se mezclan voces)"); os.environ.pop("VOZ_DIR")

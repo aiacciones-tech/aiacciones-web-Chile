@@ -15,6 +15,12 @@ W, H = 1920, 1080
 MIN_S, MAX_S = 300, 450   # unos 6 minutos (5:00-7:30)
 BASE = VJ.get("base", ""); OUT = f"{DIR}/{BASE}-Nabd.mp4"
 ESC = VJ.get("escenas", [])
+# Modo guía (vídeos evergreen de búsqueda, nabd/evergreen/, 5-dic-2026): video.json con "serie" usa su propio nombre de serie y "etiqueta"
+# en vez de «الحلقة N», no necesita empresa (nombre/ticker/simbolo) y dura 5-8 minutos. Sin "serie", todo queda como en la serie fundamental.
+GUIA = bool(VJ.get("serie"))
+if GUIA: SERIE = VJ["serie"]; MIN_S, MAX_S = 300, 480
+EP = VJ.get("etiqueta") or f"الحلقة {VJ.get('capitulo_n', '')}"
+NOMBRE = VJ.get("nombre", "")
 XR = 0.94   # margen derecho (texto árabe alineado a la derecha)
 LG = load_logo(130); LGB = load_logo(230)
 CAP = [e.get("capitulo") for e in ESC if e.get("capitulo")]
@@ -37,8 +43,8 @@ def base(i, e):
     f = fig(W, H)
     T(f, XR, 0.905, e.get("kicker", ""), GOLD, 24, "bold")
     tt = e.get("titulo", ""); T(f, XR, 0.83, tt, FG, 40 if len(tt) <= 55 else 32, "bold")
-    T(f, 0.105, 0.925, f"{SERIE} · الحلقة {VJ['capitulo_n']}", MUTED, 19, "bold", ha="left")
-    T(f, 0.105, 0.89, f"{VJ['tema']} · {VJ['nombre']}", DIM, 16, "bold", ha="left")
+    T(f, 0.105, 0.925, f"{SERIE} · {EP}", MUTED, 19, "bold", ha="left")
+    T(f, 0.105, 0.89, f"{VJ['tema']} · {NOMBRE}" if NOMBRE else VJ['tema'], DIM, 16, "bold", ha="left")
     n = max(len(CAP), 1); w = 0.88 / n
     for k in range(n): rect(f, XR - (k + 1) * w + 0.008, 0.975, w - 0.008, 0.008, GOLD if k < CAP_IDX[i] else DIM)   # de derecha a izquierda
     return f
@@ -59,10 +65,10 @@ def s_portada(i, e, t):
     f = fig(W, H); a = ease(t / 0.6)
     T(f, XR, 0.88, f"سلسلة {SERIE} · {MARCA}", GOLD, 30, "bold", alpha=a)
     rect(f, 0, 0.60, 1.0, 0.22, GOLD, a)
-    T(f, XR, 0.765, f"الحلقة {ORD[VJ['capitulo_n']] if VJ['capitulo_n'] < len(ORD) else VJ['capitulo_n']}", BG, 34, "bold", va="center", alpha=a)
+    T(f, XR, 0.765, VJ.get("etiqueta") or f"الحلقة {ORD[VJ['capitulo_n']] if VJ['capitulo_n'] < len(ORD) else VJ['capitulo_n']}", BG, 34, "bold", va="center", alpha=a)
     T(f, XR, 0.665, VJ["tema"], BG, 70 if len(VJ["tema"]) <= 28 else 54, "bold", va="center", alpha=a)
-    T(f, XR, 0.50, f"بالأرقام الحقيقية لشركة {VJ['nombre']}", FG, 42, "bold", alpha=ease((t - 0.15) / 0.5))
-    T(f, XR, 0.44, f"({VJ['ticker']})", MUTED, 28, "bold", alpha=ease((t - 0.2) / 0.5))
+    if NOMBRE: T(f, XR, 0.50, f"بالأرقام الحقيقية لشركة {NOMBRE}", FG, 42, "bold", alpha=ease((t - 0.15) / 0.5))
+    if VJ.get("ticker"): T(f, XR, 0.44, f"({VJ['ticker']})", MUTED, 28, "bold", alpha=ease((t - 0.2) / 0.5))
     if e.get("sub"): T(f, XR, 0.36, e["sub"], MUTED, 28, alpha=ease((t - 0.25) / 0.5))
     T(f, XR, 0.25, "محتوى تعليمي، وليس توصية استثمارية", BLUE, 28, "bold", alpha=ease((t - 0.35) / 0.5))
     return with_logo(to_arr(f), LGB, x=60, y=40)
@@ -186,15 +192,15 @@ def s_formula(i, e, t):
 
 def s_fin(i, e, t):
     f = fig(W, H); a = ease(t / 0.5)
-    T(f, XR, 0.86, f"الحلقة {VJ['capitulo_n']}: {VJ['tema']}", FG, 42, "bold", alpha=a)
+    T(f, XR, 0.86, f"{EP}: {VJ['tema']}", FG, 42, "bold", alpha=a)
     T(f, XR, 0.80, "الخلاصة", GOLD, 30, "bold", alpha=a)
     for k, c in enumerate(e["claves"][:4]):
         T(f, XR, 0.73 - k * 0.062, "• " + c, FG, 25, alpha=ease((t - 0.1 - k * 0.1) / 0.4))
     b = ease((t - 0.3) / 0.5)
-    if e.get("siguiente"): T(f, XR, 0.46, "الحلقة القادمة: " + e["siguiente"], GOLD, 26, "bold", alpha=b)
-    T(f, XR, 0.41, f"اشترك في قناة {MARCA} · حلقة جديدة كل سبت", BLUE, 24, "bold", alpha=b)
-    aviso = (f"إخلاء مسؤولية: محتوى تعليمي وإعلامي فقط، وليس توصية استثمارية ولا دعوة لشراء أو بيع أي سهم. {VJ['nombre']} مجرد مثال للشرح. "
-             "الأرقام من القوائم المالية الرسمية للشركة ومن TradingView، والحسابات الخاصة موضحة بعبارة «محسوب». لا نصدر أسعارًا مستهدفة. "
+    if e.get("siguiente"): T(f, XR, 0.46, ("الفيديو القادم: " if GUIA else "الحلقة القادمة: ") + e["siguiente"], GOLD, 26, "bold", alpha=b)
+    T(f, XR, 0.41, f"اشترك في قناة {MARCA} · {VJ.get('cadencia', 'حلقة جديدة كل سبت')}", BLUE, 24, "bold", alpha=b)
+    aviso = (f"إخلاء مسؤولية: محتوى تعليمي وإعلامي فقط، وليس توصية استثمارية ولا دعوة لشراء أو بيع أي سهم. " + (f"{NOMBRE} مجرد مثال للشرح. " if NOMBRE else "") +
+             ("الأرقام من المصادر الرسمية المذكورة وهي صحيحة في تاريخ نشر الفيديو، " if GUIA else "الأرقام من القوائم المالية الرسمية للشركة ومن TradingView، ") + "والحسابات الخاصة موضحة بعبارة «محسوب». لا نصدر أسعارًا مستهدفة. "
              "لا نملك مراكز في الأسهم المذكورة. الاستثمار في الأسهم ينطوي على مخاطر. النص والرسوم والصوت (صوت اصطناعي) من إعداد أدوات الذكاء الاصطناعي.")
     T(f, XR, 0.33, wrap(aviso, 120), MUTED, 16, linespacing=1.6, alpha=a, va="top")
     return with_logo(to_arr(f), LGB, x=60, y=70)
@@ -234,7 +240,7 @@ def frame(i, t):
 
 def control():
     err = []
-    for k in ("base", "capitulo_n", "simbolo", "ticker", "nombre", "tema", "escenas", "info", "miniatura", "publicar"):
+    for k in (("base", "tema", "escenas", "info", "miniatura") if GUIA else ("base", "capitulo_n", "simbolo", "ticker", "nombre", "tema", "escenas", "info", "miniatura", "publicar")):
         if not VJ.get(k): err.append(f"falta {k} en video.json")
     for k, e in enumerate(ESC):
         if e.get("tipo") not in TIPOS: err.append(f"escena {k}: tipo desconocido {e.get('tipo')}")
@@ -263,6 +269,6 @@ if __name__ == "__main__":
     srt([v[2] for v in VV], times, leads, f"{DIR}/subtitulos-{BASE}-Nabd.srt")
     json.dump([(e.get("id", str(j)), tt) for j, (e, tt) in enumerate(zip(ESC, times))] + [("_total", round(t0, 2)), ("_voz", motor)], open(f"{DIR}/times.json", "w"))
     with open(f"{DIR}/guion-{BASE}-Nabd.md", "w") as g:
-        g.write(f"# {SERIE} · الحلقة {VJ['capitulo_n']}: {VJ['tema']} ({VJ['nombre']}, {VJ['ticker']})\n\nVoz: {motor} · Duración {t0:.0f} s\n\n| Tiempo | Escena | Texto |\n|---|---|---|\n")
+        g.write(f"# {SERIE} · {EP}: {VJ['tema']} ({NOMBRE or '-'}, {VJ.get('ticker', '-')})\n\nVoz: {motor} · Duración {t0:.0f} s\n\n| Tiempo | Escena | Texto |\n|---|---|---|\n")
         for e, tt in zip(ESC, times): g.write(f"| {int(tt) // 60}:{int(tt) % 60:02d} | {e.get('id', e['tipo'])} | {e['voz']} |\n")
     print("listo", round(t0, 1), "s", OUT)

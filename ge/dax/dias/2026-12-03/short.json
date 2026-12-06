@@ -1,0 +1,32 @@
+{
+ "fecha": "2026-12-03",
+ "cabecera": "DAX am Abend · 3. Dezember 2026",
+ "out": "dax-2026-12-03-GE.mp4",
+ "fuente": "Quellen: TradingView (Xetra-Schlusskurse), dpa-AFX\nüber finanzen.at (3. Dezember 2026).",
+ "titulo_yt": "DAX kaum verändert: Infineon +4,7 %, Deutsche Börse −3,5 %",
+ "resumen": "Der DAX schließt am Donnerstag, 3. Dezember, 0,04 % höher bei 25.812,68 Punkten. Laut dpa-AFX stockt die Erholung; im Fokus stehen Sorgen um die Cybersicherheit, die auf Finanzwerte drücken.",
+ "claves": ["Infineon +4,66 %, Daimler Truck +3,53 % (starke Lkw-Nachfrage in Nordamerika laut dpa-AFX)",
+            "Deutsche Börse −3,51 %, Deutsche Bank −2,45 %; nur 15 von 40 DAX-Werten im Plus",
+            "MDAX +0,41 %, Euro Stoxx 50 +0,17 %",
+            "DAX 3,2 % über der 200-Tage-Linie, 4,4 % unter dem Rekordhoch (berechnet)"],
+ "tags": ["Infineon", "Daimler Truck", "Deutsche Börse", "Deutsche Bank", "Cybersicherheit"],
+ "escenas": [
+  {"tipo": "titulo", "kicker": "DAX · Handelstag vom", "fecha": "Do., 3. Dezember 2026",
+   "indices": [["DAX", "+0,04 %", "25.812,68", "teal"], ["MDAX", "+0,41 %", "30.435,73", "teal"]],
+   "pregunta": "Die Erholung stockt",
+   "voz": "DAX, Donnerstag, 3. Dezember. Die Erholung stockt. Drei Punkte."},
+  {"tipo": "cifra", "n": 1, "label": "Das Wichtigste", "big": "+0,04 %", "delta": "DAX schließt bei 25.813 Punkten", "color": "teal",
+   "nota": "Sorgen um Cybersicherheit drücken\nauf Finanzwerte (dpa-AFX).",
+   "voz": "Eins. Der DAX schließt fast unverändert bei 25.813 Punkten, der dritte Plustag in Folge. Laut dpa-AFX drücken Sorgen um die Cybersicherheit auf Finanzwerte."},
+  {"tipo": "cifra", "n": 2, "label": "Gewinner und Verlierer", "big": "+4,66 %", "delta": "Infineon vorn", "color": "teal",
+   "barras": [["Infineon", 4.66], ["Daimler Truck", 3.53], ["Deutsche Bank", -2.45], ["Deutsche Börse", -3.51]],
+   "nota": "Nur 15 von 40 DAX-Werten im Plus.\nDaimler Truck: starke Lkw-Nachfrage\nin Nordamerika (dpa-AFX).",
+   "voz": "Zwei. Infineon steigt um 4,7 Prozent, Daimler Truck um 3,5 Prozent, gestützt von der Lkw-Nachfrage in Nordamerika. Die Deutsche Börse verliert 3,5 Prozent, die Deutsche Bank 2,5 Prozent."},
+  {"tipo": "kpis", "n": 3, "label": "Charttechnik DAX",
+   "items": [["52", "RSI 14", "blue"], ["+3,2 %", "über der 200-Tage-Linie (berechnet)", "teal"], ["−4,4 %", "unter dem Rekordhoch vom 12. November", "neg"]],
+   "nota": "Das sind Daten, keine Kauf- oder Verkaufssignale.",
+   "voz": "Drei. Der RSI steht bei 52. Der DAX liegt 3,2 Prozent über seiner 200-Tage-Linie und 4,4 Prozent unter dem Rekordhoch vom 12. November."},
+  {"tipo": "fin", "nombre": "Wall Street auf Deutsch", "titular": "Morgen früh:\nWall Street", "cta": "Tagesbericht vor Börsenstart",
+   "voz": "Den Tagesbericht zur Wall Street gibt es morgen früh auf unserem Kanal. Keine Anlageberatung."}
+ ]
+}

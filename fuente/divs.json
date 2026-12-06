@@ -123,13 +123,13 @@
 {
 "n": "Sigdo Koppers",
 "t": "SK",
-"monto": "Ref. ≈$9,22 (dic-2025)",
+"monto": "US$0,00656",
 "tipo": "Provisorio",
-"limite": "Por anunciar",
-"pago": "Diciembre",
-"st": "E",
-"nota": "Ya pagó uno en septiembre de 2026.",
-"sort": "2026-12-09"
+"limite": "7 dic 2026",
+"pago": "14 dic 2026",
+"st": "C",
+"nota": "Monto en pesos por fijar. Ya pagó uno en septiembre de 2026.",
+"sort": "2026-12-14"
 },
 {
 "n": "AFP PlanVital",
@@ -167,13 +167,13 @@
 {
 "n": "Quiñenco",
 "t": "QUINENCO",
-"monto": "Ref. $60,14 (dic-2025)",
+"monto": "$60,00",
 "tipo": "Provisorio",
-"limite": "Por anunciar",
-"pago": "Diciembre",
-"st": "E",
+"limite": "17 dic 2026",
+"pago": "23 dic 2026",
+"st": "C",
 "nota": "",
-"sort": "2026-12-18"
+"sort": "2026-12-23"
 },
 {
 "n": "AFP Provida",
@@ -284,5 +284,16 @@
 "st": "C",
 "nota": "",
 "sort": "2026-12-17"
+},
+{
+"n": "SM SAAM",
+"t": "SMSAAM",
+"monto": "US$0,00411",
+"tipo": "Provisorio",
+"limite": "21 dic 2026",
+"pago": "28 dic 2026",
+"st": "C",
+"nota": "Monto en pesos por fijar.",
+"sort": "2026-12-28"
 }
 ]

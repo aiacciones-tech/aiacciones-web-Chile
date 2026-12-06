@@ -39,3 +39,10 @@ Valen todas las reglas de `ge/diario/CLAUDE.md` (Keine Anlageberatung, transpare
    y `python3 ge/serie20/meta_episodio.py <carpeta>`.
 5. `SCRATCH=<scratch> bash ge/serie20/encolar.sh <carpeta>` (uno detrás de otro); espera el enlace.
 6. Copia mp4, miniatura, meta y guion a `/mnt/project-files/ge-serie20/<carpeta>/`. Resumen corto en español.
+
+## Títulos para la búsqueda (desde el 6-dic-2026, plan de crecimiento aprobado por Daniel)
+YouTube Analytics: la búsqueda trae vistas con «<empresa> aktie» («broadcom aktie», «oracle aktie»…), y los episodios con título «Nvidia: Quartalszahlen Q3 2027 mit …»
+sacaron 1-2 vistas. `info.titulo` empieza ahora por **«<Nombre corriente> Aktie: Quartalszahlen»** y la cifra más llamativa, y cierra con «| Analyse»:
+«Broadcom Aktie: Quartalszahlen – KI-Umsatz +65 %, Prognose angehoben | Analyse» (≤ 100 caracteres; sin el nombre de la serie en el título, va en la descripción).
+Sin «Q3 2027» de año fiscal en el título (confunde; va en el vídeo). `info.tags` incluye «<Empresa> Aktie», «<Empresa> Quartalszahlen», «<Empresa> Zahlen»
+y «<Ticker> Aktie». La primera frase de `info.resumen` repite «<Empresa> Aktie» y «Quartalszahlen».

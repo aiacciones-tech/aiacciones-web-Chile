@@ -1,0 +1,324 @@
+{
+ "periodo": "FY26",
+ "titulo": "Resultados anuales 2026 (ejercicio cerrado el 31-dic-2026; Inditex, el 31-ene-2027)",
+ "actualizado": "2026-12-05",
+ "nota": "Fechas confirmadas por cada empresa (CNMV, web de inversores o prensa) van en «fecha» con estado «Confirmada» y su fuente; «fecha_2025» es solo la referencia del año pasado y NUNCA se publica como fecha de este año.",
+ "fuente_url_2025": "https://es.finance.yahoo.com/noticias/calendario-resultados-ejercicio-2025-empresas-055000016.html",
+ "empresas": [
+  {
+   "empresa": "Bankinter",
+   "ticker": "BKT",
+   "fecha": null,
+   "estado": "Sin fecha",
+   "fecha_2025": "2026-01-22",
+   "nota": "El año pasado tenía fecha el 2026-01-22 para sus resultados de 2025. Aún sin fecha confirmada para los de 2026.",
+   "fuente_2025": "Estrategias de Inversión, «Calendario de resultados del ejercicio 2025 de todas las empresas del Ibex 35» (14-ene-2026, vía Yahoo Finanzas)"
+  },
+  {
+   "empresa": "CaixaBank",
+   "ticker": "CABK",
+   "fecha": null,
+   "estado": "Sin fecha",
+   "fecha_2025": "2026-01-30",
+   "nota": "El año pasado tenía fecha el 2026-01-30 para sus resultados de 2025. Aún sin fecha confirmada para los de 2026.",
+   "fuente_2025": "Estrategias de Inversión, «Calendario de resultados del ejercicio 2025 de todas las empresas del Ibex 35» (14-ene-2026, vía Yahoo Finanzas)"
+  },
+  {
+   "empresa": "Unicaja",
+   "ticker": "UNI",
+   "fecha": null,
+   "estado": "Sin fecha",
+   "fecha_2025": "2026-02-03",
+   "nota": "El año pasado tenía fecha el 2026-02-03 para sus resultados de 2025. Aún sin fecha confirmada para los de 2026.",
+   "fuente_2025": "Estrategias de Inversión, «Calendario de resultados del ejercicio 2025 de todas las empresas del Ibex 35» (14-ene-2026, vía Yahoo Finanzas)"
+  },
+  {
+   "empresa": "Santander",
+   "ticker": "SAN",
+   "fecha": null,
+   "estado": "Sin fecha",
+   "fecha_2025": "2026-02-04",
+   "nota": "El año pasado tenía fecha el 2026-02-04 para sus resultados de 2025. Aún sin fecha confirmada para los de 2026.",
+   "fuente_2025": "Estrategias de Inversión, «Calendario de resultados del ejercicio 2025 de todas las empresas del Ibex 35» (14-ene-2026, vía Yahoo Finanzas)"
+  },
+  {
+   "empresa": "BBVA",
+   "ticker": "BBVA",
+   "fecha": null,
+   "estado": "Sin fecha",
+   "fecha_2025": "2026-02-05",
+   "nota": "El año pasado tenía fecha el 2026-02-05 para sus resultados de 2025. Aún sin fecha confirmada para los de 2026.",
+   "fuente_2025": "Estrategias de Inversión, «Calendario de resultados del ejercicio 2025 de todas las empresas del Ibex 35» (14-ene-2026, vía Yahoo Finanzas)"
+  },
+  {
+   "empresa": "ArcelorMittal",
+   "ticker": "MTS",
+   "fecha": null,
+   "estado": "Sin fecha",
+   "fecha_2025": "2026-02-05",
+   "nota": "El año pasado tenía fecha el 2026-02-05 para sus resultados de 2025. Aún sin fecha confirmada para los de 2026.",
+   "fuente_2025": "Estrategias de Inversión, «Calendario de resultados del ejercicio 2025 de todas las empresas del Ibex 35» (14-ene-2026, vía Yahoo Finanzas)"
+  },
+  {
+   "empresa": "Logista",
+   "ticker": "LOG",
+   "fecha": null,
+   "estado": "Sin fecha",
+   "fecha_2025": "2026-02-05",
+   "nota": "El año pasado tenía fecha el 2026-02-05 para sus resultados de 2025. Aún sin fecha confirmada para los de 2026.",
+   "fuente_2025": "Estrategias de Inversión, «Calendario de resultados del ejercicio 2025 de todas las empresas del Ibex 35» (14-ene-2026, vía Yahoo Finanzas)"
+  },
+  {
+   "empresa": "Sabadell",
+   "ticker": "SAB",
+   "fecha": null,
+   "estado": "Sin fecha",
+   "fecha_2025": "2026-02-06",
+   "nota": "El año pasado tenía fecha el 2026-02-06 para sus resultados de 2025. Aún sin fecha confirmada para los de 2026.",
+   "fuente_2025": "Estrategias de Inversión, «Calendario de resultados del ejercicio 2025 de todas las empresas del Ibex 35» (14-ene-2026, vía Yahoo Finanzas)"
+  },
+  {
+   "empresa": "Mapfre",
+   "ticker": "MAP",
+   "fecha": null,
+   "estado": "Sin fecha",
+   "fecha_2025": "2026-02-12",
+   "nota": "El año pasado tenía fecha el 2026-02-12 para sus resultados de 2025. Aún sin fecha confirmada para los de 2026.",
+   "fuente_2025": "Estrategias de Inversión, «Calendario de resultados del ejercicio 2025 de todas las empresas del Ibex 35» (14-ene-2026, vía Yahoo Finanzas)"
+  },
+  {
+   "empresa": "Puig",
+   "ticker": "PUIG",
+   "fecha": null,
+   "estado": "Sin fecha",
+   "fecha_2025": "2026-02-18",
+   "nota": "El año pasado tenía fecha el 2026-02-18 para sus resultados de 2025. Aún sin fecha confirmada para los de 2026.",
+   "fuente_2025": "Estrategias de Inversión, «Calendario de resultados del ejercicio 2025 de todas las empresas del Ibex 35» (14-ene-2026, vía Yahoo Finanzas)"
+  },
+  {
+   "empresa": "Repsol",
+   "ticker": "REP",
+   "fecha": null,
+   "estado": "Sin fecha",
+   "fecha_2025": "2026-02-19",
+   "nota": "El año pasado tenía fecha el 2026-02-19 para sus resultados de 2025. Aún sin fecha confirmada para los de 2026.",
+   "fuente_2025": "Estrategias de Inversión, «Calendario de resultados del ejercicio 2025 de todas las empresas del Ibex 35» (14-ene-2026, vía Yahoo Finanzas)"
+  },
+  {
+   "empresa": "Endesa",
+   "ticker": "ELE",
+   "fecha": null,
+   "estado": "Sin fecha",
+   "fecha_2025": "2026-02-24",
+   "nota": "El año pasado tenía fecha el 2026-02-24 para sus resultados de 2025. Aún sin fecha confirmada para los de 2026.",
+   "fuente_2025": "Estrategias de Inversión, «Calendario de resultados del ejercicio 2025 de todas las empresas del Ibex 35» (14-ene-2026, vía Yahoo Finanzas)"
+  },
+  {
+   "empresa": "Iberdrola",
+   "ticker": "IBE",
+   "fecha": null,
+   "estado": "Sin fecha",
+   "fecha_2025": "2026-02-25",
+   "nota": "El año pasado tenía fecha el 2026-02-25 para sus resultados de 2025. Aún sin fecha confirmada para los de 2026.",
+   "fuente_2025": "Estrategias de Inversión, «Calendario de resultados del ejercicio 2025 de todas las empresas del Ibex 35» (14-ene-2026, vía Yahoo Finanzas)"
+  },
+  {
+   "empresa": "Aena",
+   "ticker": "AENA",
+   "fecha": null,
+   "estado": "Sin fecha",
+   "fecha_2025": "2026-02-25",
+   "nota": "El año pasado tenía fecha el 2026-02-25 para sus resultados de 2025. Aún sin fecha confirmada para los de 2026.",
+   "fuente_2025": "Estrategias de Inversión, «Calendario de resultados del ejercicio 2025 de todas las empresas del Ibex 35» (14-ene-2026, vía Yahoo Finanzas)"
+  },
+  {
+   "empresa": "Ferrovial",
+   "ticker": "FER",
+   "fecha": null,
+   "estado": "Sin fecha",
+   "fecha_2025": "2026-02-25",
+   "nota": "El año pasado tenía fecha el 2026-02-25 para sus resultados de 2025. Aún sin fecha confirmada para los de 2026.",
+   "fuente_2025": "Estrategias de Inversión, «Calendario de resultados del ejercicio 2025 de todas las empresas del Ibex 35» (14-ene-2026, vía Yahoo Finanzas)"
+  },
+  {
+   "empresa": "Indra",
+   "ticker": "IDR",
+   "fecha": null,
+   "estado": "Sin fecha",
+   "fecha_2025": "2026-02-26",
+   "nota": "El año pasado tenía fecha el 2026-02-26 para sus resultados de 2025. Aún sin fecha confirmada para los de 2026.",
+   "fuente_2025": "Estrategias de Inversión, «Calendario de resultados del ejercicio 2025 de todas las empresas del Ibex 35» (14-ene-2026, vía Yahoo Finanzas)"
+  },
+  {
+   "empresa": "Telefónica",
+   "ticker": "TEF",
+   "fecha": null,
+   "estado": "Sin fecha",
+   "fecha_2025": "2026-02-26",
+   "nota": "El año pasado tenía fecha el 2026-02-26 para sus resultados de 2025. Aún sin fecha confirmada para los de 2026.",
+   "fuente_2025": "Estrategias de Inversión, «Calendario de resultados del ejercicio 2025 de todas las empresas del Ibex 35» (14-ene-2026, vía Yahoo Finanzas)"
+  },
+  {
+   "empresa": "Acciona",
+   "ticker": "ANA",
+   "fecha": null,
+   "estado": "Sin fecha",
+   "fecha_2025": "2026-02-26",
+   "nota": "El año pasado tenía fecha el 2026-02-26 para sus resultados de 2025. Aún sin fecha confirmada para los de 2026.",
+   "fuente_2025": "Estrategias de Inversión, «Calendario de resultados del ejercicio 2025 de todas las empresas del Ibex 35» (14-ene-2026, vía Yahoo Finanzas)"
+  },
+  {
+   "empresa": "Acciona Energía",
+   "ticker": "ANE",
+   "fecha": null,
+   "estado": "Sin fecha",
+   "fecha_2025": "2026-02-26",
+   "nota": "El año pasado tenía fecha el 2026-02-26 para sus resultados de 2025. Aún sin fecha confirmada para los de 2026.",
+   "fuente_2025": "Estrategias de Inversión, «Calendario de resultados del ejercicio 2025 de todas las empresas del Ibex 35» (14-ene-2026, vía Yahoo Finanzas)"
+  },
+  {
+   "empresa": "Fluidra",
+   "ticker": "FDR",
+   "fecha": null,
+   "estado": "Sin fecha",
+   "fecha_2025": "2026-02-26",
+   "nota": "El año pasado tenía fecha el 2026-02-26 para sus resultados de 2025. Aún sin fecha confirmada para los de 2026.",
+   "fuente_2025": "Estrategias de Inversión, «Calendario de resultados del ejercicio 2025 de todas las empresas del Ibex 35» (14-ene-2026, vía Yahoo Finanzas)"
+  },
+  {
+   "empresa": "Acerinox",
+   "ticker": "ACX",
+   "fecha": null,
+   "estado": "Sin fecha",
+   "fecha_2025": "2026-02-27",
+   "nota": "El año pasado tenía fecha el 2026-02-27 para sus resultados de 2025. Aún sin fecha confirmada para los de 2026.",
+   "fuente_2025": "Estrategias de Inversión, «Calendario de resultados del ejercicio 2025 de todas las empresas del Ibex 35» (14-ene-2026, vía Yahoo Finanzas)"
+  },
+  {
+   "empresa": "IAG",
+   "ticker": "IAG",
+   "fecha": null,
+   "estado": "Sin fecha",
+   "fecha_2025": "2026-02-27",
+   "nota": "El año pasado tenía fecha el 2026-02-27 para sus resultados de 2025. Aún sin fecha confirmada para los de 2026.",
+   "fuente_2025": "Estrategias de Inversión, «Calendario de resultados del ejercicio 2025 de todas las empresas del Ibex 35» (14-ene-2026, vía Yahoo Finanzas)"
+  },
+  {
+   "empresa": "Amadeus",
+   "ticker": "AMS",
+   "fecha": null,
+   "estado": "Sin fecha",
+   "fecha_2025": "2026-02-27",
+   "nota": "El año pasado tenía fecha el 2026-02-27 para sus resultados de 2025. Aún sin fecha confirmada para los de 2026.",
+   "fuente_2025": "Estrategias de Inversión, «Calendario de resultados del ejercicio 2025 de todas las empresas del Ibex 35» (14-ene-2026, vía Yahoo Finanzas)"
+  },
+  {
+   "empresa": "Inditex",
+   "ticker": "ITX",
+   "fecha": null,
+   "estado": "Sin fecha",
+   "fecha_2025": "2026-03-11",
+   "nota": "El año pasado tenía fecha el 2026-03-11 para sus resultados de 2025. Aún sin fecha confirmada para los de 2026.",
+   "fuente_2025": "Estrategias de Inversión, «Calendario de resultados del ejercicio 2025 de todas las empresas del Ibex 35» (14-ene-2026, vía Yahoo Finanzas)"
+  },
+  {
+   "empresa": "Enagás",
+   "ticker": "ENG",
+   "fecha": null,
+   "estado": "Sin fecha",
+   "fecha_2025": null,
+   "nota": "Sin fecha del año pasado en la fuente. Aún sin fecha confirmada para los de 2026.",
+   "fuente_2025": "Estrategias de Inversión, «Calendario de resultados del ejercicio 2025 de todas las empresas del Ibex 35» (14-ene-2026, vía Yahoo Finanzas)"
+  },
+  {
+   "empresa": "Redeia",
+   "ticker": "RED",
+   "fecha": null,
+   "estado": "Sin fecha",
+   "fecha_2025": null,
+   "nota": "Sin fecha del año pasado en la fuente. Aún sin fecha confirmada para los de 2026.",
+   "fuente_2025": "Estrategias de Inversión, «Calendario de resultados del ejercicio 2025 de todas las empresas del Ibex 35» (14-ene-2026, vía Yahoo Finanzas)"
+  },
+  {
+   "empresa": "Naturgy",
+   "ticker": "NTGY",
+   "fecha": null,
+   "estado": "Sin fecha",
+   "fecha_2025": null,
+   "nota": "Sin fecha del año pasado en la fuente. Aún sin fecha confirmada para los de 2026.",
+   "fuente_2025": "Estrategias de Inversión, «Calendario de resultados del ejercicio 2025 de todas las empresas del Ibex 35» (14-ene-2026, vía Yahoo Finanzas)"
+  },
+  {
+   "empresa": "Grifols",
+   "ticker": "GRF",
+   "fecha": null,
+   "estado": "Sin fecha",
+   "fecha_2025": null,
+   "nota": "Sin fecha del año pasado en la fuente. Aún sin fecha confirmada para los de 2026.",
+   "fuente_2025": "Estrategias de Inversión, «Calendario de resultados del ejercicio 2025 de todas las empresas del Ibex 35» (14-ene-2026, vía Yahoo Finanzas)"
+  },
+  {
+   "empresa": "Rovi",
+   "ticker": "ROVI",
+   "fecha": null,
+   "estado": "Sin fecha",
+   "fecha_2025": null,
+   "nota": "Sin fecha del año pasado en la fuente. Aún sin fecha confirmada para los de 2026.",
+   "fuente_2025": "Estrategias de Inversión, «Calendario de resultados del ejercicio 2025 de todas las empresas del Ibex 35» (14-ene-2026, vía Yahoo Finanzas)"
+  },
+  {
+   "empresa": "Sacyr",
+   "ticker": "SCYR",
+   "fecha": null,
+   "estado": "Sin fecha",
+   "fecha_2025": null,
+   "nota": "Sin fecha del año pasado en la fuente. Aún sin fecha confirmada para los de 2026.",
+   "fuente_2025": "Estrategias de Inversión, «Calendario de resultados del ejercicio 2025 de todas las empresas del Ibex 35» (14-ene-2026, vía Yahoo Finanzas)"
+  },
+  {
+   "empresa": "Cellnex",
+   "ticker": "CLNX",
+   "fecha": null,
+   "estado": "Sin fecha",
+   "fecha_2025": null,
+   "nota": "Sin fecha del año pasado en la fuente. Aún sin fecha confirmada para los de 2026.",
+   "fuente_2025": "Estrategias de Inversión, «Calendario de resultados del ejercicio 2025 de todas las empresas del Ibex 35» (14-ene-2026, vía Yahoo Finanzas)"
+  },
+  {
+   "empresa": "Colonial",
+   "ticker": "COL",
+   "fecha": null,
+   "estado": "Sin fecha",
+   "fecha_2025": null,
+   "nota": "Sin fecha del año pasado en la fuente. Aún sin fecha confirmada para los de 2026.",
+   "fuente_2025": "Estrategias de Inversión, «Calendario de resultados del ejercicio 2025 de todas las empresas del Ibex 35» (14-ene-2026, vía Yahoo Finanzas)"
+  },
+  {
+   "empresa": "ACS",
+   "ticker": "ACS",
+   "fecha": null,
+   "estado": "Sin fecha",
+   "fecha_2025": null,
+   "nota": "Sin fecha del año pasado en la fuente. Aún sin fecha confirmada para los de 2026.",
+   "fuente_2025": "Estrategias de Inversión, «Calendario de resultados del ejercicio 2025 de todas las empresas del Ibex 35» (14-ene-2026, vía Yahoo Finanzas)"
+  },
+  {
+   "empresa": "Merlin",
+   "ticker": "MRL",
+   "fecha": null,
+   "estado": "Sin fecha",
+   "fecha_2025": null,
+   "nota": "Sin fecha del año pasado en la fuente. Aún sin fecha confirmada para los de 2026.",
+   "fuente_2025": "Estrategias de Inversión, «Calendario de resultados del ejercicio 2025 de todas las empresas del Ibex 35» (14-ene-2026, vía Yahoo Finanzas)"
+  },
+  {
+   "empresa": "Solaria",
+   "ticker": "SLR",
+   "fecha": null,
+   "estado": "Sin fecha",
+   "fecha_2025": null,
+   "nota": "Sin fecha del año pasado en la fuente. Aún sin fecha confirmada para los de 2026.",
+   "fuente_2025": "Estrategias de Inversión, «Calendario de resultados del ejercicio 2025 de todas las empresas del Ibex 35» (14-ene-2026, vía Yahoo Finanzas)"
+  }
+ ]
+}
