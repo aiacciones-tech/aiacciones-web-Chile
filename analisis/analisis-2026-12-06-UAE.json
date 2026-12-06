@@ -1,0 +1,1854 @@
+{
+"desde": "2026-10-27",
+"hasta": "2026-12-05",
+"total": {
+"kind": "youtubeAnalytics#resultTable",
+"columnHeaders": [
+{
+"name": "views",
+"columnType": "METRIC",
+"dataType": "INTEGER"
+},
+{
+"name": "estimatedMinutesWatched",
+"columnType": "METRIC",
+"dataType": "INTEGER"
+},
+{
+"name": "averageViewDuration",
+"columnType": "METRIC",
+"dataType": "INTEGER"
+},
+{
+"name": "averageViewPercentage",
+"columnType": "METRIC",
+"dataType": "FLOAT"
+},
+{
+"name": "subscribersGained",
+"columnType": "METRIC",
+"dataType": "INTEGER"
+},
+{
+"name": "subscribersLost",
+"columnType": "METRIC",
+"dataType": "INTEGER"
+},
+{
+"name": "likes",
+"columnType": "METRIC",
+"dataType": "INTEGER"
+},
+{
+"name": "comments",
+"columnType": "METRIC",
+"dataType": "INTEGER"
+},
+{
+"name": "shares",
+"columnType": "METRIC",
+"dataType": "INTEGER"
+}
+],
+"rows": [
+[
+5378,
+405,
+14,
+26.039999999999996,
+5,
+0,
+28,
+2,
+0
+]
+]
+},
+"dia": {
+"kind": "youtubeAnalytics#resultTable",
+"columnHeaders": [
+{
+"name": "day",
+"columnType": "DIMENSION",
+"dataType": "STRING"
+},
+{
+"name": "views",
+"columnType": "METRIC",
+"dataType": "INTEGER"
+},
+{
+"name": "estimatedMinutesWatched",
+"columnType": "METRIC",
+"dataType": "INTEGER"
+},
+{
+"name": "subscribersGained",
+"columnType": "METRIC",
+"dataType": "INTEGER"
+},
+{
+"name": "subscribersLost",
+"columnType": "METRIC",
+"dataType": "INTEGER"
+}
+],
+"rows": [
+[
+"2026-10-27",
+0,
+0,
+0,
+0
+],
+[
+"2026-10-28",
+26,
+2,
+0,
+0
+],
+[
+"2026-10-29",
+7,
+1,
+1,
+0
+],
+[
+"2026-10-30",
+420,
+29,
+1,
+0
+],
+[
+"2026-10-31",
+483,
+40,
+0,
+0
+],
+[
+"2026-11-01",
+274,
+21,
+1,
+0
+],
+[
+"2026-11-02",
+21,
+3,
+0,
+0
+],
+[
+"2026-11-03",
+65,
+5,
+0,
+0
+],
+[
+"2026-11-04",
+4,
+0,
+0,
+0
+],
+[
+"2026-11-05",
+10,
+0,
+0,
+0
+],
+[
+"2026-11-06",
+1,
+0,
+0,
+0
+],
+[
+"2026-11-07",
+29,
+3,
+0,
+0
+],
+[
+"2026-11-08",
+19,
+3,
+0,
+0
+],
+[
+"2026-11-09",
+402,
+34,
+0,
+0
+],
+[
+"2026-11-10",
+43,
+5,
+0,
+0
+],
+[
+"2026-11-11",
+23,
+3,
+0,
+0
+],
+[
+"2026-11-12",
+12,
+4,
+0,
+0
+],
+[
+"2026-11-13",
+41,
+3,
+0,
+0
+],
+[
+"2026-11-14",
+9,
+1,
+0,
+0
+],
+[
+"2026-11-15",
+6,
+0,
+0,
+0
+],
+[
+"2026-11-16",
+75,
+7,
+0,
+0
+],
+[
+"2026-11-17",
+97,
+8,
+0,
+0
+],
+[
+"2026-11-18",
+260,
+17,
+0,
+0
+],
+[
+"2026-11-19",
+1201,
+53,
+0,
+0
+],
+[
+"2026-11-20",
+284,
+20,
+1,
+0
+],
+[
+"2026-11-21",
+828,
+51,
+1,
+0
+],
+[
+"2026-11-22",
+27,
+2,
+0,
+0
+],
+[
+"2026-11-23",
+244,
+20,
+0,
+0
+],
+[
+"2026-11-24",
+216,
+20,
+0,
+0
+],
+[
+"2026-11-25",
+28,
+2,
+0,
+0
+],
+[
+"2026-11-26",
+48,
+8,
+0,
+0
+],
+[
+"2026-11-27",
+49,
+7,
+0,
+0
+],
+[
+"2026-11-28",
+45,
+4,
+0,
+0
+],
+[
+"2026-11-29",
+20,
+3,
+0,
+0
+],
+[
+"2026-11-30",
+40,
+4,
+0,
+0
+],
+[
+"2026-12-01",
+7,
+4,
+0,
+0
+],
+[
+"2026-12-02",
+9,
+2,
+0,
+0
+],
+[
+"2026-12-03",
+5,
+0,
+0,
+0
+]
+]
+},
+"tipo": {
+"kind": "youtubeAnalytics#resultTable",
+"columnHeaders": [
+{
+"name": "creatorContentType",
+"columnType": "DIMENSION",
+"dataType": "STRING"
+},
+{
+"name": "views",
+"columnType": "METRIC",
+"dataType": "INTEGER"
+},
+{
+"name": "estimatedMinutesWatched",
+"columnType": "METRIC",
+"dataType": "INTEGER"
+},
+{
+"name": "averageViewDuration",
+"columnType": "METRIC",
+"dataType": "INTEGER"
+},
+{
+"name": "averageViewPercentage",
+"columnType": "METRIC",
+"dataType": "FLOAT"
+},
+{
+"name": "subscribersGained",
+"columnType": "METRIC",
+"dataType": "INTEGER"
+}
+],
+"rows": [
+[
+"creatorContentTypeUnspecified",
+0,
+0,
+0,
+0,
+3
+],
+[
+"shorts",
+5182,
+347,
+13,
+32.21,
+2
+],
+[
+"videoOnDemand",
+196,
+57,
+28,
+13.390000000000002,
+0
+]
+]
+},
+"tipo_dia": {
+"kind": "youtubeAnalytics#resultTable",
+"columnHeaders": [
+{
+"name": "day",
+"columnType": "DIMENSION",
+"dataType": "STRING"
+},
+{
+"name": "creatorContentType",
+"columnType": "DIMENSION",
+"dataType": "STRING"
+},
+{
+"name": "views",
+"columnType": "METRIC",
+"dataType": "INTEGER"
+}
+],
+"rows": [
+[
+"2026-10-28",
+"shorts",
+25
+],
+[
+"2026-10-28",
+"videoOnDemand",
+1
+],
+[
+"2026-10-29",
+"shorts",
+1
+],
+[
+"2026-10-29",
+"videoOnDemand",
+6
+],
+[
+"2026-10-30",
+"shorts",
+419
+],
+[
+"2026-10-30",
+"videoOnDemand",
+1
+],
+[
+"2026-10-31",
+"shorts",
+481
+],
+[
+"2026-10-31",
+"videoOnDemand",
+2
+],
+[
+"2026-11-01",
+"shorts",
+272
+],
+[
+"2026-11-01",
+"videoOnDemand",
+2
+],
+[
+"2026-11-02",
+"shorts",
+17
+],
+[
+"2026-11-02",
+"videoOnDemand",
+4
+],
+[
+"2026-11-03",
+"shorts",
+62
+],
+[
+"2026-11-03",
+"videoOnDemand",
+3
+],
+[
+"2026-11-04",
+"shorts",
+4
+],
+[
+"2026-11-05",
+"shorts",
+6
+],
+[
+"2026-11-05",
+"videoOnDemand",
+4
+],
+[
+"2026-11-06",
+"shorts",
+1
+],
+[
+"2026-11-07",
+"shorts",
+26
+],
+[
+"2026-11-07",
+"videoOnDemand",
+3
+],
+[
+"2026-11-08",
+"shorts",
+3
+],
+[
+"2026-11-08",
+"videoOnDemand",
+16
+],
+[
+"2026-11-09",
+"shorts",
+396
+],
+[
+"2026-11-09",
+"videoOnDemand",
+6
+],
+[
+"2026-11-10",
+"shorts",
+37
+],
+[
+"2026-11-10",
+"videoOnDemand",
+6
+],
+[
+"2026-11-11",
+"shorts",
+14
+],
+[
+"2026-11-11",
+"videoOnDemand",
+9
+],
+[
+"2026-11-12",
+"shorts",
+11
+],
+[
+"2026-11-12",
+"videoOnDemand",
+1
+],
+[
+"2026-11-13",
+"shorts",
+41
+],
+[
+"2026-11-14",
+"shorts",
+6
+],
+[
+"2026-11-14",
+"videoOnDemand",
+3
+],
+[
+"2026-11-15",
+"shorts",
+1
+],
+[
+"2026-11-15",
+"videoOnDemand",
+5
+],
+[
+"2026-11-16",
+"shorts",
+69
+],
+[
+"2026-11-16",
+"videoOnDemand",
+6
+],
+[
+"2026-11-17",
+"shorts",
+91
+],
+[
+"2026-11-17",
+"videoOnDemand",
+6
+],
+[
+"2026-11-18",
+"shorts",
+247
+],
+[
+"2026-11-18",
+"videoOnDemand",
+13
+],
+[
+"2026-11-19",
+"shorts",
+1193
+],
+[
+"2026-11-19",
+"videoOnDemand",
+8
+],
+[
+"2026-11-20",
+"shorts",
+273
+],
+[
+"2026-11-20",
+"videoOnDemand",
+11
+],
+[
+"2026-11-21",
+"shorts",
+822
+],
+[
+"2026-11-21",
+"videoOnDemand",
+6
+],
+[
+"2026-11-22",
+"shorts",
+24
+],
+[
+"2026-11-22",
+"videoOnDemand",
+3
+],
+[
+"2026-11-23",
+"shorts",
+238
+],
+[
+"2026-11-23",
+"videoOnDemand",
+6
+],
+[
+"2026-11-24",
+"shorts",
+203
+],
+[
+"2026-11-24",
+"videoOnDemand",
+13
+],
+[
+"2026-11-25",
+"shorts",
+22
+],
+[
+"2026-11-25",
+"videoOnDemand",
+6
+],
+[
+"2026-11-26",
+"shorts",
+41
+],
+[
+"2026-11-26",
+"videoOnDemand",
+7
+],
+[
+"2026-11-27",
+"shorts",
+37
+],
+[
+"2026-11-27",
+"videoOnDemand",
+12
+],
+[
+"2026-11-28",
+"shorts",
+36
+],
+[
+"2026-11-28",
+"videoOnDemand",
+9
+],
+[
+"2026-11-29",
+"shorts",
+18
+],
+[
+"2026-11-29",
+"videoOnDemand",
+2
+],
+[
+"2026-11-30",
+"shorts",
+35
+],
+[
+"2026-11-30",
+"videoOnDemand",
+5
+],
+[
+"2026-12-01",
+"shorts",
+4
+],
+[
+"2026-12-01",
+"videoOnDemand",
+3
+],
+[
+"2026-12-02",
+"shorts",
+5
+],
+[
+"2026-12-02",
+"videoOnDemand",
+4
+],
+[
+"2026-12-03",
+"shorts",
+1
+],
+[
+"2026-12-03",
+"videoOnDemand",
+4
+]
+]
+},
+"trafico": {
+"kind": "youtubeAnalytics#resultTable",
+"columnHeaders": [
+{
+"name": "insightTrafficSourceType",
+"columnType": "DIMENSION",
+"dataType": "STRING"
+},
+{
+"name": "views",
+"columnType": "METRIC",
+"dataType": "INTEGER"
+},
+{
+"name": "estimatedMinutesWatched",
+"columnType": "METRIC",
+"dataType": "INTEGER"
+}
+],
+"rows": [
+[
+"SHORTS",
+4886,
+300
+],
+[
+"YT_SEARCH",
+396,
+70
+],
+[
+"RELATED_VIDEO",
+36,
+11
+],
+[
+"EXT_URL",
+29,
+7
+],
+[
+"NO_LINK_OTHER",
+9,
+1
+],
+[
+"YT_OTHER_PAGE",
+9,
+0
+],
+[
+"YT_CHANNEL",
+8,
+11
+],
+[
+"SUBSCRIBER",
+6,
+1
+],
+[
+"NOTIFICATION",
+1,
+0
+]
+]
+},
+"busquedas": {
+"error": "HTTP 500: {\n  \"error\": {\n    \"code\": 500,\n    \"message\": \"Internal error encountered.\",\n    \"errors\": [\n      {\n        \"domain\": \"video_reporting.ApiaryErrorDomain\",\n        \"reason\": \"FIELD_UNKNOWN_VALUE\",\n        \"location\": \"max-results\",\n        \"locationType\": \"parameter\"\n      }\n    ],\n    \"status\": \"I"
+},
+"externo": {
+"kind": "youtubeAnalytics#resultTable",
+"columnHeaders": [
+{
+"name": "insightTrafficSourceDetail",
+"columnType": "DIMENSION",
+"dataType": "STRING"
+},
+{
+"name": "views",
+"columnType": "METRIC",
+"dataType": "INTEGER"
+}
+],
+"rows": [
+[
+"org.telegram.messenger",
+10
+],
+[
+"Google Search",
+2
+],
+[
+"twitter.com",
+2
+],
+[
+"msn.com",
+1
+]
+]
+},
+"paises": {
+"kind": "youtubeAnalytics#resultTable",
+"columnHeaders": [
+{
+"name": "country",
+"columnType": "DIMENSION",
+"dataType": "STRING"
+},
+{
+"name": "views",
+"columnType": "METRIC",
+"dataType": "INTEGER"
+},
+{
+"name": "estimatedMinutesWatched",
+"columnType": "METRIC",
+"dataType": "INTEGER"
+}
+],
+"rows": [
+[
+"IQ",
+1207,
+55
+],
+[
+"DZ",
+269,
+15
+],
+[
+"SA",
+261,
+15
+],
+[
+"EG",
+251,
+12
+],
+[
+"SY",
+177,
+18
+],
+[
+"YE",
+133,
+15
+],
+[
+"JO",
+65,
+2
+],
+[
+"MA",
+38,
+2
+],
+[
+"ES",
+0,
+0
+],
+[
+"FR",
+0,
+0
+],
+[
+"IT",
+0,
+0
+],
+[
+"KW",
+0,
+0
+],
+[
+"OM",
+0,
+0
+],
+[
+"PS",
+0,
+0
+],
+[
+"QA",
+0,
+0
+]
+]
+},
+"dispositivo": {
+"kind": "youtubeAnalytics#resultTable",
+"columnHeaders": [
+{
+"name": "deviceType",
+"columnType": "DIMENSION",
+"dataType": "STRING"
+},
+{
+"name": "views",
+"columnType": "METRIC",
+"dataType": "INTEGER"
+}
+],
+"rows": [
+[
+"MOBILE",
+4955
+],
+[
+"TABLET",
+229
+],
+[
+"DESKTOP",
+121
+],
+[
+"TV",
+75
+]
+]
+},
+"edad_sexo": {
+"kind": "youtubeAnalytics#resultTable",
+"columnHeaders": [
+{
+"name": "ageGroup",
+"columnType": "DIMENSION",
+"dataType": "STRING"
+},
+{
+"name": "gender",
+"columnType": "DIMENSION",
+"dataType": "STRING"
+},
+{
+"name": "viewerPercentage",
+"columnType": "METRIC",
+"dataType": "FLOAT"
+}
+],
+"rows": [
+[
+"age25-34",
+"female",
+8
+],
+[
+"age25-34",
+"male",
+57
+],
+[
+"age45-54",
+"male",
+9
+],
+[
+"age65-",
+"male",
+25.9
+]
+]
+},
+"suscrito": {
+"kind": "youtubeAnalytics#resultTable",
+"columnHeaders": [
+{
+"name": "subscribedStatus",
+"columnType": "DIMENSION",
+"dataType": "STRING"
+},
+{
+"name": "views",
+"columnType": "METRIC",
+"dataType": "INTEGER"
+},
+{
+"name": "estimatedMinutesWatched",
+"columnType": "METRIC",
+"dataType": "INTEGER"
+}
+],
+"rows": [
+[
+"UNSUBSCRIBED",
+5363,
+398
+],
+[
+"SUBSCRIBED",
+17,
+6
+]
+]
+},
+"videos": {
+"kind": "youtubeAnalytics#resultTable",
+"columnHeaders": [
+{
+"name": "video",
+"columnType": "DIMENSION",
+"dataType": "STRING"
+},
+{
+"name": "views",
+"columnType": "METRIC",
+"dataType": "INTEGER"
+},
+{
+"name": "estimatedMinutesWatched",
+"columnType": "METRIC",
+"dataType": "INTEGER"
+},
+{
+"name": "averageViewDuration",
+"columnType": "METRIC",
+"dataType": "INTEGER"
+},
+{
+"name": "averageViewPercentage",
+"columnType": "METRIC",
+"dataType": "FLOAT"
+},
+{
+"name": "subscribersGained",
+"columnType": "METRIC",
+"dataType": "INTEGER"
+},
+{
+"name": "subscribersLost",
+"columnType": "METRIC",
+"dataType": "INTEGER"
+}
+],
+"rows": [
+[
+"fnobt2qZDUQ",
+1017,
+40,
+8,
+23.95,
+0,
+0
+],
+[
+"PMcskT4io4w",
+364,
+32,
+12,
+32.3,
+0,
+0
+],
+[
+"37I2u2B2O-M",
+354,
+19,
+10,
+31.629999999999995,
+0,
+0
+],
+[
+"FhE1fKbT-OA",
+337,
+26,
+12,
+34.03,
+0,
+0
+],
+[
+"02aGIhy4hmI",
+283,
+23,
+12,
+28.54,
+0,
+0
+],
+[
+"GrSvsrbgJYs",
+266,
+22,
+13,
+34.11,
+1,
+0
+],
+[
+"zkKD-vvst10",
+241,
+12,
+21,
+43.81,
+0,
+0
+],
+[
+"3VzslYi2dIc",
+202,
+18,
+64,
+136.5,
+0,
+0
+],
+[
+"IpBayD_nGac",
+196,
+11,
+9,
+26.619999999999997,
+1,
+0
+],
+[
+"dCQ6H5TeENI",
+135,
+7,
+10,
+23.81,
+0,
+0
+],
+[
+"_7Lgl4sq2g8",
+125,
+8,
+13,
+40.73,
+0,
+0
+],
+[
+"JmoxEL7q2tw",
+110,
+10,
+17,
+40.88,
+0,
+0
+],
+[
+"s6WaxE4YKUw",
+98,
+6,
+9,
+26.119999999999997,
+0,
+0
+],
+[
+"hcSEpJZ3GLk",
+91,
+7,
+15,
+29.189999999999998,
+0,
+0
+],
+[
+"_SEEvkNR--o",
+90,
+3,
+7,
+22.24,
+0,
+0
+],
+[
+"re881IYdDyg",
+87,
+5,
+12,
+28.21,
+0,
+0
+],
+[
+"fwTmRkaeB3w",
+79,
+6,
+14,
+27.07,
+0,
+0
+],
+[
+"YYAEXQXJ-gg",
+69,
+3,
+10,
+27.310000000000002,
+0,
+0
+],
+[
+"6h9bqJB4CpA",
+65,
+1,
+6,
+17.8,
+0,
+0
+],
+[
+"eMuvXYoyyyA",
+59,
+2,
+10,
+28.87,
+0,
+0
+],
+[
+"VOIfEJ_dfBM",
+58,
+3,
+13,
+35.38,
+0,
+0
+],
+[
+"Ws5uzN_-E2s",
+57,
+3,
+16,
+32.19,
+0,
+0
+],
+[
+"w6d-kC_BHXY",
+56,
+8,
+19,
+43.37,
+0,
+0
+],
+[
+"Et5mE0Cgaeo",
+52,
+2,
+13,
+35.5,
+0,
+0
+],
+[
+"j5VrKQXVh98",
+50,
+2,
+8,
+23.39,
+0,
+0
+],
+[
+"w7hbIXl9N-o",
+49,
+3,
+13,
+34.26,
+0,
+0
+],
+[
+"clzuazbeok4",
+43,
+1,
+14,
+36.54,
+0,
+0
+],
+[
+"xzYCpAI2iKo",
+42,
+3,
+13,
+23.95,
+0,
+0
+],
+[
+"Bn3P2xkoK6o",
+41,
+2,
+10,
+29.42,
+0,
+0
+],
+[
+"QN2IKi5pa_c",
+41,
+2,
+9,
+17.95,
+0,
+0
+],
+[
+"0QidG5hmMPQ",
+40,
+2,
+8,
+24.08,
+0,
+0
+],
+[
+"y15-L614pKg",
+38,
+6,
+18,
+44.61,
+0,
+0
+],
+[
+"ZUWgSPECfgg",
+36,
+4,
+23,
+43.54,
+0,
+0
+],
+[
+"uK67ecPbbck",
+36,
+1,
+10,
+21.18,
+0,
+0
+],
+[
+"zO74H_rD64Q",
+36,
+2,
+11,
+31.180000000000003,
+0,
+0
+],
+[
+"jln3OHIf60U",
+34,
+2,
+11,
+37.66,
+0,
+0
+],
+[
+"PqcsTuCS4kY",
+30,
+2,
+10,
+24.93,
+0,
+0
+],
+[
+"Y2e84trCZr8",
+28,
+2,
+11,
+23.94,
+0,
+0
+],
+[
+"dzUa8I7I4qU",
+27,
+5,
+21,
+43.17,
+0,
+0
+],
+[
+"yEPQRIeQSk0",
+25,
+1,
+6,
+13.600000000000001,
+0,
+0
+],
+[
+"ON0tsj97Af4",
+23,
+1,
+10,
+20.2,
+0,
+0
+],
+[
+"UxVoc1OBpmI",
+22,
+2,
+20,
+35.59,
+0,
+0
+],
+[
+"Ql4e0twYRDw",
+16,
+3,
+18,
+8.27,
+0,
+0
+],
+[
+"CtWVBhhmqfM",
+14,
+0,
+21,
+48.44,
+0,
+0
+],
+[
+"aBSdtTOLHrw",
+14,
+1,
+24,
+14.23,
+0,
+0
+],
+[
+"4FP223XPQWs",
+13,
+0,
+9,
+17.77,
+0,
+0
+],
+[
+"NdR2_6Ocykc",
+13,
+2,
+28,
+53.65,
+0,
+0
+],
+[
+"Unqpcqa-Xlk",
+11,
+3,
+34,
+20.68,
+0,
+0
+],
+[
+"ThnbrXVuFRc",
+10,
+1,
+18,
+6.39,
+0,
+0
+],
+[
+"Liqma7Yfbas",
+9,
+0,
+9,
+4.9,
+0,
+0
+]
+]
+},
+"info": {
+"fnobt2qZDUQ": {
+"t": "إي آند: صافي ربح 17.2 مليار درهم في تسعة أشهر (+46%) #Shorts",
+"f": "2026-11-19",
+"d": "PT36S"
+},
+"PMcskT4io4w": {
+"t": "إعمار: ربح قبل الضريبة 19.8 مليار درهم في تسعة أشهر (+18%) #Shorts",
+"f": "2026-11-09",
+"d": "PT40S"
+},
+"37I2u2B2O-M": {
+"t": "طلبات: إيرادات 1.19 مليار دولار في الربع الثالث #Shorts",
+"f": "2026-11-21",
+"d": "PT33S"
+},
+"FhE1fKbT-OA": {
+"t": "بنك أبوظبي الأول: ربح قياسي 16.46 مليار درهم في 9 أشهر #Shorts",
+"f": "2026-10-31",
+"d": "PT38S"
+},
+"02aGIhy4hmI": {
+"t": "بنك أبوظبي التجاري: ربح قياسي 10.3 مليار درهم في 9 أشهر #Shorts",
+"f": "2026-10-30",
+"d": "PT44S"
+},
+"GrSvsrbgJYs": {
+"t": "بنك دبي الإسلامي: نتائج 9 أشهر 2026 #Shorts",
+"f": "2026-11-01",
+"d": "PT40S"
+},
+"zkKD-vvst10": {
+"t": "بورصة الإمارات 23 نوفمبر 2026: بنك دبي الإسلامي +11% #Shorts",
+"f": "2026-11-23",
+"d": "PT49S"
+},
+"3VzslYi2dIc": {
+"t": "بورصة الإمارات 24 نوفمبر 2026: البنوك تقود السوقين #Shorts",
+"f": "2026-11-24",
+"d": "PT47S"
+},
+"IpBayD_nGac": {
+"t": "العربية للطيران: إيرادات الربع الثالث 2.31 مليار درهم #Shorts",
+"f": "2026-11-21",
+"d": "PT36S"
+},
+"dCQ6H5TeENI": {
+"t": "دو: صافي الربح +10.8% في 9 أشهر 2026 #Shorts",
+"f": "2026-10-30",
+"d": "PT46S"
+},
+"_7Lgl4sq2g8": {
+"t": "بروج: صافي ربح 109 ملايين دولار في الربع الثالث 2026 #Shorts",
+"f": "2026-11-19",
+"d": "PT32S"
+},
+"JmoxEL7q2tw": {
+"t": "الدار العقارية: صافي الربح +19% في 9 أشهر 2026 #Shorts",
+"f": "2026-10-31",
+"d": "PT42S"
+},
+"s6WaxE4YKUw": {
+"t": "العالمية القابضة: ربح 32.5 مليار درهم في تسعة أشهر (+87%) #Shorts",
+"f": "2026-11-20",
+"d": "PT36S"
+},
+"hcSEpJZ3GLk": {
+"t": "بورصة الإمارات 17 نوفمبر 2026: صعود رغم هبوط وول ستريت #Shorts",
+"f": "2026-11-17",
+"d": "PT54S"
+},
+"_SEEvkNR--o": {
+"t": "سالك: صافي ربح 1.05 مليار درهم في تسعة أشهر #Shorts",
+"f": "2026-11-19",
+"d": "PT34S"
+},
+"re881IYdDyg": {
+"t": "أدنوك للحفر: إيرادات قياسية وتوزيعات +22.5% #Shorts",
+"f": "2026-10-30",
+"d": "PT44S"
+},
+"fwTmRkaeB3w": {
+"t": "بورصة الإمارات 16 نوفمبر 2026: صمود أمام هبوط آسيا #Shorts",
+"f": "2026-11-16",
+"d": "PT53S"
+},
+"YYAEXQXJ-gg": {
+"t": "أدنوك للإمداد والخدمات: ربح 887 مليون دولار في الربع الثالث #Shorts",
+"f": "2026-11-21",
+"d": "PT37S"
+},
+"6h9bqJB4CpA": {
+"t": "باركن: ربح قياسي 199.2 مليون درهم في الربع الثالث #Shorts",
+"f": "2026-11-20",
+"d": "PT36S"
+},
+"eMuvXYoyyyA": {
+"t": "بنك المشرق: صافي ربح 6.1 مليار درهم في تسعة أشهر (+18%) #Shorts",
+"f": "2026-11-03",
+"d": "PT37S"
+},
+"VOIfEJ_dfBM": {
+"t": "أدنوك للغاز: صافي الربح يتضاعف إلى 1.34 مليار دولار #Shorts",
+"f": "2026-11-18",
+"d": "PT38S"
+},
+"Ws5uzN_-E2s": {
+"t": "بورصة الإمارات 19 نوفمبر 2026: أبوظبي يلامس متوسط 50 جلسة #Shorts",
+"f": "2026-11-19",
+"d": "PT51S"
+},
+"w6d-kC_BHXY": {
+"t": "بورصة الإمارات 26 نوفمبر 2026: بنك دبي الإسلامي +9.75% بعد الصفقة #Shorts",
+"f": "2026-11-26",
+"d": "PT46S"
+},
+"Et5mE0Cgaeo": {
+"t": "إعمار للتطوير: صافي ربح 10.8 مليار درهم في تسعة أشهر (+24%) #Shorts",
+"f": "2026-11-18",
+"d": "PT37S"
+},
+"j5VrKQXVh98": {
+"t": "ألفا ظبي: صافي ربح 12.8 مليار درهم في تسعة أشهر (+23%) #Shorts",
+"f": "2026-11-18",
+"d": "PT37S"
+},
+"w7hbIXl9N-o": {
+"t": "مصرف أبوظبي الإسلامي: صافي ربح 5.6 مليار درهم في تسعة أشهر #Shorts",
+"f": "2026-11-19",
+"d": "PT38S"
+},
+"clzuazbeok4": {
+"t": "ديوا: ربح 7.63 مليار درهم في تسعة أشهر #Shorts",
+"f": "2026-11-21",
+"d": "PT39S"
+},
+"xzYCpAI2iKo": {
+"t": "بورصة الإمارات 13 نوفمبر 2026: تراجع بعد 4 جلسات صعود #Shorts",
+"f": "2026-11-13",
+"d": "PT58S"
+},
+"Bn3P2xkoK6o": {
+"t": "بيورهيلث: صافي ربح 1.77 مليار درهم في تسعة أشهر #Shorts",
+"f": "2026-11-20",
+"d": "PT35S"
+},
+"QN2IKi5pa_c": {
+"t": "بورصة الإمارات 18 نوفمبر 2026: تقاطع ذهبي لمؤشر دبي #Shorts",
+"f": "2026-11-18",
+"d": "PT53S"
+},
+"0QidG5hmMPQ": {
+"t": "أدنوك للتوزيع: صافي ربح 791 مليون دولار في تسعة أشهر (+37%) #Shorts",
+"f": "2026-11-18",
+"d": "PT37S"
+},
+"y15-L614pKg": {
+"t": "بورصة الإمارات 27 نوفمبر 2026: دبي عند أعلى إغلاق منذ فبراير #Shorts",
+"f": "2026-11-27",
+"d": "PT42S"
+},
+"ZUWgSPECfgg": {
+"t": "بورصة الإمارات 9 نوفمبر 2026: دبي عند أعلى إغلاق منذ يوليو #Shorts",
+"f": "2026-11-09",
+"d": "PT54S"
+},
+"uK67ecPbbck": {
+"t": "بورصة الإمارات 10 نوفمبر 2026: دبي عند أعلى إغلاق منذ يونيو #Shorts",
+"f": "2026-11-10",
+"d": "PT51S"
+},
+"zO74H_rD64Q": {
+"t": "إمباور: صافي ربح 762 مليون درهم في تسعة أشهر #Shorts",
+"f": "2026-11-20",
+"d": "PT36S"
+},
+"jln3OHIf60U": {
+"t": "إيرادات +39% وربح +4%… لماذا؟ #Shorts",
+"f": "2026-11-28",
+"d": "PT31S"
+},
+"PqcsTuCS4kY": {
+"t": "بورصة الإمارات 30 نوفمبر 2026: أبوظبي فوق 10 آلاف ودبي +17% في نوفمبر #Shorts",
+"f": "2026-11-30",
+"d": "PT41S"
+},
+"Y2e84trCZr8": {
+"t": "الإمارات دبي الوطني: دخل قياسي 42.2 مليار درهم في 9 أشهر #Shorts",
+"f": "2026-10-28",
+"d": "PT47S"
+},
+"dzUa8I7I4qU": {
+"t": "ثلاثة أرقام لربح إعمار… أيها تقرأ؟ #Shorts",
+"f": "2026-11-21",
+"d": "PT49S"
+},
+"yEPQRIeQSk0": {
+"t": "بورصة الإمارات 6 نوفمبر 2026: أبوظبي عند أدنى إغلاق منذ 18 شهرًا #Shorts",
+"f": "2026-11-07",
+"d": "PT49S"
+},
+"ON0tsj97Af4": {
+"t": "بورصة الإمارات 20 نوفمبر 2026: صمود أمام موجة بيع عالمية #Shorts",
+"f": "2026-11-20",
+"d": "PT53S"
+},
+"UxVoc1OBpmI": {
+"t": "تقويم النتائج الأسبوعي 23-27 نوفمبر: ديل و4 شركات أمريكية كبرى #Shorts",
+"f": "2026-11-22",
+"d": "PT57S"
+},
+"Ql4e0twYRDw": {
+"t": "الإمارات دبي الوطني: دخل قياسي 42.2 مليار درهم | نتائج 9 أشهر 2026",
+"f": "2026-10-28",
+"d": "PT3M39S"
+},
+"CtWVBhhmqfM": {
+"t": "بورصة الإمارات 25 نوفمبر 2026: أبوظبي فوق متوسط 200 جلسة #Shorts",
+"f": "2026-11-25",
+"d": "PT45S"
+},
+"aBSdtTOLHrw": {
+"t": "بنك أبوظبي الأول: صافي ربح قياسي 16.46 مليار درهم | نتائج 9 أشهر 2026",
+"f": "2026-10-31",
+"d": "PT2M55S"
+},
+"4FP223XPQWs": {
+"t": "بورصة الإمارات 11 نوفمبر 2026: دبي عند أعلى إغلاق منذ يونيو #Shorts",
+"f": "2026-11-11",
+"d": "PT56S"
+},
+"NdR2_6Ocykc": {
+"t": "بورصة الإمارات 12 نوفمبر 2026: بنك أبوظبي الأول +9.6% #Shorts",
+"f": "2026-11-12",
+"d": "PT54S"
+},
+"Unqpcqa-Xlk": {
+"t": "أسهم الإمارات اليوم (6 نوفمبر 2026): أبوظبي -1.34% ودبي -0.28% | تحليل أساسي وفني",
+"f": "2026-11-07",
+"d": "PT2M49S"
+},
+"ThnbrXVuFRc": {
+"t": "أسهم الإمارات اليوم (24 نوفمبر 2026): أبوظبي +1.02% ودبي +0.84% | البنوك تقود",
+"f": "2026-11-24",
+"d": "PT4M54S"
+},
+"Liqma7Yfbas": {
+"t": "بنك دبي الإسلامي: صافي ربح 5.6 مليار درهم وتمويلات +10% | نتائج 9 أشهر 2026",
+"f": "2026-11-01",
+"d": "PT3M4S"
+}
+}
+}
