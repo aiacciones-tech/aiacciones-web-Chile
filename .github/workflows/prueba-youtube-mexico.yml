@@ -2,6 +2,7 @@
 # modo=verificar: solo muestra el canal al que apunta YT_MX_REFRESH_TOKEN.
 # modo=subir: además sube un vídeo de 5 s generado aquí, como PRIVADO.
 # modo=tokens: prueba (solo lectura) los tokens de estadísticas y de comentarios.
+# modo=borrar: borra el vídeo video_id, solo si su título es el de la prueba de conexión.
 # Si falta algún secreto YT_MX_*, avisa y termina sin error.
 name: Prueba YouTube (México)
 concurrency: youtube-mexico
@@ -9,8 +10,11 @@ on:
   workflow_dispatch:
     inputs:
       modo:
-        description: "verificar, subir o tokens"
+        description: "verificar, subir, tokens o borrar"
         default: subir
+      video_id:
+        description: "Solo para modo=borrar"
+        default: ""
 permissions:
   contents: read
 jobs:
@@ -55,3 +59,8 @@ jobs:
       - name: Probar tokens de estadísticas y comentarios
         if: steps.sec.outputs.ok == 'si' && inputs.modo == 'tokens'
         run: python3 mexico/youtube/prueba_conexion.py tokens
+      - name: Borrar vídeo de prueba
+        if: steps.sec.outputs.ok == 'si' && inputs.modo == 'borrar'
+        env:
+          VIDEO_ID: ${{ inputs.video_id }}
+        run: python3 mexico/youtube/prueba_conexion.py borrar "$VIDEO_ID"
