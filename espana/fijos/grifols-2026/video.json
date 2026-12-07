@@ -17,7 +17,7 @@
    "kicker": "Grifols en 2026, en bolsa y en sus cuentas",
    "respuesta": "Beneficio hasta septiembre: 390 M€ (+28,4 %)",
    "sub": "En bolsa, 9,59 € el 4-dic: un 10,3 % menos que al cierre de 2025",
-   "voz": "Grifols cierra 2026 con dos caras. En sus cuentas, el beneficio de los nueve primeros meses subió un 28,4 %, hasta 390 millones de euros. En bolsa, la acción cerró el 4 de diciembre en 9,59 euros: según nuestro cálculo, un 10,3 % menos que al cierre de 2025, después de caer más de un 14 % en las dos primeras sesiones de diciembre. Repasamos qué ha pasado, con fuentes. Es contenido informativo, no una recomendación de inversión."
+   "voz": "Grifols cierra 2026 con dos historias distintas. En sus cuentas, el beneficio de los nueve primeros meses subió un 28,4 %, hasta 390 millones de euros. En bolsa, la acción cerró el 4 de diciembre en 9,59 euros: según nuestro cálculo, un 10,3 % menos que al cierre de 2025, después de caer más de un 14 % en las dos primeras sesiones de diciembre. Repasamos qué ha pasado, con fuentes. Es contenido informativo, no una recomendación de inversión."
   },
   {
    "id": "anual",
@@ -110,7 +110,7 @@
    "titulo": "El plasma, casi 9 de cada 10 euros",
    "barras": [
     [
-     "Biopharma (medicamentos del plasma)",
+     "Biopharma (plasma)",
      4951
     ],
     [
@@ -127,7 +127,7 @@
     ]
    ],
    "formato": "{:,.0f} M€",
-   "destacar": "Biopharma (medicamentos del plasma)",
+   "destacar": "Biopharma (plasma)",
    "color": "acc2",
    "color_destacado": "acc",
    "nota": "Biopharma: 88,2 % de los ingresos (calculado)",
@@ -201,7 +201,7 @@
    "tipo": "puntos",
    "capitulo": "Lo que ha pasado en el año",
    "kicker": "Hechos clave de 2026",
-   "titulo": "Cinco fechas que han marcado el año",
+   "titulo": "Cuatro fechas que han marcado el año",
    "puntos": [
     [
      "26 de febrero",
@@ -216,16 +216,12 @@
      "Tercer trimestre: 390 M€ hasta septiembre y dividendo de 0,15 €."
     ],
     [
-     "16 de noviembre",
-     "Máximo del año en bolsa: 11,73 € durante la sesión."
-    ],
-    [
      "1 de diciembre",
-     "Grifols comunica a la CNMV que no renovará a su consejero delegado."
+     "Grifols no renovará a su consejero delegado (CNMV)."
     ]
    ],
    "fuente": "Fuente: Grifols (CNMV); Ara (1-dic-2026); cotización: TradingView",
-   "voz": "Cinco fechas resumen el año. El 26 de febrero, las cuentas de 2025, con el beneficio más que duplicado. El 28 de julio, el primer semestre: 227 millones de beneficio, frente a 177 un año antes. El 2 de noviembre, el tercer trimestre y el dividendo de 0,15 euros. El 16 de noviembre, la acción tocó su máximo del año, 11,73 euros durante la sesión. Y el 1 de diciembre Grifols comunicó a la CNMV que no renovará el contrato de su consejero delegado, Nacho Abia, que vence el 31 de marzo de 2027. El sucesor aún no se ha anunciado."
+   "voz": "Cuatro fechas resumen el año. El 26 de febrero, las cuentas de 2025, con el beneficio más que duplicado. El 28 de julio, el primer semestre: 227 millones de beneficio, frente a 177 un año antes. El 2 de noviembre, el tercer trimestre y el dividendo de 0,15 euros. Y el 1 de diciembre Grifols comunicó a la CNMV que no renovará el contrato de su consejero delegado, Nacho Abia, que vence el 31 de marzo de 2027. El sucesor aún no se ha anunciado."
   },
   {
    "id": "bolsa",
