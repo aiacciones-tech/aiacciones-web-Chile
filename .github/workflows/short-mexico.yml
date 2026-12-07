@@ -1,0 +1,44 @@
+# Short vertical de AI Acciones México presentado por Mateo (presentador virtual con IA, voz es-MX-JorgeNeural).
+# Genera la voz (aquí, porque el contenedor de Claude no llega al servicio de voz), renderiza el vídeo y lo sube como PRIVADO
+# con containsSyntheticMedia. Entrada: mexico/shorts/<id>/short.json. El mp4 queda también como artefacto del run.
+name: Short (México)
+concurrency: youtube-mexico
+on:
+  workflow_dispatch:
+    inputs:
+      id:
+        description: "Carpeta mexico/shorts/<id>"
+        required: true
+      subir:
+        description: "si = subir a YouTube como privado; no = solo renderizar"
+        default: si
+permissions:
+  contents: read
+jobs:
+  short:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Dependencias
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq fonts-inter > /dev/null || true
+          pip install -q -U edge-tts matplotlib numpy pillow imageio-ffmpeg
+      - name: Voz de Mateo y render
+        env:
+          ID: ${{ inputs.id }}
+        run: |
+          case "$ID" in *[!A-Za-z0-9_-]*|"") echo "id no válido"; exit 1;; esac
+          python3 mexico/shorts/voz_mx.py "mexico/shorts/$ID/short.json"
+          python3 mexico/shorts/make_short_mx.py "mexico/shorts/$ID/short.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: short-${{ inputs.id }}
+          path: mexico/shorts/${{ inputs.id }}/short.mp4
+      - name: Subir a YouTube (privado)
+        if: inputs.subir == 'si'
+        env:
+          ID: ${{ inputs.id }}
+          YT_MX_CLIENT_ID: ${{ secrets.YT_MX_CLIENT_ID }}
+          YT_MX_CLIENT_SECRET: ${{ secrets.YT_MX_CLIENT_SECRET }}
+          YT_MX_REFRESH_TOKEN: ${{ secrets.YT_MX_REFRESH_TOKEN }}
+        run: python3 mexico/youtube/subir_short.py "mexico/shorts/$ID/short.json"
