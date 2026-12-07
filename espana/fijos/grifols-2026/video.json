@@ -16,8 +16,8 @@
    "capitulo": "La respuesta corta",
    "kicker": "Grifols en 2026, en bolsa y en sus cuentas",
    "respuesta": "Beneficio hasta septiembre: 390 M€ (+28,4 %)",
-   "sub": "En bolsa, 9,59 € el 4-dic: un 9,7 % menos que al cierre de 2025",
-   "voz": "Grifols cierra 2026 con dos caras. En sus cuentas, el beneficio de los nueve primeros meses subió un 28,4 %, hasta 390 millones de euros. En bolsa, la acción cerró el 4 de diciembre en 9,59 euros: según nuestro cálculo, un 9,7 % menos que al cierre de 2025, después de caer casi un 15 % en las dos primeras sesiones de diciembre. Repasamos qué ha pasado, con fuentes. Es contenido informativo, no una recomendación de inversión."
+   "sub": "En bolsa, 9,59 € el 4-dic: un 10,3 % menos que al cierre de 2025",
+   "voz": "Grifols cierra 2026 con dos caras. En sus cuentas, el beneficio de los nueve primeros meses subió un 28,4 %, hasta 390 millones de euros. En bolsa, la acción cerró el 4 de diciembre en 9,59 euros: según nuestro cálculo, un 10,3 % menos que al cierre de 2025, después de caer más de un 14 % en las dos primeras sesiones de diciembre. Repasamos qué ha pasado, con fuentes. Es contenido informativo, no una recomendación de inversión."
   },
   {
    "id": "anual",
@@ -232,11 +232,11 @@
    "tipo": "grafico",
    "capitulo": "La acción en bolsa",
    "kicker": "La acción, en datos",
-   "titulo": "Del máximo de noviembre a un 9,7 % de caída en el año",
+   "titulo": "Del máximo de noviembre a un 10,3 % de caída en el año",
    "desde": "2026-01-02",
    "panel": "",
    "lineas": [],
-   "voz": "En el gráfico, la acción de Grifols en 2026. Cerró 2025 en 10,62 euros y llegó a 11,73 en noviembre. El 1 de diciembre cayó un 5,6 %, hasta 10,80 euros: la prensa lo atribuyó a un informe de Bank of America. Al día siguiente, el primero sin el dividendo y tras el anuncio sobre el consejero delegado, cayó un 9,2 %, hasta 9,81. El 4 de diciembre cerró en 9,59 euros: un 9,7 % menos que al cierre de 2025 y un 18 % por debajo del máximo del año, según nuestros cálculos. Son datos del pasado y no anticipan lo que pasará.",
+   "voz": "En el gráfico, la acción de Grifols en 2026. Cerró 2025 en 10,70 euros y llegó a 11,73 en noviembre. El 1 de diciembre cayó un 5,6 %, hasta 10,80 euros: la prensa lo atribuyó a un informe de Bank of America. Al día siguiente, el primero sin el dividendo y tras el anuncio sobre el consejero delegado, cayó un 9,2 %, hasta 9,81. El 4 de diciembre cerró en 9,59 euros: un 10,3 % menos que al cierre de 2025 y un 18 % por debajo del máximo del año, según nuestros cálculos. Son datos del pasado y no anticipan lo que pasará.",
    "marcas": [
     {
      "fecha": "2026-11-16",
@@ -259,9 +259,9 @@
     "Beneficio de nueve meses: 390 M€ (+28,4 %)",
     "Deuda neta: 3,98 veces el ebitda (4,2x un año antes)",
     "Dividendos de 2026: 0,082 € en julio y 0,15 € en diciembre",
-    "En bolsa: 9,59 € el 4-dic, −9,7 % en el año (calculado)"
+    "En bolsa: 9,59 € el 4-dic, −10,3 % en el año (calculado)"
    ],
-   "voz": "En resumen: en 2026, Grifols ha ganado 390 millones hasta septiembre, un 28,4 % más, y ha bajado su deuda por debajo de cuatro veces el ebitda. Ha pagado dos dividendos y busca nuevo consejero delegado. En bolsa, tras la caída de diciembre, la acción se deja un 9,7 % en el año. Los resultados de 2026 se esperan a finales de febrero. Te dejamos las fuentes en la descripción. Suscríbete para seguir el IBEX 35 cada día de bolsa."
+   "voz": "En resumen: en 2026, Grifols ha ganado 390 millones hasta septiembre, un 28,4 % más, y ha bajado su deuda por debajo de cuatro veces el ebitda. Ha pagado dos dividendos y busca nuevo consejero delegado. En bolsa, tras la caída de diciembre, la acción se deja un 10,3 % en el año. Los resultados de 2026 se esperan a finales de febrero. Te dejamos las fuentes en la descripción. Suscríbete para seguir el IBEX 35 cada día de bolsa."
   }
  ],
  "short": [
@@ -288,12 +288,12 @@
      "acc2"
     ],
     [
-     "−9,7 %",
+     "−10,3 %",
      "La acción en el año (4-dic)",
      "neg"
     ]
    ],
-   "voz": "Hasta septiembre ganó 390 millones, un 28,4 % más, y su deuda bajó a 3,98 veces el ebitda. Pero la acción cerró el 4 de diciembre en 9,59 euros, un 9,7 % menos que al cierre de 2025."
+   "voz": "Hasta septiembre ganó 390 millones, un 28,4 % más, y su deuda bajó a 3,98 veces el ebitda. Pero la acción cerró el 4 de diciembre en 9,59 euros, un 10,3 % menos que al cierre de 2025."
   },
   {
    "id": "s_mirar",
@@ -313,7 +313,7 @@
   }
  ],
  "info": {
-  "titulo": "Grifols en 2026: beneficio +28 % y la acción −9,7 % | Deuda, dividendo y relevo del CEO",
+  "titulo": "Grifols en 2026: beneficio +28 % y la acción −10,3 % | Deuda, dividendo y relevo del CEO",
   "titulo_b": "Grifols: qué ha pasado en 2026 en bolsa y en sus cuentas (cifras con fuentes)",
   "titulo_short": "Grifols en 2026: gana un 28 % más, pero cae en bolsa #Shorts",
   "resumen": "Qué ha pasado con Grifols en 2026, con fuentes: resultados de 2025 (402 M€ de beneficio, más del doble), nueve meses de 2026 (390 M€, +28,4 %, e ingresos de 5.614 M€), ingresos por negocio, deuda neta de 7.706 M€ (3,98 veces el ebitda), objetivos de 2026, dividendos de julio y diciembre, los hechos clave del año (incluido el anuncio del 1-dic sobre su consejero delegado) y la evolución de la acción hasta el cierre del 4 de diciembre de 2026.",
@@ -350,14 +350,14 @@
    "GRF",
    "Grifols consejero delegado"
   ],
-  "x": "Grifols en 2026:\n• 9M: beneficio 390 M€ (+28,4 %)\n• Deuda/ebitda 3,98x (4,2x)\n• Dividendo 0,15 € (4-dic)\n• Acción: 9,59 € el 4-dic, −9,7 % en el año",
-  "tiktok": "Grifols en 2026: beneficio de 390 millones hasta septiembre (+28,4 %) y deuda por debajo de 4 veces el ebitda, pero la acción cae un 9,7 % en el año tras un mal arranque de diciembre.",
+  "x": "Grifols en 2026:\n• 9M: beneficio 390 M€ (+28,4 %)\n• Deuda/ebitda 3,98x (4,2x)\n• Dividendo 0,15 € (4-dic)\n• Acción: 9,59 € el 4-dic, −10,3 % en el año",
+  "tiktok": "Grifols en 2026: beneficio de 390 millones hasta septiembre (+28,4 %) y deuda por debajo de 4 veces el ebitda, pero la acción cae un 10,3 % en el año tras un mal arranque de diciembre.",
   "linkedin": {
    "datos": [
     "Nueve meses de 2026: beneficio neto de 390 M€ (+28,4 %) e ingresos de 5.614 M€ (+4,6 % a tipo constante); el 3.er trimestre crece un 8,4 % a tipo constante.",
     "Deuda financiera neta de 7.706 M€: 3,98 veces el ebitda, frente a 4,2 un año antes. Objetivo de caja libre 2026: 500-575 M€ (298 M€ hasta septiembre).",
     "Dividendos en 2026: 0,082 € en julio y 0,15 € a cuenta de 2026 el 4 de diciembre.",
-    "En bolsa: 9,59 € al cierre del 4-dic, un 9,7 % menos que al cierre de 2025 (calculado), tras caer un 5,6 % el 1-dic y un 9,2 % el 2-dic."
+    "En bolsa: 9,59 € al cierre del 4-dic, un 10,3 % menos que al cierre de 2025 (calculado), tras caer un 5,6 % el 1-dic y un 9,2 % el 2-dic."
    ],
    "conclusion": "Las cuentas mejoran y la deuda baja, pero la acción termina el año a la baja tras el anuncio del relevo de su consejero delegado, cuyo contrato vence el 31 de marzo de 2027."
   }
@@ -367,7 +367,7 @@
   "titulo": "Grifols en 2026",
   "cifra": "+28 %",
   "color": "acc",
-  "sub": "Beneficio 9M · acción −9,7 % en el año",
+  "sub": "Beneficio 9M · acción −10,3 % en el año",
   "gancho_b": "¿Qué le pasa en bolsa?"
  }
 }
