@@ -1,0 +1,25 @@
+{
+ "slug": "fijo-grifols-2026",
+ "videoId": "IR229T_Zsg8",
+ "que": "ambos",
+ "variantes": {
+  "A": {
+   "estilo": "fijo-titulo",
+   "titulo": "Grifols en 2026: beneficio +28 % y la acción −10,3 % | Deuda, dividendo y relevo del CEO"
+  },
+  "B": {
+   "estilo": "fijo-gancho",
+   "titulo": "Grifols: qué ha pasado en 2026 en bolsa y en sus cuentas (cifras con fuentes)"
+  }
+ },
+ "orden": "AB",
+ "inicio": "2026-12-07",
+ "mostrada": "A",
+ "cambios": [
+  {
+   "variante": "A",
+   "utc": "2026-12-07T09:30:44+00:00"
+  }
+ ],
+ "dias": []
+}

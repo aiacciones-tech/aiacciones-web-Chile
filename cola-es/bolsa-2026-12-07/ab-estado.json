@@ -1,0 +1,25 @@
+{
+ "slug": "bolsa-2026-12-07",
+ "videoId": "b4472VVZd8E",
+ "que": "ambos",
+ "variantes": {
+  "A": {
+   "estilo": "fecha",
+   "titulo": "IBEX 35 hoy (7-dic-2026): +0,16% con las eléctricas pese a Wall Street | Técnico y fundamental"
+  },
+  "B": {
+   "estilo": "gancho",
+   "titulo": "IBEX 35 hoy +0,16%: la energía resiste a Wall Street | Bolsa española (7-dic-2026)"
+  }
+ },
+ "orden": "BA",
+ "inicio": "2026-12-07",
+ "mostrada": "A",
+ "cambios": [
+  {
+   "variante": "A",
+   "utc": "2026-12-07T17:24:15+00:00"
+  }
+ ],
+ "dias": []
+}
