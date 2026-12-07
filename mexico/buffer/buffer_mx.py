@@ -6,7 +6,8 @@
 Redes (cada una con su texto en la carpeta):
   Facebook  post-facebook.txt   con imagen.png (post) o video.mp4 (reel)
   Instagram post-instagram.txt  con video.mp4 (reel, p. ej. un Short) o imagen.png (post en el feed)
-La imagen o el vídeo tienen que estar en el repo (Buffer los descarga de raw.githubusercontent.com).
+La imagen o el vídeo tienen que estar en el repo (Buffer los descarga de raw.githubusercontent.com, del commit
+BUFFER_COMMIT o, si no hay, GITHUB_SHA).
 La clave llega en BUFFER_MX_TOKEN. Opcionales BUFFER_CANAL_FACEBOOK_MX / BUFFER_CANAL_INSTAGRAM_MX con el ID del
 canal si la cuenta tiene más de uno de esa red. Cada envío deja buffer-<red>.json con el ID: no se repite.
 """
@@ -67,7 +68,7 @@ def verificar():
 
 def enlace(carpeta, archivo):
     repo = os.environ.get("GITHUB_REPOSITORY", "aiacciones-tech/aiacciones-web-chile")
-    commit = os.environ.get("GITHUB_SHA", "main")
+    commit = os.environ.get("BUFFER_COMMIT") or os.environ.get("GITHUB_SHA", "main")
     return f"https://raw.githubusercontent.com/{repo}/{commit}/{carpeta.rstrip('/')}/{archivo}"
 
 
