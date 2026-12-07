@@ -68,12 +68,12 @@ def publicar(carpeta):
     if not fb:
         sys.exit("No hay canal de Facebook en la cuenta de Buffer de México.")
     texto = open(os.path.join(carpeta, "post-facebook.txt"), encoding="utf-8").read().strip()
-    extra = ""
+    extra = ", metadata: {facebook: {type: post}}"  # Buffer exige el tipo en Facebook (post, story o reel)
     if os.path.exists(os.path.join(carpeta, "imagen.png")):
         repo = os.environ.get("GITHUB_REPOSITORY", "aiacciones-tech/aiacciones-web-chile")
         commit = os.environ.get("GITHUB_SHA", "main")
         url = f"https://raw.githubusercontent.com/{repo}/{commit}/{carpeta.rstrip('/')}/imagen.png"
-        extra = ", assets: [{image: {url: %s}}]" % json.dumps(url)
+        extra += ", assets: [{image: {url: %s}}]" % json.dumps(url)
     resp = gql("mutation { createPost(input: {text: %s, channelId: %s, schedulingType: automatic, mode: shareNow%s}) "
                "{ ... on PostActionSuccess { post { id dueAt } } ... on MutationError { message } } }"
                % (json.dumps(texto, ensure_ascii=False), json.dumps(fb["id"]), extra))["createPost"]
