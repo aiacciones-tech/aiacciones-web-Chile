@@ -29,4 +29,5 @@ Título: `سهم <X>: تحليل فني وأساسي | <dato clave> #Shorts` (�
 5. Render con `VOZ_DIR=<scratch>/voz/<carpeta>` y `VELAS=...`; `meta_sahm.py <carpeta>` (con `VELAS`).
 6. `SCRATCH=<scratch> bash saudi/sahm/encolar.sh <carpeta>` → `cola-sa/stock-<id>-<fecha>-short/`; entra solo en la playlist de la empresa.
    Copia mp4, portada, metadatos y posts a `/mnt/project-files/saudi-sahm/<base>/`. Apunta fecha e ID en `hechos` de `plan-saudi.json`.
-No subas `velas.json` al repo (se regenera). La cuota de Azure es compartida con Nabd: ~700 caracteres por Short.
+**Ejecución de la mañana (sesión abierta):** el escáner da el precio en vivo; usa el cierre de la última vela completa y calcula
+semana, mes y año desde las velas (no `Perf.*` del escáner). No subas `velas.json` al repo (se regenera). La cuota de Azure es compartida con Nabd: ~700 caracteres por Short.
