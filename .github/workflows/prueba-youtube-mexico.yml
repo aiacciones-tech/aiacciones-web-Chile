@@ -1,0 +1,51 @@
+# Prueba temporal de conexión con el canal de YouTube de AI Acciones México.
+# modo=verificar: solo muestra el canal al que apunta YT_MX_REFRESH_TOKEN.
+# modo=subir: además sube un vídeo de 5 s generado aquí, como PRIVADO.
+# Si falta algún secreto YT_MX_*, avisa y termina sin error.
+name: Prueba YouTube (México)
+concurrency: youtube-mexico
+on:
+  workflow_dispatch:
+    inputs:
+      modo:
+        description: "verificar o subir"
+        default: subir
+permissions:
+  contents: read
+jobs:
+  prueba:
+    runs-on: ubuntu-latest
+    env:
+      YT_MX_CLIENT_ID: ${{ secrets.YT_MX_CLIENT_ID }}
+      YT_MX_CLIENT_SECRET: ${{ secrets.YT_MX_CLIENT_SECRET }}
+      YT_MX_REFRESH_TOKEN: ${{ secrets.YT_MX_REFRESH_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Revisar secretos
+        id: sec
+        run: |
+          falta=""
+          for s in YT_MX_CLIENT_ID YT_MX_CLIENT_SECRET YT_MX_REFRESH_TOKEN; do
+            [ -n "${!s}" ] || falta="$falta $s"
+          done
+          if [ -n "$falta" ]; then
+            echo "::warning::Faltan secretos:$falta. No se prueba nada."
+            echo "ok=no" >> "$GITHUB_OUTPUT"
+          else
+            echo "ok=si" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Generar vídeo de prueba (5 s)
+        if: steps.sec.outputs.ok == 'si' && inputs.modo == 'subir'
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core > /dev/null
+          ffmpeg -loglevel error -f lavfi -i color=c=0x006847:s=1280x720:d=5 \
+            -f lavfi -i sine=frequency=440:duration=5 \
+            -vf "drawtext=fontfile=/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf:text='Prueba de conexión AI Acciones México':fontcolor=white:fontsize=44:x=(w-text_w)/2:y=(h-text_h)/2" \
+            -c:v libx264 -pix_fmt yuv420p -c:a aac -shortest prueba.mp4
+          ls -l prueba.mp4
+      - name: Verificar canal
+        if: steps.sec.outputs.ok == 'si' && inputs.modo != 'subir'
+        run: python3 mexico/youtube/prueba_conexion.py verificar
+      - name: Verificar canal y subir vídeo privado
+        if: steps.sec.outputs.ok == 'si' && inputs.modo == 'subir'
+        run: python3 mexico/youtube/prueba_conexion.py subir prueba.mp4
