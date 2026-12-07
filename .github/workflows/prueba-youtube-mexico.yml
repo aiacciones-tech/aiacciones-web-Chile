@@ -1,6 +1,7 @@
 # Prueba temporal de conexión con el canal de YouTube de AI Acciones México.
 # modo=verificar: solo muestra el canal al que apunta YT_MX_REFRESH_TOKEN.
 # modo=subir: además sube un vídeo de 5 s generado aquí, como PRIVADO.
+# modo=tokens: prueba (solo lectura) los tokens de estadísticas y de comentarios.
 # Si falta algún secreto YT_MX_*, avisa y termina sin error.
 name: Prueba YouTube (México)
 concurrency: youtube-mexico
@@ -8,7 +9,7 @@ on:
   workflow_dispatch:
     inputs:
       modo:
-        description: "verificar o subir"
+        description: "verificar, subir o tokens"
         default: subir
 permissions:
   contents: read
@@ -19,6 +20,8 @@ jobs:
       YT_MX_CLIENT_ID: ${{ secrets.YT_MX_CLIENT_ID }}
       YT_MX_CLIENT_SECRET: ${{ secrets.YT_MX_CLIENT_SECRET }}
       YT_MX_REFRESH_TOKEN: ${{ secrets.YT_MX_REFRESH_TOKEN }}
+      YT_MX_STATS_REFRESH_TOKEN: ${{ secrets.YT_MX_STATS_REFRESH_TOKEN }}
+      YT_MX_COMENTARIOS_REFRESH_TOKEN: ${{ secrets.YT_MX_COMENTARIOS_REFRESH_TOKEN }}
     steps:
       - uses: actions/checkout@v4
       - name: Revisar secretos
@@ -44,8 +47,11 @@ jobs:
             -c:v libx264 -pix_fmt yuv420p -c:a aac -shortest prueba.mp4
           ls -l prueba.mp4
       - name: Verificar canal
-        if: steps.sec.outputs.ok == 'si' && inputs.modo != 'subir'
+        if: steps.sec.outputs.ok == 'si' && inputs.modo == 'verificar'
         run: python3 mexico/youtube/prueba_conexion.py verificar
       - name: Verificar canal y subir vídeo privado
         if: steps.sec.outputs.ok == 'si' && inputs.modo == 'subir'
         run: python3 mexico/youtube/prueba_conexion.py subir prueba.mp4
+      - name: Probar tokens de estadísticas y comentarios
+        if: steps.sec.outputs.ok == 'si' && inputs.modo == 'tokens'
+        run: python3 mexico/youtube/prueba_conexion.py tokens
