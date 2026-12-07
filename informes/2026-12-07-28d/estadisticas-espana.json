@@ -1,7 +1,7 @@
 {
- "generado": "2026-12-07T11:14:33.517020+00:00",
+ "generado": "2026-12-07T17:33:50.856281+00:00",
  "dias": 28,
- "scope": "https://www.googleapis.com/auth/yt-analytics.readonly https://www.googleapis.com/auth/youtube",
+ "scope": "https://www.googleapis.com/auth/youtube https://www.googleapis.com/auth/yt-analytics.readonly",
  "canal": {
   "id": "UCk2bRzjF3tHoFAWRZVIgKGg",
   "titulo": "AI Acciones España",
@@ -11,7 +11,7 @@
   "keywords": "\"IBEX 35\" \"bolsa española\" \"resultados empresariales\" \"resultados trimestrales\" \"acciones españolas\" Iberdrola Santander BBVA CaixaBank Inditex Repsol Telefónica \"análisis fundamental\" \"beneficio por acción\" PER dividendos CNMV",
   "suscriptores": 27,
   "vistas": 5589,
-  "num_videos": 175,
+  "num_videos": 178,
   "creado": "2026-10-12T06:35:10.582441Z",
   "playlists": [
    {
@@ -174,13 +174,47 @@
  },
  "videos": [
   {
+   "id": "RKHy9LDO6iA",
+   "titulo": "IBEX 35 (7-dic): +0,16% con Endesa; Solaria -3,8% #Shorts",
+   "fecha": "2026-12-07T17:24:54Z",
+   "seg": 41,
+   "vistas": 0,
+   "megusta": 0,
+   "comentarios": 0,
+   "privacidad": "public",
+   "ninos": false,
+   "idioma": "es",
+   "idioma_audio": "es",
+   "categoria": "27",
+   "etiquetas": 7,
+   "desc_len": 1081,
+   "desc_inicio": "El IBEX 35 cerró el lunes 7 de diciembre en 19.498,4 puntos (+0,16%; +32,1 puntos), sostenido por parte del sector energético y los grandes valores, mientras Wall Street caía por Nvidia y Tesla. Subie"
+  },
+  {
+   "id": "b4472VVZd8E",
+   "titulo": "IBEX 35 hoy (7-dic-2026): +0,16% con las eléctricas pese a Wall Street | Técnico y fundamental",
+   "fecha": "2026-12-07T17:24:33Z",
+   "seg": 269,
+   "vistas": 0,
+   "megusta": 0,
+   "comentarios": 0,
+   "privacidad": "public",
+   "ninos": false,
+   "idioma": "es",
+   "idioma_audio": "es",
+   "categoria": "27",
+   "etiquetas": 9,
+   "desc_len": 4431,
+   "desc_inicio": "El IBEX 35 cerró el lunes 7 de diciembre en 19.498,4 puntos (+0,16%; +32,1 puntos), sostenido por parte del sector energético y los grandes valores, mientras Wall Street caía por Nvidia y Tesla. Subie"
+  },
+  {
    "id": "bX53Z9M15D4",
    "titulo": "Grifols en 2026: gana un 28 % más, pero cae en bolsa #Shorts",
    "fecha": "2026-12-07T09:31:18Z",
    "seg": 50,
-   "vistas": 1,
+   "vistas": 11,
    "megusta": 0,
-   "comentarios": 0,
+   "comentarios": 1,
    "privacidad": "public",
    "ninos": false,
    "idioma": "es",
@@ -195,9 +229,9 @@
    "titulo": "Grifols en 2026: beneficio +28 % y la acción −10,3 % | Deuda, dividendo y relevo del CEO",
    "fecha": "2026-12-07T09:31:15Z",
    "seg": 316,
-   "vistas": 0,
+   "vistas": 6,
    "megusta": 0,
-   "comentarios": 0,
+   "comentarios": 1,
    "privacidad": "public",
    "ninos": false,
    "idioma": "es",
@@ -212,9 +246,9 @@
    "titulo": "Dividendos de la semana (7-11 dic): Ferrovial 0,835 €, Fluidra, Merlin e IAG #Shorts",
    "fecha": "2026-12-06T17:10:38Z",
    "seg": 43,
-   "vistas": 26,
+   "vistas": 33,
    "megusta": 0,
-   "comentarios": 0,
+   "comentarios": 1,
    "privacidad": "public",
    "ninos": false,
    "idioma": "es",
@@ -229,9 +263,9 @@
    "titulo": "¿Qué es el cruce dorado? Medias móviles con Inditex en 1 minuto #Shorts",
    "fecha": "2026-12-06T08:50:30Z",
    "seg": 47,
-   "vistas": 31,
+   "vistas": 35,
    "megusta": 0,
-   "comentarios": 0,
+   "comentarios": 1,
    "privacidad": "public",
    "ninos": false,
    "idioma": "es",
@@ -246,9 +280,9 @@
    "titulo": "Medias móviles: Inditex, un 9 % sobre su media de 200 | Análisis técnico fácil, cap. 1",
    "fecha": "2026-12-06T08:50:29Z",
    "seg": 369,
-   "vistas": 13,
+   "vistas": 14,
    "megusta": 0,
-   "comentarios": 0,
+   "comentarios": 1,
    "privacidad": "public",
    "ninos": false,
    "idioma": "es",
@@ -331,7 +365,7 @@
    "titulo": "IBEX 35 hoy (3-dic-2026): -0,29%; la banca corta la racha e Indra sube | Técnico y fundamental",
    "fecha": "2026-12-03T17:26:15Z",
    "seg": 272,
-   "vistas": 43,
+   "vistas": 45,
    "megusta": 0,
    "comentarios": 0,
    "privacidad": "public",
@@ -705,7 +739,7 @@
    "titulo": "IBEX 35 (26-nov): +2,26%; rebota y recupera los 19.000; Solaria +7,9% #Shorts",
    "fecha": "2026-11-26T17:22:49Z",
    "seg": 47,
-   "vistas": 11,
+   "vistas": 12,
    "megusta": 0,
    "comentarios": 0,
    "privacidad": "public",
@@ -990,11 +1024,11 @@
    "desc_inicio": "El IBEX 35 cerró el lunes 23 de noviembre en 19.181,1 puntos (+1,63%; +308 puntos) y recupera los 19.000 tras cinco caídas seguidas. Subieron 31 valores, con la vuelta de Jensen Huang a Nvidia, que di"
   },
   {
-   "id": "k-hDkathT5Q",
-   "titulo": "IBEX 35 (23-nov): +1,63%; rebota con Nvidia y 31 valores al alza #Shorts",
+   "id": "1eWoD6jTzF8",
+   "titulo": "IBEX 35 hoy (23-nov-2026): +1,63%, rebota con la vuelta de Huang a Nvidia | Técnico y fundamental",
    "fecha": "2026-11-23T17:24:35Z",
-   "seg": 39,
-   "vistas": 45,
+   "seg": 275,
+   "vistas": 52,
    "megusta": 0,
    "comentarios": 0,
    "privacidad": "public",
@@ -1002,8 +1036,8 @@
    "idioma": "es",
    "idioma_audio": "es",
    "categoria": "27",
-   "etiquetas": 7,
-   "desc_len": 983,
+   "etiquetas": 9,
+   "desc_len": 4591,
    "desc_inicio": "El IBEX 35 cerró el lunes 23 de noviembre en 19.181,1 puntos (+1,63%; +308 puntos) y recupera los 19.000 tras cinco caídas seguidas. Subieron 31 valores, con la vuelta de Jensen Huang a Nvidia, que di"
   },
   {
@@ -1844,7 +1878,7 @@
    "titulo": "Indra resultados 3T 2026: beneficio +22%, cartera récord de 22.165 M€ | Defensa duplica ingresos",
    "fecha": "2026-10-30T10:21:29Z",
    "seg": 455,
-   "vistas": 31,
+   "vistas": 32,
    "megusta": 0,
    "comentarios": 0,
    "privacidad": "public",
@@ -2626,7 +2660,7 @@
    "titulo": "Fluidra 1S26: ventas +5% a tipo constante, EBITDA 321 M€ y caja libre positiva #Shorts",
    "fecha": "2026-10-17T06:24:39Z",
    "seg": 52,
-   "vistas": 25,
+   "vistas": 26,
    "megusta": 0,
    "comentarios": 0,
    "privacidad": "public",
@@ -5070,17 +5104,6 @@
      0,
      0,
      0
-    ],
-    [
-     "LeooBZBPMXI",
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0
     ]
    ]
   },
@@ -5253,11 +5276,11 @@
      0,
      0,
      0,
-     8
+     7
     ],
     [
      "shorts",
-     1468,
+     1467,
      299,
      34,
      74.05,
@@ -5269,7 +5292,7 @@
      1284,
      111,
      35.49,
-     5
+     6
     ]
    ]
   },
@@ -5624,6 +5647,14 @@
   },
   "impresiones": null,
   "retencion": {
+   "b4472VVZd8E": {
+    "cols": [
+     "elapsedVideoTimeRatio",
+     "audienceWatchRatio",
+     "relativeRetentionPerformance"
+    ],
+    "filas": []
+   },
    "IR229T_Zsg8": {
     "cols": [
      "elapsedVideoTimeRatio",
@@ -6681,14 +6712,6 @@
       0.5125
      ]
     ]
-   },
-   "95jrrRUWgLM": {
-    "cols": [
-     "elapsedVideoTimeRatio",
-     "audienceWatchRatio",
-     "relativeRetentionPerformance"
-    ],
-    "filas": []
    }
   }
  },
@@ -6699,9 +6722,9 @@
    "desconectado": false,
    "posts": [
     {
-     "texto": "Grifols en 2026: beneficio de 390 millones hasta septiembre (+28,4 %) y deuda po",
-     "fecha": "2026-12-07T09:33:17.696Z",
-     "enlace": "https://tiktok.com/@aiaccionesespana/video/7716492425874656532",
+     "texto": "IBEX 35 hoy: +0,16%. Tres claves del lunes 7 de diciembre: las eléctricas, Wall ",
+     "fecha": "2026-12-07T17:31:41.353Z",
+     "enlace": "https://tiktok.com/@aiaccionesespana/video/7716615098038603060",
      "metricas": {
       "reactions": 0,
       "comments": 0,
@@ -6714,18 +6737,33 @@
      }
     },
     {
+     "texto": "Grifols en 2026: beneficio de 390 millones hasta septiembre (+28,4 %) y deuda po",
+     "fecha": "2026-12-07T09:33:17.696Z",
+     "enlace": "https://tiktok.com/@aiaccionesespana/video/7716492425874656532",
+     "metricas": {
+      "reactions": 1,
+      "comments": 0,
+      "engagementRate": 4,
+      "views": 25,
+      "shares": 0,
+      "reach": 0,
+      "totalTimeWatched": 14.02,
+      "averageTimeWatched": 33.65
+     }
+    },
+    {
      "texto": "💶 Dividendos de la semana (7-11 dic):",
      "fecha": "2026-12-06T17:11:24.140Z",
      "enlace": "https://tiktok.com/@aiaccionesespana/video/7716239391429037318",
      "metricas": {
-      "reactions": 0,
+      "reactions": 2,
       "comments": 0,
-      "engagementRate": 0,
-      "views": 0,
+      "engagementRate": 1.65,
+      "views": 121,
       "shares": 0,
       "reach": 0,
-      "totalTimeWatched": 0,
-      "averageTimeWatched": 0
+      "totalTimeWatched": 11,
+      "averageTimeWatched": 4.29
      }
     },
     {
@@ -6753,9 +6791,9 @@
       "engagementRate": 0,
       "views": 122,
       "shares": 0,
-      "reach": 77,
-      "totalTimeWatched": 12.73,
-      "averageTimeWatched": 4.97
+      "reach": 122,
+      "totalTimeWatched": 12.82,
+      "averageTimeWatched": 4.93
      }
     },
     {
@@ -6784,8 +6822,8 @@
       "views": 106,
       "shares": 0,
       "reach": 106,
-      "totalTimeWatched": 4.77,
-      "averageTimeWatched": 2.54
+      "totalTimeWatched": 4.88,
+      "averageTimeWatched": 2.57
      }
     },
     {
@@ -6799,8 +6837,8 @@
       "views": 98,
       "shares": 0,
       "reach": 98,
-      "totalTimeWatched": 7.72,
-      "averageTimeWatched": 4.1
+      "totalTimeWatched": 7.73,
+      "averageTimeWatched": 4.08
      }
     },
     {
@@ -6874,8 +6912,8 @@
       "views": 91,
       "shares": 0,
       "reach": 91,
-      "totalTimeWatched": 6.15,
-      "averageTimeWatched": 2.91
+      "totalTimeWatched": 4.72,
+      "averageTimeWatched": 1.69
      }
     },
     {
@@ -6905,7 +6943,7 @@
       "shares": 0,
       "reach": 81,
       "totalTimeWatched": 4.7,
-      "averageTimeWatched": 1.93
+      "averageTimeWatched": 1.91
      }
     },
     {
@@ -7795,6 +7833,19 @@
    "desconectado": false,
    "posts": [
     {
+     "texto": "IBEX 35 (7-dic): +0,16%, hasta 19.498, con las eléctricas pese a la caída del Na",
+     "fecha": "2026-12-07T17:31:50.106Z",
+     "enlace": "https://x.com/2110008520913354752/status/2129992289963376789",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "reposts": 0,
+      "impressions": 0,
+      "clicks": 0
+     }
+    },
+    {
      "texto": "Grifols en 2026:",
      "fecha": "2026-12-07T09:36:05.389Z",
      "enlace": "https://x.com/2110008520913354752/status/2129872564772044933",
@@ -8307,6 +8358,12 @@
    "cuenta": "aiacciones.espana",
    "desconectado": false,
    "posts": [
+    {
+     "texto": "IBEX 35 hoy: +0,16%. Tres claves del lunes 7 de diciembre: las eléctricas, Wall ",
+     "fecha": "2026-12-07T17:32:36.411Z",
+     "enlace": "https://www.instagram.com/reel/Dgp97MstKgu/",
+     "metricas": {}
+    },
     {
      "texto": "Grifols en 2026: beneficio de 390 millones hasta septiembre (+28,4 %) y deuda po",
      "fecha": "2026-12-07T09:35:00.823Z",

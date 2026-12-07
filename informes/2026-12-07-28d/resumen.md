@@ -1,11 +1,11 @@
-# Estadísticas AIAcciones España (2026-12-07 11:14 UTC, últimos 28 días)
+# Estadísticas AIAcciones España (2026-12-07 17:33 UTC, últimos 28 días)
 
-Canal AI Acciones España (@aiaccionesespana): **27 suscriptores**, 5589 vistas, 175 videos.
+Canal AI Acciones España (@aiaccionesespana): **27 suscriptores**, 5589 vistas, 178 videos.
 
-Permisos del token: `https://www.googleapis.com/auth/yt-analytics.readonly https://www.googleapis.com/auth/youtube`
+Permisos del token: `https://www.googleapis.com/auth/youtube https://www.googleapis.com/auth/yt-analytics.readonly`
 
-- Shorts: 96 videos, 3453 vistas, media 36.0
-- Largos: 80 videos, 2164 vistas, media 27.1
+- Shorts: 96 videos, 3431 vistas, media 35.7
+- Largos: 82 videos, 2226 vistas, media 27.1
 
 ## Top 15 por vistas
 
@@ -46,7 +46,7 @@ Permisos del token: `https://www.googleapis.com/auth/yt-analytics.readonly https
 | 52 | 19 | 28% | 0 | — | — | Largo | IBEX 35 hoy (23-nov-2026): +1,63%, rebota con la vuelta de Huang a Nvi |
 | 48 | 8 | 76% | 1 | — | — | Short | IBEX 35 (4-dic): -0,63% por la IA y Wall Street; ACS -3% #Shorts |
 | 46 | 58 | 42% | 1 | — | — | Largo | Merlin resultados 3T 2026: FFO +11,9% y previsión de 0,58 € | Centros  |
-| 45 | 8 | 76% | 0 | — | — | Short | IBEX 35 (23-nov): +1,63%; rebota con Nvidia y 31 valores al alza #Shor |
+| 45 | 8 | 76% | 0 | — | — | Short | k-hDkathT5Q |
 | 43 | 9 | 64% | 0 | — | — | Short | IBEX 35 (11-nov): +0,46%; cierra sobre 20.000 en día de huelga #Shorts |
 | 41 | 29 | 39% | 0 | — | — | Largo | IBEX 35 hoy (16-nov-2026): -0,37%, pierde los 20.000; Solaria y eléctr |
 | 41 | 8 | 108% | 0 | — | — | Short | Cómo leer un informe de resultados en 1 minuto #Shorts |
@@ -63,9 +63,9 @@ Permisos del token: `https://www.googleapis.com/auth/yt-analytics.readonly https
 ## tipo
 
 ['creatorContentType', 'views', 'estimatedMinutesWatched', 'averageViewDuration', 'averageViewPercentage', 'subscribersGained']
-['creatorContentTypeUnspecified', 0, 0, 0, 0, 8]
-['shorts', 1468, 299, 34, 74.05, 4]
-['videoOnDemand', 1478, 1284, 111, 35.49, 5]
+['creatorContentTypeUnspecified', 0, 0, 0, 0, 7]
+['shorts', 1467, 299, 34, 74.05, 4]
+['videoOnDemand', 1478, 1284, 111, 35.49, 6]
 
 ## trafico
 
@@ -148,10 +148,10 @@ Permisos del token: `https://www.googleapis.com/auth/yt-analytics.readonly https
 ## Buffer (posts enviados en el período)
 
 - instagram · aiacciones.chile (aiacciones.chile): 1 posts, 1 con métricas · {'reactions': 1, 'comments': 0, 'views': 118, 'shares': 0, 'saves': 1, 'totalTimeWatched': 8.81, 'averageTimeWatched': 4.89, 'reach': 105}
-- instagram · aiacciones.espana (aiacciones.espana): 37 posts, 36 con métricas · {'reactions': 1, 'comments': 0, 'views': 551, 'shares': 0, 'saves': 0, 'totalTimeWatched': 40.34000000000001, 'averageTimeWatched': 111.31, 'reach': 501}
+- instagram · aiacciones.espana (aiacciones.espana): 38 posts, 36 con métricas · {'reactions': 1, 'comments': 0, 'views': 551, 'shares': 0, 'saves': 0, 'totalTimeWatched': 40.34000000000001, 'averageTimeWatched': 111.31, 'reach': 501}
 - tiktok · aiaccioneschile (aiaccioneschile): 35 posts, 35 con métricas · {'reactions': 0, 'comments': 0, 'views': 0, 'shares': 0, 'reach': 0, 'totalTimeWatched': 0, 'averageTimeWatched': 0}
-- tiktok · aiaccionesespana (aiaccionesespana): 37 posts, 37 con métricas · {'reactions': 44, 'comments': 0, 'views': 3235, 'shares': 1, 'reach': 3184, 'totalTimeWatched': 230.92000000000002, 'averageTimeWatched': 113.85999999999999}
-- twitter · AIAccionesES (AIAccionesES): 37 posts, 37 con métricas · {'reactions': 3, 'comments': 0, 'reposts': 0, 'impressions': 323, 'clicks': 7}
+- tiktok · aiaccionesespana (aiaccionesespana): 38 posts, 38 con métricas · {'reactions': 47, 'comments': 0, 'views': 3381, 'shares': 1, 'reach': 3229, 'totalTimeWatched': 254.72, 'averageTimeWatched': 150.53}
+- twitter · AIAccionesES (AIAccionesES): 38 posts, 38 con métricas · {'reactions': 3, 'comments': 0, 'reposts': 0, 'impressions': 323, 'clicks': 7}
 
 ## Errores
 
