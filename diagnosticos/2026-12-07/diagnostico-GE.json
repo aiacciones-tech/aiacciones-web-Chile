@@ -1,0 +1,2466 @@
+{
+ "generado": "2026-12-07T20:05:33.327971+00:00",
+ "dias": 60,
+ "scope": "https://www.googleapis.com/auth/youtube",
+ "canal": {
+  "id": "UC23KiHTq_lULliZwAM3dEpA",
+  "titulo": "Wall Street auf Deutsch",
+  "handle": "@wallstreetaufdeutsch",
+  "desc_canal": "Wall Street auf Deutsch – die US-Börse jeden Morgen vor dem Börsenstart.\n\nDienstag bis Samstag gegen 7 Uhr deutscher Zeit: Was ist in der Nacht an der Wall Street passiert? S&P 500, Nasdaq 100, Dow Jones und die auffälligsten US-Aktien – mit Kursen auch in Euro.\n\nDazu an jedem Handelstag:\n• Aktie des Tages – eine US-Aktie in 60 Sekunden (12:15 Uhr)\n• Die Marken für heute – S&P 500 Charttechnik vor der US-Eröffnung (15:05 Uhr)\n• DAX am Abend – der DAX nach Xetra-Schluss\n\nJeden Samstag: Charttechn",
+  "pais": "DE",
+  "keywords": "\"Wall Street\" US-Börse \"Börse heute\" Aktien \"S&P 500\" Nasdaq \"Nasdaq 100\" \"Dow Jones\" \"Russell 2000\" Börsennews Charttechnik Aktienmarkt US-Aktien Börsenbericht Marktbericht Tagesbericht DAX Nvidia Apple \"Wall Street auf Deutsch\"",
+  "suscriptores": 4,
+  "vistas": 2943,
+  "num_videos": 58,
+  "creado": "2026-11-16T16:02:06.318233Z",
+  "playlists": [
+   {
+    "titulo": "Charttechnik für Anfänger – einfach erklärt",
+    "videos": 0
+   },
+   {
+    "titulo": "DAX am Abend | Der DAX nach Xetra-Schluss in 60 Sekunden",
+    "videos": 9
+   },
+   {
+    "titulo": "Die Marken für heute | S&P 500 Charttechnik in 60 Sekunden",
+    "videos": 4
+   },
+   {
+    "titulo": "Wall Street in 60 Sekunden | Shorts",
+    "videos": 14
+   },
+   {
+    "titulo": "Aktie des Tages | US-Aktien in 60 Sekunden",
+    "videos": 7
+   },
+   {
+    "titulo": "Wall Street über Nacht – der Tagesbericht zur US-Börse auf Deutsch",
+    "videos": 14
+   }
+  ],
+  "estado_canal": {
+   "privacyStatus": "public",
+   "isLinked": true,
+   "longUploadsStatus": "allowed",
+   "madeForKids": false,
+   "selfDeclaredMadeForKids": false,
+   "isChannelMonetizationEnabled": false
+  },
+  "idioma_canal": "de"
+ },
+ "videos": [
+  {
+   "id": "HC6NJ9ZiYs4",
+   "titulo": "Infineon Aktie −3,5 % im Nvidia-Sog – DAX −0,45 % #Shorts",
+   "fecha": "2026-12-07T17:29:23Z",
+   "seg": 47,
+   "vistas": 0,
+   "megusta": 0,
+   "comentarios": 0,
+   "privacidad": "public",
+   "ninos": false,
+   "idioma": "de",
+   "idioma_audio": "de",
+   "categoria": "27",
+   "etiquetas": 13,
+   "desc_len": 1122,
+   "desc_inicio": "Der DAX schließt am Montag, 7. Dezember, 0,45 % tiefer bei 25.799,36 Punkten. Laut dpa-AFX drücken die anhaltende Unsicherheit um Nvidia und Sorgen um den KI-Boom auf Technologiewerte; Infineon ist Sc"
+  },
+  {
+   "id": "ETYMUUeSwLU",
+   "titulo": "Quartalszahlen diese Woche: Broadcom, Costco #Shorts",
+   "fecha": "2026-12-06T17:14:39Z",
+   "seg": 50,
+   "vistas": 48,
+   "megusta": 0,
+   "comentarios": 0,
+   "privacidad": "public",
+   "ninos": false,
+   "idioma": "de",
+   "idioma_audio": "de",
+   "categoria": "27",
+   "etiquetas": 10,
+   "desc_len": 942,
+   "desc_inicio": "Wochenkalender der Quartalszahlen (7.–11. Dezember 2026): Diese Aktien aus unserer Liste legen Zahlen vor:\n• Mi., 9. Dezember: Broadcom (AVGO), nach US-Börsenschluss – Konsens: Umsatz 34,86 Mrd. $, Ge"
+  },
+  {
+   "id": "fG8Bj8nUoDg",
+   "titulo": "Oracle −9,4 %: unter 100 Dollar #Shorts",
+   "fecha": "2026-12-05T18:00:47Z",
+   "seg": 31,
+   "vistas": 203,
+   "megusta": 0,
+   "comentarios": 0,
+   "privacidad": "public",
+   "ninos": false,
+   "idioma": "de",
+   "idioma_audio": "de",
+   "categoria": "27",
+   "etiquetas": 5,
+   "desc_len": 876,
+   "desc_inicio": "Die Aktie des Tages an der Wall Street am 4. Dezember 2026: Oracle fällt um 9,44 Prozent auf 97,52 Dollar, laut Forbes der tiefste Stand seit Mai 2023. Auslöser war ein Bericht des Wall Street Journal"
+  },
+  {
+   "id": "kkkOwTcN_H4",
+   "titulo": "Handelsvolumen erklärt am Beispiel AMD | Charttechnik, Folge 4",
+   "fecha": "2026-12-05T08:39:49Z",
+   "seg": 340,
+   "vistas": 0,
+   "megusta": 0,
+   "comentarios": 0,
+   "privacidad": "public",
+   "ninos": false,
+   "idioma": "de",
+   "idioma_audio": "de",
+   "categoria": "27",
+   "etiquetas": 15,
+   "desc_len": 2043,
+   "desc_inicio": "Was sagt das Handelsvolumen über eine Kursbewegung? Wir erklären es am echten Chart von AMD, vom Ausbruch mit 4,6-fachem Volumen im Oktober 2025 bis zum Abverkauf im November 2026, und zeigen an Netfl"
+  },
+  {
+   "id": "oITrVyb6Ds4",
+   "titulo": "Nvidia −7,8 %: KI-Ausverkauf – US-Jobs überraschend −6.000 | Wall Street über Nacht (4.12.)",
+   "fecha": "2026-12-05T04:40:09Z",
+   "seg": 570,
+   "vistas": 0,
+   "megusta": 0,
+   "comentarios": 0,
+   "privacidad": "public",
+   "ninos": false,
+   "idioma": "de",
+   "idioma_audio": "de",
+   "categoria": "27",
+   "etiquetas": 20,
+   "desc_len": 4070,
+   "desc_inicio": "Der S&P 500 schloss am Freitag, 4. Dezember 2026, bei 7.297,07 Punkten (−1,47 %; −108,91 Punkte). Der Nasdaq Composite fiel um 2,37 % auf 24.186,78, der Nasdaq 100 um 2,59 % auf 26.895,39. Der Dow Jon"
+  },
+  {
+   "id": "w7N85kv0b8s",
+   "titulo": "Nvidia −8 %, Jobs im Minus – was ist los? #Shorts",
+   "fecha": "2026-12-05T04:40:03Z",
+   "seg": 33,
+   "vistas": 61,
+   "megusta": 1,
+   "comentarios": 0,
+   "privacidad": "public",
+   "ninos": false,
+   "idioma": "de",
+   "idioma_audio": "de",
+   "categoria": "27",
+   "etiquetas": 7,
+   "desc_len": 875,
+   "desc_inicio": "Der S&P 500 schloss am Freitag, 4. Dezember 2026, bei 7.297,07 Punkten (−1,47 %; −108,91 Punkte). Der Nasdaq Composite fiel um 2,37 % auf 24.186,78, der Nasdaq 100 um 2,59 % auf 26.895,39. Der Dow Jon"
+  },
+  {
+   "id": "tcMy-NrcDQk",
+   "titulo": "Biogen +18,7 %: Erfolg bei Lupus-Studie #Shorts",
+   "fecha": "2026-12-04T17:58:13Z",
+   "seg": 28,
+   "vistas": 147,
+   "megusta": 1,
+   "comentarios": 0,
+   "privacidad": "public",
+   "ninos": false,
+   "idioma": "de",
+   "idioma_audio": "de",
+   "categoria": "27",
+   "etiquetas": 6,
+   "desc_len": 905,
+   "desc_inicio": "Die Aktie des Tages an der Wall Street am 3. Dezember 2026: Biogen steigt um 18,68 Prozent auf 308,18 Dollar. Laut Unusual Whales erreichte Litifilimab in der späten Studie AMETHYST bei Hautlupus sein"
+  },
+  {
+   "id": "-6DMbhSHNf0",
+   "titulo": "S&P 500: die Marken für heute (4. Dezember 2026) #Shorts",
+   "fecha": "2026-12-04T17:58:01Z",
+   "seg": 34,
+   "vistas": 65,
+   "megusta": 0,
+   "comentarios": 0,
+   "privacidad": "public",
+   "ninos": false,
+   "idioma": "de",
+   "idioma_audio": "de",
+   "categoria": "27",
+   "etiquetas": 5,
+   "desc_len": 779,
+   "desc_inicio": "Für die Sitzung heute: Widerstand, 200-Tage-Linie und 20-Tage-Linie im S&P 500, berechnet aus den Schlusskursen bis zum 3. Dezember 2026.\nDas ganze Video zur Sitzung (Nachrichten, Fundamentales und Ch"
+  },
+  {
+   "id": "fuCLSUIubXg",
+   "titulo": "DAX +0,4 % trotz KI-Sorgen: Rheinmetall +4,6 % nach Bundeswehr-Auftrag #Shorts",
+   "fecha": "2026-12-04T17:28:56Z",
+   "seg": 53,
+   "vistas": 26,
+   "megusta": 0,
+   "comentarios": 0,
+   "privacidad": "public",
+   "ninos": false,
+   "idioma": "de",
+   "idioma_audio": "de",
+   "categoria": "27",
+   "etiquetas": 13,
+   "desc_len": 1105,
+   "desc_inicio": "Der DAX schließt am Freitag, 4. Dezember, 0,40 % höher bei 25.917,05 Punkten; auf Wochensicht steht ein Plus von 1,9 %. Laut dpa-AFX dämpft ein schwacher US-Arbeitsmarktbericht die Zinssorgen, während"
+  },
+  {
+   "id": "oIAjALJAtyk",
+   "titulo": "Cyber-Aktien springen: Palo Alto +14,5 % – Bitcoin −12 % | Wall Street über Nacht (3.12.)",
+   "fecha": "2026-12-04T04:48:27Z",
+   "seg": 594,
+   "vistas": 6,
+   "megusta": 0,
+   "comentarios": 0,
+   "privacidad": "public",
+   "ninos": false,
+   "idioma": "de",
+   "idioma_audio": "de",
+   "categoria": "27",
+   "etiquetas": 22,
+   "desc_len": 4134,
+   "desc_inicio": "Der S&P 500 schloss am Donnerstag, 3. Dezember 2026, bei 7.405,85 Punkten (+0,06 %; +4,59 Punkte). Der Nasdaq Composite stieg um 0,30 % auf 24.762,43, der Nasdaq 100 um 0,80 % auf 27.585,55. Der Dow J"
+  },
+  {
+   "id": "67NBPHzUiV0",
+   "titulo": "Palo Alto +14 %, Bitcoin −12 % – warum? #Shorts",
+   "fecha": "2026-12-04T04:48:21Z",
+   "seg": 37,
+   "vistas": 60,
+   "megusta": 0,
+   "comentarios": 0,
+   "privacidad": "public",
+   "ninos": false,
+   "idioma": "de",
+   "idioma_audio": "de",
+   "categoria": "27",
+   "etiquetas": 7,
+   "desc_len": 951,
+   "desc_inicio": "Der S&P 500 schloss am Donnerstag, 3. Dezember 2026, bei 7.405,85 Punkten (+0,06 %; +4,59 Punkte). Der Nasdaq Composite stieg um 0,30 % auf 24.762,43, der Nasdaq 100 um 0,80 % auf 27.585,55. Der Dow J"
+  },
+  {
+   "id": "iEcHjsFpp_M",
+   "titulo": "DAX kaum verändert: Infineon +4,7 %, Deutsche Börse −3,5 % #Shorts",
+   "fecha": "2026-12-03T17:30:58Z",
+   "seg": 53,
+   "vistas": 78,
+   "megusta": 1,
+   "comentarios": 0,
+   "privacidad": "public",
+   "ninos": false,
+   "idioma": "de",
+   "idioma_audio": "de",
+   "categoria": "27",
+   "etiquetas": 13,
+   "desc_len": 1068,
+   "desc_inicio": "Der DAX schließt am Donnerstag, 3. Dezember, 0,04 % höher bei 25.812,68 Punkten. Laut dpa-AFX stockt die Erholung; im Fokus stehen Sorgen um die Cybersicherheit, die auf Finanzwerte drücken.\n\n• Infine"
+  },
+  {
+   "id": "cHNJTBXz9Pc",
+   "titulo": "Ford −6,9 %: Rückruf von 704.152 SUVs #Shorts",
+   "fecha": "2026-12-03T11:18:13Z",
+   "seg": 31,
+   "vistas": 70,
+   "megusta": 0,
+   "comentarios": 0,
+   "privacidad": "public",
+   "ninos": false,
+   "idioma": "de",
+   "idioma_audio": "de",
+   "categoria": "27",
+   "etiquetas": 5,
+   "desc_len": 883,
+   "desc_inicio": "Die Aktie des Tages an der Wall Street am 2. Dezember 2026: Ford fällt um 6,90 Prozent auf 11,47 Dollar. Laut Yahoo Finance ruft Ford 704.152 Bronco Sport und Escape zurück, weil Kohlenmonoxid in den "
+  },
+  {
+   "id": "CLKihPk9OdM",
+   "titulo": "Nvidia −3 %, Dow im Plus – warum? #Shorts",
+   "fecha": "2026-12-03T04:36:29Z",
+   "seg": 33,
+   "vistas": 29,
+   "megusta": 0,
+   "comentarios": 0,
+   "privacidad": "public",
+   "ninos": false,
+   "idioma": "de",
+   "idioma_audio": "de",
+   "categoria": "27",
+   "etiquetas": 7,
+   "desc_len": 938,
+   "desc_inicio": "Der S&P 500 schloss am Mittwoch, 2. Dezember 2026, bei 7.401,26 Punkten (−0,04 %; −2,94 Punkte). Der Nasdaq Composite fiel um 0,45 % auf 24.689,01, der Nasdaq 100 um 0,57 % auf 27.367,56. Der Dow Jone"
+  },
+  {
+   "id": "_Z8ExH15clc",
+   "titulo": "Nvidia −3,2 %: Kritik im Kongress – Ford −6,9 % nach Rückruf | Wall Street über Nacht (2.12.)",
+   "fecha": "2026-12-03T04:36:25Z",
+   "seg": 566,
+   "vistas": 5,
+   "megusta": 0,
+   "comentarios": 0,
+   "privacidad": "public",
+   "ninos": false,
+   "idioma": "de",
+   "idioma_audio": "de",
+   "categoria": "27",
+   "etiquetas": 20,
+   "desc_len": 3885,
+   "desc_inicio": "Der S&P 500 schloss am Mittwoch, 2. Dezember 2026, bei 7.401,26 Punkten (−0,04 %; −2,94 Punkte). Der Nasdaq Composite fiel um 0,45 % auf 24.689,01, der Nasdaq 100 um 0,57 % auf 27.367,56. Der Dow Jone"
+  },
+  {
+   "id": "9aWTu63CJ48",
+   "titulo": "DAX +0,95 % auf 25.801 Punkte: Airbus +6,4 %, Volkswagen schwach #Shorts",
+   "fecha": "2026-12-02T17:35:05Z",
+   "seg": 51,
+   "vistas": 85,
+   "megusta": 0,
+   "comentarios": 0,
+   "privacidad": "public",
+   "ninos": false,
+   "idioma": "de",
+   "idioma_audio": "de",
+   "categoria": "27",
+   "etiquetas": 13,
+   "desc_len": 1082,
+   "desc_inicio": "Der DAX schließt am Mittwoch, 2. Dezember, 0,95 % höher bei 25.801,24 Punkten und setzt die Erholung fort. Airbus steigt um 6,4 % nach einem Bericht der Zeitung La Tribune zu den Auslieferungen im Nov"
+  },
+  {
+   "id": "uqxPmbyuMV8",
+   "titulo": "Tesla +2,6 %: Fusion mit SpaceX in Prüfung? #Shorts",
+   "fecha": "2026-12-02T14:12:34Z",
+   "seg": 25,
+   "vistas": 100,
+   "megusta": 0,
+   "comentarios": 0,
+   "privacidad": "public",
+   "ninos": false,
+   "idioma": "de",
+   "idioma_audio": "de",
+   "categoria": "27",
+   "etiquetas": 6,
+   "desc_len": 915,
+   "desc_inicio": "Die Aktie des Tages an der Wall Street am 1. Dezember 2026: Tesla steigt um 2,59 Prozent auf 424,46 Dollar, laut Vista Partners der höchste Schluss seit Juli. Sonderausschüsse von Tesla und SpaceX prü"
+  },
+  {
+   "id": "bgkNweldskA",
+   "titulo": "Bloom Energy +18 %: zweiter Sprung in Folge – Rendite über 5 % | Wall Street über Nacht (1.12.)",
+   "fecha": "2026-12-02T04:39:42Z",
+   "seg": 556,
+   "vistas": 2,
+   "megusta": 0,
+   "comentarios": 0,
+   "privacidad": "public",
+   "ninos": false,
+   "idioma": "de",
+   "idioma_audio": "de",
+   "categoria": "27",
+   "etiquetas": 19,
+   "desc_len": 3877,
+   "desc_inicio": "Der S&P 500 schloss am Dienstag, 1. Dezember 2026, bei 7.404,20 Punkten (+0,81 %; +59,47 Punkte). Der Nasdaq Composite stieg um 1,31 % auf 24.800,05, der Nasdaq 100 um 1,69 % auf 27.523,77, der Dow Jo"
+  },
+  {
+   "id": "M5j1cu5sORE",
+   "titulo": "Bloom Energy +18 % – schon wieder? #Shorts",
+   "fecha": "2026-12-02T04:39:31Z",
+   "seg": 30,
+   "vistas": 40,
+   "megusta": 0,
+   "comentarios": 0,
+   "privacidad": "public",
+   "ninos": false,
+   "idioma": "de",
+   "idioma_audio": "de",
+   "categoria": "27",
+   "etiquetas": 7,
+   "desc_len": 945,
+   "desc_inicio": "Der S&P 500 schloss am Dienstag, 1. Dezember 2026, bei 7.404,20 Punkten (+0,81 %; +59,47 Punkte). Der Nasdaq Composite stieg um 1,31 % auf 24.800,05, der Nasdaq 100 um 1,69 % auf 27.523,77, der Dow Jo"
+  },
+  {
+   "id": "o-J9tg7mLbM",
+   "titulo": "DAX +0,7 % zum Dezemberstart: Siemens Energy und Bayer vorn, Airbus und SAP schwach #Shorts",
+   "fecha": "2026-12-01T17:36:00Z",
+   "seg": 48,
+   "vistas": 80,
+   "megusta": 0,
+   "comentarios": 0,
+   "privacidad": "public",
+   "ninos": false,
+   "idioma": "de",
+   "idioma_audio": "de",
+   "categoria": "27",
+   "etiquetas": 13,
+   "desc_len": 1061,
+   "desc_inicio": "Der DAX schließt am Dienstag, 1. Dezember, 0,73 % höher bei 25.558,80 Punkten. Der Einkaufsmanagerindex der Industrie in der Eurozone steigt im November auf den höchsten Wert seit viereinhalb Jahren ("
+  },
+  {
+   "id": "KIZ8eGsJ5NA",
+   "titulo": "S&P 500: die Marken für heute (1. Dezember 2026) #Shorts",
+   "fecha": "2026-12-01T14:13:19Z",
+   "seg": 35,
+   "vistas": 65,
+   "megusta": 0,
+   "comentarios": 0,
+   "privacidad": "public",
+   "ninos": false,
+   "idioma": "de",
+   "idioma_audio": "de",
+   "categoria": "27",
+   "etiquetas": 5,
+   "desc_len": 843,
+   "desc_inicio": "Für die Sitzung heute: 200-Tage-Linie, 20-Tage-Linie und Unterstützung im S&P 500, berechnet aus den Schlusskursen bis zum 30. November 2026.\nDas ganze Video zur Sitzung (Nachrichten, Fundamentales un"
+  },
+  {
+   "id": "0TNlfYGsi18",
+   "titulo": "Aktie des Tages: Bloom Energy +18 % – SpaceX als Kunde? #Shorts",
+   "fecha": "2026-12-01T11:28:34Z",
+   "seg": 29,
+   "vistas": 62,
+   "megusta": 0,
+   "comentarios": 0,
+   "privacidad": "public",
+   "ninos": false,
+   "idioma": "de",
+   "idioma_audio": "de",
+   "categoria": "27",
+   "etiquetas": 6,
+   "desc_len": 1024,
+   "desc_inicio": "Die Aktie des Tages an der Wall Street am 30. November 2026: Bloom Energy steigt um 18,03 Prozent auf 192,42 Dollar, bester Wert im S&P 500. Laut Bloomberg, zitiert von Investing.com, will SpaceX Bren"
+  },
+  {
+   "id": "XQ8b0-p-FO0",
+   "titulo": "Alphabet +7,35 %: KI-Werte erholen sich – Bloom Energy +18 % | Wall Street über Nacht (30.11.)",
+   "fecha": "2026-12-01T04:49:11Z",
+   "seg": 582,
+   "vistas": 1,
+   "megusta": 0,
+   "comentarios": 0,
+   "privacidad": "public",
+   "ninos": false,
+   "idioma": "de",
+   "idioma_audio": "de",
+   "categoria": "27",
+   "etiquetas": 20,
+   "desc_len": 4187,
+   "desc_inicio": "Der S&P 500 schloss am Montag, 30. November 2026, bei 7.344,73 Punkten (+0,65 %; +47,24 Punkte). Der Nasdaq Composite stieg um 1,45 % auf 24.479,21, der Nasdaq 100 um 1,27 % auf 27.065,43, der Dow Jon"
+  },
+  {
+   "id": "PoW14vO1LII",
+   "titulo": "Alphabet +7,35 %: KI-Werte erholen sich #Shorts",
+   "fecha": "2026-12-01T04:48:56Z",
+   "seg": 39,
+   "vistas": 43,
+   "megusta": 0,
+   "comentarios": 0,
+   "privacidad": "public",
+   "ninos": false,
+   "idioma": "de",
+   "idioma_audio": "de",
+   "categoria": "27",
+   "etiquetas": 7,
+   "desc_len": 1109,
+   "desc_inicio": "Der S&P 500 schloss am Montag, 30. November 2026, bei 7.344,73 Punkten (+0,65 %; +47,24 Punkte). Der Nasdaq Composite stieg um 1,45 % auf 24.479,21, der Nasdaq 100 um 1,27 % auf 27.065,43, der Dow Jon"
+  },
+  {
+   "id": "gvhX4rUJsGU",
+   "titulo": "DAX −0,3 %, November rund −1,7 %: MTU nach Kapitalmarkttag schwach, Infineon vorn #Shorts",
+   "fecha": "2026-11-30T17:30:14Z",
+   "seg": 51,
+   "vistas": 34,
+   "megusta": 0,
+   "comentarios": 0,
+   "privacidad": "public",
+   "ninos": false,
+   "idioma": "de",
+   "idioma_audio": "de",
+   "categoria": "27",
+   "etiquetas": 13,
+   "desc_len": 1080,
+   "desc_inicio": "Der DAX schließt am Montag, 30. November, 0,27 % tiefer bei 25.373,68 Punkten und verliert im November rund 1,7 %. Höhere Importpreise und schwache Einzelhandelsumsätze bremsen; die Inflation sinkt im"
+  },
+  {
+   "id": "vr1AVE3ifqI",
+   "titulo": "Quartalszahlen: Die nächsten Termine – Broadcom, Costco, Oracle, JPMorgan #Shorts",
+   "fecha": "2026-11-29T17:17:53Z",
+   "seg": 50,
+   "vistas": 34,
+   "megusta": 0,
+   "comentarios": 0,
+   "privacidad": "public",
+   "ninos": false,
+   "idioma": "de",
+   "idioma_audio": "de",
+   "categoria": "27",
+   "etiquetas": 11,
+   "desc_len": 1041,
+   "desc_inicio": "Wochenkalender der Quartalszahlen (30.11.–4.12.2026): Diese Woche legt keine unserer 22 US-Aktien Zahlen vor. Die nächsten Termine:\n• Mi., 9. Dezember: Broadcom (AVGO), nach US-Börsenschluss – Konsens"
+  },
+  {
+   "id": "QrGAwVgNwbc",
+   "titulo": "S&P 500: die Marken für Montag (30. November 2026) #Shorts",
+   "fecha": "2026-11-28T17:35:30Z",
+   "seg": 35,
+   "vistas": 102,
+   "megusta": 0,
+   "comentarios": 0,
+   "privacidad": "public",
+   "ninos": false,
+   "idioma": "de",
+   "idioma_audio": "de",
+   "categoria": "27",
+   "etiquetas": 5,
+   "desc_len": 803,
+   "desc_inicio": "Für die nächste Sitzung am Montag: 20-Tage-Linie, 200-Tage-Linie und Unterstützung im S&P 500, berechnet aus den Schlusskursen bis zum 27. November 2026.\nDas ganze Video zur Sitzung (Nachrichten, Fund"
+  },
+  {
+   "id": "jzV6cPcY8mk",
+   "titulo": "Aktie des Tages: Amazon +4 % am Black Friday #Shorts",
+   "fecha": "2026-11-28T17:08:51Z",
+   "seg": 29,
+   "vistas": 102,
+   "megusta": 0,
+   "comentarios": 0,
+   "privacidad": "public",
+   "ninos": false,
+   "idioma": "de",
+   "idioma_audio": "de",
+   "categoria": "27",
+   "etiquetas": 5,
+   "desc_len": 871,
+   "desc_inicio": "Die Aktie des Tages an der Wall Street am 27. November 2026: Amazon steigt um 3,96 Prozent auf 254,12 Dollar. Adobe Analytics erwartete 12,9 Mrd. Dollar Online-Ausgaben am Black Friday (+9,2 %), zitie"
+  },
+  {
+   "id": "K-bC5ESP-Sg",
+   "titulo": "Trendlinien und Trendkanäle erklärt am Beispiel JPMorgan | Charttechnik, Folge 3",
+   "fecha": "2026-11-28T08:32:38Z",
+   "seg": 288,
+   "vistas": 4,
+   "megusta": 0,
+   "comentarios": 0,
+   "privacidad": "public",
+   "ninos": false,
+   "idioma": "de",
+   "idioma_audio": "de",
+   "categoria": "27",
+   "etiquetas": 17,
+   "desc_len": 2069,
+   "desc_inicio": "Wie zeichnet man eine Trendlinie, was ist ein Trendkanal und woran erkennt man einen Bruch? Wir erklären es am echten Chart von JPMorgan, vom steigenden Kanal 2025 bis zum Bruch der langen Trendlinie "
+  },
+  {
+   "id": "vpbr6aMWqbg",
+   "titulo": "S&P 500: beste Woche seit April 2025 (+5,6 %) – Sandisk +16 % | Wall Street über Nacht (27.11.)",
+   "fecha": "2026-11-28T04:44:25Z",
+   "seg": 573,
+   "vistas": 3,
+   "megusta": 0,
+   "comentarios": 0,
+   "privacidad": "public",
+   "ninos": false,
+   "idioma": "de",
+   "idioma_audio": "de",
+   "categoria": "27",
+   "etiquetas": 18,
+   "desc_len": 3947,
+   "desc_inicio": "Der S&P 500 schloss am Freitag, 27. November 2026 (verkürzter Handel bis 13 Uhr New Yorker Zeit), bei 7.297,49 Punkten (+1,60 %; +114,71 Punkte). Der Nasdaq Composite stieg um 2,31 % auf 24.129,50, de"
+  },
+  {
+   "id": "Jlopnpd0NEc",
+   "titulo": "S&P 500 +5,6 %: die beste Woche seit April 2025 #Shorts",
+   "fecha": "2026-11-28T04:43:56Z",
+   "seg": 39,
+   "vistas": 56,
+   "megusta": 0,
+   "comentarios": 0,
+   "privacidad": "public",
+   "ninos": false,
+   "idioma": "de",
+   "idioma_audio": "de",
+   "categoria": "27",
+   "etiquetas": 7,
+   "desc_len": 1037,
+   "desc_inicio": "Der S&P 500 schloss am Freitag, 27. November 2026 (verkürzter Handel bis 13 Uhr New Yorker Zeit), bei 7.297,49 Punkten (+1,60 %; +114,71 Punkte). Der Nasdaq Composite stieg um 2,31 % auf 24.129,50, de"
+  },
+  {
+   "id": "ZWoGE-3OWJY",
+   "titulo": "DAX +0,9 %, Woche +2,6 %: Rheinmetall vorn nach Kapitalmarkttag, KI-Werte erholt #Shorts",
+   "fecha": "2026-11-27T17:27:52Z",
+   "seg": 48,
+   "vistas": 72,
+   "megusta": 1,
+   "comentarios": 0,
+   "privacidad": "public",
+   "ninos": false,
+   "idioma": "de",
+   "idioma_audio": "de",
+   "categoria": "27",
+   "etiquetas": 12,
+   "desc_len": 1040,
+   "desc_inicio": "Der DAX schließt am Freitag, 27. November, 0,90 % höher bei 25.441,24 Punkten; auf Wochensicht steht ein Plus von 2,6 %. Halbleiter- und KI-Werte sind gefragt, Rüstungstitel ebenfalls (dpa-AFX).\n\n• Rh"
+  },
+  {
+   "id": "6vG-qLyEMLc",
+   "titulo": "DAX +2,1 %: 39 von 40 Werten im Plus – Autos vorn, nur Commerzbank im Minus #Shorts",
+   "fecha": "2026-11-26T17:27:56Z",
+   "seg": 55,
+   "vistas": 61,
+   "megusta": 0,
+   "comentarios": 0,
+   "privacidad": "public",
+   "ninos": false,
+   "idioma": "de",
+   "idioma_audio": "de",
+   "categoria": "27",
+   "etiquetas": 13,
+   "desc_len": 1125,
+   "desc_inicio": "Der DAX schließt am Donnerstag, 26. November, 2,08 % höher bei 25.215,52 Punkten. Die Kehrtwende der US-Technologiewerte am Mittwoch stützt auch Europa; Auto- und Rohstoffwerte erholen sich. Die US-Bö"
+  },
+  {
+   "id": "8pxnrzVzQQw",
+   "titulo": "Dow dreht 1.100-Punkte-Minus ins Plus – Nvidia −3,9 %, HP +11 % | Wall Street über Nacht (25.11.)",
+   "fecha": "2026-11-26T04:40:32Z",
+   "seg": 564,
+   "vistas": 4,
+   "megusta": 0,
+   "comentarios": 0,
+   "privacidad": "public",
+   "ninos": false,
+   "idioma": "de",
+   "idioma_audio": "de",
+   "categoria": "27",
+   "etiquetas": 19,
+   "desc_len": 3905,
+   "desc_inicio": "Der Dow Jones schloss am Mittwoch, 25. November 2026, bei 50.182,95 Punkten (+0,33 %), nachdem er zeitweise mehr als 1.100 Punkte im Minus lag (GSM Global News). Der S&P 500 fiel um 0,25 % auf 7.182,7"
+  },
+  {
+   "id": "W5GNVNQ-c4Q",
+   "titulo": "Dow −1.100 Punkte, dann im Plus – was ist passiert? #Shorts",
+   "fecha": "2026-11-26T04:40:09Z",
+   "seg": 37,
+   "vistas": 47,
+   "megusta": 0,
+   "comentarios": 0,
+   "privacidad": "public",
+   "ninos": false,
+   "idioma": "de",
+   "idioma_audio": "de",
+   "categoria": "27",
+   "etiquetas": 7,
+   "desc_len": 954,
+   "desc_inicio": "Der Dow Jones schloss am Mittwoch, 25. November 2026, bei 50.182,95 Punkten (+0,33 %), nachdem er zeitweise mehr als 1.100 Punkte im Minus lag (GSM Global News). Der S&P 500 fiel um 0,25 % auf 7.182,7"
+  },
+  {
+   "id": "kAq9YeK_kNU",
+   "titulo": "S&P 500: die Marken für heute (25. November 2026) #Shorts",
+   "fecha": "2026-11-25T19:10:23Z",
+   "seg": 38,
+   "vistas": 115,
+   "megusta": 0,
+   "comentarios": 0,
+   "privacidad": "public",
+   "ninos": false,
+   "idioma": "de",
+   "idioma_audio": "de",
+   "categoria": "27",
+   "etiquetas": 5,
+   "desc_len": 815,
+   "desc_inicio": "Vor dem US-Handelsstart: Widerstand, 200-Tage-Linie und Unterstützung im S&P 500, berechnet aus den Schlusskursen bis zum 24. November 2026.\nDas ganze Video zur Sitzung (Nachrichten, Fundamentales und"
+  },
+  {
+   "id": "oc3tWHit1Nk",
+   "titulo": "Aktie des Tages: Dell −11,8 %, dann Umsatz +103 % #Shorts",
+   "fecha": "2026-11-25T19:10:23Z",
+   "seg": 28,
+   "vistas": 229,
+   "megusta": 0,
+   "comentarios": 0,
+   "privacidad": "public",
+   "ninos": false,
+   "idioma": "de",
+   "idioma_audio": "de",
+   "categoria": "27",
+   "etiquetas": 5,
+   "desc_len": 889,
+   "desc_inicio": "Die Aktie des Tages an der Wall Street am 24. November 2026: Dell fällt im Handel um 11,83 Prozent auf 295,28 Dollar und meldet nach Börsenschluss einen Umsatz von 54,9 Mrd. Dollar (+103 %) (Stocktwit"
+  },
+  {
+   "id": "bSU1fpDBcGM",
+   "titulo": "DAX unter der 200-Tage-Linie: −1,3 %, Flucht aus KI-Aktien – VW und BMW vorn #Shorts",
+   "fecha": "2026-11-25T17:28:13Z",
+   "seg": 53,
+   "vistas": 60,
+   "megusta": 0,
+   "comentarios": 0,
+   "privacidad": "public",
+   "ninos": false,
+   "idioma": "de",
+   "idioma_audio": "de",
+   "categoria": "27",
+   "etiquetas": 13,
+   "desc_len": 1067,
+   "desc_inicio": "Der DAX schließt am Mittwoch, 25. November, 1,26 % tiefer bei 24.702,13 Punkten, dem tiefsten Stand seit Juli. Anleger flüchten aus KI-Aktien; dazu kündigt die US-Regierung neue Importzölle auf Einfuh"
+  },
+  {
+   "id": "5RXSd2T6STw",
+   "titulo": "Analog Devices −17 %: Chip-Ausverkauf trotz Rekord – Nasdaq −1,5 % | Wall Street über Nacht (24.11.)",
+   "fecha": "2026-11-25T04:42:38Z",
+   "seg": 577,
+   "vistas": 19,
+   "megusta": 0,
+   "comentarios": 0,
+   "privacidad": "public",
+   "ninos": false,
+   "idioma": "de",
+   "idioma_audio": "de",
+   "categoria": "27",
+   "etiquetas": 17,
+   "desc_len": 4254,
+   "desc_inicio": "Der S&P 500 schloss am Dienstag, 24. November 2026, bei 7.201,09 Punkten (−0,50 %; −36,08 Punkte). Der Nasdaq Composite fiel um 1,48 % auf 23.733,54, der Nasdaq 100 um 1,99 % auf 26.214,17. Der Dow Jo"
+  },
+  {
+   "id": "r_bYEi0TR-o",
+   "titulo": "Analog Devices −17 % trotz Rekordumsatz – warum? #Shorts",
+   "fecha": "2026-11-25T04:42:25Z",
+   "seg": 36,
+   "vistas": 96,
+   "megusta": 0,
+   "comentarios": 0,
+   "privacidad": "public",
+   "ninos": false,
+   "idioma": "de",
+   "idioma_audio": "de",
+   "categoria": "27",
+   "etiquetas": 7,
+   "desc_len": 933,
+   "desc_inicio": "Der S&P 500 schloss am Dienstag, 24. November 2026, bei 7.201,09 Punkten (−0,50 %; −36,08 Punkte). Der Nasdaq Composite fiel um 1,48 % auf 23.733,54, der Nasdaq 100 um 1,99 % auf 26.214,17. Der Dow Jo"
+  },
+  {
+   "id": "3PZgR8idyzM",
+   "titulo": "DAX fällt 1,3 %: Tech-Rally verpufft – Infineon −9,7 %, SAP und Telekom im Plus #Shorts",
+   "fecha": "2026-11-24T17:30:15Z",
+   "seg": 50,
+   "vistas": 89,
+   "megusta": 1,
+   "comentarios": 0,
+   "privacidad": "public",
+   "ninos": false,
+   "idioma": "de",
+   "idioma_audio": "de",
+   "categoria": "27",
+   "etiquetas": 12,
+   "desc_len": 1103,
+   "desc_inicio": "Der DAX schließt am Dienstag, 24. November, 1,26 % tiefer bei 25.017,81 Punkten. Nach der Nvidia-Euphorie vom Montag geben Technologiewerte nach; dazu kommen Sorgen vor neuen US-Importzöllen (dpa-AFX)"
+  },
+  {
+   "id": "9ogdz9VZI6Y",
+   "titulo": "Wall Street heute (23. November 2026): S&P 500 +4,73 %, Nasdaq +6,51 % | Der Tagesbericht",
+   "fecha": "2026-11-23T22:20:52Z",
+   "seg": 546,
+   "vistas": 4,
+   "megusta": 0,
+   "comentarios": 0,
+   "privacidad": "public",
+   "ninos": false,
+   "idioma": "de",
+   "idioma_audio": "de",
+   "categoria": "27",
+   "etiquetas": 18,
+   "desc_len": 3908,
+   "desc_inicio": "Der S&P 500 schloss am Montag, 23. November 2026, bei 7.237,17 Punkten (+4,73 %; +326,78 Punkte) und beendete eine Serie von sieben Verlusttagen. Der Dow Jones stieg um 3,01 % auf 49.595,31, der Nasda"
+  },
+  {
+   "id": "wd6JaaCoaiY",
+   "titulo": "Wall Street am 23. November 2026: Nvidia +31 %, S&P 500 +4,7 % #Shorts",
+   "fecha": "2026-11-23T22:20:42Z",
+   "seg": 35,
+   "vistas": 100,
+   "megusta": 0,
+   "comentarios": 0,
+   "privacidad": "public",
+   "ninos": false,
+   "idioma": "de",
+   "idioma_audio": "de",
+   "categoria": "27",
+   "etiquetas": 7,
+   "desc_len": 938,
+   "desc_inicio": "Der S&P 500 schloss am Montag, 23. November 2026, bei 7.237,17 Punkten (+4,73 %; +326,78 Punkte) und beendete eine Serie von sieben Verlusttagen. Der Dow Jones stieg um 3,01 % auf 49.595,31, der Nasda"
+  },
+  {
+   "id": "-5Zp-XYFmN0",
+   "titulo": "Quartalszahlen: Die nächsten Termine – Broadcom, Costco, Oracle, JPMorgan #Shorts",
+   "fecha": "2026-11-22T17:17:19Z",
+   "seg": 56,
+   "vistas": 28,
+   "megusta": 0,
+   "comentarios": 0,
+   "privacidad": "public",
+   "ninos": false,
+   "idioma": "de",
+   "idioma_audio": "de",
+   "categoria": "27",
+   "etiquetas": 11,
+   "desc_len": 1165,
+   "desc_inicio": "Wochenkalender der Quartalszahlen (23.–27. November 2026): Diese Woche legt keine unserer 22 US-Aktien Zahlen vor. Die nächsten Termine:\n• Mi., 9. Dezember: Broadcom (AVGO), nach US-Börsenschluss – Ko"
+  },
+  {
+   "id": "5L8CRO4DZoo",
+   "titulo": "Gleitende Durchschnitte und 200-Tage-Linie erklärt am Beispiel Apple | Charttechnik, Folge 2",
+   "fecha": "2026-11-21T08:30:58Z",
+   "seg": 345,
+   "vistas": 22,
+   "megusta": 0,
+   "comentarios": 0,
+   "privacidad": "public",
+   "ninos": false,
+   "idioma": "de",
+   "idioma_audio": "de",
+   "categoria": "27",
+   "etiquetas": 17,
+   "desc_len": 2134,
+   "desc_inicio": "Was ist ein gleitender Durchschnitt, was zeigt die 200-Tage-Linie und was bedeuten Golden Cross und Death Cross? Wir erklären es am echten Chart von Apple, von der 200-Tage-Linie 2025 bis heute, und z"
+  },
+  {
+   "id": "KcE0Qj1-qY4",
+   "titulo": "Wall Street am 20. November 2026: Nvidia −14 %, S&P 500 −3,7 % #Shorts",
+   "fecha": "2026-11-20T22:17:34Z",
+   "seg": 32,
+   "vistas": 28,
+   "megusta": 0,
+   "comentarios": 0,
+   "privacidad": "public",
+   "ninos": false,
+   "idioma": "de",
+   "idioma_audio": "de",
+   "categoria": "27",
+   "etiquetas": 7,
+   "desc_len": 940,
+   "desc_inicio": "Der S&P 500 schloss am Freitag, 20. November 2026, bei 6.910,39 Punkten (−3,70 %; −265,44 Punkte), der siebte Verlusttag in Folge. Der Dow Jones fiel um 1,93 % auf 48.147,33, der Nasdaq Composite um 5"
+  },
+  {
+   "id": "BhwYNx80nBo",
+   "titulo": "Wall Street heute (20. November 2026): S&P 500 −3,70 %, Nasdaq −5,28 % | Der Tagesbericht",
+   "fecha": "2026-11-20T22:17:26Z",
+   "seg": 558,
+   "vistas": 3,
+   "megusta": 0,
+   "comentarios": 0,
+   "privacidad": "public",
+   "ninos": false,
+   "idioma": "de",
+   "idioma_audio": "de",
+   "categoria": "27",
+   "etiquetas": 18,
+   "desc_len": 3897,
+   "desc_inicio": "Der S&P 500 schloss am Freitag, 20. November 2026, bei 6.910,39 Punkten (−3,70 %; −265,44 Punkte), der siebte Verlusttag in Folge. Der Dow Jones fiel um 1,93 % auf 48.147,33, der Nasdaq Composite um 5"
+  },
+  {
+   "id": "ISSmtO6B8p0",
+   "titulo": "Walmart: Quartalszahlen Q3 2027 mit 188,8 Mrd. $ Umsatz | Die Wall-Street-Giganten",
+   "fecha": "2026-11-20T13:57:51Z",
+   "seg": 196,
+   "vistas": 2,
+   "megusta": 0,
+   "comentarios": 0,
+   "privacidad": "public",
+   "ninos": false,
+   "idioma": "de",
+   "idioma_audio": "de",
+   "categoria": "27",
+   "etiquetas": 15,
+   "desc_len": 2132,
+   "desc_inicio": "Walmart (WMT) im 3. Quartal des Geschäftsjahres 2027 (August bis Oktober 2026): Umsatz 188,8 Mrd. Dollar (+5,2 % zum Vorjahr); Nettogewinn 4,9 Mrd. Dollar (−19,5 %), belastet von Verlusten bei Finanzb"
+  },
+  {
+   "id": "fQPdOOR06_g",
+   "titulo": "Wall Street am 19. November 2026: Anthropic +17 %, S&P 500 −2 % #Shorts",
+   "fecha": "2026-11-19T22:15:19Z",
+   "seg": 33,
+   "vistas": 49,
+   "megusta": 1,
+   "comentarios": 0,
+   "privacidad": "public",
+   "ninos": false,
+   "idioma": "de",
+   "idioma_audio": "de",
+   "categoria": "27",
+   "etiquetas": 7,
+   "desc_len": 909,
+   "desc_inicio": "Der S&P 500 schloss am Donnerstag, 19. November 2026, bei 7.175,83 Punkten (−2,02 %; −147,80 Punkte), der sechste Verlusttag in Folge. Der Dow Jones fiel um 2,19 % auf 49.097,06, der Nasdaq Composite "
+  },
+  {
+   "id": "ItdkGxkFonc",
+   "titulo": "Wall Street heute (19. November 2026): S&P 500 −2,02 %, Dow −2,19 % | Der Tagesbericht",
+   "fecha": "2026-11-19T22:15:16Z",
+   "seg": 576,
+   "vistas": 4,
+   "megusta": 0,
+   "comentarios": 0,
+   "privacidad": "public",
+   "ninos": false,
+   "idioma": "de",
+   "idioma_audio": "de",
+   "categoria": "27",
+   "etiquetas": 16,
+   "desc_len": 3881,
+   "desc_inicio": "Der S&P 500 schloss am Donnerstag, 19. November 2026, bei 7.175,83 Punkten (−2,02 %; −147,80 Punkte), der sechste Verlusttag in Folge. Der Dow Jones fiel um 2,19 % auf 49.097,06, der Nasdaq Composite "
+  },
+  {
+   "id": "hxVWLpxmNpw",
+   "titulo": "Wall Street am 18. November 2026: Versicherer brechen ein, Nvidia −2,89 % #Shorts",
+   "fecha": "2026-11-18T22:17:48Z",
+   "seg": 32,
+   "vistas": 78,
+   "megusta": 0,
+   "comentarios": 0,
+   "privacidad": "public",
+   "ninos": false,
+   "idioma": "de",
+   "idioma_audio": "de",
+   "categoria": "27",
+   "etiquetas": 7,
+   "desc_len": 916,
+   "desc_inicio": "Der S&P 500 schloss am Mittwoch, 18. November 2026, bei 7.323,63 Punkten (−0,23 %; −16,90 Punkte), der fünfte Verlusttag in Folge. Der Dow Jones fiel um 1,11 % auf 50.198,17, der Nasdaq Composite stie"
+  },
+  {
+   "id": "tOKcmcuYoDw",
+   "titulo": "Wall Street heute (18. November 2026): S&P 500 −0,23 %, Dow −1,11 % | Der Tagesbericht",
+   "fecha": "2026-11-18T22:17:47Z",
+   "seg": 615,
+   "vistas": 5,
+   "megusta": 0,
+   "comentarios": 0,
+   "privacidad": "public",
+   "ninos": false,
+   "idioma": "de",
+   "idioma_audio": "de",
+   "categoria": "27",
+   "etiquetas": 17,
+   "desc_len": 4097,
+   "desc_inicio": "Der S&P 500 schloss am Mittwoch, 18. November 2026, bei 7.323,63 Punkten (−0,23 %; −16,90 Punkte), der fünfte Verlusttag in Folge. Der Dow Jones fiel um 1,11 % auf 50.198,17, der Nasdaq Composite stie"
+  },
+  {
+   "id": "wJ2bvib-onw",
+   "titulo": "Unterstützung und Widerstand erklärt am Beispiel Nvidia | Charttechnik einfach erklärt, Folge 1",
+   "fecha": "2026-11-18T19:02:52Z",
+   "seg": 361,
+   "vistas": 14,
+   "megusta": 0,
+   "comentarios": 0,
+   "privacidad": "public",
+   "ninos": false,
+   "idioma": "de",
+   "idioma_audio": "de",
+   "categoria": "27",
+   "etiquetas": 15,
+   "desc_len": 2058,
+   "desc_inicio": "Was sind Unterstützung und Widerstand, warum funktionieren sie und wie findet man sie im Chart? Wir erklären es am echten Chart der Nvidia-Aktie: die Seitwärtsphase von November 2025 bis April 2026, d"
+  },
+  {
+   "id": "l0H6y34b0kc",
+   "titulo": "Nvidia: Quartalszahlen Q3 2027 mit 115,8 Mrd. $ Umsatz | Die Wall-Street-Giganten",
+   "fecha": "2026-11-18T13:27:45Z",
+   "seg": 206,
+   "vistas": 1,
+   "megusta": 0,
+   "comentarios": 0,
+   "privacidad": "public",
+   "ninos": false,
+   "idioma": "de",
+   "idioma_audio": "de",
+   "categoria": "27",
+   "etiquetas": 15,
+   "desc_len": 2141,
+   "desc_inicio": "Nvidia (NVDA) im 3. Quartal des Geschäftsjahres 2027 (August bis Oktober 2026): Umsatz 115,8 Mrd. Dollar (+103 % zum Vorjahr), davon 107,6 Mrd. aus Rechenzentren; Nettogewinn 65,3 Mrd. Dollar. Umsatz "
+  },
+  {
+   "id": "x9-68QQzcoo",
+   "titulo": "Wall Street am 17. November 2026: Software-Ausverkauf, Nvidia-Umsatz +103 % #Shorts",
+   "fecha": "2026-11-18T05:31:26Z",
+   "seg": 35,
+   "vistas": 93,
+   "megusta": 1,
+   "comentarios": 0,
+   "privacidad": "public",
+   "ninos": false,
+   "idioma": "de",
+   "idioma_audio": "de",
+   "categoria": "27",
+   "etiquetas": 7,
+   "desc_len": 896,
+   "desc_inicio": "Der S&P 500 schloss am Dienstag, 17. November 2026, bei 7.340,53 Punkten (−1,03 %; −76,06 Punkte), knapp unter seiner 200-Tage-Linie. Der Dow Jones fiel um 1,64 % auf 50.759,42, der Nasdaq Composite u"
+  },
+  {
+   "id": "yLD-whDCGtc",
+   "titulo": "Wall Street heute (17. November 2026): S&P 500 −1,03 %, Dow −1,64 % | Der Tagesbericht",
+   "fecha": "2026-11-18T05:31:24Z",
+   "seg": 595,
+   "vistas": 2,
+   "megusta": 0,
+   "comentarios": 0,
+   "privacidad": "public",
+   "ninos": false,
+   "idioma": "de",
+   "idioma_audio": "de",
+   "categoria": "27",
+   "etiquetas": 15,
+   "desc_len": 4157,
+   "desc_inicio": "Der S&P 500 schloss am Dienstag, 17. November 2026, bei 7.340,53 Punkten (−1,03 %; −76,06 Punkte), knapp unter seiner 200-Tage-Linie. Der Dow Jones fiel um 1,64 % auf 50.759,42, der Nasdaq Composite u"
+  },
+  {
+   "id": "HJBoI4qfyjs",
+   "titulo": "Wall Street heute (16. November 2026): S&P 500 −1,92 %, Nasdaq −2,49 % | Der Tagesbericht",
+   "fecha": "2026-11-16T22:08:35Z",
+   "seg": 594,
+   "vistas": 4,
+   "megusta": 0,
+   "comentarios": 0,
+   "privacidad": "public",
+   "ninos": false,
+   "idioma": "de",
+   "idioma_audio": "de",
+   "categoria": "27",
+   "etiquetas": 14,
+   "desc_len": 4058,
+   "desc_inicio": "Der S&P 500 schloss am Montag, 16. November 2026, bei 7.416,59 Punkten (−1,92 %; −145,08 Punkte). Der Nasdaq Composite fiel um 2,49 % auf 24.509,76, der Nasdaq 100 um 2,67 % auf 27.197,15, der Dow Jon"
+  },
+  {
+   "id": "6x4Nkizu8os",
+   "titulo": "Wall Street am 16. November 2026: Tech-Ausverkauf vor Nvidia-Zahlen #Shorts",
+   "fecha": "2026-11-16T22:08:21Z",
+   "seg": 33,
+   "vistas": 108,
+   "megusta": 0,
+   "comentarios": 0,
+   "privacidad": "public",
+   "ninos": false,
+   "idioma": "de",
+   "idioma_audio": "de",
+   "categoria": "27",
+   "etiquetas": 7,
+   "desc_len": 883,
+   "desc_inicio": "Der S&P 500 schloss am Montag, 16. November 2026, bei 7.416,59 Punkten (−1,92 %; −145,08 Punkte). Der Nasdaq Composite fiel um 2,49 % auf 24.509,76, der Nasdaq 100 um 2,67 % auf 27.197,15, der Dow Jon"
+  }
+ ],
+ "analytics": {
+  "total": {
+   "cols": [
+    "views",
+    "estimatedMinutesWatched",
+    "averageViewDuration",
+    "averageViewPercentage",
+    "subscribersGained",
+    "subscribersLost",
+    "likes",
+    "shares",
+    "comments"
+   ],
+   "filas": [
+    [
+     2887,
+     440,
+     35,
+     56.21000000000001,
+     3,
+     0,
+     6,
+     0,
+     0
+    ]
+   ]
+  },
+  "dia": {
+   "cols": [
+    "day",
+    "views",
+    "estimatedMinutesWatched",
+    "subscribersGained",
+    "subscribersLost"
+   ],
+   "filas": [
+    [
+     "2026-10-08",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "2026-10-09",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "2026-10-10",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "2026-10-11",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "2026-10-12",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "2026-10-13",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "2026-10-14",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "2026-10-15",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "2026-10-16",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "2026-10-17",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "2026-10-18",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "2026-10-19",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "2026-10-20",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "2026-10-21",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "2026-10-22",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "2026-10-23",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "2026-10-24",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "2026-10-25",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "2026-10-26",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "2026-10-27",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "2026-10-28",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "2026-10-29",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "2026-10-30",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "2026-10-31",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "2026-11-01",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "2026-11-02",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "2026-11-03",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "2026-11-04",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "2026-11-05",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "2026-11-06",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "2026-11-07",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "2026-11-08",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "2026-11-09",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "2026-11-10",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "2026-11-11",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "2026-11-12",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "2026-11-13",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "2026-11-14",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "2026-11-15",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "2026-11-16",
+     102,
+     6,
+     0,
+     0
+    ],
+    [
+     "2026-11-17",
+     51,
+     77,
+     0,
+     0
+    ],
+    [
+     "2026-11-18",
+     98,
+     4,
+     0,
+     0
+    ],
+    [
+     "2026-11-19",
+     79,
+     7,
+     0,
+     0
+    ],
+    [
+     "2026-11-20",
+     34,
+     2,
+     1,
+     0
+    ],
+    [
+     "2026-11-21",
+     8,
+     1,
+     0,
+     0
+    ],
+    [
+     "2026-11-22",
+     14,
+     8,
+     0,
+     0
+    ],
+    [
+     "2026-11-23",
+     111,
+     18,
+     0,
+     0
+    ],
+    [
+     "2026-11-24",
+     134,
+     20,
+     0,
+     0
+    ],
+    [
+     "2026-11-25",
+     308,
+     28,
+     0,
+     0
+    ],
+    [
+     "2026-11-26",
+     205,
+     18,
+     0,
+     0
+    ],
+    [
+     "2026-11-27",
+     163,
+     21,
+     1,
+     0
+    ],
+    [
+     "2026-11-28",
+     211,
+     21,
+     0,
+     0
+    ],
+    [
+     "2026-11-29",
+     71,
+     19,
+     0,
+     0
+    ],
+    [
+     "2026-11-30",
+     62,
+     13,
+     0,
+     0
+    ],
+    [
+     "2026-12-01",
+     223,
+     64,
+     0,
+     0
+    ],
+    [
+     "2026-12-02",
+     242,
+     19,
+     0,
+     0
+    ],
+    [
+     "2026-12-03",
+     191,
+     30,
+     0,
+     0
+    ],
+    [
+     "2026-12-04",
+     310,
+     27,
+     0,
+     0
+    ],
+    [
+     "2026-12-05",
+     270,
+     26,
+     1,
+     0
+    ]
+   ]
+  },
+  "video": {
+   "cols": [
+    "video",
+    "views",
+    "estimatedMinutesWatched",
+    "averageViewDuration",
+    "averageViewPercentage",
+    "subscribersGained",
+    "likes",
+    "shares",
+    "comments"
+   ],
+   "filas": [
+    [
+     "oc3tWHit1Nk",
+     228,
+     14,
+     14,
+     50.55,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "fG8Bj8nUoDg",
+     198,
+     13,
+     16,
+     52.09,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "tcMy-NrcDQk",
+     147,
+     14,
+     20,
+     72.4,
+     0,
+     1,
+     0,
+     0
+    ],
+    [
+     "kAq9YeK_kNU",
+     115,
+     10,
+     17,
+     46.07,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "6x4Nkizu8os",
+     108,
+     7,
+     15,
+     48.35,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "QrGAwVgNwbc",
+     102,
+     13,
+     21,
+     61.58,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "jzV6cPcY8mk",
+     102,
+     7,
+     15,
+     53.77000000000001,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "uqxPmbyuMV8",
+     99,
+     5,
+     14,
+     56.24,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "wd6JaaCoaiY",
+     98,
+     8,
+     15,
+     44.15,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "r_bYEi0TR-o",
+     96,
+     7,
+     21,
+     60.78,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "x9-68QQzcoo",
+     93,
+     79,
+     332,
+     950.61,
+     0,
+     1,
+     0,
+     0
+    ],
+    [
+     "3PZgR8idyzM",
+     89,
+     12,
+     18,
+     36.02,
+     0,
+     1,
+     0,
+     0
+    ],
+    [
+     "9aWTu63CJ48",
+     85,
+     5,
+     17,
+     35.08,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "o-J9tg7mLbM",
+     80,
+     5,
+     15,
+     31.78,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "hxVWLpxmNpw",
+     78,
+     4,
+     17,
+     53.400000000000006,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "iEcHjsFpp_M",
+     78,
+     12,
+     42,
+     79.4,
+     0,
+     1,
+     0,
+     0
+    ],
+    [
+     "ZWoGE-3OWJY",
+     72,
+     10,
+     25,
+     52.33,
+     1,
+     1,
+     0,
+     0
+    ],
+    [
+     "cHNJTBXz9Pc",
+     70,
+     3,
+     10,
+     34.54,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "-6DMbhSHNf0",
+     67,
+     2,
+     4,
+     14.580000000000002,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "KIZ8eGsJ5NA",
+     64,
+     52,
+     161,
+     460.17,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "0TNlfYGsi18",
+     62,
+     5,
+     20,
+     70.98,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "67NBPHzUiV0",
+     62,
+     7,
+     28,
+     77.7,
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     "w7N85kv0b8s",
+     62,
+     4,
+     16,
+     49.66,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "6vG-qLyEMLc",
+     61,
+     11,
+     36,
+     66,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "bSU1fpDBcGM",
+     60,
+     3,
+     10,
+     19.06,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Jlopnpd0NEc",
+     56,
+     7,
+     21,
+     55.03,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "fQPdOOR06_g",
+     49,
+     5,
+     20,
+     61.73,
+     0,
+     1,
+     0,
+     0
+    ],
+    [
+     "W5GNVNQ-c4Q",
+     47,
+     4,
+     24,
+     66.65,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "PoW14vO1LII",
+     43,
+     4,
+     21,
+     56.31,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "M5j1cu5sORE",
+     40,
+     1,
+     16,
+     53.83,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "gvhX4rUJsGU",
+     34,
+     2,
+     13,
+     26.35,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "vr1AVE3ifqI",
+     34,
+     3,
+     11,
+     23.47,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "CLKihPk9OdM",
+     29,
+     2,
+     15,
+     46.94,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "-5Zp-XYFmN0",
+     28,
+     2,
+     13,
+     24.72,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "KcE0Qj1-qY4",
+     28,
+     3,
+     13,
+     42.45,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "fuCLSUIubXg",
+     22,
+     1,
+     12,
+     23.08,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "5L8CRO4DZoo",
+     20,
+     41,
+     207,
+     60.02000000000001,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "5RXSd2T6STw",
+     19,
+     4,
+     46,
+     8.08,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "wJ2bvib-onw",
+     14,
+     14,
+     86,
+     23.96,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "oIAjALJAtyk",
+     6,
+     0,
+     9,
+     1.6399999999999997,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "_Z8ExH15clc",
+     5,
+     2,
+     57,
+     10.24,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "tOKcmcuYoDw",
+     5,
+     0,
+     26,
+     4.29,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "8pxnrzVzQQw",
+     4,
+     5,
+     164,
+     29.18,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "9ogdz9VZI6Y",
+     4,
+     0,
+     37,
+     6.78,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "HJBoI4qfyjs",
+     4,
+     0,
+     21,
+     3.6000000000000005,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "ItdkGxkFonc",
+     4,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "BhwYNx80nBo",
+     3,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "K-bC5ESP-Sg",
+     3,
+     7,
+     147,
+     51.23,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "ISSmtO6B8p0",
+     2,
+     0,
+     25,
+     12.79,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "bgkNweldskA",
+     2,
+     0,
+     4,
+     0.79,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "vpbr6aMWqbg",
+     2,
+     0,
+     18,
+     3.26,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "yLD-whDCGtc",
+     2,
+     0,
+     4,
+     0.74,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "XQ8b0-p-FO0",
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "l0H6y34b0kc",
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   ]
+  },
+  "trafico": {
+   "cols": [
+    "insightTrafficSourceType",
+    "views",
+    "estimatedMinutesWatched"
+   ],
+   "filas": [
+    [
+     "SHORTS",
+     2443,
+     313
+    ],
+    [
+     "YT_SEARCH",
+     322,
+     67
+    ],
+    [
+     "YT_OTHER_PAGE",
+     71,
+     20
+    ],
+    [
+     "EXT_URL",
+     32,
+     35
+    ],
+    [
+     "SUBSCRIBER",
+     9,
+     0
+    ],
+    [
+     "NO_LINK_OTHER",
+     3,
+     0
+    ],
+    [
+     "YT_CHANNEL",
+     3,
+     1
+    ],
+    [
+     "PLAYLIST",
+     1,
+     0
+    ]
+   ]
+  },
+  "trafico_tipo": {
+   "cols": [
+    "creatorContentType",
+    "insightTrafficSourceType",
+    "views"
+   ],
+   "filas": [
+    [
+     "shorts",
+     "SHORTS",
+     2443
+    ],
+    [
+     "shorts",
+     "YT_SEARCH",
+     255
+    ],
+    [
+     "shorts",
+     "YT_OTHER_PAGE",
+     70
+    ],
+    [
+     "videoOnDemand",
+     "YT_SEARCH",
+     67
+    ],
+    [
+     "videoOnDemand",
+     "EXT_URL",
+     22
+    ],
+    [
+     "shorts",
+     "EXT_URL",
+     10
+    ],
+    [
+     "videoOnDemand",
+     "SUBSCRIBER",
+     8
+    ],
+    [
+     "shorts",
+     "YT_CHANNEL",
+     2
+    ],
+    [
+     "videoOnDemand",
+     "NO_LINK_OTHER",
+     2
+    ],
+    [
+     "shorts",
+     "NO_LINK_OTHER",
+     1
+    ],
+    [
+     "shorts",
+     "SUBSCRIBER",
+     1
+    ],
+    [
+     "shorts",
+     "PLAYLIST",
+     1
+    ],
+    [
+     "videoOnDemand",
+     "YT_CHANNEL",
+     1
+    ],
+    [
+     "videoOnDemand",
+     "YT_OTHER_PAGE",
+     1
+    ]
+   ]
+  },
+  "tipo": {
+   "cols": [
+    "creatorContentType",
+    "views",
+    "estimatedMinutesWatched",
+    "averageViewDuration",
+    "averageViewPercentage",
+    "subscribersGained"
+   ],
+   "filas": [
+    [
+     "creatorContentTypeUnspecified",
+     0,
+     0,
+     0,
+     0,
+     1
+    ],
+    [
+     "shorts",
+     2786,
+     360,
+     30,
+     80.24,
+     2
+    ],
+    [
+     "videoOnDemand",
+     101,
+     79,
+     107,
+     25.47,
+     0
+    ]
+   ]
+  },
+  "pais": {
+   "cols": [
+    "country",
+    "views",
+    "estimatedMinutesWatched",
+    "subscribersGained"
+   ],
+   "filas": [
+    [
+     "DE",
+     2037,
+     232,
+     0
+    ],
+    [
+     "AT",
+     0,
+     0,
+     0
+    ]
+   ]
+  },
+  "demografia": {
+   "cols": [
+    "ageGroup",
+    "gender",
+    "viewerPercentage"
+   ],
+   "filas": []
+  },
+  "dispositivo": {
+   "cols": [
+    "deviceType",
+    "views"
+   ],
+   "filas": [
+    [
+     "MOBILE",
+     2238
+    ],
+    [
+     "DESKTOP",
+     313
+    ],
+    [
+     "TABLET",
+     272
+    ],
+    [
+     "TV",
+     60
+    ]
+   ]
+  },
+  "busquedas": {
+   "cols": [
+    "insightTrafficSourceDetail",
+    "views"
+   ],
+   "filas": [
+    [
+     "aktien dezember 2026",
+     10
+    ],
+    [
+     "wallstreet",
+     9
+    ],
+    [
+     "aktien",
+     7
+    ],
+    [
+     "infineon aktie",
+     6
+    ],
+    [
+     "rheinmetall aktie",
+     6
+    ],
+    [
+     "bloom energy aktie",
+     5
+    ],
+    [
+     "broadcom aktie",
+     5
+    ],
+    [
+     "oracle aktie",
+     5
+    ],
+    [
+     "wallstreet boys",
+     5
+    ],
+    [
+     "wallstreet online",
+     5
+    ],
+    [
+     "aktien kanal",
+     4
+    ],
+    [
+     "bloom energy",
+     4
+    ],
+    [
+     "amazon aktie",
+     3
+    ],
+    [
+     "börse",
+     3
+    ],
+    [
+     "s&p 500",
+     3
+    ],
+    [
+     "aktien news",
+     2
+    ],
+    [
+     "atlassian aktie",
+     2
+    ],
+    [
+     "boerse",
+     2
+    ],
+    [
+     "börse heute aktuell",
+     2
+    ],
+    [
+     "börse live stream",
+     2
+    ],
+    [
+     "commerzbank aktie",
+     2
+    ],
+    [
+     "daniela esposito",
+     2
+    ],
+    [
+     "dax",
+     2
+    ],
+    [
+     "dax live trading",
+     2
+    ],
+    [
+     "dax trading",
+     2
+    ]
+   ]
+  },
+  "sugeridos": {
+   "cols": [
+    "insightTrafficSourceDetail",
+    "views"
+   ],
+   "filas": []
+  },
+  "suscrito": null,
+  "impresiones": null,
+  "retencion": {
+   "kkkOwTcN_H4": {
+    "cols": [
+     "elapsedVideoTimeRatio",
+     "audienceWatchRatio",
+     "relativeRetentionPerformance"
+    ],
+    "filas": []
+   },
+   "oITrVyb6Ds4": {
+    "cols": [
+     "elapsedVideoTimeRatio",
+     "audienceWatchRatio",
+     "relativeRetentionPerformance"
+    ],
+    "filas": []
+   },
+   "oIAjALJAtyk": {
+    "cols": [
+     "elapsedVideoTimeRatio",
+     "audienceWatchRatio",
+     "relativeRetentionPerformance"
+    ],
+    "filas": []
+   }
+  }
+ },
+ "errores": {
+  "suscrito": "HTTP 500: {\n  \"error\": {\n    \"code\": 500,\n    \"message\": \"An internal error has occurred.\",\n    \"errors\": [\n      {\n        \"message\": \"An internal error has occurred.\",\n        \"domain\": \"global\",\n        \"reason\": \"internalError\"\n      }\n    ]\n  }\n}\n",
+  "impresiones": "HTTP 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The query is not supported. Check the documentation at https://developers.google.com/youtube/analytics/v2/available_reports for a list of supported queries.\",\n    \"errors\": [\n      {\n        \"message\": \"The query is not supported. Check the documentation at https://developers.google.com/youtube/analytics/v2/available_reports for a list of supported q"
+ }
+}
