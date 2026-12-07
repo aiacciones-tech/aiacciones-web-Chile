@@ -2,6 +2,7 @@
 
   python3 mexico/youtube/prueba_conexion.py verificar        # canal al que apunta el token
   python3 mexico/youtube/prueba_conexion.py subir video.mp4  # además sube el vídeo como PRIVADO
+  python3 mexico/youtube/prueba_conexion.py borrar <ID>      # borra un vídeo SOLO si es el de prueba (por título)
   python3 mexico/youtube/prueba_conexion.py tokens           # prueba YT_MX_STATS_ y YT_MX_COMENTARIOS_REFRESH_TOKEN (solo lectura)
 
 Credenciales (secretos): YT_MX_CLIENT_ID, YT_MX_CLIENT_SECRET, YT_MX_REFRESH_TOKEN.
@@ -69,6 +70,23 @@ def subir(t, video):
           f"(ID {v['id']}, privacidad {v.get('status', {}).get('privacyStatus')})")
 
 
+TITULO_PRUEBA = "Prueba de conexión AI Acciones México"
+
+
+def borrar(t, vid):
+    """Borra el vídeo solo si es del canal autorizado y su título es el de la prueba de conexión."""
+    cab = {"Authorization": f"Bearer {t}"}
+    _, r = pedir(f"{API}/youtube/v3/videos?part=snippet&id={urllib.parse.quote(vid)}", headers=cab)
+    items = json.loads(r).get("items", [])
+    if not items:
+        print(f"::warning::No existe el vídeo {vid} (¿ya borrado?).")
+        return
+    if items[0]["snippet"]["title"] != TITULO_PRUEBA:
+        sys.exit(f"El vídeo {vid} no es el de prueba («{items[0]['snippet']['title']}»): no se borra.")
+    pedir(f"{API}/youtube/v3/videos?id={urllib.parse.quote(vid)}", headers=cab, method="DELETE")
+    print(f"Vídeo de prueba {vid} borrado.")
+
+
 def tokens():
     """Solo lectura: no publica ni cambia nada en el canal."""
     import datetime
@@ -100,5 +118,7 @@ if __name__ == "__main__":
         sys.exit()
     t = token()
     c = canal(t)
-    if c and len(sys.argv) > 2 and sys.argv[1] == "subir":
+    if c and len(sys.argv) > 2 and sys.argv[1] == "borrar":
+        borrar(t, sys.argv[2])
+    elif c and len(sys.argv) > 2 and sys.argv[1] == "subir":
         subir(t, sys.argv[2])
