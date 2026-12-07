@@ -253,6 +253,8 @@ def s_fin(t):
     f.text(0.06,0.47,Fn["titular"],color=ACC,fontsize=32,alpha=a)
     f.text(0.06,0.39,"Cada día de bolsa, este resumen · YouTube: @aiaccioneschile · aiacciones.cl",color=MUTED,fontsize=28,alpha=a)
     if campana.activa(R["fecha"]): f.text(0.06,0.30,campana.PANTALLA_VIDEO,color=ACC2,fontsize=30,weight="bold",alpha=ease((t-0.2)/0.5))
+    # Herramienta de afiliado (Daniel, 6/7-dic-2026): solo texto discreto; la locución lo dice en una frase al final (fin.voz).
+    else: f.text(0.06,0.31,"Datos y gráficos: TradingView · enlace de afiliado en la descripción",color=ACC2,fontsize=24,alpha=ease((t-0.2)/0.5))
     f.text(0.06,0.07,"Fuentes: "+Fn["fuentes"]+". Indicadores técnicos: calculados.\nContenido informativo: no es una recomendación de inversión ni asesoría personalizada. AIAcciones Chile no tiene posiciones en las acciones citadas.\nInvertir en bolsa conlleva riesgo de pérdida; las rentabilidades pasadas no garantizan las futuras. Aviso completo en la descripción.",color=MUTED,fontsize=17,linespacing=1.5)
     return with_logo(to_arr(f),LGB,x=110,y=110)
 
