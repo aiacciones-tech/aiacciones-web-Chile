@@ -1,11 +1,11 @@
-# Estadísticas AIAcciones España (2026-12-07 17:33 UTC, últimos 28 días)
+# Estadísticas AIAcciones España (2026-12-07 20:55 UTC, últimos 28 días)
 
-Canal AI Acciones España (@aiaccionesespana): **27 suscriptores**, 5589 vistas, 178 videos.
+Canal AI Acciones España (@aiaccionesespana): **27 suscriptores**, 5621 vistas, 178 videos.
 
 Permisos del token: `https://www.googleapis.com/auth/youtube https://www.googleapis.com/auth/yt-analytics.readonly`
 
-- Shorts: 96 videos, 3431 vistas, media 35.7
-- Largos: 82 videos, 2226 vistas, media 27.1
+- Shorts: 96 videos, 3446 vistas, media 35.9
+- Largos: 82 videos, 2236 vistas, media 27.3
 
 ## Top 15 por vistas
 
@@ -30,22 +30,22 @@ Permisos del token: `https://www.googleapis.com/auth/youtube https://www.googlea
 | Vistas | Min. vistos | % medio visto | Subs + | Impresiones | CTR | Tipo | Título |
 |---|---|---|---|---|---|---|---|
 | 139 | 9 | 55% | 0 | — | — | Short | ACS 3T26: beneficio ordinario +35% y cartera récord de 110.994 M€ #Sho |
-| 97 | 47 | 19% | 0 | — | — | Short | IBEX 35 hoy (6-nov-2026): -0,60% por las tecnológicas | Análisis técni |
-| 96 | 119 | 38% | 0 | — | — | Largo | ACS resultados 3T 2026: beneficio 789 M€ (+20,5%), ordinario +35% | Ca |
+| 98 | 47 | 19% | 0 | — | — | Short | IBEX 35 hoy (6-nov-2026): -0,60% por las tecnológicas | Análisis técni |
+| 98 | 121 | 37% | 0 | — | — | Largo | ACS resultados 3T 2026: beneficio 789 M€ (+20,5%), ordinario +35% | Ca |
+| 79 | 13 | 47% | 0 | — | — | Short | IBEX 35 en el gráfico (3-dic): sobre sus medias pese a la caída #Short |
+| 77 | 13 | 64% | 1 | — | — | Short | IBEX 35 (4-dic): -0,63% por la IA y Wall Street; ACS -3% #Shorts |
 | 74 | 6 | 45% | 0 | — | — | Short | Acciona 3T26: EBITDA hacia 3.100 M€ y concesiones récord #Shorts |
 | 70 | 4 | 48% | 0 | — | — | Short | Merlin 3T26: FFO +11,9% y previsión de 0,58 € por acción; centros de d |
 | 65 | 40 | 52% | 0 | — | — | Largo | IBEX 35 hoy (17-nov-2026): -1,61%; Indra se hunde y la tecnología cae  |
-| 63 | 11 | 47% | 0 | — | — | Short | IBEX 35 en el gráfico (3-dic): sobre sus medias pese a la caída #Short |
 | 60 | 23 | 30% | 1 | — | — | Short | IBEX 35 hoy (9-nov-2026): +1,93% con la banca y el petróleo a la baja  |
 | 59 | 15 | 23% | 0 | — | — | Largo | IBEX 35 hoy (10-nov-2026): +0,98%, toca los 20.000 y cede tras el IPC  |
 | 58 | 29 | 32% | 0 | — | — | Largo | IBEX 35 hoy (24-nov-2026): -0,86%; recogida de beneficios y el acero c |
-| 56 | 23 | 78% | 1 | — | — | Short | Las 5 acciones del IBEX 35 que más dividendo pagan en 2026 #Shorts |
+| 57 | 24 | 78% | 1 | — | — | Short | Las 5 acciones del IBEX 35 que más dividendo pagan en 2026 #Shorts |
 | 55 | 9 | 58% | 0 | — | — | Short | IBEX 35 (17-nov): -1,61%; Indra cae un 6,4% y solo 4 valores suben #Sh |
-| 54 | 61 | 26% | 0 | — | — | Largo | Acciona Energía 3T 2026: produce +3,9%, cobra -8,1% | Informe de tende |
+| 55 | 61 | 26% | 0 | — | — | Largo | Acciona Energía 3T 2026: produce +3,9%, cobra -8,1% | Informe de tende |
 | 54 | 39 | 33% | 0 | — | — | Largo | IBEX 35 hoy (13-nov-2026): +0,27%, recupera los 20.000; Acciona -8% |  |
 | 52 | 19 | 28% | 0 | — | — | Largo | IBEX 35 hoy (23-nov-2026): +1,63%, rebota con la vuelta de Huang a Nvi |
-| 48 | 8 | 76% | 1 | — | — | Short | IBEX 35 (4-dic): -0,63% por la IA y Wall Street; ACS -3% #Shorts |
-| 46 | 58 | 42% | 1 | — | — | Largo | Merlin resultados 3T 2026: FFO +11,9% y previsión de 0,58 € | Centros  |
+| 49 | 77 | 45% | 1 | — | — | Largo | Merlin resultados 3T 2026: FFO +11,9% y previsión de 0,58 € | Centros  |
 | 45 | 8 | 76% | 0 | — | — | Short | k-hDkathT5Q |
 | 43 | 9 | 64% | 0 | — | — | Short | IBEX 35 (11-nov): +0,46%; cierra sobre 20.000 en día de huelga #Shorts |
 | 41 | 29 | 39% | 0 | — | — | Largo | IBEX 35 hoy (16-nov-2026): -0,37%, pierde los 20.000; Solaria y eléctr |
@@ -58,28 +58,28 @@ Permisos del token: `https://www.googleapis.com/auth/youtube https://www.googlea
 ## total
 
 ['views', 'estimatedMinutesWatched', 'averageViewDuration', 'averageViewPercentage', 'subscribersGained', 'subscribersLost', 'likes', 'shares', 'comments']
-[2945, 1583, 79, 39.16, 17, 0, 23, 2, 2]
+[3056, 1629, 78, 39.05, 17, 0, 23, 2, 2]
 
 ## tipo
 
 ['creatorContentType', 'views', 'estimatedMinutesWatched', 'averageViewDuration', 'averageViewPercentage', 'subscribersGained']
 ['creatorContentTypeUnspecified', 0, 0, 0, 0, 7]
-['shorts', 1467, 299, 34, 74.05, 4]
-['videoOnDemand', 1478, 1284, 111, 35.49, 6]
+['shorts', 1545, 311, 33, 72.46, 4]
+['videoOnDemand', 1511, 1317, 111, 35.38, 6]
 
 ## trafico
 
 ['insightTrafficSourceType', 'views', 'estimatedMinutesWatched']
-['YT_SEARCH', 1230, 672]
-['SHORTS', 817, 116]
-['SUBSCRIBER', 430, 194]
-['RELATED_VIDEO', 183, 268]
-['EXT_URL', 118, 103]
+['YT_SEARCH', 1253, 696]
+['SHORTS', 886, 126]
+['SUBSCRIBER', 444, 199]
+['RELATED_VIDEO', 184, 269]
+['EXT_URL', 121, 108]
 ['YT_CHANNEL', 112, 151]
 ['YT_OTHER_PAGE', 27, 43]
 ['NO_LINK_OTHER', 16, 22]
 ['PLAYLIST', 7, 9]
-['NOTIFICATION', 5, 1]
+['NOTIFICATION', 6, 2]
 
 ## externos
 
@@ -91,15 +91,16 @@ Permisos del token: `https://www.googleapis.com/auth/youtube https://www.googlea
 ['Yahoo Search', 4]
 ['bing.com', 2]
 ['Google', 1]
+['YouTube', 1]
 
 ## busquedas
 
 ['insightTrafficSourceDetail', 'views']
-['ibex 35', 105]
+['ibex 35', 108]
 ['ibex 35 hoy', 101]
 ['acs', 16]
 ['grifols', 15]
-['acciona', 10]
+['acciona', 12]
 ['merlin properties', 9]
 ['bolsa hoy', 7]
 ['indra', 7]
@@ -124,7 +125,7 @@ Permisos del token: `https://www.googleapis.com/auth/youtube https://www.googlea
 ## pais
 
 ['country', 'views', 'estimatedMinutesWatched', 'subscribersGained']
-['ES', 1344, 836, 0]
+['ES', 1407, 871, 0]
 ['US', 25, 5, 0]
 ['PE', 22, 12, 0]
 ['AR', 11, 16, 0]
@@ -134,16 +135,16 @@ Permisos del token: `https://www.googleapis.com/auth/youtube https://www.googlea
 ## suscrito
 
 ['subscribedStatus', 'views', 'estimatedMinutesWatched']
-['UNSUBSCRIBED', 2676, 1239]
-['SUBSCRIBED', 269, 344]
+['UNSUBSCRIBED', 2781, 1280]
+['SUBSCRIBED', 275, 348]
 
 ## dispositivo
 
 ['deviceType', 'views']
-['MOBILE', 1926]
-['DESKTOP', 537]
-['TV', 394]
-['TABLET', 84]
+['MOBILE', 2011]
+['DESKTOP', 550]
+['TV', 400]
+['TABLET', 90]
 
 ## Buffer (posts enviados en el período)
 
