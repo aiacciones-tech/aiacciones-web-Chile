@@ -44,8 +44,11 @@ def s_gancho(e, t):
     b = ease((t - 0.15) / 0.4)
     T(f, XR, 0.59, e["estrella"], FG, 92, "bold", alpha=b)
     L(f, XR, 0.545, e["ticker"], BLUE, 44, alpha=b)
-    T(f, XR, 0.46, e["mas"], TEAL, 54, "bold", alpha=ease((t - 0.3) / 0.4), va="top", linespacing=1.3)
-    if e.get("nota"): T(f, XR, 0.31, e["nota"], MUTED, 34, alpha=ease((t - 0.45) / 0.4), va="top", linespacing=1.4)
+    yb = 0.46
+    if e.get("cifra"):  # conclusión con la cifra clave en los primeros segundos (Daniel, 6-dic-2026)
+        T(f, XR, 0.475, e["cifra"], GOLD, 50, "bold", alpha=ease((t - 0.2) / 0.4)); yb = 0.41
+    T(f, XR, yb, e["mas"], TEAL, 54, "bold", alpha=ease((t - 0.3) / 0.4), va="top", linespacing=1.3)
+    if e.get("nota"): T(f, XR, yb - 0.15, e["nota"], MUTED, 34, alpha=ease((t - 0.45) / 0.4), va="top", linespacing=1.4)
     return with_logo(to_arr(f), LG, x=90, y=150)
 
 
@@ -121,6 +124,9 @@ def voz(texto, wav):
 VOCES = []
 if __name__ == "__main__":
     S = json.load(open(sys.argv[1])); E = S["escenas"]
+    # conclusión primero y suscripción con motivo concreto (Daniel, 6-dic-2026; ver README)
+    if not E[0].get("cifra"): sys.exit("falta 'cifra' en el gancho: la conclusión con la cifra clave va en los primeros segundos")
+    if "اشترك" not in E[-1]["voz"] or "اشترك" not in E[-1]["cta"]: sys.exit("el cierre debe pedir la suscripción con un motivo (اشترك ليصلك ...)")
     S["out"] = os.path.join(os.path.dirname(os.path.abspath(sys.argv[1])), S["out"]); os.makedirs(AUD, exist_ok=True)
     if len(sys.argv) > 2 and sys.argv[2] == "preview":
         for i, e in enumerate(E): Image.fromarray(frame(e, 1.0)).save(os.path.join(AUD, f"cal_prev_{i}.png"))

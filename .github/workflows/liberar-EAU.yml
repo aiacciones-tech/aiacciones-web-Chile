@@ -1,0 +1,77 @@
+# Publica a su hora las piezas de AI Stocks UAE que esperan en espera-eau/<slug>/ de la rama youtube-cola (con publicar.txt, hora UTC ISO).
+# Hoy: el segundo Short semanal de la serie fundamental (eau/fundamental/encolar_b.sh, martes 18:00 EAU; Daniel, 6-dic-2026).
+# Cada 20 min pasa a cola-eau/ lo que ya toca y lanza youtube-eau.yml (modo=subir); al terminar lanza también telegram-eau.yml, buffer.yml
+# y buffer-threads-EAU.yml (una subida lanzada por el bot no siempre dispara sus workflow_run). Igual que liberar-Nabd.yml.
+# Una pieza con más de 10 h de retraso no se publica (caducado.txt). Tope de 8 subidas en 24 h (YouTube ~10 por canal, compartido con el diario).
+name: Liberar a su hora (EAU)
+concurrency: liberar-eau
+on:
+  schedule:
+    - cron: '10,30,50 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: write
+jobs:
+  liberar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Mirar si hay algo en espera (sin bajar la rama entera)
+        id: hay
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if gh api "repos/$GITHUB_REPOSITORY/contents/espera-eau?ref=youtube-cola" > /tmp/e.json 2>/dev/null; then n=$(jq length /tmp/e.json); else n=0; fi
+          echo "En espera: $n"; echo "n=$n" >> "$GITHUB_OUTPUT"
+      - uses: actions/checkout@v4
+        if: steps.hay.outputs.n != '0'
+        with:
+          ref: youtube-cola
+      - name: Pasar a cola-eau/ lo que ya toca
+        if: steps.hay.outputs.n != '0'
+        id: m
+        run: |
+          python3 - <<'PY' > /tmp/mover.txt
+          import glob, json, os, datetime as dt
+          ahora = dt.datetime.now(dt.timezone.utc)
+          usadas = 0
+          for p in glob.glob('cola-eau/*/resultado.json'):
+              try:
+                  s = dt.datetime.fromisoformat(json.load(open(p))['subido'].replace('Z', '+00:00'))
+                  usadas += ahora - s < dt.timedelta(hours=24)
+              except Exception:
+                  pass
+          libres = 8 - usadas
+          for d in sorted(glob.glob('espera-eau/*/publicar.txt'), key=lambda d: (open(d).read().strip(), d)):
+              c = os.path.dirname(d); slug = os.path.basename(c)
+              if os.path.exists(os.path.join(c, 'caducado.txt')) or os.path.exists(os.path.join('cola-eau', slug)): continue
+              t = dt.datetime.fromisoformat(open(d).read().strip())
+              if ahora < t: continue
+              if ahora - t > dt.timedelta(hours=10):
+                  open(os.path.join(c, 'caducado.txt'), 'w').write(ahora.isoformat(timespec='minutes')); print('CAD', slug); continue
+              if libres < 1:
+                  print('ESPERA', slug, f'(sin cupo: {usadas} subidas en 24 h)'); continue
+              libres -= 1; print('MOVER', slug)
+          PY
+          cat /tmp/mover.txt
+          n=0
+          for s in $(awk '$1=="MOVER"{print $2}' /tmp/mover.txt); do mkdir -p cola-eau; git mv "espera-eau/$s" "cola-eau/$s"; rm -f "cola-eau/$s/publicar.txt"; n=$((n+1)); done
+          echo "n=$n" >> "$GITHUB_OUTPUT"
+          git config user.name "aiacciones-bot"; git config user.email "aiacciones-bot@users.noreply.github.com"
+          git add -A cola-eau 2>/dev/null || true; [ -d espera-eau ] && git add -A espera-eau || true
+          git diff --cached --quiet && exit 0
+          git commit -qm "Cola EAU: publicar a su hora $(date -u +%FT%H:%M)"
+          for i in 1 2 3 4; do git pull -q --rebase origin youtube-cola && git push -q origin HEAD:youtube-cola && exit 0; sleep $((2**i)); done
+          exit 1
+      - name: Subir a YouTube y después Telegram y Buffer
+        if: steps.m.outputs.n && steps.m.outputs.n != '0'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh workflow run youtube-eau.yml --repo "$GITHUB_REPOSITORY" --ref main -f modo=subir
+          sleep 20
+          id=$(gh run list --repo "$GITHUB_REPOSITORY" --workflow youtube-eau.yml --event workflow_dispatch --limit 1 --json databaseId -q '.[0].databaseId')
+          gh run watch "$id" --repo "$GITHUB_REPOSITORY" --exit-status --interval 30 > /dev/null || echo "la subida falló: ver la ejecución $id"
+          gh workflow run telegram-eau.yml --repo "$GITHUB_REPOSITORY" --ref main -f modo=publicar || true
+          gh workflow run buffer.yml --repo "$GITHUB_REPOSITORY" --ref main -f modo=programar || true
+          gh workflow run buffer-threads-EAU.yml --repo "$GITHUB_REPOSITORY" --ref main -f modo=programar || true

@@ -382,6 +382,15 @@ table.sortable th[aria-sort="descending"]::after { content: " ▼"; color: var(-
 .vals td.txt { min-width: 200px; font-size: 14px; }
 .byline { font-size: 14px; color: var(--muted); margin: 10px 0 0; }
 .byline a { color: inherit; text-decoration: underline; }
+.publi { padding: 12px 16px; border-left: 3px solid var(--copper); background: var(--copper-soft); font-size: 14px; max-width: 72ch; }
+.herr { margin: 28px 0; }
+.herr h3 { font-size: 16px; font-weight: 600; margin: 18px 0 6px; }
+.herr ul { padding-left: 18px; }
+.herr-banner { margin: 12px 0 20px; }
+.herr-banner img { display: block; max-width: 100%; height: auto; border: 1px solid var(--line); border-radius: 4px; }
+.aviso-cl { margin: 28px 0 12px; padding: 18px 20px; border: 1px dashed var(--line); border-radius: 4px; font-size: 14px; color: var(--muted); max-width: 80ch; }
+.aviso-cl h2 { font-size: 16px; margin: 0 0 8px; color: var(--ink); }
+.aviso-cl ul { margin: 0; padding-left: 18px; display: grid; gap: 6px; }
 /*/mercado*/
 /* ---------- AIAcciones España: tipografías del sistema (sin Google Fonts) y piezas propias */
 :root {
@@ -394,6 +403,10 @@ table.sortable th[aria-sort="descending"]::after { content: " ▼"; color: var(-
 .aviso-es { padding: 18px 20px; border: 1px dashed var(--line); border-radius: 4px; font-size: 14px; color: var(--muted); }
 .aviso-es ul { margin: 0; padding-left: 18px; display: grid; gap: 6px; }
 .prose ul { padding-left: 18px; }
+.publi { padding: 12px 16px; border-left: 3px solid var(--copper); background: rgba(0,0,0,.03); font-size: 14px; }
+.herr { margin: 28px 0; }
+.herr-banner { margin: 12px 0 20px; }
+.herr-banner img { display: block; max-width: 100%; height: auto; border: 1px solid var(--line); border-radius: 4px; }
 .contact .chk { display: flex; gap: 10px; align-items: flex-start; font-weight: 400; font-size: 14px; color: var(--muted); }
 .contact .chk input { margin-top: 4px; }
 .mail-btn { padding: 4px 10px; font-size: 14px; vertical-align: baseline; }

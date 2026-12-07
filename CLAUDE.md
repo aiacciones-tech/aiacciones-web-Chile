@@ -16,7 +16,7 @@
   para llegar a 280 s: en el diario valen 255-320 s (unos 4:15-5:00), aunque la tarea programada diga 280-320.
 - **Arabia Saudita, serie educativa semanal «التحليل الفني ببساطة» (sábados):** instrucciones y pasos en `saudi/educativo/CLAUDE.md`
   (prevalecen sobre el texto de su tarea programada). Plan de temas en `saudi/educativo/plan-saudi.json`.
-- **AI Stocks UAE, serie semanal de análisis fundamental (`eau/fundamental/`):** un capítulo cada sábado (~18:00 EAU). Antes de cada capítulo lee
+- **AI Stocks UAE, serie semanal de análisis fundamental (`eau/fundamental/`):** un capítulo cada sábado (~18:00 EAU) y su segundo Short el martes (desde el 6-dic-2026: conclusión primero, `espera-eau/` + `liberar-EAU.yml`). Antes de cada capítulo lee
   `eau/fundamental/CLAUDE.md`: prevalece sobre el texto de su tarea programada donde difieran.
 - **Qatar AI Stocks, serie semanal de análisis fundamental (`qatar/fundamental/`):** un capítulo cada sábado (~18:00 Doha). Antes de cada capítulo lee
   `qatar/fundamental/CLAUDE.md`: prevalece sobre el texto de su tarea programada donde difieran.
@@ -69,3 +69,11 @@
 - **Qatar AI Stocks, crecimiento del canal (5-dic-2026, Daniel):** de domingo a miércoles solo Shorts (el del día + «سهم اليوم»); el vídeo largo pasa a
   resumen semanal los jueves; títulos con gancho, sin la fecha al inicio; listas automáticas (`listas-qatar.yml`). Antes del diario de Qatar lee
   `qatar/diario/CLAUDE.md`: prevalece sobre el texto de su tarea programada y sobre el README donde difieran.
+- **AIAcciones Chile, herramientas de afiliado en los videos (6-dic-2026, Daniel, permanente):** en los videos de resultados, el diario IPSA y la serie
+  fundamental, una frase breve en la narración y una nota discreta en pantalla nombrando la herramienta usada, SOLO TradingView o Stock Analysis y solo
+  si el dato salió de ahí; nunca en tono de recomendación. Descripción con la línea de `aiacciones.cl/herramientas/` con UTM. Lee
+  `herramientas-yt/mencion-herramientas.md`: prevalece sobre el texto de las tareas programadas de Chile. El comentario con el enlace lo publica solo
+  `herramientas-yt-chile.yml` (la API no permite fijarlo).
+- **AI Stocks UAE, vídeo diario (`eau/diario/`), crecimiento (6-dic-2026, Daniel):** conclusión en la primera frase, cifra clave en el título del Short,
+  suscripción con motivo, Short enlazado al largo y Short «سهم اليوم» por empresa. Antes de cada sesión lee `eau/diario/CLAUDE.md`: prevalece sobre el texto
+  de su tarea programada donde difieran.

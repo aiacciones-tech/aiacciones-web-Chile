@@ -90,6 +90,10 @@ def s_fin(e,t):
     f.text(0.07,0.565,e["titular"],color=ACC,fontsize=46,weight="bold",alpha=a,linespacing=1.3)
     f.text(0.07,0.45,"▶ "+e["cta"],color=FG,fontsize=44,weight="bold",alpha=ease((t-0.2)/0.5))
     f.text(0.07,0.40,"YouTube @AIAccionesEspaña",color=ACC2,fontsize=40,weight="bold",alpha=ease((t-0.2)/0.5))
+    # Afiliados (Daniel, 6-dic-2026): solo la herramienta que de verdad usamos para ese Short (S["herramienta"], p. ej.
+    # "Datos: TradingView" en el diario o "Múltiplos: Stock Analysis" en resultados); sin ella, no se pone nada.
+    herr=S.get("herramienta","Datos: TradingView" if S.get("empresa")=="IBEX 35" else "")  # diario: cotizaciones de TradingView
+    if herr: f.text(0.07,0.15,herr+"\naiacciones.es/herramientas (enlace de afiliado)",color=ACC2,fontsize=30,linespacing=1.4,alpha=ease((t-0.2)/0.5))
     f.text(0.07,0.235,S["fuente"]+"\nContenido informativo, no es una\nrecomendación de inversión. Sin posiciones\nen la empresa. Invertir conlleva riesgo.",color=MUTED,fontsize=22,linespacing=1.45,alpha=a)
     return with_logo(to_arr(f),LGB,y=150)
 

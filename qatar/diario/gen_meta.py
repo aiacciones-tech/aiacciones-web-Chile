@@ -20,6 +20,23 @@ def gancho_ok(t, campo):
         f"{campo}: el título debe empezar con el gancho (cifra o frase fuerte), no con la fecha: {t}"
 gancho_ok(I["titulo_short"], "titulo_short")
 if VIDEO: gancho_ok(I["titulo"], "titulo")
+# Público de Qatar (Daniel, 6-dic-2026): Analytics muestra que casi todas las vistas llegan de otros países árabes (Argelia, Marruecos, Siria...).
+# Cada título lleva «قطر» (si no, se añade «| أسهم قطر» antes de #Shorts), cada descripción empieza con las palabras que se buscan en Qatar
+# y las etiquetas incluyen siempre KW_TAGS.
+KW_TAGS = ["أسهم قطر", "بورصة قطر", "سوق الدوحة", "الأسهم القطرية", "الاستثمار في قطر", "QSE", "Qatar stocks"]
+KW_LINEA = f"📊 أسهم قطر · بورصة قطر (سوق الدوحة) · {I['fecha_txt']}\n"
+def con_qatar(t):
+    if "قطر" in t: return t
+    base, sh = (t[:-len(" #Shorts")], " #Shorts") if t.endswith(" #Shorts") else (t, "")
+    nuevo = f"{base} | أسهم قطر{sh}"
+    return nuevo if len(nuevo) <= 100 else t
+def etiquetas(*listas):
+    out = []
+    for x in [y for l in listas for y in l]:
+        if x and x not in out and sum(len(z) + 3 for z in out + [x]) <= 480: out.append(x)
+    return out
+for k in ("titulo", "titulo_short"):
+    if k in I: I[k] = con_qatar(I[k])
 mmss = lambda s: f"{int(s) // 60}:{int(s) % 60:02d}"
 AVISO = f"""إخلاء مسؤولية مهم
 • أعدّته قناة Qatar AI Stocks (أسهم قطر بالذكاء الاصطناعي) في {I['elaborado']} (بتوقيت الدوحة) ببيانات جلسة {I['fecha_txt']}، ويُنشر بعد إغلاق كل يوم تداول.
@@ -31,16 +48,16 @@ AVISO = f"""إخلاء مسؤولية مهم
 • الإنتاج: النص والرسوم والصوت (صوت اصطناعي) من إعداد أدوات الذكاء الاصطناعي، ومراجعة مع المصادر المذكورة."""
 cap = "\n".join(f"{mmss(T[k]) if i else '0:00'} {t}" for i, (k, t) in enumerate(I["capitulos"])) if VIDEO else ""
 CTA_TXT = CTA_DESC + "\n\n" if cta_activa() else ""  # campaña de comentarios y suscripción, 8 al 22-nov-2026 (ver comun.py)
-desc = (f"{CTA_TXT}{I['resumen']}\n\n" + "\n\n".join("• " + c for c in I["claves"]) +
+desc = (f"{CTA_TXT}{KW_LINEA}{I['resumen']}\n\n" + "\n\n".join("• " + c for c in I["claves"]) +
         f"\n\nالفصول\n{cap}\n\nالمصادر: {I['fuentes']}. لا نملك مراكز في الأسهم المذكورة.\n\n{AVISO}\n\n{I['hashtags']}\n\nاشترك في القناة: {CANAL}")
 assert not VIDEO or len(I["titulo"]) <= 100 and "<" not in desc and ">" not in desc and len(desc) < 5000, (len(I["titulo"]), len(desc))
-if VIDEO: json.dump({"title": I["titulo"], "description": desc, "tags": I["tags"], "language": "ar", "privacy": "public"}, open(f"{D}/meta-youtube-{F}-qatar.json", "w"), ensure_ascii=False, indent=1)
-sd = (f"{CTA_TXT}{I['resumen']}\n" + (f"الفيديو الكامل (الأخبار والتحليل الأساسي والفني): {{video:{slug}}}\n" if VIDEO else
+if VIDEO: json.dump({"title": I["titulo"], "description": desc, "tags": etiquetas(KW_TAGS, I["tags"]), "language": "ar", "privacy": "public"}, open(f"{D}/meta-youtube-{F}-qatar.json", "w"), ensure_ascii=False, indent=1)
+sd = (f"{CTA_TXT}{KW_LINEA}{I['resumen']}\n" + (f"الفيديو الكامل (الأخبار والتحليل الأساسي والفني): {{video:{slug}}}\n" if VIDEO else
        f"ملخص الأسبوع الكامل (فيديو كل خميس): {{video:{SLUG_VIDEO}}}\n") +
       f"المصادر: {I['fuentes']}. أعدّته Qatar AI Stocks في {I['elaborado']} (بتوقيت الدوحة). محتوى تعليمي وإعلامي فقط ولا يُعد نصيحة استثمارية. "
       f"التحليل الفني بيانات وليس إشارات شراء أو بيع. لا نملك مراكز في الأسهم المذكورة. الاستثمار ينطوي على مخاطر.\nاشترك في القناة: {CANAL}\n#Shorts #أسهم_قطر #بورصة_قطر #قطر")
 assert len(I["titulo_short"]) <= 100 and len(sd) < 5000
-json.dump({"title": I["titulo_short"], "description": sd, "tags": I["tags"][:6] + ["Shorts"], "language": "ar", "privacy": "public"}, open(f"{D}/meta-short-{F}-qatar.json", "w"), ensure_ascii=False, indent=1)
+json.dump({"title": I["titulo_short"], "description": sd, "tags": etiquetas(KW_TAGS, I["tags"][:6], ["Shorts"]), "language": "ar", "privacy": "public"}, open(f"{D}/meta-short-{F}-qatar.json", "w"), ensure_ascii=False, indent=1)
 canal_linea = f"قناتنا على يوتيوب: {CANAL}"
 x = f"{I['x']}\n\n▶️ {{youtube}}\n{canal_linea}\n\nمحتوى تعليمي وليس نصيحة استثمارية."
 sys.path.insert(0, os.path.join(HERE, "..", "..", "scripts"))
@@ -68,18 +85,23 @@ open(f"{D}/post-tiktok-{F}-qatar.txt", "w").write(tk); open(f"{D}/post-instagram
 tg = (f"📊 أسهم قطر | بورصة قطر {I['fecha_txt']}\n\n{I['resumen']}\n\n" + "\n".join("• " + c for c in I["claves_cortas"]) +
       f"\n\n▶️ {'الفيديو الكامل' if VIDEO else 'الفيديو'}: {{youtube}}\n{canal_linea}\n\nمحتوى تعليمي وليس نصيحة استثمارية. لا نملك مراكز في الأسهم المذكورة.")
 open(f"{D}/post-telegram-{F}-qatar.txt", "w").write(tg)
+# Texto para reenviar a mano en grupos de WhatsApp y Telegram de Qatar (Daniel, 6-dic-2026). La rutina cambia {short} y {accion}
+# por los enlaces de YouTube y lo pega en su respuesta diaria. Corto, sin hashtags (en WhatsApp no sirven).
+wa = (f"📊 بورصة قطر اليوم ({I['fecha_txt']}): {I['resumen'].split('. ')[0][:220]}\n\n▶️ الملخص في أقل من دقيقة: {{short}}\n"
+      + ("📈 سهم اليوم: {accion}\n" if I.get("accion") else "") + f"\nقناة أسهم قطر على يوتيوب: {CANAL}\nمحتوى تعليمي وليس نصيحة استثمارية.")
+open(f"{D}/post-whatsapp-{F}-qatar.txt", "w").write(wa)
 
 def accion_meta():
     """Short «سهم اليوم» (plan del 5-dic-2026): short-accion-<fecha>-qatar.mp4 + info.json "accion" {titulo, resumen, tiktok, ticker}
     -> meta-accion-<fecha>-qatar.json y post-tiktok/instagram-accion-<fecha>-qatar.txt (encolar.sh: cola-qa/accion-<fecha>-short/)."""
     A_ = I.get("accion")
     if not A_ or not os.path.exists(f"{D}/short-accion-{F}-qatar.mp4"): return
-    gancho_ok(A_["titulo"], "accion.titulo"); assert len(A_["titulo"]) <= 100
-    ad = (f"{A_['resumen']}\nملخص الجلسة: {{video:{slug}-short}}\n"
+    gancho_ok(A_["titulo"], "accion.titulo"); A_["titulo"] = con_qatar(A_["titulo"]); assert len(A_["titulo"]) <= 100
+    ad = (f"{KW_LINEA}{A_['resumen']}\nملخص الجلسة: {{video:{slug}-short}}\n"
           f"المصادر: {A_.get('fuentes', I['fuentes'])}. أعدّته Qatar AI Stocks في {I['elaborado']} (بتوقيت الدوحة). محتوى تعليمي وإعلامي فقط ولا يُعد نصيحة استثمارية. "
           f"التحليل الفني بيانات وليس إشارات شراء أو بيع. لا نملك مراكز في الأسهم المذكورة. الاستثمار ينطوي على مخاطر.\nاشترك في القناة: {CANAL}\n#Shorts #أسهم_قطر #بورصة_قطر #{A_['nombre'].replace(' ', '_')}")
     assert len(ad) < 5000 and "<" not in ad and ">" not in ad
-    json.dump({"title": A_["titulo"], "description": ad, "tags": [A_["nombre"], A_.get("ticker", "")] + I["tags"][:5] + ["Shorts"], "language": "ar", "privacy": "public"},
+    json.dump({"title": A_["titulo"], "description": ad, "tags": etiquetas([A_["nombre"], A_.get("ticker", "")], KW_TAGS, A_.get("tags", []), I["tags"][:5], ["Shorts"]), "language": "ar", "privacy": "public"},
               open(f"{D}/meta-accion-{F}-qatar.json", "w"), ensure_ascii=False, indent=1)
     tk_ = f"{A_['tiktok']}\n{canal_linea}\nمحتوى تعليمي وإعلامي فقط ولا يُعد نصيحة استثمارية. لا نملك مراكز في الأسهم المذكورة. الاستثمار ينطوي على مخاطر.\n{I['hashtags_short']}"
     open(f"{D}/post-tiktok-accion-{F}-qatar.txt", "w").write(tk_); open(f"{D}/post-instagram-accion-{F}-qatar.txt", "w").write(tk_)

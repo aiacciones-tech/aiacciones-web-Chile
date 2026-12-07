@@ -1,0 +1,73 @@
+# Informe semanal de la web aiacciones.cl (Google Analytics 4, Data API, SOLO LECTURA) con scripts/analytics-web-chile.py.
+# Cuenta de servicio GA4_ES_CREDENTIALS (la misma de España, rol «Lector» en la propiedad de Chile) + GA4_CL_PROPERTY_ID.
+# Corre cada lunes 11:00 UTC (08:00 Santiago) con los últimos 28 días frente a los 28 anteriores.
+# Deja web-chile.json + resumen.md en la rama estadisticas-chile (informes-web/AAAA-MM-DD-<dias>d/), el resumen en la ejecución
+# y lo manda a Daniel como issue de GitHub (GitHub avisa por correo); cierra el issue de la semana anterior.
+# A mano: "Run workflow" con dias=N, o un push a estadisticas-cl/pedir-web.txt (una línea con el número de días) desde una rama claude/**.
+name: Informe web aiacciones.cl (Google Analytics)
+concurrency: analytics-web-chile
+on:
+  schedule:
+    - cron: '0 11 * * 1'
+  push:
+    branches: ['claude/**']
+    paths: ['estadisticas-cl/pedir-web.txt']
+  workflow_dispatch:
+    inputs:
+      dias:
+        description: "Días que cubre el informe"
+        default: "28"
+permissions:
+  contents: write
+  issues: write
+jobs:
+  informe:
+    runs-on: ubuntu-latest
+    env:
+      GA4_ES_CREDENTIALS: ${{ secrets.GA4_ES_CREDENTIALS }}
+      GA4_CL_PROPERTY_ID: ${{ secrets.GA4_CL_PROPERTY_ID }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Traer la rama estadisticas-chile
+        run: |
+          if git fetch --depth 1 origin estadisticas-chile; then
+            git worktree add informes FETCH_HEAD && git -C informes checkout -B estadisticas-chile
+          else
+            git worktree add --orphan -b estadisticas-chile informes
+          fi
+      - name: Generar el informe
+        run: |
+          if [ -n "${{ inputs.dias }}" ]; then DIAS="${{ inputs.dias }}"
+          elif [ "${{ github.event_name }}" = push ]; then DIAS="$(head -1 estadisticas-cl/pedir-web.txt | tr -dc 0-9)"
+          fi
+          export DIAS="${DIAS:-28}"
+          d="informes/informes-web/$(date -u +%F)-${DIAS}d"
+          mkdir -p "$d"
+          python3 scripts/analytics-web-chile.py "$d" > "$d/resumen.md" || echo "Fallo al generar el informe de la web" >> "$d/resumen.md"
+          cat "$d/resumen.md" >> "$GITHUB_STEP_SUMMARY"
+          echo "RESUMEN=$d/resumen.md" >> "$GITHUB_ENV"
+          echo "DIAS=$DIAS" >> "$GITHUB_ENV"
+      - name: Guardar en la rama estadisticas-chile
+        run: |
+          cd informes
+          git config user.name "aiacciones-bot"
+          git config user.email "aiacciones-bot@users.noreply.github.com"
+          git add informes-web
+          git diff --cached --quiet && exit 0
+          git commit -m "Informe web Chile $(date -u +%F)"
+          for i in 1 2 3; do git push origin estadisticas-chile && exit 0; sleep 5; git pull --rebase -q origin estadisticas-chile; done; exit 1
+      - name: Mandar el informe (issue de GitHub, llega por correo)
+        run: |
+          repo="${{ github.repository }}"
+          ant=$(gh api "repos/$repo/issues?state=open&labels=informe-web-chile&per_page=100" --jq '.[].number' || true)
+          gh api "repos/$repo/labels" -f name=informe-web-chile -f color=1f77b4 -f description="Informe semanal de aiacciones.cl" >/dev/null 2>&1 || true
+          {
+            cat "$RESUMEN"
+            echo
+            echo "---"
+            echo "Ejecución: ${{ github.server_url }}/$repo/actions/runs/${{ github.run_id }} · Datos: rama \`estadisticas-chile\`, carpeta \`$(dirname "${RESUMEN#informes/}")\`"
+          } > /tmp/cuerpo.md
+          gh api "repos/$repo/issues" -f title="Informe web aiacciones.cl, $(date -u +%d-%m-%Y) (últimos $DIAS días)" \
+            -F body=@/tmp/cuerpo.md -f "labels[]=informe-web-chile" -f "assignees[]=aiacciones-tech" --jq .html_url
+          for n in $ant; do gh api -X PATCH "repos/$repo/issues/$n" -f state=closed >/dev/null || true; done
