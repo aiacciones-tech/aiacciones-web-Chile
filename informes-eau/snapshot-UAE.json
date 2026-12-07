@@ -1,16 +1,20 @@
 {
- "fecha": "2026-12-05",
+ "fecha": "2026-12-07",
  "youtube": {
-  "suscriptores": 5,
-  "vistas": 5544,
+  "suscriptores": 6,
+  "vistas": 5849,
   "videos": {
-   "AP5NzIS3nMg": 0,
-   "_ZgFARIWXs8": 188,
-   "gxelXA8wD9Y": 165,
+   "v5iDsyWhilk": 1,
+   "MAXmCChdxgA": 0,
+   "dTePsiio_eg": 0,
+   "omZJhhuFYyQ": 36,
+   "AP5NzIS3nMg": 1,
+   "_ZgFARIWXs8": 260,
+   "gxelXA8wD9Y": 167,
    "UJPRx-FT_-w": 2,
-   "VF5orP7_uo4": 1,
+   "VF5orP7_uo4": 3,
    "9e0NVCZea14": 6,
-   "OEdRf5dUNI0": 4,
+   "OEdRf5dUNI0": 5,
    "PqcsTuCS4kY": 30,
    "ZPkPUvIw0xA": 9,
    "XsEtTgSW30E": 1,
@@ -41,7 +45,7 @@
    "FSpyyTfLeGk": 0,
    "zO74H_rD64Q": 36,
    "s6WaxE4YKUw": 98,
-   "bE2Q1S-8K84": 1,
+   "bE2Q1S-8K84": 5,
    "bvzMoXo8bho": 2,
    "Bn3P2xkoK6o": 41,
    "ON0tsj97Af4": 23,
@@ -74,9 +78,9 @@
    "5xDqABHYOqo": 6,
    "wLymQNmkono": 5,
    "NdR2_6Ocykc": 13,
-   "sJC9fqtFfWc": 6,
+   "sJC9fqtFfWc": 7,
    "4FP223XPQWs": 13,
-   "plwJKQXMXfA": 6,
+   "plwJKQXMXfA": 7,
    "uK67ecPbbck": 36,
    "FdqEgs-BcqE": 8,
    "PMcskT4io4w": 364,
@@ -97,7 +101,7 @@
    "zVICbxK7bLQ": 3,
    "02aGIhy4hmI": 283,
    "qOZ2ZySqXmk": 2,
-   "dCQ6H5TeENI": 135,
+   "dCQ6H5TeENI": 136,
    "Y2e84trCZr8": 28,
    "Ql4e0twYRDw": 16
   }
@@ -108,27 +112,27 @@
    "posts": 0
   },
   "Instagram": {
-   "posts": 5,
+   "posts": 6,
    "reactions": 0,
    "comments": 0,
-   "views": 0,
+   "views": 2,
    "shares": 0,
    "saves": 0,
-   "totalTimeWatched": 0,
-   "averageTimeWatched": 0,
-   "reach": 0
+   "totalTimeWatched": 0.14,
+   "averageTimeWatched": 8.76,
+   "reach": 2
   },
   "YouTube": {
-   "posts": 9,
-   "reactions": 1,
+   "posts": 10,
+   "reactions": 0,
    "comments": 0,
-   "views": 216
+   "views": 474
   },
   "Threads": {
    "posts": 5,
    "reactions": 0,
    "comments": 0,
-   "views": 7,
+   "views": 3,
    "quotes": 0,
    "reposts": 0
   },
@@ -141,14 +145,14 @@
    "shares": 0
   },
   "TikTok": {
-   "posts": 5,
-   "reactions": 1,
+   "posts": 6,
+   "reactions": 0,
    "comments": 0,
-   "views": 338,
+   "views": 331,
    "shares": 0,
-   "reach": 256,
-   "totalTimeWatched": 32.64,
-   "averageTimeWatched": 13.85
+   "reach": 167,
+   "totalTimeWatched": 31.310000000000002,
+   "averageTimeWatched": 13.91
   }
  }
 }
