@@ -2,6 +2,7 @@
 
   python3 mexico/youtube/prueba_conexion.py verificar        # canal al que apunta el token
   python3 mexico/youtube/prueba_conexion.py subir video.mp4  # además sube el vídeo como PRIVADO
+  python3 mexico/youtube/prueba_conexion.py tokens           # prueba YT_MX_STATS_ y YT_MX_COMENTARIOS_REFRESH_TOKEN (solo lectura)
 
 Credenciales (secretos): YT_MX_CLIENT_ID, YT_MX_CLIENT_SECRET, YT_MX_REFRESH_TOKEN.
 Solo biblioteca estándar. No imprime ningún secreto.
@@ -20,11 +21,11 @@ def pedir(url, data=None, headers=None, method=None):
         sys.exit(f"Error HTTP {e.code} en {url.split('?')[0]}: {e.read().decode('utf-8', 'replace')[:800]}")
 
 
-def token():
+def token(var="YT_MX_REFRESH_TOKEN"):
     datos = urllib.parse.urlencode({
         "client_id": os.environ["YT_MX_CLIENT_ID"],
         "client_secret": os.environ["YT_MX_CLIENT_SECRET"],
-        "refresh_token": os.environ["YT_MX_REFRESH_TOKEN"],
+        "refresh_token": os.environ[var],
         "grant_type": "refresh_token",
     }).encode()
     _, cuerpo = pedir("https://oauth2.googleapis.com/token", datos,
@@ -68,7 +69,35 @@ def subir(t, video):
           f"(ID {v['id']}, privacidad {v.get('status', {}).get('privacyStatus')})")
 
 
+def tokens():
+    """Solo lectura: no publica ni cambia nada en el canal."""
+    import datetime
+    for var in ("YT_MX_STATS_REFRESH_TOKEN", "YT_MX_COMENTARIOS_REFRESH_TOKEN"):
+        if not os.environ.get(var):
+            print(f"::warning::Falta el secreto {var}.")
+            continue
+        print(f"--- {var}")
+        t = token(var)
+        c = canal(t)
+        if not c:
+            continue
+        cab = {"Authorization": f"Bearer {t}"}
+        if "STATS" in var:
+            hoy = datetime.date.today()
+            q = urllib.parse.urlencode({"ids": "channel==MINE", "metrics": "views,subscribersGained",
+                                        "startDate": str(hoy - datetime.timedelta(days=28)), "endDate": str(hoy)})
+            _, r = pedir(f"https://youtubeanalytics.googleapis.com/v2/reports?{q}", headers=cab)
+            print(f"YouTube Analytics OK (últimos 28 días): {json.loads(r).get('rows')}")
+        else:
+            q = urllib.parse.urlencode({"part": "id", "allThreadsRelatedToChannelId": c["id"], "maxResults": 5})
+            _, r = pedir(f"{API}/youtube/v3/commentThreads?{q}", headers=cab)
+            print(f"Lectura de comentarios OK: {len(json.loads(r).get('items', []))} hilos.")
+
+
 if __name__ == "__main__":
+    if len(sys.argv) > 1 and sys.argv[1] == "tokens":
+        tokens()
+        sys.exit()
     t = token()
     c = canal(t)
     if c and len(sys.argv) > 2 and sys.argv[1] == "subir":
