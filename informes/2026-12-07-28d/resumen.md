@@ -1,11 +1,11 @@
-# Estadísticas AIAcciones España (2026-12-07 09:16 UTC, últimos 28 días)
+# Estadísticas AIAcciones España (2026-12-07 11:14 UTC, últimos 28 días)
 
-Canal AI Acciones España (@aiaccionesespana): **27 suscriptores**, 5497 vistas, 174 videos.
+Canal AI Acciones España (@aiaccionesespana): **27 suscriptores**, 5589 vistas, 175 videos.
 
-Permisos del token: `https://www.googleapis.com/auth/youtube https://www.googleapis.com/auth/yt-analytics.readonly`
+Permisos del token: `https://www.googleapis.com/auth/yt-analytics.readonly https://www.googleapis.com/auth/youtube`
 
-- Shorts: 95 videos, 3451 vistas, media 36.3
-- Largos: 79 videos, 2163 vistas, media 27.4
+- Shorts: 96 videos, 3453 vistas, media 36.0
+- Largos: 80 videos, 2164 vistas, media 27.1
 
 ## Top 15 por vistas
 
@@ -148,10 +148,10 @@ Permisos del token: `https://www.googleapis.com/auth/youtube https://www.googlea
 ## Buffer (posts enviados en el período)
 
 - instagram · aiacciones.chile (aiacciones.chile): 1 posts, 1 con métricas · {'reactions': 1, 'comments': 0, 'views': 118, 'shares': 0, 'saves': 1, 'totalTimeWatched': 8.81, 'averageTimeWatched': 4.89, 'reach': 105}
-- instagram · aiacciones.espana (aiacciones.espana): 36 posts, 36 con métricas · {'reactions': 1, 'comments': 0, 'views': 551, 'shares': 0, 'saves': 0, 'totalTimeWatched': 40.34000000000001, 'averageTimeWatched': 111.31, 'reach': 501}
+- instagram · aiacciones.espana (aiacciones.espana): 37 posts, 36 con métricas · {'reactions': 1, 'comments': 0, 'views': 551, 'shares': 0, 'saves': 0, 'totalTimeWatched': 40.34000000000001, 'averageTimeWatched': 111.31, 'reach': 501}
 - tiktok · aiaccioneschile (aiaccioneschile): 35 posts, 35 con métricas · {'reactions': 0, 'comments': 0, 'views': 0, 'shares': 0, 'reach': 0, 'totalTimeWatched': 0, 'averageTimeWatched': 0}
-- tiktok · aiaccionesespana (aiaccionesespana): 36 posts, 36 con métricas · {'reactions': 44, 'comments': 0, 'views': 3235, 'shares': 1, 'reach': 3184, 'totalTimeWatched': 230.92000000000002, 'averageTimeWatched': 113.85999999999999}
-- twitter · AIAccionesES (AIAccionesES): 36 posts, 36 con métricas · {'reactions': 3, 'comments': 0, 'reposts': 0, 'impressions': 323, 'clicks': 7}
+- tiktok · aiaccionesespana (aiaccionesespana): 37 posts, 37 con métricas · {'reactions': 44, 'comments': 0, 'views': 3235, 'shares': 1, 'reach': 3184, 'totalTimeWatched': 230.92000000000002, 'averageTimeWatched': 113.85999999999999}
+- twitter · AIAccionesES (AIAccionesES): 37 posts, 37 con métricas · {'reactions': 3, 'comments': 0, 'reposts': 0, 'impressions': 323, 'clicks': 7}
 
 ## Errores
 

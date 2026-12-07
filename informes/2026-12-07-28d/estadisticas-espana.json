@@ -1,7 +1,7 @@
 {
- "generado": "2026-12-07T09:16:04.287133+00:00",
+ "generado": "2026-12-07T11:14:33.517020+00:00",
  "dias": 28,
- "scope": "https://www.googleapis.com/auth/youtube https://www.googleapis.com/auth/yt-analytics.readonly",
+ "scope": "https://www.googleapis.com/auth/yt-analytics.readonly https://www.googleapis.com/auth/youtube",
  "canal": {
   "id": "UCk2bRzjF3tHoFAWRZVIgKGg",
   "titulo": "AI Acciones España",
@@ -10,8 +10,8 @@
   "pais": "ES",
   "keywords": "\"IBEX 35\" \"bolsa española\" \"resultados empresariales\" \"resultados trimestrales\" \"acciones españolas\" Iberdrola Santander BBVA CaixaBank Inditex Repsol Telefónica \"análisis fundamental\" \"beneficio por acción\" PER dividendos CNMV",
   "suscriptores": 27,
-  "vistas": 5497,
-  "num_videos": 174,
+  "vistas": 5589,
+  "num_videos": 175,
   "creado": "2026-10-12T06:35:10.582441Z",
   "playlists": [
    {
@@ -174,11 +174,45 @@
  },
  "videos": [
   {
+   "id": "bX53Z9M15D4",
+   "titulo": "Grifols en 2026: gana un 28 % más, pero cae en bolsa #Shorts",
+   "fecha": "2026-12-07T09:31:18Z",
+   "seg": 50,
+   "vistas": 1,
+   "megusta": 0,
+   "comentarios": 0,
+   "privacidad": "public",
+   "ninos": false,
+   "idioma": "es",
+   "idioma_audio": "es",
+   "categoria": "27",
+   "etiquetas": 9,
+   "desc_len": 688,
+   "desc_inicio": "Grifols en 2026: beneficio de 390 millones hasta septiembre (+28,4 %) y deuda por debajo de 4 veces el ebitda, pero la acción cae un 10,3 % en el año tras un mal arranque de diciembre.\n🛠️ Herramientas"
+  },
+  {
+   "id": "IR229T_Zsg8",
+   "titulo": "Grifols en 2026: beneficio +28 % y la acción −10,3 % | Deuda, dividendo y relevo del CEO",
+   "fecha": "2026-12-07T09:31:15Z",
+   "seg": 316,
+   "vistas": 0,
+   "megusta": 0,
+   "comentarios": 0,
+   "privacidad": "public",
+   "ninos": false,
+   "idioma": "es",
+   "idioma_audio": "es",
+   "categoria": "27",
+   "etiquetas": 12,
+   "desc_len": 3785,
+   "desc_inicio": "Qué ha pasado con Grifols en 2026, con fuentes: resultados de 2025 (402 M€ de beneficio, más del doble), nueve meses de 2026 (390 M€, +28,4 %, e ingresos de 5.614 M€), ingresos por negocio, deuda neta"
+  },
+  {
    "id": "p4oiOsQ7RQc",
    "titulo": "Dividendos de la semana (7-11 dic): Ferrovial 0,835 €, Fluidra, Merlin e IAG #Shorts",
    "fecha": "2026-12-06T17:10:38Z",
    "seg": 43,
-   "vistas": 25,
+   "vistas": 26,
    "megusta": 0,
    "comentarios": 0,
    "privacidad": "public",
@@ -246,7 +280,7 @@
    "titulo": "IBEX 35 hoy (4-dic-2026): -0,63% por las dudas sobre la IA; semana en verde | Técnico y fundamental",
    "fecha": "2026-12-04T17:26:20Z",
    "seg": 276,
-   "vistas": 29,
+   "vistas": 30,
    "megusta": 0,
    "comentarios": 0,
    "privacidad": "public",
@@ -5590,6 +5624,14 @@
   },
   "impresiones": null,
   "retencion": {
+   "IR229T_Zsg8": {
+    "cols": [
+     "elapsedVideoTimeRatio",
+     "audienceWatchRatio",
+     "relativeRetentionPerformance"
+    ],
+    "filas": []
+   },
    "0VoyoPxW-YM": {
     "cols": [
      "elapsedVideoTimeRatio",
@@ -6647,515 +6689,6 @@
      "relativeRetentionPerformance"
     ],
     "filas": []
-   },
-   "Dvw1F9K3wTI": {
-    "cols": [
-     "elapsedVideoTimeRatio",
-     "audienceWatchRatio",
-     "relativeRetentionPerformance"
-    ],
-    "filas": [
-     [
-      0.01,
-      0.8571,
-      0.3952
-     ],
-     [
-      0.02,
-      0.7619,
-      0.37245
-     ],
-     [
-      0.03,
-      0.7143,
-      0.36624999999999996
-     ],
-     [
-      0.04,
-      0.6667000000000001,
-      0.37705
-     ],
-     [
-      0.05,
-      0.7143,
-      0.3921
-     ],
-     [
-      0.06,
-      0.6667000000000001,
-      0.40725
-     ],
-     [
-      0.07,
-      0.5714,
-      0.4228
-     ],
-     [
-      0.08,
-      0.5238,
-      0.43975
-     ],
-     [
-      0.09,
-      0.5238,
-      0.4585
-     ],
-     [
-      0.1,
-      0.5238,
-      0.4781
-     ],
-     [
-      0.11,
-      0.5238,
-      0.4969
-     ],
-     [
-      0.12,
-      0.5238,
-      0.51465
-     ],
-     [
-      0.13,
-      0.4286,
-      0.53175
-     ],
-     [
-      0.14,
-      0.4286,
-      0.549
-     ],
-     [
-      0.15,
-      0.4286,
-      0.5669500000000001
-     ],
-     [
-      0.16,
-      0.4286,
-      0.586
-     ],
-     [
-      0.17,
-      0.4286,
-      0.6064499999999999
-     ],
-     [
-      0.18,
-      0.4286,
-      0.63015
-     ],
-     [
-      0.19,
-      0.4286,
-      0.66075
-     ],
-     [
-      0.2,
-      0.47619999999999996,
-      0.70055
-     ],
-     [
-      0.21,
-      0.4286,
-      0.74295
-     ],
-     [
-      0.22,
-      0.5238,
-      0.7752
-     ],
-     [
-      0.23,
-      0.5238,
-      0.78695
-     ],
-     [
-      0.24,
-      0.4286,
-      0.7703
-     ],
-     [
-      0.25,
-      0.4286,
-      0.7215
-     ],
-     [
-      0.26,
-      0.381,
-      0.6522
-     ],
-     [
-      0.27,
-      0.3333,
-      0.5909
-     ],
-     [
-      0.28,
-      0.3333,
-      0.5589
-     ],
-     [
-      0.29,
-      0.3333,
-      0.55125
-     ],
-     [
-      0.3,
-      0.3333,
-      0.55085
-     ],
-     [
-      0.31,
-      0.3333,
-      0.549
-     ],
-     [
-      0.32,
-      0.3333,
-      0.54855
-     ],
-     [
-      0.33,
-      0.3333,
-      0.5495
-     ],
-     [
-      0.34,
-      0.381,
-      0.5499
-     ],
-     [
-      0.35,
-      0.381,
-      0.54855
-     ],
-     [
-      0.36,
-      0.381,
-      0.54125
-     ],
-     [
-      0.37,
-      0.381,
-      0.5252
-     ],
-     [
-      0.38,
-      0.381,
-      0.50885
-     ],
-     [
-      0.39,
-      0.381,
-      0.4997
-     ],
-     [
-      0.4,
-      0.381,
-      0.49365
-     ],
-     [
-      0.41,
-      0.381,
-      0.48565
-     ],
-     [
-      0.42,
-      0.3333,
-      0.47515
-     ],
-     [
-      0.43,
-      0.3333,
-      0.46275
-     ],
-     [
-      0.44,
-      0.381,
-      0.44925
-     ],
-     [
-      0.45,
-      0.381,
-      0.4354
-     ],
-     [
-      0.46,
-      0.381,
-      0.42175
-     ],
-     [
-      0.47,
-      0.381,
-      0.40900000000000003
-     ],
-     [
-      0.48,
-      0.381,
-      0.39865
-     ],
-     [
-      0.49,
-      0.3333,
-      0.39275
-     ],
-     [
-      0.5,
-      0.3333,
-      0.39015
-     ],
-     [
-      0.51,
-      0.3333,
-      0.38935
-     ],
-     [
-      0.52,
-      0.3333,
-      0.39345
-     ],
-     [
-      0.53,
-      0.3333,
-      0.4005
-     ],
-     [
-      0.54,
-      0.3333,
-      0.40865
-     ],
-     [
-      0.55,
-      0.3333,
-      0.41855
-     ],
-     [
-      0.56,
-      0.3333,
-      0.42995
-     ],
-     [
-      0.57,
-      0.3333,
-      0.44205
-     ],
-     [
-      0.58,
-      0.3333,
-      0.45445
-     ],
-     [
-      0.59,
-      0.3333,
-      0.46675
-     ],
-     [
-      0.6,
-      0.3333,
-      0.4786
-     ],
-     [
-      0.61,
-      0.3333,
-      0.48965
-     ],
-     [
-      0.62,
-      0.3333,
-      0.49955
-     ],
-     [
-      0.63,
-      0.3333,
-      0.5071
-     ],
-     [
-      0.64,
-      0.3333,
-      0.5112
-     ],
-     [
-      0.65,
-      0.3333,
-      0.51265
-     ],
-     [
-      0.66,
-      0.3333,
-      0.51495
-     ],
-     [
-      0.67,
-      0.3333,
-      0.52415
-     ],
-     [
-      0.68,
-      0.3333,
-      0.53915
-     ],
-     [
-      0.69,
-      0.3333,
-      0.5483
-     ],
-     [
-      0.7,
-      0.3333,
-      0.5504
-     ],
-     [
-      0.71,
-      0.3333,
-      0.55085
-     ],
-     [
-      0.72,
-      0.3333,
-      0.55255
-     ],
-     [
-      0.73,
-      0.3333,
-      0.55885
-     ],
-     [
-      0.74,
-      0.3333,
-      0.5688
-     ],
-     [
-      0.75,
-      0.3333,
-      0.5762
-     ],
-     [
-      0.76,
-      0.381,
-      0.58335
-     ],
-     [
-      0.77,
-      0.381,
-      0.59495
-     ],
-     [
-      0.78,
-      0.4286,
-      0.6073999999999999
-     ],
-     [
-      0.79,
-      0.4286,
-      0.60705
-     ],
-     [
-      0.8,
-      0.47619999999999996,
-      0.57255
-     ],
-     [
-      0.81,
-      0.5238,
-      0.4984
-     ],
-     [
-      0.82,
-      0.4286,
-      0.40785
-     ],
-     [
-      0.83,
-      0.4286,
-      0.3372
-     ],
-     [
-      0.84,
-      0.381,
-      0.30774999999999997
-     ],
-     [
-      0.85,
-      0.381,
-      0.30315000000000003
-     ],
-     [
-      0.86,
-      0.381,
-      0.2882
-     ],
-     [
-      0.87,
-      0.3333,
-      0.2486
-     ],
-     [
-      0.88,
-      0.2857,
-      0.2002
-     ],
-     [
-      0.89,
-      0.2857,
-      0.1643
-     ],
-     [
-      0.9,
-      0.23809999999999998,
-      0.14600000000000002
-     ],
-     [
-      0.91,
-      0.23809999999999998,
-      0.1406
-     ],
-     [
-      0.92,
-      0.23809999999999998,
-      0.13984999999999997
-     ],
-     [
-      0.93,
-      0.23809999999999998,
-      0.13905
-     ],
-     [
-      0.94,
-      0.1905,
-      0.14185000000000003
-     ],
-     [
-      0.95,
-      0.1905,
-      0.15149999999999997
-     ],
-     [
-      0.96,
-      0.1905,
-      0.1663
-     ],
-     [
-      0.97,
-      0.1905,
-      0.18230000000000002
-     ],
-     [
-      0.98,
-      0.1905,
-      0.19329999999999997
-     ],
-     [
-      0.99,
-      0.1905,
-      0.19879999999999998
-     ],
-     [
-      1,
-      0.1905,
-      0.20539999999999997
-     ]
-    ]
    }
   }
  },
@@ -7165,6 +6698,21 @@
    "cuenta": "aiaccionesespana",
    "desconectado": false,
    "posts": [
+    {
+     "texto": "Grifols en 2026: beneficio de 390 millones hasta septiembre (+28,4 %) y deuda po",
+     "fecha": "2026-12-07T09:33:17.696Z",
+     "enlace": "https://tiktok.com/@aiaccionesespana/video/7716492425874656532",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 0,
+      "shares": 0,
+      "reach": 0,
+      "totalTimeWatched": 0,
+      "averageTimeWatched": 0
+     }
+    },
     {
      "texto": "💶 Dividendos de la semana (7-11 dic):",
      "fecha": "2026-12-06T17:11:24.140Z",
@@ -8247,6 +7795,19 @@
    "desconectado": false,
    "posts": [
     {
+     "texto": "Grifols en 2026:",
+     "fecha": "2026-12-07T09:36:05.389Z",
+     "enlace": "https://x.com/2110008520913354752/status/2129872564772044933",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "reposts": 0,
+      "impressions": 0,
+      "clicks": 0
+     }
+    },
+    {
      "texto": "💶 Dividendos de la semana (7-11 dic): IAG 0,053 € (lun), Fluidra 0,33 € (descuen",
      "fecha": "2026-12-06T17:15:16.871Z",
      "enlace": "https://x.com/2110008520913354752/status/2129625736180900268",
@@ -8746,6 +8307,12 @@
    "cuenta": "aiacciones.espana",
    "desconectado": false,
    "posts": [
+    {
+     "texto": "Grifols en 2026: beneficio de 390 millones hasta septiembre (+28,4 %) y deuda po",
+     "fecha": "2026-12-07T09:35:00.823Z",
+     "enlace": "https://www.instagram.com/reel/DgpHa2rtaOj/",
+     "metricas": {}
+    },
     {
      "texto": "💶 Dividendos de la semana (7-11 dic):",
      "fecha": "2026-12-06T17:13:27.551Z",
