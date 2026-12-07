@@ -1,0 +1,26 @@
+"""Escribe post-facebook.txt de un vídeo horizontal de México con el enlace real del vídeo de YouTube.
+
+  python3 mexico/buffer/textos_video.py mexico/videos/<id>/video.json <carpeta_destino>
+
+Toma "redes"."facebook" del JSON (o, si no hay, el título y la descripción de "youtube") y cambia {youtube} por la URL
+de youtube.json, que deja mexico/youtube/subir_short.py al subir. Sin youtube.json no escribe nada (el vídeo no se subió).
+Solo Facebook: Instagram necesita un vídeo vertical o una imagen, y para eso está el Short.
+"""
+import json, os, sys
+
+ruta, destino = sys.argv[1], sys.argv[2]
+d = json.load(open(ruta, encoding="utf-8"))
+res = os.path.join(os.path.dirname(ruta), "youtube.json")
+if not os.path.exists(res):
+    sys.exit(f"No hay {res}: el vídeo no se subió a YouTube, no se publica en Facebook.")
+yres = json.load(open(res)); url = yres["url"]
+if yres.get("privacy") != "public":
+    sys.exit(f"El vídeo quedó {yres.get('privacy')} en YouTube (no público): no se publica el enlace en Facebook.")
+yt = d.get("youtube") or {}
+texto = ((d.get("redes") or {}).get("facebook") or (yt.get("title", "") + "\n\n▶️ {youtube}")).strip()
+texto = texto.replace("{youtube}", url) if "{youtube}" in texto else texto + f"\n\n▶️ {url}"
+os.makedirs(destino, exist_ok=True)
+archivo = os.path.join(destino, "post-facebook.txt")
+if not os.path.exists(archivo):
+    open(archivo, "w", encoding="utf-8").write(texto + "\n")
+print(f"{archivo}: {len(texto)} caracteres, enlace {url}")

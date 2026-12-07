@@ -1,6 +1,8 @@
-"""Sube un Short de AI Acciones México como PRIVADO y marcado como contenido sintético (presentador virtual Mateo).
-uso: python3 mexico/youtube/subir_short.py mexico/shorts/<id>/short.json
-Título, descripción y etiquetas salen de la clave "youtube" del JSON. Credenciales: YT_MX_CLIENT_ID, YT_MX_CLIENT_SECRET,
+"""Sube un Short o un vídeo horizontal de AI Acciones México, marcado como contenido sintético (presentador virtual Mateo).
+uso: python3 mexico/youtube/subir_short.py mexico/shorts/<id>/short.json   (o mexico/videos/<id>/video.json)
+Título, descripción y etiquetas salen de la clave "youtube" del JSON; "privacy" (private/unlisted/public) es opcional
+y por defecto private. Si hay miniatura.png junto al JSON se pone como miniatura. Deja youtube.json (videoId, URL y
+privacidad real) junto al JSON. Credenciales: YT_MX_CLIENT_ID, YT_MX_CLIENT_SECRET,
 YT_MX_REFRESH_TOKEN. Solo biblioteca estándar; no imprime ningún secreto."""
 import json, os, sys, urllib.error, urllib.parse, urllib.request
 
@@ -39,7 +41,7 @@ if not canal(t):
 cuerpo = json.dumps({
     "snippet": {"title": Y["title"][:100], "description": Y["description"], "tags": Y.get("tags", []),
                 "categoryId": "27", "defaultLanguage": "es-419", "defaultAudioLanguage": "es-419"},
-    "status": {"privacyStatus": "private", "selfDeclaredMadeForKids": False, "containsSyntheticMedia": True},
+    "status": {"privacyStatus": Y.get("privacy", "private"), "selfDeclaredMadeForKids": False, "containsSyntheticMedia": True},
 }).encode()
 cab, _ = pedir(f"{API}/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status", cuerpo,
                {"Authorization": f"Bearer {t}", "Content-Type": "application/json; charset=UTF-8",
@@ -47,8 +49,23 @@ cab, _ = pedir(f"{API}/upload/youtube/v3/videos?uploadType=resumable&part=snippe
 destino = cab.get("Location") or cab.get("location")
 with open(video, "rb") as f:
     _, r = pedir(destino, f.read(), {"Content-Type": "video/mp4"}, "PUT")
-v = json.loads(r); st = v.get("status", {})
-print(f"Vídeo subido: https://youtube.com/shorts/{v['id']} (privacidad {st.get('privacyStatus')}, "
-      f"contenido sintético {st.get('containsSyntheticMedia')})")
+v = json.loads(r); st = v.get("status", {}); vid = v["id"]
+corto = S.get("formato", "short" if "shorts" in spec else "video") == "short"
+url = f"https://youtube.com/shorts/{vid}" if corto else f"https://www.youtube.com/watch?v={vid}"
+mini_res = "no"
+mini = os.path.join(os.path.dirname(spec), "miniatura.png")
+if os.path.exists(mini):
+    req = urllib.request.Request(f"{API}/upload/youtube/v3/thumbnails/set?videoId={vid}", open(mini, "rb").read(),
+                                 {"Authorization": f"Bearer {t}", "Content-Type": "image/png"})
+    try:
+        urllib.request.urlopen(req, timeout=120); mini_res = "si"
+    except urllib.error.HTTPError as e:
+        # Las miniaturas propias requieren canal verificado; el vídeo queda subido igual.
+        mini_res = f"error {e.code}: {e.read().decode('utf-8', 'replace')[:300]}"
+# YouTube deja en privado los vídeos de proyectos de API sin auditar: se informa la privacidad real.
+json.dump({"videoId": vid, "url": url, "privacy": st.get("privacyStatus"), "miniatura": mini_res},
+          open(os.path.join(os.path.dirname(spec), "youtube.json"), "w"), indent=1)
+print(f"Vídeo subido: {url} (privacidad pedida {Y.get('privacy', 'private')}, real {st.get('privacyStatus')}, "
+      f"contenido sintético {st.get('containsSyntheticMedia')}, miniatura {mini_res})")
 with open(os.environ.get("GITHUB_STEP_SUMMARY", os.devnull), "a") as f:
-    f.write(f"Short subido como privado: https://youtube.com/shorts/{v['id']}\n")
+    f.write(f"Subido: {url} (privacidad {st.get('privacyStatus')}, miniatura {mini_res})\n")

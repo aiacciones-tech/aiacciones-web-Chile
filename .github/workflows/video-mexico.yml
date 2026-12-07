@@ -1,0 +1,83 @@
+# Vídeo horizontal de AI Acciones México presentado por Mateo (presentador virtual con IA, voz es-MX-JorgeNeural).
+# Genera la voz (aquí, porque el contenedor de Claude no llega al servicio de voz), renderiza vídeo y miniatura y los sube a
+# YouTube con containsSyntheticMedia y la privacidad de "youtube"."privacy" del JSON (por defecto privado).
+# Con redes=si publica además en la página de Facebook un post con el enlace del vídeo (Buffer de México).
+# Entrada: mexico/videos/<id>/video.json. El mp4 y la miniatura quedan como artefacto del run.
+name: Vídeo (México)
+concurrency: youtube-mexico
+on:
+  workflow_dispatch:
+    inputs:
+      id:
+        description: "Carpeta mexico/videos/<id>"
+        required: true
+      subir:
+        description: "si = subir a YouTube; no = solo renderizar"
+        default: si
+      redes:
+        description: "si = post en Facebook con el enlace del vídeo (Buffer de México); no = solo YouTube"
+        default: "no"
+permissions:
+  contents: write
+jobs:
+  video:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - name: Dependencias
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq fonts-inter > /dev/null || true
+          pip install -q -U edge-tts matplotlib numpy pillow imageio-ffmpeg
+      - name: Voz de Mateo y render
+        env:
+          ID: ${{ inputs.id }}
+        run: |
+          case "$ID" in *[!A-Za-z0-9_-]*|"") echo "id no válido"; exit 1;; esac
+          python3 mexico/shorts/voz_mx.py "mexico/videos/$ID/video.json"
+          python3 mexico/videos/make_video_mx.py "mexico/videos/$ID/video.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: video-${{ inputs.id }}
+          path: |
+            mexico/videos/${{ inputs.id }}/video.mp4
+            mexico/videos/${{ inputs.id }}/miniatura.png
+      - name: Subir a YouTube
+        if: inputs.subir == 'si'
+        env:
+          ID: ${{ inputs.id }}
+          YT_MX_CLIENT_ID: ${{ secrets.YT_MX_CLIENT_ID }}
+          YT_MX_CLIENT_SECRET: ${{ secrets.YT_MX_CLIENT_SECRET }}
+          YT_MX_REFRESH_TOKEN: ${{ secrets.YT_MX_REFRESH_TOKEN }}
+        run: python3 mexico/youtube/subir_short.py "mexico/videos/$ID/video.json"
+      - name: Post en Facebook con el enlace (Buffer)
+        # Los textos van a la rama redes-mexico; buffer-facebook.json queda ahí con el ID del post, así que relanzar no repite.
+        if: inputs.redes == 'si' && inputs.subir == 'si'
+        env:
+          ID: ${{ inputs.id }}
+          BUFFER_MX_TOKEN: ${{ secrets.BUFFER_MX_TOKEN }}
+          BUFFER_CANAL_FACEBOOK_MX: ${{ vars.BUFFER_CANAL_FACEBOOK_MX }}
+          BUFFER_CANAL_INSTAGRAM_MX: ${{ vars.BUFFER_CANAL_INSTAGRAM_MX }}
+        run: |
+          [ -n "$BUFFER_MX_TOKEN" ] || { echo "::error::Falta el secreto BUFFER_MX_TOKEN"; exit 1; }
+          git config --global user.name "aiacciones-bot"
+          git config --global user.email "aiacciones-bot@users.noreply.github.com"
+          if git fetch -q --depth=1 origin redes-mexico; then
+            git worktree add -q -B redes-mexico _redes FETCH_HEAD
+          else
+            git worktree add -q --orphan -b redes-mexico _redes
+          fi
+          D="mexico/videos/$ID"
+          mkdir -p "_redes/$D"
+          python3 mexico/buffer/textos_video.py "$D/video.json" "_redes/$D"
+          cp "$D/youtube.json" "_redes/$D/youtube.json"
+          cd _redes
+          git add "$D"
+          git diff --cached --quiet || { git commit -qm "Post de Facebook del vídeo de México $ID"; git push -q origin redes-mexico; }
+          BUFFER_COMMIT=$(git rev-parse HEAD) python3 ../mexico/buffer/buffer_mx.py publicar "$D" || FALLO=1
+          git add "$D"
+          if ! git diff --cached --quiet; then
+            git commit -qm "IDs de Buffer México $ID"
+            for i in 1 2 3; do git pull -q --rebase origin redes-mexico && git push -q origin redes-mexico && break; sleep 5; done
+          fi
+          [ -z "$FALLO" ]

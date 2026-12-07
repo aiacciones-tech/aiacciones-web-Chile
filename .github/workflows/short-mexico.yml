@@ -10,10 +10,13 @@ on:
         description: "Carpeta mexico/shorts/<id>"
         required: true
       subir:
-        description: "si = subir a YouTube como privado; no = solo renderizar"
+        description: "si = subir a YouTube (privado salvo que el JSON diga otra cosa); no = solo renderizar"
         default: si
+      redes:
+        description: "si = publicar también como Reel en Facebook e Instagram (Buffer de México); no = solo YouTube"
+        default: "no"
 permissions:
-  contents: read
+  contents: write
 jobs:
   short:
     runs-on: ubuntu-latest
@@ -34,7 +37,7 @@ jobs:
         with:
           name: short-${{ inputs.id }}
           path: mexico/shorts/${{ inputs.id }}/short.mp4
-      - name: Subir a YouTube (privado)
+      - name: Subir a YouTube (privacidad de "youtube"."privacy", por defecto privado)
         if: inputs.subir == 'si'
         env:
           ID: ${{ inputs.id }}
@@ -42,3 +45,35 @@ jobs:
           YT_MX_CLIENT_SECRET: ${{ secrets.YT_MX_CLIENT_SECRET }}
           YT_MX_REFRESH_TOKEN: ${{ secrets.YT_MX_REFRESH_TOKEN }}
         run: python3 mexico/youtube/subir_short.py "mexico/shorts/$ID/short.json"
+      - name: Reels en Facebook e Instagram (Buffer)
+        # El mp4 y los textos van a la rama redes-mexico (no a main) para que Buffer los descargue por raw.githubusercontent.com;
+        # buffer-<red>.json queda ahí con el ID de cada post, así que relanzar no repite.
+        if: inputs.redes == 'si'
+        env:
+          ID: ${{ inputs.id }}
+          BUFFER_MX_TOKEN: ${{ secrets.BUFFER_MX_TOKEN }}
+          BUFFER_CANAL_FACEBOOK_MX: ${{ vars.BUFFER_CANAL_FACEBOOK_MX }}
+          BUFFER_CANAL_INSTAGRAM_MX: ${{ vars.BUFFER_CANAL_INSTAGRAM_MX }}
+        run: |
+          [ -n "$BUFFER_MX_TOKEN" ] || { echo "::error::Falta el secreto BUFFER_MX_TOKEN"; exit 1; }
+          git config --global user.name "aiacciones-bot"
+          git config --global user.email "aiacciones-bot@users.noreply.github.com"
+          if git fetch -q --depth=1 origin redes-mexico; then
+            git worktree add -q -B redes-mexico _redes FETCH_HEAD
+          else
+            git worktree add -q --orphan -b redes-mexico _redes
+          fi
+          D="mexico/shorts/$ID"
+          mkdir -p "_redes/$D"
+          cp "$D/short.mp4" "_redes/$D/video.mp4"
+          python3 mexico/buffer/textos_short.py "$D/short.json" "_redes/$D"
+          cd _redes
+          git add "$D"
+          git diff --cached --quiet || { git commit -qm "Reel de México $ID"; git push -q origin redes-mexico; }
+          BUFFER_COMMIT=$(git rev-parse HEAD) python3 ../mexico/buffer/buffer_mx.py publicar "$D" || FALLO=1
+          git add "$D"
+          if ! git diff --cached --quiet; then
+            git commit -qm "IDs de Buffer México $ID"
+            for i in 1 2 3; do git pull -q --rebase origin redes-mexico && git push -q origin redes-mexico && break; sleep 5; done
+          fi
+          [ -z "$FALLO" ]
