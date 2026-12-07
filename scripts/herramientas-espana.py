@@ -4,7 +4,7 @@ Regla permanente de Daniel (6-dic-2026): todos los vídeos de España llevan esa
 reciben al encolar (espana/enlaces_cola.py); este script arregla los antiguos y, como corre cada día, cualquiera que se haya escapado.
 
 Cuota de la API: cada cambio de vídeo cuesta 50 unidades (de 10.000 al día, compartidas con las subidas, que cuestan 1.600).
-Por eso corre a las 07:45 UTC, después del segundo Short (07:30 UTC) y antes de que la cuota se reinicie (08:00 UTC), y gasta como
+Por eso corre a las 05:17 UTC, antes de que la cuota se reinicie (08:00 UTC; GitHub puede retrasar el cron), y gasta como
 máximo LIMITE cambios. Si YouTube dice que se acabó la cuota, para sin error y sigue al día siguiente.
 
   python3 scripts/herramientas-espana.py probar          # cuenta cuántos faltan y muestra un ejemplo, sin cambiar nada

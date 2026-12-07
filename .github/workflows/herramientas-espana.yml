@@ -1,11 +1,11 @@
 # Enlace a aiacciones.es/herramientas/ en los vídeos ya publicados de @AIAccionesEspaña (regla de Daniel, 6-dic-2026).
-# Cada día a las 07:45 UTC (antes del reinicio de la cuota de YouTube a las 08:00 UTC) arregla hasta 80 vídeos; cuando ya
+# Cada día a las 05:17 UTC (GitHub retrasa los cron hasta horas; así suele caer antes del reinicio de la cuota a las 08:00 UTC) arregla hasta 80 vídeos; cuando ya
 # están todos, solo comprueba (unas pocas unidades de cuota). Ver scripts/herramientas-espana.py.
 name: Enlace a herramientas en vídeos publicados (España)
 concurrency: herramientas-espana
 on:
   schedule:
-    - cron: '45 7 * * *'
+    - cron: '17 5 * * *'
   workflow_dispatch:
     inputs:
       modo:
