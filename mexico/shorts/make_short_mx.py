@@ -92,7 +92,7 @@ def s_kpis(e, t):
     for i, (big, lab, c) in enumerate(e["items"]):
         b = ease((t - i * 0.15) / 0.4); y = 0.59 - i * 0.13
         f.text(0.07, y, big, color=col(c), fontsize=104, weight="bold", alpha=b)
-        f.text(0.46, y + 0.008, lab, color=FG, fontsize=34, alpha=b, linespacing=1.3)
+        f.text(0.51, y + 0.008, lab, color=FG, fontsize=34, alpha=b, linespacing=1.3)
     if e.get("nota"): f.text(0.07, 0.315, e["nota"], color=MUTED, fontsize=30, alpha=ease((t - 0.4) / 0.5))
     mateo(f, ease(t / 0.4))
     return with_logo(to_arr(f))

@@ -10,7 +10,7 @@ on:
         description: "Carpeta mexico/shorts/<id>"
         required: true
       subir:
-        description: "si = subir a YouTube como privado; no = solo renderizar"
+        description: "si = subir a YouTube (privado salvo que el JSON diga otra cosa); no = solo renderizar"
         default: si
       redes:
         description: "si = publicar también como Reel en Facebook e Instagram (Buffer de México); no = solo YouTube"
@@ -37,7 +37,7 @@ jobs:
         with:
           name: short-${{ inputs.id }}
           path: mexico/shorts/${{ inputs.id }}/short.mp4
-      - name: Subir a YouTube (privado)
+      - name: Subir a YouTube (privacidad de "youtube"."privacy", por defecto privado)
         if: inputs.subir == 'si'
         env:
           ID: ${{ inputs.id }}
