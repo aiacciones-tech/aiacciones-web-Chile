@@ -1,0 +1,59 @@
+# Buffer de AI Acciones México (página de Facebook). modo=verificar solo prueba la clave y lista los canales;
+# modo=publicar manda <carpeta>/post-facebook.txt y post-instagram.txt (con imagen.png o video.mp4) a Facebook e Instagram, una vez.
+# La clave se toma del primer secreto que exista: BUFFER_MX_TOKEN, BUFFER_API_KEY_MX, BUFFER_ACCESS_TOKEN_MX,
+# BUFFER_MX, BUFFER_API_KEY_MEXICO, BUFFER_ACCESS_TOKEN_MEXICO.
+name: Buffer (México)
+concurrency: buffer-mexico
+on:
+  workflow_dispatch:
+    inputs:
+      modo:
+        description: "verificar (solo lectura) o publicar"
+        default: verificar
+      carpeta:
+        description: "Carpeta con post-facebook.txt (solo para publicar)"
+        default: mexico/buffer/bienvenida
+permissions:
+  contents: write
+jobs:
+  buffer:
+    runs-on: ubuntu-latest
+    env:
+      BUFFER_MX_TOKEN: ${{ secrets.BUFFER_MX_TOKEN || secrets.BUFFER_API_KEY_MX || secrets.BUFFER_ACCESS_TOKEN_MX || secrets.BUFFER_MX || secrets.BUFFER_API_KEY_MEXICO || secrets.BUFFER_ACCESS_TOKEN_MEXICO }}
+      BUFFER_CANAL_FACEBOOK_MX: ${{ vars.BUFFER_CANAL_FACEBOOK_MX }}
+      BUFFER_CANAL_INSTAGRAM_MX: ${{ vars.BUFFER_CANAL_INSTAGRAM_MX }}
+    steps:
+      - name: Qué secreto hay
+        env:
+          A: ${{ secrets.BUFFER_MX_TOKEN != '' }}
+          B: ${{ secrets.BUFFER_API_KEY_MX != '' }}
+          C: ${{ secrets.BUFFER_ACCESS_TOKEN_MX != '' }}
+          D: ${{ secrets.BUFFER_MX != '' }}
+          E: ${{ secrets.BUFFER_API_KEY_MEXICO != '' }}
+          F: ${{ secrets.BUFFER_ACCESS_TOKEN_MEXICO != '' }}
+        run: |
+          echo "BUFFER_MX_TOKEN=$A BUFFER_API_KEY_MX=$B BUFFER_ACCESS_TOKEN_MX=$C BUFFER_MX=$D BUFFER_API_KEY_MEXICO=$E BUFFER_ACCESS_TOKEN_MEXICO=$F"
+          [ -n "$BUFFER_MX_TOKEN" ] || { echo "::error::No hay secreto de Buffer para México (se espera BUFFER_MX_TOKEN)."; exit 1; }
+      - uses: actions/checkout@v4
+      - name: Verificar clave y canales
+        run: python3 mexico/buffer/buffer_mx.py verificar
+      - name: Publicar
+        if: inputs.modo == 'publicar'
+        env:
+          CARPETA: ${{ inputs.carpeta }}
+        run: |
+          case "$CARPETA" in mexico/buffer/*) ;; *) echo "carpeta no válida"; exit 1;; esac
+          case "$CARPETA" in *..*) echo "carpeta no válida"; exit 1;; esac
+          python3 mexico/buffer/buffer_mx.py publicar "$CARPETA"
+      - name: Guardar ID del post
+        if: always() && inputs.modo == 'publicar'
+        env:
+          CARPETA: ${{ inputs.carpeta }}
+        run: |
+          git config user.name "aiacciones-bot"
+          git config user.email "aiacciones-bot@users.noreply.github.com"
+          git add "$CARPETA"
+          git diff --cached --quiet && exit 0
+          git commit -m "ID de Buffer México $(date -u +%F)"
+          for i in 1 2 3; do git pull --rebase -q && git push && exit 0; sleep 5; done
+          exit 1

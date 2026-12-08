@@ -7,7 +7,7 @@
 Es la red de seguridad de los videos nuevos: la subida corre con la copia de scripts/youtube.py de la rama youtube-cola, que no
 la agrega. Corre varias veces al día (herramientas-yt-chile.yml).
 
-Token YT_EDIT_REFRESH_TOKEN (youtube.force-ssl). Sin él solo cuenta lo pendiente con el de estadísticas (solo lectura).
+Token YT_EDIT_REFRESH_TOKEN o YT_CL_COMENTARIOS_REFRESH_TOKEN (youtube.force-ssl; el workflow pasa el que exista). Sin él solo cuenta lo pendiente con el de estadísticas (solo lectura).
 Cuota: editar o comentar cuesta 50 unidades. MAXIMO = ediciones de descripción por corrida (los comentarios no cuentan).
 """
 import json, os, sys, urllib.error, urllib.parse, urllib.request
@@ -64,11 +64,17 @@ def main():
     if edit and not puede:
         sys.exit(f"El token YT_EDIT_REFRESH_TOKEN no tiene youtube.force-ssl (tiene: {scope}). Rehacer el paso del Playground.")
     cab = {"Authorization": f"Bearer {t}"}
-    canal = pedir(f"{API}/channels?part=contentDetails,snippet&mine=true", cab=cab)["items"][0]
+    r = pedir(f"{API}/channels?part=contentDetails,snippet&mine=true", cab=cab)
+    if "error" in r:
+        print(f"YouTube no respondió (¿cuota agotada?): {r['error'][:200]}. Se reintenta en la próxima corrida.")
+        return
+    canal = r["items"][0]
     lista = canal["contentDetails"]["relatedPlaylists"]["uploads"]
     ids, pagina = [], ""
     while True:
         r = pedir(f"{API}/playlistItems?part=contentDetails&maxResults=50&playlistId={lista}" + (f"&pageToken={pagina}" if pagina else ""), cab=cab)
+        if "error" in r:
+            print(f"Lista incompleta ({r['error'][:120]}): se reintenta en la próxima corrida."); return
         ids += [i["contentDetails"]["videoId"] for i in r.get("items", [])]
         pagina = r.get("nextPageToken")
         if not pagina:
@@ -114,7 +120,7 @@ def main():
                   cab | {"Content-Type": "application/json; charset=UTF-8"}, "PUT")
         if "error" in r:
             print(f"- error al editar {v['id']}: {r['error'][:200]}")
-            if "quota" in r["error"].lower():
+            if "quota" in r["error"].lower() or "403" in r["error"][:9]:
                 break
             continue
         hechos += 1

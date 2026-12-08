@@ -70,8 +70,8 @@
   resumen semanal los jueves; títulos con gancho, sin la fecha al inicio; listas automáticas (`listas-qatar.yml`). Antes del diario de Qatar lee
   `qatar/diario/CLAUDE.md`: prevalece sobre el texto de su tarea programada y sobre el README donde difieran.
 - **AIAcciones Chile, herramientas de afiliado en los videos (6-dic-2026, Daniel, permanente):** en los videos de resultados, el diario IPSA y la serie
-  fundamental, una frase breve en la narración y una nota discreta en pantalla nombrando la herramienta usada, SOLO TradingView o Stock Analysis y solo
-  si el dato salió de ahí; nunca en tono de recomendación. Descripción con la línea de `aiacciones.cl/herramientas/` con UTM. Lee
+  fundamental, una frase breve AL FINAL de la locución de los videos largos («…tienes el enlace en la descripción») y una nota discreta en pantalla;
+  en los Shorts solo texto en pantalla, sin voz. SOLO TradingView o Stock Analysis y solo si el dato salió de ahí; nunca en tono de recomendación. Descripción con la línea de `aiacciones.cl/herramientas/` con UTM. Lee
   `herramientas-yt/mencion-herramientas.md`: prevalece sobre el texto de las tareas programadas de Chile. El comentario con el enlace lo publica solo
   `herramientas-yt-chile.yml` (la API no permite fijarlo).
 - **AI Stocks UAE, vídeo diario (`eau/diario/`), crecimiento (6-dic-2026, Daniel):** conclusión en la primera frase, cifra clave en el título del Short,

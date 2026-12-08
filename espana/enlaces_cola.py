@@ -16,19 +16,24 @@ import json, os, re, sys
 
 YT = "https://www.youtube.com/"
 HERRAMIENTAS = "🛠️ Herramientas que usamos (con enlaces de afiliado): https://aiacciones.es/herramientas/?utm_source=youtube&utm_medium=descripcion&utm_campaign=herramientas"
+# Si la descripción va justa, versión corta (sin UTM): mejor eso que no poner el enlace.
+HERRAMIENTAS_CORTA = "🛠️ Herramientas (enlaces de afiliado): https://aiacciones.es/herramientas/"
 MARGEN = 180  # bytes para los {video:...} que resuelve scripts/youtube.py al subir
 
 
 def con_herramientas(texto, margen=MARGEN):
     """Pone la línea de HERRAMIENTAS después del primer párrafo (o de la primera línea si no hay párrafos), si no está y si cabe.
     margen: bytes reservados para los {video:...} sin resolver (0 para vídeos ya publicados)."""
-    if "aiacciones.es/herramientas" in texto or len(texto.encode()) + len(HERRAMIENTAS.encode()) + 2 + margen > 5000:
+    if "aiacciones.es/herramientas" in texto:
+        return texto
+    linea = next((x for x in (HERRAMIENTAS, HERRAMIENTAS_CORTA) if len(texto.encode()) + len(x.encode()) + 2 + margen <= 5000), None)
+    if not linea:
         return texto
     cab, sep, resto = texto.partition("\n\n")
     if not sep:
         cab, sep, resto = texto.partition("\n")
         sep = "\n" if sep else ""
-    return f"{cab}\n{HERRAMIENTAS}{sep}{resto}" if sep else f"{texto.rstrip()}\n{HERRAMIENTAS}"
+    return f"{cab}\n{linea}{sep}{resto}" if sep else f"{texto.rstrip()}\n{linea}"
 
 
 def resolver(texto, cola, slug):

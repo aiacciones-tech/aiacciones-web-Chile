@@ -1,0 +1,168 @@
+{
+ "fecha": "2026-12-07",
+ "titular": "Tesla −10,4 %: Fusion mit SpaceX geplatzt",
+ "nombres": {
+  "COIN": "Coinbase",
+  "SNDK": "Sandisk"
+ },
+ "ticker": [
+  "S&P 500 −1,02 %, Nasdaq 100 −1,64 %",
+  "Tesla −10,36 %: Fusion mit SpaceX abgesagt",
+  "Nvidia −5,72 %: Quartalsbericht verspätet",
+  "Meta +3,98 % gegen den Trend",
+  "VIX +7 % auf 23,25",
+  "Mittwoch: Fed-Zinsentscheid"
+ ],
+ "voz": {
+  "s_gancho": "Tesla minus 10 Prozent an einem Tag: Die Fusion mit SpaceX ist geplatzt. Und Nvidia verliert fast 6 Prozent. Was dahintersteckt, in fünf Minuten.",
+  "s_title": "Willkommen zum Tagesbericht von Wall Street auf Deutsch, Sitzung vom Montag, 7. Dezember. Das Fazit: Schlechte Nachrichten von Tesla und Nvidia drückten die Technologiewerte, und fast drei von vier Aktien im S&P 500 fielen.",
+  "s_indices": "Der S&P 500 verlor 1,02 Prozent auf 7.222,54 Punkte. Der Nasdaq 100 fiel um 1,64 Prozent, der Dow Jones um 0,67 Prozent. Der Russell 2000 gab sogar 1,72 Prozent ab. Im S&P 500 fielen 363 Werte, nur 131 stiegen, berechnet.",
+  "s_grandes": "Nvidia und Tesla bremsten am stärksten. Microsoft, Apple und Alphabet stiegen dagegen leicht, Meta um 4 Prozent. Im Dow Jones kosteten Caterpillar rund 135 und Goldman Sachs rund 107 Punkte, berechnet.",
+  "s_news": "Was bewegte den Markt? Erstens: Laut Motley Fool beendeten Tesla und SpaceX ihre monatelangen Fusionsgespräche, wegen Uneinigkeit über die Bewertung. Zweitens: Nvidia hat laut Motley Fool seinen Quartalsbericht an die Börsenaufsicht SEC verschoben und wesentliche Schwächen in der internen Finanzkontrolle gemeldet. Frühere Abschlüsse müssen laut dem Unternehmen voraussichtlich nicht korrigiert werden. Drittens: Laut Motley Fool fiel die Anthropic-Aktie um 8 Prozent, nachdem Chef Dario Amodei eine langsamere KI-Entwicklung gefordert hatte.",
+  "s_sectores": "Alle sechs großen Sektoren schlossen im Minus. Technologie verlor 2,23 Prozent, Industrie 2,19 und zyklischer Konsum 2,18 Prozent. Am stabilsten hielt sich Gesundheit, praktisch unverändert.",
+  "s_macro": "Die Rendite der 10-jährigen US-Staatsanleihe fiel leicht auf 5,00 Prozent. Der VIX stieg um gut 7 Prozent auf 23,25 Punkte. Der US-Ölpreis WTI verlor 2,2 Prozent auf 81,24 Dollar. Für Anleger im Euroraum: Der Euro blieb fast unverändert bei 1,0868 Dollar, deshalb fiel der S&P 500 auch in Euro gerechnet um 1,0 Prozent, berechnet. Der DAX verlor gestern 0,45 Prozent. Xetra öffnet heute um 9 Uhr.",
+  "s_tech_spx": "Charttechnik: Der S&P 500 liegt jetzt 2 Prozent unter seiner 200-Tage-Linie bei rund 7.369 Punkten und 1,7 Prozent unter der 20-Tage-Linie. Der RSI fiel auf 42, nahe dem neutralen Bereich. Das Tagestief lag bei 7.201 Punkten.",
+  "s_esc_spx": "Positiv wäre ein Schluss über der 20-Tage-Linie bei rund 7.350 Punkten. Negativ würde ein Schluss unter dem Tief von gestern bei 7.201 den Blick auf das Tief vom 20. November bei rund 6.883 lenken. Das sind Bedingungen, keine Prognosen.",
+  "s_tech_ndx": "Der Nasdaq 100 liegt 6,1 Prozent unter seiner 200-Tage-Linie und 2,3 Prozent unter der 20-Tage-Linie. Der RSI liegt bei 42. Das Volumen lag 14 Prozent unter dem Zehn-Tage-Schnitt.",
+  "s_esc_ndx": "Für den Nasdaq 100 wäre ein Schluss über der 20-Tage-Linie bei rund 27.088 Punkten positiv. Unter dem Tief von gestern bei 26.343 rückt das Tief vom 20. November bei 24.910 in den Blick.",
+  "s_agenda": "New York öffnet heute um 15:30 Uhr unserer Zeit. Am Mittwoch entscheidet die Fed um 20 Uhr deutscher Zeit über den Leitzins, und Broadcom legt Zahlen vor. Am Donnerstag folgen die Verbraucherpreise und Costco.",
+  "s_fin": "Unser Fazit: Ein breiter Rückschlag, ausgelöst von Tesla und Nvidia, vor der Fed-Sitzung am Mittwoch. Folgen Sie uns kostenlos auf Telegram, der Link steht in der Beschreibung. Keine Anlageberatung. Text, Stimme und Grafiken sind mit KI erstellt. Bis morgen früh."
+ },
+ "indices": {
+  "titulo": "S&P 500 −1,02 %, Nasdaq 100 −1,64 %, Dow −0,67 %"
+ },
+ "grandes": {
+  "titulo": "Nvidia −5,7 %, Meta +4,0 % · Caterpillar kostet 135 Punkte"
+ },
+ "noticias": {
+  "titulo": "Tesla-Fusion geplatzt, Nvidia-Bericht verspätet",
+  "fuente": "Quellen: Motley Fool (7. Dezember 2026).",
+  "items": [
+   [
+    "Tesla/SpaceX",
+    "Fusionsgespräche beendet: Streit um Bewertung"
+   ],
+   [
+    "Nvidia",
+    "10-Q verschoben, Schwächen in interner Kontrolle"
+   ],
+   [
+    "Anthropic",
+    "−8 %: Amodei fordert langsamere KI-Entwicklung"
+   ],
+   [
+    "Meta",
+    "+4 %: KI-App Muse startet in Europa"
+   ]
+  ]
+ },
+ "sectores": {
+  "titulo": "Alle Sektoren im Minus · Technologie −2,2 %",
+  "items": [
+   [
+    "Am stabilsten",
+    "Gesundheit −0,02 %; Finanzen −0,35 %",
+    "teal"
+   ],
+   [
+    "Am schwächsten",
+    "Technologie −2,23 %; Industrie −2,19 %; Konsum −2,18 %",
+    "neg"
+   ]
+  ]
+ },
+ "acciones": [
+  {
+   "ticker": "TSLA",
+   "noticia": "Tesla und SpaceX beenden Fusionsgespräche wegen Uneinigkeit über die Bewertung (Motley Fool).",
+   "lectura": "Volumen doppelt so hoch wie im Schnitt.",
+   "fuente": "Kurs und Volumen: TradingView. Meldung: Motley Fool (7. Dezember 2026).",
+   "voz": "Die erste Aktie: Tesla. Minus 10,36 Prozent auf 368,12 Dollar, umgerechnet rund 339 Euro. Laut Motley Fool scheiterte die Fusion mit SpaceX an der Bewertung. Die SpaceX-Aktie selbst verlor nur knapp 3 Prozent."
+  },
+  {
+   "ticker": "NVDA",
+   "noticia": "Quartalsbericht (10-Q) verschoben; wesentliche Schwächen in der internen Finanzkontrolle gemeldet (Motley Fool).",
+   "lectura": "Citigroup senkt Kursziel (Motley Fool).",
+   "fuente": "Kurs und Volumen: TradingView. Meldung: Motley Fool (7. Dezember 2026).",
+   "voz": "Nvidia fiel um 5,72 Prozent auf 130,87 Dollar. Der Konzern verschob seinen Quartalsbericht und meldete Schwächen in der internen Kontrolle. Die letzten Zahlen erklären wir in unserer Serie «Die Wall-Street-Giganten»."
+  },
+  {
+   "ticker": "META",
+   "noticia": "KI-App Muse startet in Europa (Motley Fool).",
+   "lectura": "Stärkster Wert unter den Tech-Riesen.",
+   "fuente": "Kurs und Volumen: TradingView. Meldung: Motley Fool (7. Dezember 2026).",
+   "voz": "Meta stieg gegen den Trend um 3,98 Prozent auf 650,60 Dollar. Laut Motley Fool half der Start der KI-App Muse in Europa."
+  },
+  {
+   "ticker": "SNDK",
+   "noticia": "Keine konkrete Meldung in der Presse gefunden.",
+   "lectura": "Schwächster Wert im S&P 500.",
+   "fuente": "Kurs und Volumen: TradingView (7. Dezember 2026).",
+   "voz": "Sandisk war mit minus 11,35 Prozent der schwächste Wert im S&P 500. Eine konkrete Meldung fanden wir nicht; die Aktie hatte sich zuvor stark erholt."
+  },
+  {
+   "ticker": "COIN",
+   "noticia": "Keine konkrete Meldung in der Presse gefunden.",
+   "lectura": "Bester Wert im S&P 500.",
+   "fuente": "Kurs und Volumen: TradingView (7. Dezember 2026).",
+   "voz": "Coinbase stieg um 7,92 Prozent auf 98,55 Dollar, der beste Wert im S&P 500. Eine konkrete Meldung fanden wir nicht. In der Vorwoche war die Aktie nach dem Bitcoin-Absturz deutlich gefallen."
+  }
+ ],
+ "macro": {
+  "titulo": "VIX 23,25 · Rendite 5,00 % · Öl −2,2 %",
+  "items": {
+   "TVC:US10Y": "Rendite leicht tiefer",
+   "TVC:DXY": "Dollar schwächer",
+   "TVC:VIX": "Volatilität steigt",
+   "TVC:USOIL": "Ölpreis fällt",
+   "TVC:GOLD": "Gold leicht tiefer"
+  },
+  "europa": "DAX −0,45 %, Euro Stoxx 50 −0,21 %: Xetra öffnet heute um 9:00 Uhr."
+ },
+ "tecnico": {
+  "spx": {
+   "titulo": "2,0 % unter der 200-Tage-Linie, RSI 42",
+   "rsi_txt": "neutral",
+   "leyenda": "lower left"
+  },
+  "ndx": {
+   "titulo": "6,1 % unter der 200-Tage-Linie, RSI 42",
+   "rsi_txt": "neutral",
+   "leyenda": "lower left"
+  }
+ },
+ "agenda": {
+  "titulo": "Mittwoch: Fed · Donnerstag: Verbraucherpreise",
+  "fuente": "Quellen: Fed-Kalender, BLS-Kalender; Termine der Quartalszahlen: TradingView; NYSE-Handelskalender. Deutsche Zeit berechnet.",
+  "filas": [
+   [
+    "2026-12-09",
+    "Fed-Zinsentscheid",
+    "14:00",
+    "geplant"
+   ],
+   [
+    "2026-12-09",
+    "Broadcom: Quartalszahlen",
+    "",
+    "geplant"
+   ],
+   [
+    "2026-12-10",
+    "Verbraucherpreise November",
+    "08:30",
+    "geplant"
+   ],
+   [
+    "2026-12-10",
+    "Costco: Quartalszahlen",
+    "",
+    "geplant"
+   ]
+  ]
+ },
+ "fin": {
+  "titular": "Tesla −10,4 %: Fusion mit SpaceX geplatzt",
+  "fuentes": "TradingView, Motley Fool"
+ }
+}

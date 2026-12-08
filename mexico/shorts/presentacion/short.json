@@ -1,0 +1,32 @@
+{
+  "empresa": "AI Acciones México",
+  "periodo": "Bienvenida",
+  "out": "short.mp4",
+  "voz": "es-MX-JorgeNeural",
+  "rate": "+5%",
+  "fuente": "Contenido educativo. Cifras de reportes oficiales de las emisoras.",
+  "escenas": [
+    {"tipo": "titulo", "kicker": "Bienvenida · BMV y BIVA",
+     "titulo": "La Bolsa Mexicana,\ncon datos", "big": "1 min", "color": "oro", "big_label": "por empresa, en un Short",
+     "pregunta": "Esto es lo que vas a ver aquí",
+     "voz": "Soy Mateo, presentador con IA de AI Acciones México. Aquí te explico la Bolsa Mexicana con datos, empresa por empresa, en menos de un minuto."},
+    {"tipo": "kpis", "n": 1, "label": "Qué vas a ver",
+     "items": [["3T", "resultados de cada\ntrimestre", "verde"], ["IPC", "las empresas que más\npesan en el índice", "oro"]],
+     "voz": "Vas a ver los resultados de cada trimestre de las empresas de la Bolsa, y las que más pesan en el índice IPC."},
+    {"tipo": "kpis", "n": 2, "label": "Cómo lo hacemos",
+     "items": [["100%", "cifras de reportes\noficiales", "verde"], ["0", "recomendaciones de\ncompra o venta", "rojo"]],
+     "voz": "Las cifras salen de los reportes oficiales. Y aquí no hay recomendaciones de compra o venta: solo datos y contexto."},
+    {"tipo": "fin", "nombre": "AI Acciones México", "titular": "Primer análisis:\nGrupo México.", "cta": "Suscríbete: más acciones BMV",
+     "voz": "Empezamos con Grupo México, la empresa más valiosa de la Bolsa. Suscríbete para no perdértelo."}
+  ],
+  "youtube": {
+    "privacy": "public",
+    "title": "La Bolsa Mexicana, explicada con datos en 1 minuto #Shorts",
+    "description": "Bienvenido a AI Acciones México: la Bolsa Mexicana explicada con datos, empresa por empresa.\n• Resultados de cada trimestre de las emisoras de la BMV y BIVA.\n• Las empresas que más pesan en el índice S&P/BMV IPC.\n• Cifras de reportes oficiales; sin recomendaciones de compra o venta.\n\nPresenta Mateo, el presentador virtual de AI Acciones México: es una inteligencia artificial; su voz es sintética y el análisis se revisa con las fuentes oficiales.\n\nContenido educativo. No es recomendación de inversión.\n\n#BolsaMexicana #BMV #BIVA #Acciones #Shorts",
+    "tags": ["AI Acciones México", "Bolsa Mexicana de Valores", "BMV", "BIVA", "IPC", "acciones mexicanas", "invertir en México"]
+  },
+  "redes": {
+    "facebook": "¡Bienvenido a AI Acciones México! 🇲🇽📈\n\nLa Bolsa Mexicana explicada con datos, empresa por empresa, en menos de un minuto. Lo presenta Mateo, nuestro presentador virtual con IA (voz sintética).\n\n✅ Resultados trimestrales de las emisoras de la BMV y BIVA\n✅ Las empresas que más pesan en el IPC\n✅ Cifras de reportes oficiales, sin recomendaciones\n\nSuscríbete en YouTube 👉 https://www.youtube.com/@aiaccionesmexico\n\nContenido educativo. No es recomendación de inversión.\n\n#BolsaMexicana #BMV #BIVA #IPC #Inversiones",
+    "instagram": "¡Bienvenido a AI Acciones México! 🇲🇽📈\n\nLa Bolsa Mexicana explicada con datos, empresa por empresa, en menos de un minuto. Lo presenta Mateo, nuestro presentador virtual con IA (voz sintética).\n\n✅ Resultados trimestrales de las emisoras de la BMV y BIVA\n✅ Las empresas que más pesan en el IPC\n✅ Cifras de reportes oficiales, sin recomendaciones\n\nMás en YouTube: @aiaccionesmexico (enlace en el perfil)\n\nContenido educativo. No es recomendación de inversión.\n\n#BolsaMexicana #BMV #BIVA #IPC #Inversiones #FinanzasPersonales"
+  }
+}
