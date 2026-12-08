@@ -1,0 +1,25 @@
+{
+ "slug": "guide-eg-05-main-vs-nomu",
+ "videoId": "Djm5LdYXqs0",
+ "que": "ambos",
+ "variantes": {
+  "A": {
+   "estilo": "guia",
+   "titulo": "الفرق بين السوق الموازي والرئيسي في السعودية: نمو مقابل تاسي بالأرقام"
+  },
+  "B": {
+   "estilo": "gancho",
+   "titulo": "من يحق له الاستثمار في نمو؟ الفرق بين السوق الموازية والرئيسية"
+  }
+ },
+ "orden": "BA",
+ "inicio": "2026-12-08",
+ "mostrada": "A",
+ "cambios": [
+  {
+   "variante": "A",
+   "utc": "2026-12-08T09:52:54+00:00"
+  }
+ ],
+ "dias": []
+}
