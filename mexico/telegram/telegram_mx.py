@@ -70,7 +70,11 @@ def verificar():
     print(f"Bot: @{bot['username']} ({bot['first_name']})")
     chat = llamar("getChat", {"chat_id": canal()})
     print(f"Canal: {chat.get('title')} (@{chat.get('username', '-')}, id {chat['id']})")
-    yo = llamar("getChatMember", {"chat_id": chat["id"], "user_id": bot["id"]})
+    try:
+        yo = llamar("getChatMember", {"chat_id": chat["id"], "user_id": bot["id"]})
+    except SystemExit as e:
+        # Telegram responde "member list is inaccessible" en algunos canales aunque el bot pueda publicar.
+        return print(f"Aviso: no se pudo comprobar si el bot es administrador ({e}). Se prueba al publicar.")
     if yo.get("status") not in ("administrator", "creator") or not yo.get("can_post_messages", yo["status"] == "creator"):
         sys.exit("El bot no es administrador del canal o no tiene permiso para publicar mensajes.")
     print("El bot es administrador y puede publicar.")
