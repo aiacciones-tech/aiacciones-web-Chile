@@ -14,187 +14,81 @@
    "id": "intro",
    "tipo": "portada",
    "capitulo": "La respuesta corta",
-   "kicker": "Grifols en 2026, en bolsa y en sus cuentas",
-   "respuesta": "Beneficio hasta septiembre: 390 M€ (+28,4 %)",
-   "sub": "En bolsa, 9,59 € el 4-dic: un 10,3 % menos que al cierre de 2025",
-   "voz": "Grifols cierra 2026 con dos historias distintas. En sus cuentas, el beneficio de los nueve primeros meses subió un 28,4 %, hasta 390 millones de euros. En bolsa, la acción cerró el 4 de diciembre en 9,59 euros: según nuestro cálculo, un 10,3 % menos que al cierre de 2025, después de caer más de un 14 % en las dos primeras sesiones de diciembre. Repasamos qué ha pasado, con fuentes. Es contenido informativo, no una recomendación de inversión."
+   "kicker": "Indra en 2026, en bolsa y en sus cuentas",
+   "respuesta": "En bolsa, un 35,7 % más que al cierre de 2025",
+   "sub": "65,86 € el 7-dic · cartera de pedidos de 22.165 M€ (+133 %)",
+   "voz": "Indra sube un 35,7 % en bolsa en 2026: cerró el 7 de diciembre en 65,86 euros, frente a 48,54 al cierre de 2025, según nuestro cálculo con datos de TradingView. Y su cartera de pedidos se ha más que duplicado, hasta 22.165 millones de euros. Ha sido un año de fuertes subidas y caídas. Repasamos qué ha pasado, con fuentes. Es contenido informativo, no una recomendación de inversión."
   },
   {
    "id": "anual",
    "tipo": "cifras",
    "capitulo": "El punto de partida: 2025",
-   "kicker": "Resultados de 2025, publicados el 26-feb-2026",
-   "titulo": "Más del doble de beneficio en 2025",
+   "kicker": "Resultados de 2025, publicados el 25-feb-2026",
+   "titulo": "Beneficio de 436 millones en 2025, un 57 % más",
    "cifras": [
-    [
-     "7.524 M€",
-     "Ingresos: +7 % a tipo de cambio constante",
-     "acc2"
-    ],
-    [
-     "402 M€",
-     "Beneficio neto: +156 %",
-     "acc"
-    ],
-    [
-     "1.825 M€",
-     "Ebitda ajustado",
-     "pur"
-    ],
-    [
-     "468 M€",
-     "Flujo de caja libre antes de adquisiciones: +201 M€",
-     "neg"
-    ]
+    ["5.457 M€", "Ingresos de 2025", "acc2"],
+    ["436 M€", "Beneficio neto: +57 %", "acc"],
+    ["517 M€", "Ebit (margen del 9,5 %)", "pur"],
+    ["0,30 €", "Dividendo por acción, pagado en julio (+20 %)", "neg"]
    ],
-   "fuente": "Fuente: resultados de 2025 de Grifols (26-feb-2026), grifols.com y Ara",
-   "voz": "Primero, el punto de partida. El 26 de febrero, Grifols presentó sus cuentas de 2025: ingresos de 7.524 millones de euros, un 7 % más a tipo de cambio constante, y un beneficio neto de 402 millones, un 156 % más que en 2024, es decir, más del doble. El ebitda ajustado, el resultado antes de intereses, impuestos y amortizaciones sin partidas puntuales, fue de 1.825 millones. Y el flujo de caja libre antes de adquisiciones subió en 201 millones, hasta 468."
+   "fuente": "Fuente: resultados de 2025 de Indra Group (25-feb-2026); dividendo: Indra Group y Artículo 14",
+   "voz": "Primero, el punto de partida. El 25 de febrero, Indra presentó sus cuentas de 2025: ingresos de 5.457 millones de euros y un beneficio neto de 436 millones, un 57 % más. El ebit, el resultado de explotación, fue de 517 millones, con un margen del 9,5 %. Propuso un dividendo de 0,30 euros por acción, un 20 % más, que pagó en julio. Al día siguiente, la acción cerró con una subida del 21,3 %."
   },
   {
    "id": "nueve",
    "tipo": "tabla",
    "capitulo": "Las cuentas de 2026",
    "kicker": "Nueve primeros meses de 2026 (enero a septiembre)",
-   "titulo": "El beneficio sube un 28 % y el tercer trimestre acelera",
-   "columnas": [
-    "Partida",
-    "Nueve meses 2026",
-    "Variación anual"
-   ],
-   "anchos": [
-    0.34,
-    0.26,
-    0.4
-   ],
+   "titulo": "Ingresos +28,6 % y beneficio +22 %",
+   "columnas": ["Partida", "Nueve meses 2026", "Variación anual"],
+   "anchos": [0.34, 0.26, 0.4],
    "filas": [
-    [
-     "Ingresos",
-     "5.614 M€",
-     "+1,3 % (+4,6 % a tipo constante)"
-    ],
-    [
-     "Ingresos del 3.er trimestre",
-     "2.040 M€",
-     "+9,4 % (+8,4 % a tipo constante)"
-    ],
-    [
-     "Ebitda ajustado",
-     "1.392 M€",
-     "+2,5 % (margen del 24,8 %)"
-    ],
-    [
-     "Beneficio neto",
-     "390 M€",
-     "+28,4 %"
-    ],
-    [
-     "Beneficio del 3.er trimestre",
-     "162 M€",
-     "+27,9 %"
-    ],
-    [
-     "Caja libre antes de adquisiciones",
-     "298 M€",
-     "188 M€ un año antes"
-    ]
+    ["Ingresos", "4.645 M€", "+28,6 % (orgánico +16 %)"],
+    ["Ebitda", "657 M€", "+62,1 % (margen del 14,2 %)"],
+    ["Ebit", "454 M€", "+42,4 % (margen del 9,8 %)"],
+    ["Beneficio neto", "355,5 M€", "+22,0 %"],
+    ["Contratación", "8.085 M€", "+81,7 %"],
+    ["Cartera de pedidos", "22.165 M€", "+133 %"]
    ],
    "destacar": 3,
-   "fuente": "Fuente: resultados del tercer trimestre de 2026 de Grifols (CNMV, 2-nov-2026)",
-   "voz": "Vamos con 2026. Hasta septiembre, Grifols ingresó 5.614 millones, un 1,3 % más en euros y un 4,6 % más a tipo constante, sin el efecto del dólar. El tercer trimestre aceleró: 2.040 millones, un 8,4 % más a tipo constante. El ebitda ajustado fue de 1.392 millones, con un margen del 24,8 %. El beneficio neto llegó a 390 millones, un 28,4 % más, y solo en el tercer trimestre a 162 millones. Y la caja libre antes de adquisiciones fue de 298 millones, frente a 188 un año antes."
+   "fuente": "Fuente: resultados de los nueve primeros meses de 2026 de Indra Group (CNMV, 29-oct-2026)",
+   "voz": "Vamos con 2026. Hasta septiembre, Indra ingresó 4.645 millones, un 28,6 % más; sin las empresas incorporadas, el crecimiento orgánico fue del 16 %. El ebitda subió un 62,1 %, hasta 657 millones, y el ebit un 42,4 %. El beneficio neto fue de 355,5 millones, un 22 % más: en 2025 incluía una revalorización puntual de 100 millones. Contrató 8.085 millones, un 81,7 % más, y la cartera de pedidos llegó a 22.165 millones. Para todo 2026, la empresa mantiene sus objetivos: más de 7.000 millones de ingresos y más de 700 de ebit."
   },
   {
    "id": "negocios",
    "tipo": "barras",
    "capitulo": "De dónde vienen los ingresos",
    "kicker": "Ingresos por negocio, nueve meses de 2026",
-   "titulo": "El plasma, casi 9 de cada 10 euros",
+   "titulo": "Defensa duplica sus ingresos",
    "barras": [
-    [
-     "Biopharma (plasma)",
-     4951
-    ],
-    [
-     "Diagnostic",
-     431
-    ],
-    [
-     "Otros",
-     136
-    ],
-    [
-     "Bio Supplies",
-     96
-    ]
+    ["Minsait (tecnología)", 2240],
+    ["Defensa", 1408],
+    ["Tráfico Aéreo", 446],
+    ["Espacio", 286],
+    ["Movilidad", 264]
    ],
    "formato": "{:,.0f} M€",
-   "destacar": "Biopharma (plasma)",
+   "destacar": "Defensa",
    "color": "acc2",
    "color_destacado": "acc",
-   "nota": "Biopharma: 88,2 % de los ingresos (calculado)",
-   "fuente": "Fuente: resultados del tercer trimestre de 2026 de Grifols (2-nov-2026) · porcentaje: calculado",
-   "voz": "¿De dónde vienen esos ingresos? Casi todo, de Biopharma, los medicamentos que Grifols fabrica a partir del plasma: 4.951 millones, el 88,2 % del total según nuestro cálculo. Ahí las inmunoglobulinas crecieron un 12,3 % a tipo constante, y la albúmina cayó un 13,9 %, por China. Diagnostic aportó 431 millones, Bio Supplies 96 y otros negocios 136."
+   "nota": "Defensa: +100,3 % · Espacio: +372,5 % (con Hispasat e Hisdesat)",
+   "fuente": "Fuente: resultados de los nueve primeros meses de 2026 de Indra Group (29-oct-2026)",
+   "voz": "¿De dónde vienen esos ingresos? Minsait, el negocio de tecnología, sigue siendo el mayor, con 2.240 millones, casi igual que un año antes. Defensa duplicó sus ingresos, hasta 1.408 millones, un 100,3 % más. Tráfico Aéreo aportó 446 millones; Espacio, 286, casi cinco veces más tras incorporar Hispasat e Hisdesat; y Movilidad, 264."
   },
   {
-   "id": "deuda",
+   "id": "plan",
    "tipo": "cifras",
-   "capitulo": "Deuda y objetivos",
-   "kicker": "A 30 de septiembre de 2026",
-   "titulo": "La deuda baja de 4 veces el ebitda",
+   "capitulo": "El plan Forward2030",
+   "kicker": "Objetivos de la empresa, presentados el 25-nov-2026",
+   "titulo": "Más de 12.000 millones de ingresos en 2030",
    "cifras": [
-    [
-     "7.706 M€",
-     "Deuda financiera neta (contrato de crédito)",
-     "neg"
-    ],
-    [
-     "3,98x",
-     "Deuda neta / ebitda (4,2x un año antes)",
-     "acc"
-    ],
-    [
-     "2.140 M€",
-     "Liquidez disponible",
-     "acc2"
-    ],
-    [
-     "500-575 M€",
-     "Objetivo de caja libre 2026 (298 hasta sep.)",
-     "pur"
-    ]
+    ["> 12.000 M€", "Ingresos en 2030", "acc"],
+    ["> 1.500 M€", "Ebit en 2030 (margen >12,5 %)", "acc2"],
+    ["> 3.100 M€", "Caja generada en 2026-2030", "pur"],
+    ["15-25 %", "Del beneficio ajustado, para dividendo", "neg"]
    ],
-   "fuente": "Fuente: resultados del tercer trimestre de 2026 de Grifols (2-nov-2026); objetivo de 2026: Grifols, según El Español",
-   "voz": "La deuda sigue siendo la gran cifra de Grifols. A 30 de septiembre, la deuda financiera neta era de 7.706 millones según su contrato de crédito, y equivalía a 3,98 veces el ebitda, frente a 4,2 veces un año antes. Tenía 2.140 millones de liquidez y no afronta vencimientos importantes hasta finales de 2028. La empresa confirmó sus objetivos para 2026: que el ebitda ajustado crezca entre un 5 y un 9 % a tipo constante, con un margen de al menos el 25 %, y una caja libre de 500 a 575 millones. Hasta septiembre llevaba 298."
-  },
-  {
-   "id": "dividendo",
-   "tipo": "cifras",
-   "capitulo": "El dividendo",
-   "kicker": "Dividendos cobrados en 2026",
-   "titulo": "Dos pagos en 2026: julio y diciembre",
-   "cifras": [
-    [
-     "0,082 €",
-     "Complementario de 2025, pagado el 2-jul-2026",
-     "acc2"
-    ],
-    [
-     "0,15 €",
-     "A cuenta de 2026, pagado el 4-dic-2026",
-     "acc"
-    ],
-    [
-     "2-dic",
-     "Primer día sin derecho al dividendo de 0,15 €",
-     "neg"
-    ],
-    [
-     "~102 M€",
-     "Importe total del pago de diciembre",
-     "pur"
-    ]
-   ],
-   "fuente": "Fuente: Grifols (CNMV, 2-nov-2026); fechas e importe total: Economía 3 y Estrella Digital (2 y 4-dic-2026)",
-   "voz": "En dividendos, el accionista de Grifols cobró dos pagos en 2026. El 2 de julio, el complementario de 2025, de unos 0,082 euros por acción. Y el 4 de diciembre, un dividendo a cuenta de 2026 de 0,15 euros brutos por acción, unos 102 millones en total. La acción cotiza sin ese derecho desde el 2 de diciembre, y eso explica una pequeña parte de la caída de ese día."
+   "fuente": "Fuente: Indra Group, nota del plan estratégico (25-nov-2026); dividendo: presentación del plan, según Rankia",
+   "voz": "El 25 de noviembre, Indra presentó su plan estratégico, Forward2030. Sus objetivos: más de 12.000 millones de ingresos en 2030, más del doble que en 2025, y un ebit de más de 1.500 millones, con un margen superior al 12,5 %. Además, generar más de 3.100 millones de caja entre 2026 y 2030, sin contar los anticipos de los programas de Defensa. Y repartir como dividendo entre el 15 y el 25 % del beneficio ajustado. Son objetivos de la propia empresa, no previsiones nuestras. Ese día, la acción subió un 3,8 %."
   },
   {
    "id": "hechos",
@@ -203,47 +97,29 @@
    "kicker": "Hechos clave de 2026",
    "titulo": "Cuatro fechas que han marcado el año",
    "puntos": [
-    [
-     "26 de febrero",
-     "Resultados de 2025: beneficio de 402 M€, más del doble."
-    ],
-    [
-     "28 de julio",
-     "Primer semestre: beneficio de 227 M€, frente a 177 M€."
-    ],
-    [
-     "2 de noviembre",
-     "Tercer trimestre: 390 M€ hasta septiembre y dividendo de 0,15 €."
-    ],
-    [
-     "1 de diciembre",
-     "Grifols no renovará a su consejero delegado (CNMV)."
-    ]
+    ["19 de marzo", "EM&E, de los Escribano, se retira de la fusión: −12,3 %."],
+    ["5 de mayo", "Los Escribano colocan su 14,3 % de Indra entre inversores."],
+    ["17 de noviembre", "Noticias de una investigación de contratos de Defensa: −6,4 %."],
+    ["25 de noviembre", "Plan Forward2030: objetivos hasta 2030."]
    ],
-   "fuente": "Fuente: Grifols (CNMV); Ara (1-dic-2026); cotización: TradingView",
-   "voz": "Cuatro fechas resumen el año. El 26 de febrero, las cuentas de 2025, con el beneficio más que duplicado. El 28 de julio, el primer semestre: 227 millones de beneficio, frente a 177 un año antes. El 2 de noviembre, el tercer trimestre y el dividendo de 0,15 euros. Y el 1 de diciembre Grifols comunicó a la CNMV que no renovará el contrato de su consejero delegado, Nacho Abia, que vence el 31 de marzo de 2027. El sucesor aún no se ha anunciado."
+   "fuente": "Fuente: elDiario.es (19-mar), Crónica Global (5-may), Economía 3 (18-nov), Indra Group (25-nov); variaciones: TradingView, calculado",
+   "voz": "Cuatro fechas resumen el año. El 19 de marzo, EM&E, la empresa de la familia Escribano, se retiró de la fusión con Indra tras las objeciones de la SEPI, su mayor accionista; la acción cerró con una caída del 12,3 %, en 50 euros. Después, Ángel Escribano dejó la presidencia, que ocupa ahora Ángel Simón, y el 5 de mayo los Escribano colocaron su 14,3 % de Indra entre inversores. El 17 de noviembre, la acción cayó un 6,4 % tras noticias de una investigación de Anticorrupción sobre contratos de Defensa, según la prensa. Y el 25 de noviembre llegó el plan Forward2030."
   },
   {
    "id": "bolsa",
    "tipo": "grafico",
    "capitulo": "La acción en bolsa",
    "kicker": "La acción, en datos",
-   "titulo": "Del máximo de noviembre a un 10,3 % de caída en el año",
+   "titulo": "Un 35,7 % más en el año, en máximos de 2026",
    "desde": "2026-01-02",
    "panel": "",
    "lineas": [],
-   "voz": "En el gráfico, la acción de Grifols en 2026. Cerró 2025 en 10,70 euros y llegó a 11,73 en noviembre. El 1 de diciembre cayó un 5,6 %, hasta 10,80 euros: la prensa lo atribuyó a un informe de Bank of America. Al día siguiente, el primero sin el dividendo y tras el anuncio sobre el consejero delegado, cayó un 9,2 %, hasta 9,81. El 4 de diciembre cerró en 9,59 euros: un 10,3 % menos que al cierre de 2025 y un 18 % por debajo del máximo del año, según nuestros cálculos. Son datos del pasado y no anticipan lo que pasará.",
+   "voz": "En el gráfico, la acción de Indra en 2026. Cerró 2025 en 48,54 euros. Tocó su mínimo del año el 30 de marzo, con 43,40 euros durante la sesión, después de la ruptura con EM&E. Tras los resultados del 29 de octubre llegó a 65,40, y en noviembre bajó hasta 49,67 el día 20. Tras el plan estratégico subió ocho sesiones seguidas, y cerró el 7 de diciembre en 65,86 euros, con un máximo del año de 66,60 durante esa sesión. En el año, un 35,7 % más, según nuestro cálculo. Son datos del pasado y no anticipan lo que pasará.",
    "marcas": [
-    {
-     "fecha": "2026-11-16",
-     "tipo": "techo",
-     "texto": "Máximo 11,73\n16 nov"
-    },
-    {
-     "fecha": "2026-12-02",
-     "tipo": "suelo",
-     "texto": "−9,2 % el 2 dic\n(sin dividendo)"
-    }
+    {"fecha": "2026-02-26", "tipo": "cruce", "texto": "+21,3 % el 26 feb\n(resultados 2025)", "arriba": false},
+    {"fecha": "2026-03-30", "tipo": "suelo", "texto": "Mínimo 43,40\n30 mar"},
+    {"fecha": "2026-11-20", "tipo": "suelo", "texto": "49,67\n20 nov"},
+    {"fecha": "2026-12-07", "tipo": "techo", "texto": "Máximo 66,60\n7 dic"}
    ],
    "nota": "Variaciones: calculado"
   },
@@ -252,118 +128,85 @@
    "tipo": "fin",
    "capitulo": "Resumen",
    "claves": [
-    "Beneficio de nueve meses: 390 M€ (+28,4 %)",
-    "Deuda neta: 3,98 veces el ebitda (4,2x un año antes)",
-    "Dividendos de 2026: 0,082 € en julio y 0,15 € en diciembre",
-    "En bolsa: 9,59 € el 4-dic, −10,3 % en el año (calculado)"
+    "En bolsa: 65,86 € el 7-dic, +35,7 % en el año (calculado)",
+    "Nueve meses: ingresos +28,6 % y beneficio de 355,5 M€",
+    "Cartera de pedidos: 22.165 M€ (+133 %)",
+    "Plan Forward2030: más de 12.000 M€ de ingresos en 2030"
    ],
-   "voz": "En resumen: en 2026, Grifols ha ganado 390 millones hasta septiembre, un 28,4 % más, y ha bajado su deuda por debajo de cuatro veces el ebitda. Ha pagado dos dividendos y busca nuevo consejero delegado. En bolsa, tras la caída de diciembre, la acción se deja un 10,3 % en el año. Los resultados de 2026 se esperan a finales de febrero. Las fuentes están en la descripción. Las velas de este gráfico vienen de TradingView; tienes el enlace en la descripción. Suscríbete para seguir el IBEX 35 cada día de bolsa."
+   "voz": "En resumen: en 2026, Indra sube un 35,7 % en bolsa, con fuertes altibajos. Hasta septiembre, sus ingresos crecieron un 28,6 % y ganó 355,5 millones, y su cartera de pedidos supera los 22.000 millones. Su plan apunta a más de 12.000 millones de ingresos en 2030. Los resultados de 2026 se esperan a finales de febrero. Las fuentes están en la descripción. Las velas de este gráfico vienen de TradingView; tienes el enlace en la descripción. Suscríbete para seguir el IBEX 35 cada día de bolsa."
   }
  ],
  "short": [
   {
    "id": "s_titulo",
    "tipo": "titulo",
-   "pregunta": "¿Qué le pasa a Grifols?",
+   "pregunta": "¿Qué le pasa a Indra?",
    "sub": "Su 2026, en bolsa y en cuentas",
-   "voz": "Grifols gana mucho más que hace un año, pero su acción cae en 2026. ¿Qué ha pasado? Te lo contamos en menos de un minuto."
+   "voz": "Indra sube más de un 35 % en bolsa en 2026, en un año de sustos. ¿Qué ha pasado? Te lo contamos en menos de un minuto."
   },
   {
    "id": "s_cifras",
    "tipo": "cifras",
-   "titulo": "Nueve meses de 2026",
+   "titulo": "Indra en 2026",
    "cifras": [
-    [
-     "390 M€",
-     "Beneficio neto: +28,4 %",
-     "acc"
-    ],
-    [
-     "3,98x",
-     "Deuda / ebitda (4,2x)",
-     "acc2"
-    ],
-    [
-     "−10,3 %",
-     "La acción en el año (4-dic)",
-     "neg"
-    ]
+    ["+35,7 %", "La acción en el año (7-dic)", "acc"],
+    ["22.165 M€", "Cartera de pedidos (+133 %)", "acc2"],
+    ["+28,6 %", "Ingresos hasta septiembre", "neg"]
    ],
-   "voz": "Hasta septiembre ganó 390 millones, un 28,4 % más, y su deuda bajó a 3,98 veces el ebitda. Pero la acción cerró el 4 de diciembre en 9,59 euros, un 10,3 % menos que al cierre de 2025."
+   "voz": "La acción cerró el 7 de diciembre en 65,86 euros, un 35,7 % más que al cierre de 2025. Su cartera de pedidos llegó a 22.165 millones, y sus ingresos crecieron un 28,6 % hasta septiembre."
   },
   {
    "id": "s_mirar",
    "tipo": "puntos",
-   "titulo": "Qué pasó en diciembre",
+   "titulo": "Los sustos del año",
    "puntos": [
-    "1-dic: −5,6 %, tras un informe de Bank of America",
-    "No renovará a su consejero delegado",
-    "2-dic: −9,2 %, ya sin el dividendo de 0,15 €"
+    "19-mar: −12,3 %, fin de la fusión con EM&E",
+    "17-nov: −6,4 %, investigación de contratos",
+    "25-nov: plan 2030 y ocho sesiones al alza"
    ],
-   "voz": "En diciembre cayó un 5,6 % el día 1, tras un informe de Bank of America según la prensa. Ese día anunció que no renovará a su consejero delegado, y el día 2, ya sin el dividendo de 0,15 euros, cayó otro 9,2 %."
+   "voz": "Cayó un 12,3 % el 19 de marzo, cuando EM&E abandonó la fusión, y un 6,4 % el 17 de noviembre, por noticias de una investigación de contratos de Defensa. Tras su plan para 2030 subió ocho sesiones seguidas."
   },
   {
    "id": "s_fin",
    "tipo": "fin",
-   "voz": "El vídeo completo, con las cuentas, la deuda y el dividendo, en nuestro canal. Contenido informativo, no es una recomendación."
+   "voz": "El vídeo completo, con las cuentas, el plan y el dividendo, en nuestro canal. Contenido informativo, no es una recomendación."
   }
  ],
  "info": {
-  "titulo": "Grifols en 2026: beneficio +28 % y la acción −10,3 % | Deuda, dividendo y relevo del CEO",
-  "titulo_b": "Grifols: qué ha pasado en 2026 en bolsa y en sus cuentas (cifras con fuentes)",
-  "titulo_short": "Grifols en 2026: gana un 28 % más, pero cae en bolsa #Shorts",
-  "resumen": "Qué ha pasado con Grifols en 2026, con fuentes: resultados de 2025 (402 M€ de beneficio, más del doble), nueve meses de 2026 (390 M€, +28,4 %, e ingresos de 5.614 M€), ingresos por negocio, deuda neta de 7.706 M€ (3,98 veces el ebitda), objetivos de 2026, dividendos de julio y diciembre, los hechos clave del año (incluido el anuncio del 1-dic sobre su consejero delegado) y la evolución de la acción hasta el cierre del 4 de diciembre de 2026.",
-  "elaborado": "7 de diciembre de 2026",
-  "fuentes": "Grifols: resultados de 2025 (26-feb-2026), del primer semestre (28-jul-2026) y del tercer trimestre de 2026 y dividendo a cuenta (CNMV, 2-nov-2026); Ara (resultados de 2025 y consejero delegado, 1-dic-2026); El Español (objetivos de 2026); Economía 3, The Officer, Merca2 y Estrella Digital (bolsa y dividendo, 2 a 4-dic-2026); cotización: TradingView (BME:GRF, hasta el cierre del 4-dic-2026)",
+  "titulo": "Indra en 2026: la acción +35,7 % y cartera de 22.165 M€ | Plan 2030, EM&E y dividendo",
+  "titulo_b": "Indra: qué ha pasado en 2026 en bolsa y en sus cuentas (cifras con fuentes)",
+  "titulo_short": "Indra en 2026: +35,7 % en bolsa en un año de sustos #Shorts",
+  "resumen": "Qué ha pasado con Indra en 2026, con fuentes: resultados de 2025 (436 M€ de beneficio, +57 %), nueve meses de 2026 (ingresos de 4.645 M€, +28,6 %, y beneficio de 355,5 M€, +22 %), ingresos por negocio, la cartera de 22.165 M€, el plan Forward2030 (más de 12.000 M€ de ingresos en 2030), el fin de la fusión con EM&E, la salida de los Escribano, la caída del 17-nov y la evolución de la acción hasta el cierre del 7 de diciembre de 2026.",
+  "elaborado": "8 de diciembre de 2026",
+  "fuentes": "Indra Group: resultados de 2025 (25-feb-2026) y de nueve meses de 2026 (CNMV, 29-oct-2026), nota del plan Forward2030 (25-nov-2026); Rankia (política de dividendo del plan); Artículo 14 (dividendo de 2025); elDiario.es (EM&E, 19-mar-2026); Crónica Global (venta de los Escribano, 5-may-2026); Economía 3 (caída del 17-nov-2026); cotización: TradingView (BME:IDR, hasta el cierre del 7-dic-2026)",
   "enlaces": [
-   [
-    "Resultados de 2025 (Grifols)",
-    "https://www.grifols.com/en/full-year-2025-financial-results"
-   ],
-   [
-    "Tercer trimestre de 2026 (El Español)",
-    "https://www.elespanol.com/invertia/observatorios/sanidad/20261102/grifols-eleva-beneficio-aprueba-nuevo-dividendo-euros-accion-abonara-primeros-diciembre/1003744443533_0.html"
-   ],
-   [
-    "Consejero delegado (Ara)",
-    "https://es.ara.cat/economia/farmaceuticas/grifols-no-renovara-contrato-nacho-abia-acabar-mandato_1_5930246.html"
-   ],
-   [
-    "Bolsa y dividendo (Economía 3)",
-    "https://economia3.com/2026/12/02/766016-grifols-cae-en-bolsa-un-56-tras-alcanzar-maximos-anuales/"
-   ]
+   ["Plan Forward2030 (Indra Group)", "https://www.indragroup.com/cms-content/2026/11/261125-NP-Indra-Group-Nuevo-Plan-Estrategico.pdf"],
+   ["Nueve meses de 2026 (Infobae / Europa Press)", "https://www.infobae.com/america/agencias/2026/10/29/indra-eleva-un-22-su-beneficio-neto-hasta-septiembre-con-355-millones-y-dispara-sus-ingresos-un-29/"],
+   ["EM&E se retira (elDiario.es)", "https://www.eldiario.es/economia/em-e-renuncia-fusion-indra-tensiones-gobierno_1_13082259.html"],
+   ["Venta de los Escribano (Crónica Global)", "https://cronicaglobal.elespanol.com/business/20260505/escribano-venden-indra-cierran-crisis-frustrada-eme/1003742758235_0.html"],
+   ["Caída del 17-nov (Economía 3)", "https://economia3.com/2026/11/18/765060-indra-cae-un-641-en-bolsa-por-la-investigacion-de-contratos-de-defensa/"]
   ],
-  "hashtags": "#Grifols #IBEX35 #Resultados #Dividendos #BolsaEspañola",
-  "hashtags_short": "#Grifols #IBEX35 #Shorts",
-  "tags": [
-   "Grifols",
-   "acciones Grifols",
-   "Grifols bolsa",
-   "Grifols 2026",
-   "Grifols resultados",
-   "Grifols dividendo",
-   "Grifols deuda",
-   "GRF",
-   "Grifols consejero delegado"
-  ],
-  "x": "Grifols en 2026:\n• 9M: beneficio 390 M€ (+28,4 %)\n• Deuda/ebitda 3,98x (4,2x)\n• Dividendo 0,15 € (4-dic)\n• Acción: 9,59 € el 4-dic, −10,3 % en el año",
-  "tiktok": "Grifols en 2026: beneficio de 390 millones hasta septiembre (+28,4 %) y deuda por debajo de 4 veces el ebitda, pero la acción cae un 10,3 % en el año tras un mal arranque de diciembre.",
+  "hashtags": "#Indra #IBEX35 #Defensa #Resultados #BolsaEspañola",
+  "hashtags_short": "#Indra #IBEX35 #Shorts",
+  "tags": ["Indra", "acciones Indra", "Indra bolsa", "Indra 2026", "Indra resultados", "Indra plan estratégico", "Indra Forward2030", "Indra dividendo", "IDR", "Indra defensa"],
+  "x": "Indra en 2026:\n• Acción: 65,86 € el 7-dic, +35,7 % en el año\n• 9M: ingresos +28,6 %, beneficio 355,5 M€\n• Cartera 22.165 M€ (+133 %)\n• Plan 2030: >12.000 M€ de ingresos",
+  "tiktok": "Indra en 2026: la acción sube un 35,7 % en el año, con una cartera de pedidos de 22.165 millones y un plan para superar los 12.000 millones de ingresos en 2030. Pero no ha sido un año tranquilo.",
   "linkedin": {
    "datos": [
-    "Nueve meses de 2026: beneficio neto de 390 M€ (+28,4 %) e ingresos de 5.614 M€ (+4,6 % a tipo constante); el 3.er trimestre crece un 8,4 % a tipo constante.",
-    "Deuda financiera neta de 7.706 M€: 3,98 veces el ebitda, frente a 4,2 un año antes. Objetivo de caja libre 2026: 500-575 M€ (298 M€ hasta septiembre).",
-    "Dividendos en 2026: 0,082 € en julio y 0,15 € a cuenta de 2026 el 4 de diciembre.",
-    "En bolsa: 9,59 € al cierre del 4-dic, un 10,3 % menos que al cierre de 2025 (calculado), tras caer un 5,6 % el 1-dic y un 9,2 % el 2-dic."
+    "Nueve meses de 2026: ingresos de 4.645 M€ (+28,6 %; orgánico +16 %), ebitda de 657 M€ (+62,1 %) y beneficio neto de 355,5 M€ (+22 %).",
+    "Defensa duplica sus ingresos (1.408 M€, +100,3 %) y la cartera de pedidos llega a 22.165 M€ (+133 %).",
+    "Plan Forward2030 (25-nov): más de 12.000 M€ de ingresos y más de 1.500 M€ de ebit en 2030; dividendo del 15-25 % del beneficio ajustado.",
+    "En bolsa: 65,86 € al cierre del 7-dic, un 35,7 % más que al cierre de 2025 (calculado), tras caídas del 12,3 % (19-mar, fin de la fusión con EM&E) y del 6,4 % (17-nov)."
    ],
-   "conclusion": "Las cuentas mejoran y la deuda baja, pero la acción termina el año a la baja tras el anuncio del relevo de su consejero delegado, cuyo contrato vence el 31 de marzo de 2027."
+   "conclusion": "El crecimiento de Defensa y la cartera explican las cuentas de 2026; la bolsa ha reflejado además el fin de la fusión con EM&E, la salida de los Escribano y las noticias sobre contratos de Defensa."
   }
  },
  "miniatura": {
-  "etiqueta": "Grifols en 2026",
-  "titulo": "Grifols en 2026",
-  "cifra": "+28 %",
+  "etiqueta": "Indra en 2026",
+  "titulo": "Indra en 2026",
+  "cifra": "+35,7 %",
   "color": "acc",
-  "sub": "Beneficio 9M · acción −10,3 % en el año",
-  "gancho_b": "¿Qué le pasa en bolsa?"
+  "sub": "La acción en el año · cartera 22.165 M€",
+  "gancho_b": "¿Qué ha pasado este año?"
  }
 }
