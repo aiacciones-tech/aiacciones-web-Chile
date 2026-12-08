@@ -1,10 +1,10 @@
-"""Escribe post-facebook.txt de un vídeo horizontal de México con el enlace real del vídeo de YouTube.
+"""Escribe post-facebook.txt y post-threads.txt de un vídeo horizontal de México con el enlace real del vídeo de YouTube.
 
   python3 mexico/buffer/textos_video.py mexico/videos/<id>/video.json <carpeta_destino>
 
 Toma "redes"."facebook" del JSON (o, si no hay, el título y la descripción de "youtube") y cambia {youtube} por la URL
 de youtube.json, que deja mexico/youtube/subir_short.py al subir. Sin youtube.json no escribe nada (el vídeo no se subió).
-Solo Facebook: Instagram necesita un vídeo vertical o una imagen, y para eso está el Short.
+Threads (máx. 500): "redes"."threads" o, si no hay, el título con el enlace. Instagram necesita un vídeo vertical o una imagen, y para eso está el Short.
 """
 import json, os, sys
 
@@ -24,3 +24,11 @@ archivo = os.path.join(destino, "post-facebook.txt")
 if not os.path.exists(archivo):
     open(archivo, "w", encoding="utf-8").write(texto + "\n")
 print(f"{archivo}: {len(texto)} caracteres, enlace {url}")
+hilo = ((d.get("redes") or {}).get("threads") or (yt.get("title", "") + "\n\n▶️ {youtube}")).strip()
+hilo = hilo.replace("{youtube}", url) if "{youtube}" in hilo else hilo + f"\n\n▶️ {url}"
+if len(hilo) > 500:
+    sys.exit(f"El texto de Threads tiene {len(hilo)} caracteres (máximo 500).")
+archivo = os.path.join(destino, "post-threads.txt")
+if not os.path.exists(archivo):
+    open(archivo, "w", encoding="utf-8").write(hilo + "\n")
+print(f"{archivo}: {len(hilo)} caracteres")

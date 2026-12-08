@@ -13,7 +13,7 @@ on:
         description: "si = subir a YouTube (privado salvo que el JSON diga otra cosa); no = solo renderizar"
         default: si
       redes:
-        description: "si = publicar también como Reel en Facebook e Instagram (Buffer de México); no = solo YouTube"
+        description: "si = publicar también como Reel en Facebook e Instagram, y en Threads (Buffer de México); no = solo YouTube"
         default: "no"
 permissions:
   contents: write
@@ -45,7 +45,7 @@ jobs:
           YT_MX_CLIENT_SECRET: ${{ secrets.YT_MX_CLIENT_SECRET }}
           YT_MX_REFRESH_TOKEN: ${{ secrets.YT_MX_REFRESH_TOKEN }}
         run: python3 mexico/youtube/subir_short.py "mexico/shorts/$ID/short.json"
-      - name: Reels en Facebook e Instagram (Buffer)
+      - name: Reels en Facebook, Instagram y Threads (Buffer)
         # El mp4 y los textos van a la rama redes-mexico (no a main) para que Buffer los descargue por raw.githubusercontent.com;
         # buffer-<red>.json queda ahí con el ID de cada post, así que relanzar no repite.
         if: inputs.redes == 'si'
@@ -54,6 +54,7 @@ jobs:
           BUFFER_MX_TOKEN: ${{ secrets.BUFFER_MX_TOKEN }}
           BUFFER_CANAL_FACEBOOK_MX: ${{ vars.BUFFER_CANAL_FACEBOOK_MX }}
           BUFFER_CANAL_INSTAGRAM_MX: ${{ vars.BUFFER_CANAL_INSTAGRAM_MX }}
+          BUFFER_CANAL_THREADS_MX: ${{ vars.BUFFER_CANAL_THREADS_MX }}
         run: |
           [ -n "$BUFFER_MX_TOKEN" ] || { echo "::error::Falta el secreto BUFFER_MX_TOKEN"; exit 1; }
           git config --global user.name "aiacciones-bot"

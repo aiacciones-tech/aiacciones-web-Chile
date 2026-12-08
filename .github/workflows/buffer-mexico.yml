@@ -1,5 +1,5 @@
-# Buffer de AI Acciones México (página de Facebook). modo=verificar solo prueba la clave y lista los canales;
-# modo=publicar manda <carpeta>/post-facebook.txt y post-instagram.txt (con imagen.png o video.mp4) a Facebook e Instagram, una vez.
+# Buffer de AI Acciones México (Facebook, Instagram y Threads). modo=verificar solo prueba la clave y lista los canales;
+# modo=publicar manda <carpeta>/post-facebook.txt, post-instagram.txt y post-threads.txt (con imagen.png o video.mp4) a cada red, una vez.
 # La clave se toma del primer secreto que exista: BUFFER_MX_TOKEN, BUFFER_API_KEY_MX, BUFFER_ACCESS_TOKEN_MX,
 # BUFFER_MX, BUFFER_API_KEY_MEXICO, BUFFER_ACCESS_TOKEN_MEXICO.
 name: Buffer (México)
@@ -22,6 +22,7 @@ jobs:
       BUFFER_MX_TOKEN: ${{ secrets.BUFFER_MX_TOKEN || secrets.BUFFER_API_KEY_MX || secrets.BUFFER_ACCESS_TOKEN_MX || secrets.BUFFER_MX || secrets.BUFFER_API_KEY_MEXICO || secrets.BUFFER_ACCESS_TOKEN_MEXICO }}
       BUFFER_CANAL_FACEBOOK_MX: ${{ vars.BUFFER_CANAL_FACEBOOK_MX }}
       BUFFER_CANAL_INSTAGRAM_MX: ${{ vars.BUFFER_CANAL_INSTAGRAM_MX }}
+      BUFFER_CANAL_THREADS_MX: ${{ vars.BUFFER_CANAL_THREADS_MX }}
     steps:
       - name: Qué secreto hay
         env:
