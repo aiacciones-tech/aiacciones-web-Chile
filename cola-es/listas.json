@@ -806,6 +806,22 @@
   ],
   "bolsa-2026-12-07-short": [
    "shorts"
+  ],
+  "fijo-indra-2026": [
+   "guias"
+  ],
+  "fijo-indra-2026-short": [
+   "guias",
+   "shorts"
+  ],
+  "bolsa-2026-12-08": [
+   "diario"
+  ],
+  "bolsa-2026-12-08-short": [
+   "shorts"
+  ],
+  "bolsa-2026-12-07-short2": [
+   "shorts"
   ]
  }
 }
