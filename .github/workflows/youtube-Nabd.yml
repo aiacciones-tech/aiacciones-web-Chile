@@ -9,11 +9,10 @@ on:
   push:
     branches: [youtube-cola]
     paths: ['cola-nabd/**/meta.json']
-  # Cada día 23:40 UTC (tras la subida del diario) y 13:40 UTC rellena las playlists: el push a youtube-cola usa la copia vieja
+  # Cada día a las 09:40 UTC (tras renovarse la cuota de la API a las 08:00 UTC; máx. 600 unidades, la cuota es compartida) rellena las playlists: el push a youtube-cola usa la copia vieja
   # de este workflow que hay en esa rama, sin el paso de playlists.
   schedule:
-    - cron: '40 23 * * *'
-    - cron: '40 13 * * *'
+    - cron: '40 9 * * *'
   workflow_dispatch:
     inputs:
       modo:
@@ -66,7 +65,7 @@ jobs:
         run: |
           git fetch -q --depth 1 origin main
           git show FETCH_HEAD:scripts/playlists-Nabd.py > "$RUNNER_TEMP/playlists.py" || { echo "playlists-Nabd.py aún no está en main"; exit 0; }
-          python3 "$RUNNER_TEMP/playlists.py" cola-nabd playlists-nabd.json --presupuesto 1500
+          python3 "$RUNNER_TEMP/playlists.py" cola-nabd playlists-nabd.json --presupuesto 600
       - name: Guardar IDs de YouTube
         if: github.event_name == 'push' || github.event_name == 'schedule' || inputs.modo == 'subir' || inputs.modo == 'miniaturas' || inputs.modo == 'playlists'
         run: |
