@@ -10,7 +10,8 @@ Credenciales: secreto TELEGRAM_MX_BOT_TOKEN (llega como TELEGRAM_BOT_TOKEN) y, o
 
 texto: usa "redes"."telegram" del JSON si existe ({youtube} se cambia por el enlace); si no, el post-facebook.txt
 (vídeos, ya trae el enlace) o el post-instagram.txt (Shorts) de la carpeta, más el enlace del vídeo. Necesita
-youtube.json en la carpeta con privacy "public"; si no, no escribe nada (no se anuncia un vídeo privado).
+youtube.json (en la carpeta o junto al JSON) con privacy "public"; si no, no escribe nada (no se anuncia un vídeo
+privado) y publicar no hace nada.
 
 publicar: post-telegram.txt (+ imagen.png si existe, como foto con pie; si el texto pasa de 1024, foto y luego
 mensaje). Sin imagen va como mensaje con la vista previa del enlace de youtube.json. Deja telegram.json con el id
@@ -73,8 +74,8 @@ def verificar():
     try:
         yo = llamar("getChatMember", {"chat_id": chat["id"], "user_id": bot["id"]})
     except SystemExit as e:
-        # Telegram responde "member list is inaccessible" en algunos canales aunque el bot pueda publicar.
-        return print(f"Aviso: no se pudo comprobar si el bot es administrador ({e}). Se prueba al publicar.")
+        # "member list is inaccessible": el bot no está en el canal (hay que añadirlo como administrador).
+        sys.exit(f"{e}\nAñade el bot como administrador del canal con permiso para publicar.")
     if yo.get("status") not in ("administrator", "creator") or not yo.get("can_post_messages", yo["status"] == "creator"):
         sys.exit("El bot no es administrador del canal o no tiene permiso para publicar mensajes.")
     print("El bot es administrador y puede publicar.")
@@ -88,10 +89,10 @@ def texto(ruta_json, carpeta):
     if not os.path.exists(res):
         res = os.path.join(os.path.dirname(ruta_json), "youtube.json")
     if not os.path.exists(res):
-        sys.exit(f"No hay youtube.json: el vídeo no se subió, no se anuncia en Telegram.")
+        return print("No hay youtube.json: el vídeo no se subió, no se anuncia en Telegram.")
     yres = json.load(open(res, encoding="utf-8"))
     if yres.get("privacy") != "public":
-        sys.exit(f"El vídeo quedó {yres.get('privacy')} en YouTube: no se anuncia en Telegram.")
+        return print(f"El vídeo quedó {yres.get('privacy')} en YouTube: no se anuncia en Telegram.")
     url = yres["url"]
     if "shorts" in os.path.normpath(ruta_json).split(os.sep) and yres.get("videoId"):
         url = f"https://www.youtube.com/shorts/{yres['videoId']}"
@@ -121,7 +122,10 @@ def publicar(carpeta, fijar=False):
     reg = os.path.join(carpeta, REGISTRO)
     if os.path.exists(reg):
         return print(f"{carpeta}: ya publicado en Telegram ({open(reg).read().strip()})")
-    t = open(os.path.join(carpeta, "post-telegram.txt"), encoding="utf-8").read().strip()
+    archivo = os.path.join(carpeta, "post-telegram.txt")
+    if not os.path.exists(archivo):
+        return print(f"{carpeta}: sin post-telegram.txt, no se publica en Telegram.")
+    t = open(archivo, encoding="utf-8").read().strip()
     if len(t) > 4096:
         sys.exit(f"{carpeta}: el texto tiene {len(t)} caracteres (máximo 4096).")
     chat, imagen = canal(), os.path.join(carpeta, "imagen.png")
