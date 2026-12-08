@@ -1,6 +1,30 @@
 {
- "actualizado": "2026-12-07T16:43Z",
+ "actualizado": "2026-12-08T17:09Z",
  "items": [
+  {
+   "id": "b076621f-2854-43c3-bc78-6d25f930f561",
+   "tipo": "OIR",
+   "fecha": "2026-12-08 17:47",
+   "entidad": "INTERNATIONAL CONSOLIDATED AIRLINES GROUP, S.A.",
+   "nif": "A85845535",
+   "categoria": "Otra información relevante",
+   "titulo": "Fallecimiento de don Bruno Matheu, consejero externo dominical",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7bb076621f-2854-43c3-bc78-6d25f930f561%7d",
+   "ticker": "IAG",
+   "temas": []
+  },
+  {
+   "id": "faf07493-7787-4e36-b40b-f70aa09a78a6",
+   "tipo": "OIR",
+   "fecha": "2026-12-08 12:41",
+   "entidad": "INTERNATIONAL CONSOLIDATED AIRLINES GROUP, S.A.",
+   "nif": "A85845535",
+   "categoria": "Programas de recompra de acciones, estabilización y autocartera",
+   "titulo": "La Sociedad remite información sobre las operaciones efectuadas al amparo de su programa de recompra de acciones",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7bfaf07493-7787-4e36-b40b-f70aa09a78a6%7d",
+   "ticker": "IAG",
+   "temas": []
+  },
   {
    "id": "f31d1cb5-c2cd-4c6d-b746-68dc414a9e78",
    "tipo": "OIR",
