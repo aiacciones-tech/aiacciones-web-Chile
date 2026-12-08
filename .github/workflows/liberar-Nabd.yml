@@ -81,3 +81,26 @@ jobs:
           gh run watch "$id" --repo "$GITHUB_REPOSITORY" --exit-status --interval 30 > /dev/null || echo "la subida falló: ver la ejecución $id"
           gh workflow run telegram-Nabd.yml --repo "$GITHUB_REPOSITORY" --ref main -f modo=publicar || true
           gh workflow run buffer-Nabd.yml --repo "$GITHUB_REPOSITORY" --ref main -f modo=programar || true
+      - name: Esperar a la siguiente pieza y relanzarse (el cron de GitHub en este repo se retrasa horas)
+        # Si queda algo en espera-nabd/, duerme hasta su hora (máx. 5 h 30) y se lanza otra vez con workflow_dispatch.
+        # El grupo de concurrencia deja una sola cadena viva: un lanzamiento pendiente nuevo cancela al anterior.
+        if: steps.hay.outputs.n != '0'
+        timeout-minutes: 340
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git fetch -q origin youtube-cola && git checkout -q FETCH_HEAD 2>/dev/null || true
+          s=$(python3 - <<'PY'
+          import glob, os, datetime as dt
+          ahora = dt.datetime.now(dt.timezone.utc); prox = None
+          for d in glob.glob('espera-nabd/*/publicar.txt'):
+              c = os.path.dirname(d)
+              if os.path.exists(os.path.join(c, 'caducado.txt')) or os.path.exists(os.path.join('cola-nabd', os.path.basename(c))): continue
+              t = dt.datetime.fromisoformat(open(d).read().strip()); prox = t if prox is None or t < prox else prox
+          if prox is None: print(-1)
+          else: print(max(600, min(int((prox - ahora).total_seconds()) + 30, 330 * 60)))
+          PY
+          )
+          [ "$s" = "-1" ] && { echo "No queda nada en espera."; exit 0; }
+          echo "Siguiente pasada en $s s"; sleep "$s"
+          gh api -X POST "repos/$GITHUB_REPOSITORY/actions/workflows/liberar-Nabd.yml/dispatches" -f ref=main
