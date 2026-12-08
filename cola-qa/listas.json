@@ -55,6 +55,30 @@
   "empresa-woqod": {
    "id": "PLHlgvqrh43UI",
    "titulo": "سهم وقود: النتائج والتحليل"
+  },
+  "empresa-ahlibank": {
+   "id": "PLeMbK7rs1RQU",
+   "titulo": "سهم البنك الأهلي: النتائج والتحليل"
+  },
+  "empresa-qamc": {
+   "id": "PLKRa96efChXE",
+   "titulo": "سهم قامكو: النتائج والتحليل"
+  },
+  "empresa-mphc": {
+   "id": "PLb0Idd1_Zgxw",
+   "titulo": "سهم مسيعيد للبتروكيماويات: النتائج والتحليل"
+  },
+  "empresa-ooredoo": {
+   "id": "PLXIMjGvGKe74",
+   "titulo": "سهم أوريدو: النتائج والتحليل"
+  },
+  "empresa-iq": {
+   "id": "PLQlG_fwMB5rc",
+   "titulo": "سهم صناعات قطر: النتائج والتحليل"
+  },
+  "empresa-baladna": {
+   "id": "PLIDbvKVTJANM",
+   "titulo": "سهم بلدنا: النتائج والتحليل"
   }
  },
  "añadidos": {
@@ -150,7 +174,52 @@
    "resultados-3T26"
   ],
   "woqod-3T26": [
-   "empresa-woqod"
+   "empresa-woqod",
+   "resultados-3T26"
+  ],
+  "woqod-3T26-short": [
+   "empresa-woqod",
+   "resultados-3T26"
+  ],
+  "ahlibank-3T26": [
+   "empresa-ahlibank",
+   "resultados-3T26"
+  ],
+  "ahlibank-3T26-short": [
+   "empresa-ahlibank",
+   "resultados-3T26"
+  ],
+  "qamc-3T26": [
+   "empresa-qamc",
+   "resultados-3T26"
+  ],
+  "qamc-3T26-short": [
+   "empresa-qamc",
+   "resultados-3T26"
+  ],
+  "mphc-3T26": [
+   "empresa-mphc",
+   "resultados-3T26"
+  ],
+  "mphc-3T26-short": [
+   "empresa-mphc",
+   "resultados-3T26"
+  ],
+  "ooredoo-3T26": [
+   "empresa-ooredoo",
+   "resultados-3T26"
+  ],
+  "ooredoo-3T26-short": [
+   "empresa-ooredoo",
+   "resultados-3T26"
+  ],
+  "iq-3T26": [
+   "empresa-iq",
+   "resultados-3T26"
+  ],
+  "iq-3T26-short": [
+   "empresa-iq",
+   "resultados-3T26"
   ]
  }
 }
