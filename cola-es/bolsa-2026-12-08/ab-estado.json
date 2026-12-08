@@ -1,0 +1,25 @@
+{
+ "slug": "bolsa-2026-12-08",
+ "videoId": "5tHD-IKSoTw",
+ "que": "ambos",
+ "variantes": {
+  "A": {
+   "estilo": "fecha",
+   "titulo": "IBEX 35 hoy (8-dic-2026): -0,51% y 27 valores a la baja antes de la Fed | Técnico y fundamental"
+  },
+  "B": {
+   "estilo": "gancho",
+   "titulo": "IBEX 35 hoy -0,51%: pierde los 19.400 antes de la Fed | Bolsa española (8-dic-2026)"
+  }
+ },
+ "orden": "BA",
+ "inicio": "2026-12-08",
+ "mostrada": "A",
+ "cambios": [
+  {
+   "variante": "A",
+   "utc": "2026-12-08T17:22:50+00:00"
+  }
+ ],
+ "dias": []
+}

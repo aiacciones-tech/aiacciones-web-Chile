@@ -1,0 +1,25 @@
+{
+ "slug": "fijo-indra-2026",
+ "videoId": "c1R726Lsl0g",
+ "que": "ambos",
+ "variantes": {
+  "A": {
+   "estilo": "fijo-titulo",
+   "titulo": "Indra en 2026: la acción +35,7 % y cartera de 22.165 M€ | Plan 2030, EM&E y dividendo"
+  },
+  "B": {
+   "estilo": "fijo-gancho",
+   "titulo": "Indra: qué ha pasado en 2026 en bolsa y en sus cuentas (cifras con fuentes)"
+  }
+ },
+ "orden": "AB",
+ "inicio": "2026-12-08",
+ "mostrada": "A",
+ "cambios": [
+  {
+   "variante": "A",
+   "utc": "2026-12-08T09:24:32+00:00"
+  }
+ ],
+ "dias": []
+}
