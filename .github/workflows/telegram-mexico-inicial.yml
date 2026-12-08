@@ -5,6 +5,7 @@ concurrency: telegram-mexico
 on:
   push:
     branches: [claude/telegram-mexico-publicar]
+    paths: ['mexico/telegram/LANZAR']
 permissions:
   contents: write
 jobs:
