@@ -79,6 +79,11 @@ jobs:
           sleep 20
           id=$(gh run list --repo "$GITHUB_REPOSITORY" --workflow youtube-Nabd.yml --event workflow_dispatch --limit 1 --json databaseId -q '.[0].databaseId')
           gh run watch "$id" --repo "$GITHUB_REPOSITORY" --exit-status --interval 30 > /dev/null || echo "la subida falló: ver la ejecución $id"
+          # Reintenta las miniaturas que fallaron (p. ej. cuota de la API agotada en una subida anterior; la cuota se renueva a las 08:00 UTC)
+          git fetch -q origin youtube-cola && git checkout -q FETCH_HEAD 2>/dev/null || true
+          if grep -L '"miniatura": "si"' cola-nabd/*/resultado.json 2>/dev/null | while read r; do [ -f "$(dirname "$r")/miniatura.png" ] && echo x; done | grep -q x; then
+            sleep 5; gh workflow run youtube-Nabd.yml --repo "$GITHUB_REPOSITORY" --ref main -f modo=miniaturas || true
+          fi
           gh workflow run telegram-Nabd.yml --repo "$GITHUB_REPOSITORY" --ref main -f modo=publicar || true
           gh workflow run buffer-Nabd.yml --repo "$GITHUB_REPOSITORY" --ref main -f modo=programar || true
       - name: Esperar a la siguiente pieza y relanzarse (el cron de GitHub en este repo se retrasa horas)
