@@ -1,0 +1,30 @@
+{
+  "empresa": "Walmex",
+  "periodo": "3T26",
+  "out": "short.mp4",
+  "voz": "es-MX-JorgeNeural",
+  "rate": "+5%",
+  "fuente": "Fuente: reporte 3T26 de Walmart de México (27-oct-2026),\nvía Expansión y Xataka México. Cifras en MXN.",
+  "escenas": [
+    {"tipo": "titulo", "kicker": "Bolsa Mexicana · WALMEX",
+     "titulo": "Vende más,\npero gana menos", "big": "-6.1%", "color": "rojo", "big_label": "utilidad neta del 3T26 vs. 3T25",
+     "pregunta": "4 cifras para entenderlo",
+     "voz": "Soy Mateo, presentador con IA de AI Acciones México. Walmex, la cadena de autoservicio más grande del país, vende más, pero gana menos. Te lo explico en cuatro cifras."},
+    {"tipo": "cifra", "n": 1, "label": "Ingresos del trimestre", "big": "$248,828 M", "delta": "+3% vs. 3T25", "color": "verde",
+     "nota": "Millones de pesos. México y Centroamérica.",
+     "voz": "Uno. En el tercer trimestre de 2026, sus ingresos fueron de 248 mil 828 millones de pesos, tres por ciento más que hace un año."},
+    {"tipo": "cifra", "n": 2, "label": "Utilidad neta", "big": "$11,027 M", "delta": "-6.1% vs. 3T25", "color": "rojo",
+     "barras": [["3T25", 11747], ["3T26", 11027]], "fmt": "{:,.0f}", "nota": "Millones de pesos.",
+     "voz": "Dos. Pero la utilidad neta bajó 6.1 por ciento, de 11 mil 747 a 11 mil 27 millones de pesos."},
+    {"tipo": "kpis", "n": 3, "label": "Tres y cuatro: crecimiento",
+     "items": [["+1.7%", "ventas en México de\ntiendas con más de 1 año", "verde"], ["+16%", "ventas netas del\ncomercio electrónico", "oro"]],
+     "voz": "Tres y cuatro. En México, las tiendas con más de un año abiertas vendieron 1.7 por ciento más. Y el comercio electrónico creció 16 por ciento."},
+    {"tipo": "fin", "nombre": "Walmex · 3T26", "titular": "Más ventas, menor utilidad.", "cta": "Suscríbete: más acciones BMV",
+     "voz": "Son datos, no recomendación. AI Acciones México no tiene posiciones en las empresas analizadas. Suscríbete para ver más acciones de la Bolsa Mexicana."}
+  ],
+  "youtube": {
+    "title": "Walmex vende más, pero gana menos: 4 cifras del 3T26 #Shorts",
+    "description": "Walmart de México (WALMEX) en el tercer trimestre de 2026, en 4 cifras:\n• Ingresos: 248,828 millones de pesos (+3% anual).\n• Utilidad neta: 11,027 millones de pesos (-6.1% anual; 11,747 millones en el 3T25).\n• Ventas en México de tiendas con más de un año: +1.7%.\n• Ventas netas de comercio electrónico: +16%.\n\nFuente: reporte del 3T26 de Walmart de México y Centroamérica (27-oct-2026), vía Expansión y Xataka México.\n\nPresenta Mateo, el presentador virtual de AI Acciones México: es una inteligencia artificial; su voz es sintética y el análisis se revisa con las fuentes oficiales.\n\nSon datos, no recomendación. AI Acciones México no tiene posiciones en las empresas analizadas. Invertir conlleva riesgo.\n\n#Walmex #BolsaMexicana #BMV #Acciones #Shorts",
+    "tags": ["Walmex", "Walmart de México", "WALMEX", "Bolsa Mexicana de Valores", "BMV", "acciones mexicanas", "resultados 3T26", "AI Acciones México"]
+  }
+}

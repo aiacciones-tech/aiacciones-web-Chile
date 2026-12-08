@@ -56,6 +56,8 @@ done
 git add -A $Q; [ -d espera-nabd ] && git add -A espera-nabd; git commit -qm "Cola Nabd: video diario de Wall Street $F (en espera de su hora)"
 for i in 1 2 3 4; do git pull -q --rebase origin youtube-cola 2>/dev/null; git push -q origin HEAD:youtube-cola 2>/dev/null && break; sleep $((2**i)); done
 if [ "$Q" = espera-nabd ]; then
+  # Arranca la cadena de liberar-Nabd.yml (duerme hasta la hora de cada pieza): el cron de GitHub se retrasa horas en este repo.
+  (command -v gh >/dev/null && gh api -X POST repos/aiacciones-tech/aiacciones-web-Chile/actions/workflows/liberar-Nabd.yml/dispatches -f ref=main >/dev/null 2>&1 && echo "liberar-Nabd.yml lanzado") || echo "aviso: no pude lanzar liberar-Nabd.yml (lo hará su cron)"
   echo "diario Nabd $F: programado (Riad: video 7:30, Short 13:00, Short 3 16:45, Short 2 21:00; liberar-Nabd.yml)" | tee -a $B/ids.txt; exit 0
 fi
 for i in $(seq 80); do git pull -q origin youtube-cola 2>/dev/null; [ -f $C/resultado.json ] && [ -f $CS/resultado.json ] && break; sleep 15; done

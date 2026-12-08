@@ -38,7 +38,8 @@ coste y saldo de HeyGen (`saldo_antes`/`saldo_despues` de `avatar.json`). Si no 
 **Hora de publicación (Daniel, 5-dic-2026): mañana del Golfo.** `encolar.sh` ya NO sube al momento: deja el video y el Short en
 `espera-nabd/` de youtube-cola y termina enseguida («programado»). `liberar-Nabd.yml` (cada 20 min) sube cada pieza a su hora de `publicar.txt`: video 7:30 de Riad,
 Shorts 13:00, 16:45 y 21:00; Telegram y Buffer salen a esas horas. Por eso en el paso 7 **no** esperes resultado.json ni lances
-youtube-Nabd.yml modo=subir (eso lo publicaría de madrugada). En el resumen y en el correo del avatar pon «programado: video 7:30, Shorts
+youtube-Nabd.yml modo=subir (eso lo publicaría de madrugada). `encolar.sh` lanza `liberar-Nabd.yml`, que duerme hasta la hora
+de cada pieza; si dice «no pude lanzar liberar-Nabd.yml», lánzalo tú (workflow_dispatch en main): el cron de GitHub llega con horas de retraso. En el resumen y en el correo del avatar pon «programado: video 7:30, Shorts
 13:00, 16:45 y 21:00 de Riad» y el enlace del canal (https://www.youtube.com/@nabdwallstreet) en lugar del enlace del video.
 
 **Títulos y miniatura (plan de crecimiento, 5-dic-2026):** el título empieza por el gancho (qué pasó, con la cifra más fuerte), no por

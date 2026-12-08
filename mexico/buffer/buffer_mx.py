@@ -1,0 +1,127 @@
+"""Buffer de AI Acciones México (cuenta propia de Buffer, solo biblioteca estándar).
+
+  python3 mexico/buffer/buffer_mx.py verificar          # prueba la clave y lista los canales (no publica)
+  python3 mexico/buffer/buffer_mx.py publicar <carpeta> # publica en cada red cuyo texto haya en <carpeta>
+
+Redes (cada una con su texto en la carpeta):
+  Facebook  post-facebook.txt   con imagen.png (post) o video.mp4 (reel)
+  Instagram post-instagram.txt  con video.mp4 (reel, p. ej. un Short) o imagen.png (post en el feed)
+La imagen o el vídeo tienen que estar en el repo (Buffer los descarga de raw.githubusercontent.com, del commit
+BUFFER_COMMIT o, si no hay, GITHUB_SHA).
+La clave llega en BUFFER_MX_TOKEN. Opcionales BUFFER_CANAL_FACEBOOK_MX / BUFFER_CANAL_INSTAGRAM_MX con el ID del
+canal si la cuenta tiene más de uno de esa red. Cada envío deja buffer-<red>.json con el ID: no se repite.
+"""
+import json, os, sys, urllib.error, urllib.request
+from datetime import datetime, timezone
+
+API = "https://api.buffer.com"
+REDES = {"facebook": ("Facebook", "post-facebook.txt", "BUFFER_CANAL_FACEBOOK_MX"),
+         "instagram": ("Instagram", "post-instagram.txt", "BUFFER_CANAL_INSTAGRAM_MX")}
+
+
+def gql(consulta):
+    req = urllib.request.Request(API, json.dumps({"query": consulta}).encode(), {
+        "Content-Type": "application/json", "Authorization": f"Bearer {os.environ['BUFFER_MX_TOKEN']}"})
+    try:
+        with urllib.request.urlopen(req, timeout=60) as r:
+            datos = json.loads(r.read())
+    except urllib.error.HTTPError as e:
+        if e.code == 401:
+            sys.exit("Buffer rechazó la clave (401): el secreto existe pero no es una clave válida de la API de Buffer.")
+        sys.exit(f"Error HTTP {e.code} de Buffer: {e.read().decode('utf-8', 'replace')[:800]}")
+    if datos.get("errors"):
+        sys.exit(f"Error de Buffer: {json.dumps(datos['errors'], ensure_ascii=False)[:800]}")
+    return datos["data"]
+
+
+def canales():
+    orgs = gql("query { account { organizations { id name } } }")["account"]["organizations"]
+    todos = []
+    for org in orgs:
+        q = 'query { channels(input: {organizationId: %s}) { id name displayName service isQueuePaused } }'
+        todos += [dict(c, org=org["name"]) for c in gql(q % json.dumps(org["id"]))["channels"]]
+    return todos
+
+
+def canal(lista, red):
+    nombre, _, variable = REDES[red]
+    elegidos = [c for c in lista if c["service"] == red]
+    if os.environ.get(variable):
+        elegidos = [c for c in elegidos if c["id"] == os.environ[variable]]
+    if len(elegidos) > 1:
+        sys.exit(f"Hay más de un canal de {nombre}: define la variable {variable} con el ID.")
+    return elegidos[0] if elegidos else None
+
+
+def verificar():
+    lista = canales()
+    print(f"Canales en la cuenta de Buffer de México ({len(lista)}):")
+    for c in lista:
+        pausa = " (cola en pausa)" if c.get("isQueuePaused") else ""
+        print(f"- {c['service']}: {c.get('displayName') or c['name']} [{c['id']}] en {c['org']}{pausa}")
+    for red, (nombre, _, _) in REDES.items():
+        c = canal(lista, red)
+        print(f"{nombre}: " + (f"{c.get('displayName') or c['name']} [{c['id']}]" if c else "sin canal"))
+    if not lista:
+        sys.exit(1)
+
+
+def enlace(carpeta, archivo):
+    repo = os.environ.get("GITHUB_REPOSITORY", "aiacciones-tech/aiacciones-web-chile")
+    commit = os.environ.get("BUFFER_COMMIT") or os.environ.get("GITHUB_SHA", "main")
+    return f"https://raw.githubusercontent.com/{repo}/{commit}/{carpeta.rstrip('/')}/{archivo}"
+
+
+def publicar(carpeta):
+    lista, fallas, hechas = None, [], 0
+    for red, (nombre, archivo, _) in REDES.items():
+        if not os.path.exists(os.path.join(carpeta, archivo)):
+            continue
+        registro = os.path.join(carpeta, f"buffer-{red}.json")
+        if os.path.exists(registro):
+            print(f"{nombre}: ya publicado antes ({registro}), no se repite.")
+            continue
+        lista = lista if lista is not None else canales()
+        c = canal(lista, red)
+        if not c:
+            fallas.append(f"{nombre}: no hay canal en la cuenta de Buffer de México")
+            continue
+        texto = open(os.path.join(carpeta, archivo), encoding="utf-8").read().strip()
+        video = os.path.exists(os.path.join(carpeta, "video.mp4"))
+        imagen = os.path.exists(os.path.join(carpeta, "imagen.png"))
+        # Buffer exige el tipo en Facebook e Instagram (post, story o reel)
+        tipo = "reel" if video else "post"
+        meta = (f"{{facebook: {{type: {tipo}}}}}" if red == "facebook"
+                else f"{{instagram: {{type: {tipo}, shouldShareToFeed: true}}}}")
+        extra = f", metadata: {meta}"
+        if video:
+            extra += ", assets: [{video: {url: %s, metadata: {thumbnailOffset: 1000}}}]" % json.dumps(enlace(carpeta, "video.mp4"))
+        elif imagen:
+            extra += ", assets: [{image: {url: %s}}]" % json.dumps(enlace(carpeta, "imagen.png"))
+        elif red == "instagram":
+            fallas.append("Instagram: hace falta video.mp4 o imagen.png")
+            continue
+        resp = gql("mutation { createPost(input: {text: %s, channelId: %s, schedulingType: automatic, mode: shareNow%s}) "
+                   "{ ... on PostActionSuccess { post { id dueAt } } ... on MutationError { message } } }"
+                   % (json.dumps(texto, ensure_ascii=False), json.dumps(c["id"]), extra))["createPost"]
+        if "post" not in resp:
+            fallas.append(f"{nombre}: Buffer no aceptó el post: {resp.get('message')}")
+            continue
+        json.dump({"id": resp["post"]["id"], "canal": c["name"], "tipo": tipo, "texto": texto,
+                   "fecha": datetime.now(timezone.utc).isoformat(timespec="seconds")},
+                  open(registro, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+        hechas += 1
+        print(f"OK {nombre}: post {resp['post']['id']} ({tipo}) en {c.get('displayName') or c['name']}.")
+    if fallas:
+        sys.exit("No se mandaron:\n" + "\n".join(fallas))
+    if not hechas:
+        print("Nada nuevo que publicar.")
+
+
+if __name__ == "__main__":
+    if sys.argv[1:] == ["verificar"]:
+        verificar()
+    elif sys.argv[1:2] == ["publicar"] and len(sys.argv) == 3:
+        publicar(sys.argv[2])
+    else:
+        sys.exit(__doc__)

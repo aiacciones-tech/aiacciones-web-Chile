@@ -93,6 +93,7 @@ def s_fin(e,t):
     f.text(0.07,0.49,"▶ "+e["cta"],color=FG,fontsize=44,weight="bold",alpha=ease((t-0.2)/0.5))
     f.text(0.07,0.445,"YouTube @aiaccioneschile",color=ACC2,fontsize=40,weight="bold",alpha=ease((t-0.2)/0.5))
     f.text(0.07,0.40,e.get("web","aiacciones.cl"),color=ACC,fontsize=40,weight="bold",alpha=ease((t-0.2)/0.5))
+    f.text(0.07,0.185,"Datos: TradingView (enlace en la descripción)",color=MUTED,fontsize=28,alpha=ease((t-0.2)/0.5))  # afiliado, solo en pantalla
     f.text(0.07,0.235,S["fuente"]+"\nContenido informativo, no es una\nrecomendación de inversión. Sin posiciones\nen las acciones citadas. Invertir conlleva riesgo.",color=MUTED,fontsize=22,linespacing=1.45,alpha=a)
     return with_logo(to_arr(f),LGB,y=150)
 

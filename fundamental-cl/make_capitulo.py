@@ -195,6 +195,7 @@ def s_fin(i, e, t):
     if e.get("siguiente"): T(f, XL, 0.46, "Próximo capítulo: " + e["siguiente"], ACC, 26, "bold", alpha=b)
     if VJ.get("_cta"): T(f, XL, 0.41, campana.PANTALLA_VIDEO, ACC2, 24, "bold", alpha=b)
     else: T(f, XL, 0.41, "Un capítulo cada domingo · youtube.com/@aiaccioneschile · aiacciones.cl", ACC2, 24, "bold", alpha=b)
+    T(f, XL, 0.365, "Datos de precios y gráficos: TradingView · enlace de afiliado en la descripción", MUTED, 20, alpha=b)  # Daniel, 7-dic-2026
     aviso = (f"Aviso: contenido educativo e informativo. No es una recomendación de inversión ni una invitación a comprar o vender valores. {VJ['nombre']} es solo un ejemplo "
              "para explicar el concepto. Cifras de los informes oficiales de la empresa y de TradingView; los cálculos propios dicen «calculado». No emitimos precio objetivo. "
              "AIAcciones Chile no tiene posiciones en las acciones citadas. Invertir en acciones conlleva riesgo. Guion, gráficos y voz (sintética) hechos con inteligencia artificial.")

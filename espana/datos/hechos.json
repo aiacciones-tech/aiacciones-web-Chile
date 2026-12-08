@@ -1,6 +1,18 @@
 {
- "actualizado": "2026-12-04T22:10Z",
+ "actualizado": "2026-12-07T16:43Z",
  "items": [
+  {
+   "id": "f31d1cb5-c2cd-4c6d-b746-68dc414a9e78",
+   "tipo": "OIR",
+   "fecha": "2026-12-07 10:44",
+   "entidad": "ARCELORMITTAL, S.A.",
+   "nif": "N0181056C",
+   "categoria": "Otra información relevante",
+   "titulo": "Relación de operaciones con acciones propias efectuadas entre el 30 de noviembre y el 4 de diciembre de 2026, en el marco del programa de recompra de acciones anunciado el 30 de junio de 2026.",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7bf31d1cb5-c2cd-4c6d-b746-68dc414a9e78%7d",
+   "ticker": "MTS",
+   "temas": []
+  },
   {
    "id": "8a966bbb-7134-41a6-9abc-ab2381633521",
    "tipo": "OIR",
