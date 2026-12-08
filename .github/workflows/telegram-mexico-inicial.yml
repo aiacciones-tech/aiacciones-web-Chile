@@ -1,0 +1,47 @@
+# TEMPORAL (no fusionar): primera publicación en el canal de Telegram de México.
+# Bienvenida con imagen (fijada) y los vídeos y Shorts ya públicos. Lo publicado queda en la rama redes-mexico (telegram.json).
+name: Telegram México (inicial)
+concurrency: telegram-mexico
+on:
+  push:
+    branches: [claude/telegram-mexico-publicar]
+permissions:
+  contents: write
+jobs:
+  telegram:
+    runs-on: ubuntu-latest
+    env:
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_MX_BOT_TOKEN }}
+      TELEGRAM_CHANNEL: ${{ vars.TELEGRAM_CHANNEL_MX || '@aiaccionesmexico' }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verificar bot y canal
+        run: python3 mexico/telegram/telegram_mx.py verificar
+      - name: Publicar
+        run: |
+          T="$PWD/mexico/telegram/telegram_mx.py"
+          git config --global user.name "aiacciones-bot"
+          git config --global user.email "aiacciones-bot@users.noreply.github.com"
+          git fetch -q --depth=1 origin redes-mexico
+          git worktree add -q -B redes-mexico _redes FETCH_HEAD
+          B=_redes/mexico/telegram/bienvenida
+          mkdir -p "$B"
+          cp mexico/buffer/bienvenida/imagen.png mexico/buffer/bienvenida/post-telegram.txt "$B/"
+          guardar() { (cd _redes && git add mexico && { git diff --cached --quiet || git commit -qm "Telegram México: $1"; }); }
+          python3 "$T" publicar "$B" --fijar; guardar bienvenida
+          printf '{"videoId":"0RnWUI3iaT0","url":"https://www.youtube.com/watch?v=0RnWUI3iaT0","privacy":"public"}' > _redes/mexico/shorts/presentacion/youtube.json
+          printf '{"videoId":"sBM425dEW-s","url":"https://www.youtube.com/watch?v=sBM425dEW-s","privacy":"public"}' > _redes/mexico/shorts/gmexico-3t26/youtube.json
+          for x in videos/presentacion shorts/presentacion videos/gmexico-3t26 shorts/gmexico-3t26; do
+            J=mexico/$x/$( [ "${x%%/*}" = videos ] && echo video.json || echo short.json )
+            python3 "$T" texto "$J" "_redes/mexico/$x"
+            echo "---- $x"; cat "_redes/mexico/$x/post-telegram.txt"
+            python3 "$T" publicar "_redes/mexico/$x"; guardar "$x"
+            sleep 3
+          done
+      - name: Guardar lo publicado
+        if: always()
+        run: |
+          cd _redes || exit 0
+          git add mexico; git diff --cached --quiet || git commit -qm "Telegram México"
+          for i in 1 2 3; do git pull -q --rebase origin redes-mexico && git push -q origin redes-mexico && exit 0; sleep 5; done
+          exit 1
