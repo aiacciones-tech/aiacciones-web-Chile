@@ -106,7 +106,12 @@
    "nombre_completo": "البنك الأهلي السعودي",
    "latino": "Saudi National Bank",
    "busqueda": "سهم الأهلي",
-   "hechos": []
+   "hechos": [
+    {
+     "fecha": "2026-12-09",
+     "youtube": "1twhWG-V3mA"
+    }
+   ]
   },
   {
    "id": "stc",
