@@ -1,0 +1,50 @@
+{
+ "cabecera": "Aktie des Tages · 8. Dezember 2026",
+ "out": "short-2-bolsa-2026-12-08-GE.mp4",
+ "fuente": "Quellen: TradingView, Motley Fool\nund Unusual Whales (8. Dezember 2026).",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "kicker": "Aktie des Tages · Wall Street",
+   "fecha": "Di., 8. Dezember 2026",
+   "indices": [
+    [
+     "Comcast",
+     "+8,55 %",
+     "27,31 $",
+     "teal"
+    ]
+   ],
+   "pregunta": "Hochstufung",
+   "voz": "Comcast plus 8,6 Prozent: Eine Hochstufung und gute Nachrichten von der Konkurrenz."
+  },
+  {
+   "tipo": "cifra",
+   "n": 1,
+   "label": "Was ist passiert?",
+   "big": "Outperform",
+   "delta": "Wolfe Research stuft hoch",
+   "color": "gold",
+   "nota": "Laut Motley Fool auch wegen der Abspaltung\nvon NBCUniversal Mitte 2027.",
+   "voz": "Eins. Laut Motley Fool stufte Wolfe Research Comcast hoch, auch wegen der geplanten Abspaltung von NBCUniversal."
+  },
+  {
+   "tipo": "cifra",
+   "n": 2,
+   "label": "Die Branche",
+   "big": "+11,48 %",
+   "delta": "Charter am selben Tag",
+   "color": "teal",
+   "nota": "AT&T erwartet schwächere Breitband-Zuwächse\n(Unusual Whales). Keine Kaufsignale.",
+   "voz": "Zwei. Auch Charter stieg um 11,5 Prozent, nachdem AT&T schwächere Breitband-Zuwächse ankündigte."
+  },
+  {
+   "tipo": "fin",
+   "nombre": "Wall Street auf Deutsch",
+   "titular": "Jeden Morgen:\nDer Tagesbericht",
+   "cta": "Das ganze Video auf dem Kanal",
+   "pregunta": "Kennen Sie Comcast\noder Sky?",
+   "voz": "Kennen Sie Comcast oder Sky? Schreiben Sie es in die Kommentare. Den ganzen Tagesbericht finden Sie auf unserem Kanal. Keine Anlageberatung."
+  }
+ ]
+}

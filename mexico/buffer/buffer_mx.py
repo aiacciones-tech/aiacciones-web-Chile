@@ -6,9 +6,10 @@
 Redes (cada una con su texto en la carpeta):
   Facebook  post-facebook.txt   con imagen.png (post) o video.mp4 (reel)
   Instagram post-instagram.txt  con video.mp4 (reel, p. ej. un Short) o imagen.png (post en el feed)
+  Threads   post-threads.txt    (máximo 500 caracteres) con video.mp4 o imagen.png si hay, o solo texto
 La imagen o el vídeo tienen que estar en el repo (Buffer los descarga de raw.githubusercontent.com, del commit
 BUFFER_COMMIT o, si no hay, GITHUB_SHA).
-La clave llega en BUFFER_MX_TOKEN. Opcionales BUFFER_CANAL_FACEBOOK_MX / BUFFER_CANAL_INSTAGRAM_MX con el ID del
+La clave llega en BUFFER_MX_TOKEN. Opcionales BUFFER_CANAL_FACEBOOK_MX / _INSTAGRAM_MX / _THREADS_MX con el ID del
 canal si la cuenta tiene más de uno de esa red. Cada envío deja buffer-<red>.json con el ID: no se repite.
 """
 import json, os, sys, urllib.error, urllib.request
@@ -16,7 +17,9 @@ from datetime import datetime, timezone
 
 API = "https://api.buffer.com"
 REDES = {"facebook": ("Facebook", "post-facebook.txt", "BUFFER_CANAL_FACEBOOK_MX"),
-         "instagram": ("Instagram", "post-instagram.txt", "BUFFER_CANAL_INSTAGRAM_MX")}
+         "instagram": ("Instagram", "post-instagram.txt", "BUFFER_CANAL_INSTAGRAM_MX"),
+         "threads": ("Threads", "post-threads.txt", "BUFFER_CANAL_THREADS_MX")}
+LIMITE = {"threads": 500, "instagram": 2200}
 
 
 def gql(consulta):
@@ -87,13 +90,18 @@ def publicar(carpeta):
             fallas.append(f"{nombre}: no hay canal en la cuenta de Buffer de México")
             continue
         texto = open(os.path.join(carpeta, archivo), encoding="utf-8").read().strip()
+        if red in LIMITE and len(texto) > LIMITE[red]:
+            fallas.append(f"{nombre}: el texto tiene {len(texto)} caracteres (máximo {LIMITE[red]})")
+            continue
         video = os.path.exists(os.path.join(carpeta, "video.mp4"))
         imagen = os.path.exists(os.path.join(carpeta, "imagen.png"))
-        # Buffer exige el tipo en Facebook e Instagram (post, story o reel)
+        # Buffer exige el tipo en Facebook e Instagram (post, story o reel); Threads no lleva metadata
         tipo = "reel" if video else "post"
-        meta = (f"{{facebook: {{type: {tipo}}}}}" if red == "facebook"
-                else f"{{instagram: {{type: {tipo}, shouldShareToFeed: true}}}}")
-        extra = f", metadata: {meta}"
+        extra = ""
+        if red == "facebook":
+            extra = f", metadata: {{facebook: {{type: {tipo}}}}}"
+        elif red == "instagram":
+            extra = f", metadata: {{instagram: {{type: {tipo}, shouldShareToFeed: true}}}}"
         if video:
             extra += ", assets: [{video: {url: %s, metadata: {thumbnailOffset: 1000}}}]" % json.dumps(enlace(carpeta, "video.mp4"))
         elif imagen:

@@ -1,0 +1,33 @@
+{
+ "fecha": "2026-12-08",
+ "cabecera": "DAX am Abend · 8. Dezember 2026",
+ "out": "dax-2026-12-08-GE.mp4",
+ "fuente": "Quellen: TradingView (Xetra-Schlusskurse), dpa-AFX\nüber finanzen.net (8. Dezember 2026).",
+ "titulo_yt": "DAX −0,16 % vor dem Fed-Zinsentscheid: 26.000 Punkte bleiben eine Hürde",
+ "resumen": "Der DAX schließt am Dienstag, 8. Dezember, 0,16 % tiefer bei 25.758,99 Punkten. Laut dpa-AFX bleibt die Marke von 26.000 Punkten eine Hürde; am Mittwochabend entscheidet die US-Notenbank über die Zinsen.",
+ "claves": ["Continental +1,08 %, SAP +0,91 %",
+            "Beiersdorf −1,71 %, MTU Aero Engines −1,69 %",
+            "MDAX −0,86 %, Euro Stoxx 50 −0,23 %; Fed-Entscheid und Broadcom-Zahlen am Mittwoch",
+            "DAX 2,9 % über der 200-Tage-Linie, 4,6 % unter dem Rekordhoch (berechnet)"],
+ "tags": ["Continental", "SAP", "Beiersdorf", "MTU Aero Engines", "Fed"],
+ "escenas": [
+  {"tipo": "titulo", "kicker": "DAX · Handelstag vom", "fecha": "Di., 8. Dezember 2026",
+   "indices": [["DAX", "−0,16 %", "25.758,99", "neg"], ["MDAX", "−0,86 %", "30.131,96", "neg"]],
+   "pregunta": "Warten auf die Fed",
+   "voz": "DAX, Dienstag, 8. Dezember. Warten auf die Fed. Drei Punkte."},
+  {"tipo": "cifra", "n": 1, "label": "Das Wichtigste", "big": "−0,16 %", "delta": "DAX schließt bei 25.759 Punkten", "color": "neg",
+   "nota": "26.000 Punkte bleiben eine Hürde.\nMittwoch: Zinsentscheid der Fed\n(dpa-AFX).",
+   "voz": "Eins. Der DAX verliert 0,16 Prozent auf 25.759 Punkte. Laut dpa-AFX bleibt die Marke von 26.000 eine Hürde. Am Mittwochabend entscheidet die US-Notenbank über die Zinsen."},
+  {"tipo": "cifra", "n": 2, "label": "Gewinner und Verlierer", "big": "−1,71 %", "delta": "Beiersdorf Schlusslicht", "color": "neg",
+   "barras": [["Continental", 1.08], ["SAP", 0.91], ["MTU", -1.69], ["Beiersdorf", -1.71]],
+   "nota": "MDAX verliert 0,86 %.",
+   "voz": "Zwei. Vorn liegen Continental mit plus 1,1 Prozent und SAP mit plus 0,9 Prozent. Beiersdorf und MTU verlieren je rund 1,7 Prozent."},
+  {"tipo": "kpis", "n": 3, "label": "Charttechnik DAX",
+   "items": [["51", "RSI 14", "blue"], ["+2,9 %", "über der 200-Tage-Linie (berechnet)", "teal"], ["−4,6 %", "unter dem Rekordhoch vom 12. November", "neg"]],
+   "nota": "Das sind Daten, keine Kauf- oder Verkaufssignale.",
+   "voz": "Drei. Der DAX liegt 2,9 Prozent über seiner 200-Tage-Linie und 4,6 Prozent unter dem Rekordhoch."},
+  {"tipo": "fin", "nombre": "Wall Street auf Deutsch", "titular": "Morgen früh:\nWall Street", "cta": "Tagesbericht vor Börsenstart",
+   "pregunta": "Welche DAX-Aktie sollen\nwir uns ansehen?",
+   "voz": "Welche DAX-Aktie sollen wir uns ansehen? Schreiben Sie es in die Kommentare. Den Tagesbericht gibt es morgen früh. Keine Anlageberatung."}
+ ]
+}

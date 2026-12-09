@@ -1,7 +1,7 @@
 # Vídeo horizontal de AI Acciones México presentado por Mateo (presentador virtual con IA, voz es-MX-JorgeNeural).
 # Genera la voz (aquí, porque el contenedor de Claude no llega al servicio de voz), renderiza vídeo y miniatura y los sube a
 # YouTube con containsSyntheticMedia y la privacidad de "youtube"."privacy" del JSON (por defecto privado).
-# Con redes=si publica además en la página de Facebook un post con el enlace del vídeo (Buffer de México).
+# Con redes=si publica además en Facebook y Threads un post con el enlace del vídeo (Buffer de México).
 # Entrada: mexico/videos/<id>/video.json. El mp4 y la miniatura quedan como artefacto del run.
 name: Vídeo (México)
 concurrency: youtube-mexico
@@ -15,7 +15,7 @@ on:
         description: "si = subir a YouTube; no = solo renderizar"
         default: si
       redes:
-        description: "si = post en Facebook con el enlace del vídeo (Buffer de México); no = solo YouTube"
+        description: "si = post en Facebook y Threads con el enlace del vídeo (Buffer de México); no = solo YouTube"
         default: "no"
 permissions:
   contents: write
@@ -50,7 +50,7 @@ jobs:
           YT_MX_CLIENT_SECRET: ${{ secrets.YT_MX_CLIENT_SECRET }}
           YT_MX_REFRESH_TOKEN: ${{ secrets.YT_MX_REFRESH_TOKEN }}
         run: python3 mexico/youtube/subir_short.py "mexico/videos/$ID/video.json"
-      - name: Post en Facebook con el enlace (Buffer)
+      - name: Post en Facebook y Threads con el enlace (Buffer)
         # Los textos van a la rama redes-mexico; buffer-facebook.json queda ahí con el ID del post, así que relanzar no repite.
         if: inputs.redes == 'si' && inputs.subir == 'si'
         env:
@@ -58,6 +58,7 @@ jobs:
           BUFFER_MX_TOKEN: ${{ secrets.BUFFER_MX_TOKEN }}
           BUFFER_CANAL_FACEBOOK_MX: ${{ vars.BUFFER_CANAL_FACEBOOK_MX }}
           BUFFER_CANAL_INSTAGRAM_MX: ${{ vars.BUFFER_CANAL_INSTAGRAM_MX }}
+          BUFFER_CANAL_THREADS_MX: ${{ vars.BUFFER_CANAL_THREADS_MX }}
         run: |
           [ -n "$BUFFER_MX_TOKEN" ] || { echo "::error::Falta el secreto BUFFER_MX_TOKEN"; exit 1; }
           git config --global user.name "aiacciones-bot"

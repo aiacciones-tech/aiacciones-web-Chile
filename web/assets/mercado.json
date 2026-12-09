@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-08T07:16Z",
+ "actualizado": "2026-12-09T06:07Z",
  "acciones": {
   "andina-a": {
    "t": "ANDINA-A",
@@ -327,16 +327,16 @@
   }
  },
  "fwd": {
-  "v": 10.29,
+  "v": 10.3,
   "cobertura": 92,
   "empresas": 30,
   "fecha": "2026-12-07"
  },
  "wpe": {
-  "pe": 11.78,
+  "pe": 11.7,
   "avg5": 10.04,
   "avg10": 12.97,
-  "fecha": "2026-12-07",
+  "fecha": "2026-12-08",
   "fuente": "worldperatio.com (MSCI Chile, ETF ECH)"
  }
 }
