@@ -32,6 +32,28 @@ jobs:
       - name: Verificar credenciales
         if: github.event_name == 'workflow_dispatch' && inputs.modo != 'subir'
         run: python3 scripts/youtube.py verificar
+      - name: Añadir el enlace al canal de Telegram en las descripciones pendientes
+        # Daniel, 9-dic-2026: todos los vídeos nuevos de España llevan t.me/AIAccionesEspana arriba en la descripción
+        if: github.event_name == 'push' || inputs.modo == 'subir'
+        run: |
+          python3 - <<'PY'
+          import glob, json, os
+          TG = "📲 Síguenos también en Telegram: https://t.me/AIAccionesEspana"
+          for m in glob.glob("cola-es/*/meta.json"):
+              d = os.path.dirname(m)
+              if os.path.exists(os.path.join(d, "resultado.json")):
+                  continue
+              meta = json.load(open(m, encoding="utf-8"))
+              t = meta.get("description", "")
+              if "t.me/AIAccionesEspana" in t or len(t.encode()) + len(TG.encode()) + 1 > 5000:
+                  continue
+              lineas = t.split("\n")
+              i = next((k for k, l in enumerate(lineas) if "aiacciones.es" in l), 0)
+              lineas.insert(i + 1, TG)
+              meta["description"] = "\n".join(lineas)
+              json.dump(meta, open(m, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+              print(f"{d}: enlace de Telegram añadido")
+          PY
       - name: Subir videos pendientes
         if: github.event_name == 'push' || inputs.modo == 'subir'
         run: python3 scripts/youtube.py subir cola-es
