@@ -14,48 +14,48 @@
    "id": "intro",
    "tipo": "portada",
    "capitulo": "La respuesta corta",
-   "kicker": "Indra en 2026, en bolsa y en sus cuentas",
-   "respuesta": "En bolsa, un 35,7 % más que al cierre de 2025",
-   "sub": "65,86 € el 7-dic · cartera de pedidos de 22.165 M€ (+133 %)",
-   "voz": "Indra sube un 35,7 % en bolsa en 2026: cerró el 7 de diciembre en 65,86 euros, frente a 48,54 al cierre de 2025, según nuestro cálculo con datos de TradingView. Y su cartera de pedidos se ha más que duplicado, hasta 22.165 millones de euros. Ha sido un año de fuertes subidas y caídas. Repasamos qué ha pasado, con fuentes. Es contenido informativo, no una recomendación de inversión."
+   "kicker": "ACS en 2026, en bolsa y en sus cuentas",
+   "respuesta": "Beneficio ordinario hasta septiembre: +35 %",
+   "sub": "En bolsa, 83,65 € el 8-dic: un 40,8 % por debajo de su máximo de mayo",
+   "voz": "ACS gana cada vez más, pero su acción ha hecho un viaje de ida y vuelta en 2026. Hasta septiembre, su beneficio ordinario creció un 35 %, hasta 789 millones de euros. En bolsa, llegó a subir un 66 % hasta su máximo de mayo, y el 8 de diciembre cerró en 83,65 euros: un 1,4 % menos que al cierre de 2025, según nuestro cálculo con datos de TradingView. Repasamos qué ha pasado, con fuentes. Es contenido informativo, no una recomendación de inversión."
   },
   {
    "id": "anual",
    "tipo": "cifras",
    "capitulo": "El punto de partida: 2025",
    "kicker": "Resultados de 2025, publicados el 25-feb-2026",
-   "titulo": "Beneficio de 436 millones en 2025, un 57 % más",
+   "titulo": "950 millones de beneficio en 2025, un 15 % más",
    "cifras": [
     [
-     "5.457 M€",
-     "Ingresos de 2025",
+     "49.848 M€",
+     "Ventas de 2025",
      "acc2"
     ],
     [
-     "436 M€",
-     "Beneficio neto: +57 %",
+     "950 M€",
+     "Beneficio neto: +15 %",
      "acc"
     ],
     [
-     "517 M€",
-     "Ebit (margen del 9,5 %)",
+     "857 M€",
+     "Beneficio ordinario",
      "pur"
     ],
     [
-     "0,30 €",
-     "Dividendo por acción, pagado en julio (+20 %)",
+     "92.858 M€",
+     "Cartera de obras a dic-25",
      "neg"
     ]
    ],
-   "fuente": "Fuente: resultados de 2025 de Indra Group (25-feb-2026); dividendo: Indra Group y Artículo 14",
-   "voz": "Primero, el punto de partida. El 25 de febrero, Indra presentó sus cuentas de 2025: ingresos de 5.457 millones de euros y un beneficio neto de 436 millones, un 57 % más. El ebit, el resultado de explotación, fue de 517 millones, con un margen del 9,5 %. Propuso un dividendo de 0,30 euros por acción, un 20 % más, que pagó en julio. Al día siguiente, la acción cerró con una subida del 21,3 %."
+   "fuente": "Fuente: resultados de 2025 de ACS (25-feb-2026)",
+   "voz": "Primero, el punto de partida. El 25 de febrero, ACS presentó sus cuentas de 2025: ventas de 49.848 millones de euros y un beneficio neto de 950 millones, un 15 % más. Sin partidas puntuales, el beneficio ordinario fue de 857 millones. Y cerró el año con una cartera de obras y servicios de 92.858 millones."
   },
   {
    "id": "nueve",
    "tipo": "tabla",
    "capitulo": "Las cuentas de 2026",
    "kicker": "Nueve primeros meses de 2026 (enero a septiembre)",
-   "titulo": "Ingresos +28,6 % y beneficio +22 %",
+   "titulo": "Ventas +12 % y beneficio ordinario +35 %",
    "columnas": [
     "Partida",
     "Nueve meses 2026",
@@ -68,106 +68,102 @@
    ],
    "filas": [
     [
-     "Ingresos",
-     "4.645 M€",
-     "+28,6 % (orgánico +16 %)"
+     "Ventas",
+     "41.262 M€",
+     "+12,3 % (+13,7 % sin divisas)"
     ],
     [
      "Ebitda",
-     "657 M€",
-     "+62,1 % (margen del 14,2 %)"
+     "2.506 M€",
+     "+13,0 %"
     ],
     [
      "Ebit",
-     "454 M€",
-     "+42,4 % (margen del 9,8 %)"
+     "1.807 M€",
+     "+20,7 %"
     ],
     [
      "Beneficio neto",
-     "355,5 M€",
-     "+22,0 %"
+     "789 M€",
+     "+20,5 %"
     ],
     [
-     "Contratación",
-     "8.085 M€",
-     "+81,7 %"
+     "Beneficio ordinario",
+     "789 M€",
+     "+35,0 %"
     ],
     [
-     "Cartera de pedidos",
-     "22.165 M€",
-     "+133 %"
+     "Cartera",
+     "110.994 M€",
+     "+24,3 %"
     ]
    ],
-   "destacar": 3,
-   "fuente": "Fuente: resultados de los nueve primeros meses de 2026 de Indra Group (CNMV, 29-oct-2026)",
-   "voz": "Vamos con 2026. Hasta septiembre, Indra ingresó 4.645 millones, un 28,6 % más; sin las empresas incorporadas, el crecimiento orgánico fue del 16 %. El ebitda subió un 62,1 %, hasta 657 millones, y el ebit un 42,4 %. El beneficio neto fue de 355,5 millones, un 22 % más: en 2025 incluía una revalorización puntual de 100 millones. Contrató 8.085 millones, un 81,7 % más, y la cartera de pedidos llegó a 22.165 millones. Para todo 2026, la empresa mantiene sus objetivos: más de 7.000 millones de ingresos y más de 700 de ebit."
+   "destacar": 4,
+   "fuente": "Fuente: resultados de los nueve primeros meses de 2026 de ACS (CNMV, 11-nov-2026)",
+   "voz": "Vamos con 2026. Hasta septiembre, las ventas de ACS sumaron 41.262 millones, un 12,3 % más. El ebitda subió un 13 % y el ebit, el resultado de explotación, un 20,7 %. El beneficio neto fue de 789 millones, un 20,5 % más; y como en 2025 había 70 millones de partidas puntuales, el beneficio ordinario creció un 35 %. La cartera llegó a 110.994 millones, un 24,3 % más. Para todo el año, la empresa espera que el beneficio ordinario crezca entre un 30 y un 35 %, y hasta septiembre iba en la parte alta."
   },
   {
    "id": "negocios",
    "tipo": "barras",
-   "capitulo": "De dónde vienen los ingresos",
-   "kicker": "Ingresos por negocio, nueve meses de 2026",
-   "titulo": "Defensa duplica sus ingresos",
+   "capitulo": "De dónde viene el beneficio",
+   "kicker": "Beneficio ordinario por división, nueve meses de 2026",
+   "titulo": "Turner, la mitad del beneficio",
    "barras": [
     [
-     "Minsait (tecnología)",
-     2240
+     "Turner (EE. UU.)",
+     524
     ],
     [
-     "Defensa",
-     1408
+     "Ingeniería y Construcción",
+     192
     ],
     [
-     "Tráfico Aéreo",
-     446
+     "CIMIC (Australia)",
+     157
     ],
     [
-     "Espacio",
-     286
-    ],
-    [
-     "Movilidad",
-     264
+     "Infraestructuras",
+     131
     ]
    ],
    "formato": "{:,.0f} M€",
-   "destacar": "Defensa",
+   "destacar": "Turner (EE. UU.)",
    "color": "acc2",
    "color_destacado": "acc",
-   "nota": "Defensa: +100,3 % · Espacio: +372,5 % (con Hispasat e Hisdesat)",
-   "fuente": "Fuente: resultados de los nueve primeros meses de 2026 de Indra Group (29-oct-2026)",
-   "voz": "¿De dónde vienen esos ingresos? Minsait, el negocio de tecnología, sigue siendo el mayor, con 2.240 millones, casi igual que un año antes. Defensa duplicó sus ingresos, hasta 1.408 millones, un 100,3 % más. Tráfico Aéreo aportó 446 millones; Espacio, 286, casi cinco veces más tras incorporar Hispasat e Hisdesat; y Movilidad, 264."
+   "nota": "Turner: 52,2 % de las cuatro divisiones (calculado) · +44,2 %",
+   "fuente": "Fuente: resultados de nueve meses de 2026 de ACS (11-nov-2026), tabla por divisiones · porcentaje: calculado",
+   "voz": "¿De dónde sale ese beneficio? Sobre todo de Turner, su constructora en Estados Unidos: 524 millones, un 44,2 % más, y según nuestro cálculo el 52,2 % de lo que aportan las cuatro divisiones. Le siguen Ingeniería y Construcción, con 192 millones; CIMIC, en Australia, con 157; e Infraestructuras, con Abertis, con 131. La cartera de centros de datos ronda los 26.000 millones, casi el doble que un año antes."
   },
   {
-   "id": "plan",
+   "id": "caja",
    "tipo": "cifras",
-   "capitulo": "El plan Forward2030",
-   "kicker": "Objetivos de la empresa, presentados el 25-nov-2026",
-   "titulo": "Más de 12.000 millones de ingresos en 2030",
+   "capitulo": "Deuda, dividendo y objetivos",
+   "kicker": "Deuda, dividendo y objetivos de la empresa",
+   "titulo": "Más inversión, deuda neta de 908 millones",
    "cifras": [
     [
-     "> 12.000 M€",
-     "Ingresos en 2030",
-     "acc"
+     "908 M€",
+     "Deuda neta a sep-26",
+     "neg"
     ],
     [
-     "> 1.500 M€",
-     "Ebit en 2030 (margen >12,5 %)",
+     "2.172 M€",
+     "Inversiones financieras (9M)",
      "acc2"
     ],
     [
-     "> 3.100 M€",
-     "Caja generada en 2026-2030",
-     "pur"
+     "1,866 €",
+     "Dividendo, 15-jul",
+     "acc"
     ],
     [
-     "15-25 %",
-     "Del beneficio ajustado, para dividendo",
-     "neg"
+     "x2",
+     "Beneficio en 2030 (objetivo)",
+     "pur"
     ]
    ],
-   "fuente": "Fuente: Indra Group, nota del plan estratégico (25-nov-2026); dividendo: presentación del plan, según Rankia",
-   "voz": "El 25 de noviembre, Indra presentó su plan estratégico, Forward2030. Sus objetivos: más de 12.000 millones de ingresos en 2030, más del doble que en 2025, y un ebit de más de 1.500 millones, con un margen superior al 12,5 %. Además, generar más de 3.100 millones de caja entre 2026 y 2030, sin contar los anticipos de los programas de Defensa. Y repartir como dividendo entre el 15 y el 25 % del beneficio ajustado. Son objetivos de la propia empresa, no previsiones nuestras. Ese día, la acción subió un 3,8 %."
+   "fuente": "Fuente: ACS (11-nov-2026); dividendo: Europa Press (24-jun-2026); objetivo 2030: XTB (4-dic-2026)",
+   "voz": "En el balance, ACS ha invertido mucho: 2.172 millones en inversiones financieras hasta septiembre, en centros de datos, en Thiess y en más acciones de Hochtief. Por eso pasó de tener caja neta en junio a una deuda neta de 908 millones en septiembre. En julio pagó su dividendo complementario de 2025, de 1,866 euros por derecho, en formato flexible. Y en su día del inversor, el 12 de noviembre, se fijó como objetivo duplicar su beneficio en 2030, según XTB. Es un objetivo de la empresa, no una previsión nuestra."
   },
   {
    "id": "hechos",
@@ -177,56 +173,52 @@
    "titulo": "Cuatro fechas que han marcado el año",
    "puntos": [
     [
-     "19 de marzo",
-     "EM&E, de los Escribano, se retira de la fusión: −12,3 %."
-    ],
-    [
      "5 de mayo",
-     "Los Escribano colocan su 14,3 % de Indra entre inversores."
+     "+9,85 % y máximos históricos, tras informes de analistas."
     ],
     [
-     "17 de noviembre",
-     "Noticias de una investigación de contratos de Defensa: −6,4 %."
+     "7 de mayo",
+     "Máximo del año: 141,20 € durante la sesión."
+    ],
+    [
+     "4 de noviembre",
+     "−5,1 % por dudas regulatorias sobre centros de datos en EE. UU."
     ],
     [
      "25 de noviembre",
-     "Plan Forward2030: objetivos hasta 2030."
+     "Mínimo del año: 79,55 € durante la sesión."
     ]
    ],
-   "fuente": "Fuente: elDiario.es (19-mar), Crónica Global (5-may), Economía 3 (18-nov), Indra Group (25-nov); variaciones: TradingView, calculado",
-   "voz": "Cuatro fechas resumen el año. El 19 de marzo, EM&E, la empresa de la familia Escribano, se retiró de la fusión con Indra tras las objeciones de la SEPI, su mayor accionista; la acción cerró con una caída del 12,3 %, en 50 euros. Después, Ángel Escribano dejó la presidencia, que ocupa ahora Ángel Simón, y el 5 de mayo los Escribano colocaron su 14,3 % de Indra entre inversores. El 17 de noviembre, la acción cayó un 6,4 % tras noticias de una investigación de Anticorrupción sobre contratos de Defensa, según la prensa. Y el 25 de noviembre llegó el plan Forward2030."
+   "fuente": "Fuente: Libertad Digital (5-may), JKN (4-nov); máximo y mínimo: TradingView",
+   "voz": "Cuatro fechas resumen el año en bolsa. El 5 de mayo, la acción subió un 9,85 % y marcó máximos históricos, después de que varios analistas elevaran sus valoraciones, según la prensa. El 7 de mayo tocó su máximo del año, 141,20 euros durante la sesión. Desde ahí, la acción bajó con las dudas sobre la inversión en inteligencia artificial: el 4 de noviembre cayó un 5,1 % por el temor a un mayor control regulatorio de los centros de datos en Estados Unidos, según la prensa. Y el 25 de noviembre tocó su mínimo del año, 79,55 euros."
   },
   {
    "id": "bolsa",
    "tipo": "grafico",
    "capitulo": "La acción en bolsa",
    "kicker": "La acción, en datos",
-   "titulo": "Un 35,7 % más en el año, en máximos de 2026",
+   "titulo": "De +66 % en mayo a −1,4 % en el año",
    "desde": "2026-01-02",
    "panel": "",
    "lineas": [],
-   "voz": "En el gráfico, la acción de Indra en 2026. Cerró 2025 en 48,54 euros. Tocó su mínimo del año el 30 de marzo, con 43,40 euros durante la sesión, después de la ruptura con EM&E. Tras los resultados del 29 de octubre llegó a 65,40, y en noviembre bajó hasta 49,67 el día 20. Tras el plan estratégico subió ocho sesiones seguidas, y cerró el 7 de diciembre en 65,86 euros, con un máximo del año de 66,60 durante esa sesión. En el año, un 35,7 % más, según nuestro cálculo. Son datos del pasado y no anticipan lo que pasará.",
+   "voz": "En el gráfico, la acción de ACS en 2026. Cerró 2025 en 84,85 euros. Subió hasta los 141,20 de mayo, un 66,4 % más, y desde ahí ha caído hasta cerrar el 8 de diciembre en 83,65 euros: un 40,8 % por debajo de ese máximo y un 1,4 % menos que al cierre de 2025, según nuestros cálculos. A finales de junio, la cotización también descontó el dividendo de 1,866 euros. Son datos del pasado y no anticipan lo que pasará.",
    "marcas": [
     {
-     "fecha": "2026-02-26",
+     "fecha": "2026-05-07",
      "tipo": "cruce",
-     "texto": "+21,3 % el 26 feb\n(resultados 2025)",
+     "texto": "Máximo 141,20\n7 may",
      "arriba": false
     },
     {
-     "fecha": "2026-03-30",
-     "tipo": "suelo",
-     "texto": "Mínimo 43,40\n30 mar"
+     "fecha": "2026-11-04",
+     "tipo": "cruce",
+     "texto": "−5,1 % el 4 nov",
+     "arriba": true
     },
     {
-     "fecha": "2026-11-20",
+     "fecha": "2026-11-25",
      "tipo": "suelo",
-     "texto": "49,67\n20 nov"
-    },
-    {
-     "fecha": "2026-12-07",
-     "tipo": "techo",
-     "texto": "Máximo 66,60\n7 dic"
+     "texto": "Mínimo 79,55\n25 nov"
     }
    ],
    "nota": "Variaciones: calculado"
@@ -236,123 +228,122 @@
    "tipo": "fin",
    "capitulo": "Resumen",
    "claves": [
-    "En bolsa: 65,86 € el 7-dic, +35,7 % en el año (calculado)",
-    "Nueve meses: ingresos +28,6 % y beneficio de 355,5 M€",
-    "Cartera de pedidos: 22.165 M€ (+133 %)",
-    "Plan Forward2030: más de 12.000 M€ de ingresos en 2030"
+    "Nueve meses: beneficio de 789 M€ (ordinario +35 %)",
+    "Cartera de 110.994 M€ (+24,3 %); Turner aporta la mitad",
+    "Objetivo de la empresa: duplicar el beneficio en 2030",
+    "En bolsa: 83,65 € el 8-dic, −1,4 % en el año (calculado)"
    ],
-   "voz": "En resumen: en 2026, Indra sube un 35,7 % en bolsa, con fuertes altibajos. Hasta septiembre, sus ingresos crecieron un 28,6 % y ganó 355,5 millones, y su cartera de pedidos supera los 22.000 millones. Su plan apunta a más de 12.000 millones de ingresos en 2030. Los resultados de 2026 se esperan a finales de febrero. Las fuentes están en la descripción. Las velas de este gráfico vienen de TradingView; tienes el enlace en la descripción. Suscríbete para seguir el IBEX 35 cada día de bolsa."
+   "voz": "En resumen: en 2026, ACS ha ganado 789 millones hasta septiembre, con el beneficio ordinario un 35 % más alto, una cartera de casi 111.000 millones y Turner como motor. En bolsa, la subida hasta mayo se ha deshecho y la acción termina casi donde empezó el año. Los resultados de 2026 se esperan a finales de febrero. Las fuentes están en la descripción. Las velas de este gráfico vienen de TradingView; tienes el enlace en la descripción. Suscríbete para seguir el IBEX 35 cada día de bolsa."
   }
  ],
  "short": [
   {
    "id": "s_titulo",
    "tipo": "titulo",
-   "pregunta": "¿Qué le pasa a Indra?",
+   "pregunta": "¿Qué le pasa a ACS?",
    "sub": "Su 2026, en bolsa y en cuentas",
-   "voz": "Indra sube más de un 35 % en bolsa en 2026, en un año de sustos. ¿Qué ha pasado? Te lo contamos en menos de un minuto."
+   "voz": "ACS gana un 35 % más, pero su acción está donde empezó el año. ¿Qué ha pasado? Te lo contamos en menos de un minuto."
   },
   {
    "id": "s_cifras",
    "tipo": "cifras",
-   "titulo": "Indra en 2026",
+   "titulo": "ACS en 2026",
    "cifras": [
     [
-     "+35,7 %",
-     "La acción en el año (7-dic)",
+     "+35 %",
+     "Beneficio ordinario 9M",
      "acc"
     ],
     [
-     "22.165 M€",
-     "Cartera de pedidos (+133 %)",
+     "+66 %",
+     "La acción hasta mayo",
      "acc2"
     ],
     [
-     "+28,6 %",
-     "Ingresos hasta septiembre",
+     "−1,4 %",
+     "La acción en el año (8-dic)",
      "neg"
     ]
    ],
-   "voz": "La acción cerró el 7 de diciembre en 65,86 euros, un 35,7 % más que al cierre de 2025. Su cartera de pedidos llegó a 22.165 millones, y sus ingresos crecieron un 28,6 % hasta septiembre."
+   "voz": "Hasta septiembre, su beneficio ordinario creció un 35 %. En bolsa llegó a subir un 66 % hasta mayo, pero el 8 de diciembre cerró en 83,65 euros, un 1,4 % menos que al cierre de 2025."
   },
   {
    "id": "s_mirar",
    "tipo": "puntos",
-   "titulo": "Los sustos del año",
+   "titulo": "El viaje de la acción",
    "puntos": [
-    "19-mar: −12,3 %, fin de la fusión con EM&E",
-    "17-nov: −6,4 %, investigación de contratos",
-    "25-nov: plan 2030 y ocho sesiones al alza"
+    "7-may: máximo de 141,20 €",
+    "4-nov: −5,1 %, dudas sobre centros de datos",
+    "25-nov: mínimo de 79,55 €"
    ],
-   "voz": "Cayó un 12,3 % el 19 de marzo, cuando EM&E abandonó la fusión, y un 6,4 % el 17 de noviembre, por noticias de una investigación de contratos de Defensa. Tras su plan para 2030 subió ocho sesiones seguidas."
+   "voz": "Tocó 141,20 euros el 7 de mayo. Después, las dudas sobre la inversión en inteligencia artificial y los centros de datos la llevaron hasta 79,55 euros el 25 de noviembre."
   },
   {
    "id": "s_fin",
    "tipo": "fin",
-   "voz": "El vídeo completo, con las cuentas, el plan y el dividendo, en nuestro canal. Contenido informativo, no es una recomendación."
+   "voz": "El vídeo completo, con las cuentas, Turner y el dividendo, en nuestro canal. Contenido informativo, no es una recomendación."
   }
  ],
  "info": {
-  "titulo": "Indra en 2026: la acción +35,7 % y cartera de 22.165 M€ | Plan 2030, EM&E y dividendo",
-  "titulo_b": "Indra: qué ha pasado en 2026 en bolsa y en sus cuentas (cifras con fuentes)",
-  "titulo_short": "Indra en 2026: +35,7 % en bolsa en un año de sustos #Shorts",
-  "resumen": "Qué ha pasado con Indra en 2026, con fuentes: resultados de 2025 (436 M€ de beneficio, +57 %), nueve meses de 2026 (ingresos de 4.645 M€, +28,6 %, y beneficio de 355,5 M€, +22 %), ingresos por negocio, la cartera de 22.165 M€, el plan Forward2030 (más de 12.000 M€ de ingresos en 2030), el fin de la fusión con EM&E, la salida de los Escribano, la caída del 17-nov y la evolución de la acción hasta el cierre del 7 de diciembre de 2026.",
-  "elaborado": "8 de diciembre de 2026",
-  "fuentes": "Indra Group: resultados de 2025 (25-feb-2026) y de nueve meses de 2026 (CNMV, 29-oct-2026), nota del plan Forward2030 (25-nov-2026); Rankia (política de dividendo del plan); Artículo 14 (dividendo de 2025); elDiario.es (EM&E, 19-mar-2026); Crónica Global (venta de los Escribano, 5-may-2026); Economía 3 (caída del 17-nov-2026); cotización: TradingView (BME:IDR, hasta el cierre del 7-dic-2026)",
+  "titulo": "ACS en 2026: beneficio ordinario +35 % y la acción −41 % desde mayo | Turner y dividendo",
+  "titulo_b": "ACS: qué ha pasado en 2026 en bolsa y en sus cuentas (cifras con fuentes)",
+  "titulo_short": "ACS en 2026: gana un 35 % más, pero la acción vuelve al punto de partida #Shorts",
+  "resumen": "Qué ha pasado con ACS en 2026, con fuentes: resultados de 2025 (950 M€ de beneficio), nueve meses de 2026 (789 M€; beneficio ordinario +35 %; ventas de 41.262 M€), el beneficio por divisiones con Turner a la cabeza, la cartera de 110.994 M€, la deuda neta, el dividendo de julio, el objetivo de duplicar el beneficio en 2030 y la evolución de la acción, del máximo de mayo al cierre del 8 de diciembre de 2026.",
+  "elaborado": "9 de diciembre de 2026",
+  "fuentes": "ACS: resultados de 2025 (25-feb-2026) y de nueve meses de 2026 (CNMV, 11-nov-2026); Europa Press vía Demócrata (dividendo, 24-jun-2026); XTB (objetivo 2030, 4-dic-2026); Libertad Digital (5-may-2026); JKN (4-nov-2026); cotización: TradingView (BME:ACS, hasta el cierre del 8-dic-2026)",
   "enlaces": [
    [
-    "Plan Forward2030 (Indra Group)",
-    "https://www.indragroup.com/cms-content/2026/11/261125-NP-Indra-Group-Nuevo-Plan-Estrategico.pdf"
+    "Nueve meses de 2026 (ACS)",
+    "https://pressroom.grupoacs.com/en/news/acs-group-reports-net-profit-of-789-million-euros-in-the-first-9-months-of-2026"
    ],
    [
-    "Nueve meses de 2026 (Infobae / Europa Press)",
-    "https://www.infobae.com/america/agencias/2026/10/29/indra-eleva-un-22-su-beneficio-neto-hasta-septiembre-con-355-millones-y-dispara-sus-ingresos-un-29/"
+    "Resultados de 2025 (ACS)",
+    "https://pressroom.grupoacs.com/en/news/acs-group-increases-its-net-profit-by-15-to-950-million"
    ],
    [
-    "EM&E se retira (elDiario.es)",
-    "https://www.eldiario.es/economia/em-e-renuncia-fusion-indra-tensiones-gobierno_1_13082259.html"
+    "Dividendo de julio (Demócrata / Europa Press)",
+    "https://www.democrata.es/economia/acs-activa-dividendo-flexible-con-canje-de-69-derechos-por-accion-y-abono-en-efectivo-el-15-de-julio/"
    ],
    [
-    "Venta de los Escribano (Crónica Global)",
-    "https://cronicaglobal.elespanol.com/business/20260505/escribano-venden-indra-cierran-crisis-frustrada-eme/1003742758235_0.html"
+    "Máximos de mayo (Libertad Digital)",
+    "https://www.libertaddigital.com/libremercado/negocios/2026-05-05/acs-se-dispara-casi-un-10-por-ciento-en-bolsa-y-marca-maximos-historicos-tras-nuevas-mejoras-de-analistas-1b-7399731/"
    ],
    [
-    "Caída del 17-nov (Economía 3)",
-    "https://economia3.com/2026/11/18/765060-indra-cae-un-641-en-bolsa-por-la-investigacion-de-contratos-de-defensa/"
+    "Objetivo 2030 (XTB)",
+    "https://www.xtb.com/es/analisis-de-mercado/acs-es-el-farolillo-rojo-de-la-sesion-en-espana-que-esta-viendo-el-mercado"
    ]
   ],
-  "hashtags": "#Indra #IBEX35 #Defensa #Resultados #BolsaEspañola",
-  "hashtags_short": "#Indra #IBEX35 #Shorts",
+  "hashtags": "#ACS #IBEX35 #Construcción #Resultados #BolsaEspañola",
+  "hashtags_short": "#ACS #IBEX35 #Shorts",
   "tags": [
-   "Indra",
-   "acciones Indra",
-   "Indra bolsa",
-   "Indra 2026",
-   "Indra resultados",
-   "Indra plan estratégico",
-   "Indra Forward2030",
-   "Indra dividendo",
-   "IDR",
-   "Indra defensa"
+   "ACS",
+   "acciones ACS",
+   "ACS bolsa",
+   "ACS 2026",
+   "ACS resultados",
+   "ACS dividendo",
+   "Turner",
+   "ACS centros de datos",
+   "Florentino Pérez ACS"
   ],
-  "x": "Indra en 2026:\n• Acción: 65,86 € el 7-dic, +35,7 % en el año\n• 9M: ingresos +28,6 %, beneficio 355,5 M€\n• Cartera 22.165 M€ (+133 %)\n• Plan 2030: >12.000 M€ de ingresos",
-  "tiktok": "Indra en 2026: la acción sube un 35,7 % en el año, con una cartera de pedidos de 22.165 millones y un plan para superar los 12.000 millones de ingresos en 2030. Pero no ha sido un año tranquilo.",
+  "x": "ACS en 2026:\n• 9M: beneficio 789 M€ (ordinario +35 %)\n• Cartera 110.994 M€ (+24,3 %)\n• Acción: máximo 141,20 € (7-may)\n• 83,65 € el 8-dic, −1,4 % en el año",
+  "tiktok": "ACS en 2026: beneficio ordinario +35 % hasta septiembre y cartera de casi 111.000 millones, pero la acción ha devuelto toda la subida hasta mayo y está casi donde empezó el año.",
   "linkedin": {
    "datos": [
-    "Nueve meses de 2026: ingresos de 4.645 M€ (+28,6 %; orgánico +16 %), ebitda de 657 M€ (+62,1 %) y beneficio neto de 355,5 M€ (+22 %).",
-    "Defensa duplica sus ingresos (1.408 M€, +100,3 %) y la cartera de pedidos llega a 22.165 M€ (+133 %).",
-    "Plan Forward2030 (25-nov): más de 12.000 M€ de ingresos y más de 1.500 M€ de ebit en 2030; dividendo del 15-25 % del beneficio ajustado.",
-    "En bolsa: 65,86 € al cierre del 7-dic, un 35,7 % más que al cierre de 2025 (calculado), tras caídas del 12,3 % (19-mar, fin de la fusión con EM&E) y del 6,4 % (17-nov)."
+    "Nueve meses de 2026: ventas de 41.262 M€ (+12,3 %) y beneficio neto de 789 M€ (+20,5 %; ordinario +35 %).",
+    "Turner aporta 524 M€ (+44,2 %), el 52,2 % del beneficio de las cuatro divisiones (calculado). Cartera: 110.994 M€ (+24,3 %).",
+    "Deuda neta de 908 M€ en septiembre tras 2.172 M€ de inversiones financieras; dividendo complementario de 1,866 € en julio.",
+    "En bolsa: máximo de 141,20 € el 7-may y cierre de 83,65 € el 8-dic, un 1,4 % menos que al cierre de 2025 (calculado)."
    ],
-   "conclusion": "El crecimiento de Defensa y la cartera explican las cuentas de 2026; la bolsa ha reflejado además el fin de la fusión con EM&E, la salida de los Escribano y las noticias sobre contratos de Defensa."
+   "conclusion": "Las cuentas crecen con Turner y los centros de datos; la bolsa, en cambio, ha devuelto la subida de la primavera con las dudas sobre la inversión en inteligencia artificial."
   }
  },
  "miniatura": {
-  "etiqueta": "Indra en 2026",
-  "titulo": "Indra en 2026",
-  "cifra": "+35,7 %",
+  "etiqueta": "ACS en 2026",
+  "titulo": "ACS en 2026",
+  "cifra": "+35 %",
   "color": "acc",
-  "sub": "La acción en el año · cartera 22.165 M€",
-  "gancho_b": "¿Qué ha pasado este año?"
+  "sub": "Beneficio ordinario 9M · acción −1,4 % en el año",
+  "gancho_b": "¿Por qué cae en bolsa?"
  }
 }
