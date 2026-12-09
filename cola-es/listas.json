@@ -822,6 +822,22 @@
   ],
   "bolsa-2026-12-07-short2": [
    "shorts"
+  ],
+  "fijo-acs-2026": [
+   "guias"
+  ],
+  "fijo-acs-2026-short": [
+   "guias",
+   "shorts"
+  ],
+  "bolsa-2026-12-09": [
+   "diario"
+  ],
+  "bolsa-2026-12-09-short": [
+   "shorts"
+  ],
+  "bolsa-2026-12-08-short2": [
+   "shorts"
   ]
  }
 }
