@@ -90,6 +90,10 @@ def verificar():
     print(f"Bot: @{bot['username']} ({bot['first_name']})")
     chat = llamar("getChat", {"chat_id": canal()})
     print(f"Canal: {chat.get('title')} (@{chat.get('username', '-')}, id {chat['id']})")
+    try:
+        print(f"Suscriptores: {llamar('getChatMemberCount', {'chat_id': chat['id']})}")
+    except SystemExit:
+        pass
     yo = llamar("getChatMember", {"chat_id": chat["id"], "user_id": bot["id"]})
     if yo.get("status") not in ("administrator", "creator") or not yo.get("can_post_messages", yo["status"] == "creator"):
         sys.exit("El bot no es administrador del canal o no tiene permiso para publicar mensajes.")
