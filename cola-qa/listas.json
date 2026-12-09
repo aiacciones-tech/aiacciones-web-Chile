@@ -79,6 +79,26 @@
   "empresa-baladna": {
    "id": "PLIDbvKVTJANM",
    "titulo": "سهم بلدنا: النتائج والتحليل"
+  },
+  "empresa-gis": {
+   "id": "PLI6DyVjcexaU",
+   "titulo": "سهم الخليج الدولية للخدمات: النتائج والتحليل"
+  },
+  "empresa-udc": {
+   "id": "PLQjpWtodsnP4",
+   "titulo": "سهم المتحدة للتنمية: النتائج والتحليل"
+  },
+  "empresa-qic": {
+   "id": "PLbMPflEPe9yo",
+   "titulo": "سهم قطر للتأمين: النتائج والتحليل"
+  },
+  "diario": {
+   "id": "PLVPFSz13lQ7s",
+   "titulo": "بورصة قطر هذا الأسبوع: الملخص الأسبوعي والتحليل الفني"
+  },
+  "shorts-diario": {
+   "id": "PLco84Zwq5ddI",
+   "titulo": "بورصة قطر في دقيقة: ملخص كل جلسة وسهم اليوم"
   }
  },
  "añadidos": {
@@ -220,6 +240,47 @@
   "iq-3T26-short": [
    "empresa-iq",
    "resultados-3T26"
+  ],
+  "baladna-3T26": [
+   "empresa-baladna",
+   "resultados-3T26"
+  ],
+  "baladna-3T26-short": [
+   "empresa-baladna",
+   "resultados-3T26"
+  ],
+  "gis-3T26": [
+   "empresa-gis",
+   "resultados-3T26"
+  ],
+  "gis-3T26-short": [
+   "empresa-gis",
+   "resultados-3T26"
+  ],
+  "udc-3T26": [
+   "empresa-udc",
+   "resultados-3T26"
+  ],
+  "udc-3T26-short": [
+   "empresa-udc",
+   "resultados-3T26"
+  ],
+  "qic-3T26": [
+   "empresa-qic",
+   "resultados-3T26"
+  ],
+  "qic-3T26-short": [
+   "empresa-qic",
+   "resultados-3T26"
+  ],
+  "bolsa-2026-11-08": [
+   "diario"
+  ],
+  "bolsa-2026-11-08-short": [
+   "shorts-diario"
+  ],
+  "bolsa-2026-11-09": [
+   "diario"
   ]
  }
 }
