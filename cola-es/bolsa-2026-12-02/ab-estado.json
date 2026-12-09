@@ -14,7 +14,7 @@
  },
  "orden": "AB",
  "inicio": "2026-12-02",
- "mostrada": "B",
+ "mostrada": "A",
  "contadores": {
   "2026-12-03": {
    "vistas": 12,
@@ -45,6 +45,10 @@
   {
    "variante": "B",
    "utc": "2026-12-08T20:19:25+00:00"
+  },
+  {
+   "variante": "A",
+   "utc": "2026-12-09T23:23:58+00:00"
   }
  ],
  "dias": [

@@ -1,0 +1,25 @@
+{
+ "slug": "fijo-acs-2026",
+ "videoId": "ZNy4DUO8PX8",
+ "que": "ambos",
+ "variantes": {
+  "A": {
+   "estilo": "fijo-titulo",
+   "titulo": "ACS en 2026: beneficio ordinario +35 % y la acción −41 % desde mayo | Turner y dividendo"
+  },
+  "B": {
+   "estilo": "fijo-gancho",
+   "titulo": "ACS: qué ha pasado en 2026 en bolsa y en sus cuentas (cifras con fuentes)"
+  }
+ },
+ "orden": "AB",
+ "inicio": "2026-12-09",
+ "mostrada": "A",
+ "cambios": [
+  {
+   "variante": "A",
+   "utc": "2026-12-09T09:25:20+00:00"
+  }
+ ],
+ "dias": []
+}

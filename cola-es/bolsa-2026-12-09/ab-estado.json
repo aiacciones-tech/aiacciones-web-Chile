@@ -1,0 +1,25 @@
+{
+ "slug": "bolsa-2026-12-09",
+ "videoId": "2vApDsLwqb8",
+ "que": "ambos",
+ "variantes": {
+  "A": {
+   "estilo": "fecha",
+   "titulo": "IBEX 35 hoy (9-dic-2026): +0,35% con la banca antes de la Fed; Repsol -3% | Técnico y fundamental"
+  },
+  "B": {
+   "estilo": "gancho",
+   "titulo": "IBEX 35 hoy +0,35%: la banca tira antes de la Fed | Bolsa española (9-dic-2026)"
+  }
+ },
+ "orden": "BA",
+ "inicio": "2026-12-09",
+ "mostrada": "A",
+ "cambios": [
+  {
+   "variante": "A",
+   "utc": "2026-12-09T17:23:05+00:00"
+  }
+ ],
+ "dias": []
+}
