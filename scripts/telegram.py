@@ -27,7 +27,7 @@ Opcional (lo usa Chile):
   TELEGRAM_TEXTO_YOUTUBE=...      frase antes del enlace al canal de YouTube (por defecto en árabe)
   TELEGRAM_WEB=https://aiacciones.cl   si el texto no trae ese sitio, se añade "🌐 <web>" al final
 """
-import json
+import json, re
 import os
 import sys
 import time
@@ -100,6 +100,24 @@ def verificar():
     print("El bot es administrador y puede publicar. Todo listo.")
 
 
+def desde_descripcion(meta_path):
+    """Post armado con el título y el inicio de la descripción de YouTube, para videos sin post-telegram.txt ni texto
+    de respaldo (p. ej. los videos de resultados de Chile desde que LinkedIn publica el Short). Se activa con TELEGRAM_DESDE_META."""
+    meta = json.load(open(meta_path, encoding="utf-8"))
+    titulo = re.sub(r"\s*#shorts?\b", "", meta.get("title", ""), flags=re.I).strip()
+    lineas = [l for l in meta.get("description", "").split("\n")
+              if "t.me/" not in l and "/herramientas/" not in l]
+    cuerpo = ""
+    for bloque in "\n".join(lineas).strip().split("\n\n"):
+        bloque = bloque.strip()
+        if not bloque or bloque.lower().startswith(("capítulos", "aviso importante")):
+            break
+        if cuerpo and len(cuerpo) + len(bloque) > 700:
+            break
+        cuerpo += ("\n\n" if cuerpo else "") + bloque
+    return f"{titulo}\n\n{cuerpo}\n\n▶️ Video: {{youtube}}".strip()
+
+
 def pendiente(carpeta):
     """Devuelve (texto, foto) si hay que publicar la carpeta, o None."""
     if os.path.exists(os.path.join(carpeta, REGISTRO)):
@@ -108,7 +126,9 @@ def pendiente(carpeta):
     todos = tuple(x.strip() for x in os.environ.get("TELEGRAM_TEXTOS", "").split(",") if x.strip()) or TEXTOS
     textos = todos[:1] if solo or carpeta.rstrip("/").endswith("-short") else todos
     archivo = next((t for t in textos if os.path.isfile(os.path.join(carpeta, t))), None)
-    if not archivo:
+    desde_meta = os.environ.get("TELEGRAM_DESDE_META", "").strip()
+    if not archivo and not (desde_meta and not carpeta.rstrip("/").endswith("-short")
+                            and os.path.isfile(os.path.join(carpeta, "meta.json"))):
         return None
     res_path = os.path.join(carpeta, "resultado.json")
     if not os.path.exists(res_path):
@@ -122,7 +142,12 @@ def pendiente(carpeta):
     if res.get("privacy") != "public":
         print(f"{carpeta}: el video no es público todavía")
         return None
-    texto = open(os.path.join(carpeta, archivo), encoding="utf-8").read().strip()
+    if archivo:
+        texto = open(os.path.join(carpeta, archivo), encoding="utf-8").read().strip()
+    elif res.get("subido", "") >= desde_meta:
+        texto = desde_descripcion(os.path.join(carpeta, "meta.json"))
+    else:
+        return None
     texto = texto.replace("{youtube}", f"https://youtu.be/{res['videoId']}")
     yt = os.environ.get("TELEGRAM_CANAL_YOUTUBE", "").strip()
     if yt and yt.split("//")[-1].lower() not in texto.lower():
