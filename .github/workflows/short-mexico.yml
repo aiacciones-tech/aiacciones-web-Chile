@@ -13,7 +13,7 @@ on:
         description: "si = subir a YouTube (privado salvo que el JSON diga otra cosa); no = solo renderizar"
         default: si
       redes:
-        description: "si = publicar también como Reel en Facebook e Instagram, y en Threads (Buffer de México); no = solo YouTube"
+        description: "si = publicar también como Reel en Facebook e Instagram, y en Threads (Buffer de México) y Telegram; no = solo YouTube"
         default: "no"
 permissions:
   contents: write
@@ -75,6 +75,32 @@ jobs:
           git add "$D"
           if ! git diff --cached --quiet; then
             git commit -qm "IDs de Buffer México $ID"
+            for i in 1 2 3; do git pull -q --rebase origin redes-mexico && git push -q origin redes-mexico && break; sleep 5; done
+          fi
+          [ -z "$FALLO" ]
+      - name: Telegram (canal t.me/aiaccionesmexico)
+        # Anuncia el Short si quedó público en YouTube. telegram.json queda en la rama redes-mexico, así que relanzar no repite.
+        if: inputs.redes == 'si' && inputs.subir == 'si' && !cancelled()
+        env:
+          ID: ${{ inputs.id }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_MX_BOT_TOKEN }}
+          TELEGRAM_CHANNEL: ${{ vars.TELEGRAM_CHANNEL_MX || '@aiaccionesmexico' }}
+        run: |
+          [ -n "$TELEGRAM_BOT_TOKEN" ] || { echo "::error::Falta el secreto TELEGRAM_MX_BOT_TOKEN"; exit 1; }
+          git config --global user.name "aiacciones-bot"
+          git config --global user.email "aiacciones-bot@users.noreply.github.com"
+          if [ ! -d _redes ]; then
+            if git fetch -q --depth=1 origin redes-mexico; then git worktree add -q -B redes-mexico _redes FETCH_HEAD
+            else git worktree add -q --orphan -b redes-mexico _redes; fi
+          fi
+          D="mexico/shorts/$ID"
+          mkdir -p "_redes/$D"
+          python3 mexico/telegram/telegram_mx.py texto "$D/short.json" "_redes/$D"
+          python3 mexico/telegram/telegram_mx.py publicar "_redes/$D" || FALLO=1
+          cd _redes
+          git add "$D"
+          if ! git diff --cached --quiet; then
+            git commit -qm "Telegram México $ID"
             for i in 1 2 3; do git pull -q --rebase origin redes-mexico && git push -q origin redes-mexico && break; sleep 5; done
           fi
           [ -z "$FALLO" ]
