@@ -41,6 +41,7 @@ TITULAR = {
 }
 
 YT_CANAL = "https://www.youtube.com/@AIAccionesEspa%C3%B1a"
+TG_CANAL = "https://t.me/AIAccionesEspana"  # canal de Telegram (Daniel, 9-dic-2026: enlazarlo en cabecera, portada y fichas)
 SITIO = "AIAcciones España"
 HOY = dt.date.today()
 MESES = ["ene", "feb", "mar", "abr", "may", "jun", "jul", "ago", "sep", "oct", "nov", "dic"]
@@ -69,6 +70,8 @@ def fecha_dia(iso):
 YT_SVG = ('<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 '
           '31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8ZM9.7 15.1V8.9l5.8 3.1-5.8 3.1Z"/></svg>')
 
+TG_SVG = ('<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M21.9 4.3 18.7 19.4c-.2 1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.4-5 9.1-8.2c.4-.4-.1-.6-.6-.2L6.3 13 1.5 11.5c-1-.3-1-1 .2-1.5L20.6 2.8c.9-.3 1.6.2 1.3 1.5Z"/></svg>')
+
 NAV = [("empresas/index.html", "Empresas"), ("hechos/index.html", "Hechos relevantes"), ("comparadores/index.html", "Comparadores"), ("calendario/index.html", "Calendario"), ("dividendos/index.html", "Dividendos"), ("educacion/index.html", "Educación"),
        ("metodologia/index.html", "Metodología"), ("quienes-somos/index.html", "Quiénes somos"), ("contacto/index.html", "Contacto")]
 
@@ -87,7 +90,7 @@ if CMP_GOOGLE:  # la plataforma de Google decide el consentimiento: no se lee el
 
 LD_PORTADA = {"@context": "https://schema.org", "@graph": [
     {"@type": "Organization", "@id": f"{DOMINIO}/#org", "name": SITIO, "url": f"{DOMINIO}/",
-     "logo": f"{DOMINIO}/assets/logo-aiacciones-espana.png", "sameAs": [YT_CANAL]},
+     "logo": f"{DOMINIO}/assets/logo-aiacciones-espana.png", "sameAs": [YT_CANAL, TG_CANAL]},
     {"@type": "WebSite", "@id": f"{DOMINIO}/#web", "name": SITIO, "url": f"{DOMINIO}/", "inLanguage": "es-ES",
      "publisher": {"@id": f"{DOMINIO}/#org"}}]}
 
@@ -129,6 +132,7 @@ def pagina(ruta, titulo, descripcion, cuerpo, actual=None, imagen=None, ld=None)
     <a class="brand" href="{r}index.html" aria-label="{SITIO}"><img class="brand-logo" src="{r}assets/logo-aiacciones-espana.png" alt="{SITIO}" width="139" height="44"></a>
     <nav class="nav" aria-label="Secciones">{nav}</nav>
     <a class="xbtn" href="{YT_CANAL}" target="_blank" rel="noopener" aria-label="Canal de YouTube">{YT_SVG}<span>YouTube</span></a>
+    <a class="xbtn tg" href="{TG_CANAL}" target="_blank" rel="noopener" aria-label="Únete al canal de Telegram">{TG_SVG}<span>Telegram</span></a>
   </div>
 </header>
 <main class="wrap">
@@ -138,7 +142,7 @@ def pagina(ruta, titulo, descripcion, cuerpo, actual=None, imagen=None, ld=None)
   <div class="wrap foot-grid">
     <div>
       <p class="brand-sm">AIACCIONES ESPAÑA</p>
-      <p>Resultados de las cotizadas españolas explicados en vídeo, con las cifras que publica cada empresa en la CNMV. Síguenos en <a href="{YT_CANAL}" target="_blank" rel="noopener">YouTube</a> o escríbenos desde <a href="{r}contacto/index.html">Contacto</a>.</p>
+      <p>Resultados de las cotizadas españolas explicados en vídeo, con las cifras que publica cada empresa en la CNMV. Síguenos en <a href="{YT_CANAL}" target="_blank" rel="noopener">YouTube</a> y en <a href="{TG_CANAL}" target="_blank" rel="noopener">Telegram</a>, o escríbenos desde <a href="{r}contacto/index.html">Contacto</a>.</p>
     </div>
     <div class="disclaimer">
       <p><b>Aviso.</b> Contenido informativo y educativo. No es una recomendación de inversión ni asesoramiento personalizado, y no emitimos precio objetivo ni opinión sobre si una acción está cara o barata. AIAcciones España no tiene posiciones en las empresas analizadas. Invertir en bolsa implica riesgo de pérdida, incluso de todo el capital. Verifica siempre las cifras en la <a href="https://www.cnmv.es" target="_blank" rel="noopener">CNMV</a>.</p>
@@ -211,11 +215,17 @@ def ficha(f):
   <p class="small"><b>Tres riesgos</b></p><ul class="checks risks">{"".join(f"<li>{e(x)}</li>" for x in f['riesgos'])}</ul></div>
   <div class="aside-box"><h2 class="h-sec">Vídeos</h2><div class="vids">{videos_html(f)}</div></div>
 </section>
-{hechos_ficha(f, NOMBRES)}{enlace_comparador(f)}{enlace_educacion(f)}<section><h2 class="h-sec">Fuentes</h2><p class="small">{e(f['fuentes'])} Las cifras marcadas como calculadas son cálculos propios.</p></section>
+{telegram_caja()}{hechos_ficha(f, NOMBRES)}{enlace_comparador(f)}{enlace_educacion(f)}<section><h2 class="h-sec">Fuentes</h2><p class="small">{e(f['fuentes'])} Las cifras marcadas como calculadas son cálculos propios.</p></section>
 {aviso_ficha(f)}"""
     desc = f"{f['nombre']} ({f['ticker']}): resultados del {f['periodo_largo']}, guía, valoración y vídeo. {f['titular'][:110]}"
     return pagina(f"empresas/{f['id']}", f"{f['nombre']} ({f['ticker']}) resultados {f['periodo']}", desc, cuerpo, "Empresas",
                   imagen=f"https://i.ytimg.com/vi/{f['videos'][0][0]}/hqdefault.jpg" if f["videos"] else None)
+
+
+def telegram_caja():
+    return (f'<section class="tg-box"><p><b>Recibe cada resultado del IBEX 35 en Telegram.</b> El mismo día que la empresa publica: '
+            f'vídeo, cifras clave y enlace a su ficha. Gratis y sin spam.</p>'
+            f'<a class="btn" href="{TG_CANAL}" target="_blank" rel="noopener">{TG_SVG} Únete en Telegram</a></section>\n')
 
 
 def tarjeta(f, r):
@@ -261,7 +271,7 @@ def portada(cal):
   <p class="eyebrow">IBEX 35 · Mercado Continuo</p>
   <h1>Los resultados de las cotizadas españolas, <b>explicados en vídeo</b>.</h1>
   <p class="lede">Cada vez que una empresa del IBEX 35 publica sus cuentas en la CNMV, lo resumimos en un vídeo de unos cinco minutos: ingresos, beneficio por acción, márgenes, deuda, guía, múltiplos frente a su propia historia, y lo que cambió. Solo cifras publicadas, con sus fuentes.</p>
-  <div class="hero-cta"><a class="btn" href="{YT_CANAL}" target="_blank" rel="noopener">Ver el canal de YouTube</a><a class="btn ghost" href="calendario/index.html">Calendario de resultados</a></div>
+  <div class="hero-cta"><a class="btn" href="{YT_CANAL}" target="_blank" rel="noopener">Ver el canal de YouTube</a><a class="btn ghost" href="{TG_CANAL}" target="_blank" rel="noopener">Únete en Telegram</a><a class="btn ghost" href="calendario/index.html">Calendario de resultados</a></div>
 </section>
 <section><h2 class="h-sec">Próximos resultados · {e(cal['trimestre'])}</h2>
 {calendario_tabla(cal, "", solo_proximos=8)}
@@ -713,6 +723,11 @@ def contacto():
 
 
 EXTRA_CSS = """
+/* Telegram (9-dic-2026): segundo botón de la cabecera y caja en las fichas */
+.xbtn + .xbtn { margin-left: 0; }
+.tg-box { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 20px; padding: 16px 20px; border: 1px solid var(--line); border-radius: 12px; }
+.tg-box p { margin: 0; flex: 1 1 320px; }
+.tg-box .btn { display: inline-flex; align-items: center; gap: 8px; }
 /* ---------- AIAcciones España: tipografías del sistema (sin Google Fonts) y piezas propias */
 :root {
   --f-display: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
