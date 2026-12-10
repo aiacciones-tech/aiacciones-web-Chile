@@ -99,6 +99,18 @@
   "shorts-diario": {
    "id": "PLco84Zwq5ddI",
    "titulo": "بورصة قطر في دقيقة: ملخص كل جلسة وسهم اليوم"
+  },
+  "empresa-milaha": {
+   "id": "PLHwHFleOizFc",
+   "titulo": "سهم ملاحة: النتائج والتحليل"
+  },
+  "empresa-barwa": {
+   "id": "PLbKTWrzr2Bys",
+   "titulo": "سهم بروة العقارية: النتائج والتحليل"
+  },
+  "empresa-estithmar": {
+   "id": "PLTpBzAycFtkQ",
+   "titulo": "سهم استثمار القابضة: النتائج والتحليل"
   }
  },
  "añadidos": {
@@ -281,6 +293,75 @@
   ],
   "bolsa-2026-11-09": [
    "diario"
+  ],
+  "bolsa-2026-11-09-short": [
+   "shorts-diario"
+  ],
+  "milaha-3T26": [
+   "empresa-milaha",
+   "resultados-3T26"
+  ],
+  "milaha-3T26-short": [
+   "empresa-milaha",
+   "resultados-3T26"
+  ],
+  "bolsa-2026-11-10": [
+   "diario"
+  ],
+  "bolsa-2026-11-10-short": [
+   "shorts-diario"
+  ],
+  "bolsa-2026-11-11": [
+   "diario"
+  ],
+  "bolsa-2026-11-11-short": [
+   "shorts-diario"
+  ],
+  "bolsa-2026-11-12": [
+   "diario"
+  ],
+  "bolsa-2026-11-12-short": [
+   "shorts-diario"
+  ],
+  "bolsa-2026-11-15": [
+   "diario"
+  ],
+  "bolsa-2026-11-15-short": [
+   "shorts-diario"
+  ],
+  "bolsa-2026-11-16": [
+   "diario"
+  ],
+  "bolsa-2026-11-16-short": [
+   "shorts-diario"
+  ],
+  "bolsa-2026-11-17": [
+   "diario"
+  ],
+  "bolsa-2026-11-17-short": [
+   "shorts-diario"
+  ],
+  "barwa-3T26": [
+   "empresa-barwa",
+   "resultados-3T26"
+  ],
+  "barwa-3T26-short": [
+   "empresa-barwa",
+   "resultados-3T26"
+  ],
+  "estithmar-3T26": [
+   "empresa-estithmar",
+   "resultados-3T26"
+  ],
+  "estithmar-3T26-short": [
+   "empresa-estithmar",
+   "resultados-3T26"
+  ],
+  "bolsa-2026-11-18": [
+   "diario"
+  ],
+  "bolsa-2026-11-18-short": [
+   "shorts-diario"
   ]
  }
 }
