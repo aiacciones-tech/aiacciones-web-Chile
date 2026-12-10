@@ -63,7 +63,7 @@ def marco(f, e, a=1.0):
     f.patches.append(plt.Circle((0.052, 0.075), 0.034, transform=f.transFigure, color=VERDE_OSC, figure=f))
     f.text(0.052, 0.074, "M", color=FG, fontsize=34, weight="bold", ha="center", va="center")
     f.text(0.085, 0.085, "Mateo", color=FG, fontsize=26, weight="bold")
-    f.text(0.085, 0.047, "presentador virtual con IA · voz sintética", color=ORO, fontsize=20, weight="bold")
+    f.text(0.085, 0.047, "presentador con IA", color=ORO, fontsize=20, weight="bold")
     if e.get("fuente_corta"): f.text(0.965, 0.06, e["fuente_corta"], color=MUTED, fontsize=18, ha="right")
 
 

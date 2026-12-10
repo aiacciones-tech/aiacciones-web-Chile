@@ -1,6 +1,54 @@
 {
- "actualizado": "2026-12-08T17:09Z",
+ "actualizado": "2026-12-10T08:06Z",
  "items": [
+  {
+   "id": "302ee8ea-9577-4b68-8d17-f80402b2c1cc",
+   "tipo": "OIR",
+   "fecha": "2026-12-09 19:52",
+   "entidad": "FERROVIAL N.V.",
+   "nif": "N0119863I",
+   "categoria": "Programas de recompra de acciones, estabilización y autocartera",
+   "titulo": "Ferrovial anuncia un cambio de intermediario financiero en relación con su programa de recompra de acciones propias",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b302ee8ea-9577-4b68-8d17-f80402b2c1cc%7d",
+   "ticker": "FER",
+   "temas": []
+  },
+  {
+   "id": "c9fc8a9a-b015-49ed-baa0-40e15a278226",
+   "tipo": "OIR",
+   "fecha": "2026-12-09 16:16",
+   "entidad": "REPSOL, S.A.",
+   "nif": "A78374725",
+   "categoria": "Programas de recompra de acciones, estabilización y autocartera",
+   "titulo": "Operaciones realizadas por Repsol, S.A. al amparo de su Programa de Recompra de acciones entre el 2 y el 8 de diciembre de 2026",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7bc9fc8a9a-b015-49ed-baa0-40e15a278226%7d",
+   "ticker": "REP",
+   "temas": []
+  },
+  {
+   "id": "a18bd348-dbea-4794-9bd9-0151c8aecd98",
+   "tipo": "OIR",
+   "fecha": "2026-12-09 12:04",
+   "entidad": "FERROVIAL N.V.",
+   "nif": "N0119863I",
+   "categoria": "Programas de recompra de acciones, estabilización y autocartera",
+   "titulo": "Operaciones efectuadas por Ferrovial al amparo de su programa de recompra de acciones propias entre el 30 de noviembre y el 4 de diciembre de 2026",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7ba18bd348-dbea-4794-9bd9-0151c8aecd98%7d",
+   "ticker": "FER",
+   "temas": []
+  },
+  {
+   "id": "b175e742-7a07-45fc-a486-047667a51022",
+   "tipo": "OIR",
+   "fecha": "2026-12-09 10:59",
+   "entidad": "BANCO BILBAO VIZCAYA ARGENTARIA, S.A.",
+   "nif": "A48265169",
+   "categoria": "Programas de recompra de acciones, estabilización y autocartera",
+   "titulo": "La Sociedad comunica información relativa a la ejecución del programa de recompra de acciones",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7bb175e742-7a07-45fc-a486-047667a51022%7d",
+   "ticker": "BBVA",
+   "temas": []
+  },
   {
    "id": "b076621f-2854-43c3-bc78-6d25f930f561",
    "tipo": "OIR",
