@@ -14,156 +14,80 @@
    "id": "intro",
    "tipo": "portada",
    "capitulo": "La respuesta corta",
-   "kicker": "ACS en 2026, en bolsa y en sus cuentas",
-   "respuesta": "Beneficio ordinario hasta septiembre: +35 %",
-   "sub": "En bolsa, 83,65 € el 8-dic: un 40,8 % por debajo de su máximo de mayo",
-   "voz": "ACS gana cada vez más, pero su acción ha hecho un viaje de ida y vuelta en 2026. Hasta septiembre, su beneficio ordinario creció un 35 %, hasta 789 millones de euros. En bolsa, llegó a subir un 66 % hasta su máximo de mayo, y el 8 de diciembre cerró en 83,65 euros: un 1,4 % menos que al cierre de 2025, según nuestro cálculo con datos de TradingView. Repasamos qué ha pasado, con fuentes. Es contenido informativo, no una recomendación de inversión."
+   "kicker": "Ferrovial en 2026, en bolsa y en sus cuentas",
+   "respuesta": "En bolsa, +31 % desde su mínimo de octubre",
+   "sub": "56,60 € el 9-dic: un 2,3 % más que al cierre de 2025",
+   "voz": "Ferrovial ha dejado atrás en bolsa su caída de este año y vuelve a ganar en 2026. El 9 de diciembre cerró en 56,60 euros: un 31 % más que en su mínimo de octubre y un 2,3 % más que al cierre de 2025, según nuestro cálculo con datos de TradingView. Mientras, sus autopistas de Estados Unidos siguen tirando de las cuentas. Repasamos qué ha pasado, con fuentes. Es contenido informativo, no una recomendación de inversión."
   },
   {
    "id": "anual",
    "tipo": "cifras",
    "capitulo": "El punto de partida: 2025",
    "kicker": "Resultados de 2025, publicados el 25-feb-2026",
-   "titulo": "950 millones de beneficio en 2025, un 15 % más",
+   "titulo": "Ingresos +8,6 % en 2025; beneficio sin plusvalías",
    "cifras": [
-    [
-     "49.848 M€",
-     "Ventas de 2025",
-     "acc2"
-    ],
-    [
-     "950 M€",
-     "Beneficio neto: +15 %",
-     "acc"
-    ],
-    [
-     "857 M€",
-     "Beneficio ordinario",
-     "pur"
-    ],
-    [
-     "92.858 M€",
-     "Cartera de obras a dic-25",
-     "neg"
-    ]
+    ["9.627 M€", "Ingresos (+8,6 % comparable)", "acc2"],
+    ["1.457 M€", "Ebitda ajustado (+12,2 %)", "acc"],
+    ["888 M€", "Beneficio neto (−72 %)", "neg"],
+    ["Nasdaq 100", "Entrada en diciembre de 2025", "pur"]
    ],
-   "fuente": "Fuente: resultados de 2025 de ACS (25-feb-2026)",
-   "voz": "Primero, el punto de partida. El 25 de febrero, ACS presentó sus cuentas de 2025: ventas de 49.848 millones de euros y un beneficio neto de 950 millones, un 15 % más. Sin partidas puntuales, el beneficio ordinario fue de 857 millones. Y cerró el año con una cartera de obras y servicios de 92.858 millones."
+   "fuente": "Fuente: resultados de 2025 de Ferrovial (25-feb-2026), según Europa Press",
+   "voz": "Primero, el punto de partida. El 25 de febrero, Ferrovial presentó sus cuentas de 2025: ingresos de 9.627 millones de euros, un 8,6 % más en términos comparables, y un ebitda ajustado de 1.457 millones, un 12,2 % más. El beneficio neto fue de 888 millones, un 72 % menos, porque en 2024 había ingresado grandes plusvalías por la venta de activos, como explicó la propia empresa. Además, en diciembre de 2025 entró en el índice Nasdaq 100 de Estados Unidos."
   },
   {
    "id": "nueve",
    "tipo": "tabla",
    "capitulo": "Las cuentas de 2026",
    "kicker": "Nueve primeros meses de 2026 (enero a septiembre)",
-   "titulo": "Ventas +12 % y beneficio ordinario +35 %",
-   "columnas": [
-    "Partida",
-    "Nueve meses 2026",
-    "Variación anual"
-   ],
-   "anchos": [
-    0.34,
-    0.26,
-    0.4
-   ],
+   "titulo": "Ingresos +10,8 % y ebitda +21,8 % comparables",
+   "columnas": ["Partida", "Nueve meses 2026", "Variación anual"],
+   "anchos": [0.34, 0.26, 0.4],
    "filas": [
-    [
-     "Ventas",
-     "41.262 M€",
-     "+12,3 % (+13,7 % sin divisas)"
-    ],
-    [
-     "Ebitda",
-     "2.506 M€",
-     "+13,0 %"
-    ],
-    [
-     "Ebit",
-     "1.807 M€",
-     "+20,7 %"
-    ],
-    [
-     "Beneficio neto",
-     "789 M€",
-     "+20,5 %"
-    ],
-    [
-     "Beneficio ordinario",
-     "789 M€",
-     "+35,0 %"
-    ],
-    [
-     "Cartera",
-     "110.994 M€",
-     "+24,3 %"
-    ]
+    ["Ingresos", "7.402 M€", "+7,1 % (+10,8 % comparable)"],
+    ["Ebitda ajustado", "1.210 M€", "+17,4 % (+21,8 % comparable)"],
+    ["Ebit ajustado", "823 M€", "+19,1 % (+24,2 % comparable)"],
+    ["Dividendos de sus proyectos", "604 M€", "406 M€ un año antes"],
+    ["Cartera de construcción", "18.994 M€", "17.438 M€ en dic-25"],
+    ["Caja neta (sin proyectos)", "1.660 M€", "1.341 M€ en dic-25"]
    ],
-   "destacar": 4,
-   "fuente": "Fuente: resultados de los nueve primeros meses de 2026 de ACS (CNMV, 11-nov-2026)",
-   "voz": "Vamos con 2026. Hasta septiembre, las ventas de ACS sumaron 41.262 millones, un 12,3 % más. El ebitda subió un 13 % y el ebit, el resultado de explotación, un 20,7 %. El beneficio neto fue de 789 millones, un 20,5 % más; y como en 2025 había 70 millones de partidas puntuales, el beneficio ordinario creció un 35 %. La cartera llegó a 110.994 millones, un 24,3 % más. Para todo el año, la empresa espera que el beneficio ordinario crezca entre un 30 y un 35 %, y hasta septiembre iba en la parte alta."
+   "destacar": 1,
+   "fuente": "Fuente: resultados de nueve meses de 2026 de Ferrovial (SEC y CNMV, 27-oct-2026)",
+   "voz": "Vamos con 2026. Hasta septiembre, Ferrovial ingresó 7.402 millones, un 10,8 % más en términos comparables. El ebitda ajustado subió un 21,8 %, hasta 1.210 millones, y el ebit ajustado un 24,2 %. Sus proyectos le pagaron 604 millones en dividendos, frente a 406 un año antes. La cartera de construcción llegó a 18.994 millones, y la caja neta, sin contar la deuda de los proyectos, a 1.660 millones. El informe de nueve meses no publica beneficio neto."
   },
   {
    "id": "negocios",
    "tipo": "barras",
-   "capitulo": "De dónde viene el beneficio",
-   "kicker": "Beneficio ordinario por división, nueve meses de 2026",
-   "titulo": "Turner, la mitad del beneficio",
+   "capitulo": "De dónde viene el resultado",
+   "kicker": "Ebitda ajustado por negocio, nueve meses de 2026",
+   "titulo": "Las autopistas, dos de cada tres euros",
    "barras": [
-    [
-     "Turner (EE. UU.)",
-     524
-    ],
-    [
-     "Ingeniería y Construcción",
-     192
-    ],
-    [
-     "CIMIC (Australia)",
-     157
-    ],
-    [
-     "Infraestructuras",
-     131
-    ]
+    ["Autopistas", 816],
+    ["Construcción", 383],
+    ["Aeropuertos", 30],
+    ["Energía", 20]
    ],
    "formato": "{:,.0f} M€",
-   "destacar": "Turner (EE. UU.)",
+   "destacar": "Autopistas",
    "color": "acc2",
    "color_destacado": "acc",
-   "nota": "Turner: 52,2 % de las cuatro divisiones (calculado) · +44,2 %",
-   "fuente": "Fuente: resultados de nueve meses de 2026 de ACS (11-nov-2026), tabla por divisiones · porcentaje: calculado",
-   "voz": "¿De dónde sale ese beneficio? Sobre todo de Turner, su constructora en Estados Unidos: 524 millones, un 44,2 % más, y según nuestro cálculo el 52,2 % de lo que aportan las cuatro divisiones. Le siguen Ingeniería y Construcción, con 192 millones; CIMIC, en Australia, con 157; e Infraestructuras, con Abertis, con 131. La cartera de centros de datos ronda los 26.000 millones, casi el doble que un año antes."
+   "nota": "Autopistas: 67,4 % del ebitda ajustado del grupo (calculado)",
+   "fuente": "Fuente: resultados de nueve meses de 2026 de Ferrovial (27-oct-2026) · porcentaje: calculado",
+   "voz": "¿De dónde sale ese resultado? Sobre todo de las autopistas: 816 millones de ebitda ajustado, el 67,4 % del total del grupo según nuestro cálculo, con la 407 ETR de Canadá y las autopistas de peaje de Texas y Virginia. Construcción aportó 383 millones, un 23,1 % más; Aeropuertos, 30, y Energía, 20."
   },
   {
-   "id": "caja",
+   "id": "dividendo",
    "tipo": "cifras",
-   "capitulo": "Deuda, dividendo y objetivos",
-   "kicker": "Deuda, dividendo y objetivos de la empresa",
-   "titulo": "Más inversión, deuda neta de 908 millones",
+   "capitulo": "El dividendo",
+   "kicker": "Remuneración al accionista en 2026",
+   "titulo": "Dos dividendos flexibles en 2026",
    "cifras": [
-    [
-     "908 M€",
-     "Deuda neta a sep-26",
-     "neg"
-    ],
-    [
-     "2.172 M€",
-     "Inversiones financieras (9M)",
-     "acc2"
-    ],
-    [
-     "1,866 €",
-     "Dividendo, 15-jul",
-     "acc"
-    ],
-    [
-     "x2",
-     "Beneficio en 2030 (objetivo)",
-     "pur"
-    ]
+    ["0,5578 €", "1.er dividendo flexible 2026", "acc2"],
+    ["0,835 €", "2.º, se paga desde el 10-dic", "acc"],
+    ["391 M€", "Acciones propias, hasta sep.", "pur"],
+    ["5-nov", "Primer día sin el 2.º dividendo", "neg"]
    ],
-   "fuente": "Fuente: ACS (11-nov-2026); dividendo: Europa Press (24-jun-2026); objetivo 2030: XTB (4-dic-2026)",
-   "voz": "En el balance, ACS ha invertido mucho: 2.172 millones en inversiones financieras hasta septiembre, en centros de datos, en Thiess y en más acciones de Hochtief. Por eso pasó de tener caja neta en junio a una deuda neta de 908 millones en septiembre. En julio pagó su dividendo complementario de 2025, de 1,866 euros por derecho, en formato flexible. Y en su día del inversor, el 12 de noviembre, se fijó como objetivo duplicar su beneficio en 2030, según XTB. Es un objetivo de la empresa, no una previsión nuestra."
+   "fuente": "Fuente: Ferrovial (SEC, 27-oct-2026) y Europa Press vía PressDigital (3-nov-2026)",
+   "voz": "En remuneración, Ferrovial reparte dos dividendos flexibles en 2026, que el accionista puede cobrar en efectivo o en acciones nuevas. El primero, de 0,5578 euros por acción. El segundo, de 0,835 euros, se paga a partir de hoy, 10 de diciembre; la acción cotiza sin ese derecho desde el 5 de noviembre. Además, hasta septiembre había adquirido 6,9 millones de acciones propias por 391 millones."
   },
   {
    "id": "hechos",
@@ -172,54 +96,28 @@
    "kicker": "Hechos clave de 2026",
    "titulo": "Cuatro fechas que han marcado el año",
    "puntos": [
-    [
-     "5 de mayo",
-     "+9,85 % y máximos históricos, tras informes de analistas."
-    ],
-    [
-     "7 de mayo",
-     "Máximo del año: 141,20 € durante la sesión."
-    ],
-    [
-     "4 de noviembre",
-     "−5,1 % por dudas regulatorias sobre centros de datos en EE. UU."
-    ],
-    [
-     "25 de noviembre",
-     "Mínimo del año: 79,55 € durante la sesión."
-    ]
+    ["27 de febrero", "Máximo del año: 63,54 € durante la sesión."],
+    ["15 de octubre", "Mínimo del año: 42,77 € durante la sesión."],
+    ["27 de octubre", "+8,4 %, con los detalles de la autopista I-24 de Tennessee."],
+    ["10 de diciembre", "Pago del segundo dividendo flexible: 0,835 €."]
    ],
-   "fuente": "Fuente: Libertad Digital (5-may), JKN (4-nov); máximo y mínimo: TradingView",
-   "voz": "Cuatro fechas resumen el año en bolsa. El 5 de mayo, la acción subió un 9,85 % y marcó máximos históricos, después de que varios analistas elevaran sus valoraciones, según la prensa. El 7 de mayo tocó su máximo del año, 141,20 euros durante la sesión. Desde ahí, la acción bajó con las dudas sobre la inversión en inteligencia artificial: el 4 de noviembre cayó un 5,1 % por el temor a un mayor control regulatorio de los centros de datos en Estados Unidos, según la prensa. Y el 25 de noviembre tocó su mínimo del año, 79,55 euros."
+   "fuente": "Fuente: TradingView (máximo, mínimo y variación, calculado); I-24: Ferrovial (SEC) y XTB (27-oct-2026); dividendo: PressDigital",
+   "voz": "Cuatro fechas resumen el año. El 27 de febrero, tras los resultados de 2025, la acción tocó su máximo del año, 63,54 euros durante la sesión. Desde el verano bajó con fuerza: según Merca2, por el temor a cómo financiaría dos grandes concesiones nuevas en Estados Unidos. El 15 de octubre marcó su mínimo, 42,77 euros. El 27 de octubre subió un 8,4 %, cuando detalló las cifras de la nueva autopista I-24 de Tennessee. Y hoy, 10 de diciembre, empieza a pagar su segundo dividendo flexible."
   },
   {
    "id": "bolsa",
    "tipo": "grafico",
    "capitulo": "La acción en bolsa",
    "kicker": "La acción, en datos",
-   "titulo": "De +66 % en mayo a −1,4 % en el año",
+   "titulo": "Del −33 % de octubre a +2,3 % en el año",
    "desde": "2026-01-02",
    "panel": "",
    "lineas": [],
-   "voz": "En el gráfico, la acción de ACS en 2026. Cerró 2025 en 84,85 euros. Subió hasta los 141,20 de mayo, un 66,4 % más, y desde ahí ha caído hasta cerrar el 8 de diciembre en 83,65 euros: un 40,8 % por debajo de ese máximo y un 1,4 % menos que al cierre de 2025, según nuestros cálculos. A finales de junio, la cotización también descontó el dividendo de 1,866 euros. Son datos del pasado y no anticipan lo que pasará.",
+   "voz": "En el gráfico, la acción de Ferrovial en 2026. Cerró 2025 en 55,34 euros y subió hasta los 63,54 de febrero. Desde ahí cayó hasta los 42,77 de octubre: un 32,7 % menos que el máximo, según nuestro cálculo. Desde ese mínimo ha subido un 31 %, hasta cerrar el 9 de diciembre en 56,60 euros, un 2,3 % por encima del cierre de 2025. Son datos del pasado y no anticipan lo que pasará.",
    "marcas": [
-    {
-     "fecha": "2026-05-07",
-     "tipo": "cruce",
-     "texto": "Máximo 141,20\n7 may",
-     "arriba": false
-    },
-    {
-     "fecha": "2026-11-04",
-     "tipo": "cruce",
-     "texto": "−5,1 % el 4 nov",
-     "arriba": true
-    },
-    {
-     "fecha": "2026-11-25",
-     "tipo": "suelo",
-     "texto": "Mínimo 79,55\n25 nov"
-    }
+    {"fecha": "2026-02-27", "tipo": "cruce", "texto": "Máximo 63,54\n27 feb", "arriba": false},
+    {"fecha": "2026-10-15", "tipo": "suelo", "texto": "Mínimo 42,77\n15 oct"},
+    {"fecha": "2026-10-27", "tipo": "cruce", "texto": "+8,4 % el 27 oct\n(autopista I-24)", "arriba": true}
    ],
    "nota": "Variaciones: calculado"
   },
@@ -228,122 +126,84 @@
    "tipo": "fin",
    "capitulo": "Resumen",
    "claves": [
-    "Nueve meses: beneficio de 789 M€ (ordinario +35 %)",
-    "Cartera de 110.994 M€ (+24,3 %); Turner aporta la mitad",
-    "Objetivo de la empresa: duplicar el beneficio en 2030",
-    "En bolsa: 83,65 € el 8-dic, −1,4 % en el año (calculado)"
+    "Nueve meses: ingresos +10,8 % y ebitda ajustado +21,8 %",
+    "Autopistas: 67,4 % del ebitda ajustado (calculado)",
+    "Dividendos flexibles de 0,5578 € y 0,835 € en 2026",
+    "En bolsa: 56,60 € el 9-dic, +2,3 % en el año (calculado)"
    ],
-   "voz": "En resumen: en 2026, ACS ha ganado 789 millones hasta septiembre, con el beneficio ordinario un 35 % más alto, una cartera de casi 111.000 millones y Turner como motor. En bolsa, la subida hasta mayo se ha deshecho y la acción termina casi donde empezó el año. Los resultados de 2026 se esperan a finales de febrero. Las fuentes están en la descripción. Las velas de este gráfico vienen de TradingView; tienes el enlace en la descripción. Suscríbete para seguir el IBEX 35 cada día de bolsa."
+   "voz": "En resumen: en 2026, Ferrovial ha crecido con sus autopistas de Norteamérica, con el ebitda ajustado un 21,8 % más alto hasta septiembre y una caja neta de 1.660 millones sin contar los proyectos. En bolsa, la caída hasta octubre se ha recuperado y la acción gana un 2,3 % en el año. Los resultados de 2026 se esperan a finales de febrero. Las fuentes están en la descripción. Las velas de este gráfico vienen de TradingView; tienes el enlace en la descripción. Suscríbete para seguir el IBEX 35 cada día de bolsa."
   }
  ],
  "short": [
   {
    "id": "s_titulo",
    "tipo": "titulo",
-   "pregunta": "¿Qué le pasa a ACS?",
+   "pregunta": "¿Qué le pasa a Ferrovial?",
    "sub": "Su 2026, en bolsa y en cuentas",
-   "voz": "ACS gana un 35 % más, pero su acción está donde empezó el año. ¿Qué ha pasado? Te lo contamos en menos de un minuto."
+   "voz": "Ferrovial llegó a caer un 33 % en bolsa y ya vuelve a ganar en el año. ¿Qué ha pasado en 2026? Te lo contamos en menos de un minuto."
   },
   {
    "id": "s_cifras",
    "tipo": "cifras",
-   "titulo": "ACS en 2026",
+   "titulo": "Ferrovial en 2026",
    "cifras": [
-    [
-     "+35 %",
-     "Beneficio ordinario 9M",
-     "acc"
-    ],
-    [
-     "+66 %",
-     "La acción hasta mayo",
-     "acc2"
-    ],
-    [
-     "−1,4 %",
-     "La acción en el año (8-dic)",
-     "neg"
-    ]
+    ["+21,8 %", "Ebitda ajustado 9M (comparable)", "acc"],
+    ["+31 %", "Desde el mínimo de octubre", "acc2"],
+    ["+2,3 %", "La acción en el año (9-dic)", "neg"]
    ],
-   "voz": "Hasta septiembre, su beneficio ordinario creció un 35 %. En bolsa llegó a subir un 66 % hasta mayo, pero el 8 de diciembre cerró en 83,65 euros, un 1,4 % menos que al cierre de 2025."
+   "voz": "Hasta septiembre, su ebitda ajustado creció un 21,8 % en términos comparables. En bolsa, la acción ha subido un 31 % desde su mínimo de octubre y gana un 2,3 % en el año."
   },
   {
    "id": "s_mirar",
    "tipo": "puntos",
    "titulo": "El viaje de la acción",
    "puntos": [
-    "7-may: máximo de 141,20 €",
-    "4-nov: −5,1 %, dudas sobre centros de datos",
-    "25-nov: mínimo de 79,55 €"
+    "27-feb: máximo de 63,54 €",
+    "15-oct: mínimo de 42,77 €",
+    "27-oct: +8,4 % con la autopista I-24"
    ],
-   "voz": "Tocó 141,20 euros el 7 de mayo. Después, las dudas sobre la inversión en inteligencia artificial y los centros de datos la llevaron hasta 79,55 euros el 25 de noviembre."
+   "voz": "Tocó 63,54 euros en febrero y cayó hasta 42,77 en octubre. El 27 de octubre subió un 8,4 % con los detalles de la autopista I-24 de Tennessee, y desde ahí ha recuperado terreno."
   },
   {
    "id": "s_fin",
    "tipo": "fin",
-   "voz": "El vídeo completo, con las cuentas, Turner y el dividendo, en nuestro canal. Contenido informativo, no es una recomendación."
+   "voz": "El vídeo completo, con las cuentas, las autopistas y el dividendo, en nuestro canal. Contenido informativo, no es una recomendación."
   }
  ],
  "info": {
-  "titulo": "ACS en 2026: beneficio ordinario +35 % y la acción −41 % desde mayo | Turner y dividendo",
-  "titulo_b": "ACS: qué ha pasado en 2026 en bolsa y en sus cuentas (cifras con fuentes)",
-  "titulo_short": "ACS en 2026: gana un 35 % más, pero la acción vuelve al punto de partida #Shorts",
-  "resumen": "Qué ha pasado con ACS en 2026, con fuentes: resultados de 2025 (950 M€ de beneficio), nueve meses de 2026 (789 M€; beneficio ordinario +35 %; ventas de 41.262 M€), el beneficio por divisiones con Turner a la cabeza, la cartera de 110.994 M€, la deuda neta, el dividendo de julio, el objetivo de duplicar el beneficio en 2030 y la evolución de la acción, del máximo de mayo al cierre del 8 de diciembre de 2026.",
-  "elaborado": "9 de diciembre de 2026",
-  "fuentes": "ACS: resultados de 2025 (25-feb-2026) y de nueve meses de 2026 (CNMV, 11-nov-2026); Europa Press vía Demócrata (dividendo, 24-jun-2026); XTB (objetivo 2030, 4-dic-2026); Libertad Digital (5-may-2026); JKN (4-nov-2026); cotización: TradingView (BME:ACS, hasta el cierre del 8-dic-2026)",
+  "titulo": "Ferrovial en 2026: +31 % desde el mínimo de octubre | Autopistas, dividendo y resultados",
+  "titulo_b": "Ferrovial: qué ha pasado en 2026 en bolsa y en sus cuentas (cifras con fuentes)",
+  "titulo_short": "Ferrovial en 2026: cae un 33 % y vuelve a ganar en el año #Shorts",
+  "resumen": "Qué ha pasado con Ferrovial en 2026, con fuentes: resultados de 2025 (ingresos de 9.627 M€ y beneficio de 888 M€), nueve meses de 2026 (ingresos +10,8 % y ebitda ajustado +21,8 % comparables), el peso de las autopistas, la caja neta, los dos dividendos flexibles y la recompra, la autopista I-24 de Tennessee y la evolución de la acción, del máximo de febrero al mínimo de octubre y al cierre del 9 de diciembre de 2026.",
+  "elaborado": "10 de diciembre de 2026",
+  "fuentes": "Ferrovial: resultados de 2025 (25-feb-2026, según Europa Press) y de nueve meses de 2026 (SEC y CNMV, 27-oct-2026); dividendo: Europa Press vía PressDigital (3-nov-2026); I-24: Ferrovial (SEC) y XTB (27-oct-2026); Merca2 (2-dic-2026); cotización: TradingView (BME:FER, hasta el cierre del 9-dic-2026)",
   "enlaces": [
-   [
-    "Nueve meses de 2026 (ACS)",
-    "https://pressroom.grupoacs.com/en/news/acs-group-reports-net-profit-of-789-million-euros-in-the-first-9-months-of-2026"
-   ],
-   [
-    "Resultados de 2025 (ACS)",
-    "https://pressroom.grupoacs.com/en/news/acs-group-increases-its-net-profit-by-15-to-950-million"
-   ],
-   [
-    "Dividendo de julio (Demócrata / Europa Press)",
-    "https://www.democrata.es/economia/acs-activa-dividendo-flexible-con-canje-de-69-derechos-por-accion-y-abono-en-efectivo-el-15-de-julio/"
-   ],
-   [
-    "Máximos de mayo (Libertad Digital)",
-    "https://www.libertaddigital.com/libremercado/negocios/2026-05-05/acs-se-dispara-casi-un-10-por-ciento-en-bolsa-y-marca-maximos-historicos-tras-nuevas-mejoras-de-analistas-1b-7399731/"
-   ],
-   [
-    "Objetivo 2030 (XTB)",
-    "https://www.xtb.com/es/analisis-de-mercado/acs-es-el-farolillo-rojo-de-la-sesion-en-espana-que-esta-viendo-el-mercado"
-   ]
+   ["Nueve meses de 2026 (Ferrovial, PR Newswire)", "https://www.prnewswire.com/news-releases/ferrovial-delivers-strong-performance-in-first-nine-months-of-2026-302921334.html"],
+   ["Resultados de 2025 (Europa Press)", "https://www.diarioestrategia.cl/texto-diario/mostrar/5787317/ferrovial-gana-888-millones-euros-2025-72-menos-extraordinarios-pero-eleva-86-ventas"],
+   ["Segundo dividendo flexible (PressDigital)", "https://www.pressdigital.es/articulo/economia/2026-11-03/6075501-ferrovial-fija-importe-segundo-dividendo-flexible-0835-euros-accion-pagadero-diciembre"],
+   ["La acción y el Nasdaq 100 (Merca2)", "https://www.merca2.es/2026/12/02/ferrovial-nasdaq-100-anthropic-coreweave-2562674/"]
   ],
-  "hashtags": "#ACS #IBEX35 #Construcción #Resultados #BolsaEspañola",
-  "hashtags_short": "#ACS #IBEX35 #Shorts",
-  "tags": [
-   "ACS",
-   "acciones ACS",
-   "ACS bolsa",
-   "ACS 2026",
-   "ACS resultados",
-   "ACS dividendo",
-   "Turner",
-   "ACS centros de datos",
-   "Florentino Pérez ACS"
-  ],
-  "x": "ACS en 2026:\n• 9M: beneficio 789 M€ (ordinario +35 %)\n• Cartera 110.994 M€ (+24,3 %)\n• Acción: máximo 141,20 € (7-may)\n• 83,65 € el 8-dic, −1,4 % en el año",
-  "tiktok": "ACS en 2026: beneficio ordinario +35 % hasta septiembre y cartera de casi 111.000 millones, pero la acción ha devuelto toda la subida hasta mayo y está casi donde empezó el año.",
+  "hashtags": "#Ferrovial #IBEX35 #Autopistas #Dividendos #BolsaEspañola",
+  "hashtags_short": "#Ferrovial #IBEX35 #Shorts",
+  "tags": ["Ferrovial", "acciones Ferrovial", "Ferrovial bolsa", "Ferrovial 2026", "Ferrovial resultados", "Ferrovial dividendo", "Ferrovial autopistas", "FER", "Ferrovial I-24", "Ferrovial Nasdaq"],
+  "x": "Ferrovial en 2026:\n• 9M: ingresos +10,8 %, ebitda aj. +21,8 % (comparable)\n• Autopistas: 67,4 % del ebitda\n• Dividendo 0,835 € desde el 10-dic\n• Acción: 56,60 €, +2,3 % en el año",
+  "tiktok": "Ferrovial en 2026: su acción cayó un 33 % hasta octubre y ya vuelve a ganar en el año, mientras las autopistas de Norteamérica hacen crecer su ebitda un 21,8 %.",
   "linkedin": {
    "datos": [
-    "Nueve meses de 2026: ventas de 41.262 M€ (+12,3 %) y beneficio neto de 789 M€ (+20,5 %; ordinario +35 %).",
-    "Turner aporta 524 M€ (+44,2 %), el 52,2 % del beneficio de las cuatro divisiones (calculado). Cartera: 110.994 M€ (+24,3 %).",
-    "Deuda neta de 908 M€ en septiembre tras 2.172 M€ de inversiones financieras; dividendo complementario de 1,866 € en julio.",
-    "En bolsa: máximo de 141,20 € el 7-may y cierre de 83,65 € el 8-dic, un 1,4 % menos que al cierre de 2025 (calculado)."
+    "Nueve meses de 2026: ingresos de 7.402 M€ (+10,8 % comparable) y ebitda ajustado de 1.210 M€ (+21,8 % comparable).",
+    "Las autopistas aportan 816 M€ de ebitda ajustado, el 67,4 % del grupo (calculado); los proyectos pagaron 604 M€ en dividendos (406 un año antes).",
+    "Remuneración: dividendos flexibles de 0,5578 € y 0,835 € (este, pagadero desde el 10-dic) y 391 M€ de recompra hasta septiembre.",
+    "En bolsa: mínimo de 42,77 € el 15-oct y cierre de 56,60 € el 9-dic, un 2,3 % más que al cierre de 2025 (calculado)."
    ],
-   "conclusion": "Las cuentas crecen con Turner y los centros de datos; la bolsa, en cambio, ha devuelto la subida de la primavera con las dudas sobre la inversión en inteligencia artificial."
+   "conclusion": "Las cuentas de 2026 crecen con las autopistas de Norteamérica; en bolsa, la caída hasta octubre se ha recuperado tras conocerse las cifras de la autopista I-24."
   }
  },
  "miniatura": {
-  "etiqueta": "ACS en 2026",
-  "titulo": "ACS en 2026",
-  "cifra": "+35 %",
+  "etiqueta": "Ferrovial en 2026",
+  "titulo": "Ferrovial en 2026",
+  "cifra": "+31 %",
   "color": "acc",
-  "sub": "Beneficio ordinario 9M · acción −1,4 % en el año",
-  "gancho_b": "¿Por qué cae en bolsa?"
+  "sub": "La acción desde el mínimo de octubre",
+  "gancho_b": "¿Qué ha pasado este año?"
  }
 }
