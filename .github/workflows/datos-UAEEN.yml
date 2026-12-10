@@ -1,0 +1,33 @@
+# Datos de dividendos y mercado (ADX + DFM) para el canal en inglés UAE Stocks & Dividends (@UAEDividends, código uaeen).
+# El contenedor de Claude no llega a TradingView; GitHub Actions sí. Guarda datos/dividendos-<fecha>.json en la rama datos-uaeen.
+# Se lanza al subir cambios de uaeen/datos/ a una rama claude/**, a mano, o de lunes a viernes a las 11:45 UTC (tras el cierre).
+# No toca nada del canal árabe @AIStocksUAE (eau/, datos-diario-eau, *-eau.yml).
+name: Datos de dividendos (UAE Stocks & Dividends)
+on:
+  schedule:
+    - cron: "45 11 * * 1-5"
+  workflow_dispatch:
+  push:
+    branches: ["claude/**"]
+    paths: ["uaeen/datos/**", ".github/workflows/datos-UAEEN.yml"]
+permissions:
+  contents: write
+concurrency: datos-uaeen
+jobs:
+  datos:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Descargar datos
+        run: python3 uaeen/datos/dividendos-UAEEN.py
+      - name: Guardar en la rama datos-uaeen
+        run: |
+          mkdir -p /tmp/out && cp uaeen/datos/salida/*.json /tmp/out/
+          git config user.name "aiacciones-bot"
+          git config user.email "aiacciones-bot@users.noreply.github.com"
+          if git fetch -q origin datos-uaeen; then git checkout -q -B datos-uaeen origin/datos-uaeen; else git checkout -q --orphan datos-uaeen && git rm -rfq . ; fi
+          mkdir -p datos && cp /tmp/out/*.json datos/
+          git add datos
+          git diff --cached --quiet && exit 0
+          git commit -qm "Datos de dividendos UAEEN $(date -u +%F)"
+          for i in 1 2 3; do git push -q origin datos-uaeen && break; sleep 5; git pull -q --rebase origin datos-uaeen; done
