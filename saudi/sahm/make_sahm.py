@@ -55,7 +55,7 @@ def pct(x):
 def s_gancho(e, t):
     f = fig(W, H); a = ease(t / 0.4)
     f.patches.append(plt.Rectangle((0, 0.69), 1.0, 0.13, transform=f.transFigure, color=GOLD, alpha=a, figure=f))
-    T(f, XR, 0.755, f"سهم {NOMBRE}", BG, 84 if len(NOMBRE) <= 8 else 66, "bold", va="center", alpha=a)
+    T(f, XR, 0.755, f"سهم {NOMBRE}", BG, 84 if len(NOMBRE) <= 5 else (64 if len(NOMBRE) <= 9 else 54), "bold", va="center", alpha=a)
     T(f, 0.14, 0.755, TICKER, BG, 40, "bold", ha="left", va="center", alpha=a)
     if e.get("pregunta"): L(f, XR, 0.66, e["pregunta"], FG, 48, 24, ease((t - 0.1) / 0.4))
     b = ease((t - 0.2) / 0.4)
