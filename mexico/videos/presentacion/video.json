@@ -8,7 +8,7 @@
   "escenas": [
     {"tipo": "portada", "kicker": "Bienvenida · AI Acciones México",
      "titulo": "La Bolsa Mexicana,\nexplicada con datos", "sub": "Resultados, cifras clave y contexto\nde las emisoras de la BMV y BIVA.", "logo_grande": true,
-     "voz": "Hola, soy Mateo, el presentador virtual de AI Acciones México. Soy una inteligencia artificial: mi voz y mi imagen son sintéticas, y el análisis se revisa con las fuentes oficiales. Bienvenido al canal donde la Bolsa Mexicana se explica con datos."},
+     "voz": "Hola, soy Mateo, presentador con IA de AI Acciones México. Bienvenido al canal donde la Bolsa Mexicana se explica con datos."},
     {"tipo": "puntos", "label": "Qué vas a encontrar aquí",
      "items": [["Resultados trimestrales de las emisoras de la BMV y BIVA", "verde"],
                ["Las cifras clave en Shorts de menos de un minuto", "oro"],
@@ -36,7 +36,7 @@
   "youtube": {
     "privacy": "public",
     "title": "Bienvenido a AI Acciones México: la Bolsa Mexicana explicada con datos",
-    "description": "Bienvenido a AI Acciones México, el canal donde la Bolsa Mexicana se explica con datos.\n\nQué vas a encontrar:\n• Resultados trimestrales de las emisoras de la BMV y BIVA.\n• Las cifras clave en Shorts de menos de un minuto.\n• Las empresas que más pesan en el índice S&P/BMV IPC.\n• Ventas, utilidades, deuda y dividendos, en simple.\n\nCómo trabajamos: las cifras salen de los reportes oficiales de las emisoras. Presenta Mateo, el presentador virtual de AI Acciones México: es una inteligencia artificial; su voz y su imagen son sintéticas y el análisis se revisa con las fuentes oficiales.\n\nPrimer análisis: Grupo México, la empresa más valiosa de la Bolsa, y sus resultados del tercer trimestre de 2026.\n\nSon datos, no recomendación. AI Acciones México no tiene posiciones en las empresas analizadas. Invertir conlleva riesgo.\n\n#BolsaMexicana #BMV #BIVA #Acciones #Inversiones",
+    "description": "Bienvenido a AI Acciones México, el canal donde la Bolsa Mexicana se explica con datos.\n\nQué vas a encontrar:\n• Resultados trimestrales de las emisoras de la BMV y BIVA.\n• Las cifras clave en Shorts de menos de un minuto.\n• Las empresas que más pesan en el índice S&P/BMV IPC.\n• Ventas, utilidades, deuda y dividendos, en simple.\n\nCómo trabajamos: las cifras salen de los reportes oficiales de las emisoras. Presenta Mateo, presentador con IA de AI Acciones México.\n\nPrimer análisis: Grupo México, la empresa más valiosa de la Bolsa, y sus resultados del tercer trimestre de 2026.\n\nSon datos, no recomendación. AI Acciones México no tiene posiciones en las empresas analizadas. Invertir conlleva riesgo.\n\n#BolsaMexicana #BMV #BIVA #Acciones #Inversiones",
     "tags": ["AI Acciones México", "Bolsa Mexicana de Valores", "BMV", "BIVA", "IPC", "acciones mexicanas", "invertir en México", "resultados trimestrales", "Mateo presentador virtual"]
   },
   "redes": {
