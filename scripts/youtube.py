@@ -6,6 +6,7 @@ En la descripción, {video:<otro-slug>} se reemplaza por el enlace del video ya 
 (sirve para que el Short de cola/<slug>-short/ enlace al video largo de cola/<slug>/, que se sube antes).
 Todo video de cola/ lleva enlace a la web: si la descripción no menciona aiacciones.cl, se agrega al final.
 Y la línea de /herramientas/ (afiliados) tras el primer enlace a aiacciones.cl, si falta y cabe.
+Y el enlace al canal de Telegram de Chile (t.me/aiaccioneschile) en la primera línea, si falta y cabe.
 Al subir escribe cola/<slug>/resultado.json con el ID y el enlace, y no vuelve a subir esa carpeta.
 
   python3 scripts/youtube.py verificar   # solo prueba las credenciales y muestra el canal
@@ -81,13 +82,27 @@ def con_herramientas(texto):
     return "\n".join(lineas)
 
 
+TELEGRAM = "📲 Únete a nuestro canal de Telegram: https://t.me/aiaccioneschile"
+
+
+def con_telegram(texto):
+    """Enlace al canal de Telegram de Chile en la PRIMERA línea de la descripción (Daniel, 9-dic-2026), si falta y cabe."""
+    if "t.me/aiaccioneschile" in texto:
+        return texto
+    nuevo = TELEGRAM + "\n" + texto.lstrip()
+    if len(nuevo.encode()) > 5000:
+        print("Aviso: la descripción no tiene espacio para el enlace de Telegram (límite de 5.000 bytes)")
+        return texto
+    return nuevo
+
+
 def con_web(texto, base):
-    """Asegura el enlace a la web y a /herramientas/ en los videos de Chile (cola/); cola-es/ tiene su propio sitio."""
+    """Asegura el enlace a la web, a /herramientas/ y a Telegram en los videos de Chile (cola/); cola-es/ tiene su propio sitio."""
     if os.path.basename(os.path.normpath(base)) != "cola":
         return texto
     if "aiacciones.cl" not in texto:
         texto = texto.rstrip() + f"\n\nFichas y análisis de acciones chilenas: {WEB}"
-    return con_herramientas(texto)
+    return con_telegram(con_herramientas(texto))
 
 
 def subir_uno(t, carpeta):

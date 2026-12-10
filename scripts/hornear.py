@@ -261,6 +261,45 @@ def herramientas(s, rel):
     return s.replace(ES, f'<a href="{pre}herramientas/index.html">Herramientas</a> · ' + ES, 1)
 
 
+TG = "https://t.me/aiaccioneschile"
+TG_ICO = ('<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M21.9 4.3 18.7 19.4c-.2 1.1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.4-5 9.1-8.2c.4-.4-.1-.6-.6-.2L6.3 13 1.5 11.5c-1-.3-1.1-1 .2-1.5L20.6 2.8c.9-.3 1.6.2 1.3 1.5Z"/></svg>')
+TG_A = f'href="{TG}" target="_blank" rel="noopener" data-tg'
+
+
+def telegram(s, rel):
+    """Botón «Únete en Telegram» (Daniel, 9-dic-2026): cabecera de todas las páginas, portada (hero + banda) y banda en cada ficha.
+    Idempotente: las bandas van entre <!--telegram--> y <!--/telegram--> y se reescriben en cada horneado."""
+    if 'content="noindex' in s[:600] and '<header class="site-head">' not in s:
+        return s
+    btn = (f'<a class="tgbtn" {TG_A} aria-label="Únete al canal de Telegram de AIAcciones Chile">{TG_ICO}'
+           '<span>Únete<span class="tg-x"> en Telegram</span></span></a>')
+    if 'class="tgbtn"' in s:
+        s = re.sub(r'<a class="tgbtn".*?</span></span></a>|<a class="tgbtn".*?</span></a>', lambda _: btn, s, count=1, flags=re.S)
+    else:
+        s = re.sub(r'(<a class="xbtn"[^>]*>.*?</a>)', lambda m: m.group(1) + btn, s, count=1, flags=re.S)
+    banda = None
+    if rel == "index.html":
+        if 'class="btn tg"' not in s:
+            s = s.replace('<a class="btn" href="acciones/index.html">Ver acciones</a>',
+                          f'<a class="btn" href="acciones/index.html">Ver acciones</a><a class="btn tg" {TG_A}>{TG_ICO} Únete en Telegram</a>', 1)
+        banda = ('<!--telegram--><aside class="tg-band" aria-label="Canal de Telegram"><div><b>Cada resultado y el cierre del IPSA, en tu Telegram.</b> '
+                 'Avisamos en el canal de AIAcciones Chile apenas sale cada video: cifras clave, video y ficha. Gratis, sin spam.</div>'
+                 f'<a class="btn tg" {TG_A}>{TG_ICO} Únete en Telegram</a></aside><!--/telegram-->')
+        ancla = "<!--indices-->"
+    elif re.match(r"acciones/[\w-]+/index\.html$", rel) and '<h1>' in s:
+        nombre = re.sub(r"<[^>]+>", "", re.search(r"<h1>(.*?)</h1>", s, re.S).group(1)).strip()
+        banda = (f'<!--telegram--><aside class="tg-band" aria-label="Canal de Telegram"><div><b>¿Sigues a {nombre}?</b> '
+                 f'Recibe en Telegram el análisis de sus próximos resultados y el cierre diario del IPSA, apenas se publican.</div>'
+                 f'<a class="btn tg" {TG_A}>{TG_ICO} Únete en Telegram</a></aside><!--/telegram-->')
+        ancla = "<!--hechos-->"
+    if banda:
+        if "<!--telegram-->" in s:
+            s = re.sub(r"<!--telegram-->.*?<!--/telegram-->", lambda _: banda, s, count=1, flags=re.S)
+        elif ancla in s:
+            s = s.replace(ancla, banda + "\n" + ancla, 1)
+    return s
+
+
 CSS = """/*mercado*/
 .hechos-l { list-style: none; margin: 0 0 8px; padding: 0; }
 .hechos-l li { padding: 8px 0; border-bottom: 1px solid var(--line); font-size: 15px; }
@@ -292,6 +331,16 @@ table.sortable th[aria-sort="descending"]::after { content: " ▼"; color: var(-
 .aviso-cl { margin: 28px 0 12px; padding: 18px 20px; border: 1px dashed var(--line); border-radius: 4px; font-size: 14px; color: var(--muted); max-width: 80ch; }
 .aviso-cl h2 { font-size: 16px; margin: 0 0 8px; color: var(--ink); }
 .aviso-cl ul { margin: 0; padding-left: 18px; display: grid; gap: 6px; }
+.tgbtn { display: inline-flex; align-items: center; gap: 7px; padding: 7px 13px; border-radius: 999px; text-decoration: none; background: #229ED9; color: #fff; font: 600 14px/1 var(--f-body); white-space: nowrap; }
+.tgbtn:hover { background: #1c8cc2; color: #fff; }
+.btn.tg { background: #229ED9; border-color: #229ED9; color: #fff; display: inline-flex; align-items: center; gap: 8px; }
+.btn.tg:hover { background: #1c8cc2; border-color: #1c8cc2; color: #fff; }
+.tg-band { display: flex; align-items: center; justify-content: space-between; gap: 16px 24px; flex-wrap: wrap; margin: 24px 0; padding: 16px 20px; border: 1px solid rgba(34,158,217,.45); border-left: 4px solid #229ED9; border-radius: 4px; background: rgba(34,158,217,.08); font-size: 15px; }
+.tg-band > div { flex: 1 1 320px; }
+.tg-band .btn { white-space: nowrap; }
+@media (max-width: 1359px) { .nav { order: 3; flex-basis: 100%; } .xbtn { margin-left: auto; } }
+@media (min-width: 1360px) { .site-head .bar { max-width: 1340px; } }
+@media (max-width: 460px) { .tgbtn { padding: 7px 11px; } .tgbtn .tg-x { display: none; } }
 /*/mercado*/"""
 
 for p in glob.glob(os.path.join(DIR, "**", "*.html"), recursive=True):
@@ -300,6 +349,7 @@ for p in glob.glob(os.path.join(DIR, "**", "*.html"), recursive=True):
     s = tape(s)
     s = espana(s)
     s = herramientas(s, rel)
+    s = telegram(s, rel)
     m = re.match(r"acciones/([\w-]+)/index\.html$", rel)
     if m:
         s = ficha(s, m.group(1))

@@ -1,0 +1,74 @@
+{
+ "cabecera": "Wall Street über Nacht · 9. Dezember 2026",
+ "out": "short-bolsa-2026-12-09-GE.mp4",
+ "fuente": "Quellen: TradingView, Yahoo Finance\nund Chip Dispatch (9. Dezember 2026).",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "kicker": "Wall Street · Mittwoch",
+   "fecha": "Mi., 9. Dezember 2026",
+   "indices": [
+    [
+     "Micron",
+     "+11,11 %",
+     "739,08 $",
+     "teal"
+    ]
+   ],
+   "pregunta": "Rückkauf-Sperre fällt",
+   "voz": "Micron plus 11 Prozent, am Tag der Zinserhöhung."
+  },
+  {
+   "tipo": "cifra",
+   "n": 1,
+   "label": "Der Grund",
+   "big": "2 Jahre",
+   "delta": "Rückkauf-Sperre ausgelaufen",
+   "color": "gold",
+   "nota": "Laut Yahoo Finance: Sperre aus der\nCHIPS-Förderung. Kein Rückkauf angekündigt.",
+   "voz": "Eins. Laut Yahoo Finance lief eine zweijährige Sperre für Aktienrückkäufe aus."
+  },
+  {
+   "tipo": "cifra",
+   "n": 2,
+   "label": "Die Fed",
+   "big": "4,00–4,25 %",
+   "delta": "+0,25 Punkte, einstimmig",
+   "color": "neg",
+   "nota": "Laut Chip Dispatch: Projektionen deuten auf\nzwei weitere Erhöhungen 2027.",
+   "voz": "Zwei. Die Fed erhöht den Leitzins um einen Viertelpunkt."
+  },
+  {
+   "tipo": "kpis",
+   "n": 3,
+   "label": "Der Markt",
+   "items": [
+    [
+     "+0,01 %",
+     "S&P 500",
+     "teal"
+    ],
+    [
+     "+0,60 %",
+     "Nasdaq 100",
+     "teal"
+    ],
+    [
+     "14:30",
+     "US-Inflation heute",
+     "gold"
+    ]
+   ],
+   "nota": "Deutsche Zeit berechnet.\nDas sind Daten, keine Kauf- oder Verkaufssignale.",
+   "voz": "Drei. Der S&P 500 hält; heute um 14:30 Uhr kommen die Inflationsdaten."
+  },
+  {
+   "tipo": "fin",
+   "nombre": "Wall Street auf Deutsch",
+   "titular": "Heute:\nUS-Inflation",
+   "cta": "Das ganze Video auf dem Kanal",
+   "pregunta": "Hat Sie die\nZinserhöhung überrascht?",
+   "voz": "Hat Sie die Zinserhöhung überrascht? Schreiben Sie es in die Kommentare. Das ganze Video finden Sie auf unserem Kanal. Keine Anlageberatung."
+  }
+ ]
+}
