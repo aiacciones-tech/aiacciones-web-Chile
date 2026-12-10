@@ -1,6 +1,18 @@
 {
- "actualizado": "2026-12-09T18:43Z",
+ "actualizado": "2026-12-10T08:06Z",
  "items": [
+  {
+   "id": "302ee8ea-9577-4b68-8d17-f80402b2c1cc",
+   "tipo": "OIR",
+   "fecha": "2026-12-09 19:52",
+   "entidad": "FERROVIAL N.V.",
+   "nif": "N0119863I",
+   "categoria": "Programas de recompra de acciones, estabilización y autocartera",
+   "titulo": "Ferrovial anuncia un cambio de intermediario financiero en relación con su programa de recompra de acciones propias",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b302ee8ea-9577-4b68-8d17-f80402b2c1cc%7d",
+   "ticker": "FER",
+   "temas": []
+  },
   {
    "id": "c9fc8a9a-b015-49ed-baa0-40e15a278226",
    "tipo": "OIR",
