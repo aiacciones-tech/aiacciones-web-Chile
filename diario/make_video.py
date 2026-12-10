@@ -109,7 +109,7 @@ def s_fact(t):
 
 def s_movers(t):
     V_=VJ["valores"]; MOT=V_.get("motivos",{})
-    f=base_fig(3,"Acciones del IPSA",f"{R['bajan']} bajan y {R['suben']} suben" if R['bajan']>=R['suben'] else f"{R['suben']} suben y {R['bajan']} bajan",V_["fuente"])
+    f=base_fig(3,"Acciones del IPSA",(lambda su,ba: f"{ba} y {su}" if R['bajan']>=R['suben'] else f"{su} y {ba}")(f"{R['suben']} sube" if R['suben']==1 else f"{R['suben']} suben", f"{R['bajan']} baja" if R['bajan']==1 else f"{R['bajan']} bajan"),V_["fuente"])
     for col_x,lst,cc,title in [(0.06,R["mejores"],ACC,"MÁS SUBEN"),(0.52,R["peores"],NEG,"MÁS BAJAN")]:
         f.text(col_x,0.72,title,color=cc,fontsize=24,weight="bold"); mx=max(abs(x[2]) for x in R["mejores"]+R["peores"])
         for i,(nom,tk,ch) in enumerate(lst):
