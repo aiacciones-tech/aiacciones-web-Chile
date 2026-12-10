@@ -120,7 +120,12 @@
    "nombre_completo": "إس تي سي",
    "latino": "stc",
    "busqueda": "سهم إس تي سي",
-   "hechos": []
+   "hechos": [
+    {
+     "fecha": "2026-12-10",
+     "youtube": "ci4Hvb8ep9Y"
+    }
+   ]
   },
   {
    "id": "almarai",
