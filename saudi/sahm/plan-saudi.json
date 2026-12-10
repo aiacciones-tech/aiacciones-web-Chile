@@ -134,7 +134,12 @@
    "nombre_completo": "المراعي",
    "latino": "Almarai",
    "busqueda": "سهم المراعي",
-   "hechos": []
+   "hechos": [
+    {
+     "fecha": "2026-12-10",
+     "youtube": "OdFcM0vDoSE"
+    }
+   ]
   },
   {
    "id": "riyadbank",
