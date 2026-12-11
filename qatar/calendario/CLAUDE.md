@@ -33,3 +33,5 @@ Pedido por Daniel el 22-nov-2026. Estas instrucciones prevalecen sobre el texto 
 7. Mensaje en el hilo «Crear calendario semanal de resultados» con el enlace del Short y las empresas.
 
 Dependencias: `pip install piper-tts "matplotlib>=3.11" imageio-ffmpeg pillow numpy arabic-reshaper python-bidi`.
+
+- **Enlace de herramientas (afiliado) en la descripción (Daniel, 11-dic-2026):** toda descripción de YouTube (vídeo largo y Short) lleva la línea `HERR` de `qatar/diario/herramientas_qatar.py` (https://aiacciones.es/qatar/ con UTM y aviso de afiliado en árabe), antes del enlace final al canal; los generadores la ponen con `con_herramientas()`. En la locución y en pantalla, TradingView solo se nombra si el dato salió de ahí (como fuente) y nunca en tono de recomendación.

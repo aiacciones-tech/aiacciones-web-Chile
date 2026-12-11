@@ -15,6 +15,7 @@ plt.rcParams.update({"font.family": ["Noto Naskh Arabic", "DejaVu Sans"], "text.
 LOGO = os.environ.get("LOGO", "/mnt/project-files/qatar-ai-stocks/branding/foto-perfil-800x800.png")
 VOICE = os.environ.get("VOICE", "/mnt/project-files/qatar-ai-stocks/pipeline/voz/ar_JO-kareem-medium.onnx")
 CANAL = "https://www.youtube.com/@QatarAIStocks"
+from herramientas_qatar import HERR, con_herramientas  # noqa: E402  enlace de afiliado en las descripciones (Daniel, 11-dic-2026)
 
 # Campaña de comentarios y suscripción (pedida por Daniel el 8-nov-2026): del 8 al 22 de noviembre de 2026 (fecha de Doha), el cierre del
 # video y del Short pide en pantalla y en la voz un comentario para mejorar el canal y la suscripción, y gen_meta.py lo pone al comienzo de

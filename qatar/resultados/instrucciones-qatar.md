@@ -13,3 +13,5 @@ Aplica desde la próxima temporada de resultados (la rutina está en pausa hasta
 - `sectores-qatar.json` solo lista empresas cuyo sector QSE es seguro. Si falta una del calendario, compruébala en qe.com.qa y añádela;
   mientras tanto se compara con la mediana del mercado.
 - Nunca recomendaciones: "أعلى/أقل من متوسط القطاع" sí; "رخيص", "فرصة", "نوصي" no.
+
+- **Enlace de herramientas (afiliado) en la descripción (Daniel, 11-dic-2026):** toda descripción de YouTube (vídeo largo y Short) lleva la línea `HERR` de `qatar/diario/herramientas_qatar.py` (https://aiacciones.es/qatar/ con UTM y aviso de afiliado en árabe), antes del enlace final al canal; los generadores la ponen con `con_herramientas()`. En la locución y en pantalla, TradingView solo se nombra si el dato salió de ahí (como fuente) y nunca en tono de recomendación.

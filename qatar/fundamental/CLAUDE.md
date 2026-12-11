@@ -48,3 +48,5 @@ Plan de 10 temas en `plan.json` (empresa sugerida; se puede cambiar si otra ense
 4. `AUD=<scratch> python3 make_capitulo.py <carpeta> preview` y mira TODOS los PNG (RTL, nada cortado ni solapado con el subtítulo); render; Short; `meta_capitulo.py`.
 5. Copia mp4, Short, miniatura, srt, guion, meta y posts a `/mnt/project-files/qatar-ai-stocks/fundamental/<base>/`; `SCRATCH=<scratch> bash encolar.sh <carpeta>`;
    commit de los json del capítulo (sin mp4/png) en la rama de trabajo y PR. Mensaje corto en el hilo: enlaces, duración y cualquier fallo.
+
+- **Enlace de herramientas (afiliado) en la descripción (Daniel, 11-dic-2026):** toda descripción de YouTube (vídeo largo y Short) lleva la línea `HERR` de `qatar/diario/herramientas_qatar.py` (https://aiacciones.es/qatar/ con UTM y aviso de afiliado en árabe), antes del enlace final al canal; los generadores la ponen con `con_herramientas()`. En la locución y en pantalla, TradingView solo se nombra si el dato salió de ahí (como fuente) y nunca en tono de recomendación.

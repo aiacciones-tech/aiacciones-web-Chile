@@ -61,3 +61,5 @@ Telegram es la única red externa que trae vistas.
   guárdalo en `/mnt/project-files/qatar-ai-stocks/diario/<fecha>/` y pégalo en la respuesta del día dentro de un bloque de código, para que Daniel
   lo copie y lo reenvíe a mano en grupos de WhatsApp y Telegram de Qatar (no se publica solo).
 - Medición: el informe semanal de los viernes (`estadisticas-qatar.yml`) da vistas y fuentes de tráfico; compara con la semana del 28-nov (411 vistas, 0 suscriptores).
+
+- **Enlace de herramientas (afiliado) en la descripción (Daniel, 11-dic-2026):** toda descripción de YouTube (vídeo largo y Short) lleva la línea `HERR` de `qatar/diario/herramientas_qatar.py` (https://aiacciones.es/qatar/ con UTM y aviso de afiliado en árabe), antes del enlace final al canal; los generadores la ponen con `con_herramientas()`. En la locución y en pantalla, TradingView solo se nombra si el dato salió de ahí (como fuente) y nunca en tono de recomendación.
