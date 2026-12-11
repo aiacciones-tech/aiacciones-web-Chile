@@ -1,0 +1,39 @@
+# Publica la landing de herramientas del canal en https://bahrain.aiacciones.es (Daniel, 11-dic-2026).
+# Independiente de aiacciones.es y de las landings de los otros canales: solo mira bahrain/landing/, usa su propia rama
+# landing-bahrain-publicada y llama a SU actualizar.php (subido una vez a mano en la carpeta del subdominio).
+name: Publicar landing bahrain.aiacciones.es
+concurrency: landing-bahrain
+on:
+  push:
+    branches: [main]
+    paths: ['bahrain/landing/**', '.github/workflows/landing-bahrain.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Armar la landing
+        run: python3 bahrain/landing/landing.py
+      - name: Copiar la landing a la rama landing-bahrain-publicada
+        run: |
+          echo "$GITHUB_SHA" > bahrain/landing/web/version.txt
+          cd bahrain/landing/web
+          git init -q -b landing-bahrain-publicada
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -A && git commit -qm "Landing bahrain de $GITHUB_SHA"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" landing-bahrain-publicada
+      - name: Publicar con actualizar.php
+        run: |
+          for i in 1 2 3 4; do
+            sleep 10
+            r=$(curl -s --max-time 120 https://bahrain.aiacciones.es/actualizar.php || true)
+            echo "intento $i: $r"
+            case "$r" in "OK $GITHUB_SHA "*) echo "Publicada en https://bahrain.aiacciones.es: $r" >> "$GITHUB_STEP_SUMMARY"; exit 0;; esac
+            sleep 20
+          done
+          echo "https://bahrain.aiacciones.es/actualizar.php no respondió OK. ¿Está creado el subdominio y subido su actualizar.php? (ver bahrain/landing/README.md)" >> "$GITHUB_STEP_SUMMARY"
+          exit 1

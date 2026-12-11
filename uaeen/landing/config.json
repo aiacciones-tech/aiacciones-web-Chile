@@ -1,0 +1,83 @@
+{
+ "slug": "uaedividends",
+ "dominio": "https://uaedividends.aiacciones.es",
+ "lang": "en",
+ "dir": "ltr",
+ "og_locale": "en_GB",
+ "canal": "UAE Stocks & Dividends",
+ "youtube": "https://www.youtube.com/@UAEDividends",
+ "ga_id": "",
+ "tradingview": "https://www.tradingview.com/?aff_id=1176842",
+ "stockanalysis": null,
+ "banners": {
+  "728": "tradingview-728x90.jpg",
+  "1456": "tradingview-1456x180.jpg",
+  "300": "tradingview-300x250.jpg",
+  "600": "tradingview-600x500.jpg"
+ },
+ "titular": {
+  "nombre": "Daniel Weinstein",
+  "empresa": "AIAcciones",
+  "nif": "RUT 8.494.956-6 (Chile)",
+  "domicilio": "11 Norte 620, departamento 1101, Viña del Mar, Chile",
+  "email_visible": "aiacciones [at] gmail.com"
+ },
+ "textos": {
+  "titulo": "Tools we use",
+  "descripcion": "The tools UAE Stocks & Dividends uses to follow UAE stocks and dividends, such as TradingView, with advertising and risk disclosures.",
+  "eyebrow": "UAE Stocks & Dividends",
+  "h1": "Tools to follow UAE stocks",
+  "lede": "The tools we use to prepare the UAE Stocks &amp; Dividends videos on YouTube, which you can use to follow the Dubai Financial Market (DFM) and the Abu Dhabi Securities Exchange (ADX) and practise what we explain.",
+  "publi": "<b>Advertising.</b> This page contains affiliate links. If you buy a paid plan through them, we may receive a commission at no extra cost to you. We only include tools we use, and the commission does not change our analysis.",
+  "banner_alt": "TradingView: the fastest way to follow markets. Launch chart",
+  "tv_intro": "TradingView is a charting and market data platform that works in the browser and on your phone. We use it for prices, charts and some of the multi-year financial data shown in our videos on UAE stocks, always with the date of each figure.",
+  "que_puedes_h": "What you can do with it",
+  "planes_h": "Plans",
+  "tv_lista": [
+   "Open the chart of any stock listed on the DFM or the ADX, such as <span class=\"ltr\">DFM:EMAAR</span> (Emaar Properties) or <span class=\"ltr\">ADX:FAB</span> (First Abu Dhabi Bank).",
+   "Add the indicators we explain in our videos: moving averages, RSI, MACD, stochastic, Bollinger Bands and volume.",
+   "Draw support, resistance and trend lines, and save your charts.",
+   "Create watchlists and price alerts."
+  ],
+  "tv_planes": "There is a free plan, enough to follow our videos, and paid plans with more indicators per chart, more alerts and real-time data. Prices and what each plan includes are set by TradingView and may change: check them on its website before subscribing.",
+  "tv_practica_h": "How to practise",
+  "tv_practica": "Open the daily chart of <span class=\"ltr\">DFM:EMAAR</span>, add the 200-day moving average and the 14-day RSI, and compare what you see with our videos. The goal is to understand the chart, not to look for buy or sell signals.",
+  "tv_boton": "Open TradingView",
+  "avisos": [
+   "Advertising: the links on this page are affiliate links. TradingView has not reviewed or sponsored our videos or analysis.",
+   "Information and education only. This is not investment advice or a personal recommendation. Before investing, consult a firm licensed by the regulator in your country.",
+   "TradingView is a charting and data tool. If you connect a broker through it to trade, first check that the broker is licensed in your country.",
+   "Investing in shares carries the risk of loss, including all of your capital. Leveraged products such as CFDs are complex and carry a high risk of losing money rapidly. Past performance does not guarantee future results, and technical analysis does not predict price movements.",
+   "When you click a link you go to the provider's website, which applies its own privacy and cookie policy. More in <a href=\"privacy/index.html\">Privacy</a>."
+  ],
+  "canal_btn": "YouTube channel",
+  "nav_inicio": "Tools",
+  "nav_legal": "Legal notice",
+  "nav_privacidad": "Privacy",
+  "pie": "UAE Stocks &amp; Dividends is a YouTube channel of the AIAcciones project. Information and education only, not investment advice.",
+  "cookies_config": "Cookie settings",
+  "cookies_no": "Reject",
+  "cookies_si": "Accept",
+  "cookies_texto": "We use Google Analytics cookies to count visits, only if you accept. <a href=\"{privacidad}\">More information</a>.",
+  "legal": {
+   "eyebrow": "Legal information",
+   "h1": "Legal notice",
+   "descripcion": "Legal notice of the UAE Stocks & Dividends tools page.",
+   "l_titular": "Owner",
+   "l_nif": "Tax ID",
+   "l_domicilio": "Address",
+   "l_correo": "Email",
+   "html": "<h2>Website owner</h2>\n{titular}\n<p>This page is part of the AIAcciones project and belongs to the UAE Stocks &amp; Dividends YouTube channel.</p>\n<h2>Nature of the content</h2><p>Information and education based on public information. It is not investment advice, an offer to buy or sell securities, or a personal recommendation, and it does not take into account your situation, objectives or risk tolerance.</p>\n<h2>Advertising and affiliate links</h2><p>The tools page contains affiliate links (TradingView), marked as advertising. If you buy a paid plan through them, we may receive a commission at no extra cost to you. The commission does not influence our analysis.</p>\n<h2>Conflicts of interest</h2><p>The project and its authors hold no positions in the companies covered and receive no payment from them.</p>\n<h2>Risks</h2><p>Investing in shares carries the risk of loss, including all of your capital. Past performance does not guarantee future results. Data may contain errors; check them with the original sources.</p>\n<h2>Production</h2><p>Video scripts, charts and narration (synthetic voice) are produced with artificial intelligence tools and checked against the sources cited.</p>"
+  },
+  "privacidad": {
+   "eyebrow": "Legal information",
+   "h1": "Privacy",
+   "descripcion": "Privacy policy of the UAE Stocks & Dividends tools page.",
+   "l_titular": "Controller",
+   "l_nif": "Tax ID",
+   "l_domicilio": "Address",
+   "l_correo": "Email",
+   "html": "<h2>Data controller</h2>\n{titular}\n<h2>What data we collect</h2><p>This page has no user accounts or forms, and sets no cookies or analytics tools. The hosting server may keep technical access logs (such as IP addresses) for security, for the period set by the hosting provider.</p>\n<h2 id=\"afiliados\">Affiliate links</h2><p>The TradingView links carry our referral code in the address so the platform knows you came from us. When you click them you go to the provider's website, which applies its own privacy and cookie policy.</p>\n<h2>YouTube</h2><p>Links to YouTube are plain links; we do not embed videos. When you open a video you go to YouTube, which applies its own privacy policy.</p>\n<h2>Your rights</h2><p>If you have any question about your data, write to the email address above.</p>"
+  }
+ }
+}

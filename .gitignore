@@ -1,2 +1,5 @@
 __pycache__/
 *.pyc
+
+# Landings de los canales: las arma su workflow landing-*.yml
+*/landing/web/
