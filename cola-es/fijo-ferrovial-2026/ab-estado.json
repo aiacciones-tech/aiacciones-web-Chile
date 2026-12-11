@@ -1,0 +1,25 @@
+{
+ "slug": "fijo-ferrovial-2026",
+ "videoId": "737WaVDAoPA",
+ "que": "ambos",
+ "variantes": {
+  "A": {
+   "estilo": "fijo-titulo",
+   "titulo": "Ferrovial en 2026: +31 % desde el mínimo de octubre | Autopistas, dividendo y resultados"
+  },
+  "B": {
+   "estilo": "fijo-gancho",
+   "titulo": "Ferrovial: qué ha pasado en 2026 en bolsa y en sus cuentas (cifras con fuentes)"
+  }
+ },
+ "orden": "AB",
+ "inicio": "2026-12-10",
+ "mostrada": "A",
+ "cambios": [
+  {
+   "variante": "A",
+   "utc": "2026-12-10T09:24:39+00:00"
+  }
+ ],
+ "dias": []
+}

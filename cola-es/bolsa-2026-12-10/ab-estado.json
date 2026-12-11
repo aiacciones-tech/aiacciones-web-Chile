@@ -1,0 +1,25 @@
+{
+ "slug": "bolsa-2026-12-10",
+ "videoId": "etNP-3VXYz8",
+ "que": "ambos",
+ "variantes": {
+  "A": {
+   "estilo": "fecha",
+   "titulo": "IBEX 35 hoy (10-dic-2026): -1,15% tras la subida de tipos de la Fed | Técnico y fundamental"
+  },
+  "B": {
+   "estilo": "gancho",
+   "titulo": "IBEX 35 hoy -1,15%: la Fed sube tipos y pierde su media de 50 | Bolsa española (10-dic-2026)"
+  }
+ },
+ "orden": "BA",
+ "inicio": "2026-12-10",
+ "mostrada": "A",
+ "cambios": [
+  {
+   "variante": "A",
+   "utc": "2026-12-10T17:31:58+00:00"
+  }
+ ],
+ "dias": []
+}
