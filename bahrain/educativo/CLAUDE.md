@@ -11,6 +11,10 @@ Reglas del canal: nombres de archivos y carpetas en inglés terminados en `-bahr
 https://www.youtube.com/@BahrainAIStocks; LinkedIn lleva el Short como vídeo nativo con 3-4 datos + conclusión, «🎥 فيديو من إعداد قناة أسهم
 البحرين بالذكاء الاصطناعي (Bahrain AI Stocks)» y el enlace del canal en la última línea (lo hace `make-lesson-meta-bahrain.py`). YouTube usa la
 miniatura automática (el canal no está verificado; no pedirlo). Facebook sigue bloqueado: el post se genera igual y Buffer lo omite.
+**Herramientas (afiliados), Daniel 11-dic-2026, permanente:** las descripciones del vídeo y del Short llevan
+`https://aiacciones.es/bahrain/?utm_source=youtube&utm_medium=descripcion&utm_campaign=herramientas` con el aviso de enlace de afiliado
+(lo pone y lo comprueba `make-lesson-meta-bahrain.py`). En el vídeo, TradingView solo se nombra si el dato salió de ahí (las velas son de Mubasher,
+así que normalmente no) y nunca en tono de recomendación. La landing está en `bahrain/landing/` (lee su README antes de tocarla).
 
 ## Reglas de contenido
 - Educación, no previsión: zonas y patrones del pasado; la situación actual va como **condiciones** («إذا أغلق السعر فوق… فهذا يعني…»),

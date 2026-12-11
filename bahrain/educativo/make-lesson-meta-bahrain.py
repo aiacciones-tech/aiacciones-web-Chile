@@ -14,6 +14,9 @@ mmss = lambda s: f"{int(s) // 60}:{int(s) % 60:02d}"
 fin = next(e for e in VJ["escenas"] if e["tipo"] == "fin")
 cap = "\n".join(f"{mmss(T_[e['id']]) if i else '0:00'} {e['capitulo']}" for i, e in enumerate(VJ["escenas"]) if e.get("capitulo") and e["id"] in T_)
 canal_linea = f"قناتنا على يوتيوب: {CANAL}"
+# Daniel, 11-dic-2026: every new video description links the channel's tools page (affiliate links), with the notice
+HERRAMIENTAS = "https://aiacciones.es/bahrain/?utm_source=youtube&utm_medium=descripcion&utm_campaign=herramientas"
+AFILIADO = f"🛠️ الأدوات التي نستخدمها في القناة: {HERRAMIENTAS}\n(رابط تسويق بالعمولة: قد نحصل على عمولة إذا اشتركت عبره، دون أي تكلفة إضافية عليك. ليس توصية.)"
 AVISO = f"""إخلاء مسؤولية مهم
 • هذا المحتوى تعليمي وإعلامي فقط، ولا يُعد توصية استثمارية ولا دعوة لشراء أو بيع أي ورقة مالية ولا استشارة مالية شخصية. سهم {VJ['nombre']} مجرد مثال للشرح. استشر جهة مرخصة من مصرف البحرين المركزي قبل أي قرار استثماري.
 • التحليل الفني يصف حركة السعر في الماضي ولا يتنبأ بالمستقبل. المناطق المرسومة ليست أسعارًا مستهدفة، والوضع الحالي معروض كشروط لا كتوقعات.
@@ -23,16 +26,16 @@ AVISO = f"""إخلاء مسؤولية مهم
 • النص والرسوم والصوت (صوت اصطناعي) من إعداد أدوات الذكاء الاصطناعي."""
 serie_txt = f"سلسلة «{SERIE}»: كل {DIA} حلقة جديدة تشرح مفهومًا واحدًا من التحليل الفني على الرسم البياني الحقيقي لسهم مدرج في بورصة البحرين." + \
             (f" الحلقة القادمة: {fin['siguiente']}." if fin.get("siguiente") else "")
-desc = (f"{I['resumen']}\n\n{cta_desc}" + "\n".join("• " + c for c in fin["claves"]) + f"\n\nالفصول\n{cap}\n\n{serie_txt}\n\nالمصادر: {I['fuentes']}.\n\n{AVISO}\n\n"
+desc = (f"{I['resumen']}\n\n{cta_desc}" + "\n".join("• " + c for c in fin["claves"]) + f"\n\nالفصول\n{cap}\n\n{serie_txt}\n\nالمصادر: {I['fuentes']}.\n\n{AFILIADO}\n\n{AVISO}\n\n"
         f"#التحليل_الفني_ببساطة {I['hashtags']}\n\nاشترك في القناة: {CANAL}")
-assert len(I["titulo"]) <= 100 and "<" not in desc and ">" not in desc and len(desc) < 5000, (len(I["titulo"]), len(desc))
+assert HERRAMIENTAS in desc and len(I["titulo"]) <= 100 and "<" not in desc and ">" not in desc and len(desc) < 5000, (len(I["titulo"]), len(desc))
 tags = [SERIE, MARCA, VJ["nombre"], VJ["ticker"], VJ["tema"], "التحليل الفني", "أسهم البحرين", "بورصة البحرين"] + I.get("tags", [])
 json.dump({"title": I["titulo"], "description": desc, "tags": list(dict.fromkeys(tags)), "privacy": "public", "language": "ar", "categoryId": "27"},
           open(f"{D}/meta-youtube-{BASE}-bahrain.json", "w"), ensure_ascii=False, indent=1)
 sd = (f"{I['tiktok']}\nالحلقة الكاملة ({VJ['tema']}): {{video:{slug}}}\n{cta_post}"
       f"محتوى تعليمي وليس توصية استثمارية. التحليل الفني يصف الماضي ولا يتنبأ بالمستقبل. لا نملك مراكز في السهم المذكور. صُنع بأدوات الذكاء الاصطناعي.\n"
-      f"اشترك في القناة: {CANAL}\n{I['hashtags_short']}")
-assert len(I["titulo_short"]) <= 100 and len(sd) < 5000
+      f"{AFILIADO}\nاشترك في القناة: {CANAL}\n{I['hashtags_short']}")
+assert HERRAMIENTAS in sd and len(I["titulo_short"]) <= 100 and len(sd) < 5000
 json.dump({"title": I["titulo_short"], "description": sd, "tags": list(dict.fromkeys(tags))[:8] + ["Shorts"], "privacy": "public", "language": "ar", "categoryId": "27"},
           open(f"{D}/meta-short-{BASE}-bahrain.json", "w"), ensure_ascii=False, indent=1)
 sys.path.insert(0, os.path.join(HERE, "..", "..", "scripts"))
