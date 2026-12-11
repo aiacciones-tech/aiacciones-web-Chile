@@ -22,12 +22,14 @@ AVISO = f"""إخلاء مسؤولية مهم
 serie_txt = f"سلسلة «{SERIE}»: حلقة كل سبت، نشرح فيها مفهومًا واحدًا من التحليل الأساسي على الأرقام الحقيقية لشركة مدرجة في بورصة قطر."
 desc = (f"{I['resumen']}\n\n{CTA}" + "\n".join("• " + c for c in fin["claves"]) + f"\n\nالفصول\n{cap}\n\nالمصادر: {I['fuentes']}.\n\n{serie_txt}"
         + (f" الحلقة القادمة: {fin['siguiente']}." if fin.get("siguiente") else "") + f"\n\n{AVISO}\n\n{I['hashtags']}\n\nاشترك في القناة: {CANAL}")
+desc = con_herramientas(desc)  # landing de herramientas con aviso de afiliado (Daniel, 11-dic-2026)
 assert len(I["titulo"]) <= 100 and "<" not in desc and ">" not in desc and len(desc) < 5000, (len(I["titulo"]), len(desc))
 tags = list(dict.fromkeys([SERIE, "التحليل الأساسي", "أسهم قطر", "بورصة قطر", "Qatar AI Stocks", VJ["nombre"], VJ["tema"]] + I.get("tags", [])))
 json.dump({"title": I["titulo"], "description": desc, "tags": tags, "privacy": "public", "language": "ar", "categoryId": "27"},
           open(f"{D}/meta-youtube-{BASE}-qatar.json", "w"), ensure_ascii=False, indent=1)
 sd = (f"{I['resumen']}\n{CTA}الحلقة كاملة ({dur} دقائق): {{video:{BASE}}}\nالمصادر: {I['fuentes']}. محتوى تعليمي وإعلامي فقط ولا يُعد نصيحة استثمارية. "
       f"لا نملك مراكز في الأسهم المذكورة. الاستثمار ينطوي على مخاطر. مُعدّ بأدوات الذكاء الاصطناعي.\nاشترك في القناة: {CANAL}\n{I['hashtags_short']}")
+sd = con_herramientas(sd)
 assert len(I["titulo_short"]) <= 100 and len(sd) < 5000
 json.dump({"title": I["titulo_short"], "description": sd, "tags": tags[:8] + ["Shorts"], "privacy": "public", "language": "ar", "categoryId": "27"},
           open(f"{D}/meta-short-{BASE}-qatar.json", "w"), ensure_ascii=False, indent=1)

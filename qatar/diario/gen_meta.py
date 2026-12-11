@@ -50,12 +50,14 @@ cap = "\n".join(f"{mmss(T[k]) if i else '0:00'} {t}" for i, (k, t) in enumerate(
 CTA_TXT = CTA_DESC + "\n\n" if cta_activa() else ""  # campaña de comentarios y suscripción, 8 al 22-nov-2026 (ver comun.py)
 desc = (f"{CTA_TXT}{KW_LINEA}{I['resumen']}\n\n" + "\n\n".join("• " + c for c in I["claves"]) +
         f"\n\nالفصول\n{cap}\n\nالمصادر: {I['fuentes']}. لا نملك مراكز في الأسهم المذكورة.\n\n{AVISO}\n\n{I['hashtags']}\n\nاشترك في القناة: {CANAL}")
+desc = con_herramientas(desc)  # landing de herramientas con aviso de afiliado (Daniel, 11-dic-2026)
 assert not VIDEO or len(I["titulo"]) <= 100 and "<" not in desc and ">" not in desc and len(desc) < 5000, (len(I["titulo"]), len(desc))
 if VIDEO: json.dump({"title": I["titulo"], "description": desc, "tags": etiquetas(KW_TAGS, I["tags"]), "language": "ar", "privacy": "public"}, open(f"{D}/meta-youtube-{F}-qatar.json", "w"), ensure_ascii=False, indent=1)
 sd = (f"{CTA_TXT}{KW_LINEA}{I['resumen']}\n" + (f"الفيديو الكامل (الأخبار والتحليل الأساسي والفني): {{video:{slug}}}\n" if VIDEO else
        f"ملخص الأسبوع الكامل (فيديو كل خميس): {{video:{SLUG_VIDEO}}}\n") +
       f"المصادر: {I['fuentes']}. أعدّته Qatar AI Stocks في {I['elaborado']} (بتوقيت الدوحة). محتوى تعليمي وإعلامي فقط ولا يُعد نصيحة استثمارية. "
       f"التحليل الفني بيانات وليس إشارات شراء أو بيع. لا نملك مراكز في الأسهم المذكورة. الاستثمار ينطوي على مخاطر.\nاشترك في القناة: {CANAL}\n#Shorts #أسهم_قطر #بورصة_قطر #قطر")
+sd = con_herramientas(sd)
 assert len(I["titulo_short"]) <= 100 and len(sd) < 5000
 json.dump({"title": I["titulo_short"], "description": sd, "tags": etiquetas(KW_TAGS, I["tags"][:6], ["Shorts"]), "language": "ar", "privacy": "public"}, open(f"{D}/meta-short-{F}-qatar.json", "w"), ensure_ascii=False, indent=1)
 canal_linea = f"قناتنا على يوتيوب: {CANAL}"
@@ -100,6 +102,7 @@ def accion_meta():
     ad = (f"{KW_LINEA}{A_['resumen']}\nملخص الجلسة: {{video:{slug}-short}}\n"
           f"المصادر: {A_.get('fuentes', I['fuentes'])}. أعدّته Qatar AI Stocks في {I['elaborado']} (بتوقيت الدوحة). محتوى تعليمي وإعلامي فقط ولا يُعد نصيحة استثمارية. "
           f"التحليل الفني بيانات وليس إشارات شراء أو بيع. لا نملك مراكز في الأسهم المذكورة. الاستثمار ينطوي على مخاطر.\nاشترك في القناة: {CANAL}\n#Shorts #أسهم_قطر #بورصة_قطر #{A_['nombre'].replace(' ', '_')}")
+    ad = con_herramientas(ad)
     assert len(ad) < 5000 and "<" not in ad and ">" not in ad
     json.dump({"title": A_["titulo"], "description": ad, "tags": etiquetas([A_["nombre"], A_.get("ticker", "")], KW_TAGS, A_.get("tags", []), I["tags"][:5], ["Shorts"]), "language": "ar", "privacy": "public"},
               open(f"{D}/meta-accion-{F}-qatar.json", "w"), ensure_ascii=False, indent=1)
