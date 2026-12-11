@@ -7,6 +7,7 @@
 import subprocess, os, sys, wave, json, numpy as np, matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
+import matplotlib.patches
 from matplotlib import font_manager
 import imageio_ffmpeg
 from PIL import Image
@@ -153,7 +154,28 @@ def s_fin(e, t, p):
     arr = to_arr(f); pegar(arr, LG, 60, 32); pegar(arr, LGB, 1540, 330); return arr
 
 
-R = {"portada": s_portada, "cifra": s_cifra, "kpis": s_kpis, "puntos": s_puntos, "fin": s_fin}
+def s_esquema(e, t, p):
+    """Esquema: un origen a la izquierda y 3 flechas hacia 3 cajas (canales). Se revela con el avance p."""
+    f = fig(); marco(f, e)
+    f.text(0.085, 0.80, e["label"], color=FG, fontsize=46, weight="bold", alpha=ease(t / 0.4))
+    o = e["origen"]; a = ease(t / 0.4)
+    f.patches.append(plt.Rectangle((0.085, 0.36), 0.22, 0.26, transform=f.transFigure, color=DIM, alpha=a, figure=f))
+    f.text(0.195, 0.53, o[0], color=col(o[2] if len(o) > 2 else "rojo"), fontsize=58, weight="bold", ha="center", va="center", alpha=a)
+    f.text(0.195, 0.43, o[1], color=FG, fontsize=26, ha="center", va="center", alpha=a, linespacing=1.3)
+    ys = [0.66, 0.49, 0.32]
+    for i, it in enumerate(e["items"][:3]):
+        titulo, txt, c = it[:3]
+        b = ease((p - (0.05 + 0.28 * i)) / 0.06) if e.get("progresivo", True) else ease((t - 0.2 * i) / 0.4)
+        y = ys[i]
+        f.add_artist(matplotlib.patches.FancyArrowPatch((0.315, 0.49), (0.45, y + 0.04), transform=f.transFigure,
+                     arrowstyle="-|>", mutation_scale=40, lw=6, color=col(c), alpha=b))
+        f.patches.append(plt.Rectangle((0.46, y - 0.015), 0.006, 0.11, transform=f.transFigure, color=col(c), alpha=b, figure=f))
+        f.text(0.48, y + 0.055, titulo, color=col(c), fontsize=38, weight="bold", alpha=b, va="center")
+        f.text(0.48, y + 0.005, txt, color=FG, fontsize=26, alpha=b, va="center")
+    arr = to_arr(f); pegar(arr, LG, 60, 32); return arr
+
+
+R = {"portada": s_portada, "cifra": s_cifra, "kpis": s_kpis, "puntos": s_puntos, "esquema": s_esquema, "fin": s_fin}
 
 
 def frame(e, t, p=1.0): return R[e["tipo"]](e, t, p)
@@ -199,7 +221,7 @@ if __name__ == "__main__":
         pico = max(np.abs(seg).max(), 1.0)
         nxt = frame(E[j + 1], 0, 0).astype(np.float32) if j + 1 < len(E) else np.zeros((H, W, 3), np.float32) + bgc
         cache_k, last = None, None
-        progresivo = e["tipo"] == "puntos" and e.get("progresivo", True)
+        progresivo = e["tipo"] in ("puntos", "esquema") and e.get("progresivo", True)
         for k in range(total):
             tt = k / (ANIM - 1); pp = k / max(total - 1, 1)
             # clave de caché: solo se vuelve a dibujar cuando cambia algo visible
