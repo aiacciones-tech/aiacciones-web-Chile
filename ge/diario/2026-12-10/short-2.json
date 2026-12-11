@@ -1,0 +1,50 @@
+{
+ "cabecera": "Aktie des Tages · 10. Dezember 2026",
+ "out": "short-2-bolsa-2026-12-10-GE.mp4",
+ "fuente": "Quellen: TradingView, The Private Banker\nund GuruFocus (10. Dezember 2026).",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "kicker": "Aktie des Tages · Wall Street",
+   "fecha": "Do., 10. Dezember 2026",
+   "indices": [
+    [
+     "Costco",
+     "−1,38 %",
+     "1.066,32 $",
+     "neg"
+    ]
+   ],
+   "pregunta": "Zahlen nach Börsenschluss",
+   "voz": "Costco: Umsatz plus 12,7 Prozent in einem Quartal."
+  },
+  {
+   "tipo": "cifra",
+   "n": 1,
+   "label": "Umsatz im Quartal",
+   "big": "74,4 Mrd. $",
+   "delta": "+12,7 % zum Vorjahr",
+   "color": "teal",
+   "nota": "Vergleichbare Umsätze laut GuruFocus\n+11,0 %.",
+   "voz": "Eins. Der Umsatz stieg auf 74,4 Milliarden Dollar, vergleichbare Umsätze plus 11 Prozent."
+  },
+  {
+   "tipo": "cifra",
+   "n": 2,
+   "label": "Gewinn je Aktie",
+   "big": "5,66 $",
+   "delta": "davon 0,73 $ Sondereffekte",
+   "color": "gold",
+   "nota": "Laut The Private Banker: Zoll-Erstattungen\nund Steuereffekte. Keine Kaufsignale.",
+   "voz": "Zwei. Der Gewinn je Aktie lag bei 5,66 Dollar, laut The Private Banker mit 73 Cent aus Sondereffekten."
+  },
+  {
+   "tipo": "fin",
+   "nombre": "Wall Street auf Deutsch",
+   "titular": "Jeden Morgen:\nDer Tagesbericht",
+   "cta": "Das ganze Video auf dem Kanal",
+   "pregunta": "Waren Sie schon\neinmal bei Costco?",
+   "voz": "Waren Sie schon einmal bei Costco? Schreiben Sie es in die Kommentare. Den ganzen Tagesbericht finden Sie auf unserem Kanal. Keine Anlageberatung."
+  }
+ ]
+}

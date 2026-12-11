@@ -1,0 +1,39 @@
+# Publica la landing de herramientas del canal en https://aiacciones.es/uaedividends/ (Daniel, 11-dic-2026).
+# Independiente de aiacciones.es y de las landings de los otros canales: solo mira uaeen/landing/, usa su propia rama
+# landing-uaedividends-publicada y llama a SU actualizar.php (subido una vez a mano en la carpeta uaedividends/ de aiacciones.es).
+name: Publicar landing aiacciones.es/uaedividends
+concurrency: landing-uaedividends
+on:
+  push:
+    branches: [main]
+    paths: ['uaeen/landing/**', '.github/workflows/landing-UAEEN.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Armar la landing
+        run: python3 uaeen/landing/landing.py
+      - name: Copiar la landing a la rama landing-uaedividends-publicada
+        run: |
+          echo "$GITHUB_SHA" > uaeen/landing/web/version.txt
+          cd uaeen/landing/web
+          git init -q -b landing-uaedividends-publicada
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -A && git commit -qm "Landing uaedividends de $GITHUB_SHA"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" landing-uaedividends-publicada
+      - name: Publicar con actualizar.php
+        run: |
+          for i in 1 2 3 4; do
+            sleep 10
+            r=$(curl -s --max-time 120 https://aiacciones.es/uaedividends/actualizar.php || true)
+            echo "intento $i: $r"
+            case "$r" in "OK $GITHUB_SHA "*) echo "Publicada en https://aiacciones.es/uaedividends/: $r" >> "$GITHUB_STEP_SUMMARY"; exit 0;; esac
+            sleep 20
+          done
+          echo "https://aiacciones.es/uaedividends/actualizar.php no respondió OK. ¿Está subido su actualizar.php en la carpeta uaedividends/ de aiacciones.es? (ver uaeen/landing/README.md)" >> "$GITHUB_STEP_SUMMARY"
+          exit 1

@@ -33,8 +33,9 @@ Campos extra de `short.json` para `meta_dax.py`: `fecha` (ISO), `titulo_yt` (≤
 `resumen`, `claves` (3-4), `tags` (empresas citadas) y `fuente`.
 
 ## Pasos de cada día (la tarea programada arranca a las 17:20 UTC)
-1. Datos: `git fetch origin +datos-dax-ge:datos-dax-ge` (con +) o clon de la rama; `datos/dax-<hoy>.json`. Si no está a las 17:40 UTC, empuja un cambio
-   inocuo de `ge/dax/datos_dax.py` (p. ej. la fecha de la cabecera) a una rama `claude/ge-dax-<fecha>`: el push dispara `datos-dax-GE.yml`.
+1. Datos: lanza `gh api -X POST repos/aiacciones-tech/aiacciones-web-chile/actions/workflows/datos-dax-GE.yml/dispatches -f ref=main`
+   (sin cron desde el 10-dic-2026: GitHub lo retrasaba horas) y espera 1-2 min a `datos/dax-<hoy>.json` en la rama `datos-dax-ge`
+   (`git fetch --depth 1 origin +datos-dax-ge:refs/remotes/origin/datos-dax-ge`, con el +; la ruta va sin `ge/dax/`).
    Comprueba que `generado` es posterior a las 16:45 UTC (en verano, 15:45): si no, son datos de media sesión.
 2. `python3 ge/dax/dax.py <dax.json>`: cierres, amplitud, ganadoras/perdedoras, volumen inusual, contexto (MDAX, TecDAX, Euro Stoxx 50, EUR/USD, Bund).
    Si `origen_acciones` es «lista», la composición sale de la lista DAX40 de `datos_dax.py`: revísala tras cada revisión trimestral del índice

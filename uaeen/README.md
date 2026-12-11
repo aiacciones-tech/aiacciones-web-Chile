@@ -39,3 +39,13 @@ Canal verificado por teléfono (youtube.com/verify) o las miniaturas dan 403.
    `OK subida: canal "UAE Stocks & Dividends"`, `OK estadísticas` y `OK Azure`. Guardar el ID del canal como variable.
 3. Copiar `youtube-UAEEN.yml` a la rama `youtube-cola` (los `push` usan la copia de esa rama).
 4. Vídeo de prueba **privado** en `cola-uaeen/prueba-*`; Daniel confirma el canal y se borra.
+
+## Telegram (t.me/UAEDividends)
+- `uaeen/telegram/telegram-UAEEN.py` (reutiliza `scripts/telegram.py` sin cambiarlo) + `telegram-UAEEN.yml`: al terminar cada
+  subida a YouTube anuncia en el canal de Telegram, en inglés, lo que ya es público: vídeo largo = miniatura + resumen de la
+  descripción + enlace; Short = vídeo nativo + enlaces al Short y al vídeo completo. Siempre cierra con el enlace a
+  @UAEDividends y el aviso de Oliver (IA, voz sintética, no es asesoramiento).
+- Texto propio opcional: `post-telegram.txt` en la carpeta de la cola (`{youtube}` y `{video:<slug>}` se reemplazan).
+- Queda `telegram.json` en la carpeta y no se repite. `prueba-*` y vídeos no públicos se ignoran.
+- *Run workflow* > `modo` = `verificar` (bot y canal), `ver` (muestra los posts sin publicar) o `publicar`.
+- Secretos: `TELEGRAM_BOT_TOKEN_UAEEN` y `TELEGRAM_CHANNEL_UAEEN` (si falta el canal, usa `@UAEDividends`).

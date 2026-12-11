@@ -1,6 +1,42 @@
 {
- "actualizado": "2026-12-10T08:06Z",
+ "actualizado": "2026-12-11T01:40Z",
  "items": [
+  {
+   "id": "d68e4005-44f2-4444-bb37-8b587976b44a",
+   "tipo": "OIR",
+   "fecha": "2026-12-10 21:02",
+   "entidad": "CELLNEX TELECOM, S.A.",
+   "nif": "A64907306",
+   "categoria": "Sobre Gobierno corporativo",
+   "titulo": "Cellnex informa sobre cambios en la composición de su Comisión de Auditoría y Gestión de Riesgos",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7bd68e4005-44f2-4444-bb37-8b587976b44a%7d",
+   "ticker": "CLNX",
+   "temas": []
+  },
+  {
+   "id": "5dddc70d-de8f-4a7f-8a37-030ad0828809",
+   "tipo": "OIR",
+   "fecha": "2026-12-10 19:50",
+   "entidad": "CELLNEX TELECOM, S.A.",
+   "nif": "A64907306",
+   "categoria": "Sobre instrumentos financieros - Programas de recompra de acciones, estabilización y autocartera",
+   "titulo": "La Compañía comunica la distribución de reservas de prima de emisión, así como la aprobación de un programa de recompra de acciones propias",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b5dddc70d-de8f-4a7f-8a37-030ad0828809%7d",
+   "ticker": "CLNX",
+   "temas": []
+  },
+  {
+   "id": "a3893c81-e566-488e-93f3-21250cc27df1",
+   "tipo": "OIR",
+   "fecha": "2026-12-10 19:21",
+   "entidad": "INDRA SISTEMAS, S.A.",
+   "nif": "A",
+   "categoria": "Programas de recompra de acciones, estabilización y autocartera",
+   "titulo": "Operaciones realizadas en el marco del Programa de Recompra de Acciones",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7ba3893c81-e566-488e-93f3-21250cc27df1%7d",
+   "ticker": "IDR",
+   "temas": []
+  },
   {
    "id": "302ee8ea-9577-4b68-8d17-f80402b2c1cc",
    "tipo": "OIR",
