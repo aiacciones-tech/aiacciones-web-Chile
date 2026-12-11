@@ -1,0 +1,83 @@
+{
+ "slug": "mexico",
+ "dominio": "https://mexico.aiacciones.es",
+ "lang": "es-MX",
+ "dir": "ltr",
+ "og_locale": "es_MX",
+ "canal": "AI Acciones México",
+ "youtube": "https://www.youtube.com/@aiaccionesmexico",
+ "ga_id": "",
+ "tradingview": "https://www.tradingview.com/?aff_id=1176842",
+ "stockanalysis": null,
+ "banners": {
+  "728": "tradingview-728x90.jpg",
+  "1456": "tradingview-1456x180.jpg",
+  "300": "tradingview-300x250.jpg",
+  "600": "tradingview-600x500.jpg"
+ },
+ "titular": {
+  "nombre": "Daniel Weinstein",
+  "empresa": "AIAcciones",
+  "nif": "RUT 8.494.956-6 (Chile)",
+  "domicilio": "11 Norte 620, departamento 1101, Viña del Mar, Chile",
+  "email_visible": "aiacciones [at] gmail.com"
+ },
+ "textos": {
+  "titulo": "Herramientas que usamos",
+  "descripcion": "Herramientas para seguir la Bolsa Mexicana de Valores, como TradingView, con avisos de publicidad y de riesgo. AI Acciones México.",
+  "eyebrow": "AI Acciones México",
+  "h1": "Herramientas para seguir la Bolsa Mexicana",
+  "lede": "Las herramientas que usamos en el proyecto AIAcciones y que puedes usar tú para seguir la Bolsa Mexicana de Valores (BMV) y practicar lo que explicamos en los videos de AI Acciones México.",
+  "publi": "<b>Publicidad.</b> Esta página contiene enlaces de afiliado. Si contratas un plan de pago desde ellos, podemos recibir una comisión, sin costo adicional para ti. Solo incluimos herramientas que usamos, y la comisión no cambia nuestros análisis.",
+  "banner_alt": "TradingView: la manera más rápida de seguir los mercados. Abrir gráfico",
+  "tv_intro": "TradingView es una plataforma de gráficas y datos de mercado que funciona en el navegador y en el celular. En AIAcciones la usamos para precios, gráficas de velas y datos financieros de varios años, siempre con la fecha de cada dato.",
+  "que_puedes_h": "Qué puedes hacer con ella",
+  "planes_h": "Planes",
+  "tv_lista": [
+   "Ver la gráfica de cualquier emisora de la BMV, por ejemplo <span class=\"ltr\">BMV:WALMEX</span> (Walmart de México) o <span class=\"ltr\">BMV:GFNORTEO</span> (Banorte), y el índice S&amp;P/BMV IPC.",
+   "Agregar los indicadores que explicamos: medias móviles, RSI, MACD, estocástico, bandas de Bollinger y volumen.",
+   "Trazar soportes, resistencias y líneas de tendencia, y guardar tus gráficas.",
+   "Crear listas de seguimiento y alertas de precio."
+  ],
+  "tv_planes": "Tiene un plan gratuito, suficiente para seguir nuestros videos, y planes de pago con más indicadores por gráfica, más alertas y datos sin retraso. Los precios y lo que incluye cada plan los fija TradingView y pueden cambiar: consúltalos en su sitio antes de contratar.",
+  "tv_practica_h": "Cómo practicar",
+  "tv_practica": "Abre la gráfica diaria de <span class=\"ltr\">BMV:WALMEX</span>, agrega la media móvil de 200 sesiones y el RSI de 14 y compáralo con lo que ves en el video. El objetivo es entender la gráfica, no buscar señales de compra o venta.",
+  "tv_boton": "Abrir TradingView",
+  "avisos": [
+   "Publicidad: los enlaces de esta página son de afiliado. TradingView no ha revisado ni patrocinado nuestros videos ni nuestros análisis.",
+   "Contenido informativo y educativo. No es una recomendación de inversión ni asesoría personalizada. Antes de invertir, consulta a una entidad autorizada y supervisada por la CNBV.",
+   "TradingView es una herramienta de gráficas y datos. Si desde ella conectas un bróker para operar, comprueba antes que esa entidad está autorizada para prestar servicios de inversión en México.",
+   "Invertir en bolsa implica riesgo de pérdida, incluso de todo el capital. Los productos apalancados, como los CFD, son complejos y conllevan un riesgo elevado de perder dinero rápidamente. Los rendimientos pasados no garantizan rendimientos futuros, y el análisis técnico no predice la evolución del precio.",
+   "Al pulsar un enlace pasas al sitio del proveedor, que aplica su propia política de privacidad y de cookies. Más información en <a href=\"privacy/index.html\">Privacidad</a>."
+  ],
+  "canal_btn": "Canal de YouTube",
+  "nav_inicio": "Herramientas",
+  "nav_legal": "Aviso legal",
+  "nav_privacidad": "Privacidad",
+  "pie": "AI Acciones México es un canal de YouTube del proyecto AIAcciones. Contenido informativo y educativo, no es una recomendación de inversión.",
+  "cookies_config": "Configurar cookies",
+  "cookies_no": "Rechazar",
+  "cookies_si": "Aceptar",
+  "cookies_texto": "Usamos cookies de Google Analytics para contar visitas, solo si las aceptas. <a href=\"{privacidad}\">Más información</a>.",
+  "legal": {
+   "eyebrow": "Información legal",
+   "h1": "Aviso legal",
+   "descripcion": "Aviso legal de la página de herramientas de AI Acciones México.",
+   "l_titular": "Titular",
+   "l_nif": "Identificación fiscal",
+   "l_domicilio": "Domicilio",
+   "l_correo": "Correo",
+   "html": "<h2>Titular del sitio</h2>\n{titular}\n<p>Esta página forma parte del proyecto AIAcciones y del canal de YouTube AI Acciones México.</p>\n<h2>Naturaleza del contenido</h2><p>Contenido informativo y educativo sobre información pública. No es una recomendación de inversión, ni una invitación a comprar o vender valores, ni asesoría personalizada: no tiene en cuenta tu situación, objetivos ni perfil de riesgo.</p>\n<h2>Publicidad y enlaces de afiliado</h2><p>La página de herramientas contiene enlaces de afiliado (TradingView), marcados como publicidad. Si contratas un plan de pago desde ellos, podemos recibir una comisión, sin costo adicional para ti. La comisión no influye en nuestros análisis.</p>\n<h2>Conflictos de interés</h2><p>El proyecto y sus autores no tienen posiciones en las empresas analizadas ni reciben pagos de ellas.</p>\n<h2>Riesgos</h2><p>Invertir en bolsa implica riesgo de pérdida, incluso de todo el capital. Los rendimientos pasados no garantizan rendimientos futuros. Los datos pueden contener errores; verifícalos en las fuentes originales.</p>\n<h2>Producción</h2><p>Guion, gráficas y locución (voz sintética) de los videos se generan con herramientas de inteligencia artificial y se revisan con las fuentes citadas.</p>"
+  },
+  "privacidad": {
+   "eyebrow": "Información legal",
+   "h1": "Privacidad",
+   "descripcion": "Aviso de privacidad de la página de herramientas de AI Acciones México.",
+   "l_titular": "Responsable",
+   "l_nif": "Identificación fiscal",
+   "l_domicilio": "Domicilio",
+   "l_correo": "Correo",
+   "html": "<h2>Responsable</h2>\n{titular}\n<h2>Qué datos recabamos</h2><p>Esta página no tiene registro de usuarios ni formularios, y no usa cookies ni herramientas de analítica. El servidor de alojamiento puede guardar registros técnicos de acceso (como la dirección IP) por seguridad, durante el tiempo que fije el proveedor.</p>\n<h2 id=\"afiliados\">Enlaces de afiliado</h2><p>Los enlaces de TradingView llevan nuestro código de afiliado en la dirección, para que la plataforma sepa que llegas desde nosotros. Al pulsarlos pasas al sitio del proveedor, que aplica su propia política de privacidad y de cookies.</p>\n<h2>YouTube</h2><p>Los videos se enlazan a YouTube sin incrustarlos: solo al abrir un video pasas a YouTube, que aplica su propia política de privacidad.</p>\n<h2>Tus derechos</h2><p>Para cualquier duda sobre tus datos personales (derechos ARCO), escríbenos al correo indicado arriba.</p>"
+  }
+ }
+}

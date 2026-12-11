@@ -79,6 +79,6 @@
   de su tarea programada donde difieran.
 - **Landings de herramientas (afiliados) de los canales en sus subdominios (11-dic-2026, Daniel):** cada canal tiene la suya en `<carpeta>/landing/`,
   independiente de las demás y de aiacciones.es: nabd.aiacciones.es (`nabd/`), saudi.aiacciones.es (`saudi/`), uae.aiacciones.es (`eau/`),
-  qatar.aiacciones.es (`qatar/`), bahrain.aiacciones.es (`bahrain/`), uaedividends.aiacciones.es (`uaeen/`) y wallstreet.aiacciones.es (`ge/`).
+  qatar.aiacciones.es (`qatar/`), bahrain.aiacciones.es (`bahrain/`), uaedividends.aiacciones.es (`uaeen/`), wallstreet.aiacciones.es (`ge/`) y mexico.aiacciones.es (`mexico/`).
   Se publica sola con `landing-<sufijo>.yml` al fusionar cambios en su carpeta. Lee `<carpeta>/landing/README.md` antes de tocarla; cada canal
   solo toca su propia landing. El enlace para las descripciones de sus vídeos es `https://<subdominio>/?utm_source=youtube&utm_medium=descripcion&utm_campaign=herramientas`.
