@@ -318,7 +318,7 @@
    "Nvidia",
    "bolsa española hoy"
   ],
-  "x": "El IBEX pierde los 19.000 (18.993, −1,3 % a las 12:20) tras el −3 % de Wall Street:\n• Fed: tipos al 4-4,25 %\n• IPC EE. UU.: 3,7 %\n• Nasdaq −3,03 %, Nvidia −5,5 %\nPor qué nos contagia y 4 formas de proteger una cartera",
+  "x": "El IBEX pierde los 19.000 (−1,3 % a las 12:20) tras el −3 % de Wall Street:\n• Fed: tipos al 4-4,25 %\n• IPC EE. UU.: 3,7 %\n• Nasdaq −3,03 %, Nvidia −5,5 %\nPor qué nos contagia, en 4 minutos",
   "tiktok": "El IBEX pierde los 19.000 puntos tras el −3 % de Wall Street: la Fed sube tipos, la inflación de EE. UU. sigue en el 3,7 % y crecen las dudas sobre la IA.",
   "linkedin": {
    "datos": [
@@ -336,6 +336,6 @@
   "cifra": "−3 %",
   "color": "neg",
   "sub": "Nasdaq · el IBEX pierde los 19.000",
-  "gancho_b": "¿Por qué cae hoy el IBEX?"
+  "gancho_b": "Wall Street cae: ¿y el IBEX?"
  }
 }
