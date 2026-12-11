@@ -1,6 +1,42 @@
 {
- "actualizado": "2026-12-11T01:40Z",
+ "actualizado": "2026-12-11T21:45Z",
  "items": [
+  {
+   "id": "3230252b-49b4-4baf-a9ab-6afc9aea552e",
+   "tipo": "OIR",
+   "fecha": "2026-12-11 12:46",
+   "entidad": "UNICAJA BANCO, S.A.",
+   "nif": "A93139053",
+   "categoria": "Otra información relevante",
+   "titulo": "La sociedad informa del requerimiento MREL",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b3230252b-49b4-4baf-a9ab-6afc9aea552e%7d",
+   "ticker": "UNI",
+   "temas": []
+  },
+  {
+   "id": "263c4cb9-c583-4b14-af27-74d7549ba238",
+   "tipo": "OIR",
+   "fecha": "2026-12-11 11:48",
+   "entidad": "BANKINTER, S.A.",
+   "nif": "A28157360",
+   "categoria": "Sobre calificaciones crediticias",
+   "titulo": "Revisión de la calificación otorgada a Bankinter, S.A. por parte de Morningstar DBRS",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b263c4cb9-c583-4b14-af27-74d7549ba238%7d",
+   "ticker": "BKT",
+   "temas": []
+  },
+  {
+   "id": "43eab281-5d42-4706-ba8c-f00fb0d9e460",
+   "tipo": "OIR",
+   "fecha": "2026-12-11 09:08",
+   "entidad": "CAIXABANK, S.A.",
+   "nif": "A08663619",
+   "categoria": "Programas de recompra de acciones, estabilización y autocartera",
+   "titulo": "La Sociedad remite información relativa a la ejecución de su Programa de recompra de acciones propias.",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b43eab281-5d42-4706-ba8c-f00fb0d9e460%7d",
+   "ticker": "CABK",
+   "temas": []
+  },
   {
    "id": "d68e4005-44f2-4444-bb37-8b587976b44a",
    "tipo": "OIR",
