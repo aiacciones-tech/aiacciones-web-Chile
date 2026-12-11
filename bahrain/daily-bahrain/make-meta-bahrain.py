@@ -21,12 +21,12 @@ AVISO = f"""إخلاء مسؤولية مهم
 cap = "\n".join(f"{mmss(T[k]) if i else '0:00'} {t}" for i, (k, t) in enumerate([c for c in I["capitulos"] if c[0] in T]))  # s_tech_acc only exists when the scanner has data
 CTA = (CTA_DESC + CANAL + "\n\n") if cta_activa(I["fecha"]) else ""
 desc = (f"{I['resumen']}\n\n" + CTA + "\n\n".join("• " + c for c in I["claves"]) +
-        f"\n\nالفصول\n{cap}\n\nالمصادر: {I['fuentes']}. لا نملك مراكز في الأسهم المذكورة.\n\n{AVISO}\n\n{I['hashtags']}\n\nاشترك في القناة: {CANAL}")
+        f"\n\nالفصول\n{cap}\n\nالمصادر: {I['fuentes']}. لا نملك مراكز في الأسهم المذكورة.\n\n{HERRAMIENTAS_DESC}\n\n{AVISO}\n\n{I['hashtags']}\n\nاشترك في القناة: {CANAL}")
 assert len(I["titulo"]) <= 100 and "<" not in desc and ">" not in desc and len(desc) < 5000, (len(I["titulo"]), len(desc))
 json.dump({"title": I["titulo"], "description": desc, "tags": I["tags"], "privacy": "public", "language": "ar", "categoryId": "27"}, open(f"{D}/meta-youtube-{F}-bahrain.json", "w"), ensure_ascii=False, indent=1)
 sd = (f"{I['resumen']}\n" + CTA.replace("\n\n", "\n") + f"الفيديو الكامل (الأخبار والتحليل الأساسي والفني): {{video:{slug}}}\n"
       f"المصادر: {I['fuentes']}. أعدّته Bahrain AI Stocks في {I['elaborado']} (بتوقيت المنامة). محتوى تعليمي وإعلامي فقط ولا يُعد نصيحة استثمارية. "
-      f"التحليل الفني بيانات وليس إشارات شراء أو بيع. لا نملك مراكز في الأسهم المذكورة. الاستثمار ينطوي على مخاطر.\nاشترك في القناة: {CANAL}\n#Shorts #أسهم_البحرين #بورصة_البحرين #مؤشر_البحرين_العام")
+      f"التحليل الفني بيانات وليس إشارات شراء أو بيع. لا نملك مراكز في الأسهم المذكورة. الاستثمار ينطوي على مخاطر.\n{HERRAMIENTAS_DESC}\nاشترك في القناة: {CANAL}\n#Shorts #أسهم_البحرين #بورصة_البحرين #مؤشر_البحرين_العام")
 assert len(I["titulo_short"]) <= 100 and len(sd) < 5000
 json.dump({"title": I["titulo_short"], "description": sd, "tags": I["tags"][:6] + ["Shorts"], "privacy": "public", "language": "ar", "categoryId": "27"}, open(f"{D}/meta-short-{F}-bahrain.json", "w"), ensure_ascii=False, indent=1)
 canal_linea = f"قناتنا على يوتيوب: {CANAL}"
