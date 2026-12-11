@@ -10,14 +10,12 @@ import html
 import json
 import re
 import shutil
-import sys
 from pathlib import Path
 
 from comparadores import COMPARADORES
 from dividendos import DIVIDENDOS, POR_ANUNCIAR
 from educacion import GENERALES, SECTORES
 from fichas import FICHAS
-import traducciones  # versiones en inglés, alemán y árabe (/en/, /de/, /ar/), 11-dic-2026
 
 AQUI = Path(__file__).resolve().parent
 WEB = AQUI / "web"
@@ -127,13 +125,12 @@ def pagina(ruta, titulo, descripcion, cuerpo, actual=None, imagen=None, ld=None)
 <meta property="og:locale" content="es_ES">
 <meta property="og:title" content="{e(titulo_full)}">
 <meta property="og:description" content="{e(descripcion)}">
-{GA_HEAD}{canon}{traducciones.alternos(sys.modules[__name__], ruta) if DOMINIO else ""}</head>
+{GA_HEAD}{canon}</head>
 <body>
 <header class="site-head">
   <div class="bar">
     <a class="brand" href="{r}index.html" aria-label="{SITIO}"><img class="brand-logo" src="{r}assets/logo-aiacciones-espana.png" alt="{SITIO}" width="139" height="44"></a>
     <nav class="nav" aria-label="Secciones">{nav}</nav>
-    {traducciones.selector(ruta, r)}
     <a class="xbtn" href="{YT_CANAL}" target="_blank" rel="noopener" aria-label="Canal de YouTube">{YT_SVG}<span>YouTube</span></a>
     <a class="xbtn tg" href="{TG_CANAL}" target="_blank" rel="noopener" aria-label="Únete al canal de Telegram">{TG_SVG}<span>Telegram</span></a>
   </div>
@@ -794,7 +791,7 @@ def main():
     cal = json.loads((AQUI / "datos" / "calendario-3T26.json").read_text(encoding="utf-8"))
     NOMBRES = nombres_ibex(cal)
     css = CHILE_CSS.read_text(encoding="utf-8")
-    escribir("assets/styles.css", css + EXTRA_CSS + traducciones.CSS)
+    escribir("assets/styles.css", css + EXTRA_CSS)
     escribir("index.html", portada(cal))
     escribir("empresas/index.html", empresas())
     for f in FICHAS:
@@ -819,13 +816,8 @@ def main():
         shutil.copyfile(AQUI / "extra" / nombre, WEB / destino)
     shutil.copytree(AQUI / "extra" / "afiliados", WEB / "assets" / "afiliados", dirs_exist_ok=True)
     escribir("ads.txt", f"google.com, {ADSENSE_ID.removeprefix('ca-')}, DIRECT, f08c47fec0942fa0\n")
-    rutas_idiomas, faltan = traducciones.construir(sys.modules[__name__], cal)
-    faltan = traducciones.resumen_faltan(faltan)
-    if faltan:
-        print("Traducciones pendientes (ver python3 espana/traducciones.py --faltan):",
-              {c: {k: len(v) for k, v in x.items()} for c, x in faltan.items()})
     if DOMINIO:
-        rutas = ["", "empresas/", "hechos/", "comparadores/", "educacion/", "educacion/valoracion/"] + [f"educacion/{x['id']}/" for x in SECTORES] + [f"comparadores/{c['id']}/" for c in COMPARADORES] + ["calendario/", "dividendos/", "metodologia/", "quienes-somos/", "herramientas/", "aviso-legal/", "privacidad/", "contacto/"] + [f"empresas/{f['id']}/" for f in FICHAS] + rutas_idiomas
+        rutas = ["", "empresas/", "hechos/", "comparadores/", "educacion/", "educacion/valoracion/"] + [f"educacion/{x['id']}/" for x in SECTORES] + [f"comparadores/{c['id']}/" for c in COMPARADORES] + ["calendario/", "dividendos/", "metodologia/", "quienes-somos/", "herramientas/", "aviso-legal/", "privacidad/", "contacto/"] + [f"empresas/{f['id']}/" for f in FICHAS]
         urls = "".join(f"<url><loc>{DOMINIO}/{r}</loc></url>" for r in rutas)
         escribir("sitemap.xml", f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{urls}</urlset>\n')
         escribir("robots.txt", f"User-agent: *\nAllow: /\nSitemap: {DOMINIO}/sitemap.xml\n")

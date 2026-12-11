@@ -1,0 +1,91 @@
+{
+ "slug": "wallstreet",
+ "dominio": "https://wallstreet.aiacciones.es",
+ "lang": "de",
+ "dir": "ltr",
+ "og_locale": "de_DE",
+ "canal": "Wall Street auf Deutsch",
+ "youtube": "https://www.youtube.com/channel/UC23KiHTq_lULliZwAM3dEpA",
+ "ga_id": "",
+ "tradingview": "https://www.tradingview.com/?aff_id=1176842",
+ "stockanalysis": "https://stockanalysis.com/pro/?ref=danielES",
+ "banners": {
+  "728": "tradingview-728x90.jpg",
+  "1456": "tradingview-1456x180.jpg",
+  "300": "tradingview-300x250.jpg",
+  "600": "tradingview-600x500.jpg"
+ },
+ "titular": {
+  "nombre": "Daniel Weinstein",
+  "empresa": "AIAcciones",
+  "nif": "RUT 8.494.956-6 (Chile)",
+  "domicilio": "11 Norte 620, departamento 1101, Viña del Mar, Chile",
+  "email_visible": "aiacciones [at] gmail.com"
+ },
+ "textos": {
+  "titulo": "Unsere Tools",
+  "descripcion": "Die Tools, mit denen Wall Street auf Deutsch US-Aktien und den DAX verfolgt, wie TradingView und Stock Analysis, mit Werbe- und Risikohinweisen.",
+  "eyebrow": "Wall Street auf Deutsch",
+  "h1": "Tools für US-Aktien und den DAX",
+  "lede": "Die Tools, mit denen wir die Videos von Wall Street auf Deutsch auf YouTube vorbereiten. Du kannst sie nutzen, um die Wall Street und den DAX zu verfolgen und das Erklärte selbst nachzuvollziehen.",
+  "publi": "<b>Werbung.</b> Diese Seite enthält Affiliate-Links. Wenn du darüber ein kostenpflichtiges Abo abschließt, erhalten wir möglicherweise eine Provision. Für dich entstehen keine Mehrkosten. Wir nennen nur Tools, die wir selbst nutzen, und die Provision ändert nichts an unseren Analysen.",
+  "banner_alt": "TradingView: Das schnellste Mittel, um die Märkte im Auge zu behalten. Chart öffnen",
+  "tv_intro": "TradingView ist eine Plattform für Charts und Marktdaten, die im Browser und auf dem Handy läuft. Daraus stammen die Kurse, Kerzen und viele Kennzahlen in unseren Videos zur Wall Street und zum DAX, immer mit Datum.",
+  "que_puedes_h": "Was du damit machen kannst",
+  "planes_h": "Abos",
+  "tv_lista": [
+   "Den Chart jeder US-Aktie öffnen, zum Beispiel <span class=\"ltr\">NASDAQ:AAPL</span> (Apple) oder <span class=\"ltr\">NASDAQ:NVDA</span> (Nvidia), und auch DAX-Werte wie <span class=\"ltr\">XETR:SAP</span>.",
+   "Die Indikatoren aus unseren Videos hinzufügen: gleitende Durchschnitte, RSI, MACD, Stochastik, Bollinger-Bänder und Volumen.",
+   "Unterstützungen, Widerstände und Trendlinien einzeichnen und deine Charts speichern.",
+   "Watchlists und Kursalarme anlegen."
+  ],
+  "tv_planes": "Es gibt ein kostenloses Abo, das für unsere Videos reicht, und kostenpflichtige Abos mit mehr Indikatoren pro Chart, mehr Alarmen und Echtzeitdaten. Preise und Leistungen legt TradingView fest und können sich ändern: Prüfe sie vor dem Abschluss auf der Website.",
+  "tv_practica_h": "So übst du",
+  "tv_practica": "Öffne den Tageschart von <span class=\"ltr\">NASDAQ:AAPL</span>, füge den gleitenden 200-Tage-Durchschnitt und den RSI (14) hinzu und vergleiche ihn mit unserem Video. Ziel ist es, den Chart zu verstehen, nicht Kauf- oder Verkaufssignale zu suchen.",
+  "tv_boton": "TradingView öffnen",
+  "sa_intro": "Stock Analysis ist eine Website mit Fundamentaldaten börsennotierter Unternehmen, besonders umfangreich für US-Aktien: Abschlüsse, Kennzahlen und Dividendenhistorie.",
+  "sa_lista": [
+   "Gewinn- und Verlustrechnung, Bilanz und Cashflow jedes Unternehmens ansehen, mit früheren Jahren und Quartalen.",
+   "Bewertungskennzahlen und ihre Entwicklung sowie die Dividendenhistorie verfolgen.",
+   "Aktien mit dem Screener filtern und mehrere Unternehmen vergleichen."
+  ],
+  "sa_planes": "Die Website ist mit Einschränkungen kostenlos nutzbar. Das kostenpflichtige Abo Stock Analysis Pro erweitert die Datenhistorie, die Downloads und den Screener. Preise und Leistungen legt Stock Analysis fest und können sich ändern: Prüfe sie vor dem Abschluss auf der Website.",
+  "sa_boton": "Stock Analysis Pro ansehen",
+  "avisos": [
+   "Werbung: Die Links auf dieser Seite sind Affiliate-Links. Weder TradingView noch Stock Analysis haben unsere Videos oder Analysen geprüft oder gesponsert.",
+   "Nur zur Information und Bildung. Keine Anlageberatung und keine persönliche Empfehlung. Wende dich vor einer Anlage an ein zugelassenes Institut (in Deutschland von der BaFin beaufsichtigt).",
+   "TradingView ist ein Chart- und Datentool. Wenn du darüber einen Broker zum Handeln verbindest, prüfe vorher, ob er in deinem Land zugelassen ist.",
+   "Aktienanlagen sind mit dem Risiko von Verlusten bis zum Totalverlust verbunden. Gehebelte Produkte wie CFDs sind komplex und bergen ein hohes Risiko, schnell Geld zu verlieren. Vergangene Wertentwicklungen sind kein Indikator für künftige Ergebnisse, und die Chartanalyse sagt keine Kursentwicklung voraus.",
+   "Beim Klick auf einen Link gelangst du auf die Website des Anbieters, für die dessen eigene Datenschutz- und Cookie-Richtlinien gelten. Mehr unter <a href=\"privacy/index.html\">Datenschutz</a>."
+  ],
+  "canal_btn": "YouTube-Kanal",
+  "nav_inicio": "Tools",
+  "nav_legal": "Impressum",
+  "nav_privacidad": "Datenschutz",
+  "pie": "Wall Street auf Deutsch ist ein YouTube-Kanal des Projekts AIAcciones. Nur zur Information und Bildung, keine Anlageberatung.",
+  "cookies_config": "Cookie-Einstellungen",
+  "cookies_no": "Ablehnen",
+  "cookies_si": "Akzeptieren",
+  "cookies_texto": "Wir verwenden Cookies von Google Analytics, um Besuche zu zählen, nur wenn du zustimmst. <a href=\"{privacidad}\">Mehr erfahren</a>.",
+  "legal": {
+   "eyebrow": "Rechtliches",
+   "h1": "Impressum",
+   "descripcion": "Impressum der Tools-Seite von Wall Street auf Deutsch.",
+   "l_titular": "Verantwortlich",
+   "l_nif": "Steuernummer",
+   "l_domicilio": "Anschrift",
+   "l_correo": "E-Mail",
+   "html": "<h2>Angaben zum Anbieter</h2>\n{titular}\n<p>Diese Seite gehört zum Projekt AIAcciones und zum YouTube-Kanal Wall Street auf Deutsch.</p>\n<h2>Art der Inhalte</h2><p>Information und Bildung auf Grundlage öffentlich verfügbarer Informationen. Keine Anlageberatung, kein Angebot zum Kauf oder Verkauf von Wertpapieren und keine persönliche Empfehlung; deine persönliche Situation, Ziele und Risikobereitschaft werden nicht berücksichtigt.</p>\n<h2>Werbung und Affiliate-Links</h2><p>Die Tools-Seite enthält als Werbung gekennzeichnete Affiliate-Links (TradingView und Stock Analysis). Wenn du darüber ein kostenpflichtiges Abo abschließt, erhalten wir möglicherweise eine Provision, ohne Mehrkosten für dich. Die Provision beeinflusst unsere Analysen nicht.</p>\n<h2>Interessenkonflikte</h2><p>Das Projekt und seine Autoren halten keine Positionen in den besprochenen Unternehmen und erhalten von ihnen keine Zahlungen.</p>\n<h2>Risiken</h2><p>Aktienanlagen sind mit dem Risiko von Verlusten bis zum Totalverlust verbunden. Vergangene Wertentwicklungen sind kein Indikator für künftige Ergebnisse. Daten können Fehler enthalten; prüfe sie in den Originalquellen.</p>\n<h2>Produktion</h2><p>Skripte, Grafiken und Sprecherstimme (synthetische Stimme) der Videos werden mit Werkzeugen der künstlichen Intelligenz erstellt und anhand der genannten Quellen geprüft.</p>"
+  },
+  "privacidad": {
+   "eyebrow": "Rechtliches",
+   "h1": "Datenschutz",
+   "descripcion": "Datenschutzerklärung der Tools-Seite von Wall Street auf Deutsch.",
+   "l_titular": "Verantwortlicher",
+   "l_nif": "Steuernummer",
+   "l_domicilio": "Anschrift",
+   "l_correo": "E-Mail",
+   "html": "<h2>Verantwortlicher</h2>\n{titular}\n<h2>Welche Daten wir erheben</h2><p>Diese Seite hat keine Benutzerkonten und keine Formulare und setzt keine Cookies oder Analysewerkzeuge ein. Der Hosting-Server kann aus Sicherheitsgründen technische Zugriffsprotokolle (etwa die IP-Adresse) für die vom Anbieter festgelegte Dauer speichern (Art. 6 Abs. 1 lit. f DSGVO).</p>\n<h2 id=\"afiliados\">Affiliate-Links</h2><p>Die Links zu TradingView und Stock Analysis enthalten unseren Partnercode in der Adresse, damit die Plattform erkennt, dass du von uns kommst. Beim Klick gelangst du auf die Website des Anbieters, für die dessen eigene Datenschutz- und Cookie-Richtlinien gelten.</p>\n<h2>YouTube</h2><p>Links zu YouTube sind einfache Links; wir binden keine Videos ein. Erst wenn du ein Video öffnest, gelangst du zu YouTube, für das dessen eigene Datenschutzerklärung gilt.</p>\n<h2>Deine Rechte</h2><p>Du hast das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung und Widerspruch sowie das Recht, dich bei einer Datenschutzaufsichtsbehörde zu beschweren. Schreib uns dazu an die oben genannte E-Mail-Adresse.</p>"
+  }
+ }
+}
