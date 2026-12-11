@@ -4,7 +4,8 @@
 # (Daniel, 22-nov-2026). LinkedIn: el Short como video nativo, 3-4 datos + conclusión, «فيديو من إعداد قناة AI Stocks UAE», termina en el canal.
 import json, sys, os, re
 D = sys.argv[1]; I = json.load(open(f"{D}/info.json")); F = I["fecha"]
-CANAL = "https://www.youtube.com/@AIStocksUAE"; NABD = "https://www.youtube.com/@NabdWallStreet"
+CANAL = "https://www.youtube.com/@AIStocksUAE"; LANDING = "https://aiacciones.es/uae/?utm_source=youtube&utm_medium=descripcion&utm_campaign=herramientas"
+NABD = "https://www.youtube.com/@NabdWallStreet"
 AVISO = "محتوى إعلامي، وليس توصية استثمارية."
 nabd = f"لمتابعة وول ستريت بالعربية: قناة نبض وول ستريت {NABD}" if I.get("usa") else ""
 lista = "\n".join("• " + x for x in I["empresas"])
@@ -19,7 +20,8 @@ desc = (f"تقويم النتائج الأسبوعي ({I['semana_txt']}): الش
         f"أولًا سوق أبوظبي وسوق دبي ثم كبرى الشركات الأمريكية.\n\n• {I['local']}\n{lista}\n• {I['nota_semana']}\n\n"
         f"التقديرات هي متوسط توقعات المحللين (الربحية المعدلة للسهم والإيرادات) كما نشرتها المصادر في {I['elaborado']}، وقد تتغير قبل الإعلان.\n"
         f"المصادر: {I['fuentes']}.\n\n{nabd}\n\n{AVISO} لا نملك مراكز في الأسهم المذكورة. الاستثمار ينطوي على مخاطر. "
-        f"النص والرسوم والصوت (صوت اصطناعي) من إعداد أدوات الذكاء الاصطناعي ومراجعة مع المصادر.\n\nاشترك ليصلك تقويم النتائج كل أحد وتحليل كل تقرير فور صدوره: {CANAL}\n#Shorts {I['hashtags']}")
+        f"النص والرسوم والصوت (صوت اصطناعي) من إعداد أدوات الذكاء الاصطناعي ومراجعة مع المصادر.\n\nاشترك ليصلك تقويم النتائج كل أحد وتحليل كل تقرير فور صدوره: {CANAL}\n\n"
+        f"أدوات التحليل التي نستخدمها (رابط تسويق بالعمولة، قد نحصل على عمولة دون أي تكلفة إضافية عليك): {LANDING}\n#Shorts {I['hashtags']}")
 # título con la cifra clave y sin empezar por la fecha ni por «تقويم» (Daniel, 6-dic-2026; ver README)
 assert any(c.isdigit() for c in I["titulo_short"].split("·")[0]) and not I["titulo_short"].startswith("تقويم"), "título sin cifra clave al inicio"
 assert len(I["titulo_short"]) <= 100 and "<" not in desc and ">" not in desc and len(desc) < 5000
