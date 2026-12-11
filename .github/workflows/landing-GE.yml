@@ -31,6 +31,8 @@ jobs:
           for i in 1 2 3 4; do
             sleep 10
             r=$(curl -s --max-time 120 https://wallstreet.aiacciones.es/actualizar.php || true)
+            # Sin certificado SSL en el subdominio, https falla: se llama por http (la llamada no lleva datos; actualizar.php descarga de GitHub por https)
+            [ -z "$r" ] && r=$(curl -s --max-time 120 http://wallstreet.aiacciones.es/actualizar.php || true)
             echo "intento $i: $r"
             case "$r" in "OK $GITHUB_SHA "*) echo "Publicada en https://wallstreet.aiacciones.es: $r" >> "$GITHUB_STEP_SUMMARY"; exit 0;; esac
             sleep 20
