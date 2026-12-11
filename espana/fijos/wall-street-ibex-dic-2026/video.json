@@ -1,0 +1,9 @@
+{
+ "base": "wall-street-ibex-dic-2026",
+ "formato": "fijo",
+ "simbolo": "BME:IBC",
+ "simbolos_extra": ["NASDAQ:IXIC", "SP:SPX", "FX:EURUSD", "TVC:UKOIL", "BME:SAN", "BME:BBVA", "BME:RED", "BME:ENG", "BME:ACS", "BME:FER", "BME:ITX", "BME:IBE", "TVC:SX5E"],
+ "velas_n": 300,
+ "escenas": [],
+ "short": []
+}
