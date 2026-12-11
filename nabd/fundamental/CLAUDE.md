@@ -1,5 +1,12 @@
 # Serie semanal «التحليل الأساسي ببساطة» (análisis fundamental, fácil) de Nabd Wall Street: instrucciones (Daniel, 20-nov-2026)
 
+> **Enlace de herramientas (afiliados), Daniel 11-dic-2026, permanente:** la descripción de cada vídeo y Short nuevo lleva
+> `https://aiacciones.es/nabd/?utm_source=youtube&utm_medium=descripcion&utm_campaign=herramientas` con el aviso en árabe de que es un
+> enlace de afiliado (rellenado solo por el generador de metadatos con `HERRAMIENTAS_LINEA`/`HERRAMIENTAS_CORTA` de `nabd/diario/comun.py`;
+> no lo quites ni lo dupliques en info.json). Si la descripción pasa de 5000 caracteres, `ajustar_desc()` acorta otras líneas, nunca el enlace.
+> En la locución y en pantalla, menciona TradingView (o Stock Analysis) **solo si el dato salió de ahí** («بيانات من TradingView») y **nunca en
+> tono de recomendación** (nada de «أفضل منصة», «اشترك», descuentos). Landing: `nabd/landing/` (lee su README antes de tocarla).
+
 Vídeos educativos en árabe, **un concepto de análisis fundamental por vídeo**, explicado sobre las **cifras reales de una gran empresa de EE. UU.**
 (Daniel pidió expresamente acciones de EE. UU.; el capítulo 1 es Apple). Unos 6 minutos (5:00-7:30), con subtítulos (quemados y `.srt`),
 miniatura y Short. Misma voz y marca que el canal: Azure `ar-SA-HamedNeural` (voz-Nabd.yml, Piper de respaldo), colores y logo de `nabd/diario/comun.py`.

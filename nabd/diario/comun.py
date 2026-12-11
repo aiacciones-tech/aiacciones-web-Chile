@@ -18,6 +18,21 @@ VOICE = os.environ.get("VOICE", "/mnt/project-files/nabd-pipeline/voice/ar_JO-ka
 CANAL = "https://www.youtube.com/channel/UCRU3n034y5dJBEGnhAKjhfQ"  # cambiar por el @handle cuando esté confirmado
 CANAL_ID = "UCRU3n034y5dJBEGnhAKjhfQ"
 TELEGRAM = "https://t.me/NabdWallStreet"   # canal de Telegram (@NabdWallStreet); el vídeo largo invita a unirse
+# Landing de herramientas (afiliados TradingView y Stock Analysis), Daniel 11-dic-2026: va en la descripción de TODOS los vídeos y Shorts nuevos
+# del canal, siempre con el aviso de enlace de afiliado. Ver nabd/landing/README.md. En la locución/pantalla, TradingView solo si el dato salió
+# de ahí y nunca en tono de recomendación.
+HERRAMIENTAS = "https://aiacciones.es/nabd/?utm_source=youtube&utm_medium=descripcion&utm_campaign=herramientas"
+HERRAMIENTAS_LINEA = (f"🛠️ أدوات الرسوم البيانية والبيانات المالية (TradingView وStock Analysis): {HERRAMIENTAS}\n"
+                      "(رابط تسويق بالعمولة «أفلييت»: قد تحصل القناة على عمولة إذا اشتركت عبره، دون أي تكلفة إضافية عليك. ليس توصية استثمارية.)")
+HERRAMIENTAS_CORTA = f"🛠️ أدوات الرسوم البيانية والبيانات (رابط تسويق بالعمولة، دون تكلفة إضافية عليك): {HERRAMIENTAS}"
+def ajustar_desc(desc, tg_linea=""):
+    """Límite de YouTube: 5000 caracteres. Si la descripción con el enlace de herramientas no cabe, quita primero la línea de Telegram
+    repetida al final y después usa la versión corta del enlace (con su aviso de afiliado). El enlace nunca se quita."""
+    if len(desc) >= 5000 and tg_linea and desc.endswith("\n" + tg_linea):
+        desc = desc[: -len(tg_linea) - 1]
+    if len(desc) >= 5000:
+        desc = desc.replace(HERRAMIENTAS_LINEA, HERRAMIENTAS_CORTA)
+    return desc
 PROGRAMA = "التقرير اليومي"   # nombre del programa dentro de la marca (manual de producción de Daniel, 10-nov-2026)
 MARCA = "نبض وول ستريت"; MARCA_EN = "Nabd Wall Street"
 # Marca Nabd Wall Street: noche #0B1A2E, azul marino #13294B, dorado #D4AF37 (claro #F1D78A), marfil #F5EBDD, sube #22C55E, baja #E5484D

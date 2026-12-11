@@ -1,5 +1,12 @@
 # Serie «عمالقة وول ستريت» de Nabd Wall Street: instrucciones de la rutina diaria (Daniel, 13-nov-2026)
 
+> **Enlace de herramientas (afiliados), Daniel 11-dic-2026, permanente:** la descripción de cada vídeo y Short nuevo lleva
+> `https://aiacciones.es/nabd/?utm_source=youtube&utm_medium=descripcion&utm_campaign=herramientas` con el aviso en árabe de que es un
+> enlace de afiliado (rellenado solo por el generador de metadatos con `HERRAMIENTAS_LINEA`/`HERRAMIENTAS_CORTA` de `nabd/diario/comun.py`;
+> no lo quites ni lo dupliques en info.json). Si la descripción pasa de 5000 caracteres, `ajustar_desc()` acorta otras líneas, nunca el enlace.
+> En la locución y en pantalla, menciona TradingView (o Stock Analysis) **solo si el dato salió de ahí** («بيانات من TradingView») y **nunca en
+> tono de recomendación** (nada de «أفضل منصة», «اشترك», descuentos). Landing: `nabd/landing/` (lee su README antes de tocarla).
+
 Un episodio en árabe por empresa **después de cada informe de resultados**, a partir del trimestre en curso (eventos desde el 1-oct-2026),
 de las 22 empresas: NVDA, MSFT, AAPL, GOOGL, AMZN, META, AVGO, TSLA, BRK, JPM, LLY, WMT, ORCL, V, MA, XOM, NFLX, COST, JNJ, PLTR,
 **SPCX (SpaceX) y ANT (Anthropic)**, estas dos añadidas por Daniel el 21-nov-2026 (ambas en Nasdaq: SpaceX salió a bolsa el 12-jun-2026 y

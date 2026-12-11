@@ -1,5 +1,12 @@
 # Nabd Wall Street · Short semanal «تقويم النتائج الأسبوعي للأسهم الأمريكية» (calendario de resultados)
 
+> **Enlace de herramientas (afiliados), Daniel 11-dic-2026, permanente:** la descripción de cada vídeo y Short nuevo lleva
+> `https://aiacciones.es/nabd/?utm_source=youtube&utm_medium=descripcion&utm_campaign=herramientas` con el aviso en árabe de que es un
+> enlace de afiliado (rellenado solo por el generador de metadatos con `HERRAMIENTAS_LINEA`/`HERRAMIENTAS_CORTA` de `nabd/diario/comun.py`;
+> no lo quites ni lo dupliques en info.json). Si la descripción pasa de 5000 caracteres, `ajustar_desc()` acorta otras líneas, nunca el enlace.
+> En la locución y en pantalla, menciona TradingView (o Stock Analysis) **solo si el dato salió de ahí** («بيانات من TradingView») y **nunca en
+> tono de recomendación** (nada de «أفضل منصة», «اشترك», descuentos). Landing: `nabd/landing/` (lee su README antes de tocarla).
+
 Pedido por Daniel el 22-nov-2026. Estas instrucciones prevalecen sobre el texto de la tarea programada donde difieran.
 
 **Qué es:** un Short vertical 9:16 de 45 a 60 s, todo en árabe, voz Azure `ar-SA-HamedNeural`, que sale **cada domingo entre las 19:00 y las

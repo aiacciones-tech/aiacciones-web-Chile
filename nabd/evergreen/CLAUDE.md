@@ -1,5 +1,12 @@
 # Vídeos evergreen de búsqueda «دليل المستثمر الخليجي في الأسهم الأمريكية» de Nabd Wall Street (Daniel, 5-dic-2026)
 
+> **Enlace de herramientas (afiliados), Daniel 11-dic-2026, permanente:** la descripción de cada vídeo y Short nuevo lleva
+> `https://aiacciones.es/nabd/?utm_source=youtube&utm_medium=descripcion&utm_campaign=herramientas` con el aviso en árabe de que es un
+> enlace de afiliado (rellenado solo por el generador de metadatos con `HERRAMIENTAS_LINEA`/`HERRAMIENTAS_CORTA` de `nabd/diario/comun.py`;
+> no lo quites ni lo dupliques en info.json). Si la descripción pasa de 5000 caracteres, `ajustar_desc()` acorta otras líneas, nunca el enlace.
+> En la locución y en pantalla, menciona TradingView (o Stock Analysis) **solo si el dato salió de ahí** («بيانات من TradingView») y **nunca en
+> tono de recomendación** (nada de «أفضل منصة», «اشترك», descuentos). Landing: `nabd/landing/` (lee su README antes de tocarla).
+
 Plan de crecimiento: el canal no crecía porque solo publicaba noticias del día (nadie las busca días después). Estos vídeos responden a lo que
 la gente del Golfo busca en YouTube sobre la bolsa de EE. UU. y atraen tráfico de búsqueda durante meses. **Dos por semana: martes y viernes,
 publicados a las 19:00 de Riad** (elección de Daniel); su Short sale al día siguiente a las 10:00 de Riad. Todo automático, sin revisión previa.
