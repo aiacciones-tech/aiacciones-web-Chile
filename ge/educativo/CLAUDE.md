@@ -5,6 +5,8 @@ Vídeos educativos de análisis técnico en alemán: **un concepto por vídeo**,
 (Keine Anlageberatung, transparencia IA, secretos `_GE`, todo lo que se entrega termina en `-GE`, solo se toca `ge/`, `*-GE.yml` y `cola-ge/`).
 Instrucciones en español; lo que ve y oye el público, en alemán («Sie»).
 
+> **Enlace de herramientas (afiliado), Daniel 11-dic-2026, permanente:** la descripción de cada vídeo nuevo lleva el enlace a `https://aiacciones.es/wallstreet/?utm_source=youtube&utm_medium=descripcion&utm_campaign=herramientas` con el aviso «*Affiliate-Link (Werbung)». Lo ponen solos los generadores de metadatos (`HERRAMIENTAS` en `ge/diario/comun.py`); no lo quites. En la locución o en pantalla, TradingView solo se nombra si el dato salió de ahí, como fuente y nunca en tono de recomendación. Ver `ge/landing/README.md`.
+
 Plan de temas (orden propuesto): 1 Unterstützung und Widerstand (NVDA) · 2 Gleitende Durchschnitte und 200-Tage-Linie ·
 3 Trendlinien und Trendkanäle · 4 Handelsvolumen · 5 RSI · 6 MACD · 7 Kerzenmuster · 8 Chartformationen (Schulter-Kopf-Schulter, Doppelboden) ·
 9 Kurslücken (Gaps) · 10 Bollinger-Bänder. La acción de ejemplo se elige porque su gráfico enseña bien el concepto (Apple, Microsoft, Tesla, Amazon…).

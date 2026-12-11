@@ -35,13 +35,15 @@ MIN = max(1, round(T.get("_total", 180) / 60))
 tg_linea = f"📢 Kostenlos unserem Telegram-Kanal folgen: {TELEGRAM}"
 imp_linea = f"\nImpressum: {imp}" if imp else ""
 desc = (f"{I['resumen']}\n\n{tg_linea}\n\n{cta_desc}" + "\n\n".join("• " + c for c in I["claves"]) +
-        f"\n\nKapitel\n{cap}\n\nQuellen: {I['fuentes']}. Keine Positionen in den genannten Aktien.\n\n{AVISO}\n\n{I['hashtags']}\n\nKanal abonnieren: {CANAL}\n{tg_linea}{imp_linea}")
+        f"\n\nKapitel\n{cap}\n\nQuellen: {I['fuentes']}. Keine Positionen in den genannten Aktien.\n\n{HERRAMIENTAS}\n\n{AVISO}\n\n{I['hashtags']}\n\nKanal abonnieren: {CANAL}\n{tg_linea}{imp_linea}")
+if len(desc.encode()) > 4900 and desc.endswith(f"\n{tg_linea}{imp_linea}"):   # YouTube corta en 5000 bytes: sobra la 2.ª línea de Telegram antes que el enlace de herramientas
+    desc = desc[: -len(f"\n{tg_linea}{imp_linea}")] + imp_linea
 assert len(I["titulo"]) <= 100 and "<" not in desc and ">" not in desc and len(desc) < 5000, (len(I["titulo"]), len(desc))
 json.dump({"title": I["titulo"], "description": desc, "tags": I["tags"], "privacy": "public", "language": "de", "categoryId": "27"}, open(f"{D}/meta-youtube-{F}-GE.json", "w"), ensure_ascii=False, indent=1)
 sd = (f"{I['resumen']}\nDas ganze Video (Nachrichten, Fundamentales und Charttechnik): {{video:{slug}}}\n"
       f"Quellen: {I['fuentes']}. Erstellt von Wall Street auf Deutsch am {I['elaborado']} (deutsche Zeit). Keine Anlageberatung, nur Information und Bildung. "
       f"Charttechnik sind Daten, keine Kauf- oder Verkaufssignale. Keine Positionen in den genannten Aktien. Risiko bis zum Totalverlust. Text, Stimme und Grafiken mit KI erstellt.\n"
-      f"{cta_post}Kanal abonnieren: {CANAL}{imp_linea}\n#Shorts #WallStreet #Börse #Aktien #Nasdaq")
+      f"{HERRAMIENTAS}\n{cta_post}Kanal abonnieren: {CANAL}{imp_linea}\n#Shorts #WallStreet #Börse #Aktien #Nasdaq")
 assert len(I["titulo_short"]) <= 100 and len(sd) < 5000
 json.dump({"title": I["titulo_short"], "description": sd, "tags": I["tags"][:6] + ["Shorts"], "privacy": "public", "language": "de", "categoryId": "27"}, open(f"{D}/meta-short-{F}-GE.json", "w"), ensure_ascii=False, indent=1)
 canal_linea = f"Unser YouTube-Kanal: {CANAL}"
@@ -88,7 +90,7 @@ for X in I.get("shorts_extra", []):
     sx = (f"{X['resumen']}\nDas ganze Video zur Sitzung (Nachrichten, Fundamentales und Charttechnik): {{video:{slug}}}\n"
           f"Quellen: {I['fuentes']}. Erstellt von Wall Street auf Deutsch am {I['elaborado']} (deutsche Zeit). Keine Anlageberatung, nur Information und Bildung. "
           f"Charttechnik sind Daten, keine Kauf- oder Verkaufssignale. Keine Positionen in den genannten Aktien. Risiko bis zum Totalverlust. Text, Stimme und Grafiken mit KI erstellt.\n"
-          f"{cta_post}Kanal abonnieren: {CANAL}{imp_linea}\n{X.get('hashtags', '#Shorts #WallStreet #Börse #Aktien')}")
+          f"{HERRAMIENTAS}\n{cta_post}Kanal abonnieren: {CANAL}{imp_linea}\n{X.get('hashtags', '#Shorts #WallStreet #Börse #Aktien')}")
     assert len(sx) < 5000 and "<" not in sx and ">" not in sx
     json.dump({"title": X["titulo"], "description": sx, "tags": (X.get("tags") or I["tags"])[:8] + ["Shorts"], "privacy": "public", "language": "de", "categoryId": "27"},
               open(f"{D}/meta-short{n}-{F}-GE.json", "w"), ensure_ascii=False, indent=1)

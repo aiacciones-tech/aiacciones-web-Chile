@@ -20,7 +20,7 @@ AVISO = f"""Wichtiger Hinweis
 I = VJ["info"]; titulo = I["titulo"]
 desc = (f"{I['resumen']}\n\n{tg_linea}\n\n" + "\n".join("• " + c for c in fin["claves"]) + f"\n\nKapitel\n{cap}\n\n"
         f"Quellen: {I['fuentes']}\n\nSerie «{SERIE}»: In jeder Folge ein Begriff der technischen Analyse, erklärt am echten Chart einer bekannten US-Aktie."
-        + (f" Nächste Folge: {fin['siguiente']}." if fin.get("siguiente") else "") + f"\n\n{AVISO}\n\n"
+        + (f" Nächste Folge: {fin['siguiente']}." if fin.get("siguiente") else "") + f"\n\n{HERRAMIENTAS}\n\n{AVISO}\n\n"
         f"#CharttechnikEinfachErklärt #WallStreetAufDeutsch {I['hashtags']}\n\nKanal abonnieren: {CANAL}\n{tg_linea}")
 assert len(titulo) <= 100 and "<" not in desc and ">" not in desc and len(desc) < 5000, (len(titulo), len(desc))
 tags = [SERIE, "Wall Street auf Deutsch", VJ["nombre"], VJ["ticker"], VJ["tema"], "Charttechnik", "technische Analyse", "Aktien", "Börse"] + I.get("tags", [])

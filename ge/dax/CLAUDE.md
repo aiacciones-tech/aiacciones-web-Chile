@@ -6,6 +6,8 @@ del DAX, sin tocar el Tagesbericht. Daniel recibe un reporte por correo el **22-
 Valen todas las reglas de `ge/diario/CLAUDE.md` (Keine Anlageberatung, transparencia IA, nunca inventar, archivos `-GE`, secretos `_GE`;
 solo se toca `ge/`, `*-GE.yml` y `cola-ge/`).
 
+> **Enlace de herramientas (afiliado), Daniel 11-dic-2026, permanente:** la descripción de cada vídeo nuevo lleva el enlace a `https://aiacciones.es/wallstreet/?utm_source=youtube&utm_medium=descripcion&utm_campaign=herramientas` con el aviso «*Affiliate-Link (Werbung)». Lo ponen solos los generadores de metadatos (`HERRAMIENTAS` en `ge/diario/comun.py`); no lo quites. En la locución o en pantalla, TradingView solo se nombra si el dato salió de ahí, como fuente y nunca en tono de recomendación. Ver `ge/landing/README.md`.
+
 ## Cuándo
 Cada día de sesión de **Xetra** (lunes a viernes salvo festivos de la Bolsa de Fráncfort: 24, 25, 26 y 31 de diciembre, 1 de enero,
 Viernes Santo, Lunes de Pascua, 1 de mayo). Cierre 17:30 de Berlín. `datos-dax-GE.yml` corre a las 17:05 UTC (18:05 Berlín en invierno)

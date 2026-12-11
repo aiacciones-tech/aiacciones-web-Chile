@@ -4,6 +4,8 @@ Adaptación al alemán del manual «Wall Street Daily» de Daniel (10-nov-2026) 
 `extraer.py` (parte 8) instala esta parte como `ge/diario/CLAUDE.md`, con los marcadores ya rellenos. Las instrucciones van en español (Daniel habla español);
 todo lo que ve o escucha el público va en **alemán** (Hochdeutsch, trato de «Sie»).
 
+> **Enlace de herramientas (afiliado), Daniel 11-dic-2026, permanente:** la descripción de cada vídeo nuevo lleva el enlace a `https://aiacciones.es/wallstreet/?utm_source=youtube&utm_medium=descripcion&utm_campaign=herramientas` con el aviso «*Affiliate-Link (Werbung)». Lo ponen solos los generadores de metadatos (`HERRAMIENTAS` en `ge/diario/comun.py`); no lo quites. En la locución o en pantalla, TradingView solo se nombra si el dato salió de ahí, como fuente y nunca en tono de recomendación. Ver `ge/landing/README.md`.
+
 Cada día de sesión en Nueva York (lunes a viernes; cierre a las 16:00 ET = **22:00 en Berlín** casi todo el año; 21:00 en las
 semanas de marzo y de octubre/noviembre en que EE. UU. y Europa cambian de hora en fechas distintas; sin vídeo en festivos de EE. UU.):
 un vídeo de **unos 5 minutos** («Der Tagesbericht»; 8-10 min hasta el 5-dic-2026) y **tres Shorts** para el canal Wall Street auf Deutsch (https://www.youtube.com/channel/UC23KiHTq_lULliZwAM3dEpA).

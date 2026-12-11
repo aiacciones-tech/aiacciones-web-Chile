@@ -7,6 +7,8 @@ Reglas: **máximo 4 minutos** por vídeo; **máximo 3 vídeos de la serie al dí
 sin Short; sin pasos manuales; todo lo que se entrega termina en `-GE`. Instrucciones en español; lo que ve y oye el público, en alemán («Sie»).
 Valen todas las reglas de `ge/diario/CLAUDE.md` (Keine Anlageberatung, transparencia IA, secretos `_GE`, solo se toca `ge/`, `*-GE.yml` y `cola-ge/`).
 
+> **Enlace de herramientas (afiliado), Daniel 11-dic-2026, permanente:** la descripción de cada vídeo nuevo lleva el enlace a `https://aiacciones.es/wallstreet/?utm_source=youtube&utm_medium=descripcion&utm_campaign=herramientas` con el aviso «*Affiliate-Link (Werbung)». Lo ponen solos los generadores de metadatos (`HERRAMIENTAS` en `ge/diario/comun.py`); no lo quites. En la locución o en pantalla, TradingView solo se nombra si el dato salió de ahí, como fuente y nunca en tono de recomendación. Ver `ge/landing/README.md`.
+
 ## Piezas
 - Datos: rama `datos-serie20-nabd` (la escribe `serie20-datos-Nabd.yml` a las 11:00 y 23:30 UTC, a menudo con horas de retraso; **solo lectura**:
   no se lanza ese workflow desde aquí).
