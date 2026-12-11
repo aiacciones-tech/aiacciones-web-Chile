@@ -111,6 +111,10 @@
   "empresa-estithmar": {
    "id": "PLTpBzAycFtkQ",
    "titulo": "سهم استثمار القابضة: النتائج والتحليل"
+  },
+  "fundamental": {
+   "id": "PLcjg2j8DN3Hk",
+   "titulo": "التحليل الأساسي ببساطة: أسهم بورصة قطر"
   }
  },
  "añadidos": {
@@ -362,6 +366,85 @@
   ],
   "bolsa-2026-11-18-short": [
    "shorts-diario"
+  ],
+  "bolsa-2026-11-19": [
+   "diario"
+  ],
+  "bolsa-2026-11-19-short": [
+   "shorts-diario"
+  ],
+  "fundamental-01-qnb": [
+   "empresa-qnb",
+   "fundamental"
+  ],
+  "fundamental-01-qnb-short": [
+   "empresa-qnb",
+   "fundamental"
+  ],
+  "bolsa-2026-11-22": [
+   "diario"
+  ],
+  "bolsa-2026-11-22-short": [
+   "shorts-diario"
+  ],
+  "calendario-2026-11-22-short": [
+   "calendario"
+  ],
+  "bolsa-2026-11-23": [
+   "diario"
+  ],
+  "bolsa-2026-11-23-short": [
+   "shorts-diario"
+  ],
+  "bolsa-2026-11-24": [
+   "diario"
+  ],
+  "bolsa-2026-11-24-short": [
+   "shorts-diario"
+  ],
+  "bolsa-2026-11-25": [
+   "diario"
+  ],
+  "bolsa-2026-11-25-short": [
+   "shorts-diario"
+  ],
+  "bolsa-2026-11-26": [
+   "diario"
+  ],
+  "bolsa-2026-11-26-short": [
+   "shorts-diario"
+  ],
+  "fundamental-02-baladna": [
+   "empresa-baladna",
+   "fundamental"
+  ],
+  "fundamental-02-baladna-short": [
+   "empresa-baladna",
+   "fundamental"
+  ],
+  "calendario-2026-11-29-short": [
+   "calendario"
+  ],
+  "bolsa-2026-11-29": [
+   "diario"
+  ],
+  "bolsa-2026-11-29-short": [
+   "shorts-diario"
+  ],
+  "bolsa-2026-11-30": [
+   "diario"
+  ],
+  "bolsa-2026-11-30-short": [
+   "shorts-diario"
+  ],
+  "bolsa-2026-12-01": [
+   "diario"
+  ],
+  "bolsa-2026-12-01-short": [
+   "shorts-diario"
+  ],
+  "bolsa-2026-12-02": [
+   "diario"
   ]
  }
 }
