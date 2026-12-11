@@ -1,7 +1,7 @@
-# Publica la landing de herramientas del canal en https://uaedividends.aiacciones.es (Daniel, 11-dic-2026).
+# Publica la landing de herramientas del canal en https://aiacciones.es/uaedividends/ (Daniel, 11-dic-2026).
 # Independiente de aiacciones.es y de las landings de los otros canales: solo mira uaeen/landing/, usa su propia rama
-# landing-uaedividends-publicada y llama a SU actualizar.php (subido una vez a mano en la carpeta del subdominio).
-name: Publicar landing uaedividends.aiacciones.es
+# landing-uaedividends-publicada y llama a SU actualizar.php (subido una vez a mano en la carpeta uaedividends/ de aiacciones.es).
+name: Publicar landing aiacciones.es/uaedividends
 concurrency: landing-uaedividends
 on:
   push:
@@ -30,10 +30,10 @@ jobs:
         run: |
           for i in 1 2 3 4; do
             sleep 10
-            r=$(curl -s --max-time 120 https://uaedividends.aiacciones.es/actualizar.php || true)
+            r=$(curl -s --max-time 120 https://aiacciones.es/uaedividends/actualizar.php || true)
             echo "intento $i: $r"
-            case "$r" in "OK $GITHUB_SHA "*) echo "Publicada en https://uaedividends.aiacciones.es: $r" >> "$GITHUB_STEP_SUMMARY"; exit 0;; esac
+            case "$r" in "OK $GITHUB_SHA "*) echo "Publicada en https://aiacciones.es/uaedividends/: $r" >> "$GITHUB_STEP_SUMMARY"; exit 0;; esac
             sleep 20
           done
-          echo "https://uaedividends.aiacciones.es/actualizar.php no respondió OK. ¿Está creado el subdominio y subido su actualizar.php? (ver uaeen/landing/README.md)" >> "$GITHUB_STEP_SUMMARY"
+          echo "https://aiacciones.es/uaedividends/actualizar.php no respondió OK. ¿Está subido su actualizar.php en la carpeta uaedividends/ de aiacciones.es? (ver uaeen/landing/README.md)" >> "$GITHUB_STEP_SUMMARY"
           exit 1

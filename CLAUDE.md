@@ -77,8 +77,8 @@
 - **AI Stocks UAE, vídeo diario (`eau/diario/`), crecimiento (6-dic-2026, Daniel):** conclusión en la primera frase, cifra clave en el título del Short,
   suscripción con motivo, Short enlazado al largo y Short «سهم اليوم» por empresa. Antes de cada sesión lee `eau/diario/CLAUDE.md`: prevalece sobre el texto
   de su tarea programada donde difieran.
-- **Landings de herramientas (afiliados) de los canales en sus subdominios (11-dic-2026, Daniel):** cada canal tiene la suya en `<carpeta>/landing/`,
-  independiente de las demás y de aiacciones.es: nabd.aiacciones.es (`nabd/`), saudi.aiacciones.es (`saudi/`), uae.aiacciones.es (`eau/`),
-  qatar.aiacciones.es (`qatar/`), bahrain.aiacciones.es (`bahrain/`), uaedividends.aiacciones.es (`uaeen/`), wallstreet.aiacciones.es (`ge/`) y mexico.aiacciones.es (`mexico/`).
+- **Landings de herramientas (afiliados) de los canales en carpetas de aiacciones.es (11-dic-2026, Daniel):** cada canal tiene la suya en `<carpeta>/landing/`,
+  independiente de las demás y de aiacciones.es: aiacciones.es/nabd/ (`nabd/`), aiacciones.es/saudi/ (`saudi/`), aiacciones.es/uae/ (`eau/`),
+  aiacciones.es/qatar/ (`qatar/`), aiacciones.es/bahrain/ (`bahrain/`), aiacciones.es/uaedividends/ (`uaeen/`), aiacciones.es/wallstreet/ (`ge/`) y aiacciones.es/mexico/ (`mexico/`).
   Se publica sola con `landing-<sufijo>.yml` al fusionar cambios en su carpeta. Lee `<carpeta>/landing/README.md` antes de tocarla; cada canal
-  solo toca su propia landing. El enlace para las descripciones de sus vídeos es `https://<subdominio>/?utm_source=youtube&utm_medium=descripcion&utm_campaign=herramientas`.
+  solo toca su propia landing. El enlace para las descripciones de sus vídeos es `https://aiacciones.es/<carpeta-web>/?utm_source=youtube&utm_medium=descripcion&utm_campaign=herramientas`.

@@ -1,4 +1,4 @@
-# Landing de herramientas de Wall Street auf Deutsch — https://wallstreet.aiacciones.es
+# Landing de herramientas de Wall Street auf Deutsch — https://aiacciones.es/wallstreet/
 
 Página de conversión del canal (enlaces de afiliado de TradingView y Stock Analysis), con su aviso legal y su página de privacidad,
 en el idioma del canal. Daniel, 11-dic-2026. Es **solo de este canal**: no depende de aiacciones.es ni de las landings de los otros canales.
@@ -8,8 +8,8 @@ en el idioma del canal. Daniel, 11-dic-2026. Es **solo de este canal**: no depen
 | Textos, enlaces y datos del titular | `ge/landing/config.json` |
 | Generador (biblioteca estándar, sin dependencias) | `ge/landing/landing.py` → arma `ge/landing/web/` (no se commitea) |
 | Banners de TradingView en el idioma del canal | `ge/landing/assets/` |
-| Publicación | `.github/workflows/landing-GE.yml` → rama `landing-wallstreet-publicada` → `https://wallstreet.aiacciones.es/actualizar.php` |
-| Copia de `actualizar.php` | `ge/landing/actualizar.php` (se sube una sola vez a mano a la carpeta del subdominio) |
+| Publicación | `.github/workflows/landing-GE.yml` → rama `landing-wallstreet-publicada` → `https://aiacciones.es/wallstreet//actualizar.php` |
+| Copia de `actualizar.php` | `ge/landing/actualizar.php` (se sube una sola vez a mano a la carpeta `wallstreet/` de aiacciones.es) |
 
 ## Cambiar la landing
 1. Edita `config.json` (los textos admiten HTML sencillo) y comprueba con `python3 ge/landing/landing.py`.
@@ -22,9 +22,12 @@ en el idioma del canal. Daniel, 11-dic-2026. Es **solo de este canal**: no depen
   pero **antes** hay que reescribir la sección de datos de `textos.privacidad.html` para contar Google Analytics.
 
 ## En los vídeos del canal
-Línea para la descripción (con UTM): `https://wallstreet.aiacciones.es/?utm_source=youtube&utm_medium=descripcion&utm_campaign=herramientas`
+Línea para la descripción (con UTM): `https://aiacciones.es/wallstreet/?utm_source=youtube&utm_medium=descripcion&utm_campaign=herramientas`
 
 ## Puesta en marcha (una vez, la hace Daniel)
-1. En el panel del hosting, crear el subdominio `wallstreet.aiacciones.es` con su propia carpeta y activar su certificado SSL.
-2. Subir `ge/landing/actualizar.php` a esa carpeta y abrir `https://wallstreet.aiacciones.es/actualizar.php?check=1` (debe decir LISTO).
-3. En GitHub, Actions > «Publicar landing wallstreet.aiacciones.es» > Run workflow.
+1. Por FTP, dentro de la carpeta de aiacciones.es, crear la carpeta `wallstreet/` y subir ahí `ge/landing/actualizar.php`.
+2. Abrir `https://aiacciones.es/wallstreet/actualizar.php?check=1` (debe decir LISTO).
+3. En GitHub, Actions > «Publicar landing aiacciones.es/wallstreet» > Run workflow.
+
+Va en una carpeta de aiacciones.es (11-dic-2026: el SSL de los subdominios era caro). El despliegue de aiacciones.es no la toca
+(su actualizar.php solo escribe los archivos de espana/web/ y nunca borra), y esta landing solo escribe en `wallstreet/`.
