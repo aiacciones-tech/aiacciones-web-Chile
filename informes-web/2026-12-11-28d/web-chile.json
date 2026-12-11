@@ -1,0 +1,426 @@
+{
+ "generado": "2026-12-11T13:34:43.324934+00:00",
+ "dias": 28,
+ "propiedad": "556231987",
+ "periodo": [
+  {
+   "startDate": "2026-11-13",
+   "endDate": "2026-12-10",
+   "name": "actual"
+  },
+  {
+   "startDate": "2026-10-16",
+   "endDate": "2026-11-12",
+   "name": "previo"
+  }
+ ],
+ "analytics": {
+  "total": {
+   "cols": [
+    "dateRange",
+    "activeUsers",
+    "newUsers",
+    "sessions",
+    "screenPageViews",
+    "engagementRate",
+    "averageSessionDuration"
+   ],
+   "filas": [
+    [
+     "previo",
+     19,
+     16,
+     62,
+     147,
+     0.5323,
+     211.9894
+    ],
+    [
+     "actual",
+     16,
+     14,
+     36,
+     74,
+     0.5833,
+     107.7853
+    ]
+   ]
+  },
+  "dia": {
+   "cols": [
+    "date",
+    "activeUsers",
+    "sessions",
+    "screenPageViews"
+   ],
+   "filas": [
+    [
+     "20261123",
+     4,
+     4,
+     4
+    ],
+    [
+     "20261119",
+     2,
+     4,
+     13
+    ],
+    [
+     "20261128",
+     2,
+     2,
+     4
+    ],
+    [
+     "20261129",
+     2,
+     3,
+     3
+    ],
+    [
+     "20261202",
+     2,
+     6,
+     16
+    ],
+    [
+     "20261117",
+     1,
+     1,
+     2
+    ],
+    [
+     "20261118",
+     1,
+     1,
+     5
+    ],
+    [
+     "20261120",
+     1,
+     2,
+     1
+    ],
+    [
+     "20261122",
+     1,
+     1,
+     2
+    ],
+    [
+     "20261125",
+     1,
+     1,
+     1
+    ],
+    [
+     "20261130",
+     1,
+     2,
+     7
+    ],
+    [
+     "20261201",
+     1,
+     2,
+     4
+    ],
+    [
+     "20261203",
+     1,
+     1,
+     5
+    ],
+    [
+     "20261209",
+     1,
+     1,
+     2
+    ],
+    [
+     "20261113",
+     0,
+     1,
+     1
+    ],
+    [
+     "20261114",
+     0,
+     1,
+     1
+    ],
+    [
+     "20261116",
+     0,
+     2,
+     2
+    ],
+    [
+     "20261206",
+     0,
+     1,
+     1
+    ]
+   ]
+  },
+  "paginas": {
+   "cols": [
+    "pagePath",
+    "screenPageViews",
+    "activeUsers"
+   ],
+   "filas": [
+    [
+     "/acciones/index.html",
+     8,
+     6
+    ],
+    [
+     "/calendario/",
+     8,
+     2
+    ],
+    [
+     "/valoraciones/index.html",
+     7,
+     6
+    ],
+    [
+     "/nosotros/index.html",
+     5,
+     3
+    ],
+    [
+     "/resultados/index.html",
+     5,
+     3
+    ],
+    [
+     "/comparadores/index.html",
+     4,
+     4
+    ],
+    [
+     "/index.html",
+     4,
+     4
+    ],
+    [
+     "/rankings/index.html",
+     4,
+     4
+    ],
+    [
+     "/",
+     3,
+     2
+    ],
+    [
+     "/acciones/cmpc/index.html",
+     3,
+     2
+    ],
+    [
+     "/acciones/conchatoro/index.html",
+     3,
+     1
+    ],
+    [
+     "/educacion/index.html",
+     3,
+     2
+    ],
+    [
+     "/acciones/ripley/",
+     2,
+     1
+    ],
+    [
+     "/comparadores/malls/",
+     2,
+     1
+    ],
+    [
+     "/acciones/andina-a/index.html",
+     1,
+     1
+    ],
+    [
+     "/acciones/conchatoro/",
+     1,
+     1
+    ],
+    [
+     "/acciones/falabella/",
+     1,
+     1
+    ],
+    [
+     "/acciones/habitat/index.html",
+     1,
+     1
+    ],
+    [
+     "/acciones/iam/index.html",
+     1,
+     1
+    ],
+    [
+     "/acciones/ltm/index.html",
+     1,
+     1
+    ],
+    [
+     "/acciones/quinenco/",
+     1,
+     1
+    ],
+    [
+     "/acciones/vapores/index.html",
+     1,
+     1
+    ],
+    [
+     "/analisis-tecnico/combinar-indicadores/index.html",
+     1,
+     1
+    ],
+    [
+     "/analisis-tecnico/index.html",
+     1,
+     1
+    ],
+    [
+     "/calendario/index.html",
+     1,
+     1
+    ],
+    [
+     "/comparadores/energia/",
+     1,
+     1
+    ],
+    [
+     "/comparadores/retail/",
+     1,
+     1
+    ]
+   ]
+  },
+  "fuentes": {
+   "cols": [
+    "sessionSourceMedium",
+    "sessions",
+    "activeUsers",
+    "engagementRate"
+   ],
+   "filas": [
+    [
+     "(direct) / (none)",
+     17,
+     6,
+     0.4706
+    ],
+    [
+     "bing / organic",
+     5,
+     2,
+     0.8
+    ],
+    [
+     "google / organic",
+     5,
+     4,
+     0.8
+    ],
+    [
+     "chatgpt.com / ai-assistant",
+     4,
+     2,
+     0.5
+    ],
+    [
+     "vertexaisearch.cloud.google / referral",
+     3,
+     1,
+     0.6667
+    ],
+    [
+     "gemini.google.com / ai-assistant",
+     2,
+     1,
+     0.5
+    ]
+   ]
+  },
+  "canales": {
+   "cols": [
+    "sessionDefaultChannelGroup",
+    "sessions",
+    "activeUsers"
+   ],
+   "filas": [
+    [
+     "Direct",
+     17,
+     6
+    ],
+    [
+     "Organic Search",
+     10,
+     6
+    ],
+    [
+     "AI Assistant",
+     6,
+     3
+    ],
+    [
+     "Referral",
+     3,
+     1
+    ]
+   ]
+  },
+  "paises": {
+   "cols": [
+    "country",
+    "activeUsers",
+    "sessions"
+   ],
+   "filas": [
+    [
+     "Chile",
+     15,
+     29
+    ],
+    [
+     "Israel",
+     1,
+     7
+    ]
+   ]
+  },
+  "dispositivos": {
+   "cols": [
+    "deviceCategory",
+    "activeUsers",
+    "sessions"
+   ],
+   "filas": [
+    [
+     "desktop",
+     9,
+     19
+    ],
+    [
+     "mobile",
+     7,
+     17
+    ]
+   ]
+  }
+ },
+ "errores": {}
+}
