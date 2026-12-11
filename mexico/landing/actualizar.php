@@ -1,7 +1,7 @@
 <?php
-// Publica mexico.aiacciones.es (landing del canal AI Acciones México, Daniel 11-dic-2026). Descarga de GitHub la rama
+// Publica aiacciones.es/mexico/ (landing del canal AI Acciones México, Daniel 11-dic-2026). Descarga de GitHub la rama
 // landing-mexico-publicada (copia de mexico/landing/web/ que deja .github/workflows/landing-mexico.yml) y copia sus archivos aquí.
-// Va en la carpeta del subdominio mexico.aiacciones.es, NO en la de aiacciones.es.
+// Va en la carpeta mexico/ DENTRO de la de aiacciones.es (no en la raíz). Solo escribe en esa carpeta.
 // No recibe datos: siempre baja la misma URL fija del repositorio público. Solo escribe tipos de archivo
 // estáticos (nunca .php ni .htaccess) y no borra nada. ?check=1 solo comprueba que el hosting lo permite.
 header('Content-Type: text/plain; charset=utf-8');
