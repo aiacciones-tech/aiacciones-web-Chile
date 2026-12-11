@@ -63,6 +63,10 @@ largos casi todos se van en los primeros 30 s, la búsqueda trae un 7 % y hay ~1
    `cola-eau/bolsa-<fecha>-sahm` (YouTube, TikTok e Instagram), con su descripción enlazando al vídeo largo, y cuenta 3 subidas en el límite de 10/24 h.
    Si no hay una historia con fuente ese día, no se hace.
 
+- Landing de herramientas (Daniel, 11-dic-2026): `gen_meta.py` añade a las tres descripciones (largo, Short y «سهم اليوم») el enlace
+  `https://aiacciones.es/uae/?utm_source=youtube&utm_medium=descripcion&utm_campaign=herramientas` con aviso de afiliado (`HERR_LINEA` en
+  `comun.py`). TradingView solo se nombra como fuente de los datos y nunca en tono de recomendación.
+
 ## Campaña de comentarios y suscripción (hasta el 22-nov-2026)
 Daniel (8-nov-2026): durante dos semanas cada video y Short pide un comentario para mejorar el canal e invita a suscribirse.
 Va solo (constantes `CTA_*` de `comun.py`): se añade a la voz del cierre del video y del Short, a la pantalla final y al principio de la descripción

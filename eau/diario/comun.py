@@ -33,6 +33,11 @@ cta_activa = lambda fecha: cta(fecha) is not None
 # Conclusión primero (desde el 7-dic-2026): la mayoría se iba en los primeros 30 s del video largo. La primera frase es la conclusión
 # del día (video.json → "conclusion"), luego lo que viene al final del video, y después la fecha y el resto de la apertura.
 AVANCE = "وفي نهاية الفيديو: مستويات الدعم والمقاومة لمؤشري أبوظبي ودبي."
+# Landing de herramientas del canal (Daniel, 11-dic-2026): cada descripción de YouTube lleva el enlace con UTM y el aviso de afiliado.
+# Solo se nombra TradingView porque los datos del video salen de ahí; nunca en tono de recomendación. Ver eau/landing/README.md.
+HERRAMIENTAS = "https://aiacciones.es/uae/?utm_source=youtube&utm_medium=descripcion&utm_campaign=herramientas"
+HERR_LINEA = ("🛠️ الأداة التي نستخدم بياناتها في الفيديو (TradingView): " + HERRAMIENTAS +
+              "\nإفصاح: رابط تسويق بالعمولة؛ قد نحصل على عمولة إذا اشتركت في خطة مدفوعة، دون أي تكلفة إضافية عليك. ليس توصية استثمارية.")
 # Búsqueda en YouTube (7 % de las vistas): términos que siempre van en las etiquetas.
 TAGS_BUSQUEDA = ["أسهم الإمارات اليوم", "سوق دبي المالي اليوم", "سوق أبوظبي اليوم", "مؤشر سوق دبي", "مؤشر سوق أبوظبي",
                  "تحليل الأسهم الإماراتية", "بورصة دبي", "بورصة أبوظبي"]
