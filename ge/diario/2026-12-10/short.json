@@ -1,0 +1,74 @@
+{
+ "cabecera": "Wall Street über Nacht · 10. Dezember 2026",
+ "out": "short-bolsa-2026-12-10-GE.mp4",
+ "fuente": "Quellen: TradingView, AP\nund Yahoo Finance (10. Dezember 2026).",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "kicker": "Wall Street · Donnerstag",
+   "fecha": "Do., 10. Dezember 2026",
+   "indices": [
+    [
+     "Nvidia",
+     "−5,46 %",
+     "125,57 $",
+     "neg"
+    ]
+   ],
+   "pregunta": "Huang vor Geheimausschuss",
+   "voz": "Nvidia minus 5,5 Prozent, und der ganze Markt rutscht ab."
+  },
+  {
+   "tipo": "cifra",
+   "n": 1,
+   "label": "Der Grund",
+   "big": "China",
+   "delta": "Sorge um KI-Chips (laut AP)",
+   "color": "neg",
+   "nota": "Jensen Huang sagte vor dem Geheimdienst-\nausschuss des Repräsentantenhauses aus.",
+   "voz": "Eins. Laut AP wächst die Sorge, dass KI-Chips nach China gelangten."
+  },
+  {
+   "tipo": "cifra",
+   "n": 2,
+   "label": "Die Inflation",
+   "big": "3,7 %",
+   "delta": "November zum Vorjahr (laut AP)",
+   "color": "gold",
+   "nota": "Anleger setzen laut Yahoo Finance stärker\nauf eine weitere Zinserhöhung im Januar.",
+   "voz": "Zwei. Die Inflation bleibt bei 3,7 Prozent."
+  },
+  {
+   "tipo": "kpis",
+   "n": 3,
+   "label": "Der Markt",
+   "items": [
+    [
+     "−2,91 %",
+     "S&P 500",
+     "neg"
+    ],
+    [
+     "−3,25 %",
+     "Nasdaq 100",
+     "neg"
+    ],
+    [
+     "+26,5 %",
+     "VIX",
+     "gold"
+    ]
+   ],
+   "nota": "Das sind Daten, keine Kauf- oder Verkaufssignale.",
+   "voz": "Drei. Der S&P 500 verliert 2,9 Prozent, der VIX springt um 26 Prozent."
+  },
+  {
+   "tipo": "fin",
+   "nombre": "Wall Street auf Deutsch",
+   "titular": "Jeden Morgen:\nDer Tagesbericht",
+   "cta": "Das ganze Video auf dem Kanal",
+   "pregunta": "Beunruhigt Sie\nder Rückgang?",
+   "voz": "Beunruhigt Sie der Rückgang? Schreiben Sie es in die Kommentare. Das ganze Video finden Sie auf unserem Kanal. Keine Anlageberatung."
+  }
+ ]
+}
