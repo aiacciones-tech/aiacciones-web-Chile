@@ -24,6 +24,11 @@ en el idioma del canal. Daniel, 11-dic-2026. Es **solo de este canal**: no depen
 ## En los vídeos del canal
 Línea para la descripción (con UTM): `https://aiacciones.es/wallstreet/?utm_source=youtube&utm_medium=descripcion&utm_campaign=herramientas`
 
+Desde el 11-dic-2026 la ponen solos, con el aviso «*Affiliate-Link (Werbung)», todos los generadores de descripciones del canal:
+`ge/diario/gen_meta.py` (Tagesbericht y Shorts 1-3), `ge/dax/meta_dax.py`, `ge/serie20/meta_episodio.py`, `ge/educativo/meta_leccion.py`
+y `ge/calendario/meta_calendario.py`. El texto está en `HERRAMIENTAS` de `ge/diario/comun.py` (copiado en `meta_dax.py` y `meta_calendario.py`).
+Los vídeos ya publicados no se tocan. En el vídeo, TradingView solo se nombra si el dato salió de ahí, como fuente, nunca como recomendación.
+
 ## Puesta en marcha (una vez, la hace Daniel)
 1. Por FTP, dentro de la carpeta de aiacciones.es, crear la carpeta `wallstreet/` y subir ahí `ge/landing/actualizar.php`.
 2. Abrir `https://aiacciones.es/wallstreet/actualizar.php?check=1` (debe decir LISTO).

@@ -21,7 +21,7 @@ AVISO = """Wichtiger Hinweis
 I = VJ["info"]
 titulo = I["titulo"]
 desc = (f"{I['resumen']}\n\n{tg_linea}\n\n" + "\n".join("• " + c for c in VJ["claves"]) + f"\n\nKapitel\n{cap}\n\n"
-        f"Quellen: {I['fuentes']}\n\nSerie «{SERIE}»: eine Folge zu jedem der 20 größten US-Unternehmen nach seinen Quartalszahlen.\n\n{AVISO}\n\n"
+        f"Quellen: {I['fuentes']}\n\nSerie «{SERIE}»: eine Folge zu jedem der 20 größten US-Unternehmen nach seinen Quartalszahlen.\n\n{HERRAMIENTAS}\n\n{AVISO}\n\n"
         f"#WallStreetGiganten #WallStreetAufDeutsch {I['hashtags']}\n\nKanal abonnieren: {CANAL}\n{tg_linea}")
 assert len(titulo) <= 100 and "<" not in desc and ">" not in desc and len(desc) < 5000, (len(titulo), len(desc))
 tags = [SERIE, "Wall Street auf Deutsch", VJ["nombre"], VJ["ticker"], "Quartalszahlen", "Aktien", "US-Aktien", "Börse", "Bilanz",

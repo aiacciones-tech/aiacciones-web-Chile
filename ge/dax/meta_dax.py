@@ -9,6 +9,11 @@ CANAL = "https://www.youtube.com/channel/UC23KiHTq_lULliZwAM3dEpA"
 AVISO = ("Keine Anlageberatung. Nur Information und Bildung. Keine Kauf- oder Verkaufsempfehlung. Keine Positionen in den genannten Aktien. "
          "Aktien sind mit Risiken bis zum Totalverlust verbunden. Charttechnik beschreibt Daten und ist kein Kauf- oder Verkaufssignal.")
 KI = "Text, Stimme und Grafiken mit KI erstellt."
+# Landing de herramientas (afiliados), Daniel 11-dic-2026; mismo texto que HERRAMIENTAS en ge/diario/comun.py. Ver ge/landing/README.md.
+HERRAMIENTAS = ("🛠️ Unsere Tools für Charts und Kursdaten (TradingView, Stock Analysis)*: "
+                "https://aiacciones.es/wallstreet/?utm_source=youtube&utm_medium=descripcion&utm_campaign=herramientas\n"
+                "*Affiliate-Link (Werbung): Schließen Sie darüber ein kostenpflichtiges Abo ab, erhalten wir eventuell eine Provision. "
+                "Für Sie entstehen keine Mehrkosten.")
 HASH = "#DAX #Börse #Aktien #Xetra #DAX40"
 
 
@@ -20,7 +25,7 @@ def main():
     fuente = S["fuente"].replace("\n", " ")
     claves = "\n".join("• " + c for c in S["claves"])
     desc = (f"{S['resumen']}\n\n{claves}\n\n{fuente}\nMorgen früh vor Börsenstart: Der Tagesbericht zur Wall Street auf unserem Kanal.\n\n"
-            f"{AVISO}\n{KI}\n\nKanal abonnieren: {CANAL}\n#Shorts {HASH}")
+            f"{HERRAMIENTAS}\n\n{AVISO}\n{KI}\n\nKanal abonnieren: {CANAL}\n#Shorts {HASH}")
     assert len(desc) < 5000 and "<" not in desc and ">" not in desc
     tags = ["DAX", "DAX 40", "Börse", "Aktien", "Xetra", "Deutsche Aktien", "Börse Frankfurt", "Shorts"] + S.get("tags", [])
     json.dump({"title": titulo, "description": desc, "tags": tags[:15], "privacy": "public", "language": "de", "categoryId": "27"},
