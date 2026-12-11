@@ -1,5 +1,12 @@
 # ⚠️ INSTRUCCIONES VIGENTES DE LA TAREA DIARIA (10-nov-2026) — LEER ANTES DE NADA
 
+> **Enlace de herramientas (afiliados), Daniel 11-dic-2026, permanente:** la descripción de cada vídeo y Short nuevo lleva
+> `https://aiacciones.es/nabd/?utm_source=youtube&utm_medium=descripcion&utm_campaign=herramientas` con el aviso en árabe de que es un
+> enlace de afiliado (rellenado solo por el generador de metadatos con `HERRAMIENTAS_LINEA`/`HERRAMIENTAS_CORTA` de `nabd/diario/comun.py`;
+> no lo quites ni lo dupliques en info.json). Si la descripción pasa de 5000 caracteres, `ajustar_desc()` acorta otras líneas, nunca el enlace.
+> En la locución y en pantalla, menciona TradingView (o Stock Analysis) **solo si el dato salió de ahí** («بيانات من TradingView») y **nunca en
+> tono de recomendación** (nada de «أفضل منصة», «اشترك», descuentos). Landing: `nabd/landing/` (lee su README antes de tocarla).
+
 Desde el 10-nov-2026 el vídeo diario dura **8 a 10 minutos** (manual de Daniel). Estas instrucciones **sustituyen** a las del texto
 de la tarea programada allí donde difieran: ya **no** valen "~230 palabras", "máx. 180 s", ni la voz Piper como primera opción,
 ni `ejemplo-2026-11-06/` como plantilla (esa carpeta solo redirige aquí; la plantilla es `ejemplo-2026-11-09/`).

@@ -20,9 +20,10 @@ AVISO = """إخلاء مسؤولية مهم
 • الإنتاج: النص والرسوم والصوت (صوت اصطناعي) من إعداد أدوات الذكاء الاصطناعي."""
 I = VJ["info"]
 titulo = I["titulo"]
-desc = (f"{I['resumen']}\n\n{tg_linea}\n\n" + "\n".join("• " + c for c in VJ["claves"]) + f"\n\nالفصول\n{cap}\n\n"
+desc = (f"{I['resumen']}\n\n{tg_linea}\n\n{HERRAMIENTAS_LINEA}\n\n" + "\n".join("• " + c for c in VJ["claves"]) + f"\n\nالفصول\n{cap}\n\n"
         f"المصادر: {I['fuentes']}\n\nسلسلة «{SERIE}»: حلقة عن كل شركة من كبرى الشركات الأمريكية بعد إعلان نتائجها.\n\n{AVISO}\n\n"
         f"#عمالقة_وول_ستريت #نبض_وول_ستريت {I['hashtags']}\n\nاشترك في القناة: {CANAL}\n{tg_linea}")
+desc = ajustar_desc(desc, tg_linea)
 assert len(titulo) <= 100 and "<" not in desc and ">" not in desc and len(desc) < 5000, (len(titulo), len(desc))
 tags = ["عمالقة وول ستريت", "نبض وول ستريت", "Nabd Wall Street", VJ["ar"], VJ["en"], VJ["ticker"], "نتائج الشركات", "القوائم المالية",
         "الأسهم الأمريكية", "earnings"] + I.get("tags", [])
