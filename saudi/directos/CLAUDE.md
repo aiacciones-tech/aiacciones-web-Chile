@@ -44,3 +44,8 @@ Máximo **un directo por día** y nunca a la vez que otro; no hace falta más de
 - Si YouTube responde `livePermissionBlocked` o `liveStreamingNotEnabled`, los directos no están activados en el canal (Studio > Crear >
   Emitir en directo; tarda hasta 24 h): avisa a Daniel con esos pasos.
 - Los directos no cuentan en el límite de ~10 subidas/24 h, pero sí gastan cuota de la API (crear emisión ~150 unidades).
+
+## Enlace de afiliado y TradingView (regla permanente de Daniel, 11-dic-2026)
+- La descripción de **cada vídeo nuevo** (vídeo largo y Short) lleva la línea de la landing de herramientas con su aviso de afiliado: `AFILIADO` de `saudi/diario/comun.py` (enlace `HERRAMIENTAS` = `https://aiacciones.es/saudi/?utm_source=youtube&utm_medium=descripcion&utm_campaign=herramientas`). El generador de metadatos la pone solo y un `assert` impide encolar sin ella. No quitarla ni cambiar la UTM. No se tocan los vídeos ya publicados.
+- Menciona TradingView en el vídeo (voz, pantalla o texto) **solo si el dato salió de TradingView**, como fuente («المصدر: TradingView»), y **nunca en tono de recomendación** (nada de «أفضل منصة», «ننصحك», «اشترك في TradingView», descuentos ni llamadas a la acción hacia la herramienta). Las llamadas a la acción del vídeo siguen siendo solo comentar y suscribirse al canal.
+- La landing está en `saudi/landing/` (lee su README antes de tocarla). Este pipeline no la modifica; tampoco las landings de otros canales ni `espana/`.

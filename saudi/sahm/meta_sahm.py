@@ -19,8 +19,9 @@ assert I["titulo"].startswith(SJ["busqueda"]) or I["titulo"].startswith("تحل�
 lineas = "\n".join("• " + l for l in I["lineas"])
 fuente = next((e.get("fuente", "") for e in SJ["escenas"] if e["tipo"] == "cifras"), "")
 desc = (f"{I['resumen']}\n\n{lineas}\n\n{cta_post}{fuente}\nالأسعار حتى إغلاق {SJ['ultima_vela']} (TradingView).\n\n{AVISO}\n\n"
-        f"اشترك في القناة: {CANAL}\n{I['hashtags']}")
+        f"{AFILIADO}\n\nاشترك في القناة: {CANAL}\n{I['hashtags']}")
 assert len(I["titulo"]) <= 100 and "<" not in desc and ">" not in desc and len(desc) < 5000, (len(I["titulo"]), len(desc))
+assert HERRAMIENTAS in desc, "falta el enlace de afiliado (regla de Daniel 11-dic-2026)"
 tags = I.get("tags", []) + ["Saudi Arabia AI Stocks", "تداول", "أسهم السعودية", "Shorts"]
 tags = list(dict.fromkeys(tags))
 while len(",".join(tags)) > 480: tags.pop()

@@ -23,8 +23,9 @@ if os.path.exists(f"{D}/times.json"):
     if len(caps) >= 2: cap = "\n".join([f"0:00 العد التنازلي"] + [f"{mmss(t)} {c}" for t, c in caps]) + "\n\n"
 fuentes = "\n".join(f"• {f['dato']}: {f['fuente']} {f['url']}" for f in I["fuentes"])
 desc = (f"🔴 بث مباشر الساعة {HORA} بتوقيت الرياض | {VJ['fecha_ar']}\n{I['resumen']}\n\n{lineas}\n\n{cap}"
-        f"المصادر:\n{fuentes}\n\n{AVISO}\nاشترك في القناة: {CANAL}\n{I['hashtags']}")
+        f"المصادر:\n{fuentes}\n\n{AVISO}\n{AFILIADO}\n\nاشترك في القناة: {CANAL}\n{I['hashtags']}")
 assert len(I["titulo"]) <= 100 and "<" not in desc and ">" not in desc and len(desc) < 5000, (len(I["titulo"]), len(desc))
+assert HERRAMIENTAS in desc, "falta el enlace de afiliado (regla de Daniel 11-dic-2026)"
 tags = ["بث مباشر", "Saudi Arabia AI Stocks", "تاسي", "تداول", "أسهم السعودية", "السوق السعودية"] + I.get("tags", [])
 json.dump({"title": I["titulo"], "description": desc, "tags": list(dict.fromkeys(tags)), "inicio": VJ["inicio"], "privacy": "public", "categoryId": "25"},
           open(f"{D}/directo-{BASE}-saudi.json", "w"), ensure_ascii=False, indent=1)
