@@ -55,8 +55,8 @@ def s_grafico(e, t):
     T(f, XL, 0.815, "\n".join(partir(e["titulo"], 30)), FG, 44, "bold", alpha=a, linespacing=1.1, va="top")
     T(f, XL, 0.715, f"{VJ['nombre']} ({VJ['ticker']}) · velas diarias · {SER.get('fuente', 'TradingView')}", MUTED, 24)
     J = [j for j, d in enumerate(FECHAS) if g.get("desde", "0") <= d <= g.get("hasta", VJ["ultima_vela"])]; n = len(J); V = [VELAS[j] for j in J]
-    ax = f.add_axes([0.08, 0.38, 0.80, 0.31]); clean(ax)
     o = np.array([v["o"] for v in V]); hi = np.array([v["h"] for v in V]); lo = np.array([v["l"] for v in V]); c = np.array([v["c"] for v in V])
+    ax = f.add_axes([0.15, 0.38, 0.73, 0.31] if hi.max() >= 10000 else [0.08, 0.38, 0.80, 0.31]); clean(ax)   # índices: etiquetas de 5 cifras
     up = c >= o; xs = np.arange(n); rev = max(2, int(n * ease(t * 1.3)))
     LIN = [(l, IND[l["ind"]][J]) for l in g.get("lineas", [])]
     ymin, ymax = lo.min(), hi.max()

@@ -1,9 +1,341 @@
 {
  "base": "wall-street-ibex-dic-2026",
  "formato": "fijo",
+ "etiqueta": "Bolsa al momento",
  "simbolo": "BME:IBC",
- "simbolos_extra": ["NASDAQ:IXIC", "SP:SPX", "FX:EURUSD", "TVC:UKOIL", "BME:SAN", "BME:BBVA", "BME:RED", "BME:ENG", "BME:ACS", "BME:FER", "BME:ITX", "BME:IBE", "TVC:SX5E"],
+ "simbolos_extra": [
+  "NASDAQ:IXIC",
+  "SP:SPX",
+  "FX:EURUSD",
+  "TVC:UKOIL",
+  "BME:SAN",
+  "BME:BBVA",
+  "BME:RED",
+  "BME:ENG",
+  "BME:ACS",
+  "BME:FER",
+  "BME:ITX",
+  "BME:IBE",
+  "TVC:SX5E"
+ ],
  "velas_n": 300,
- "escenas": [],
- "short": []
+ "nombre": "IBEX 35",
+ "ticker": "IBEX",
+ "unidad": "puntos",
+ "tema": "Wall Street arrastra al IBEX",
+ "ultima_vela": "2026-12-11",
+ "decimales": 0,
+ "fuente_grafico": "Datos: TradingView (velas diarias de BME:IBC; la del 11 de diciembre, a media sesión, hacia las 12:20 de Madrid). Variaciones: calculado por AIAcciones España.",
+ "escenas": [
+  {
+   "id": "intro",
+   "tipo": "portada",
+   "capitulo": "La respuesta corta",
+   "kicker": "Viernes 11 de diciembre de 2026, a media sesión",
+   "respuesta": "El IBEX pierde los 19.000 puntos tras el −3 % de Wall Street",
+   "sub": "18.993 puntos (−1,3 %) hacia las 12:20 · mínimo del día: 18.810",
+   "voz": "El IBEX 35 ha perdido hoy los 19.000 puntos, arrastrado por la caída de cerca del 3 % de Wall Street. Hacia las 12:20 cedía un 1,3 %, hasta 18.993 puntos, tras tocar 18.810. En menos de cuatro minutos: por qué nos contagia Estados Unidos y cuatro herramientas que usan muchos inversores en días así. Es contenido informativo, no una recomendación."
+  },
+  {
+   "id": "causas",
+   "tipo": "cifras",
+   "capitulo": "Qué ha pasado en Wall Street",
+   "kicker": "Jueves 10 de diciembre, cierre en Nueva York",
+   "titulo": "Fed más dura, inflación alta y dudas con la IA",
+   "cifras": [
+    [
+     "−3,03 %",
+     "Nasdaq, el jueves",
+     "neg"
+    ],
+    [
+     "4,00-4,25 %",
+     "Fed: tipos tras subir 0,25 el 9-dic",
+     "acc2"
+    ],
+    [
+     "3,7 %",
+     "Inflación de EE. UU. en noviembre",
+     "pur"
+    ],
+    [
+     "−5,5 %",
+     "Nvidia el jueves",
+     "neg"
+    ]
+   ],
+   "nota": "Dow Jones −3,13 % y S&P 500 −2,91 % el mismo día",
+   "fuente": "Fuentes: TradingView (índices); Reserva Federal (9-dic-2026) y Oficina de Estadísticas Laborales de EE. UU. (IPC de noviembre), según Europa Press y prensa económica; Nvidia y Nscale: prensa económica (10/11-dic-2026)",
+   "voz": "¿Qué ha pasado? El miércoles, la Reserva Federal subió los tipos un cuarto de punto, hasta el 4-4,25 %, su segunda subida del año, y apuntó a dos más en 2027. El jueves se conoció que la inflación de Estados Unidos sigue en el 3,7 %. Y llegaron las dudas con la inteligencia artificial: Nscale, una empresa respaldada por Nvidia, paró la obra de un gran centro de datos por falta de financiación. Nvidia cayó un 5,5 %, el Nasdaq un 3,03 % y el Dow Jones un 3,13 %."
+  },
+  {
+   "id": "comparativa",
+   "tipo": "comparativa",
+   "capitulo": "Nasdaq frente a IBEX",
+   "kicker": "Desde el 1 de octubre de 2026",
+   "titulo": "El Nasdaq cae un 13 %; el IBEX, casi plano",
+   "desde": "2026-10-01",
+   "series": [
+    {
+     "simbolo": "NASDAQ:IXIC",
+     "texto": "Nasdaq",
+     "color": "neg"
+    },
+    {
+     "simbolo": "SP:SPX",
+     "texto": "S&P 500",
+     "color": "pur"
+    },
+    {
+     "simbolo": "BME:IBC",
+     "texto": "IBEX 35",
+     "color": "acc"
+    }
+   ],
+   "nota": "Nasdaq y S&P 500: cierre del 10-dic · IBEX: hoy, 12:20",
+   "fuente": "Datos: TradingView (NASDAQ:IXIC, SP:SPX y BME:IBC, cierres diarios; el IBEX del 11-dic, a media sesión). Variaciones: calculado por AIAcciones España.",
+   "voz": "Pongamos la caída en contexto. Desde el 1 de octubre, el Nasdaq pierde un 13,2 % y el S&P 500 un 8,1 %, según nuestro cálculo. El IBEX, en cambio, está prácticamente donde empezó octubre. El contagio existe, pero hasta ahora la bolsa española ha aguantado mucho mejor que la tecnología estadounidense."
+  },
+  {
+   "id": "contagio",
+   "tipo": "puntos",
+   "capitulo": "Por qué nos afecta",
+   "kicker": "Tres canales de contagio",
+   "titulo": "Tipos → huida del riesgo → divisa",
+   "puntos": [
+    [
+     "Tipos de interés",
+     "Con la Fed subiendo, el BCE (depósito al 2,50 %) apunta a subir en diciembre. Pesa en las empresas con más deuda, como renovables."
+    ],
+    [
+     "Huida del riesgo",
+     "Cuando hay miedo global, los grandes fondos reducen bolsa en bloque. Lo notan los valores más cíclicos: la banca."
+    ],
+    [
+     "Divisa",
+     "El euro ronda 1,08 dólares. Un dólar más fuerte encarece lo que Europa paga en dólares y mejora, en euros, lo que se gana en EE. UU."
+    ]
+   ],
+   "fuente": "Fuentes: BCE y CaixaBank Research (29-oct-2026); euro/dólar: TradingView (FX:EURUSD)",
+   "voz": "¿Por qué nos afecta? Por tres canales. Primero, los tipos: con la Fed subiendo, el Banco Central Europeo, con el depósito al 2,50 %, apunta a subirlos en diciembre, y eso pesa más en las empresas con mucha deuda, como las renovables. Segundo, la huida del riesgo: cuando hay miedo, los grandes fondos reducen bolsa en bloque, y lo notan los valores más cíclicos, como la banca. Tercero, la divisa: el euro ronda 1,08 dólares; un dólar más fuerte encarece lo que Europa paga en dólares, pero mejora en euros lo que se gana en Estados Unidos."
+  },
+  {
+   "id": "hoy",
+   "tipo": "barras",
+   "capitulo": "El IBEX hoy, valor a valor",
+   "kicker": "Variación de hoy hacia las 12:20",
+   "titulo": "La banca sufre; las reguladas aguantan",
+   "barras": [
+    [
+     "Santander",
+     -2.71
+    ],
+    [
+     "ACS",
+     -2.68
+    ],
+    [
+     "BBVA",
+     -2.43
+    ],
+    [
+     "Inditex",
+     -0.72
+    ],
+    [
+     "Iberdrola",
+     -0.13
+    ],
+    [
+     "Ferrovial",
+     -0.07
+    ],
+    [
+     "Enagás",
+     0.0
+    ],
+    [
+     "Redeia",
+     0.29
+    ]
+   ],
+   "formato": "{:+.2f} %",
+   "destacar": "Redeia",
+   "color": "neg",
+   "color_destacado": "acc",
+   "nota": "IBEX 35: −1,3 % a la misma hora",
+   "fuente": "Datos: TradingView, a media sesión (11-dic-2026, hacia las 12:20 de Madrid) · variaciones: calculado",
+   "voz": "Se ve en el IBEX de hoy. Hacia las 12:20, Santander cedía un 2,71 % y BBVA un 2,43 %. ACS, muy ligada a Estados Unidos y a los centros de datos, un 2,68 %. En cambio, Iberdrola y Ferrovial apenas se movían, Enagás estaba plana y Redeia subía un 0,29 %."
+  },
+  {
+   "id": "medidas",
+   "tipo": "puntos",
+   "capitulo": "Cuatro herramientas habituales",
+   "kicker": "Educativo · no es una recomendación",
+   "titulo": "Cuatro formas habituales de proteger una cartera",
+   "puntos": [
+    [
+     "Peso de lo defensivo",
+     "Negocios regulados con dividendo estable (Redeia, Enagás) suelen moverse menos que la banca. Ojo: sufren con tipos altos."
+    ],
+    [
+     "Colchón de liquidez",
+     "Letras del Tesoro o cuentas remuneradas dan margen y evitan deshacer posiciones en el peor momento."
+    ],
+    [
+     "Exposición al dólar",
+     "Empresas con mucho negocio en EE. UU. (Ferrovial, ACS) ganan más en euros si sube el dólar. No son inmunes."
+    ],
+    [
+     "Stops y derivados",
+     "Órdenes stop-loss; para perfiles avanzados, opciones put sobre el IBEX (MEFF) o ETF inversos: productos complejos y de riesgo."
+    ]
+   ],
+   "fuente": "Educativo: no tiene en cuenta tu situación ni tu perfil. Los derivados y los ETF inversos son productos complejos (CNMV): puedes perder más de lo previsto.",
+   "voz": "Ahora, cuatro herramientas que muchos inversores revisan en días así. Ojo: no es una recomendación, cada una tiene costes y riesgos y depende de tu perfil. Una: el peso de lo defensivo. Negocios regulados con dividendo estable, como Redeia o Enagás, suelen moverse menos que la banca, aunque también sufren con tipos altos. Dos: un colchón de liquidez, en Letras del Tesoro o cuentas remuneradas, que da margen y evita tener que deshacer posiciones en el peor momento. Tres: exposición al dólar. Empresas del IBEX con mucho negocio en Estados Unidos, como Ferrovial o ACS, ganan más en euros si sube el dólar, pero no son inmunes: ACS cae hoy más que el índice. Y cuatro: órdenes stop-loss para limitar pérdidas y, solo para perfiles avanzados, opciones put sobre el IBEX en MEFF o ETF inversos. Son productos complejos: se puede perder más de lo previsto."
+  },
+  {
+   "id": "grafico",
+   "tipo": "grafico",
+   "capitulo": "El IBEX en el gráfico",
+   "kicker": "El IBEX 35, últimos tres meses",
+   "titulo": "Hoy ha tocado 18.810 puntos",
+   "desde": "2026-09-10",
+   "panel": "",
+   "lineas": [],
+   "marcas": [
+    {
+     "fecha": "2026-11-11",
+     "tipo": "techo",
+     "texto": "20.028\n11 nov"
+    },
+    {
+     "fecha": "2026-11-25",
+     "tipo": "suelo",
+     "texto": "18.636\n25 nov"
+    },
+    {
+     "fecha": "2026-12-11",
+     "tipo": "suelo",
+     "texto": "Hoy: 18.810\n(mínimo)"
+    }
+   ],
+   "nota": "Vela de hoy: a media sesión",
+   "voz": "En el gráfico, el IBEX de los últimos tres meses. Cerró en 20.028 puntos el 11 de noviembre, su nivel más alto del periodo, bajó hasta 18.636 el 25 de noviembre y hoy ha tocado 18.810. Son datos del pasado y no anticipan lo que pasará."
+  },
+  {
+   "id": "fin",
+   "tipo": "fin",
+   "capitulo": "El error más común",
+   "claves": [
+    "Wall Street: Nasdaq −3,03 % tras la subida de la Fed y el IPC del 3,7 %",
+    "IBEX: pierde los 19.000 (18.993 hacia las 12:20, −1,3 %)",
+    "Desde octubre, Nasdaq −13,2 % e IBEX casi plano (calculado)",
+    "Error común: deshacerse de todo por miedo en un día rojo"
+   ],
+   "voz": "Y el error más común en días así: deshacerse de todo por miedo en un día rojo. Puede hacerte perder un rebote, si llega, y además pagar impuestos por las plusvalías. Revisar pesos y tener liquidez suele ser más sensato que reaccionar en caliente. Las velas de este gráfico vienen de TradingView; tienes el enlace en la descripción. Y cuéntame en los comentarios: ¿qué porcentaje de liquidez tienes ahora en tu cartera? Contenido informativo, no es una recomendación de inversión."
+  }
+ ],
+ "short": [
+  {
+   "id": "s_titulo",
+   "tipo": "titulo",
+   "pregunta": "¿Por qué cae hoy el IBEX?",
+   "sub": "al IBEX: la Fed, la inflación y la IA",
+   "voz": "El IBEX ha perdido hoy los 19.000 puntos, arrastrado por la caída de cerca del 3 % de Wall Street. Te explico por qué en menos de un minuto.",
+   "tema": "Wall Street arrastra"
+  },
+  {
+   "id": "s_cifras",
+   "tipo": "cifras",
+   "titulo": "Lo que pasó en Nueva York",
+   "cifras": [
+    [
+     "−3,03 %",
+     "Nasdaq el jueves",
+     "neg"
+    ],
+    [
+     "4-4,25 %",
+     "Tipos de la Fed tras subir",
+     "acc2"
+    ],
+    [
+     "3,7 %",
+     "Inflación de EE. UU.",
+     "pur"
+    ]
+   ],
+   "voz": "La Fed subió los tipos un cuarto de punto, la inflación de Estados Unidos sigue en el 3,7 % y crecen las dudas sobre cómo se financia la inteligencia artificial. El Nasdaq cayó un 3,03 %."
+  },
+  {
+   "id": "s_grafico",
+   "tipo": "grafico",
+   "grafico": "grafico",
+   "titulo": "El IBEX toca 18.810 puntos",
+   "voz": "Hacia las 12:20, el IBEX cedía un 1,3 % y tocaba 18.810 puntos. La banca era lo que más caía; Redeia y Enagás aguantaban."
+  },
+  {
+   "id": "s_fin",
+   "tipo": "fin",
+   "voz": "Los tres canales de contagio y cuatro formas habituales de proteger una cartera, en el vídeo completo. Contenido informativo, no es una recomendación."
+  }
+ ],
+ "info": {
+  "titulo": "IBEX 35 pierde los 19.000 tras el −3 % de Wall Street | Fed, inflación e IA: por qué nos arrastra",
+  "titulo_b": "¿Por qué cae hoy el IBEX 35? Wall Street, la Fed y la IA, explicado en 4 minutos",
+  "titulo_short": "¿Por qué cae hoy el IBEX 35? Wall Street −3 % en 50 segundos #Shorts",
+  "resumen": "El IBEX 35 pierde los 19.000 puntos este viernes 11 de diciembre de 2026 (18.993 puntos hacia las 12:20, −1,3 %, con un mínimo de 18.810) tras la caída de cerca del 3 % de Wall Street: la Fed subió los tipos al 4-4,25 % y apuntó a dos subidas más en 2027, la inflación de EE. UU. sigue en el 3,7 % y crecen las dudas sobre la financiación de la inteligencia artificial (Nvidia −5,5 %). Explicamos los tres canales de contagio a la bolsa española, cómo se mueven hoy banca y valores regulados, y cuatro formas habituales de proteger una cartera, con sus riesgos.",
+  "elaborado": "11 de diciembre de 2026 (datos del IBEX a media sesión, hacia las 12:20 de Madrid)",
+  "fuentes": "TradingView (IBEX 35, Nasdaq Composite, S&P 500, euro/dólar y valores del IBEX; el IBEX y sus valores, a media sesión del 11-dic-2026); Reserva Federal (decisión del 9-dic-2026) e IPC de EE. UU. de noviembre, según Europa Press y prensa económica; Nvidia y Nscale: prensa económica (10/11-dic-2026); BCE: CaixaBank Research (29-oct-2026)",
+  "enlaces": [
+   [
+    "Mercados del 10 de diciembre: cifras de cierre (Economía Responsable)",
+    "https://www.economiaresponsablefinanzas.com/inversiones/mercados/mercados-hoy-10-diciembre-2026/"
+   ],
+   [
+    "El IBEX se aleja de los 19.000 puntos (PR Noticias)",
+    "https://prnoticias.com/2026/12/11/el-ibex-35-se-aleja-de-los-19-000-puntos-ante-la-crisis-tecnologica/"
+   ],
+   [
+    "Observatorio de bancos centrales: el BCE (CaixaBank Research)",
+    "https://www.caixabankresearch.com/es/publicaciones/notas-breves-actualidad-economica-y-financiera/observatorio-bancos-centrales-122"
+   ]
+  ],
+  "hashtags": "#IBEX35 #WallStreet #Fed #Nasdaq #BolsaEspañola",
+  "hashtags_short": "#IBEX35 #WallStreet #Shorts",
+  "tags": [
+   "IBEX 35 hoy",
+   "por qué cae el IBEX",
+   "Wall Street hoy",
+   "caída Wall Street",
+   "Fed sube tipos",
+   "Nasdaq",
+   "bolsa hoy",
+   "IBEX 35",
+   "cubrir cartera",
+   "inflación EEUU",
+   "Nvidia",
+   "bolsa española hoy"
+  ],
+  "x": "El IBEX pierde los 19.000 (18.993, −1,3 % a las 12:20) tras el −3 % de Wall Street:\n• Fed: tipos al 4-4,25 %\n• IPC EE. UU.: 3,7 %\n• Nasdaq −3,03 %, Nvidia −5,5 %\nPor qué nos contagia y 4 formas de proteger una cartera",
+  "tiktok": "El IBEX pierde los 19.000 puntos tras el −3 % de Wall Street: la Fed sube tipos, la inflación de EE. UU. sigue en el 3,7 % y crecen las dudas sobre la IA.",
+  "linkedin": {
+   "datos": [
+    "Wall Street, jueves 10-dic: Nasdaq −3,03 %, S&P 500 −2,91 % y Dow Jones −3,13 %, tras la subida de tipos de la Fed (4,00-4,25 %) y un IPC de noviembre del 3,7 %.",
+    "IA: Nscale (respaldada por Nvidia) paró un gran centro de datos por falta de financiación; Nvidia cayó un 5,5 %.",
+    "IBEX 35, viernes 11-dic hacia las 12:20: 18.993 puntos (−1,3 %), mínimo de 18.810. Santander −2,71 %, BBVA −2,43 %, ACS −2,68 %; Redeia +0,29 %.",
+    "Desde el 1 de octubre, el Nasdaq cae un 13,2 % y el IBEX está prácticamente plano (calculado)."
+   ],
+   "conclusion": "El contagio llega por tipos, huida del riesgo y divisa, pero la bolsa española ha aguantado mucho mejor que la tecnología de EE. UU.; en el vídeo repasamos cuatro formas habituales de proteger una cartera, con sus riesgos."
+  }
+ },
+ "miniatura": {
+  "etiqueta": "IBEX 35 hoy",
+  "titulo": "Wall Street arrastra al IBEX",
+  "cifra": "−3 %",
+  "color": "neg",
+  "sub": "Nasdaq · el IBEX pierde los 19.000",
+  "gancho_b": "¿Por qué cae hoy el IBEX?"
+ }
 }

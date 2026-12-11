@@ -34,7 +34,7 @@ TV_VOZ = "Las velas de este gráfico vienen de TradingView; tienes el enlace en 
 if FUENTE_DATOS == "TradingView" and "TradingView" not in ESC[-1]["voz"]:
     _v = ESC[-1]["voz"]; _i = _v.find("Contenido")
     ESC[-1]["voz"] = (_v[:_i] + TV_VOZ + " " + _v[_i:]) if _i > 0 else _v.rstrip() + " " + TV_VOZ
-FUENTE = (f"Datos: {FUENTE_DATOS} (velas diarias de {VJ['simbolo']}, hasta el cierre del {fecha_txt(ULT)}). "
+FUENTE = VJ.get("fuente_grafico") or (f"Datos: {FUENTE_DATOS} (velas diarias de {VJ['simbolo']}, hasta el cierre del {fecha_txt(ULT)}). "
           "Medias, indicadores y zonas: calculado por AIAcciones España.")
 DEC = VJ.get("decimales", 2)
 LG = load_logo(260); LGB = load_logo(440)
@@ -343,6 +343,38 @@ def s_grafico(i, e, t):
     return to_arr(f)
 
 
+def s_comparativa(i, e, t):
+    """Varias series en base 100 desde "desde" (cierres diarios): "series" [{simbolo, texto, color}], "nota", "fuente".
+    Cada serie usa sus propias velas de velas.json (simbolos_extra), hasta "ultima_vela"."""
+    f = base(i, e["kicker"], e["titulo"]); ax = f.add_axes([XL, 0.24, 0.72, 0.53]); clean(ax); a = ease(t / 0.8)
+    d0 = e["desde"]; fin_ = VJ.get("ultima_vela", "9999"); todas = []; etq = []
+    for s_ in e["series"]:
+        V = [v for v in VEL["series"][s_["simbolo"]]["velas"] if d0 <= fecha_v(v["t"]).isoformat() <= fin_]
+        todas.append((s_, [fecha_v(v["t"]) for v in V], np.array([v["c"] for v in V]) / V[0]["c"] * 100))
+    dias = sorted({d for _, F, _ in todas for d in F}); pos = {d: k for k, d in enumerate(dias)}; n = len(dias)
+    ymin = min(y.min() for *_, y in todas); ymax = max(y.max() for *_, y in todas); pad = (ymax - ymin) * 0.1
+    ax.set_ylim(ymin - pad, ymax + pad); ax.set_xlim(-1, n * 1.02); ax.axhline(100, color=MUTED, lw=1.2, ls="--")
+    for s_, F, y in todas:
+        x = np.array([pos[d] for d in F]); m = max(2, int(len(x) * a)); cl = col(s_.get("color", "acc"))
+        ax.plot(x[:m], y[:m], color=cl, lw=4)
+        if a >= 1: etq.append([y[-1], f"{s_['texto']}: {'+' if y[-1] >= 100 else '−'}{num(abs(y[-1] - 100), 1)} %", cl, x[-1]])
+    etq.sort(key=lambda z: z[0]); gap = (ymax - ymin + 2 * pad) * 0.08
+    for k in range(1, len(etq)):
+        if etq[k][0] - etq[k - 1][0] < gap: etq[k][0] = etq[k - 1][0] + gap
+    for yv, s_, cl, xe in etq:
+        ax.text(n * 1.03, yv, s_, color=cl, fontsize=20, weight="bold", va="center", bbox=dict(boxstyle="round,pad=0.3", fc=BG, ec=cl, lw=2))
+    ax.yaxis.tick_left(); ax.tick_params(labelsize=15); ax.grid(axis="y", color=DIM, lw=0.6, alpha=0.6)
+    ax.set_yticks(ax.get_yticks()[1:-1]); ax.set_yticklabels([num(y_, 0) for y_ in ax.get_yticks()])
+    tk, prev = [], None
+    for d in dias:
+        if d.month != prev: tk.append((pos[d], MESES[d.month - 1])); prev = d.month
+    ax.set_xticks([p_[0] for p_ in tk], [p_[1] for p_ in tk])
+    T(f, XL, 0.785, e.get("leyenda", f"Base 100 = cierre del {fecha_txt(dt.date.fromisoformat(dias[0].isoformat()))} · cierres diarios"), MUTED, 19, "bold")
+    if e.get("nota"): T(f, 0.94, 0.785, e["nota"], NEG, 21, "bold", ha="right", alpha=ease((t - 0.5) / 0.4))
+    fuente(f, e.get("fuente", "Datos: TradingView · variaciones: calculado por AIAcciones España"))
+    return to_arr(f)
+
+
 def s_fin(i, e, t):
     f = fig(W, H); a = ease(t / 0.5)
     T(f, XL, 0.86, VJ["tema"] if FIJO else f"Capítulo {N}: {VJ['tema']}", FG, 44, "bold", alpha=a)
@@ -367,7 +399,8 @@ def s_fin(i, e, t):
 
 
 TIPOS = {"portada": s_portada, "puntos": s_puntos, "esquema": s_esquema, "grafico": s_grafico, "fin": s_fin,
-         "cifras": s_cifras, "tabla": s_tabla, "barras": s_barras, "ranking": s_ranking}
+         "cifras": s_cifras, "tabla": s_tabla, "barras": s_barras, "ranking": s_ranking,
+         "comparativa": s_comparativa}
 BIG = {"portada", "fin"}
 SUB = {}
 
