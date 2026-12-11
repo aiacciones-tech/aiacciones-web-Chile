@@ -25,6 +25,11 @@ Con la **cifra clave al inicio** y sin empezar por la fecha ni por «تقويم�
 son los que más se ven). Plantilla: «[empresa principal] [cifra clave] [día] | تقويم النتائج [semana] #Shorts», p. ej.
 «برودكوم 34.9 مليار$ متوقعة الأربعاء | تقويم النتائج 7-11 ديسمبر #Shorts». `gen_meta.py` lo comprueba.
 
+## Enlace de afiliado en la descripción (Daniel, 11-dic-2026)
+`gen_meta.py` añade a la descripción de YouTube la landing del canal `https://aiacciones.es/uae/?utm_source=youtube&utm_medium=descripcion&utm_campaign=herramientas`
+con el aviso de que es un enlace de afiliado (ver `eau/landing/README.md`). En el vídeo solo se nombra TradingView o Stock Analysis si el dato
+salió de ahí (hoy el consenso sale de Earnings Whispers, LSEG y TipRanks, así que no se nombra) y nunca en tono de recomendación.
+
 ## Datos (solo verificados en la web)
 - Fechas y horas: comunicado de cada empresa (IR) o calendario de Nasdaq `https://api.nasdaq.com/api/calendar/earnings?date=AAAA-MM-DD`
   (se lee con el navegador del ordenador de Daniel; el contenedor no llega). El BPA de Nasdaq/Zacks a veces no es el ajustado:
