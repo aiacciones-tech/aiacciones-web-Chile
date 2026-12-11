@@ -26,6 +26,41 @@ json.dump({"title": I["titulo"], "description": desc, "tags": tags, "privacy": "
           open(f"{D}/meta-youtube-{BASE}-saudi.json", "w"), ensure_ascii=False, indent=1)
 open(f"{D}/description-{BASE}-saudi.txt", "w").write(f"{I['titulo']}\n\n{desc}\n")
 
+# Short (YouTube, TikTok, Instagram Reel, LinkedIn nativo) y posts de X, Threads, Facebook, Telegram: mismas reglas que saudi/evergreen/meta_guia.py
+slug = f"express-{BASE}"; canal_linea = f"قناتنا على يوتيوب: {CANAL}"
+sd = (f"{I['tiktok']}\nالتحليل الكامل: {{video:{slug}}}\n"
+      f"محتوى تعليمي وليس توصية استثمارية. صُنع بأدوات الذكاء الاصطناعي.\n{AFILIADO}\nاشترك في القناة: {CANAL}\n{I['hashtags_short']}")
+assert len(I["titulo_short"]) <= 100 and len(sd) < 5000 and HERRAMIENTAS in sd
+json.dump({"title": I["titulo_short"], "description": sd, "tags": tags[:8] + ["Shorts"], "privacy": "public", "language": "ar", "categoryId": "27"},
+          open(f"{D}/meta-short-{BASE}-saudi.json", "w"), ensure_ascii=False, indent=1)
+sys.path.insert(0, os.path.join(HERE, "..", "..", "scripts"))
+try:
+    from buffer import largo_x
+except Exception:
+    import re; largo_x = lambda s: len(re.sub(r"https?://\S+", "x" * 23, s))
+URL = "https://youtu.be/XXXXXXXXXXX"
+x = f"{I['x']}\n\n▶️ {{youtube}}\n{canal_linea}\n\nمحتوى تعليمي وليس توصية استثمارية."
+assert largo_x(x.replace("{youtube}", URL)) <= 280, largo_x(x.replace("{youtube}", URL))
+open(f"{D}/post-x-{BASE}-saudi.txt", "w").write(x); open(f"{D}/post-threads-{BASE}-saudi.txt", "w").write(x)
+fb = (f"⚡ تحليل عاجل: {VJ['tema']}\n\n{I['resumen']}\n\n" + "\n".join("• " + c for c in fin["claves"]) +
+      f"\n\n💬 {fin['pregunta']}\n\n▶️ الفيديو الكامل (4 دقائق): {{youtube}}\n{canal_linea}\n\n"
+      f"محتوى تعليمي وإعلامي فقط ولا يُعد توصية استثمارية. الاستثمار ينطوي على مخاطر.\n\n{I['hashtags']}")
+assert len(fb.replace("{youtube}", URL)) <= 2950
+open(f"{D}/post-facebook-{BASE}-saudi.txt", "w").write(fb)
+L = I["linkedin"]; assert 3 <= len(L["datos"]) <= 4
+lk = (f"تحليل عاجل: {VJ['tema']}\n\n" + "\n".join("• " + c for c in L["datos"]) + f"\n\nالخلاصة: {L['conclusion']}\n\n"
+      "محتوى تعليمي وليس توصية استثمارية.\n"
+      f"فيديو من إعداد قناة Saudi Arabia AI Stocks.\n{CANAL}")
+assert len(lk) <= 2950 and lk.rstrip().endswith(CANAL)
+open(f"{D}/post-linkedin-{BASE}-saudi.txt", "w").write(lk)
+tk = f"{I['tiktok']}\n{canal_linea}\nمحتوى تعليمي وليس توصية استثمارية. صُنع بأدوات الذكاء الاصطناعي.\n{I['hashtags_short']}"
+assert len(tk) <= 2200
+open(f"{D}/post-tiktok-{BASE}-saudi.txt", "w").write(tk); open(f"{D}/post-instagram-{BASE}-saudi.txt", "w").write(tk)
+tg = (f"⚡ تحليل عاجل: {VJ['tema']}\n\n" + "\n".join("• " + c for c in fin["claves"]) +
+      f"\n\n💬 {fin['pregunta']}\n\n▶️ الفيديو الكامل: {{youtube}}\n{canal_linea}\n\nمحتوى تعليمي وليس توصية استثمارية.")
+assert len(tg) <= 1000, len(tg)
+open(f"{D}/post-telegram-{BASE}-saudi.txt", "w").write(tg)
+
 # Miniatura 1280x720: franja dorada «تحليل عاجل», titular grande en rojo, subtítulo y logo
 th = VJ["miniatura"]
 f = fig(1280, 720)
