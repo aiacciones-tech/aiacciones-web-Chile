@@ -5,15 +5,15 @@
   "vistas": 4491,
   "videos": {
    "3rQNUgpCuDs": 0,
-   "wsaBW7zA6RQ": 183,
+   "wsaBW7zA6RQ": 185,
    "uvfX4v8_J_o": 1,
    "dImQkBWnvCo": 149,
-   "i4iIYigVSG8": 60,
+   "i4iIYigVSG8": 61,
    "MNhPdfxxmpg": 257,
    "4F87yn4WjFk": 87,
    "B7IgrJRjJ4g": 186,
    "wCTIw4kjqAk": 57,
-   "ARkGaD-Q_Ps": 35,
+   "ARkGaD-Q_Ps": 36,
    "qdMvXEZO3BA": 103,
    "X8euymvnsiY": 240,
    "MP3IEjVpbZE": 35,
@@ -30,7 +30,7 @@
    "JUW2yOkHZuw": 3,
    "CXqBFijlMxw": 28,
    "Yb_KbUdH3UE": 19,
-   "JdIHwPNXP58": 2,
+   "JdIHwPNXP58": 3,
    "4sYfq7Nt23A": 28,
    "YiWfYKN7cL8": 6,
    "M7Cs5PCDLaE": 24,
@@ -128,23 +128,23 @@
   "X": {
    "posts": 8,
    "reactions": 0,
-   "comments": 0,
+   "comments": 1,
    "reposts": 0,
-   "impressions": 57,
+   "impressions": 61,
    "clicks": 0
   },
   "YouTube": {
    "posts": 15,
    "reactions": 4,
    "comments": 0,
-   "views": 1535
+   "views": 1558
   },
   "LinkedIn": {
    "posts": 7,
    "reactions": 2,
    "comments": 0,
-   "impressions": 11,
-   "reach": 6,
+   "impressions": 16,
+   "reach": 7,
    "shares": 0,
    "views": 2,
    "totalTimeWatched": 0.19,
@@ -154,12 +154,12 @@
    "posts": 12,
    "reactions": 0,
    "comments": 0,
-   "views": 37,
+   "views": 43,
    "shares": 0,
    "saves": 0,
-   "totalTimeWatched": 1.24,
-   "averageTimeWatched": 3.36,
-   "reach": 36
+   "totalTimeWatched": 1.34,
+   "averageTimeWatched": 3.21,
+   "reach": 42
   },
   "TikTok": {
    "posts": 12,
