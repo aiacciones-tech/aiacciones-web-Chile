@@ -15,6 +15,12 @@ plt.rcParams.update({"font.family": ["Noto Naskh Arabic", "DejaVu Sans"], "text.
 LOGO = os.environ.get("LOGO", "/mnt/project-files/youtube-kit-saudi/profile-picture-800x800-saudi.png")
 VOICE = os.environ.get("VOICE", "/mnt/project-files/saudi-pipeline/voice/ar_JO-kareem-medium.onnx")
 CANAL = "https://www.youtube.com/@SaudiArabiaAIStocks"
+# Regla permanente de Daniel (11-dic-2026): la descripción de cada vídeo nuevo (vídeo largo y Short) lleva el enlace de la landing
+# de herramientas (afiliados de TradingView, saudi/landing/) con UTM y el aviso de que es un enlace de afiliado. Sin tono de recomendación.
+HERRAMIENTAS = "https://aiacciones.es/saudi/?utm_source=youtube&utm_medium=descripcion&utm_campaign=herramientas"
+AFILIADO = (f"الأدوات التي نستخدمها في القناة: {HERRAMIENTAS}\n"
+            "إعلان: هذا رابط تسويق بالعمولة (رابط إحالة). إذا اشتركت في خطة مدفوعة من خلاله قد نحصل على عمولة دون أي تكلفة إضافية عليك، "
+            "والعمولة لا تغيّر تحليلاتنا.")
 # Marca Saudi Arabia AI Stocks: verde #0B6E4F y dorado #C9A227 (aclarados para leerse sobre fondo oscuro)
 BG = "#06191A"; FG = "#F2F5F1"; MUTED = "#9DB5AA"; GOLD = "#E3C45E"; TEAL = "#2FBF71"; NEG = "#EF6F6C"; DIM = "#24493C"; BLUE = "#6FB6F5"
 COLS = {"gold": GOLD, "teal": TEAL, "neg": NEG, "fg": FG, "muted": MUTED, "blue": BLUE, "acc": TEAL, "acc2": BLUE}

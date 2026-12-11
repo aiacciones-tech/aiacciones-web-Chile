@@ -22,8 +22,9 @@ AVISO = ("محتوى إعلامي وليس توصية استثمارية. الت
 lineas = "\n".join("• " + l for l in I["lineas"])
 fuentes = "، ".join(dict.fromkeys(re.split(r"[;،(]", f["fuente"])[0].strip() for f in SJ["fuentes"] if f.get("url") and not f["dato"].startswith("FUERA")))
 desc = (f"{I['resumen']}\n\n{lineas}\n\n{cta_post}{nabd}{AVISO}\nالمصادر: {fuentes}. البيانات حتى {SJ['datos_al']}.\n"
-        f"اشترك في القناة: {CANAL}\n{I['hashtags']}")
+        f"{AFILIADO}\n\nاشترك في القناة: {CANAL}\n{I['hashtags']}")
 assert len(I["titulo"]) <= 100 and "<" not in desc and ">" not in desc and len(desc) < 5000, (len(I["titulo"]), len(desc))
+assert HERRAMIENTAS in desc, "falta el enlace de afiliado (regla de Daniel 11-dic-2026)"
 tags = [TITULO, "Saudi Arabia AI Stocks", "تقويم النتائج", "نتائج الشركات", "وول ستريت", "تداول", "أسهم السعودية", "Shorts"] + \
        [e["latino"] for e in SJ["escenas"] if e["tipo"] == "empresa"]
 json.dump({"title": I["titulo"], "description": desc, "tags": list(dict.fromkeys(tags)), "privacy": "public", "language": "ar", "categoryId": "27"},

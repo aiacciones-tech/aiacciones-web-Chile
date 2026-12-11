@@ -22,14 +22,21 @@ AVISO = f"""إخلاء مسؤولية مهم
 • المخاطر: الاستثمار في الأسهم ينطوي على مخاطر قد تصل إلى خسارة رأس المال كاملًا، والأداء السابق لا يضمن النتائج المستقبلية. قد تحتوي البيانات على أخطاء، فتحقق منها في مصادرها الأصلية.
 • الإنتاج: النص والرسوم والصوت (صوت اصطناعي) من إعداد أدوات الذكاء الاصطناعي، ومراجعة مع المصادر المذكورة."""
 cap = "\n".join(f"{mmss(T[k]) if i else '0:00'} {t}" for i, (k, t) in enumerate(I["capitulos"]))
-desc = (f"{I['resumen']}\n\n{cta_desc}" + "\n\n".join("• " + c for c in I["claves"]) +
-        f"\n\nالفصول\n{cap}\n\nالمصادر: {I['fuentes']}. لا نملك مراكز في الأسهم المذكورة.\n\n{AVISO}\n\n{I['hashtags']}\n\nاشترك في القناة: {CANAL}")
+claves = list(I["claves"])
+armar = lambda cl: (f"{I['resumen']}\n\n{cta_desc}" + "\n\n".join("• " + c for c in cl) +
+        f"\n\nالفصول\n{cap}\n\nالمصادر: {I['fuentes']}. لا نملك مراكز في الأسهم المذكورة.\n\n{AVISO}\n\n{I['hashtags']}\n\n{AFILIADO}\n\nاشترك في القناة: {CANAL}")
+desc = armar(claves)
+# YouTube corta en 5000 caracteres: si no cabe (el enlace de afiliado añade ~280), se quitan las últimas claves (ya están en el vídeo), nunca el aviso ni el enlace.
+while len(desc) >= 5000 and len(claves) > 2:
+    claves.pop(); desc = armar(claves)
 assert len(I["titulo"]) <= 100 and "<" not in desc and ">" not in desc and len(desc) < 5000, (len(I["titulo"]), len(desc))
+assert HERRAMIENTAS in desc, "falta el enlace de afiliado (regla de Daniel 11-dic-2026)"
 json.dump({"title": I["titulo"], "description": desc, "tags": I["tags"], "privacy": "public", "language": "ar", "categoryId": "27"}, open(f"{D}/meta-youtube-{F}-SA.json", "w"), ensure_ascii=False, indent=1)
 sd = (f"{I['resumen']}\nالفيديو الكامل (الأخبار والتحليل الأساسي والفني): {{video:{slug}}}\n"
       f"المصادر: {I['fuentes']}. أعدّته Saudi Arabia AI Stocks في {I['elaborado']} (بتوقيت الرياض). محتوى تعليمي وإعلامي فقط ولا يُعد نصيحة استثمارية. "
-      f"التحليل الفني بيانات وليس إشارات شراء أو بيع. لا نملك مراكز في الأسهم المذكورة. الاستثمار ينطوي على مخاطر.\n{cta_post}اشترك في القناة: {CANAL}\n#Shorts #أسهم_السعودية #تاسي #تداول")
+      f"التحليل الفني بيانات وليس إشارات شراء أو بيع. لا نملك مراكز في الأسهم المذكورة. الاستثمار ينطوي على مخاطر.\n{cta_post}{AFILIADO}\nاشترك في القناة: {CANAL}\n#Shorts #أسهم_السعودية #تاسي #تداول")
 assert len(I["titulo_short"]) <= 100 and len(sd) < 5000
+assert HERRAMIENTAS in sd, "falta el enlace de afiliado (regla de Daniel 11-dic-2026)"
 json.dump({"title": I["titulo_short"], "description": sd, "tags": I["tags"][:6] + ["Shorts"], "privacy": "public", "language": "ar", "categoryId": "27"}, open(f"{D}/meta-short-{F}-SA.json", "w"), ensure_ascii=False, indent=1)
 canal_linea = f"قناتنا على يوتيوب: {CANAL}"
 x = f"{I['x']}\n\n▶️ {{youtube}}\n{cta_x}{canal_linea}\n\nمحتوى تعليمي وليس نصيحة استثمارية."

@@ -25,16 +25,18 @@ AVISO = f"""إخلاء مسؤولية مهم
 • النص والرسوم والصوت (صوت اصطناعي) من إعداد أدوات الذكاء الاصطناعي."""
 serie_txt = f"سلسلة «{SERIE}»: أدلة عملية بالعربية عن السوق السعودية، مرتين في الأسبوع." + (f" الدليل القادم: {fin['siguiente']}." if fin.get("siguiente") else "")
 desc = (f"{I['resumen']}\n\n{cta_desc}" + "\n".join("• " + c for c in fin["claves"]) + f"\n\nالفصول\n{cap}\n\n{serie_txt}\n\n{AVISO}\n\n"
-        f"#دليل_المستثمر {I['hashtags']}\n\nاشترك في القناة: {CANAL}")
+        f"#دليل_المستثمر {I['hashtags']}\n\n{AFILIADO}\n\nاشترك في القناة: {CANAL}")
 assert len(I["titulo"]) <= 100 and "<" not in desc and ">" not in desc and len(desc) < 5000, (len(I["titulo"]), len(desc))
+assert HERRAMIENTAS in desc, "falta el enlace de afiliado (regla de Daniel 11-dic-2026)"
 tags = I.get("tags", []) + [SERIE, "Saudi Arabia AI Stocks", "أسهم السعودية", "تداول"]
 tags = list(dict.fromkeys(tags))
 while len(",".join(tags)) > 480: tags.pop()
 json.dump({"title": I["titulo"], "description": desc, "tags": tags, "privacy": "public", "language": "ar", "categoryId": "27"},
           open(f"{D}/meta-youtube-{BASE}-saudi.json", "w"), ensure_ascii=False, indent=1)
 sd = (f"{I['tiktok']}\nالدليل الكامل: {{video:{slug}}}\n{cta_post}"
-      f"محتوى تعليمي وليس توصية استثمارية. صُنع بأدوات الذكاء الاصطناعي.\nاشترك في القناة: {CANAL}\n{I['hashtags_short']}")
+      f"محتوى تعليمي وليس توصية استثمارية. صُنع بأدوات الذكاء الاصطناعي.\n{AFILIADO}\nاشترك في القناة: {CANAL}\n{I['hashtags_short']}")
 assert len(I["titulo_short"]) <= 100 and len(sd) < 5000
+assert HERRAMIENTAS in sd, "falta el enlace de afiliado (regla de Daniel 11-dic-2026)"
 json.dump({"title": I["titulo_short"], "description": sd, "tags": tags[:8] + ["Shorts"], "privacy": "public", "language": "ar", "categoryId": "27"},
           open(f"{D}/meta-short-{BASE}-saudi.json", "w"), ensure_ascii=False, indent=1)
 sys.path.insert(0, os.path.join(HERE, "..", "..", "scripts"))

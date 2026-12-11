@@ -24,15 +24,17 @@ AVISO = f"""إخلاء مسؤولية مهم
 serie_txt = f"سلسلة «{SERIE}»: كل سبت حلقة جديدة تشرح مفهومًا واحدًا من التحليل الفني على الرسم البياني الحقيقي لسهم مدرج في السوق السعودية." + \
             (f" الحلقة القادمة: {fin['siguiente']}." if fin.get("siguiente") else "")
 desc = (f"{I['resumen']}\n\n{cta_desc}" + "\n".join("• " + c for c in fin["claves"]) + f"\n\nالفصول\n{cap}\n\n{serie_txt}\n\nالمصادر: {I['fuentes']}.\n\n{AVISO}\n\n"
-        f"#التحليل_الفني_ببساطة {I['hashtags']}\n\nاشترك في القناة: {CANAL}")
+        f"#التحليل_الفني_ببساطة {I['hashtags']}\n\n{AFILIADO}\n\nاشترك في القناة: {CANAL}")
 assert len(I["titulo"]) <= 100 and "<" not in desc and ">" not in desc and len(desc) < 5000, (len(I["titulo"]), len(desc))
+assert HERRAMIENTAS in desc, "falta el enlace de afiliado (regla de Daniel 11-dic-2026)"
 tags = [SERIE, "Saudi Arabia AI Stocks", VJ["nombre"], VJ["ticker"], VJ["tema"], "التحليل الفني", "أسهم السعودية", "تداول"] + I.get("tags", [])
 json.dump({"title": I["titulo"], "description": desc, "tags": list(dict.fromkeys(tags)), "privacy": "public", "language": "ar", "categoryId": "27"},
           open(f"{D}/meta-youtube-{BASE}-saudi.json", "w"), ensure_ascii=False, indent=1)
 sd = (f"{I['tiktok']}\nالحلقة الكاملة ({VJ['tema']}): {{video:{slug}}}\n{cta_post}"
       f"محتوى تعليمي وليس توصية استثمارية. التحليل الفني يصف الماضي ولا يتنبأ بالمستقبل. لا نملك مراكز في السهم المذكور. صُنع بأدوات الذكاء الاصطناعي.\n"
-      f"اشترك في القناة: {CANAL}\n{I['hashtags_short']}")
+      f"{AFILIADO}\nاشترك في القناة: {CANAL}\n{I['hashtags_short']}")
 assert len(I["titulo_short"]) <= 100 and len(sd) < 5000
+assert HERRAMIENTAS in sd, "falta el enlace de afiliado (regla de Daniel 11-dic-2026)"
 json.dump({"title": I["titulo_short"], "description": sd, "tags": list(dict.fromkeys(tags))[:8] + ["Shorts"], "privacy": "public", "language": "ar", "categoryId": "27"},
           open(f"{D}/meta-short-{BASE}-saudi.json", "w"), ensure_ascii=False, indent=1)
 sys.path.insert(0, os.path.join(HERE, "..", "..", "scripts"))
