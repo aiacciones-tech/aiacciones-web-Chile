@@ -25,13 +25,13 @@ AVISO = f"""إخلاء مسؤولية مهم
 • النص والرسوم والصوت (صوت اصطناعي) من إعداد أدوات الذكاء الاصطناعي، ومراجعة مع المصادر المذكورة."""
 serie_txt = f"سلسلة «{SERIE}»: حلقة كل سبت، نشرح فيها مفهومًا واحدًا من التحليل الأساسي على الأرقام الحقيقية لشركة مدرجة في سوق أبوظبي أو سوق دبي المالي."
 desc = (f"{I['resumen']}\n\n{CTA}" + "\n".join("• " + c for c in fin["claves"]) + f"\n\nالفصول\n{cap}\n\nالمصادر: {I['fuentes']}.\n\n{serie_txt}"
-        + (f" الحلقة القادمة: {fin['siguiente']}." if fin.get("siguiente") else "") + f"\n\n{AVISO}\n\n{I['hashtags']}\n\nاشترك في القناة: {CANAL}")
+        + (f" الحلقة القادمة: {fin['siguiente']}." if fin.get("siguiente") else "") + f"\n\n{HERR_DESC}\n\n{AVISO}\n\n{I['hashtags']}\n\nاشترك في القناة: {CANAL}")
 assert len(I["titulo"]) <= 100 and "<" not in desc and ">" not in desc and len(desc) < 5000, (len(I["titulo"]), len(desc))
 tags = list(dict.fromkeys([SERIE, "التحليل الأساسي", "أسهم الإمارات", "AI Stocks UAE", VJ["nombre"], VJ["tema"]] + I.get("tags", [])))
 json.dump({"title": I["titulo"], "description": desc, "tags": tags, "privacy": "public", "language": "ar", "categoryId": "27"},
           open(f"{D}/meta-youtube-{BASE}-UAE.json", "w"), ensure_ascii=False, indent=1)
 sd = (f"▶️ الحلقة كاملة ({dur} دقائق): {{video:{BASE}}}\n{I['resumen']}\n{CTA}المصادر: {I['fuentes']}. محتوى تعليمي وإعلامي فقط ولا يُعد نصيحة استثمارية. "
-      f"لا نملك مراكز في الأسهم المذكورة. الاستثمار ينطوي على مخاطر. مُعدّ بأدوات الذكاء الاصطناعي.\nاشترك في القناة: {CANAL}\n{I['hashtags_short']}")
+      f"لا نملك مراكز في الأسهم المذكورة. الاستثمار ينطوي على مخاطر. مُعدّ بأدوات الذكاء الاصطناعي.\n{HERR_DESC}\nاشترك في القناة: {CANAL}\n{I['hashtags_short']}")
 assert len(I["titulo_short"]) <= 100 and len(sd) < 5000
 json.dump({"title": I["titulo_short"], "description": sd, "tags": tags[:8] + ["Shorts"], "privacy": "public", "language": "ar", "categoryId": "27"},
           open(f"{D}/meta-short-{BASE}-UAE.json", "w"), ensure_ascii=False, indent=1)
@@ -41,7 +41,7 @@ SB = I.get("short_b")
 if SB:
     assert re.search(r"\d", SB["titulo"]) and len(SB["titulo"]) <= 100, "Short B: título con cifra, ≤100"
     sdb = (f"▶️ الحلقة كاملة ({dur} دقائق): {{video:{BASE}}}\n{SB['resumen']}\n{SUB_DESC}\n\nالمصادر: {I['fuentes']}. محتوى تعليمي وإعلامي فقط ولا يُعد نصيحة استثمارية. "
-           f"لا نملك مراكز في الأسهم المذكورة. الاستثمار ينطوي على مخاطر. مُعدّ بأدوات الذكاء الاصطناعي.\n{I['hashtags_short']}")
+           f"لا نملك مراكز في الأسهم المذكورة. الاستثمار ينطوي على مخاطر. مُعدّ بأدوات الذكاء الاصطناعي.\n{HERR_DESC}\n{I['hashtags_short']}")
     json.dump({"title": SB["titulo"], "description": sdb, "tags": tags[:8] + ["Shorts"], "privacy": "public", "language": "ar", "categoryId": "27"},
               open(f"{D}/meta-short-b-{BASE}-UAE.json", "w"), ensure_ascii=False, indent=1)
 sys.path.insert(0, os.path.join(HERE, "..", "..", "scripts"))

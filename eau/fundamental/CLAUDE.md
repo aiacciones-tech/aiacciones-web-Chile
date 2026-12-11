@@ -48,6 +48,13 @@ Obligatorio desde el capítulo 4 (`make_capitulo.py` y `meta_capitulo.py` lo com
   {titulo (con cifra), resumen, x}. `encolar.sh` lo deja solo en `espera-eau/<base>-b-short/` (vía `encolar_b.sh`) y `liberar-EAU.yml` lo publica
   el martes siguiente a las 18:00 EAU (YouTube, TikTok e Instagram; sin LinkedIn ni Telegram). Para otra hora: `bash encolar_b.sh <carpeta> <ISO UTC>`.
 
+## Página de herramientas y afiliados (Daniel, 11-dic-2026, permanente)
+- Toda descripción nueva (vídeo largo, Short A y Short B) lleva el enlace https://aiacciones.es/uae/?utm_source=youtube&utm_medium=descripcion&utm_campaign=herramientas
+  con su aviso de afiliado (`HERR_DESC` de `comun_fund.py`, lo pone `meta_capitulo.py`). No lo quites ni lo cambies de tono.
+- En el vídeo, nombra TradingView solo si la cifra mostrada salió de ahí (`datos.json`), como fuente y en tono neutro («المصدر: TradingView»),
+  nunca como recomendación («أفضل منصة», «ننصح», descuentos). Si todas las cifras son del informe oficial, no se nombra.
+- La página vive en `eau/landing/` (lee su README antes de tocarla; normalmente no hace falta). No toques las landings de otros canales ni `espana/`.
+
 ## Pasos de cada sábado
 1. Siguiente capítulo de `plan.json` que no esté en `/mnt/project-files/aistocksuae/fundamental/`. Busca (WebSearch) el último informe oficial de la empresa
    (cuentas anuales auditadas y, si hay, las últimas trimestrales; feeds.dfm.ae, adx.ae, candidocs.nasdaqdubai.com, web de relación con inversores).

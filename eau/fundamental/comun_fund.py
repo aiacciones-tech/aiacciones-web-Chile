@@ -17,6 +17,11 @@ SUB_VOZ = "إذا أردت أن تقرأ أرقام الشركات بنفسك، 
 SUB_TXT = "اشترك ليصلك كل سبت مفهوم مالي جديد بأرقام شركة إماراتية · youtube.com/@AIStocksUAE"
 SUB_DESC = "🔔 اشترك في القناة ليصلك كل سبت مفهوم مالي جديد مشروحًا بأرقام شركة إماراتية حقيقية: " + CANAL
 SUB_SHORT = "اشترك: كل سبت مفهوم مالي جديد"
+# Página de herramientas del canal (Daniel, 11-dic-2026; eau/landing/): en la descripción de cada vídeo nuevo, con el aviso de afiliado.
+# Nunca en tono de recomendación. En el vídeo solo se nombra TradingView si el dato salió de ahí.
+HERR_URL = "https://aiacciones.es/uae/?utm_source=youtube&utm_medium=descripcion&utm_campaign=herramientas"
+HERR_DESC = ("🛠️ الأدوات التي نستخدمها لمتابعة الأسهم الإماراتية (مثل TradingView): " + HERR_URL
+             + "\nإعلان: رابط تسويق بالعمولة. إذا اشتركت في خطة مدفوعة من خلاله، قد نحصل على عمولة دون أي تكلفة إضافية عليك، ولا تغيّر العمولة تحليلاتنا.")
 MAX_PALABRAS = 13
 VOZ_ID = os.environ.get("VOZ_ID", "piper-ar_JO-kareem-medium")
 _PIPER = None
