@@ -1,6 +1,26 @@
 {
- "actualizado": "2026-12-11T11:08Z",
+ "actualizado": "2026-12-12T11:29Z",
  "items": [
+  {
+   "num": "2026120767445",
+   "id": "itau",
+   "ent": "BANCO ITAÚ CHILE",
+   "fecha": "2026-12-11 19:50",
+   "materias": [
+    "Colocaciones relacionadas"
+   ],
+   "url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=9f932e370a3591717c0935f700f28f36VFdwQmVVNXFSWGxOUkdNeVRucFJNRTVSUFQwPQ==&secuencia=-1&t=1797074941"
+  },
+  {
+   "num": "2026120767444",
+   "id": "itau",
+   "ent": "BANCO ITAÚ CHILE",
+   "fecha": "2026-12-11 19:49",
+   "materias": [
+    "Colocaciones relacionadas"
+   ],
+   "url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=63ff491f37ec3bcf81297e9a7484ecc6VFdwQmVVNXFSWGxOUkdNeVRucFJNRTVCUFQwPQ==&secuencia=-1&t=1797074941"
+  },
   {
    "num": "2026120755655",
    "id": "quinenco",
