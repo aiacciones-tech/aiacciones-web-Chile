@@ -1,0 +1,55 @@
+# Publica un capítulo de «Bolsa explicada fácil» (AI Acciones México, mexico/educativo/). Se lanza al subir a una rama claude/**
+# mexico/educativo/lecciones/<carpeta>/publicar.txt con una palabra:
+#   youtube → sube vídeo largo y Short PROGRAMADOS (publishAt = "publicar_utc" de video.json) y añade el vídeo a la lista de la serie;
+#   redes   → (tras la hora de publicación) comentario con el enlace de afiliado, Facebook + Threads + Telegram con el enlace del vídeo,
+#             y el Short como Reel en Facebook e Instagram (Buffer de México).
+# Los registros (ids.json, buffer-*.json, telegram.json) quedan en mexico/educativo/<carpeta>/ de la rama redes-mexico: relanzar no repite.
+name: Publicar serie educativa (México)
+on:
+  push:
+    branches: ["claude/**"]
+    paths: ["mexico/educativo/lecciones/*/publicar.txt"]
+permissions:
+  contents: write
+concurrency: youtube-mexico
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - name: Publicar
+        env:
+          YT_MX_CLIENT_ID: ${{ secrets.YT_MX_CLIENT_ID }}
+          YT_MX_CLIENT_SECRET: ${{ secrets.YT_MX_CLIENT_SECRET }}
+          YT_MX_REFRESH_TOKEN: ${{ secrets.YT_MX_REFRESH_TOKEN }}
+          YT_MX_STATS_REFRESH_TOKEN: ${{ secrets.YT_MX_STATS_REFRESH_TOKEN }}
+          YT_MX_COMENTARIOS_REFRESH_TOKEN: ${{ secrets.YT_MX_COMENTARIOS_REFRESH_TOKEN }}
+          BUFFER_MX_TOKEN: ${{ secrets.BUFFER_MX_TOKEN }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_MX_BOT_TOKEN }}
+          TELEGRAM_CHANNEL: ${{ vars.TELEGRAM_CHANNEL_MX || '@aiaccionesmexico' }}
+        run: |
+          git config --global user.name "aiacciones-bot"; git config --global user.email "aiacciones-bot@users.noreply.github.com"
+          C=$(git diff --name-only HEAD~1 HEAD -- 'mexico/educativo/lecciones/*/publicar.txt' | head -1 | awk -F/ '{print $(NF-1)}')
+          test -n "$C" || { echo "sin publicar.txt cambiado"; exit 0; }
+          case "$C" in *[!A-Za-z0-9_-]*) echo "carpeta no válida"; exit 1;; esac
+          D=mexico/educativo/lecciones/$C; A=$(tr -d '[:space:]' < $D/publicar.txt)
+          if git fetch -q --depth=1 origin redes-mexico; then git worktree add -q -B redes-mexico _redes FETCH_HEAD
+          else git worktree add -q --orphan -b redes-mexico _redes; fi
+          O=_redes/mexico/educativo/$C; mkdir -p $O
+          guardar() { (cd _redes && git add -A && { git diff --cached --quiet || git commit -qm "Serie educativa México $C: $1"; } &&
+                      for i in 1 2 3; do git pull -q --rebase origin redes-mexico 2>/dev/null; git push -q origin redes-mexico && break; sleep 5; done); }
+          case "$A" in
+            youtube) python3 mexico/educativo/publicar_mx.py youtube $D $O || F=1; guardar youtube ;;
+            redes)
+              python3 mexico/educativo/publicar_mx.py redes $D $O; guardar "carpetas de redes"
+              export BUFFER_COMMIT=$(cd _redes && git rev-parse HEAD)
+              python3 mexico/buffer/buffer_mx.py publicar $O/video || F=1
+              python3 mexico/buffer/buffer_mx.py publicar $O/short || F=1
+              python3 mexico/telegram/telegram_mx.py publicar $O/video || F=1
+              guardar "Buffer y Telegram" ;;
+            *) echo "acción desconocida: $A"; exit 1 ;;
+          esac
+          cat $O/ids.json 2>/dev/null; [ -z "$F" ]
