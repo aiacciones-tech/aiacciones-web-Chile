@@ -1,4 +1,4 @@
-# Short vertical (1080x1920, < 60 s) de una lección de «Análisis técnico, explicado fácil» (AIAcciones España): el concepto en menos de
+# Short vertical (1080x1920, < 60 s) de un capítulo de «Bolsa explicada fácil» (AI Acciones México, presenta Mateo): el concepto en menos de
 # un minuto sobre el mismo gráfico real, para YouTube Shorts, TikTok, Instagram (Reel) y LinkedIn (vídeo nativo, regla de Daniel del 8-nov-2026).
 # Escenas en video.json → "short": titulo, grafico (usa rango, líneas y marcas de la escena larga "grafico": <id>), fin. Subtítulos.
 # Zonas seguras de Shorts: contenido entre y=0.25 y 0.90, sin tocar la franja derecha (botones).
@@ -13,7 +13,7 @@ AUD = os.environ.get("AUD", "aud"); os.makedirs(AUD, exist_ok=True)
 VJ = json.load(open(f"{DIR}/video.json")); VEL = json.load(open(os.environ.get("VELAS", f"{DIR}/velas.json")))
 W, H, FPS, MAXDUR = 1080, 1920, 30, 59.0
 FIJO = VJ.get("formato") == "fijo"   # vídeos fijos (espana/fijos/): otra cabecera y escenas cifras/puntos
-ETIQ = VJ.get("etiqueta", "Guías de bolsa española") if FIJO else SERIE
+ETIQ = VJ.get("etiqueta", "Guías de la Bolsa Mexicana") if FIJO else SERIE
 BASE = VJ["base"]; OUT = f"{DIR}/short-{BASE}.mp4"; CTA = cta(VJ); N = VJ.get("capitulo_n", 0)
 ESC = [dict(e) for e in VJ["short"]]
 if CTA: ESC[-1]["voz"] = CTA_VOZ_CORTA + " " + ESC[-1]["voz"]
@@ -23,7 +23,7 @@ SER = VEL["series"][VJ["simbolo"]]
 VELAS = [v for v in SER["velas"] if not VJ.get("ultima_vela") or fecha_v(v["t"]).isoformat() <= VJ["ultima_vela"]]
 FECHAS = [fecha_v(v["t"]).isoformat() for v in VELAS]; IND = indicadores(VELAS)
 DEC = VJ.get("decimales", 2); XL = 0.08
-LG = load_logo(420)
+LG = load_logo(260)
 
 
 def T(f, x, y, s, c=FG, fs=30, w="normal", ha="left", **k):
@@ -45,8 +45,9 @@ def s_titulo(e, t):
     T(f, XL, 0.705, tema, BG, 80 if len(tema) <= 14 else 62, "bold", va="center", alpha=a)
     T(f, XL, 0.575, e.get("sub", "") if FIJO else f"Con el gráfico real de {VJ['nombre']}", FG, 44, "bold", alpha=ease((t - 0.15) / 0.5))
     if e.get("pregunta"): T(f, XL, 0.48, e["pregunta"], ACC2, 50, "bold", alpha=ease((t - 0.3) / 0.5))
-    T(f, XL, 0.39, "Contenido informativo, no es recomendación" if FIJO else "Contenido educativo, no es recomendación", MUTED, 32, "bold", alpha=ease((t - 0.4) / 0.5))
-    return with_logo(to_arr(f), LG, x=(W - 420) // 2, y=170)
+    T(f, XL, 0.39, "Contenido educativo, no es recomendación", MUTED, 32, "bold", alpha=ease((t - 0.4) / 0.5))
+    T(f, XL, 0.33, "Mateo · presentador con IA", ACC2, 34, "bold", alpha=ease((t - 0.45) / 0.5))
+    return with_logo(to_arr(f), LG, x=(W - 260) // 2, y=150)
 
 
 def s_grafico(e, t):
@@ -62,6 +63,10 @@ def s_grafico(e, t):
     ymin, ymax = lo.min(), hi.max()
     for _, s in LIN: ymin = min(ymin, np.nanmin(s)); ymax = max(ymax, np.nanmax(s))
     pad = (ymax - ymin) * 0.08; ax.set_ylim(ymin - pad * 1.5, ymax + pad * 2.5); ax.set_xlim(-1, n + 1)
+    for z in g.get("zonas", []):
+        ymin = min(ymin, z["de"]); ymax = max(ymax, z["a"])
+    ax.set_ylim(ymin - pad * 1.5, ymax + pad * 2.5)
+    for z in g.get("zonas", []): ax.axhspan(z["de"], z["a"], color=col(z.get("color", "neg")), alpha=0.25 * a, lw=0)
     cc_ = [ACC if u else NEG for u in up]
     ax.vlines(xs[:rev], lo[:rev], hi[:rev], color=cc_[:rev], lw=1.2, alpha=0.75)
     ax.bar(xs[:rev], np.maximum(np.abs(c - o), (ymax - ymin) * 0.003)[:rev], bottom=np.minimum(o, c)[:rev], width=0.7, color=cc_[:rev], alpha=0.75)
@@ -84,21 +89,21 @@ def s_grafico(e, t):
         d = dt.date.fromisoformat(FECHAS[j])
         if d.month != prev: tk.append((k, MESES[d.month - 1] + (f"\n{d.year}" if d.month == 1 or not tk else ""))); prev = d.month
     step = max(1, len(tk) // 5); ax.set_xticks([p[0] for p in tk[::step]], [p[1] for p in tk[::step]])
-    return with_logo(to_arr(f), load_logo(300), x=(W - 300) // 2, y=55)
+    return with_logo(to_arr(f), load_logo(180), x=(W - 180) // 2, y=40)
 
 
 def s_fin(e, t):
     f = fig(W, H); a = ease(t / 0.5)
     T(f, XL, 0.78, "El vídeo completo," if FIJO else "El capítulo completo,", ACC, 48, "bold", alpha=a)
     T(f, XL, 0.735, "en nuestro canal de YouTube", ACC, 48, "bold", alpha=a)
-    T(f, XL, 0.66, "@AIAccionesEspaña", FG, 58, "bold", alpha=a)
-    T(f, XL, 0.60, "El IBEX 35, cada día de bolsa" if FIJO else "Un capítulo nuevo cada domingo", MUTED, 36, "bold", alpha=a)
+    T(f, XL, 0.66, "@aiaccionesmexico", FG, 58, "bold", alpha=a)
+    T(f, XL, 0.60, "Un capítulo nuevo cada domingo", MUTED, 36, "bold", alpha=a)
     if CTA: T(f, XL, 0.54, "Déjanos tu comentario y suscríbete", ACC2, 36, "bold", alpha=ease((t - 0.2) / 0.5))
     av = ("Contenido informativo, no es una recomendación de inversión. Cifras de las fuentes citadas en el vídeo completo. "
           "Hecho con herramientas de inteligencia artificial.") if FIJO else ("Contenido educativo, no es una recomendación de inversión. "
-          "El análisis técnico describe el pasado y no predice el futuro. Hecho con herramientas de inteligencia artificial.")
+          "El análisis técnico describe el pasado y no predice el futuro. Voz sintética de Mateo, presentador con IA.")
     T(f, XL, 0.48, "\n".join(partir(av, 46)), MUTED, 26, alpha=a, linespacing=1.5, va="top")
-    return with_logo(to_arr(f), LG, x=(W - 420) // 2, y=170)
+    return with_logo(to_arr(f), LG, x=(W - 260) // 2, y=150)
 
 
 def _n(e):
@@ -113,7 +118,7 @@ def s_cifras(e, t):
         b = ease((t - k * 0.15) / 0.4); y = 0.645 - k * 0.10
         T(f, XL, y, v, c, 84 if len(v) <= 9 else 64, "bold", alpha=b)
         T(f, XL, y - 0.03, lab, MUTED, 30, "bold", alpha=b)
-    return with_logo(to_arr(f), load_logo(300), x=(W - 300) // 2, y=55)
+    return with_logo(to_arr(f), load_logo(180), x=(W - 180) // 2, y=40)
 
 
 def s_puntos(e, t):
@@ -122,7 +127,7 @@ def s_puntos(e, t):
     for k, p in enumerate(e["puntos"][:4]):
         b = ease((t - k * 0.12) / 0.4)
         T(f, XL, 0.66 - k * 0.085, "\n".join(partir("• " + p, 36)), FG, 36, "bold", alpha=b, va="top", linespacing=1.2)
-    return with_logo(to_arr(f), load_logo(300), x=(W - 300) // 2, y=55)
+    return with_logo(to_arr(f), load_logo(180), x=(W - 180) // 2, y=40)
 
 
 def s_ranking(e, t):
@@ -135,7 +140,7 @@ def s_ranking(e, t):
     T(f, XL, 0.51, e["valor_txt"], MUTED, 30, "bold", alpha=b)
     for k, l in enumerate(e.get("lineas", [])[:3]):
         T(f, XL, 0.445 - k * 0.058, l, NEG if "est" in l.lower() else FG, 40, "bold", alpha=ease((t - 0.3 - k * 0.1) / 0.4))
-    return with_logo(to_arr(f), load_logo(300), x=(W - 300) // 2, y=55)
+    return with_logo(to_arr(f), load_logo(180), x=(W - 180) // 2, y=40)
 
 
 TIPOS = {"titulo": s_titulo, "grafico": s_grafico, "fin": s_fin, "cifras": s_cifras, "puntos": s_puntos, "ranking": s_ranking}

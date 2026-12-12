@@ -1,8 +1,8 @@
-# Lección de la serie educativa semanal «Análisis técnico, explicado fácil» (AIAcciones España): un concepto de análisis técnico por vídeo,
-# explicado sobre el gráfico real de Inditex, la mayor empresa del IBEX 35 (Daniel, 20-nov-2026). 1920x1080, ~6 minutos,
-# voz neuronal es-ES-AlvaroNeural (la del vídeo diario), subtítulos en español, marca del canal.
-# Escenas en video.json → "escenas"; tipos: portada, esquema, puntos, grafico, fin. Velas: velas.json de la rama voz-espana-educativo.
-# Uso: AUD=<scratch> VELAS=<velas.json> [VOZ_DIR=<mp3 de la voz>] python3 make_leccion.py <carpeta de la lección> [preview]
+# Capítulo de la serie educativa semanal «Bolsa explicada fácil» de AI Acciones México (port de espana/educativo/make_leccion.py):
+# un concepto por vídeo, alternando análisis técnico (gráfico real) y fundamental (cifras reales), siempre con Grupo México,
+# la mayor empresa de la BMV por capitalización (Daniel, 12-dic-2026). 1920x1080, ~6 minutos, voz de Mateo (es-MX-JorgeNeural,
+# presentador con IA), subtítulos, marca B Tricolor. Escenas: portada, esquema, puntos, grafico, cifras, tabla, barras, fin.
+# Uso: AUD=<scratch> VELAS=<velas.json> VOZ_DIR=<mp3 de la voz> python3 make_leccion.py <carpeta del capítulo> [preview]
 #   Escribe leccion-<base>.mp4, times.json y guion-<base>.md.
 import os, re, sys, json, datetime as dt, numpy as np
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
@@ -18,7 +18,7 @@ MIN_S, MAX_S = 300, 450   # ~6 minutos (5 a 7,5)
 # Misma marca, voz y subtítulos; otra cabecera, sin capítulo, 3-9 minutos, y escenas extra cifras/tabla/barras.
 FIJO = VJ.get("formato") == "fijo"
 if FIJO: MIN_S, MAX_S = 180, 540
-ETIQ = VJ.get("etiqueta", "Guías de bolsa española") if FIJO else SERIE
+ETIQ = VJ.get("etiqueta", "Guías de la Bolsa Mexicana") if FIJO else SERIE
 BASE = VJ["base"]; OUT = f"{DIR}/{'fijo' if FIJO else 'leccion'}-{BASE}.mp4"; N = VJ.get("capitulo_n", 0)
 CTA = cta(VJ)
 ESC = [dict(e) for e in VJ["escenas"]]
@@ -30,14 +30,14 @@ VELAS = [v for v in SER["velas"] if not VJ.get("ultima_vela") or fecha_v(v["t"])
 IND = indicadores(VELAS); FECHAS = [fecha_v(v["t"]).isoformat() for v in VELAS]
 FUENTE_DATOS = SER.get("fuente", "TradingView")
 # Afiliados (Daniel, 6-dic-2026): una sola invitación breve al final, y solo si las velas salen de verdad de TradingView.
-TV_VOZ = "Las velas de este gráfico vienen de TradingView; tienes el enlace en la descripción."
+TV_VOZ = "Por cierto, los datos de estos gráficos salen de TradingView; el enlace está en la descripción."
 if FUENTE_DATOS == "TradingView" and "TradingView" not in ESC[-1]["voz"]:
     _v = ESC[-1]["voz"]; _i = _v.find("Contenido")
     ESC[-1]["voz"] = (_v[:_i] + TV_VOZ + " " + _v[_i:]) if _i > 0 else _v.rstrip() + " " + TV_VOZ
 FUENTE = (f"Datos: {FUENTE_DATOS} (velas diarias de {VJ['simbolo']}, hasta el cierre del {fecha_txt(ULT)}). "
-          "Medias, indicadores y zonas: calculado por AIAcciones España.")
+          "Medias, indicadores y zonas: calculado por AI Acciones México.")
 DEC = VJ.get("decimales", 2)
-LG = load_logo(260); LGB = load_logo(440)
+LG = load_logo(100); LGB = load_logo(180)
 CAP = [e.get("capitulo") for e in ESC if e.get("capitulo")]
 CAP_IDX = [sum(1 for x in ESC[:i + 1] if x.get("capitulo")) for i in range(len(ESC))]
 XL = 0.06
@@ -81,7 +81,7 @@ def s_portada_fijo(i, e, t):
     if e.get("respuesta"): T(f, XL, 0.50, wrap(e["respuesta"], 80), FG, 32, "bold", alpha=ease((t - 0.15) / 0.5), va="top", linespacing=1.3)
     if e.get("sub"): T(f, XL, 0.37, e["sub"], MUTED, 28, alpha=ease((t - 0.25) / 0.5))
     T(f, XL, 0.28, "Contenido informativo y educativo · no es una recomendación de inversión", ACC2, 28, "bold", alpha=ease((t - 0.35) / 0.5))
-    return with_logo(to_arr(f), LGB, x=W - 440 - 90, y=50)
+    return with_logo(to_arr(f), LGB, x=W - 180 - 80, y=40)
 
 
 def s_cifras(i, e, t):
@@ -125,7 +125,7 @@ def s_barras(i, e, t):
     ax.set_xlim(min(0, min(vals)) * 1.3, m * 1.3)
     fmt = e.get("formato", "{:.1f}")
     if t >= 0.5:
-        for y_, v in zip(ys, vals): ax.text(max(v * a, 0) + m * 0.02, y_, fmt.format(v).replace(",", "X").replace(".", ",").replace("X", "."), va="center", color=FG, fontsize=20, weight="bold")
+        for y_, v in zip(ys, vals): ax.text(max(v * a, 0) + m * 0.02, y_, fmt.format(v), va="center", color=FG, fontsize=20, weight="bold")
     if e.get("nota"): T(f, XL, 0.16, wrap(e["nota"], 150), NEG, 19, "bold", alpha=ease((t - 0.4) / 0.4))
     if e.get("fuente"): fuente(f, e["fuente"])
     return to_arr(f)
@@ -149,7 +149,7 @@ def s_ranking(i, e, t):
         ax.bar(x, v * c, width=0.58, color=col(NEG if est else ACC), alpha=0.55 if est else 1.0,
                hatch="//" if est else None, edgecolor=col(NEG) if est else None, linewidth=1.5 if est else 0)
         if c > 0.95:
-            ax.text(x, v + m * 0.04, f"{v:.{e.get('dec', 2)}f} €".replace(".", ","), ha="center", color=FG, fontsize=26, weight="bold")
+            ax.text(x, v + m * 0.04, f"${v:,.{e.get('dec', 2)}f}", ha="center", color=FG, fontsize=26, weight="bold")
     ax.set_xticks(xs, [f"{lab}\n({tipo})" for lab, _, tipo in B]); ax.tick_params(colors=FG, labelsize=19, length=0)
     ax.set_ylim(0, m * 1.28); ax.set_xlim(-0.6, len(B) - 0.4)
     T(f, 0.45, 0.755, e.get("barras_txt", "Dividendo bruto por acción cobrado en cada año"), MUTED, 18, "bold", alpha=a)
@@ -163,15 +163,17 @@ def s_ranking(i, e, t):
 def s_portada(i, e, t):
     if FIJO: return s_portada_fijo(i, e, t)
     f = fig(W, H); a = ease(t / 0.6)
-    T(f, XL, 0.86, f"{MARCA.upper()} · NUEVA SERIE CADA DOMINGO", ACC, 26, "bold", alpha=a)
+    T(f, XL, 0.86, f"{MARCA.upper()} · UN CAPÍTULO CADA DOMINGO", ACC, 26, "bold", alpha=a)
     rect(f, 0, 0.60, 1.0, 0.21, ACC, a)
     T(f, XL, 0.755, f"«{SERIE.upper()}» · CAPÍTULO {N}", BG, 32, "bold", va="center", alpha=a)
     T(f, XL, 0.66, VJ["tema"], BG, 72 if len(VJ["tema"]) <= 26 else 56, "bold", va="center", alpha=a)
-    T(f, XL, 0.50, f"Explicado sobre el gráfico real de {VJ['nombre']} ({VJ['ticker']}), la mayor empresa del IBEX 35", FG, 32, "bold",
+    T(f, XL, 0.525, wrap(VJ.get("portada_txt") or f"Con el gráfico real de {VJ['nombre']} ({VJ['ticker']}), la mayor empresa de la Bolsa Mexicana", 80), FG, 32, "bold", va="top", linespacing=1.25,
       alpha=ease((t - 0.15) / 0.5))
-    if e.get("sub"): T(f, XL, 0.43, e["sub"], MUTED, 28, alpha=ease((t - 0.25) / 0.5))
-    T(f, XL, 0.30, "Contenido educativo · no es una recomendación de inversión", ACC2, 28, "bold", alpha=ease((t - 0.35) / 0.5))
-    return with_logo(to_arr(f), LGB, x=W - 440 - 90, y=50)
+    if e.get("sub"): T(f, XL, 0.375, e["sub"], MUTED, 28, alpha=ease((t - 0.25) / 0.5))
+    T(f, XL, 0.29, "Contenido educativo · no es una recomendación de inversión", ACC2, 28, "bold", alpha=ease((t - 0.35) / 0.5))
+    T(f, XL, 0.21, "Mateo", FG, 34, "bold", alpha=ease((t - 0.45) / 0.5))
+    T(f, XL + 0.075, 0.21, "· presentador con IA (voz sintética)", ACC2, 28, "bold", alpha=ease((t - 0.45) / 0.5))
+    return with_logo(to_arr(f), LGB, x=W - 180 - 80, y=40)
 
 
 def s_puntos(i, e, t):
@@ -278,16 +280,17 @@ def s_grafico(i, e, t):
         cl = col(l.get("color", "acc2")); ax.plot(xs[:rev], s[:rev], color=cl, lw=3.2, alpha=la)
         if rev == n and not np.isnan(s[-1]): etiquetas.append([s[-1], f"{l.get('texto', nombre_ind(l['ind']))}: {num(s[-1], DEC)}", cl])
     if e.get("ultimo", True) and rev == n: etiquetas.append([c[-1], f"Cierre: {num(c[-1], DEC)}", FG])
+    nz = lambda v: num(v, 0) if float(v).is_integer() else num(v, DEC)
+    for k, z in enumerate(e.get("zonas", [])):   # la etiqueta de la zona va a la derecha, con las del cierre y las líneas (sin pisar velas ni marcas)
+        zc = col(z.get("color", "neg"))
+        ax.axhspan(z["de"], z["a"], color=zc, alpha=0.22 * ease((t - 0.25 - k * 0.12) / 0.35), lw=0)
+        if rev == n: etiquetas.append([(z["de"] + z["a"]) / 2, f"{z['texto']}: {nz(z['de'])}–{nz(z['a'])}", zc])
     etiquetas.sort(key=lambda x: x[0]); gap = (ymax - ymin + 3 * pad) * 0.075   # que no se pisen
     for k in range(1, len(etiquetas)):
         if etiquetas[k][0] - etiquetas[k - 1][0] < gap: etiquetas[k][0] = etiquetas[k - 1][0] + gap
     for yv, s, cl in etiquetas:
         ax.text(n + 1.5, yv, s, color=BG if cl == FG else cl, fontsize=16, weight="bold", va="center", alpha=la,
                 bbox=dict(boxstyle="round,pad=0.25", fc=FG if cl == FG else BG, ec="none", alpha=0.9 * la))
-    for k, z in enumerate(e.get("zonas", [])):
-        a = ease((t - 0.25 - k * 0.12) / 0.35); zc = col(z.get("color", "neg"))
-        ax.axhspan(z["de"], z["a"], color=zc, alpha=0.22 * a, lw=0)
-        ax.text(1, z["a"], f"{z['texto']} ({num(z['de'], DEC)}–{num(z['a'], DEC)})", color=zc, fontsize=16, weight="bold", va="bottom", alpha=a)
     idx = {FECHAS[j]: k for k, j in enumerate(J)}
     for k, m in enumerate(e.get("marcas", [])):
         j = idx.get(m["fecha"])
@@ -336,7 +339,7 @@ def s_grafico(i, e, t):
             av.set_ylim(0, 100); av.set_yticks([20, 80]); nombre = "Estocástico (14, 3, 3): %K y %D"
         av.set_xticks([p[0] for p in tk[::step]], [p[1] for p in tk[::step]]); av.tick_params(labelsize=15)
         T(f, XL, 0.347, nombre, MUTED, 15)
-    T(f, XL, 0.785, (f"{VJ['nombre']} · velas diarias · {VJ['unidad']}" if VJ.get('unidad') else f"{VJ['nombre']} ({VJ['ticker']}) · velas diarias · euros por acción"), MUTED, 19, "bold")
+    T(f, XL, 0.785, (f"{VJ['nombre']} · velas diarias · {VJ['unidad']}" if VJ.get('unidad') else f"{VJ['nombre']} ({VJ['ticker']}) · velas diarias · pesos por acción"), MUTED, 19, "bold")
     if e.get("nota"):
         b = ease((t - 0.5) / 0.4); T(f, 0.94, 0.785, e["nota"], NEG, 21, "bold", ha="right", alpha=b)
     fuente(f, FUENTE)
@@ -352,18 +355,18 @@ def s_fin(i, e, t):
     b = ease((t - 0.3) / 0.5)
     if e.get("siguiente"): T(f, XL, 0.45, "Próximo capítulo: " + e["siguiente"], ACC2, 28, "bold", alpha=b)
     if CTA: T(f, XL, 0.395, "💬 Déjanos tu comentario · 🔔 suscríbete al canal".replace("💬 ", "").replace("🔔 ", ""), NEG, 25, "bold", alpha=b)
-    else: T(f, XL, 0.395, "Suscríbete al canal · el IBEX 35 cada día de bolsa" if FIJO else "Suscríbete al canal · un capítulo nuevo cada domingo", NEG, 25, "bold", alpha=b)
-    aviso = ("AVISO: contenido informativo y educativo. No es una recomendación de inversión, ni una invitación a comprar o vender valores, "
-             "ni asesoramiento personalizado. Las cifras proceden de las fuentes citadas en pantalla; los cálculos propios están marcados como "
-             "calculado. Las rentabilidades pasadas no garantizan las futuras. AIAcciones España no tiene posiciones en los valores citados. "
-             "Invertir conlleva riesgo de pérdida, incluso de todo el capital. "
-             "Guion, gráficos y locución (voz sintética) generados con herramientas de inteligencia artificial.") if FIJO else ("AVISO: contenido educativo e informativo. No es una recomendación de inversión, ni una invitación a comprar o vender valores, "
-             f"ni asesoramiento personalizado. {VJ['nombre']} es solo un ejemplo. El análisis técnico describe el comportamiento pasado del precio y no "
-             f"predice el futuro; las zonas dibujadas no son precios objetivo. Datos: {FUENTE_DATOS}; medias, indicadores y zonas: calculado. "
-             "AIAcciones España no tiene posiciones en el valor citado. Invertir conlleva riesgo de pérdida, incluso de todo el capital. "
-             "Guion, gráficos y locución (voz sintética) generados con herramientas de inteligencia artificial.")
-    T(f, XL, 0.32, wrap(aviso, 150), MUTED, 16, linespacing=1.6, alpha=a, va="top")
-    return with_logo(to_arr(f), LGB, x=W - 440 - 90, y=50)
+    else: T(f, XL, 0.395, "Suscríbete a @aiaccionesmexico · un capítulo nuevo cada domingo", ACC, 25, "bold", alpha=b)
+    tecnico = VJ.get("tipo", "tecnico") == "tecnico"
+    aviso = ("AVISO: contenido educativo e informativo. No es una recomendación de inversión, ni una invitación a comprar o vender valores, "
+             f"ni asesoría personalizada. {VJ['nombre']} es solo un ejemplo. " +
+             ("El análisis técnico describe el comportamiento pasado del precio y no predice el futuro; las zonas dibujadas no son precios objetivo. "
+              f"Datos: {FUENTE_DATOS}; medias, indicadores y zonas: calculado. " if tecnico else
+              "Las cifras proceden de los reportes de la empresa y de las fuentes citadas en pantalla; los cálculos propios están marcados como calculado. ") +
+             "AI Acciones México no tiene posiciones en el valor citado. Invertir conlleva riesgo de pérdida, incluso de todo el capital. "
+             "Las rentabilidades pasadas no garantizan las futuras. Guion, gráficos y locución (voz sintética de Mateo, presentador con IA) "
+             "generados con herramientas de inteligencia artificial.")
+    T(f, XL, 0.355, wrap(aviso, 175), MUTED, 15, linespacing=1.5, alpha=a, va="top")
+    return with_logo(to_arr(f), LGB, x=W - 180 - 80, y=40)
 
 
 TIPOS = {"portada": s_portada, "puntos": s_puntos, "esquema": s_esquema, "grafico": s_grafico, "fin": s_fin,
@@ -373,7 +376,7 @@ SUB = {}
 
 
 def overlay(marcas, leads):
-    pie = tira_texto(f"{MARCA} · {ETIQ if FIJO else '«' + SERIE + '»'} · contenido {'informativo' if FIJO else 'educativo'}, no es una recomendación de inversión", MUTED, 17, 44, "normal")
+    pie = tira_texto(f"{MARCA} · «{SERIE}» · presenta Mateo, presentador con IA · contenido educativo, no es una recomendación de inversión", MUTED, 17, 44, "normal")
     band = np.array(BANDA, np.float32)
 
     def sub(s):
@@ -382,7 +385,7 @@ def overlay(marcas, leads):
 
     def ov(fr, j, ts, tg):
         fr = fr.copy(); bh = 44
-        fr[H - bh:] = (fr[H - bh:].astype(np.float32) * 0.1 + band * 0.9).astype(np.uint8); fr[H - bh - 2:H - bh] = (0x2F, 0xB7, 0xA3)
+        fr[H - bh:] = (fr[H - bh:].astype(np.float32) * 0.1 + band * 0.9).astype(np.uint8); fr[H - bh - 2:H - bh] = (0x00, 0xA8, 0x6B)
         pegar(fr, pie, (W - pie.shape[1]) // 2, H - bh)
         for a, b, s in marcas[j]:
             if a + leads[j] <= ts < b + leads[j] + 0.25:
@@ -396,7 +399,7 @@ def overlay(marcas, leads):
 
 def frame(i, t):
     e = ESC[i]; a = TIPOS[e["tipo"]](i, e, t)
-    return a if e["tipo"] in BIG else with_logo(a, LG, x=W - 260 - 40, y=H - 82 - 128)
+    return a if e["tipo"] in BIG else with_logo(a, LG, x=W - 100 - 40, y=H - 100 - 110)
 
 
 PROHIBIDAS = (r"compr\w*", r"vend\w*", "precio objetivo", "barat[ao]s?", "car[ao]s?", "subirá", "bajará", "recomend\\w*", "oportunidad\\w*")

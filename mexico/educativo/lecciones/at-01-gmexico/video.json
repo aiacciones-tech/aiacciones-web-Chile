@@ -1,1 +1,382 @@
-{"base": "at-01-gmexico", "capitulo_n": 1, "simbolo": "BMV:GMEXICO/B", "ticker": "GMEXICO B", "nombre": "Grupo México", "tema": "Soportes y resistencias", "velas_n": 760, "escenas": [], "short": []}
+{
+ "base": "at-01-gmexico",
+ "capitulo_n": 1,
+ "tipo": "tecnico",
+ "simbolo": "BMV:GMEXICO/B",
+ "ticker": "GMEXICO B",
+ "nombre": "Grupo México",
+ "tema": "Soportes y resistencias",
+ "velas_n": 760,
+ "ultima_vela": "2026-12-11",
+ "publicacion": "2026-12-13",
+ "decimales": 2,
+ "escenas": [
+  {
+   "id": "intro",
+   "tipo": "portada",
+   "capitulo": "Introducción",
+   "sub": "Las zonas donde el precio se ha frenado una y otra vez",
+   "voz": "Hola, soy Mateo, presentador con IA de AI Acciones México. Un soporte es una zona de precio donde las caídas se han frenado varias veces; una resistencia, una zona donde se han frenado las subidas. Por ejemplo, en 2026 la acción de Grupo México rebotó cuatro veces entre 182 y 186 pesos. Bienvenido a «Bolsa explicada fácil», la nueva serie del canal. Cada domingo explicamos un solo concepto: un domingo de análisis técnico y el siguiente de análisis fundamental, siempre con la misma empresa, Grupo México, la más grande de la Bolsa Mexicana por valor de mercado, con unos 1.56 billones de pesos al cierre del 11 de diciembre. Hoy, lo más básico del gráfico. Es contenido educativo, no una recomendación de inversión."
+  },
+  {
+   "id": "que_es",
+   "tipo": "puntos",
+   "capitulo": "Qué son",
+   "kicker": "El concepto",
+   "titulo": "Dónde se frenan las caídas y dónde se frenan las subidas",
+   "puntos": [
+    [
+     "Soporte",
+     "Zona por debajo del precio donde, en el pasado, la demanda bastó para frenar las caídas."
+    ],
+    [
+     "Resistencia",
+     "Zona por encima del precio donde las subidas se agotaron: había más oferta que demanda."
+    ],
+    [
+     "Por qué existen",
+     "El mercado tiene memoria: quien operó en un nivel lo recuerda y vuelve a actuar cerca de él."
+    ],
+    [
+     "Son zonas",
+     "No una línea exacta al centavo, sino una franja de algunos pesos."
+    ]
+   ],
+   "colores": [
+    "#00A86B",
+    "#E5484D",
+    "#F2B705",
+    "#7FB3FF"
+   ],
+   "voz": "Empecemos por la idea. Un soporte es una zona por debajo del precio actual donde, en el pasado, la demanda fue suficiente para frenar las caídas. Una resistencia es lo contrario: una zona por encima del precio donde las subidas se agotaron, porque en ese nivel apareció más oferta que demanda. ¿Por qué se repiten? Porque el mercado tiene memoria. Quien entró a cierto precio y vio que la acción bajó, puede querer salir cuando el precio regrese a ese nivel. Y fíjate: son zonas, franjas de algunos pesos, no líneas exactas al centavo."
+  },
+  {
+   "id": "esquema",
+   "tipo": "esquema",
+   "modo": "sr",
+   "kicker": "Cómo se ve",
+   "titulo": "El precio rebota entre un suelo y un techo",
+   "notas": [
+    "Cada rebote en el soporte lo hace más visible",
+    "Cada freno en la resistencia, también",
+    "Ninguna zona es una garantía"
+   ],
+   "voz": "Así se ve en un esquema. La línea blanca es el precio. Abajo, en verde, la zona de soporte: cada vez que el precio baja hasta ahí, rebota. Arriba, en rojo, la resistencia: cada vez que sube hasta ahí, se frena. Cuantas más veces se respeta una zona, más visible es, pero no por eso es infalible. Un soporte o una resistencia describe lo que pasó, no garantiza lo que va a pasar."
+  },
+  {
+   "id": "como",
+   "tipo": "puntos",
+   "capitulo": "Cómo se dibujan",
+   "kicker": "Paso a paso",
+   "titulo": "Cómo se dibuja una zona en el gráfico",
+   "puntos": [
+    [
+     "Busca giros",
+     "Mínimos donde el precio dio la vuelta hacia arriba, máximos donde la dio hacia abajo."
+    ],
+    [
+     "Agrúpalos",
+     "Si varios giros quedan a pocos pesos unos de otros, forman una zona."
+    ],
+    [
+     "Cuenta toques",
+     "Con dos ya hay una pista; con tres o cuatro, la zona es mucho más visible."
+    ],
+    [
+     "Números redondos",
+     "Niveles como 200 pesos suelen atraer atención."
+    ]
+   ],
+   "voz": "¿Cómo se dibuja una zona? Primero, se buscan los giros: los mínimos donde el precio dio la vuelta hacia arriba y los máximos donde la dio hacia abajo. Segundo, se agrupan: si varios giros quedan a pocos pesos unos de otros, ahí hay una zona. Tercero, se cuentan los toques. Con dos ya hay una pista; con tres o cuatro, la zona es mucho más visible. Y un detalle práctico: los números redondos, como 200 pesos, también suelen atraer atención."
+  },
+  {
+   "id": "suelo",
+   "tipo": "grafico",
+   "capitulo": "Grupo México: el soporte de 182 a 186",
+   "kicker": "Gráfico real",
+   "titulo": "2026: cuatro rebotes entre 182 y 186 pesos",
+   "desde": "2026-01-02",
+   "panel": "",
+   "nota": "Zona calculada con los mínimos",
+   "zonas": [
+    {
+     "de": 182.4,
+     "a": 186.0,
+     "texto": "Soporte",
+     "color": "acc"
+    }
+   ],
+   "marcas": [
+    {
+     "fecha": "2026-01-23",
+     "tipo": "suelo",
+     "texto": "23 ene\n185.42"
+    },
+    {
+     "fecha": "2026-03-09",
+     "tipo": "suelo",
+     "texto": "9 mar\n182.46"
+    },
+    {
+     "fecha": "2026-05-04",
+     "tipo": "suelo",
+     "texto": "4 may\n185.61"
+    },
+    {
+     "fecha": "2026-11-25",
+     "tipo": "suelo",
+     "texto": "25 nov\n183.07"
+    }
+   ],
+   "voz": "Vamos al gráfico real. Estas son las velas diarias de Grupo México en 2026, en pesos por acción. Mira la franja verde, entre 182 y 186 pesos. El 23 de enero el precio bajó hasta 185.42 y rebotó. El 9 de marzo tocó 182.46 y volvió a subir. El 4 de mayo, mínimo en 185.61, y otro rebote. Y el pasado 25 de noviembre, después de una caída fuerte desde los máximos de octubre, el precio llegó a 183.07 y ese mismo día cerró en 200.95. Cuatro toques en once meses: un soporte de libro. Pero este gráfico esconde algo más. En marzo, el precio no respetó la zona. Veámoslo de cerca."
+  },
+  {
+   "id": "ruptura",
+   "tipo": "grafico",
+   "capitulo": "Cuando una zona se perfora",
+   "kicker": "Falsa ruptura",
+   "titulo": "Marzo de 2026: perfora el soporte y lo recupera",
+   "desde": "2026-02-16",
+   "hasta": "2026-04-30",
+   "panel": "",
+   "ultimo": false,
+   "zonas": [
+    {
+     "de": 182.4,
+     "a": 186.0,
+     "texto": "Soporte",
+     "color": "acc"
+    }
+   ],
+   "tramo": [
+    "2026-03-19",
+    "2026-03-30",
+    "Seis cierres por debajo de la zona"
+   ],
+   "marcas": [
+    {
+     "fecha": "2026-03-20",
+     "tipo": "suelo",
+     "texto": "Mínimo 170.52\n20 mar"
+    },
+    {
+     "fecha": "2026-03-31",
+     "tipo": "techo",
+     "texto": "31 mar\n189.96"
+    }
+   ],
+   "voz": "En marzo, la acción atravesó el soporte. Entre el 19 y el 30 de marzo cerró seis sesiones por debajo de la zona, con un mínimo de 170.52 pesos el día 20. Quien hubiera dado el soporte por roto se habría encontrado con que el 31 de marzo el precio ya estaba otra vez en 189.96, por encima de la franja. A esto se le llama falsa ruptura. La lección es doble. Primero, una zona no es un muro: puede perforarse. Y segundo, por eso muchos analistas esperan una confirmación, por ejemplo varios cierres fuera de la zona, antes de dar una ruptura por buena. Ni siquiera eso garantiza nada."
+  },
+  {
+   "id": "esquema_papel",
+   "tipo": "esquema",
+   "modo": "cambio_rol",
+   "capitulo": "El cambio de papel",
+   "kicker": "La idea clave",
+   "titulo": "Una resistencia rota puede convertirse en soporte",
+   "notas": [
+    "Si rompe hacia arriba, el techo puede volverse suelo",
+    "Si rompe hacia abajo, el suelo puede volverse techo",
+    "Es una tendencia del mercado, no una regla"
+   ],
+   "voz": "Ahora, la idea más interesante de este capítulo: el cambio de papel. Cuando el precio rompe una resistencia hacia arriba, esa misma zona muchas veces pasa a funcionar como soporte. Y al revés: un soporte que se rompe hacia abajo puede convertirse en resistencia. Es la misma memoria del mercado, funcionando al revés. Grupo México tiene un ejemplo muy claro."
+  },
+  {
+   "id": "papel",
+   "tipo": "grafico",
+   "capitulo": "El cambio de papel en Grupo México",
+   "kicker": "Gráfico real",
+   "titulo": "De 206 a 215 pesos: techo, después suelo y otra vez techo",
+   "desde": "2026-03-16",
+   "panel": "",
+   "nota": "Zona calculada con máximos y mínimos",
+   "zonas": [
+    {
+     "de": 206.0,
+     "a": 215.0,
+     "texto": "Zona",
+     "color": "acc2"
+    }
+   ],
+   "marcas": [
+    {
+     "fecha": "2026-04-08",
+     "tipo": "techo",
+     "texto": "8 abr"
+    },
+    {
+     "fecha": "2026-05-14",
+     "tipo": "techo",
+     "texto": "14 may"
+    },
+    {
+     "fecha": "2026-07-22",
+     "tipo": "techo",
+     "texto": "22 jul"
+    },
+    {
+     "fecha": "2026-08-18",
+     "tipo": "suelo",
+     "texto": "18 ago"
+    },
+    {
+     "fecha": "2026-09-18",
+     "tipo": "suelo",
+     "texto": "18 sep"
+    },
+    {
+     "fecha": "2026-11-06",
+     "tipo": "suelo",
+     "texto": "6 nov"
+    },
+    {
+     "fecha": "2026-12-10",
+     "tipo": "techo",
+     "texto": "10 dic"
+    }
+   ],
+   "voz": "Mira esta franja dorada, entre 206 y 215 pesos. De abril a julio funcionó como techo: el 8 de abril el precio llegó a 210.84 y retrocedió; el 14 de mayo, a 214.29; el 22 de julio, a 213.79. Tres intentos, tres frenos. En agosto, la acción la superó con claridad y subió hasta 238.50 pesos. Y aquí viene el cambio de papel: en las caídas siguientes, la misma zona actuó como suelo. El 18 de agosto el mínimo fue 212.82; el 18 de septiembre, 207.93; el 6 de noviembre, 214.40. Primero techo, luego suelo. Hasta que el 18 de noviembre el precio cerró en 198.35, por debajo de la franja. ¿Y después? El 10 de diciembre subió hasta 210 pesos, justo dentro de la zona, y cerró en 200.81. El antiguo suelo, frenando otra vez como techo."
+  },
+  {
+   "id": "errores",
+   "tipo": "puntos",
+   "capitulo": "Errores comunes",
+   "kicker": "Para recordar",
+   "titulo": "Cinco errores comunes con soportes y resistencias",
+   "puntos": [
+    [
+     "Líneas exactas",
+     "El precio rara vez gira al centavo: piensa en franjas."
+    ],
+    [
+     "Zonas por todas partes",
+     "Si dibujas veinte, ninguna dice nada. Quédate con las más claras."
+    ],
+    [
+     "Creerlas infalibles",
+     "Marzo de 2026 lo demostró: una zona puede perforarse."
+    ],
+    [
+     "Olvidar el contexto",
+     "Una zona en plena tendencia se lee distinto que en un mercado de lado."
+    ],
+    [
+     "Usarlas como objetivo",
+     "Describen el pasado. No dicen hasta dónde llegará el precio."
+    ]
+   ],
+   "voz": "Antes de ver la situación actual, cinco errores comunes. Uno: dibujar líneas exactas. El precio rara vez gira al centavo, así que piensa en franjas. Dos: ver zonas en todas partes. Si en un gráfico hay veinte líneas, ninguna dice nada; quédate con las dos o tres más claras. Tres: creer que son infalibles; marzo de 2026 lo dejó claro. Cuatro: olvidar el contexto. No es lo mismo una zona dentro de una tendencia fuerte que en un mercado que va de lado. Y cinco: tomar estas zonas como precios objetivo. Describen el pasado, no hasta dónde va a llegar el precio."
+  },
+  {
+   "id": "ahora",
+   "tipo": "grafico",
+   "capitulo": "La situación actual",
+   "kicker": "Situación actual, como condiciones",
+   "titulo": "Grupo México hoy: entre sus dos zonas",
+   "desde": "2026-09-01",
+   "panel": "",
+   "nota": "Datos, no señales",
+   "zonas": [
+    {
+     "de": 182.4,
+     "a": 186.0,
+     "texto": "Soporte",
+     "color": "acc"
+    },
+    {
+     "de": 206.0,
+     "a": 215.0,
+     "texto": "Zona",
+     "color": "acc2"
+    }
+   ],
+   "marcas": [
+    {
+     "fecha": "2026-11-25",
+     "tipo": "suelo",
+     "texto": "25 nov"
+    }
+   ],
+   "voz": "¿Y dónde está Grupo México ahora? Al cierre del viernes 11 de diciembre de 2026, la acción quedó en 198.11 pesos. Por debajo tiene la zona de soporte de 182 a 186 pesos, a algo más de un 6 % del precio actual. Por encima, la zona de 206 a 215, que este año fue techo y suelo, a un 4 % del cierre. Planteado como condiciones, no como previsiones: si el precio cerrara por encima de 215 pesos, esa franja volvería a quedar atrás y la lectura cambiaría. Si cerrara por debajo de 182, se habría perdido el soporte que aguantó cuatro veces este año. Ninguna de estas lecturas dice qué va a pasar."
+  },
+  {
+   "id": "fin",
+   "tipo": "fin",
+   "capitulo": "Resumen",
+   "claves": [
+    "Soporte: zona donde se frenaron las caídas",
+    "Resistencia: zona donde se frenaron las subidas",
+    "Son franjas, no líneas, y pueden perforarse",
+    "Una zona rota puede cambiar de papel"
+   ],
+   "siguiente": "cómo leer un reporte trimestral (análisis fundamental)",
+   "voz": "En resumen: un soporte es una zona donde las caídas se han frenado y una resistencia, una zona donde se han frenado las subidas. Son franjas, no líneas exactas; pueden perforarse, como en marzo, y cuando se rompen pueden cambiar de papel, como la zona de 206 a 215 pesos de Grupo México. Por cierto, los datos de estos gráficos salen de TradingView; el enlace está en la descripción y es un enlace de afiliado. El próximo domingo pasamos al análisis fundamental: cómo leer un reporte trimestral, con los resultados del tercer trimestre de Grupo México. Contenido educativo; no es una recomendación de inversión."
+  }
+ ],
+ "short": [
+  {
+   "id": "s_titulo",
+   "tipo": "titulo",
+   "pregunta": "¿Qué es un soporte?",
+   "voz": "Soy Mateo, presentador con IA de AI Acciones México. Grupo México rebotó cuatro veces este año entre 182 y 186 pesos. ¿Qué es un soporte? Te lo explico en un minuto."
+  },
+  {
+   "id": "s_suelo",
+   "tipo": "grafico",
+   "grafico": "suelo",
+   "titulo": "Cuatro rebotes en la misma zona",
+   "voz": "Un soporte es una zona donde las caídas se han frenado varias veces. Enero, marzo, mayo y noviembre: el precio bajó hasta esta franja y rebotó. Ojo: en marzo llegó a perforarla, y la recuperó en pocos días."
+  },
+  {
+   "id": "s_papel",
+   "tipo": "grafico",
+   "grafico": "papel",
+   "titulo": "Techo, después suelo",
+   "voz": "Y una zona rota puede cambiar de papel. Entre 206 y 215 pesos el precio se frenó tres veces; la superó en agosto y esa zona pasó a ser suelo. Hoy, en 198.11, está entre las dos. Son condiciones, no previsiones."
+  },
+  {
+   "id": "s_fin",
+   "tipo": "fin",
+   "voz": "El capítulo completo, en nuestro canal. Contenido educativo, no es una recomendación."
+  }
+ ],
+ "info": {
+  "titulo": "Soportes y resistencias: la zona donde Grupo México rebotó 4 veces | Bolsa explicada fácil 1",
+  "titulo_b": "¿Qué es un soporte en bolsa? Grupo México rebotó 4 veces entre 182 y 186 pesos",
+  "titulo_short": "¿Qué es un soporte? Grupo México rebotó 4 veces en la misma zona #Shorts",
+  "resumen": "Primer capítulo de «Bolsa explicada fácil», la serie semanal de AI Acciones México: qué son los soportes y las resistencias, cómo se dibujan, qué es una falsa ruptura y por qué una zona rota puede cambiar de papel. Todo sobre el gráfico real de Grupo México (GMEXICO B), la mayor empresa de la Bolsa Mexicana por capitalización, con velas diarias hasta el cierre del 11 de diciembre de 2026. Presenta Mateo, presentador con IA.",
+  "fuentes": "TradingView (velas diarias de Grupo México, BMV:GMEXICO/B, hasta el cierre del 11 de diciembre de 2026, y capitalización bursátil a esa fecha); zonas y porcentajes: calculado",
+  "hashtags": "#AnálisisTécnico #Soportes #GrupoMéxico #BMV #Bolsa #AprenderBolsa",
+  "hashtags_short": "#AnálisisTécnico #Soportes #GrupoMéxico #BMV #Shorts",
+  "tags": [
+   "soportes y resistencias",
+   "soporte",
+   "resistencia",
+   "falsa ruptura",
+   "análisis técnico",
+   "aprender bolsa",
+   "Grupo México",
+   "GMEXICO",
+   "BMV",
+   "bolsa mexicana"
+  ],
+  "x": "Bolsa explicada fácil | Cap. 1: soportes y resistencias\nGrupo México rebotó 4 veces en 2026 entre 182 y 186 pesos, y la zona de 206-215 fue techo, luego suelo y otra vez techo. Hoy, 198.11 pesos.",
+  "tiktok": "Soportes y resistencias en 1 minuto, con el gráfico real de Grupo México: cuatro rebotes entre 182 y 186 pesos, una falsa ruptura en marzo y una zona que pasó de techo a suelo. Condiciones, no previsiones.",
+  "linkedin": {
+   "datos": [
+    "Grupo México es la mayor empresa de la BMV por capitalización: unos 1.56 billones de pesos al cierre del 11-dic-2026, por delante de América Móvil (1.45 billones).",
+    "En 2026 su acción rebotó cuatro veces en la zona de 182 a 186 pesos: 23-ene, 9-mar, 4-may y 25-nov.",
+    "En marzo la perforó: seis cierres por debajo y mínimo de 170.52 pesos el 20-mar; el 31-mar ya estaba en 189.96. Una falsa ruptura.",
+    "La zona de 206 a 215 pesos frenó tres subidas (abr-jul), sirvió de suelo tras la ruptura de agosto (ago-nov) y el 10-dic volvió a frenar al precio en 210."
+   ],
+   "conclusion": "Soportes y resistencias describen dónde se frenó el precio antes; no predicen. Por eso se leen como franjas, se espera confirmación y se combinan con otras herramientas, que iremos explicando cada domingo."
+  }
+ },
+ "miniatura": {
+  "etiqueta": "BOLSA EXPLICADA FÁCIL · CAP. 1",
+  "titulo": "Soportes y resistencias",
+  "sub": "4 rebotes en la misma zona: Grupo México",
+  "grafico": "suelo"
+ },
+ "portada_txt": "Con el gráfico real de Grupo México, la mayor empresa de la Bolsa Mexicana"
+}
