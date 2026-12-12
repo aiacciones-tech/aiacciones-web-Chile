@@ -10,7 +10,7 @@
 # El resto se queda en la carpeta del día.
 # Hora de publicación (Daniel, 5-dic-2026): por defecto NO se sube al momento. Deja cada pieza en espera-nabd/<slug>/ de youtube-cola con
 # publicar.txt (hora UTC) y liberar-Nabd.yml la pasa a cola-nabd/ y la sube a su hora (Riad): video 7:30, Short 13:00, Short 3
-# «مستويات اليوم» 16:45 (antes de la apertura de Nueva York) y Short 2 «سهم اليوم» 21:00. Telegram y Buffer salen a esas horas.
+# «لماذا تحرك السهم؟» (2.ª acción) 16:45 y Short 2 «سهم اليوم» 21:00. Telegram y Buffer salen a esas horas.
 # NABD_INMEDIATO=1 bash encolar.sh ... sube video y Short al momento como antes (los Shorts extra siguen esperando su hora).
 set -e
 B=$(cd "$1" && pwd); F=$(python3 -c "import json;print(json.load(open('$B/info.json'))['fecha'])"); S=${SCRATCH:-/tmp/nabd-scratch}; mkdir -p $S
@@ -44,7 +44,7 @@ cp $B/short-bolsa-$F-Nabd.mp4 $CS/video.mp4; cp $B/meta-short-$F-Nabd.json $CS/m
 [ -s $B/post-linkedin-$F-Nabd.txt ] && cp $B/post-linkedin-$F-Nabd.txt $CS/post-linkedin.txt
 [ -s $B/post-tiktok-$F-Nabd.txt ] && cp $B/post-tiktok-$F-Nabd.txt $CS/post-tiktok.txt
 [ -s $B/post-instagram-$F-Nabd.txt ] && cp $B/post-instagram-$F-Nabd.txt $CS/post-instagram.txt
-# Shorts extra del mismo guion (short-2.json «سهم اليوم» y short-3.json «مستويات اليوم», desde el 5-dic-2026)
+# Shorts extra del mismo guion (short-2.json «سهم اليوم» y short-3.json, desde el 12-dic-2026 también «لماذا تحرك السهم؟»)
 for k in 2 3; do
   [ -s $B/short-$k-bolsa-$F-Nabd.mp4 ] && [ -s $B/meta-short$k-$F-Nabd.json ] || continue
   E=espera-nabd/bolsa-$F-short$k; [ -d $E ] || [ -d cola-nabd/bolsa-$F-short$k ] && { echo "ya encolado: bolsa-$F-short$k"; continue; }

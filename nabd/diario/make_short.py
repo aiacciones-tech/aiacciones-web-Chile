@@ -94,7 +94,9 @@ if __name__ == "__main__":
     LEAD, TAIL = 0.10, 0.35
     durs = [LEAD + len(a) / sr + TAIL for a, _ in clips]; durs[-1] += 1.0
     print("duración prevista", round(sum(durs), 1), [round(d, 1) for d in durs])
-    if sum(durs) > MAXDUR: sys.exit(f"Short demasiado largo: {sum(durs):.1f} s (máx {MAXDUR}). Acorta la voz.")
+    # Desde el 12-dic-2026 los Shorts del diario llevan "max_s": 38 (objetivo ~30 s; Daniel). Sin el campo, 59 s como antes.
+    MAX_S = min(float(S.get("max_s", MAXDUR)), MAXDUR)
+    if sum(durs) > MAX_S: sys.exit(f"Short demasiado largo: {sum(durs):.1f} s (máx {MAX_S:g}). Acorta la voz.")
     times, t0 = render([lambda t, e=e: frame(e, t) for e in E], durs, ([a for a, _ in clips], [LEAD] * len(E)), sr, W, H, FPS, S["out"],
                        os.path.join(AUD, "short-silent.mp4"), os.path.join(AUD, "short-full.wav"), loud=-14, ANIM=24, XF=6)
     print("listo", S["out"], round(t0, 1), "s")

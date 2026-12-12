@@ -25,18 +25,24 @@ coste y saldo de HeyGen (`saldo_antes`/`saldo_despues` de `avatar.json`). Si no 
 - **Diario de ~5 minutos** (antes 8-10): `make_video.py` acepta 240-400 s. Objetivo 4:45-5:45 con Azure, unas **600-680 palabras** en total.
   Mismas 17 escenas y 5 acciones, pero cada locución mucho más corta: una idea por escena, cifras clave, sin repetir lo que se ve en pantalla.
   Escenarios: 1-2 frases por índice. Donde abajo diga «8-10 min», «950-1.050 palabras» o «7:30-10:30», vale esto.
-- **Tres Shorts al día** del mismo guion y datos (`make_short.py`, mismas escenas `titulo`/`cifra`/`kpis`/`fin`, < 59 s, ~80-100 palabras):
+- **Tres Shorts al día de ~30 s** (Daniel, 12-dic-2026, tras la primera semana de datos: los Shorts «¿por qué se movió X?» son los que más se ven
+  —Tesla 301 vistas— y la retención bajó al 26 %). Mismo guion y datos (`make_short.py`, escenas `titulo`/`cifra`/`kpis`/`fin`):
+  **3-4 escenas, 30-45 palabras en total (fin incluido), objetivo 25-35 s**. Cada JSON lleva `"max_s": 38`: `make_short.py` falla si pasa de ahí;
+  acorta la voz, no quites el campo. Una idea por escena, sin repetir lo que se lee en pantalla.
   | Short | Archivo | Sale (Riad) | Contenido |
   |---|---|---|---|
-  | 1 | `short.json` → `short-bolsa-<fecha>-Nabd.mp4` | 13:00 | El de siempre: índices y tres puntos. |
-  | 2 «سهم اليوم» | `short-2.json` → `short-2-bolsa-<fecha>-Nabd.mp4` | 21:00 | La acción más llamativa de las 5 (con noticia y fuente; no repetir la del Short 1 si hay otra). |
-  | 3 «مستويات اليوم» | `short-3.json` → `short-3-bolsa-<fecha>-Nabd.mp4` | 16:45 (antes de la apertura de NY, 17:30) | Resistencia, media de 200 (o 50) y soporte del S&P 500 o del Nasdaq 100 de `tecnico.py`, «محسوب»; escenarios solo como condiciones. La fecha es la del día de publicación. |
+  | 1 | `short.json` → `short-bolsa-<fecha>-Nabd.mp4` | 13:00 | Índices y el dato más fuerte del día (titulo + 1-2 escenas + fin). |
+  | 2 «لماذا تحرك السهم؟» | `short-2.json` → `short-2-bolsa-<fecha>-Nabd.mp4` | 21:00 | La acción más llamativa de las 5: por qué se movió (noticia con fuente). No repetir la del Short 1 si hay otra. |
+  | 3 «لماذا تحرك السهم؟» | `short-3.json` → `short-3-bolsa-<fecha>-Nabd.mp4` | 16:45 | **Otra** acción distinta de la del Short 2, preferiblemente en sentido contrario (si la 2 sube, una que baje). Mismo formato. La fecha en pantalla es la del día de publicación. |
+  Ya **no** se hace el Short «مستويات اليوم» (niveles técnicos): fue el que menos se vio (15-44 vistas). Los niveles siguen en el vídeo largo.
+  Título de los Shorts 2 y 3: «لماذا قفزت/هوت <empresa> <cifra>%؟ <dato o causa corta> #Shorts». La escena 1 dice el movimiento con la cifra y
+  termina en «لماذا؟»; la escena 2 da la causa con su fuente; fin corto («التقرير الكامل على قناتنا. ليست نصيحة استثمارية.»). En `titular`, el signo va en palabra («تهوي 10%», no «-10%»): el bidi lo descoloca.
   Plantilla: `ejemplo-shorts-extra/` (`short-2.json`, `short-3.json` y el bloque `shorts_extra` de `info.json`; sus cifras son solo ilustrativas:
   usa siempre las del día). `gen_meta.py` escribe `meta-short<n>-…` y los posts de TikTok/Instagram; `encolar.sh` los deja en espera con su hora.
-  Ejecuta `make_short.py` para los tres JSON (preview primero) y copia los tres Shorts a /mnt/project-files/nabd-diario/<fecha>/.
+  Ejecuta `make_short.py` para los tres JSON (preview primero, uno a uno) y copia los tres Shorts a /mnt/project-files/nabd-diario/<fecha>/.
 - **Títulos de Shorts**: gancho + cifra + pregunta o contraste, ≤ 70 caracteres más « #Shorts».
-- **Primeros segundos (datos de YouTube Analytics, 5-dic-2026):** en el diario la gente se iba a los ~14 s (2 % visto) y los Shorts se ven
-  un 39 % de media (los mejores, 58 %, abren con la cifra). Por eso: `s_title` **empieza por el gancho con la cifra más fuerte** («إنفيديا تقفز
+- **Primeros segundos (datos de YouTube Analytics, 5-dic-2026):** en el diario la gente se iba a los ~14 s (2 % visto) y los Shorts se veían
+  un 39 % de media (26 % la semana del 7-dic, con Shorts más largos) (los mejores, 58 %, abren con la cifra). Por eso: `s_title` **empieza por el gancho con la cifra más fuerte** («إنفيديا تقفز
   واحدًا وثلاثين في المئة…»), y el saludo y la fecha van después, en una frase corta («…هذا هو التقرير اليومي من نبض وول ستريت لجلسة…»). En los
   tres Shorts, la primera frase de la primera escena es el gancho con la cifra (nada de «وول ستريت، جلسة…» delante) y la pregunta del título se
   responde en la escena 1.
