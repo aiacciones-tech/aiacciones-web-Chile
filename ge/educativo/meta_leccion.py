@@ -90,6 +90,16 @@ if g.get("lineas"):   # líneas de tendencia (eingezeichnet) y su paralela, con 
             lo_, hi_ = min(lo_, *(yy + off)), max(hi_, *(yy + off))
         lo_, hi_ = min(lo_, *yy), max(hi_, *yy)
 ax.set_xlim(-1, len(V)); ax.set_ylim(lo_ * 0.98, hi_ * 1.01)
+if g.get("rsi"):   # lección del RSI: precio arriba y RSI 14 (berechnet) abajo con las zonas 70/30
+    ax.set_position([0.04, 0.22, 0.92, 0.29])
+    ar = f.add_axes([0.04, 0.03, 0.92, 0.17]); clean(ar); ar.set_xticks([]); ar.set_yticks([])
+    FA = [fv(v["t"]) for v in VEL]; a0 = FA.index(fv(V[0]["t"])); ca = np.array([v["c"] for v in VEL[:a0 + len(V)]], float); dd = np.diff(ca)
+    gg, ll = np.maximum(dd[:14], 0).mean(), np.maximum(-dd[:14], 0).mean(); rr = np.full(len(ca), np.nan); rr[14] = 100 - 100 / (1 + gg / ll)
+    for k in range(14, len(dd)):
+        gg = (gg * 13 + max(dd[k], 0)) / 14; ll = (ll * 13 + max(-dd[k], 0)) / 14; rr[k + 1] = 100 - 100 / (1 + gg / ll)
+    ar.axhspan(70, 100, color=NEG, alpha=0.15, lw=0); ar.axhspan(0, 30, color=TEAL, alpha=0.15, lw=0)
+    ar.plot(xs, rr[a0:], color=BLUE, lw=4); ar.set_xlim(-1, len(V)); ar.set_ylim(0, 100)
+    for yv in (30, 70): ar.axhline(yv, color=MUTED, lw=1.5, ls="--")
 if g.get("vol_grande"):   # lección de volumen: precio arriba, barras de volumen abajo y las destacadas en dorado
     ax.set_position([0.04, 0.20, 0.92, 0.31])
     av = f.add_axes([0.04, 0.03, 0.92, 0.16]); clean(av); av.set_xticks([]); av.set_yticks([])
