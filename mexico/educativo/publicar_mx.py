@@ -107,6 +107,24 @@ def reemplazar(D, out):
     os.rename(reg, f"{out}/ids-anterior-{n}.json"); youtube(D, out)
 
 
+def lista(D, out):
+    """Diagnóstico y arreglo de la lista: muestra las listas del canal y añade el vídeo de ids.json si falta."""
+    reg = f"{out}/ids.json"; R = json.load(open(reg)); tl = token("YT_MX_STATS_REFRESH_TOKEN")
+    L = jget(f"{API}/playlists?part=snippet,status,contentDetails&mine=true&maxResults=50", tl).get("items", [])
+    for p in L: print("lista", p["id"], p["snippet"]["title"], p["status"]["privacyStatus"], p["contentDetails"]["itemCount"])
+    pl = next((p["id"] for p in L if p["snippet"]["title"] == LISTA), None)
+    if not pl:
+        pl = jpost(f"{API}/playlists?part=snippet,status", tl, {"snippet": {"title": LISTA, "description": LISTA_DESC}, "status": {"privacyStatus": "public"}})["id"]
+    its = jget(f"{API}/playlistItems?part=contentDetails&playlistId={pl}&maxResults=50", tl).get("items", [])
+    print("en la lista:", [x["contentDetails"]["videoId"] for x in its])
+    if R["video"] not in [x["contentDetails"]["videoId"] for x in its]:
+        r = jpost(f"{API}/playlistItems?part=snippet", tl, {"snippet": {"playlistId": pl, "resourceId": {"kind": "youtube#video", "videoId": R["video"]}}}, salir=False)
+        print("insert:", json.dumps(r)[:300] if r else r)
+        its = jget(f"{API}/playlistItems?part=contentDetails&playlistId={pl}&maxResults=50", tl).get("items", [])
+    R["lista"] = f"https://www.youtube.com/playlist?list={pl}"; R["en_lista"] = R["video"] in [x["contentDetails"]["videoId"] for x in its]
+    json.dump(R, open(reg, "w"), indent=1); print(R["lista"], R["en_lista"])
+
+
 def redes(D, out):
     VJ = json.load(open(f"{D}/video.json")); B = VJ["base"]; R = json.load(open(f"{out}/ids.json"))
     if not R.get("comentario"):
@@ -131,4 +149,4 @@ def redes(D, out):
 
 
 if __name__ == "__main__":
-    {"youtube": youtube, "redes": redes, "reemplazar": reemplazar}[sys.argv[1]](os.path.abspath(sys.argv[2]), os.path.abspath(sys.argv[3]))
+    {"youtube": youtube, "redes": redes, "reemplazar": reemplazar, "lista": lista}[sys.argv[1]](os.path.abspath(sys.argv[2]), os.path.abspath(sys.argv[3]))
