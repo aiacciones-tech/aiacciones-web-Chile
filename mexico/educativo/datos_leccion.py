@@ -7,7 +7,7 @@ import json, os, sys, urllib.request, datetime as dt
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "espana", "educativo"))
 from datos_leccion import tv_velas, yahoo, UA   # mismo cliente de TradingView que la serie de España
 
-GRANDES = ["BMV:GMEXICOB", "BMV:AMXB", "BMV:WALMEX", "BMV:GFNORTEO", "BMV:FEMSAUBD", "BMV:AC"]
+GRANDES = ["BMV:GMEXICO/B", "BMV:AMX/B", "BMV:WALMEX", "BMV:GFNORTE/O", "BMV:FEMSA/UBD", "BMV:AC", "BMV:GMEXICOB", "BMV:AMXB"]
 COLS = ["name", "description", "close", "currency", "market_cap_basic", "total_shares_outstanding", "price_earnings_ttm",
         "enterprise_value_ebitda_ttm", "dividends_yield_current", "Perf.YTD", "Perf.Y"]
 
