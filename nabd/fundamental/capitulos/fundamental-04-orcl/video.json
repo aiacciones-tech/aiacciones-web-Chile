@@ -1,0 +1,15 @@
+{
+ "base": "fundamental-04-orcl",
+ "capitulo_n": 4,
+ "simbolo": "NYSE:ORCL",
+ "simbolos_extra": ["NASDAQ:MSFT", "NASDAQ:AAPL", "NASDAQ:AMZN", "NASDAQ:GOOGL", "NASDAQ:META"],
+ "documentos": [
+  {"id": "fy27-q1-nota", "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Announces-Q1-Results-Driven-by-Triple-Digit-Growth-in-Cloud-Infrastructure-Revenues/default.aspx"},
+  {"id": "fy26-q4-nota", "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Announces-Record-Q4-and-FY-2026-Results-Driven-by-Cloud-Infrastructure--Cloud-Applications/default.aspx"}
+ ],
+ "ticker": "ORCL",
+ "nombre": "أوراكل",
+ "tema": "الديون والرافعة المالية",
+ "publicar": "2026-12-12",
+ "escenas": []
+}
