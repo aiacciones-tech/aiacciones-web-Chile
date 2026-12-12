@@ -1,0 +1,35 @@
+# Voz Azure (de-DE-ConradNeural) de los vídeos especiales/exprés de Wall Street auf Deutsch (ge/especial/<carpeta>/video.json).
+# Se lanza al subir ese video.json a una rama claude/**. Deja un wav por frase en <carpeta>/ de la rama voz-ge-especial (sin historial).
+# make_especial.py los usa con VOZ_DIR=<clon>/<carpeta>. Mismos secretos que voz-GE.yml.
+name: Voz Azure de los especiales (Wall Street auf Deutsch)
+on:
+  push:
+    branches: ["claude/**"]
+    paths: ["ge/especial/*/video.json"]
+  workflow_dispatch:
+    inputs:
+      carpeta:
+        description: "carpeta de ge/especial/ (vacío = la más reciente)"
+        default: ""
+permissions:
+  contents: write
+concurrency: voz-ge-especial
+jobs:
+  voz:
+    runs-on: ubuntu-latest
+    env:
+      AZURE_SPEECH_KEY: ${{ secrets.AZURE_SPEECH_KEY_GE }}
+      AZURE_SPEECH_REGION: ${{ secrets.AZURE_SPEECH_REGION_GE || 'germanywestcentral' }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Generar la voz
+        run: |
+          if [ -z "$AZURE_SPEECH_KEY" ]; then echo "Falta AZURE_SPEECH_KEY_GE"; exit 1; fi
+          C="${{ inputs.carpeta }}"
+          if [ -z "$C" ]; then C=$(ls -d ge/especial/*/ | sort | tail -1 | xargs basename); fi
+          echo "carpeta $C"
+          python3 ge/diario/voz_azure.py ge/especial/$C/video.json /tmp/voz/$C
+          cd /tmp/voz && git init -q -b voz-ge-especial && git add .
+          git -c user.name="aiacciones-bot" -c user.email="aiacciones-bot@users.noreply.github.com" commit -qm "Voz Azure especial GE $C"
+          git remote add origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
+          for i in 1 2 3; do git push -qf origin voz-ge-especial && break; sleep 5; done

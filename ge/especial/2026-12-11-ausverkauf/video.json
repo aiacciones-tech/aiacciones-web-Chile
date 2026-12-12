@@ -1,0 +1,252 @@
+{
+ "fecha": "2026-12-11",
+ "sesion": "2026-12-10",
+ "out": "express-ausverkauf-2026-12-11-GE.mp4",
+ "voz": {
+  "s_gancho": "Der S&P 500 fiel am Donnerstag um 2,9 Prozent, der Dow Jones um fast 1.600 Punkte. In Frankfurt verlor der DAX 1,4 Prozent, und der Euro gab zum Dollar gut ein Prozent nach. Warum uns das in Europa trifft, und vier Wege, wie Anleger ihr Depot absichern können.",
+  "s_k1": "Die Auslöser: Die US-Inflation lag im November laut AP bei 3,7 Prozent. Die Fed hatte am Mittwoch die Zinsen erhöht und signalisiert für 2027 zwei weitere Schritte. Dazu kamen Zweifel an der KI: Nvidia minus 5,5 Prozent. Kanal eins: Zinsen und Geldströme. Im DAX traf es Software und Finanzwerte: SAP minus 3,4, Allianz minus 2,1 Prozent.",
+  "s_k2": "Kanal zwei: der Wechselkurs. Der Euro fiel auf rund 1,076 Dollar. Das dämpfte den Verlust für Anleger im Euroraum: In Euro gerechnet fiel der S&P 500 nur um rund 1,7 Prozent. Die Autowerte litten trotzdem: Porsche SE minus 2,9 Prozent.",
+  "s_k3": "Kanal drei: Rohstoffe und Risikobereitschaft. Der Volatilitätsindex VIX sprang um 26 Prozent, selbst Gold verlor 3,9 Prozent. BASF und Brenntag fielen um rund 3 Prozent. Versorger wie RWE und Eon schlossen dagegen im Plus.",
+  "s_m1": "Vier Wege, wie Anleger reagieren können, zur Bildung, nicht als Empfehlung. Erstens: defensive Branchen wie Versorger, Versicherer oder Basiskonsum. Ihre Umsätze hängen weniger an der Konjunktur. Am Donnerstag stiegen RWE, Eon und Münchener Rück, während 34 von 40 DAX-Werten fielen. Aber auch sie können fallen, und Umschichten kostet Gebühren und eventuell Steuern.",
+  "s_m2": "Zweitens: die Liquidität erhöhen, zum Beispiel auf 15 bis 25 Prozent des Depots, mit Tagesgeld oder einem Geldmarkt-ETF in Euro. Das dämpft Verluste und schafft Spielraum für spätere Käufe. Der Nachteil: Erholt sich der Markt, ist dieser Teil nicht dabei, und die Inflation zehrt am Geld. Welche Quote passt, hängt von Ihrer Lage ab.",
+  "s_m3": "Drittens: Dollar oder Anlagen in Dollar, etwa über Dollar-Konten, US-Aktien oder US-Staatsanleihen. In Stressphasen kann der Dollar steigen, so wie am Donnerstag. Aber das Währungsrisiko wirkt in beide Richtungen: Fällt der Dollar, verlieren Sie in Euro.",
+  "s_m4": "Viertens: Stop-Loss oder Absicherungsprodukte. Eine Stop-Loss-Order verkauft automatisch unter einer festgelegten Marke, bei Kurslücken aber oft deutlich tiefer. Short-ETFs auf den DAX oder Put-Optionen steigen, wenn der Markt fällt. Sie kosten Geld, Short-ETFs verlieren in Seitwärtsphasen an Wert, und Hebelprodukte können zum Totalverlust führen.",
+  "s_error": "Der größte Fehler: alles in der Panik verkaufen. Wer am schwächsten Tag aussteigt, verpasst oft die Erholung. Zur Einordnung: Trotz des Einbruchs liegt der S&P 500 seit Jahresbeginn noch rund 3 Prozent im Plus, rund 10 Prozent unter seinem Rekordhoch vom Oktober.",
+  "s_fin": "Und jetzt Sie: Wie hoch ist Ihre Liquidität heute, und welche Aktie hält sich für Sie am stärksten? Schreiben Sie es in die Kommentare. Dieses Video dient nur der Bildung und ist keine Anlageberatung."
+ },
+ "datos": {
+  "fecha_txt": "11. Dezember 2026",
+  "spx_txt": "−2,91 %",
+  "dax_txt": "−1,43 %",
+  "gancho": [
+   [
+    "−2,91 %",
+    "S&P 500 · 7.046,57 Punkte",
+    "neg"
+   ],
+   [
+    "−3,13 %",
+    "Dow Jones · −1.586,58 Punkte",
+    "neg"
+   ],
+   [
+    "−3,25 %",
+    "Nasdaq 100 · 25.980,12 Punkte",
+    "neg"
+   ],
+   [
+    "−1,43 %",
+    "DAX · 25.605,05 Punkte",
+    "neg"
+   ],
+   [
+    "≈ 1,076 $",
+    "Euro: −1,2 % zum Dollar (berechnet)",
+    "neg"
+   ],
+   [
+    "+26,5 %",
+    "Volatilitätsindex VIX · 26,22",
+    "gold"
+   ]
+  ],
+  "fuente_gancho": "Quellen: TradingView (Schlusskurse vom 10.12.2026: New York 22:00 Uhr, Xetra 17:30 Uhr deutscher Zeit); AP (10.12.2026). EUR/USD: Schluss am 10.12. aus TradingView-Daten berechnet. Alle Werte: Handelstag Donnerstag, 10. Dezember 2026.",
+  "k1": {
+   "kpis": [
+    [
+     "3,7 %",
+     "US-Inflation Nov. (AP)",
+     "neg"
+    ],
+    [
+     "4,00–4,25 %",
+     "Fed-Leitzins seit 9.12.",
+     "gold"
+    ],
+    [
+     "−5,5 %",
+     "Nvidia (AP)",
+     "neg"
+    ]
+   ],
+   "barras": [
+    [
+     "SAP",
+     -3.43
+    ],
+    [
+     "Allianz",
+     -2.08
+    ],
+    [
+     "Deutsche Bank",
+     -1.74
+    ]
+   ],
+   "titulo_barras": "DAX-Werte am 10.12.",
+   "fuente": "Quellen: AP (Inflation, Nvidia, 10.12.2026); CNBC und Yahoo Finance (Fed-Entscheid 9.12.: +0,25 Prozentpunkte, Projektionen mit zwei weiteren Erhöhungen 2027); TradingView (Schlusskurse vom 10.12.2026: New York 22:00 Uhr, Xetra 17:30 Uhr deutscher Zeit)."
+  },
+  "k2": {
+   "kpis": [
+    [
+     "≈ 1,076 $",
+     "EUR/USD (−1,2 %, berechnet)",
+     "neg"
+    ],
+    [
+     "+1,06 %",
+     "US-Dollar-Index DXY",
+     "teal"
+    ]
+   ],
+   "barras": [
+    [
+     "S&P 500 in Dollar",
+     -2.91
+    ],
+    [
+     "S&P 500 in Euro (berechnet)",
+     -1.75
+    ],
+    [
+     "Porsche SE",
+     -2.88
+    ],
+    [
+     "Volkswagen",
+     -2.04
+    ]
+   ],
+   "titulo_barras": "Donnerstag, 10.12.",
+   "fuente": "Quellen: TradingView (Schlusskurse vom 10.12.2026: New York 22:00 Uhr, Xetra 17:30 Uhr deutscher Zeit). S&P 500 in Euro und EUR/USD-Schluss: berechnet aus TradingView-Daten (EUR/USD 1,0892 am 9.12. → ca. 1,0763 am 10.12.)."
+  },
+  "k3": {
+   "kpis": [
+    [
+     "+26,5 %",
+     "VIX · 26,22",
+     "gold"
+    ],
+    [
+     "−3,9 %",
+     "Gold · 3.682 $",
+     "neg"
+    ],
+    [
+     "−1,2 %",
+     "Öl WTI · 81,39 $",
+     "neg"
+    ]
+   ],
+   "barras": [
+    [
+     "Brenntag",
+     -3.42
+    ],
+    [
+     "BASF",
+     -2.95
+    ],
+    [
+     "RWE",
+     0.44
+    ],
+    [
+     "Eon",
+     0.31
+    ]
+   ],
+   "titulo_barras": "DAX-Werte am 10.12.",
+   "fuente": "Quellen: TradingView (Schlusskurse vom 10.12.2026: New York 22:00 Uhr, Xetra 17:30 Uhr deutscher Zeit)."
+  },
+  "m1": {
+   "titulo": "Defensive Branchen",
+   "como": [
+    "Versorger, Versicherer, Basiskonsum",
+    "Umsätze hängen weniger an der Konjunktur",
+    "Ziel: geringere Schwankungen im Depot"
+   ],
+   "dato_lab": "Donnerstag im DAX",
+   "dato": "34 von 40 Werten im Minus",
+   "dato_nota": "Im Plus u. a.: RWE +0,44 %, Münchener Rück +0,38 %, Eon +0,31 %",
+   "riesgos": [
+    "Auch defensive Aktien können fallen",
+    "Umschichten kostet Gebühren und eventuell Steuern",
+    "Weniger Chancen, wenn der Markt wieder steigt"
+   ],
+   "fuente": "Quelle: TradingView (Schlusskurse vom 10.12.2026: New York 22:00 Uhr, Xetra 17:30 Uhr deutscher Zeit). Beispiele zur Bildung, keine Empfehlung."
+  },
+  "m2": {
+   "titulo": "Liquidität erhöhen",
+   "como": [
+    "Beispiel: 15–25 % des Depots als Liquidität",
+    "Tagesgeldkonto oder Geldmarkt-ETF in Euro",
+    "Spielraum für spätere Käufe"
+   ],
+   "dato_lab": "Rechenbeispiel: Depot von 10.000 €",
+   "dato": "1.500–2.500 € Liquidität",
+   "dato_nota": "15 bis 25 Prozent (berechnet). Welche Quote passt, hängt von Ihrer Lage ab.",
+   "riesgos": [
+    "Bei einer Erholung ist dieser Teil nicht investiert",
+    "Die Inflation zehrt an der Kaufkraft",
+    "Einlagensicherung in der EU: 100.000 € je Bank und Kunde"
+   ],
+   "fuente": "Einlagensicherung: EU-Richtlinie 2014/49/EU. Rechenbeispiel zur Bildung, keine Empfehlung."
+  },
+  "m3": {
+   "titulo": "Dollar und Dollar-Anlagen",
+   "como": [
+    "Dollar-Konto, US-Aktien oder US-Staatsanleihen",
+    "In Stressphasen kann der Dollar steigen",
+    "Puffer für Anleger, die in Euro rechnen"
+   ],
+   "dato_lab": "S&P 500 am Donnerstag",
+   "dato": "−2,9 % in $  ·  −1,7 % in €",
+   "dato_nota": "In Euro: berechnet mit EUR/USD (TradingView-Daten)",
+   "riesgos": [
+    "Währungsrisiko wirkt in beide Richtungen",
+    "Fällt der Dollar, verlieren Sie in Euro",
+    "US-Dividenden: 15 % Quellensteuer"
+   ],
+   "fuente": "Quellen: TradingView (Schlusskurse vom 10.12.2026: New York 22:00 Uhr, Xetra 17:30 Uhr deutscher Zeit); Quellensteuer: DBA Deutschland–USA. Zur Bildung, keine Empfehlung."
+  },
+  "m4": {
+   "titulo": "Stop-Loss, Short-ETFs und Puts",
+   "como": [
+    "Stop-Loss: automatischer Verkauf unter einer Marke",
+    "Short-ETF auf den DAX: steigt, wenn der DAX fällt",
+    "Put-Option: Recht, zu einem festen Preis zu verkaufen"
+   ],
+   "dato_lab": "Zur Einordnung",
+   "dato": "Absicherung kostet Geld",
+   "dato_nota": "Ordergebühren, Optionsprämien, laufende Kosten der ETFs",
+   "riesgos": [
+    "Bei Kurslücken greift der Stop oft deutlich tiefer",
+    "Short-ETFs: tägliche Neugewichtung, Verluste in Seitwärtsphasen",
+    "Hebelprodukte: Risiko bis zum Totalverlust"
+   ],
+   "fuente": "Komplexe Produkte: Informieren Sie sich im Basisinformationsblatt (PRIIP-KID). Zur Bildung, keine Empfehlung."
+  },
+  "error": {
+   "kpis": [
+    [
+     "+2,9 %",
+     "S&P 500 seit Jahresbeginn",
+     "teal"
+    ],
+    [
+     "−10,2 %",
+     "unter dem Rekordhoch vom 6.10. (berechnet)",
+     "neg"
+    ],
+    [
+     "−2,91 %",
+     "Verlust am Donnerstag",
+     "neg"
+    ]
+   ],
+   "fuente": "Quellen: TradingView (Schlusskurse vom 10.12.2026: New York 22:00 Uhr, Xetra 17:30 Uhr deutscher Zeit); Abstand zum Hoch berechnet (Rekordhoch 7.844,52 Punkte im Handelsverlauf am 6.10.2026)."
+  },
+  "fuentes_fin": "TradingView, AP, CNBC, Yahoo Finance (10./11.12.2026)"
+ }
+}
