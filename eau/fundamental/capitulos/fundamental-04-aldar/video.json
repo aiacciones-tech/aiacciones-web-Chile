@@ -1,0 +1,18 @@
+{
+ "base": "fundamental-04-aldar",
+ "capitulo_n": 4,
+ "simbolo": "ADX:ALDAR",
+ "simbolos_extra": ["DFM:EMAAR", "ADX:EAND"],
+ "documentos": [
+  {"id": "fs-2025", "url": "https://vazeno.files.cmp.optimizely.com/download/assets/English+Signed+FS+31+Dec+2025+-+Aldar+Properties+PJSC.pdf/e43590c2057c11f1a79112e4b9ceac52"},
+  {"id": "er-fy25", "url": "https://vazeno.files.cmp.optimizely.com/download/assets/260209+Aldar+Q4FY25+Earnings+Press+Release+EN+-+FINAL.pdf/025d6868057811f184ee1a6b79e97698"},
+  {"id": "h1-2026", "url": "https://apigateway.adx.ae/adx/cdn/1.0/content/download/5223228"},
+  {"id": "adx-5836097", "url": "https://apigateway.adx.ae/adx/cdn/1.0/content/download/5836097"},
+  {"id": "pr-9m26", "url": "https://www.aldar.com/en/news-and-media/aldar-delivers-robust-q3-performance-with-net-profit-rising-19-to-aed-7-1-billion-in-first-nine-months-of-2026"}
+ ],
+ "ticker": "ADX: ALDAR",
+ "nombre": "الدار العقارية",
+ "tema": "الديون والرافعة المالية",
+ "publicar": "2026-12-12",
+ "escenas": []
+}
