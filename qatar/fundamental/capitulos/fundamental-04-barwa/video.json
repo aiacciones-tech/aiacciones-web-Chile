@@ -4,9 +4,9 @@
  "simbolo": "QSE:BRES",
  "simbolos_extra": ["QSE:UDCD"],
  "documentos": [
-  {"id": "ar-25", "url": "https://www.barwa.com.qa/AnnualReports/BRE-Annual Report 2025-ENG.pdf"},
-  {"id": "ip-q425", "url": "https://www.barwa.com.qa/AnnualReports/Barwa Investor Presentation-Q4-2025.pdf"},
-  {"id": "cc-q425", "url": "https://www.barwa.com.qa/AnnualReports/Barwa Investors Conference Call Q4 2025.pdf"},
+  {"id": "ar-25", "url": "https://www.barwa.com.qa/AnnualReports/BRE-Annual%20Report%202025-ENG.pdf"},
+  {"id": "ip-q425", "url": "https://www.barwa.com.qa/AnnualReports/Barwa%20Investor%20Presentation-Q4-2025.pdf"},
+  {"id": "cc-q425", "url": "https://www.barwa.com.qa/AnnualReports/Barwa%20Investors%20Conference%20Call%20Q4%202025.pdf"},
   {"id": "gt-9m26", "url": "https://www.gulf-times.com/article/736781/business/barwa-announces-nine-month-net-profit-of-qr588mn"},
   {"id": "pen-9m26", "url": "http://thepeninsulaqatar.com/article/27/10/2026/barwa-real-estate-posts-net-profit-of-qr588m-for-nine-months"},
   {"id": "qna-fy25", "url": "https://qna.org.qa/en/News-Area/News/2026-2/9/barwa-real-estate-company-achieves-qr-12-billion-net-profits-in-2025"}
