@@ -52,7 +52,8 @@ def s_grafico(e, t):
     T(f, XR, 0.722, f"{VJ['nombre']} ({VJ['ticker']}) · شموع يومية · {VEL['series'][VJ['simbolo']].get('fuente', 'TradingView')}", MUTED, 22)
     d0 = g.get("desde", "0"); d1 = g.get("hasta", VJ["ultima_vela"])
     V = [v for v in VELAS if d0 <= fecha_v(v["t"]).isoformat() <= d1]; n = len(V)
-    ax = f.add_axes([0.10, 0.38, 0.78, 0.32]); clean(ax)
+    vol_s = g.get("vol_grande")  # lección de volumen: barras de volumen bajo las velas
+    ax = f.add_axes([0.10, 0.475, 0.78, 0.225] if vol_s else [0.10, 0.38, 0.78, 0.32]); clean(ax)
     o = np.array([v["o"] for v in V]); hi = np.array([v["h"] for v in V]); lo = np.array([v["l"] for v in V]); c = np.array([v["c"] for v in V])
     up = c >= o; xs = np.arange(n); rev = max(2, int(n * ease(t * 1.3)))
     ymin, ymax = lo.min(), hi.max()
@@ -97,7 +98,16 @@ def s_grafico(e, t):
     for j, v in enumerate(V):
         d = fecha_v(v["t"])
         if d.month != prev: tk.append((j, ar(MESES[d.month - 1]))); prev = d.month
-    step = max(1, len(tk) // 4); ax.set_xticks([p[0] for p in tk[::step]], [p[1] for p in tk[::step]])
+    step = max(1, len(tk) // 4); ax.set_xticks([p[0] for p in tk[::step]], [p[1] for p in tk[::step]] if not vol_s else [])
+    if vol_s:
+        av = f.add_axes([0.10, 0.38, 0.78, 0.085]); clean(av)
+        vv = np.array([v["v"] or 0 for v in V]) / 1e6; tope = g.get("vol_tope") or vv.max() * 1.1
+        av.bar(xs[:rev], np.minimum(vv, tope * 0.97)[:rev], color=cc_[:rev], width=0.7, alpha=0.75); av.set_xlim(ax.get_xlim()); av.set_ylim(0, tope); av.set_yticks([])
+        if g.get("vol_media"):
+            i0 = next(k for k, v in enumerate(VELAS) if v["t"] == V[0]["t"])
+            av.plot(xs[:rev], (sma([v["v"] or 0 for v in VELAS], g["vol_media"])[i0:i0 + n] / 1e6)[:rev], color=GOLD, lw=3)
+        av.set_xticks([p[0] for p in tk[::step]], [p[1] for p in tk[::step]]); av.tick_params(labelsize=22)
+        av.text(0.0, 0.95, ar("حجم التداول"), transform=av.transAxes, color=MUTED, fontsize=22, weight="bold", ha="left", va="top")
     return with_logo(to_arr(f), LG, x=80, y=150)
 
 
