@@ -16,7 +16,23 @@
    "tipo": "portada",
    "capitulo": "Introducción",
    "sub": "Las zonas donde el precio se ha frenado una y otra vez",
-   "voz": "Hola, soy Mateo, presentador con IA de AI Acciones México. Un soporte es una zona de precio donde las caídas se han frenado varias veces; una resistencia, una zona donde se han frenado las subidas. Por ejemplo, en 2026 la acción de Grupo México rebotó cuatro veces entre 182 y 186 pesos. Bienvenido a «Bolsa explicada fácil», la nueva serie del canal. Cada domingo, un concepto, alternando análisis técnico y fundamental, siempre con Grupo México: la empresa más grande de la Bolsa Mexicana, con un valor de mercado de unos 1.56 billones de pesos. Hoy, lo más básico del gráfico. Es contenido educativo, no una recomendación de inversión."
+   "voz": "Hola, soy Mateo, presentador con IA de AI Acciones México. Un soporte es una zona de precio donde las caídas se han frenado varias veces; una resistencia, una zona donde se han frenado las subidas. Por ejemplo, en 2026 la acción de Grupo México rebotó cuatro veces entre 182 y 186 pesos. Bienvenido a «Bolsa explicada fácil», la nueva serie del canal. Cada domingo, un concepto, alternando análisis técnico y fundamental, siempre con Grupo México: la empresa más grande de la Bolsa Mexicana, con un valor de mercado de unos 1.56 billones de pesos. Hoy, lo más básico del gráfico. Es contenido educativo, no una recomendación de inversión.",
+   "foto": "asarco-mission-tajo-2.jpg"
+  },
+  {
+   "id": "empresa",
+   "tipo": "foto",
+   "capitulo": "La empresa del ejemplo",
+   "foto": "asarco-mission-tajo.jpg",
+   "kicker": "La empresa del ejemplo",
+   "titulo": "Grupo México: cobre y trenes",
+   "datos": [
+    "Minería: Southern Copper (México y Perú) y Asarco (EE. UU.)",
+    "Transporte: trenes de carga de Ferromex",
+    "Infraestructura: construcción y energía",
+    "La mayor de la BMV: ≈1.56 billones de pesos"
+   ],
+   "voz": "Antes de empezar, conozcamos a la empresa. Grupo México es, sobre todo, cobre: lo extrae en México, Perú y Estados Unidos, con filiales como Southern Copper y Asarco. Además mueve mercancías por tren con Ferromex y tiene una división de infraestructura. En la imagen, una mina de Asarco en Arizona."
   },
   {
    "id": "que_es",
@@ -310,7 +326,8 @@
     "Una zona rota puede cambiar de papel"
    ],
    "siguiente": "cómo leer un reporte trimestral (análisis fundamental)",
-   "voz": "En resumen: un soporte es una zona donde las caídas se han frenado y una resistencia, una zona donde se han frenado las subidas. Son franjas, pueden perforarse y, cuando se rompen, pueden cambiar de papel. Por cierto, los datos de estos gráficos salen de TradingView; el enlace está en la descripción y es un enlace de afiliado. El próximo domingo pasamos al análisis fundamental: cómo leer un reporte trimestral, con los resultados del tercer trimestre de Grupo México. Contenido educativo; no es una recomendación de inversión."
+   "voz": "En resumen: un soporte es una zona donde las caídas se han frenado y una resistencia, una zona donde se han frenado las subidas. Son franjas, pueden perforarse y, cuando se rompen, pueden cambiar de papel. Por cierto, los datos de estos gráficos salen de TradingView; el enlace está en la descripción y es un enlace de afiliado. El próximo domingo pasamos al análisis fundamental: cómo leer un reporte trimestral, con los resultados del tercer trimestre de Grupo México. Contenido educativo; no es una recomendación de inversión.",
+   "foto": "ferromex-4051.jpg"
   }
  ],
  "short": [
@@ -318,7 +335,8 @@
    "id": "s_titulo",
    "tipo": "titulo",
    "pregunta": "¿Qué es un soporte?",
-   "voz": "Soy Mateo, presentador con IA de AI Acciones México. Grupo México rebotó cuatro veces este año entre 182 y 186 pesos. ¿Qué es un soporte? Te lo explico en un minuto."
+   "voz": "Soy Mateo, presentador con IA de AI Acciones México. Grupo México rebotó cuatro veces este año entre 182 y 186 pesos. ¿Qué es un soporte? Te lo explico en un minuto.",
+   "foto": "asarco-mission-camion.jpg"
   },
   {
    "id": "s_suelo",
@@ -379,17 +397,5 @@
   "grafico": "suelo"
  },
  "portada_txt": "Con el gráfico real de Grupo México, la mayor empresa de la Bolsa Mexicana",
- "publicar_utc": "2026-12-13T16:00:00Z",
- "fotos_buscar": [
-  "Grupo México",
-  "Buenavista del Cobre Cananea mine",
-  "La Caridad mine Nacozari",
-  "Ferromex train",
-  "Cananea copper mine",
-  "Asarco Mission mine",
-  "Southern Copper Toquepala",
-  "copper cathodes",
-  "Ferromex locomotive",
-  "open pit copper mine Sonora"
- ]
+ "publicar_utc": "2026-12-13T16:00:00Z"
 }

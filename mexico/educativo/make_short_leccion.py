@@ -23,7 +23,7 @@ SER = VEL["series"][VJ["simbolo"]]
 VELAS = [v for v in SER["velas"] if not VJ.get("ultima_vela") or fecha_v(v["t"]).isoformat() <= VJ["ultima_vela"]]
 FECHAS = [fecha_v(v["t"]).isoformat() for v in VELAS]; IND = indicadores(VELAS)
 DEC = VJ.get("decimales", 2); XL = 0.08
-LG = load_logo(260)
+LG = load_logo(190)
 
 
 def T(f, x, y, s, c=FG, fs=30, w="normal", ha="left", **k):
@@ -43,11 +43,15 @@ def s_titulo(e, t):
     f.patches.append(plt.Rectangle((0, 0.64), 1.0, 0.13, transform=f.transFigure, color=ACC, alpha=a, figure=f))
     tema = e.get("tema", VJ["tema"])   # título corto opcional para el Short
     T(f, XL, 0.705, tema, BG, 80 if len(tema) <= 14 else 62, "bold", va="center", alpha=a)
-    T(f, XL, 0.575, e.get("sub", "") if FIJO else f"Con el gráfico real de {VJ['nombre']}", FG, 44, "bold", alpha=ease((t - 0.15) / 0.5))
-    if e.get("pregunta"): T(f, XL, 0.48, e["pregunta"], ACC2, 50, "bold", alpha=ease((t - 0.3) / 0.5))
+    T(f, XL, 0.60, "\n".join(partir(e.get("sub", "") if FIJO else f"Con el gráfico real de {VJ['nombre']}", 30)), FG, 42, "bold", alpha=ease((t - 0.15) / 0.5), va="top", linespacing=1.15)
+    if e.get("pregunta"): T(f, XL, 0.455, e["pregunta"], ACC2, 50, "bold", alpha=ease((t - 0.3) / 0.5))
     T(f, XL, 0.39, "Contenido educativo, no es recomendación", MUTED, 32, "bold", alpha=ease((t - 0.4) / 0.5))
     T(f, XL, 0.33, "Mateo · presentador con IA", ACC2, 34, "bold", alpha=ease((t - 0.45) / 0.5))
-    return with_logo(to_arr(f), LG, x=(W - 260) // 2, y=150)
+    if e.get("foto"):   # fondo con foto de la empresa (licencia libre), muy oscurecida, con su crédito
+        T(f, 0.5, 0.215, credito(e["foto"]), MUTED, 16, ha="center", style="italic")
+        f.patch.set_alpha(0); f.canvas.draw(); ov = np.asarray(f.canvas.buffer_rgba()).copy(); plt.close(f)
+        return with_logo(pegar(foto_arr(e["foto"], W, H, 0.78).astype(np.uint8), ov, 0, 0), LG, x=(W - 190) // 2, y=110)
+    return with_logo(to_arr(f), LG, x=(W - 190) // 2, y=110)
 
 
 def s_grafico(e, t):
@@ -103,7 +107,7 @@ def s_fin(e, t):
           "Hecho con herramientas de inteligencia artificial.") if FIJO else ("Contenido educativo, no es una recomendación de inversión. "
           "El análisis técnico describe el pasado y no predice el futuro. Voz sintética de Mateo, presentador con IA.")
     T(f, XL, 0.48, "\n".join(partir(av, 46)), MUTED, 26, alpha=a, linespacing=1.5, va="top")
-    return with_logo(to_arr(f), LG, x=(W - 260) // 2, y=150)
+    return with_logo(to_arr(f), LG, x=(W - 190) // 2, y=110)
 
 
 def _n(e):

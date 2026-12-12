@@ -160,10 +160,10 @@ def s_ranking(i, e, t):
     return to_arr(f)
 
 
-def sobre_foto(f, e, osc=0.80):
+def sobre_foto(f, e, osc=0.80, y_cred=0.115):
     """Si la escena lleva "foto", el fondo es esa foto muy oscurecida (con su crédito); si no, el fondo liso de siempre."""
     if not e.get("foto"): return to_arr(f)
-    T(f, 0.97, 0.115, credito(e["foto"]), MUTED, 13, ha="right", style="italic")
+    T(f, 0.97 if y_cred < 0.5 else XL, y_cred, credito(e["foto"]), MUTED, 13, ha="right" if y_cred < 0.5 else "left", style="italic")
     f.patch.set_alpha(0); f.canvas.draw(); ov = np.asarray(f.canvas.buffer_rgba()).copy(); plt.close(f)
     return pegar(foto_arr(e["foto"], W, H, osc, e.get("enfoque", 0.5)).astype(np.uint8), ov, 0, 0)
 
@@ -374,7 +374,7 @@ def s_fin(i, e, t):
              "Las rentabilidades pasadas no garantizan las futuras. Guion, gráficos y locución (voz sintética de Mateo, presentador con IA) "
              "generados con herramientas de inteligencia artificial.")
     T(f, XL, 0.355, wrap(aviso, 175), MUTED, 15, linespacing=1.5, alpha=a, va="top")
-    return with_logo(sobre_foto(f, e, 0.86), LGB, x=W - 180 - 80, y=40)
+    return with_logo(sobre_foto(f, e, 0.86, 0.965), LGB, x=W - 180 - 80, y=40)
 
 
 def s_foto(i, e, t):
