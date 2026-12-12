@@ -1,0 +1,29 @@
+{
+ "slug": "lesson-ta-04-acwa",
+ "videoId": "3dbSPwaYUOA",
+ "que": "ambos",
+ "variantes": {
+  "A": {
+   "estilo": "serie",
+   "titulo": "حجم التداول ببساطة: شرح على سهم أكوا | التحليل الفني ببساطة، الحلقة 4"
+  },
+  "B": {
+   "estilo": "pregunta",
+   "titulo": "ماذا يخبرك حجم التداول؟ شرح عملي على سهم أكوا"
+  }
+ },
+ "orden": "BA",
+ "inicio": "2026-12-11",
+ "mostrada": "B",
+ "cambios": [
+  {
+   "variante": "A",
+   "utc": "2026-12-12T07:53:02+00:00"
+  },
+  {
+   "variante": "B",
+   "utc": "2026-12-12T23:59:24+00:00"
+  }
+ ],
+ "dias": []
+}
