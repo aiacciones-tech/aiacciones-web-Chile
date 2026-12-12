@@ -7,8 +7,8 @@
  "lecciones": [
   {"folge": 1, "tema": "الدعم والمقاومة", "es": "Soportes y resistencias", "accion": "ALBH ألمنيوم البحرين (ألبا): elegida por Daniel el 20-nov-2026 (NBB es la mayor, pero su historial en Mubasher acaba el 5-ene-2026)", "base": "ta-01-alba", "carpeta": "lessons/ta-01-alba-bahrain", "fecha": "2026-11-28", "estado": "publicada", "videoId": "K6n7HkE_gi8", "shortId": "jVHoBXxfh7Y"},
   {"folge": 2, "tema": "المتوسطات المتحركة", "es": "Medias móviles (50 y 200 sesiones)", "sugerida": "ALBH ألمنيوم البحرين (ألبا)", "fecha": "2026-12-05", "estado": "publicada", "accion": "ALBH ألمنيوم البحرين (ألبا)", "base": "ta-02-alba", "carpeta": "lessons/ta-02-alba-bahrain", "videoId": "O716PKTGq0E", "shortId": "h_DiGhtZMbI"},
-  {"folge": 3, "tema": "خطوط الاتجاه والقنوات السعرية", "es": "Líneas de tendencia y canales", "sugerida": "BBK بنك البحرين والكويت", "fecha": "2026-12-12", "estado": "pendiente"},
-  {"folge": 4, "tema": "حجم التداول", "es": "Volumen", "sugerida": "GFH (la más negociada de la bolsa)", "fecha": "2026-12-19", "estado": "pendiente"},
+  {"folge": 3, "tema": "خطوط الاتجاه والقنوات السعرية", "es": "Líneas de tendencia y canales", "sugerida": "BBK بنك البحرين والكويت", "fecha": "2026-12-12", "estado": "publicada", "accion": "BBK بنك البحرين والكويت", "base": "ta-03-bbk", "carpeta": "lessons/ta-03-bbk-bahrain", "videoId": "d7AwMFTXpUY", "shortId": "trIAYrpLOVQ"},
+  {"folge": 4, "tema": "حجم التداول", "es": "Volumen", "sugerida": "GFH (la más negociada de la bolsa)", "nota": "El archivo de velas de GFH en Mubasher acaba el 4-ene-2026: elegir otra acción bahreiní con datos al día", "fecha": "2026-12-19", "estado": "pendiente"},
   {"folge": 5, "tema": "مؤشر القوة النسبية RSI", "es": "RSI", "sugerida": "BEYON بيون", "fecha": "2026-12-26", "estado": "pendiente"},
   {"folge": 6, "tema": "مؤشر الماكد MACD", "es": "MACD", "sugerida": "SALAM بنك السلام", "fecha": "2027-01-02", "estado": "pendiente"},
   {"folge": 7, "tema": "الشموع اليابانية", "es": "Velas japonesas y sus patrones", "sugerida": "UGH المتحدة الخليجية القابضة", "fecha": "2027-01-09", "estado": "pendiente"},
