@@ -8,7 +8,8 @@ import os, sys, json, numpy as np
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 from comun import *
 W, H, FPS = 1080, 1920, 30
-AUD = os.environ.get("AUD", "aud"); MAXDUR = 59.0
+AUD = os.environ.get("AUD", "aud")
+MAXDUR = 30.0  # Daniel, 12-dic-2026: Shorts de 25-30 s (la duración media era 12 s); short.json "max_dur" lo cambia solo si hace falta
 LG = load_logo(150); LGB = load_logo(260)
 XR = 0.86
 
@@ -104,9 +105,10 @@ if __name__ == "__main__":
         sys.exit()
     if cta_activa(): E[-1]["voz"] = CTA_VOZ["short"] + " " + E[-1]["voz"]
     clips = [voz(e["voz"], os.path.join(AUD, f"short_{i}.wav")) for i, e in enumerate(E)]; sr = clips[0][1]
-    LEAD, TAIL = 0.10, 0.35
+    LEAD, TAIL = 0.05, 0.25
     durs = [LEAD + len(a) / sr + TAIL for a, _ in clips]; durs[-1] += 0.4  # pantalla final corta (~5 s con su voz de una frase), plan del 5-dic-2026
     print("duración prevista", round(sum(durs), 1), [round(d, 1) for d in durs])
+    MAXDUR = float(S.get("max_dur", MAXDUR))
     if sum(durs) > MAXDUR: sys.exit(f"Short demasiado largo: {sum(durs):.1f} s (máx {MAXDUR}). Acorta la voz.")
     times, t0 = render([lambda t, e=e: frame(e, t) for e in E], durs, ([a for a, _ in clips], [LEAD] * len(E)), sr, W, H, FPS, S["out"],
                        os.path.join(AUD, "short-silent.mp4"), os.path.join(AUD, "short-full.wav"), loud=-14, ANIM=24, XF=6)
