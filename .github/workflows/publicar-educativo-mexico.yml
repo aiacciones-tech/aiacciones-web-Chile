@@ -42,7 +42,7 @@ jobs:
           guardar() { (cd _redes && git add -A && { git diff --cached --quiet || git commit -qm "Serie educativa México $C: $1"; } &&
                       for i in 1 2 3; do git pull -q --rebase origin redes-mexico 2>/dev/null; git push -q origin redes-mexico && break; sleep 5; done); }
           case "$A" in
-            youtube) python3 mexico/educativo/publicar_mx.py youtube $D $O || F=1; guardar youtube ;;
+            youtube|reemplazar) python3 mexico/educativo/publicar_mx.py $A $D $O || F=1; guardar $A ;;
             redes)
               python3 mexico/educativo/publicar_mx.py redes $D $O; guardar "carpetas de redes"
               export BUFFER_COMMIT=$(cd _redes && git rev-parse HEAD)

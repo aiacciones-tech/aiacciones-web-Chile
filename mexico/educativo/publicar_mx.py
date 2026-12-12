@@ -87,7 +87,24 @@ def youtube(D, out):
         R["lista"] = f"https://www.youtube.com/playlist?list={pl}"
     except SystemExit as e:
         R["lista"] = f"error: {e}"
+    try:   # comprobación: ¿está el vídeo en la lista?
+        its = jget(f"{API}/playlistItems?part=contentDetails&playlistId={pl}&maxResults=50", tl).get("items", [])
+        R["en_lista"] = any(x["contentDetails"]["videoId"] == vid for x in its)
+    except Exception as e:
+        R["en_lista"] = f"? {e}"
     json.dump(R, open(reg, "w"), indent=1); print(json.dumps(R, indent=1))
+
+
+def reemplazar(D, out):
+    """Borra la versión programada anterior (aún privada) del vídeo y del Short y sube la nueva."""
+    reg = f"{out}/ids.json"; R = json.load(open(reg)); tl = token("YT_MX_STATS_REFRESH_TOKEN")
+    for k in ("video", "short"):
+        st = jget(f"{API}/videos?part=status&id={R[k]}", tl).get("items", [])
+        if st and st[0]["status"]["privacyStatus"] != "private": sys.exit(f"{R[k]} ya no es privado: no se borra")
+        if st: pedir(f"{API}/videos?id={R[k]}", headers={"Authorization": f"Bearer {tl}"}, method="DELETE"); print("borrado", R[k])
+    n = 1
+    while os.path.exists(f"{out}/ids-anterior-{n}.json"): n += 1
+    os.rename(reg, f"{out}/ids-anterior-{n}.json"); youtube(D, out)
 
 
 def redes(D, out):
@@ -114,4 +131,4 @@ def redes(D, out):
 
 
 if __name__ == "__main__":
-    {"youtube": youtube, "redes": redes}[sys.argv[1]](os.path.abspath(sys.argv[2]), os.path.abspath(sys.argv[3]))
+    {"youtube": youtube, "redes": redes, "reemplazar": reemplazar}[sys.argv[1]](os.path.abspath(sys.argv[2]), os.path.abspath(sys.argv[3]))

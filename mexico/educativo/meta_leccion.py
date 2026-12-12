@@ -26,8 +26,11 @@ f"""• Datos: {I['fuentes']}. Los cálculos propios están marcados como calcul
 cta_desc = ""
 serie = (f"«{SERIE}»: cada domingo, un concepto de bolsa (un domingo análisis técnico, el siguiente análisis fundamental) explicado con {VJ['nombre']}, la mayor empresa de la Bolsa Mexicana por capitalización."
          + (f" Próximo capítulo: {fin['siguiente']}." if fin.get("siguiente") else ""))
+_FD = os.environ.get("FOTOS_DIR", os.path.join(HERE, "fotos")); _usadas = [e["foto"] for e in VJ["escenas"] + VJ.get("short", []) if e.get("foto")]
+_fj = {x["archivo"]: x for x in json.load(open(os.path.join(_FD, "fotos.json")))} if _usadas else {}
+FOTOS = ("📷 Fotos (Wikimedia Commons): " + "; ".join(dict.fromkeys(f"{_fj[u]['autor'] or 'autor en Commons'}, {_fj[u]['licencia']} ({_fj[u]['pagina']})" for u in _usadas if u in _fj)) + "\n\n") if _usadas else ""
 desc = (f"{I['resumen']}\n\n" + "\n".join("• " + c for c in fin["claves"]) + f"\n\nCapítulos\n{cap}\n\n{serie}\n\n" +
-        f"🛠️ Herramientas que usamos (enlace de afiliado): {AF}\n\n{AVISO}\n\n{I['hashtags']}\n\nSuscríbete: {CANAL}")
+        f"🛠️ Herramientas que usamos (enlace de afiliado): {AF}\n\n{FOTOS}{AVISO}\n\n{I['hashtags']}\n\nSuscríbete: {CANAL}")
 comentario = (f"📌 Capítulo {N} de «{SERIE}»: {VJ['tema'].lower()}, con {VJ['nombre']}.\n"
               f"🛠️ Las herramientas que usamos para los gráficos y los múltiplos (enlace de afiliado): {AF}\n"
               "Contenido educativo, no es una recomendación de inversión. ¿Qué concepto quieres que expliquemos en otro capítulo?")
@@ -39,7 +42,7 @@ json.dump({"title": I["titulo"], "description": desc, "tags": tags, "privacy": "
 sd = (f"{I['tiktok']}\n" + ("💬 Déjanos tu comentario y 🔔 suscríbete al canal.\n" if CTA else "") +
       f"Capítulo completo ({VJ['tema'].lower()}): {{video:{slug}}}\n"
       f"Contenido educativo, no es una recomendación de inversión. AI Acciones México no tiene posiciones en {VJ['nombre']}. "
-      f"Presenta Mateo, presentador con IA (voz sintética).\n🛠️ Herramientas (enlace de afiliado): {AF}\nSuscríbete: {CANAL}\n{I['hashtags_short']}")
+      f"Presenta Mateo, presentador con IA (voz sintética).\n🛠️ Herramientas (enlace de afiliado): {AF}\n{FOTOS.strip()}\nSuscríbete: {CANAL}\n{I['hashtags_short']}")
 assert len(I["titulo_short"]) <= 100 and len(sd) < 5000
 json.dump({"title": I["titulo_short"], "description": sd, "tags": tags[:8] + ["Shorts"], "privacy": "public", "language": "es", "categoryId": "27", "containsSyntheticMedia": True},
           open(f"{D}/meta-short-{BASE}.json", "w"), ensure_ascii=False, indent=1)
