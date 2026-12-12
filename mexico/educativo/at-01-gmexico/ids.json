@@ -1,0 +1,29 @@
+{
+ "video": "RcJ5vzzOIjs",
+ "url": "https://www.youtube.com/watch?v=RcJ5vzzOIjs",
+ "publishAt": "2026-12-13T16:00:00Z",
+ "estado_video": {
+  "uploadStatus": "uploaded",
+  "privacyStatus": "private",
+  "publishAt": "2026-12-13T16:00:00Z",
+  "license": "youtube",
+  "embeddable": true,
+  "publicStatsViewable": true,
+  "selfDeclaredMadeForKids": false,
+  "containsSyntheticMedia": true
+ },
+ "miniatura": "no (403 hasta verificar el canal por tel\u00e9fono)",
+ "short": "F4bEPJA1CPY",
+ "url_short": "https://youtube.com/shorts/F4bEPJA1CPY",
+ "estado_short": {
+  "uploadStatus": "uploaded",
+  "privacyStatus": "private",
+  "publishAt": "2026-12-13T16:00:00Z",
+  "license": "youtube",
+  "embeddable": true,
+  "publicStatsViewable": true,
+  "selfDeclaredMadeForKids": false,
+  "containsSyntheticMedia": true
+ },
+ "lista": "error: Error HTTP 409 en https://www.googleapis.com/youtube/v3/playlistItems: {\n  \"error\": {\n    \"code\": 409,\n    \"message\": \"Requested entity already exists\",\n    \"errors\": [\n      {\n        \"message\": \"Requested entity already exists\",\n        \"domain\": \"global\",\n        \"reason\": \"alreadyExists\"\n      }\n    ],\n    \"status\": \"ALREADY_EXISTS\"\n  }\n}\n"
+}
