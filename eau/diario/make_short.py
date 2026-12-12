@@ -72,7 +72,7 @@ def s_fin(e, t):
     if S.get("cta"): T(f, XR, 0.555, S["cta"][1].replace(" · ", "\n"), BLUE, 32, "bold", alpha=ease((t - 0.3) / 0.5), linespacing=1.05, va="top")
     T(f, XR, 0.43, "◀ " + e["cta"], FG, 42, "bold", alpha=ease((t - 0.2) / 0.5))
     f.text(XR, 0.385, "youtube.com/@AIStocksUAE", color=BLUE, fontsize=40, weight="bold", ha="right", alpha=ease((t - 0.2) / 0.5))
-    T(f, XR, 0.355, S["fuente"] + "\nمحتوى تعليمي وإعلامي فقط ولا يُعد نصيحة استثمارية.\nلا نملك مراكز في الأسهم المذكورة. الاستثمار ينطوي على مخاطر.\nالتحليل الفني بيانات وليس إشارات شراء أو بيع.", MUTED, 24, linespacing=1.5, alpha=a, va="top")
+    T(f, XR, 0.355, S["fuente"] + "\nمحتوى تعليمي وإعلامي فقط ولا يُعد نصيحة استثمارية.\nلا نملك مراكز في الأسهم المذكورة. الاستثمار ينطوي على مخاطر.\n" + S.get("aviso", "التحليل الفني بيانات وليس إشارات شراء أو بيع."), MUTED, 24, linespacing=1.5, alpha=a, va="top")
     return with_logo(to_arr(f), LGB, x=(W - 260) // 2, y=150)
 
 
@@ -82,7 +82,8 @@ def frame(e, t): return RX[e["tipo"]](e, t)
 
 if __name__ == "__main__":
     S = json.load(open(sys.argv[1])); E = S["escenas"]
-    m = re.search(r"\d{4}-\d{2}-\d{2}", S["out"]); S["cta"] = cta(m.group(0) if m else __import__("datetime").date.today().isoformat())
+    # "sin_cta": true → sin la llamada del diario (la serie fundamental lleva la suya en la escena fin; 12-dic-2026)
+    m = re.search(r"\d{4}-\d{2}-\d{2}", S["out"]); S["cta"] = None if S.get("sin_cta") else cta(m.group(0) if m else __import__("datetime").date.today().isoformat())
     if S["cta"]: E[-1]["voz"] = E[-1]["voz"].rstrip() + " " + S["cta"][0]
     # Conclusión primero (desde el 7-dic-2026): la primera frase del Short es la conclusión (short.json → "conclusion").
     if S.get("conclusion"): E[0]["voz"] = S["conclusion"].rstrip() + " " + E[0]["voz"]

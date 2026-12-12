@@ -187,6 +187,10 @@ def s_formula(i, e, t):
     return to_arr(f)
 
 
+# TradingView solo se nombra si alguna cifra salió de ahí (Daniel, 11-dic-2026): lo decide la fuente de las escenas.
+TV_AVISO = " ومن TradingView" if any("TradingView" in (e.get("fuente") or "") for e in ESC) or "TradingView" in VJ.get("fuente_general", "") else ""
+
+
 def s_fin(i, e, t):
     f = fig(W, H); a = ease(t / 0.5)
     T(f, XR, 0.86, f"الحلقة {VJ['capitulo_n']}: {VJ['tema']}", FG, 42, "bold", alpha=a)
@@ -197,7 +201,7 @@ def s_fin(i, e, t):
     if e.get("siguiente"): T(f, XR, 0.46, "الحلقة القادمة: " + e["siguiente"], GOLD, 26, "bold", alpha=b)
     T(f, XR, 0.41, CTA_TXT if VJ.get("_cta") else SUB_TXT, BLUE, 24, "bold", alpha=b)
     aviso = (f"إخلاء مسؤولية: محتوى تعليمي وإعلامي فقط، وليس توصية استثمارية ولا دعوة لشراء أو بيع أي سهم. {VJ['nombre']} مجرد مثال للشرح. "
-             "الأرقام من القوائم المالية الرسمية للشركة ومن TradingView، والحسابات الخاصة موضحة بعبارة «محسوب». لا نصدر أسعارًا مستهدفة. "
+             "الأرقام من القوائم المالية الرسمية للشركة" + TV_AVISO + "، والحسابات الخاصة موضحة بعبارة «محسوب». لا نصدر أسعارًا مستهدفة. "
              "لا نملك مراكز في الأسهم المذكورة. الاستثمار في الأسهم ينطوي على مخاطر. النص والرسوم والصوت (صوت اصطناعي) من إعداد أدوات الذكاء الاصطناعي.")
     T(f, XR, 0.33, wrap(aviso, 120), MUTED, 16, linespacing=1.6, alpha=a, va="top")
     return with_logo(to_arr(f), LGB, x=60, y=70)
