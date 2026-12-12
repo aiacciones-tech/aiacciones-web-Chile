@@ -172,7 +172,7 @@ def s_portada(i, e, t):
     if e.get("sub"): T(f, XL, 0.375, e["sub"], MUTED, 28, alpha=ease((t - 0.25) / 0.5))
     T(f, XL, 0.29, "Contenido educativo · no es una recomendación de inversión", ACC2, 28, "bold", alpha=ease((t - 0.35) / 0.5))
     T(f, XL, 0.21, "Mateo", FG, 34, "bold", alpha=ease((t - 0.45) / 0.5))
-    T(f, XL + 0.075, 0.21, "· presentador con IA (voz sintética)", ACC2, 28, "bold", alpha=ease((t - 0.45) / 0.5))
+    T(f, XL + 0.075, 0.21, "· presentador con IA", ACC2, 28, "bold", alpha=ease((t - 0.45) / 0.5))
     return with_logo(to_arr(f), LGB, x=W - 180 - 80, y=40)
 
 
