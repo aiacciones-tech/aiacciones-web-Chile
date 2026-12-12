@@ -160,6 +160,14 @@ def s_ranking(i, e, t):
     return to_arr(f)
 
 
+def sobre_foto(f, e, osc=0.80):
+    """Si la escena lleva "foto", el fondo es esa foto muy oscurecida (con su crédito); si no, el fondo liso de siempre."""
+    if not e.get("foto"): return to_arr(f)
+    T(f, 0.97, 0.115, credito(e["foto"]), MUTED, 13, ha="right", style="italic")
+    f.patch.set_alpha(0); f.canvas.draw(); ov = np.asarray(f.canvas.buffer_rgba()).copy(); plt.close(f)
+    return pegar(foto_arr(e["foto"], W, H, osc, e.get("enfoque", 0.5)).astype(np.uint8), ov, 0, 0)
+
+
 def s_portada(i, e, t):
     if FIJO: return s_portada_fijo(i, e, t)
     f = fig(W, H); a = ease(t / 0.6)
@@ -173,7 +181,7 @@ def s_portada(i, e, t):
     T(f, XL, 0.29, "Contenido educativo · no es una recomendación de inversión", ACC2, 28, "bold", alpha=ease((t - 0.35) / 0.5))
     T(f, XL, 0.21, "Mateo", FG, 34, "bold", alpha=ease((t - 0.45) / 0.5))
     T(f, XL + 0.075, 0.21, "· presentador con IA", ACC2, 28, "bold", alpha=ease((t - 0.45) / 0.5))
-    return with_logo(to_arr(f), LGB, x=W - 180 - 80, y=40)
+    return with_logo(sobre_foto(f, e), LGB, x=W - 180 - 80, y=40)
 
 
 def s_puntos(i, e, t):
@@ -366,12 +374,31 @@ def s_fin(i, e, t):
              "Las rentabilidades pasadas no garantizan las futuras. Guion, gráficos y locución (voz sintética de Mateo, presentador con IA) "
              "generados con herramientas de inteligencia artificial.")
     T(f, XL, 0.355, wrap(aviso, 175), MUTED, 15, linespacing=1.5, alpha=a, va="top")
-    return with_logo(to_arr(f), LGB, x=W - 180 - 80, y=40)
+    return with_logo(sobre_foto(f, e, 0.86), LGB, x=W - 180 - 80, y=40)
 
 
-TIPOS = {"portada": s_portada, "puntos": s_puntos, "esquema": s_esquema, "grafico": s_grafico, "fin": s_fin,
+def s_foto(i, e, t):
+    """Foto a pantalla completa (licencia libre) con degradado a la izquierda: kicker, título y hasta 4 datos; crédito abajo a la derecha."""
+    z = 1.0 + 0.04 * t   # ligero zoom de entrada
+    base_ = foto_arr(e["foto"], int(W * z), int(H * z), 0.0, e.get("enfoque", 0.5)); y0 = (base_.shape[0] - H) // 2; x0 = (base_.shape[1] - W) // 2
+    a_ = base_[y0:y0 + H, x0:x0 + W]
+    g = np.clip(1.15 - np.linspace(0, 1.3, W), 0.25, 0.92)[None, :, None]   # degradado oscuro a la izquierda para el texto
+    bgc = np.array([int(BG[k:k + 2], 16) for k in (1, 3, 5)], np.float32)
+    arr = (a_ * (1 - g) + bgc * g).astype(np.uint8)
+    f = plt.figure(figsize=(W / 100, H / 100), dpi=100); f.patch.set_alpha(0)
+    b = ease(t / 0.5)
+    T(f, XL, 0.80, e.get("kicker", "").upper(), ACC, 26, "bold", alpha=b)
+    T(f, XL, 0.70, wrap(e["titulo"], 34), FG, 50, "bold", alpha=b, va="top", linespacing=1.1)
+    for k, d in enumerate(e.get("datos", [])[:4]):
+        T(f, XL, 0.47 - k * 0.075, "▪ " + d, FG, 27, "bold", alpha=ease((t - 0.2 - k * 0.1) / 0.4))
+    T(f, 0.97, 0.115, credito(e["foto"]), FG, 13, ha="right", alpha=0.85, style="italic")
+    f.canvas.draw(); ov = np.asarray(f.canvas.buffer_rgba()).copy(); plt.close(f)
+    return pegar(arr, ov, 0, 0)
+
+
+TIPOS = {"foto": s_foto, "portada": s_portada, "puntos": s_puntos, "esquema": s_esquema, "grafico": s_grafico, "fin": s_fin,
          "cifras": s_cifras, "tabla": s_tabla, "barras": s_barras, "ranking": s_ranking}
-BIG = {"portada", "fin"}
+BIG = {"portada", "fin", "foto"}
 SUB = {}
 
 
@@ -411,6 +438,7 @@ def control():
     for k in ("base", "simbolo", "tema", "escenas", "info", "miniatura", "short", "ultima_vela") + (() if FIJO else ("capitulo_n", "ticker", "nombre")):
         if not VJ.get(k): err.append(f"falta {k} en video.json")
     for k, e in enumerate(ESC):
+        if e.get("tipo") == "foto" and not os.path.exists(os.path.join(os.environ.get("FOTOS_DIR", ""), e.get("foto", "-"))): err.append(f"escena {k}: falta la foto {e.get('foto')} (FOTOS_DIR)")
         if e.get("tipo") not in TIPOS: err.append(f"escena {k}: tipo desconocido {e.get('tipo')}")
         if not e.get("voz"): err.append(f"escena {k} ({e.get('id')}): sin locución")
         if e.get("tipo") == "grafico":

@@ -184,3 +184,21 @@ def render(frames, durs, clips, sr, W, H, FPS, out, silent, wav, loud=-16, ANIM=
     subprocess.run([ff, "-y", "-i", silent, "-i", wav, "-af", AF, "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-shortest", "-movflags", "+faststart", out],
                    check=True, stderr=subprocess.DEVNULL)
     return times, t0
+
+
+# ---------- fotos con licencia libre (Wikimedia Commons; fotos.json del workflow, carpeta FOTOS_DIR) ----------
+def foto_arr(archivo, W, H, oscurecer=0.0, enfoque=0.5):
+    """Foto recortada a W x H (cover), oscurecida un factor y desplazable en vertical (enfoque 0 arriba, 1 abajo)."""
+    d = os.environ.get("FOTOS_DIR", ""); im = Image.open(os.path.join(d, archivo)).convert("RGB")
+    k = max(W / im.width, H / im.height); im = im.resize((int(im.width * k) + 1, int(im.height * k) + 1), Image.LANCZOS)
+    x0 = (im.width - W) // 2; y0 = int((im.height - H) * enfoque); a = np.asarray(im.crop((x0, y0, x0 + W, y0 + H))).astype(np.float32)
+    return a * (1 - oscurecer)
+
+
+def credito(f_):
+    """Atribución corta de una foto de fotos.json: «Foto: autor · licencia · Wikimedia Commons»."""
+    import json as _j
+    d = os.environ.get("FOTOS_DIR", "")
+    for x in _j.load(open(os.path.join(d, "fotos.json"))):
+        if x.get("archivo") == f_: return f"Foto: {x['autor'] or 'autor en Wikimedia Commons'} · {x['licencia']} · Wikimedia Commons"
+    return "Foto: Wikimedia Commons"
