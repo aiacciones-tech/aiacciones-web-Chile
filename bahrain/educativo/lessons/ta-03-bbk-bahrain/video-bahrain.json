@@ -10,5 +10,10 @@
  "decimales": 3,
  "velas_n": 520,
  "escenas": [],
- "short": []
+ "short": [],
+ "simbolos_extra": [
+  "BAHRAIN:GFH",
+  "BAHRAIN:BEYON",
+  "BAHRAIN:SALAM"
+ ]
 }
