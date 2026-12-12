@@ -1,0 +1,52 @@
+# Serie educativa semanal «Bolsa explicada fácil» de AI Acciones México (mexico/educativo/): datos y voz de cada capítulo.
+# Se lanza sola al subir mexico/educativo/lecciones/<carpeta>/video.json a una rama claude/**:
+#  1) velas diarias de TradingView del "simbolo" (solo la primera vez, se congelan) y capitalización de las mayores emisoras de la BMV;
+#  2) voz de Mateo (es-MX-JorgeNeural, edge-tts) frase a frase, si ya hay locución;
+#  3) lista de canales de la cuenta de Buffer de México (para saber si LinkedIn está conectado).
+# Deja velas.json, capitalizacion.json, buffer-canales.txt y un mp3 por frase en <carpeta>/ de la rama voz-mexico-educativo.
+name: Datos y voz de la serie educativa (México)
+on:
+  push:
+    branches: ["claude/**"]
+    paths: ["mexico/educativo/lecciones/*/video.json"]
+  workflow_dispatch:
+    inputs:
+      carpetas:
+        description: "carpetas de mexico/educativo/lecciones separadas por comas; vacío = las que cambian respecto a main"
+        default: ""
+      refrescar:
+        description: "1 = volver a pedir las velas aunque ya estén congeladas"
+        default: ""
+permissions:
+  contents: write
+concurrency: voz-mexico-educativo
+jobs:
+  leccion:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Datos y voz
+        env:
+          REFRESCAR: ${{ inputs.refrescar }}
+          BUFFER_MX_TOKEN: ${{ secrets.BUFFER_MX_TOKEN }}
+        run: |
+          pip install -q websocket-client
+          pip install -q -U edge-tts
+          C="${{ inputs.carpetas }}"
+          if [ -z "$C" ]; then
+            git fetch -q --depth 1 origin main
+            C=$(git diff --name-only origin/main HEAD -- 'mexico/educativo/lecciones/*/video.json' | awk -F/ '{print $(NF-1)}' | sort -u | paste -sd, -)
+          fi
+          test -n "$C" || { echo "ninguna lección cambiada"; exit 0; }
+          case "$C" in *[!A-Za-z0-9_,-]*) echo "carpetas no válidas"; exit 1;; esac
+          R="https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
+          git clone -q --depth 1 -b voz-mexico-educativo "$R" /tmp/out 2>/dev/null || { mkdir -p /tmp/out && cd /tmp/out && git init -q -b voz-mexico-educativo && git remote add origin "$R" && cd -; }
+          for c in ${C//,/ }; do
+            echo "== $c"; D=mexico/educativo/lecciones/$c
+            python3 mexico/educativo/datos_leccion.py $D/video.json /tmp/out/$c
+            python3 mexico/educativo/voz_edge_leccion.py $D /tmp/out/$c
+          done
+          if [ -n "$BUFFER_MX_TOKEN" ]; then python3 mexico/buffer/buffer_mx.py verificar > /tmp/out/buffer-canales.txt 2>&1 || true; fi
+          cd /tmp/out && git add -A
+          git -c user.name="aiacciones-bot" -c user.email="aiacciones-bot@users.noreply.github.com" commit -qm "Serie educativa México: datos y voz $C" || exit 0
+          for i in 1 2 3; do git push -q origin HEAD:voz-mexico-educativo && break; sleep 5; git pull -q --rebase origin voz-mexico-educativo; done
