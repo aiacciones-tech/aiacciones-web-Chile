@@ -96,6 +96,10 @@ for z in g.get("zonas", []):
     ax.text(len(V) * 0.995, z["de"] if abajo else z["a"], ar(z["texto"]), color=col(z.get("color", "gold")), fontsize=26, weight="bold", ha="right", va="top" if abajo else "bottom")
 for m in MED: ax.plot(xs, m["y"], color=m["color"], lw=3.5, ls=m.get("ls", "-"))
 ax.set_xlim(-1, len(V)); ax.set_ylim(ylo, yhi)
+if g.get("vol_grande"):  # lección de volumen: barras de volumen en el tercio inferior
+    VV = np.array([v["v"] or 0 for v in V], float); tp = g.get("vol_tope", VV.max() / 1e6 * 1.1) * 1e6
+    ax.set_ylim(ylo - (yhi - ylo) * 0.55, yhi)
+    ax.bar(xs, np.minimum(VV, tp) / tp * (yhi - ylo) * 0.45, bottom=ylo - (yhi - ylo) * 0.55, color=cc, width=0.7, alpha=0.8)
 p = f"{D}/thumbnail-{BASE}-saudi.png"; f.savefig(p, dpi=100, facecolor=BG); plt.close(f)
 im = Image.open(p).convert("RGBA"); lg = Image.open(LOGO).convert("RGBA").resize((170, 170), Image.LANCZOS); im.alpha_composite(lg, (20, 150)); im.convert("RGB").save(p)
 
@@ -110,6 +114,9 @@ for z in g.get("zonas", []):
     ax.axhspan(z["de"], z["a"], color=col(z.get("color", "gold")), alpha=0.35, lw=0)
 for m in MED: ax.plot(xs, m["y"], color=m["color"], lw=3.5, ls=m.get("ls", "-"))
 ax.set_xlim(-1, len(V)); ax.set_ylim(ylo, yhi)
+if g.get("vol_grande"):
+    ax.set_ylim(ylo - (yhi - ylo) * 0.55, yhi)
+    ax.bar(xs, np.minimum(VV, tp) / tp * (yhi - ylo) * 0.45, bottom=ylo - (yhi - ylo) * 0.55, color=cc, width=0.7, alpha=0.8)
 f.text(0.96, 0.81, ar(pregunta, 22), color=GOLD, fontsize=64 if len(pregunta) <= 22 else 50, weight="bold", va="center", ha="right", linespacing=1.0)
 f.text(0.155, 0.90, ar(f"{SERIE} · {VJ['folge']}"), color=MUTED, fontsize=24, weight="bold", va="center", ha="left")
 pb = f"{D}/thumbnail-b-{BASE}-saudi.png"; f.savefig(pb, dpi=100, facecolor=BG); plt.close(f)
