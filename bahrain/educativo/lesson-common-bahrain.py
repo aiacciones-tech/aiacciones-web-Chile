@@ -138,3 +138,21 @@ def render(frames, durs, clips, sr, W, H, FPS, out, silent, wav, loud=-16, ANIM=
     subprocess.run([ff, "-y", "-i", silent, "-i", wav, "-af", AF, "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-shortest", "-movflags", "+faststart", out],
                    check=True, stderr=subprocess.DEVNULL)
     return times, t0
+
+
+def lineas_rango(velas, V, lineas):
+    """Trend and channel lines of a scene, on the candles V (a contiguous slice of velas).
+    Each line: {p1: [date, price], p2: [date, price] | paralela: <index of another line>, texto, color, desde?, hasta?, ls?}.
+    The slope is per session (candle), not per calendar day; the line is drawn from «desde» (default p1) to «hasta» (default the end)."""
+    import datetime as dt
+    fv = lambda t: dt.datetime.fromtimestamp(t, dt.timezone.utc).date().isoformat()
+    gi = {fv(v["t"]): k for k, v in enumerate(velas)}; i0 = gi[fv(V[0]["t"])]; g = np.arange(i0, i0 + len(V))
+    fechas = np.array([fv(v["t"]) for v in V]); out = []
+    for L in lineas:
+        g1, y1 = gi[L["p1"][0]], float(L["p1"][1])
+        if "paralela" in L: m = out[L["paralela"]]["m"]
+        else: m = (float(L["p2"][1]) - y1) / (gi[L["p2"][0]] - g1)
+        y = y1 + m * (g - g1)
+        y[(fechas < L.get("desde", L["p1"][0])) | (fechas > L.get("hasta", "9999"))] = np.nan
+        out.append({"m": m, "y": y, "texto": L.get("texto", ""), "color": col(L.get("color", "gold")), "ls": L.get("ls", "-")})
+    return out

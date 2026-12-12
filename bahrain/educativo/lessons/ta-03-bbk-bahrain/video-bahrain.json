@@ -1,0 +1,14 @@
+{
+ "base": "ta-03-bbk",
+ "folge": 3,
+ "simbolo": "BAHRAIN:BBK",
+ "ticker": "BBK",
+ "nombre": "بنك البحرين والكويت",
+ "nombre_corto": "بي بي كي",
+ "tema": "خطوط الاتجاه والقنوات السعرية",
+ "ultima_vela": "2026-12-10",
+ "decimales": 3,
+ "velas_n": 520,
+ "escenas": [],
+ "short": []
+}
