@@ -445,6 +445,59 @@
   ],
   "bolsa-2026-12-02": [
    "diario"
+  ],
+  "bolsa-2026-12-02-short": [
+   "shorts-diario"
+  ],
+  "bolsa-2026-12-03": [
+   "diario"
+  ],
+  "bolsa-2026-12-03-short": [
+   "shorts-diario"
+  ],
+  "fundamental-03-ooredoo": [
+   "empresa-ooredoo",
+   "fundamental"
+  ],
+  "fundamental-03-ooredoo-short": [
+   "empresa-ooredoo",
+   "fundamental"
+  ],
+  "calendario-2026-12-06-short": [
+   "calendario"
+  ],
+  "bolsa-2026-12-06-short": [
+   "shorts-diario"
+  ],
+  "accion-2026-12-06-short": [
+   "shorts-diario"
+  ],
+  "bolsa-2026-12-07-short": [
+   "shorts-diario"
+  ],
+  "accion-2026-12-07-short": [
+   "shorts-diario"
+  ],
+  "bolsa-2026-12-08-short": [
+   "shorts-diario"
+  ],
+  "accion-2026-12-08-short": [
+   "shorts-diario"
+  ],
+  "bolsa-2026-12-09-short": [
+   "shorts-diario"
+  ],
+  "accion-2026-12-09-short": [
+   "shorts-diario"
+  ],
+  "bolsa-2026-12-10": [
+   "diario"
+  ],
+  "bolsa-2026-12-10-short": [
+   "shorts-diario"
+  ],
+  "accion-2026-12-10-short": [
+   "shorts-diario"
   ]
  }
 }
