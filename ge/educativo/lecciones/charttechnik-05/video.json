@@ -1,12 +1,11 @@
 {
- "base": "charttechnik-05",
+ "base": "charttechnik-05-msft",
  "folge": 5,
- "simbolo": "NASDAQ:TSLA",
+ "simbolo": "NASDAQ:MSFT",
  "simbolos_extra": [
   "NASDAQ:NVDA",
   "NASDAQ:AMD",
   "NASDAQ:AAPL",
-  "NASDAQ:MSFT",
   "NASDAQ:AMZN",
   "NASDAQ:META",
   "NASDAQ:GOOGL",
@@ -19,13 +18,264 @@
   "NYSE:ORCL",
   "NYSE:LLY",
   "NYSE:V",
-  "NYSE:XOM"
+  "NYSE:XOM",
+  "NASDAQ:TSLA"
  ],
  "velas_n": 700,
- "ticker": "TSLA",
- "nombre": "Tesla",
+ "ticker": "MSFT",
+ "nombre": "Microsoft",
  "tema": "Der RSI",
  "ultima_vela": "2026-12-11",
  "voz": {},
- "escenas": []
+ "escenas": [
+  {
+   "id": "einstieg",
+   "tipo": "portada",
+   "capitulo": "Einstieg",
+   "sub": "Was der Relative-Stärke-Index misst und warum «überverkauft» kein Kaufsignal ist",
+   "voz": "Willkommen bei Wall Street auf Deutsch und zur fünften Folge von Charttechnik einfach erklärt. Bisher ging es um Linien im Chart und um das Volumen. Heute kommt der erste Indikator der Serie: der RSI, der Relative-Stärke-Index. Unser Hauptbeispiel ist Microsoft, für einen Sonderfall schauen wir auf AMD. Wie immer gilt: Das ist Bildung, keine Anlageberatung. Die Aktien dienen nur als Beispiel."
+  },
+  {
+   "id": "begriff",
+   "tipo": "grafico",
+   "rsi": true,
+   "capitulo": "Was ist der RSI?",
+   "kicker": "Die Begriffe",
+   "titulo": "Ein Wert zwischen 0 und 100",
+   "desde": "2025-05-01",
+   "hasta": "2025-09-30",
+   "ultimo": false,
+   "rsi_marcas": [
+    {
+     "fecha": "2025-07-31",
+     "texto": "81,7"
+    },
+    {
+     "fecha": "2025-09-05",
+     "texto": "37"
+    }
+   ],
+   "nota": "RSI berechnet",
+   "voz": "Zuerst die Begriffe. Der RSI vergleicht die durchschnittlichen Kursgewinne der letzten vierzehn Tage mit den durchschnittlichen Verlusten. Das Ergebnis liegt immer zwischen 0 und 100. Steigt eine Aktie viele Tage hintereinander, nähert sich der RSI der 100. Fällt sie, geht er Richtung null. Zwei Linien sind üblich: Über 70 gilt eine Aktie als überkauft, unter 30 als überverkauft. Bei Microsoft lag der RSI im Sommer 2025 rund sechs Wochen lang meist über 70. Am 31. Juli erreichte er 81,7, bei einem Schlusskurs von 533,50 Dollar. Danach kühlte die Bewegung ab. Am 5. September stand die Aktie bei 495 Dollar und der RSI bei 37. Alle RSI-Werte in dieser Folge haben wir aus den Tagesschlusskursen berechnet."
+  },
+  {
+   "id": "ueberverkauft",
+   "tipo": "grafico",
+   "rsi": true,
+   "capitulo": "Überverkauft",
+   "kicker": "Microsoft, Januar bis Mai 2026",
+   "titulo": "Überverkauft heißt nicht: Boden erreicht",
+   "desde": "2026-01-02",
+   "hasta": "2026-05-15",
+   "ultimo": false,
+   "animar_velas": true,
+   "marcas": [
+    {
+     "fecha": "2026-03-27",
+     "tipo": "suelo",
+     "texto": "27. März"
+    },
+    {
+     "fecha": "2026-04-22",
+     "tipo": "techo",
+     "texto": "22. April"
+    }
+   ],
+   "rsi_marcas": [
+    {
+     "fecha": "2026-01-21",
+     "texto": "26"
+    },
+    {
+     "fecha": "2026-02-05",
+     "texto": "24,6"
+    },
+    {
+     "fecha": "2026-03-27",
+     "texto": "22,3"
+    }
+   ],
+   "nota": "RSI berechnet",
+   "voz": "Jetzt die wichtigste Lektion: Überverkauft heißt nicht, dass der Boden erreicht ist. Anfang 2026 rutschte Microsoft immer wieder unter die 30. Am 21. Januar lag der RSI bei 26 und die Aktie bei 444 Dollar. Wer hier schon den Boden vermutet hätte, hätte sich getäuscht. Am 5. Februar war der RSI bei 24,6 und der Kurs bei knapp 394 Dollar. Und am 27. März, nach mehr als zwei Monaten, lag der RSI bei 22,3 und der Schlusskurs bei 356,77 Dollar. Erst danach drehte die Aktie. Bis zum 22. April stieg sie auf 432,92 Dollar, ein Plus von gut 21 Prozent, von uns berechnet. Der RSI lag da schon wieder über 70. Ein niedriger RSI zeigt also nur, dass der Kurs stark gefallen ist. Er sagt nicht, wann das aufhört."
+  },
+  {
+   "id": "amd",
+   "tipo": "grafico",
+   "rsi": true,
+   "simbolo": "NASDAQ:AMD",
+   "nombre": "AMD",
+   "ticker": "AMD",
+   "capitulo": "Überkauft",
+   "kicker": "AMD, März bis Juni 2026",
+   "titulo": "Überkauft kann lange überkauft bleiben",
+   "desde": "2026-03-02",
+   "hasta": "2026-06-12",
+   "ultimo": false,
+   "animar_velas": true,
+   "marcas": [
+    {
+     "fecha": "2026-04-10",
+     "tipo": "suelo",
+     "texto": "10. April"
+    },
+    {
+     "fecha": "2026-06-03",
+     "tipo": "techo",
+     "texto": "3. Juni"
+    }
+   ],
+   "rsi_marcas": [
+    {
+     "fecha": "2026-04-10",
+     "texto": "70,1"
+    },
+    {
+     "fecha": "2026-04-24",
+     "texto": "88,9"
+    }
+   ],
+   "nota": "RSI berechnet",
+   "voz": "Das Gleiche gilt in die andere Richtung, und AMD zeigt es besonders deutlich. Am 10. April 2026 stieg der RSI über 70, bei einem Kurs von gut 245 Dollar. Nach der Lehrbuchregel war die Aktie damit überkauft. Am 24. April erreichte der RSI sogar 88,9. Trotzdem lief AMD weiter. Bis Anfang Juni lag der RSI meist über 70, und am 3. Juni schloss die Aktie bei 542,52 Dollar. Das ist mehr als das Doppelte des Kurses vom 10. April. In einem starken Trend kann ein hoher RSI also über Wochen bleiben. Er zeigt dann vor allem eines: Der Trend ist kräftig. Erst am 5. Juni fiel AMD um fast 11 Prozent, und der RSI sank auf 54."
+  },
+  {
+   "id": "divergenz",
+   "tipo": "grafico",
+   "rsi": true,
+   "capitulo": "Divergenz",
+   "kicker": "Microsoft, Juli bis Dezember 2026",
+   "titulo": "Höheres Hoch, schwächerer RSI",
+   "desde": "2026-07-01",
+   "hasta": "2026-12-11",
+   "ultimo": false,
+   "lineas": [
+    {
+     "de": [
+      "2026-08-10",
+      506.06
+     ],
+     "a": [
+      "2026-11-04",
+      555.8
+     ],
+     "hasta": "2026-11-04",
+     "color": "red"
+    }
+   ],
+   "rsi_lineas": [
+    {
+     "de": "2026-08-10",
+     "a": "2026-11-04",
+     "color": "red"
+    }
+   ],
+   "rsi_marcas": [
+    {
+     "fecha": "2026-08-10",
+     "texto": "79,1"
+    },
+    {
+     "fecha": "2026-11-04",
+     "texto": "64,3"
+    },
+    {
+     "fecha": "2026-12-04",
+     "texto": "27,1"
+    }
+   ],
+   "nota": "Linien eingezeichnet, RSI berechnet",
+   "voz": "Wofür ist der RSI dann nützlich? Zum Beispiel für die Divergenz. Damit ist gemeint: Kurs und RSI laufen auseinander. Bei Microsoft schloss die Aktie am 10. August 2026 bei 506 Dollar, der RSI lag bei 79,1. Am 4. November erreichte der Kurs mit 555,80 Dollar ein höheres Hoch. Der RSI kam aber nur noch auf 64,3. Der Kurs stieg also weiter, aber mit weniger Schwung. Charttechniker nennen das eine negative Divergenz. Sie ist ein Warnzeichen, kein Verkaufssignal, und sie kann lange folgenlos bleiben. Hier folgte ein deutlicher Rückgang: Am 4. Dezember schloss Microsoft bei 450 Dollar, und der RSI fiel auf 27,1."
+  },
+  {
+   "id": "heute",
+   "tipo": "grafico",
+   "rsi": true,
+   "capitulo": "Microsoft heute",
+   "kicker": "Microsoft, Stand 11. Dezember 2026",
+   "titulo": "Der RSI nahe der 30",
+   "desde": "2026-09-01",
+   "hasta": "2026-12-11",
+   "zonas": [
+    {
+     "de": 475,
+     "a": 478,
+     "texto": "Hoch 8. Dez.",
+     "color": "gold"
+    },
+    {
+     "de": 435.5,
+     "a": 437,
+     "texto": "Tief 11. Dez.",
+     "color": "teal"
+    }
+   ],
+   "nota": "Zonen eingezeichnet, RSI berechnet",
+   "voz": "Und heute? Am Freitag, dem 11. Dezember, schloss Microsoft bei 439,91 Dollar, mit einem Tagestief von 435,70 Dollar. Der RSI liegt bei 31,8, also knapp über der Grenze zu überverkauft. Daraus folgt keine Prognose, sondern zwei Bedingungen. Sollte der RSI unter 30 fallen, wäre die Aktie nach der Lehrbuchregel überverkauft. Wie wir gesehen haben, ist das aber noch kein Boden. Sollte der Kurs dagegen über das Hoch vom 8. Dezember bei knapp 478 Dollar steigen, wird sich zeigen, ob der RSI dabei wieder über 50 klettert."
+  },
+  {
+   "id": "regeln",
+   "tipo": "puntos",
+   "capitulo": "Regeln und Fehler",
+   "kicker": "Worauf Sie achten sollten",
+   "titulo": "Vier Regeln zum RSI",
+   "puntos": [
+    [
+     "Kein Kauf- oder Verkaufssignal",
+     "Über 70 oder unter 30 heißt nur: starke Bewegung."
+    ],
+    [
+     "Trend zuerst",
+     "Im starken Trend bleibt der RSI oft lange im Extrem."
+    ],
+    [
+     "Divergenzen beachten",
+     "Kurs und RSI laufen auseinander: ein Warnzeichen."
+    ],
+    [
+     "Nie allein verwenden",
+     "Mit Unterstützung, Trend und Volumen kombinieren."
+    ]
+   ],
+   "voz": "Zum Schluss vier Regeln. Erstens: Über 70 oder unter 30 ist kein Kauf- oder Verkaufssignal, sondern zeigt nur eine starke Bewegung. Zweitens: Schauen Sie zuerst auf den Trend. In einem starken Trend bleibt der RSI oft lange im Extrembereich. Drittens: Achten Sie auf Divergenzen, sie sind Warnzeichen. Und viertens: Verwenden Sie den RSI nie allein, sondern zusammen mit Unterstützung, Trendlinien und Volumen aus den letzten Folgen."
+  },
+  {
+   "id": "fazit",
+   "tipo": "fin",
+   "capitulo": "Fazit",
+   "claves": [
+    "Der RSI vergleicht Gewinne und Verluste der letzten 14 Tage",
+    "Über 70 überkauft, unter 30 überverkauft",
+    "Extreme können wochenlang anhalten",
+    "Divergenzen sind Warnzeichen, keine Signale"
+   ],
+   "siguiente": "Der MACD",
+   "voz": "Fassen wir zusammen. Der RSI vergleicht die Gewinne und Verluste der letzten vierzehn Tage und liegt zwischen 0 und 100. Über 70 gilt eine Aktie als überkauft, unter 30 als überverkauft. Diese Extreme können aber wochenlang anhalten, wie bei Microsoft und AMD. Und Divergenzen sind Warnzeichen, keine Signale. In der nächsten Folge geht es um einen weiteren bekannten Indikator, den MACD. Wenn Ihnen diese Folge geholfen hat, abonnieren Sie den Kanal und schauen Sie in unseren Telegram-Kanal. Keine Anlageberatung, nur Information und Bildung."
+  }
+ ],
+ "info": {
+  "titulo": "RSI einfach erklärt: Microsoft Aktie im Chart | Charttechnik für Anfänger (Folge 5)",
+  "resumen": "In dieser Folge lernen Sie, wie der RSI (Relative-Stärke-Index) funktioniert, was überkauft und überverkauft bedeutet und wie man eine Divergenz erkennt. Wir erklären es am echten Chart der Microsoft Aktie, vom überverkauften Frühjahr 2026 bis zur Divergenz im Herbst, und zeigen an AMD, dass ein hoher RSI wochenlang anhalten kann.",
+  "fuentes": "Kursdaten: TradingView (Tageskerzen NASDAQ:MSFT und NASDAQ:AMD, Stand Schlusskurs 11. Dezember 2026). RSI (14 Tage, nach Wilder) und Prozentangaben: eigene Berechnung; Linien und Zonen eingezeichnet.",
+  "hashtags": "#Charttechnik #RSI #Microsoft #MSFT #TechnischeAnalyse #Chartanalyse #Börsenwissen",
+  "x": "RSI einfach erklärt, Folge 5 von Charttechnik für Anfänger: überkauft, überverkauft und Divergenz am echten Chart von Microsoft und AMD.",
+  "tags": [
+   "RSI erklärt",
+   "RSI Indikator",
+   "Relative Stärke Index",
+   "überkauft überverkauft",
+   "Divergenz",
+   "Chartanalyse",
+   "Charttechnik für Anfänger",
+   "technische Analyse lernen",
+   "Microsoft Aktie",
+   "MSFT",
+   "AMD Aktie",
+   "Börse lernen"
+  ]
+ },
+ "miniatura": {
+  "etiqueta": "Charttechnik für Anfänger · Folge 5",
+  "titulo": "Der RSI einfach erklärt",
+  "sub": "Am Chart der Microsoft Aktie",
+  "grafico": "ueberverkauft"
+ }
 }

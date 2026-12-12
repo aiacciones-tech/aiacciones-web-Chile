@@ -149,10 +149,20 @@ def medias(e):
     return out
 
 
+def rsi_serie(e, n=14):
+    """RSI de Wilder (14 sesiones) sobre los cierres, con las sesiones previas al rango (berechnet)."""
+    S, a, b = _rango(e, True); c = np.array([v["c"] for v in S], float); d = np.diff(c); out = np.full(len(c), np.nan)
+    g, l = np.maximum(d[:n], 0).mean(), np.maximum(-d[:n], 0).mean(); out[n] = 100 - 100 / (1 + g / l)
+    for k in range(n, len(d)):
+        g = (g * (n - 1) + max(d[k], 0)) / n; l = (l * (n - 1) + max(-d[k], 0)) / n; out[k + 1] = 100 - 100 / (1 + g / l)
+    return out[a:b]
+
+
 def s_grafico(i, e, t):
     f = base(i, e["kicker"], e["titulo"]); V = _rango(e); n = len(V)
-    vol = e.get("volumen", True); vg = vol and e.get("vol_grande")   # vol_grande: panel de volumen alto (lección de volumen)
-    ax = f.add_axes([0.06, 0.445, 0.80, 0.325] if vg else [0.06, 0.325 if vol else 0.24, 0.80, 0.445 if vol else 0.53]); clean(ax)
+    ri = e.get("rsi")   # rsi: panel del RSI 14 en lugar del volumen (lección del RSI)
+    vol = e.get("volumen", True) and not ri; vg = vol and e.get("vol_grande")   # vol_grande: panel de volumen alto (lección de volumen)
+    ax = f.add_axes([0.06, 0.445, 0.80, 0.325] if vg or ri else [0.06, 0.325 if vol else 0.24, 0.80, 0.445 if vol else 0.53]); clean(ax)
     rev = n if not e.get("animar_velas") else max(2, int(n * ease(t * 1.15)))
     o = np.array([v["o"] for v in V]); hi = np.array([v["h"] for v in V]); lo = np.array([v["l"] for v in V]); c = np.array([v["c"] for v in V])
     up = c >= o; xs = np.arange(n); wd = 0.65 if n < 160 else 0.75
@@ -222,7 +232,29 @@ def s_grafico(i, e, t):
         d = fecha_v(v["t"])
         if d.month != prev: tk.append((j, MESES[d.month - 1] + (f"\n{d.year}" if d.month == 1 or not tk else ""))); prev = d.month
     step = 1 if len(tk) <= 8 else 2
-    ax.set_xticks([p[0] for p in tk[::step]], [p[1] for p in tk[::step]] if not vol else [])
+    ax.set_xticks([p[0] for p in tk[::step]], [p[1] for p in tk[::step]] if not (vol or ri) else [])
+    if ri:
+        ar = f.add_axes([0.06, 0.235, 0.80, 0.19]); clean(ar); rr = rsi_serie(e)
+        ar.set_xlim(ax.get_xlim()); ar.set_ylim(0, 100); ar.set_yticks([30, 50, 70]); ar.tick_params(labelsize=14); ar.yaxis.tick_left()
+        ar.axhspan(70, 100, color=NEG, alpha=0.10, lw=0); ar.axhspan(0, 30, color=TEAL, alpha=0.10, lw=0)
+        for yv in (30, 70): ar.axhline(yv, color=MUTED, lw=1.0, ls="--", alpha=0.8)
+        ar.plot(xs[:rev], rr[:rev], color=BLUE, lw=2.4)
+        ar.text(n + n * 0.02, 85, "überkauft", color=NEG, fontsize=14, weight="bold", va="center")
+        ar.text(n + n * 0.02, 15, "überverkauft", color=TEAL, fontsize=14, weight="bold", va="center")
+        if e.get("ultimo", True) and rev == n: ar.text(n + 0.5, rr[-1], f" {num(rr[-1], 1)}", color=BG, fontsize=14, weight="bold", va="center",
+                             bbox=dict(boxstyle="square,pad=0.2", fc=BLUE, ec="none"))
+        ii = {fecha_v(v["t"]).isoformat(): j for j, v in enumerate(V)}
+        for k, L in enumerate(e.get("rsi_lineas", [])):   # línea entre dos valores del RSI (divergencia), eingezeichnet
+            a = ease((t - 0.45 - k * 0.1) / 0.3); j1, j2 = ii[L["de"]], ii[L["a"]]
+            if a > 0 and j2 < rev: ar.plot([j1, j2], [rr[j1], rr[j2]], color=col(L.get("color", "gold")), lw=3, alpha=a, marker="o", ms=8)
+        for k, m in enumerate(e.get("rsi_marcas", [])):
+            j = ii[m["fecha"]]; a = ease((t - 0.4 - k * 0.08) / 0.3)
+            if a <= 0 or j >= rev: continue
+            ar.plot([j], [rr[j]], "o", color=GOLD, ms=10, alpha=a)
+            ar.text(j, rr[j] + (12 if rr[j] < 60 else -14), m["texto"], color=GOLD, fontsize=14, weight="bold", ha="center", va="center", alpha=a,
+                    bbox=dict(boxstyle="round,pad=0.15", fc=BG, ec="none", alpha=0.8 * a))
+        ar.set_xticks([p[0] for p in tk[::step]], [p[1] for p in tk[::step]]); ar.tick_params(axis="x", labelsize=15)
+        T(f, 0.86, 0.43, "RSI 14 (berechnet)", MUTED, 14, ha="right")
     if vol:
         av = f.add_axes([0.06, 0.235, 0.80, 0.19 if vg else 0.08]); clean(av)
         vv = np.array([v["v"] or 0 for v in V]) / 1e6
@@ -315,13 +347,14 @@ def control():
             for m, ma in medias(e).items():
                 if np.isnan(ma[0]): err.append(f"escena {k}: no hay sesiones previas suficientes para la GD {m}")
             if len(V) < 20: err.append(f"escena {k}: menos de 20 velas en el rango")
+            if e.get("rsi") and np.isnan(rsi_serie(e)[0]): err.append(f"escena {k}: no hay sesiones previas suficientes para el RSI")
             fechas = {fecha_v(v["t"]).isoformat() for v in V}
             todas = {fecha_v(v["t"]).isoformat() for v in _serie(e)}
             for L in e.get("lineas", []):
                 for fch in [L["de"][0], L["a"][0]] + ([L["paralela"][0]] if L.get("paralela") else []):
                     if fch not in todas: err.append(f"escena {k}: línea con fecha {fch} sin vela")
                 if L.get("hasta") and L["hasta"] not in fechas: err.append(f"escena {k}: «hasta» {L['hasta']} fuera del rango")
-            for m in e.get("marcas", []) + e.get("vol_marcas", []):
+            for m in e.get("marcas", []) + e.get("vol_marcas", []) + e.get("rsi_marcas", []) + [{"fecha": L[x]} for L in e.get("rsi_lineas", []) for x in ("de", "a")]:
                 if m["fecha"] not in fechas: err.append(f"escena {k}: marca {m['fecha']} sin vela")
     if VJ.get("ultima_vela") and VJ["ultima_vela"] != ULT.isoformat(): err.append(f"velas.json acaba el {ULT}, video.json espera {VJ['ultima_vela']}")
     if err: sys.exit("CONTROL DE CALIDAD:\n- " + "\n- ".join(err))

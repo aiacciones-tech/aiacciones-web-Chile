@@ -33,6 +33,8 @@ Plan de temas (orden propuesto): 1 Unterstützung und Widerstand (NVDA) · 2 Gle
   anclas (pueden caer antes de `desde`), prolongada a trazos hasta `hasta`; `paralela` dibuja el canal. Las anclas deben existir en velas.json.
 - Escena `grafico`, volumen (Folge 4): `vol_grande` (panel de volumen alto), `vol_media` 50 (media del volumen, berechnet, con sesiones previas)
   y `vol_marcas` [{fecha, texto}] (barra dorada con su texto, p. ej. «4,6-fach»). La miniatura dibuja el volumen si la escena lleva `vol_grande`.
+- Escena `grafico`, RSI (Folge 5): `rsi: true` cambia el panel de volumen por el RSI 14 de Wilder (berechnet, con zonas 70/30); `rsi_marcas` [{fecha, texto}]
+  y `rsi_lineas` [{de, a, color}] (línea entre dos valores del RSI, para divergencias; en el precio, una `lineas` con los cierres).
 - Voz: `ge/diario/voz_frases.py` ya no parte la frase en «am 6. Oktober» (día con punto + mes); no hace falta escribir las fechas con letras.
 - `make_leccion.py <carpeta> [preview]` (con `AUD`, `VELAS`, `VOZ_DIR`): 4-9 min, control de calidad, escribe mp4, times.json y guion.
 - `meta_leccion.py <carpeta>`: meta de YouTube (language de), posts de Telegram, X, LinkedIn, TikTok e Instagram (Reel), miniatura (gráfico de la escena `miniatura.grafico`).
