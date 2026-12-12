@@ -1,0 +1,27 @@
+{
+ "generado": "2026-12-12T11:14:02+00:00",
+ "fecha": "2026-12-12",
+ "fuente": "TradingView",
+ "fx": {
+  "FX:EURUSD": {
+   "name": "EURUSD",
+   "description": "Euro vs. US Dollar",
+   "close": 1.07828,
+   "change": 0.18396357892779622,
+   "change_abs": 0.0019799999999998708,
+   "Perf.W": -0.3189335601305478,
+   "Perf.1M": -2.7577872770232537,
+   "Perf.YTD": -8.140802835139379
+  },
+  "FX_IDC:EURCHF": {
+   "name": "EURCHF",
+   "description": "EURO / SWISS FRANC",
+   "close": 0.9301,
+   "change": -0.11812714776632194,
+   "change_abs": -0.0010999999999999899,
+   "Perf.W": 1.0560855298898348,
+   "Perf.1M": 0.6492803809111574,
+   "Perf.YTD": -0.07949808774869611
+  }
+ }
+}
