@@ -45,6 +45,7 @@ jobs:
             echo "== $c"; D=mexico/educativo/lecciones/$c
             python3 mexico/educativo/datos_leccion.py $D/video.json /tmp/out/$c
             python3 mexico/educativo/voz_edge_leccion.py $D /tmp/out/$c
+            python3 mexico/educativo/fotos_commons.py $D/video.json /tmp/out/$c || true
           done
           if [ -n "$BUFFER_MX_TOKEN" ]; then python3 mexico/buffer/buffer_mx.py verificar > /tmp/out/buffer-canales.txt 2>&1 || true; fi
           cd /tmp/out && git add -A
