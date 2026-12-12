@@ -1,0 +1,18 @@
+{
+ "serie": "Bolsa explicada fácil",
+ "accion": "Grupo México (BMV:GMEXICO/B), la mayor empresa de la BMV por capitalización: ≈1,558,000 millones de pesos al cierre del 11-dic-2026 (TradingView: 198.11 pesos × 7,865 millones de acciones), por delante de América Móvil (≈1,451,000 millones) y Walmex (≈880,000 millones)",
+ "dia": "domingo, 10:00 de Ciudad de México (propuesta, pendiente de aprobación)",
+ "estado": "PROPUESTA (fase 1): Daniel debe aprobar temario, acción y capítulo de muestra antes de publicar nada",
+ "capitulos": [
+  {"n": 1, "fecha": "2026-12-13", "tipo": "tecnico", "tema": "Soportes y resistencias", "contenido": "Zonas (no líneas), toques, falsa ruptura (marzo 2026) y cambio de papel (zona 206-215)", "base": "at-01-gmexico", "estado": "muestra"},
+  {"n": 2, "fecha": "2026-12-20", "tipo": "fundamental", "tema": "Cómo leer un reporte trimestral", "contenido": "Estructura del reporte 3T26 de Grupo México: ventas, EBITDA, utilidad neta, segmentos (minería, transporte, infraestructura), comparación anual", "base": "fu-02-gmexico", "estado": "pendiente"},
+  {"n": 3, "fecha": "2026-12-27", "tipo": "tecnico", "tema": "Tendencias, directrices y volumen", "contenido": "Máximos y mínimos crecientes, directriz alcista 2025-2026, canales, cuándo se rompen y qué confirma el volumen", "base": "at-03-gmexico", "estado": "pendiente"},
+  {"n": 4, "fecha": "2027-01-03", "tipo": "fundamental", "tema": "Ingresos y márgenes", "contenido": "Margen bruto, EBITDA y neto; cuánto queda de cada dólar vendido y la sensibilidad al precio del cobre", "base": "fu-04-gmexico", "estado": "pendiente"},
+  {"n": 5, "fecha": "2027-01-10", "tipo": "tecnico", "tema": "Medias móviles", "contenido": "Medias de 50 y 200 sesiones, cruce dorado y de la muerte, distancia del precio a la media, fallos en lateral", "base": "at-05-gmexico", "estado": "pendiente"},
+  {"n": 6, "fecha": "2027-01-17", "tipo": "fundamental", "tema": "Deuda y apalancamiento", "contenido": "Deuda total, caja, deuda neta, deuda neta/EBITDA y cobertura de intereses", "base": "fu-06-gmexico", "estado": "pendiente"},
+  {"n": 7, "fecha": "2027-01-24", "tipo": "tecnico", "tema": "El RSI", "contenido": "RSI de 14 sesiones: 70 y 30, por qué sobrecompra no es señal, divergencias", "base": "at-07-gmexico", "estado": "pendiente"},
+  {"n": 8, "fecha": "2027-01-31", "tipo": "fundamental", "tema": "Múltiplos: P/U y EV/EBITDA", "contenido": "Qué mide cada múltiplo, utilidad por acción, valor de empresa, comparación con su propia historia y con el sector (datos de Stock Analysis)", "base": "fu-08-gmexico", "estado": "pendiente"},
+  {"n": 9, "fecha": "2027-02-07", "tipo": "tecnico", "tema": "MACD y estocástico", "contenido": "MACD (12, 26, 9) e histograma; estocástico (14, 3, 3); osciladores de impulso y sus trampas", "base": "at-09-gmexico", "estado": "pendiente"},
+  {"n": 10, "fecha": "2027-02-14", "tipo": "fundamental", "tema": "Dividendos y flujo de caja", "contenido": "Rentabilidad por dividendo, payout, flujo de caja libre (de dónde sale el dividendo) y repaso de la serie", "base": "fu-10-gmexico", "estado": "pendiente", "ultimo": true}
+ ]
+}

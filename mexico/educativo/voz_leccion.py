@@ -5,7 +5,7 @@ Cifras en formato mexicano: coma de miles y punto decimal («69,502», «197.92�
 import os, re, json, hashlib, datetime as dt
 
 VOZ = os.environ.get("VOZ_MX", "es-MX-JorgeNeural")   # Mateo, el presentador con IA del canal (Daniel, dic-2026)
-RATE = os.environ.get("VOZ_RATE", "+0%")
+RATE = os.environ.get("VOZ_RATE", "+8%")   # Mateo a +8%: con +0% salía 2.5 palabras/s y los capítulos pasaban de 7 minutos
 MAX_PALABRAS = 18  # una frase más larga se parte en la coma más cercana a la mitad, para que el subtítulo quepa en dos líneas
 
 def cta(VJ):
