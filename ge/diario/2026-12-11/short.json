@@ -1,0 +1,74 @@
+{
+ "cabecera": "Wall Street über Nacht · 11. Dezember 2026",
+ "out": "short-bolsa-2026-12-11-GE.mp4",
+ "fuente": "Quellen: TradingView, Motley Fool\nund AP (11. Dezember 2026).",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "kicker": "Wall Street · Freitag",
+   "fecha": "Fr., 11. Dezember 2026",
+   "indices": [
+    [
+     "Broadcom",
+     "+8,72 %",
+     "350,80 $",
+     "teal"
+    ]
+   ],
+   "pregunta": "Rekordzahlen überzeugen",
+   "voz": "Broadcom plus 8,7 Prozent an einem Tag."
+  },
+  {
+   "tipo": "cifra",
+   "n": 1,
+   "label": "Der Grund",
+   "big": "+97 %",
+   "delta": "Umsatz im Quartal (laut Motley Fool)",
+   "color": "teal",
+   "nota": "Umsatz 35,4 Mrd. $; Prognose fürs\nnächste Quartal: 38,7 Mrd. $.",
+   "voz": "Eins. Der Umsatz stieg laut Motley Fool um 97 Prozent auf 35,4 Milliarden Dollar."
+  },
+  {
+   "tipo": "cifra",
+   "n": 2,
+   "label": "Laut AP",
+   "big": "Nr. 1",
+   "delta": "stärkste Stütze des S&P 500",
+   "color": "gold",
+   "nota": "Dazu Dividende +11 % auf 0,72 $\n(Motley Fool).",
+   "voz": "Zwei. Laut AP war Broadcom die stärkste Stütze des S&P 500."
+  },
+  {
+   "tipo": "kpis",
+   "n": 3,
+   "label": "Der Markt",
+   "items": [
+    [
+     "+0,28 %",
+     "S&P 500",
+     "teal"
+    ],
+    [
+     "+1,28 %",
+     "Nasdaq 100",
+     "teal"
+    ],
+    [
+     "−3,16 %",
+     "S&P-Woche",
+     "neg"
+    ]
+   ],
+   "nota": "Wochenwert berechnet.\nDas sind Daten, keine Kauf- oder Verkaufssignale.",
+   "voz": "Drei. Der S&P 500 hält sich, doch die Woche endet mit minus 3 Prozent."
+  },
+  {
+   "tipo": "fin",
+   "nombre": "Wall Street auf Deutsch",
+   "titular": "Jeden Morgen:\nDer Tagesbericht",
+   "cta": "Das ganze Video auf dem Kanal",
+   "pregunta": "Kennen Sie\nBroadcom?",
+   "voz": "Kennen Sie Broadcom? Schreiben Sie es in die Kommentare. Das ganze Video finden Sie auf unserem Kanal. Keine Anlageberatung."
+  }
+ ]
+}

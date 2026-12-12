@@ -1,0 +1,163 @@
+{
+ "fecha": "2026-12-11",
+ "titular": "Broadcom +8,7 %: Chips erholt, Öl −5,5 %",
+ "nombres": {
+  "UAL": "United Airlines",
+  "HAL": "Halliburton",
+  "DELL": "Dell"
+ },
+ "ticker": [
+  "Nasdaq 100 +1,28 %, S&P 500 +0,28 %, Dow −0,31 %",
+  "Broadcom +8,72 % nach Rekordzahlen",
+  "Ölpreis WTI −5,5 %: Airlines springen an",
+  "United Airlines +10,81 %",
+  "Energiesektor −4,8 %",
+  "Woche: S&P 500 −3,16 %"
+ ],
+ "voz": {
+  "s_gancho": "Broadcom plus 8,7 Prozent, United Airlines plus 11 Prozent, und der Ölpreis fällt um 5,5 Prozent. Was das für die Börse bedeutet, erfahren Sie in fünf Minuten.",
+  "s_title": "Willkommen zum Tagesbericht von Wall Street auf Deutsch, Sitzung vom Freitag, 11. Dezember. Das Fazit: Nach dem Ausverkauf vom Donnerstag stabilisierten Chipwerte und ein fallender Ölpreis den Markt, doch die Woche endete klar im Minus.",
+  "s_indices": "Der S&P 500 stieg um 0,28 Prozent auf 7.066,17 Punkte, der Nasdaq 100 um 1,28 Prozent. Der Dow Jones verlor 0,31 Prozent, der Russell 2000 0,26 Prozent. Auf Wochensicht fiel der S&P 500 um 3,16 Prozent.",
+  "s_grandes": "Broadcom und Meta führten die großen Werte an, Nvidia stieg um 1,6 Prozent. Apple und Alphabet gaben leicht nach. Im Dow belasteten Chevron und Travelers mit je rund 66 bis 69 Punkten, berechnet.",
+  "s_news": "Was bewegte den Markt? Erstens der Ölpreis: Die Sorte Brent fiel laut AP um 6 Prozent auf 84,77 Dollar, den tiefsten Stand seit vier Monaten. Die Internationale Energieagentur sieht demnach eine schwächere Nachfrage. Zweitens die Fed: Laut Unusual Whales hält Gouverneurin Lisa Cook zwei bis drei weitere Zinserhöhungen für angebracht. Gouverneur Christopher Waller nannte eine Korrektur bei KI-Werten verkraftbar. Drittens: Nvidia erholte sich um 1,6 Prozent, steht laut AP aber wegen KI-Chips in China weiter unter Untersuchung.",
+  "s_sectores": "Technologie lag mit plus 1,2 Prozent vorn, vor zyklischem Konsum und Industrie. Energie war mit minus 4,8 Prozent der klar schwächste Sektor, Finanzen verloren 0,7 Prozent.",
+  "s_macro": "Der US-Ölpreis WTI fiel um 5,5 Prozent auf 76,91 Dollar. Der VIX sank um 11 Prozent auf 23,24. Die Rendite der 10-jährigen US-Staatsanleihe gab auf 4,90 Prozent nach, Gold stieg um 1,3 Prozent. Für Anleger im Euroraum: Der Euro legte 0,46 Prozent auf 1,0812 Dollar zu, deshalb verlor der S&P 500 in Euro gerechnet 0,18 Prozent, berechnet. Der DAX hatte gestern 1,13 Prozent verloren.",
+  "s_tech_spx": "Charttechnik: Der S&P 500 liegt 4,2 Prozent unter seiner 200-Tage-Linie und 2,8 Prozent unter der 20-Tage-Linie. Der RSI steht bei 37. Das Volumen lag 15 Prozent über dem Zehn-Tage-Schnitt.",
+  "s_esc_spx": "Positiv wäre ein Schluss über der 20-Tage-Linie bei rund 7.268 Punkten. Negativ würde ein Schluss unter dem Freitagstief bei 7.029 den Blick auf das Tief vom 20. November bei rund 6.883 lenken. Das sind Bedingungen, keine Prognosen.",
+  "s_tech_ndx": "Der Nasdaq 100 liegt 6,7 Prozent unter seiner 200-Tage-Linie und 1,7 Prozent unter der 20-Tage-Linie. Der RSI stieg auf 43. Das Volumen lag fast 20 Prozent über dem Schnitt.",
+  "s_esc_ndx": "Für den Nasdaq 100 wäre ein Schluss über der 20-Tage-Linie bei rund 26.765 Punkten positiv. Unter dem Donnerstagstief bei 25.947 rückt das Tief vom 20. November bei 24.910 in den Blick.",
+  "s_agenda": "Die nächste Sitzung in New York ist am Montag, ab 15:30 Uhr unserer Zeit. Am Montag legt Oracle Zahlen vor. Am Dienstag endet laut Yahoo Finance die Haltefrist für rund 303 Millionen Anthropic-Aktien.",
+  "s_fin": "Unser Fazit: Ein ruhigerer Freitag nach einer schwachen Woche, getragen von Chips und Airlines. Folgen Sie uns kostenlos auf Telegram, der Link steht in der Beschreibung. Keine Anlageberatung. Text, Stimme und Grafiken sind mit KI erstellt. Bis Montag früh."
+ },
+ "indices": {
+  "titulo": "Nasdaq 100 +1,28 %, S&P 500 +0,28 %, Dow −0,31 %"
+ },
+ "grandes": {
+  "titulo": "Broadcom +8,7 %, Meta +5,9 % · Chevron belastet den Dow"
+ },
+ "noticias": {
+  "titulo": "Ölpreis fällt, Fed bleibt streng",
+  "fuente": "Quellen: AP, Unusual Whales, Motley Fool (11. Dezember 2026).",
+  "items": [
+   [
+    "Öl",
+    "Brent −6 % auf 84,77 $, Vier-Monats-Tief (AP)"
+   ],
+   [
+    "IEA",
+    "Schwächere Nachfrage nach Öl"
+   ],
+   [
+    "Fed",
+    "Cook: zwei bis drei weitere Erhöhungen"
+   ],
+   [
+    "Woche",
+    "S&P 500 −3,16 % (berechnet)"
+   ]
+  ]
+ },
+ "sectores": {
+  "titulo": "Technologie +1,2 % vorn · Energie −4,8 %",
+  "items": [
+   [
+    "Vorn",
+    "Technologie +1,21 %; Konsum +0,80 %; Industrie +0,66 %",
+    "teal"
+   ],
+   [
+    "Hinten",
+    "Energie −4,81 %; Finanzen −0,66 %; Gesundheit −0,10 %",
+    "neg"
+   ]
+  ]
+ },
+ "acciones": [
+  {
+   "ticker": "AVGO",
+   "noticia": "Umsatz +97 % auf 35,4 Mrd. $; Prognose 38,7 Mrd. $; Dividende +11 % (Motley Fool).",
+   "lectura": "Laut AP stärkste Stütze des S&P 500.",
+   "fuente": "Kurs und Volumen: TradingView. Meldung: Motley Fool, AP (11. Dezember 2026). Euro berechnet.",
+   "voz": "Die erste Aktie: Broadcom. Plus 8,72 Prozent auf 350,80 Dollar, umgerechnet rund 324 Euro. Anleger reagierten auf die Rekordzahlen: Laut Motley Fool stieg der Umsatz um 97 Prozent. Alle Zahlen erklären wir in unserer Folge der Reihe «Die Wall-Street-Giganten»."
+  },
+  {
+   "ticker": "UAL",
+   "noticia": "Fallender Ölpreis senkt die Treibstoffkosten (Motley Fool); laut AP bester Tag seit zwei Sommern.",
+   "lectura": "Bester Wert im S&P 500.",
+   "fuente": "Kurs und Volumen: TradingView. Meldung: Motley Fool, AP (11. Dezember 2026).",
+   "voz": "United Airlines stieg um 10,81 Prozent, der beste Wert im S&P 500. Laut Motley Fool senkt der fallende Ölpreis die Treibstoffkosten. Auch Delta gewann 6,8 Prozent."
+  },
+  {
+   "ticker": "META",
+   "noticia": "Keine konkrete Meldung in der Presse.",
+   "lectura": "Zweitstärkster Tech-Riese des Tages.",
+   "fuente": "Kurs und Volumen: TradingView.",
+   "voz": "Meta stieg um 5,85 Prozent auf 687,34 Dollar und erholte sich damit vom schwachen Donnerstag der Technologiewerte. Eine konkrete Meldung dazu fanden wir nicht."
+  },
+  {
+   "ticker": "HAL",
+   "noticia": "Energiewerte fielen mit dem Ölpreis; APA −8,3 % (Unusual Whales).",
+   "lectura": "Energie schwächster Sektor.",
+   "fuente": "Kurs und Volumen: TradingView. Meldung: Unusual Whales (11. Dezember 2026).",
+   "voz": "Halliburton fiel um 7,97 Prozent. Laut Unusual Whales gaben Energiewerte mit dem Ölpreis nach, APA verlor 8,3 Prozent."
+  },
+  {
+   "ticker": "DELL",
+   "noticia": "Keine konkrete Meldung in der Presse.",
+   "lectura": "Schwächster Wert im S&P 500.",
+   "fuente": "Kurs und Volumen: TradingView.",
+   "voz": "Dell fiel um 8,85 Prozent auf 300,80 Dollar, der schwächste Wert im S&P 500. Eine konkrete Meldung fanden wir nicht."
+  }
+ ],
+ "macro": {
+  "titulo": "Öl −5,5 % · VIX 23,24 · Euro +0,5 %",
+  "items": {
+   "TVC:US10Y": "Rendite leicht tiefer",
+   "TVC:DXY": "Dollar etwas schwächer",
+   "TVC:VIX": "Volatilität sinkt",
+   "TVC:USOIL": "Ölpreis fällt deutlich",
+   "TVC:GOLD": "Gold steigt"
+  },
+  "europa": "DAX −1,13 %, Euro Stoxx 50 −0,74 % am Freitag: Xetra öffnet am Montag um 9:00 Uhr."
+ },
+ "tecnico": {
+  "spx": {
+   "titulo": "4,2 % unter der 200-Tage-Linie, RSI 37",
+   "rsi_txt": "neutral",
+   "leyenda": "lower left"
+  },
+  "ndx": {
+   "titulo": "6,7 % unter der 200-Tage-Linie, RSI 43",
+   "rsi_txt": "neutral",
+   "leyenda": "lower left"
+  }
+ },
+ "agenda": {
+  "titulo": "Montag: Oracle-Zahlen",
+  "fuente": "Quellen: Yahoo Finance (10. Dezember 2026); Termine der Quartalszahlen: TradingView; NYSE-Handelskalender. Deutsche Zeit berechnet.",
+  "filas": [
+   [
+    "2026-12-14",
+    "Handelsbeginn New York",
+    "09:30",
+    "geplant"
+   ],
+   [
+    "2026-12-14",
+    "Oracle: Quartalszahlen",
+    "",
+    "geplant"
+   ],
+   [
+    "2026-12-15",
+    "Anthropic: Haltefrist für rund 303 Mio. Aktien endet",
+    "",
+    "laut Yahoo Finance"
+   ]
+  ]
+ },
+ "fin": {
+  "titular": "Broadcom +8,7 %: Chips erholt, Öl −5,5 %",
+  "fuentes": "TradingView, AP, Motley Fool, Unusual Whales"
+ }
+}
