@@ -1,0 +1,25 @@
+{
+ "slug": "bolsa-2026-12-11",
+ "videoId": "oUh9REtyK_k",
+ "que": "ambos",
+ "variantes": {
+  "A": {
+   "estilo": "fecha",
+   "titulo": "IBEX 35 hoy (11-dic-2026): -1,04%; salva los 19.000 con el crudo a la baja | Técnico y fundamental"
+  },
+  "B": {
+   "estilo": "gancho",
+   "titulo": "IBEX 35 hoy -1,04%: salva los 19.000; Repsol cae con el crudo | Bolsa española (11-dic-2026)"
+  }
+ },
+ "orden": "BA",
+ "inicio": "2026-12-11",
+ "mostrada": "A",
+ "cambios": [
+  {
+   "variante": "A",
+   "utc": "2026-12-11T17:23:28+00:00"
+  }
+ ],
+ "dias": []
+}

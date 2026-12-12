@@ -1,0 +1,25 @@
+{
+ "slug": "fijo-wall-street-ibex-dic-2026",
+ "videoId": "WDRTUYxdHs4",
+ "que": "ambos",
+ "variantes": {
+  "A": {
+   "estilo": "fijo-titulo",
+   "titulo": "IBEX 35 pierde los 19.000 tras el −3 % de Wall Street | Fed, inflación e IA: por qué nos arrastra"
+  },
+  "B": {
+   "estilo": "fijo-gancho",
+   "titulo": "¿Por qué cae hoy el IBEX 35? Wall Street, la Fed y la IA, explicado en 4 minutos"
+  }
+ },
+ "orden": "AB",
+ "inicio": "2026-12-11",
+ "mostrada": "A",
+ "cambios": [
+  {
+   "variante": "A",
+   "utc": "2026-12-11T11:36:41+00:00"
+  }
+ ],
+ "dias": []
+}
