@@ -1,0 +1,25 @@
+{
+ "slug": "guide-eg-06-tasi-index",
+ "videoId": "cLhl0MGHtFA",
+ "que": "ambos",
+ "variantes": {
+  "A": {
+   "estilo": "guia",
+   "titulo": "ما هو مؤشر تاسي وكيف يُحسب؟ شرح مؤشر السوق السعودي بمثال بالأرقام"
+  },
+  "B": {
+   "estilo": "gancho",
+   "titulo": "لماذا لا تسيطر أرامكو على مؤشر تاسي؟ طريقة حساب المؤشر ببساطة"
+  }
+ },
+ "orden": "AB",
+ "inicio": "2026-12-11",
+ "mostrada": "A",
+ "cambios": [
+  {
+   "variante": "A",
+   "utc": "2026-12-11T09:57:37+00:00"
+  }
+ ],
+ "dias": []
+}
