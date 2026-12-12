@@ -17,6 +17,9 @@ SUB_VOZ = "إذا أردت أن تقرأ أرقام الشركات بنفسك، 
 SUB_TXT = "اشترك ليصلك كل سبت مفهوم مالي جديد بأرقام شركة إماراتية · youtube.com/@AIStocksUAE"
 SUB_DESC = "🔔 اشترك في القناة ليصلك كل سبت مفهوم مالي جديد مشروحًا بأرقام شركة إماراتية حقيقية: " + CANAL
 SUB_SHORT = "اشترك: كل سبت مفهوم مالي جديد"
+# La serie tiene su propia suscripción (SUB_*): no hereda la campaña del diario (comun.cta/cta_activa, que desde el 7-dic-2026
+# devuelve la llamada del diario y ya no define CTA_VOZ/CTA_TXT/CTA_DESC). La campaña de comentarios de la serie terminó el 22-nov-2026.
+cta_activa = lambda fecha: False
 # Página de herramientas del canal (Daniel, 11-dic-2026; eau/landing/): en la descripción de cada vídeo nuevo, con el aviso de afiliado.
 # Nunca en tono de recomendación. En el vídeo solo se nombra TradingView si el dato salió de ahí.
 HERR_URL = "https://aiacciones.es/uae/?utm_source=youtube&utm_medium=descripcion&utm_campaign=herramientas"
