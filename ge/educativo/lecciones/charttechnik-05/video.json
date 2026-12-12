@@ -1,0 +1,31 @@
+{
+ "base": "charttechnik-05",
+ "folge": 5,
+ "simbolo": "NASDAQ:TSLA",
+ "simbolos_extra": [
+  "NASDAQ:NVDA",
+  "NASDAQ:AMD",
+  "NASDAQ:AAPL",
+  "NASDAQ:MSFT",
+  "NASDAQ:AMZN",
+  "NASDAQ:META",
+  "NASDAQ:GOOGL",
+  "NASDAQ:NFLX",
+  "NASDAQ:AVGO",
+  "NASDAQ:WMT",
+  "NYSE:JPM",
+  "NASDAQ:COST",
+  "NASDAQ:PLTR",
+  "NYSE:ORCL",
+  "NYSE:LLY",
+  "NYSE:V",
+  "NYSE:XOM"
+ ],
+ "velas_n": 700,
+ "ticker": "TSLA",
+ "nombre": "Tesla",
+ "tema": "Der RSI",
+ "ultima_vela": "2026-12-11",
+ "voz": {},
+ "escenas": []
+}
