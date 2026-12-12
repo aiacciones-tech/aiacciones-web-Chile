@@ -35,7 +35,7 @@ Plan de 10 temas en `plan.json` (empresa sugerida, se puede cambiar si otra ense
 - `capitulos/<base>/video.json`: base, capitulo_n, simbolo (p. ej. NASDAQ:AAPL), simbolos_extra, documentos [{id, url}], ticker, nombre, tema,
   publicar (fecha), fuente_general, escenas, info (titulo ≤100, titulo_short, resumen, fuentes, x, hashtags, hashtags_short, tags,
   linkedin {datos 3-4, conclusion}), miniatura (etiqueta, titulo, sub, cifras, pie). Ejemplo: `capitulos/fundamental-01-aapl/`.
-  Escenas (`tipo`): `portada`, `puntos` (≤5 [título, texto]), `cuenta` (columnas, filas [{t, v, tipo ingreso|resta|sub|final|nota, d}], variación calculada),
+  Escenas (`tipo`): `portada`, `puntos` (≤5 [título, texto]), `cuenta` (columnas, filas [{t, v, tipo ingreso|resta|sub|final|nota, d}], variación calculada; `var_neutra: true` la pinta en gris, p. ej. para deudas),
   `cascada` (pasos [{t, v, tipo total|resta|suma}], de derecha a izquierda), `barras` (categorias, series), `kpis` (≤4 {big, label, sub, color}),
   `formula` (formula, ejemplo [[texto, resultado]], nota ≤110 caracteres), `fin` (claves ≤4, siguiente). `capitulo` = capítulo de YouTube y tramo de la barra.
 - `.github/workflows/datos-fundamental-Nabd.yml`: al subir `video.json` a una rama `claude/**` pide a TradingView las cifras (`datos_fundamental.py`,
