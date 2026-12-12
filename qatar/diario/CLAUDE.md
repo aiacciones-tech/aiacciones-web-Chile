@@ -63,3 +63,13 @@ Telegram es la única red externa que trae vistas.
 - Medición: el informe semanal de los viernes (`estadisticas-qatar.yml`) da vistas y fuentes de tráfico; compara con la semana del 28-nov (411 vistas, 0 suscriptores).
 
 - **Enlace de herramientas (afiliado) en la descripción (Daniel, 11-dic-2026):** toda descripción de YouTube (vídeo largo y Short) lleva la línea `HERR` de `qatar/diario/herramientas_qatar.py` (https://aiacciones.es/qatar/ con UTM y aviso de afiliado en árabe), antes del enlace final al canal; los generadores la ponen con `con_herramientas()`. En la locución y en pantalla, TradingView solo se nombra si el dato salió de ahí (como fuente) y nunca en tono de recomendación.
+
+## Ajustes de la semana 2 (Daniel, 12-dic-2026)
+Informe del 11-dic: 952 vistas (+132%), pero la duración media bajó a 12 s.
+- **Shorts de 25-30 s** (`make_short.py` corta a 30 s; `short.json` → `"max_dur"` solo si hace falta de verdad): 4 escenas (`titulo`, una `cifra`,
+  una `kpis`, `fin`), unas 45-55 palabras de voz en total. La cifra clave y el gancho se ven desde el primer fotograma y la voz los dice en los
+  2 primeros segundos (la primera frase, ≤ 8 palabras, ya es el gancho). Pantalla final: una frase de ≤ 7 palabras.
+- **«سهم اليوم»**, por orden de preferencia: (1) `accion_contra_mercado` de `tecnico.py` si se mueve ≥ 2% (sube en día de caídas o baja en día
+  de subidas), (2) una acción líquida con noticia publicada ese día, (3) `accion_dia` (el mayor movimiento). Di en el gancho por qué es
+  interesante («+3.28% في يوم تراجع فيه 34 سهمًا»), como el de Al Meera (183 vistas, el mejor «سهم اليوم» de la semana).
+- Los Shorts con récord en el título («6 جلسات متتالية لأول مرة منذ يوليو 2025», «أعلى إغلاق منذ يونيو») fueron los mejores: busca siempre el récord o la racha del día.
