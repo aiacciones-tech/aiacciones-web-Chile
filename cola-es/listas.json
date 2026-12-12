@@ -854,6 +854,22 @@
   ],
   "bolsa-2026-12-09-short2": [
    "shorts"
+  ],
+  "fijo-wall-street-ibex-dic-2026": [
+   "guias"
+  ],
+  "fijo-wall-street-ibex-dic-2026-short": [
+   "guias",
+   "shorts"
+  ],
+  "bolsa-2026-12-11": [
+   "diario"
+  ],
+  "bolsa-2026-12-11-short": [
+   "shorts"
+  ],
+  "bolsa-2026-12-10-short2": [
+   "shorts"
   ]
  }
 }
