@@ -1,0 +1,191 @@
+{
+ "base": "earnings-week-2026-12-13",
+ "semana": "13 – 18 ديسمبر 2026",
+ "publicar": "2026-12-12",
+ "datos_al": "2026-12-12",
+ "escenas": [
+  {
+   "id": "gancho",
+   "tipo": "gancho",
+   "estrella": "مايكرون",
+   "otras": "وأربع شركات أمريكية أخرى",
+   "lista": [
+    "أوراكل",
+    "لينار",
+    "سينتاس",
+    "مايكرون",
+    "نايكي"
+   ],
+   "voz": "هذا الأسبوع: مايكرون، وأربع شركات أخرى."
+  },
+  {
+   "id": "tasi",
+   "tipo": "tasi",
+   "lineas": [
+    "لا نتائج مرتقبة هذا الأسبوع لكبرى الشركات التي نتابعها في تاسي",
+    "موسم نتائج التسعة أشهر انتهى",
+    "المهلة النظامية للنتائج السنوية 2026: حتى 31 مارس 2027"
+   ],
+   "voz": "في تداول، لا نتائج مرتقبة لكبرى الشركات."
+  },
+  {
+   "id": "orcl",
+   "tipo": "empresa",
+   "nombre": "أوراكل",
+   "latino": "Oracle",
+   "ticker": "ORCL",
+   "dia": "الاثنين 14 ديسمبر",
+   "hora": "بعد إغلاق السوق الأمريكية",
+   "eps": "1.89",
+   "voz": "الاثنين أوراكل: السوق تتوقع دولارًا وتسعة وثمانين سنتًا للسهم، وواحدًا وعشرين فاصل ثلاثة مليار دولار.",
+   "ingresos": "21.3 مليار"
+  },
+  {
+   "id": "len",
+   "tipo": "empresa",
+   "nombre": "لينار",
+   "latino": "Lennar",
+   "ticker": "LEN",
+   "dia": "الأربعاء 16 ديسمبر",
+   "hora": "بعد إغلاق السوق الأمريكية",
+   "eps": "1.44",
+   "voz": "الأربعاء لينار: دولار وأربعة وأربعون سنتًا للسهم."
+  },
+  {
+   "id": "ctas",
+   "tipo": "empresa",
+   "nombre": "سينتاس",
+   "latino": "Cintas",
+   "ticker": "CTAS",
+   "dia": "الخميس 17 ديسمبر",
+   "hora": "قبل افتتاح السوق الأمريكية",
+   "eps": "1.37",
+   "voz": "الخميس صباحًا سينتاس: دولار وسبعة وثلاثون سنتًا، وثلاثة فاصل صفر ثلاثة مليار.",
+   "ingresos": "3.03 مليار"
+  },
+  {
+   "id": "mu",
+   "tipo": "empresa",
+   "nombre": "مايكرون",
+   "latino": "Micron",
+   "ticker": "MU",
+   "dia": "الخميس 17 ديسمبر",
+   "hora": "بعد إغلاق السوق الأمريكية",
+   "eps": "38.27",
+   "voz": "ومساءً مايكرون: ثمانية وثلاثون دولارًا وسبعة وعشرون سنتًا، وواحد وستون فاصل تسعة مليار.",
+   "ingresos": "61.9 مليار"
+  },
+  {
+   "id": "nke",
+   "tipo": "empresa",
+   "nombre": "نايكي",
+   "latino": "Nike",
+   "ticker": "NKE",
+   "dia": "الخميس 17 ديسمبر",
+   "hora": "بعد إغلاق السوق الأمريكية",
+   "eps": "0.39",
+   "voz": "ونايكي: تسعة وثلاثون سنتًا، وأحد عشر فاصل واحد مليار.",
+   "ingresos": "11.1 مليار"
+  },
+  {
+   "id": "fin",
+   "tipo": "fin",
+   "voz": "تابع القناة لتحليل كل تقرير، ولأخبار وول ستريت: قناة نبض وول ستريت. محتوى إعلامي، وليس توصية استثمارية."
+  }
+ ],
+ "fuentes": [
+  {
+   "dato": "Oracle: 14-dic tras el cierre",
+   "fuente": "Oracle IR, PR Newswire 7-dic-2026",
+   "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Sets-the-Date-for-its-Second-Quarter-Fiscal-Year-2027-Earnings-Announcement/default.aspx"
+  },
+  {
+   "dato": "Oracle: BPA 1.89 / ingresos 21.3 mil M",
+   "fuente": "MarketBeat (1.89, 33 analistas); AlphaStreet (1.89 / 21.3); StockAnalysis (1.89 / 21.32); guía 1.85-1.93. Nasdaq/Zacks 1.56 en otra base",
+   "url": "https://news.alphastreet.com/oracle-orcl-q2-2027-preview-eps-est-1-89-reports-on-december-14/"
+  },
+  {
+   "dato": "Lennar: 16-dic tras el cierre",
+   "fuente": "Lennar, nota de prensa 2-dic-2026",
+   "url": "https://www.stocktitan.net/news/LEN/lennar-corporation-to-broadcast-its-fourth-quarter-2026-earnings-oq8mg2j4rmx1.html"
+  },
+  {
+   "dato": "Lennar: BPA 1.44",
+   "fuente": "Nasdaq/Zacks (1.44); StockAnalysis (1.438)",
+   "url": "https://api.nasdaq.com/api/calendar/earnings?date=2026-12-16"
+  },
+  {
+   "dato": "FUERA: ingresos de Lennar",
+   "fuente": "solo una fuente (StockAnalysis 8.77 mil M)",
+   "url": ""
+  },
+  {
+   "dato": "Cintas: 17-dic, webcast 10:00 ET (antes de la apertura)",
+   "fuente": "Cintas, Business Wire 3-dic-2026",
+   "url": "https://finviz.com/news/429897/cintas-corporation-announces-webcast-for-second-quarter-fiscal-year-2027-results"
+  },
+  {
+   "dato": "Cintas: BPA 1.37 / ingresos 3.03 mil M",
+   "fuente": "MarketBeat vía Defense World (1.37 / 3.03); Futu (1.365 / 3.03); StockAnalysis (1.365 / 3.03)",
+   "url": "https://www.defenseworld.net/2026/12/10/cintas-ctas-set-to-release-earnings-on-thursday.html"
+  },
+  {
+   "dato": "Micron: 17-dic, llamada 14:30 MT (tras el cierre)",
+   "fuente": "Micron, GlobeNewswire 19-nov-2026",
+   "url": "https://finviz.com/news/425476/micron-technology-to-report-fiscal-first-quarter-results-on-december-17-2026"
+  },
+  {
+   "dato": "Micron: BPA 38.27 / ingresos 61.9 mil M",
+   "fuente": "TipRanks (38.26 / 61.92); otra previa (38.27 / 61.81); StockAnalysis (38.29 / 61.94); guía 38.15 ±1 y 61.5 ±1.5 mil M",
+   "url": "https://en.coinotag.com/micron-mu-q1-earnings-dec-17-61-8b-revenue"
+  },
+  {
+   "dato": "Nike: 17-dic tras el cierre, llamada 14:00 PT",
+   "fuente": "NIKE, nota de prensa (Finviz/Benzinga)",
+   "url": "https://finviz.com/news/425890/nike-inc-announces-second-quarter-fiscal-2027-earnings-and-conference-call"
+  },
+  {
+   "dato": "Nike: BPA 0.39 / ingresos 11.1 mil M",
+   "fuente": "MarketBeat (0.385 / 11.15); StockAnalysis (0.386 / 11.11); varias previas 0.38. Fuera: Zacks 0.34",
+   "url": "https://www.defenseworld.net/2026/12/10/nike-nke-set-to-announce-quarterly-earnings-on-thursday.html"
+  },
+  {
+   "dato": "FUERA: FedEx",
+   "fuente": "sin fecha confirmada por la empresa (calendarios dicen 16-dic, 18-dic o feb-2027)",
+   "url": ""
+  },
+  {
+   "dato": "FUERA: Accenture (17-dic)",
+   "fuente": "empresa no estadounidense (Irlanda), regla del formato",
+   "url": ""
+  },
+  {
+   "dato": "Tadawul: ninguna de las 25 de calendar-FY26-saudi.json reporta; anuales FY26 hasta 31-mar-2027",
+   "fuente": "CMA; Argaam",
+   "url": "https://www.argaam.com/en/market-daily-financial-report/3/62944"
+  }
+ ],
+ "info": {
+  "titulo": "تقويم النتائج الأسبوعي: مايكرون وأوراكل ونايكي وشركتان أخريان (13 – 18 ديسمبر) #Shorts",
+  "resumen": "من يعلن نتائجه هذا الأسبوع وماذا تنتظر السوق؟ في تداول لا نتائج مرتقبة لكبرى الشركات التي نتابعها (المهلة النظامية للنتائج السنوية حتى 31 مارس 2027). وفي وول ستريت: أوراكل (الاثنين)، لينار (الأربعاء)، سينتاس ومايكرون ونايكي (الخميس).",
+  "lineas": [
+   "أوراكل (ORCL) – الاثنين 14 ديسمبر بعد الإغلاق: ربحية متوقعة 1.89 دولار، إيرادات 21.3 مليار دولار",
+   "لينار (LEN) – الأربعاء 16 ديسمبر بعد الإغلاق: 1.44 دولار",
+   "سينتاس (CTAS) – الخميس 17 ديسمبر قبل الافتتاح: 1.37 دولار، إيرادات 3.03 مليار دولار",
+   "مايكرون (MU) – الخميس 17 ديسمبر بعد الإغلاق: 38.27 دولار، إيرادات 61.9 مليار دولار",
+   "نايكي (NKE) – الخميس 17 ديسمبر بعد الإغلاق: 0.39 دولار، إيرادات 11.1 مليار دولار"
+  ],
+  "x": "📅 تقويم النتائج الأسبوعي\nتداول: لا نتائج مرتقبة لكبرى الشركات\nوول ستريت: أوراكل (الاثنين)، لينار (الأربعاء)، سينتاس ومايكرون ونايكي (الخميس)",
+  "linkedin": {
+   "titulo": "تقويم النتائج الأسبوعي | 13 – 18 ديسمبر 2026",
+   "datos": [
+    "تداول: لا نتائج مرتقبة هذا الأسبوع لكبرى الشركات التي نتابعها؛ المهلة النظامية للنتائج السنوية حتى 31 مارس 2027",
+    "الاثنين 14 ديسمبر: أوراكل (ربحية متوقعة 1.89 دولار مقابل 2.26 قبل عام، إيرادات 21.3 مليار)",
+    "الخميس 17 ديسمبر: مايكرون (38.27 دولار، إيرادات 61.9 مليار، أكثر من أربعة أضعاف العام الماضي)",
+    "الخميس أيضًا: سينتاس (1.37 دولار، 3.03 مليار) ونايكي (0.39 دولار، 11.1 مليار)؛ والأربعاء لينار (1.44 دولار)"
+   ],
+   "conclusion": "أسبوع محوره الذاكرة والحوسبة السحابية مع مايكرون وأوراكل، والمستهلك الأمريكي مع نايكي ولينار، بينما تبقى السوق السعودية في هدوء ما بين موسمين."
+  },
+  "hashtags": "#تقويم_النتائج #وول_ستريت #تداول #أسهم_السعودية #مايكرون #أوراكل #Shorts"
+ }
+}
