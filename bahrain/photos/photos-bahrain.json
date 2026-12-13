@@ -1,0 +1,32 @@
+{
+ "ALBH": {
+  "archivo": "img/albh.jpg",
+  "titulo": "File:Aerial View of Alba.jpg",
+  "autor": "Albasmelter",
+  "licencia": "CC BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Aerial_View_of_Alba.jpg",
+  "y": 0.5,
+  "nombre": "ألمنيوم البحرين (ألبا)",
+  "que": "Aerial view of the Alba smelter"
+ },
+ "BEYON": {
+  "archivo": "img/beyon.jpg",
+  "titulo": "File:Batelco Head Quarter.tif",
+  "autor": "Masdestructive",
+  "licencia": "CC BY-SA 3.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Batelco_Head_Quarter.tif",
+  "y": 0.55,
+  "nombre": "بيون (بتلكو)",
+  "que": "Batelco/Beyon headquarters, Hamala"
+ },
+ "GFH": {
+  "archivo": "img/gfh.jpg",
+  "titulo": "File:Bahrain Financial Harbour 2013.jpeg",
+  "autor": "ChinitoBoy",
+  "licencia": "CC BY 2.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Bahrain_Financial_Harbour_2013.jpeg",
+  "y": 0.5,
+  "nombre": "مجموعة جي إف إتش المالية",
+  "que": "Bahrain Financial Harbour, developed by GFH (head office there)"
+ }
+}

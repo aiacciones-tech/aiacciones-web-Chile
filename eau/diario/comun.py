@@ -84,6 +84,19 @@ def with_logo(arr, lg, x, y):
     reg = arr[y:y + h, x:x + w].astype(np.float32); arr[y:y + h, x:x + w] = (reg * (1 - al) + rgb * al).astype(np.uint8); return arr
 
 
+# Foto de la empresa (Daniel, 13-dic-2026): biblioteca común del canal en eau/fotos/ (solo Wikimedia Commons con licencia libre y crédito).
+import sys
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "fotos"))
+import fotos as FOTOS
+
+
+def con_foto(arr, t, x, y, w, h, a=1.0):
+    """Pega la foto de la empresa t (ticker) en (x, y) px, con opacidad a. Sin foto libre no hace nada."""
+    p = FOTOS.foto(t, w, h) if t else None
+    if p is None or a <= 0: return arr
+    reg = arr[y:y + h, x:x + w].astype(np.float32); arr[y:y + h, x:x + w] = (reg * (1 - a) + p.astype(np.float32) * a).astype(np.uint8); return arr
+
+
 def clean(ax):
     ax.set_facecolor(BG)
     for s in ax.spines.values(): s.set_visible(False)

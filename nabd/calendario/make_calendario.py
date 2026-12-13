@@ -9,6 +9,7 @@ import os, sys, json, datetime as dt
 from zoneinfo import ZoneInfo
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(HERE, "..", "diario"))
 from comun import *  # noqa: F401,F403
+sys.path.insert(0, os.path.join(HERE, "..", "fotos")); import fotos  # noqa: E402  (foto libre de la empresa, Daniel 13-dic-2026)
 W, H, FPS = 1080, 1920, 30
 AUD = os.environ.get("AUD", "aud"); MINDUR, MAXDUR = 44.0, 59.5
 XR = 0.86
@@ -109,7 +110,8 @@ def s_empresa(e, t):
     if e.get("ingresos_mm"): k.append(("الإيرادات", f"${e['ingresos_mm'] / 1000:.1f}B"))
     for i, (lab, big) in enumerate(k): kpi(f, XR - i * 0.42, lab, big, c)
     if e.get("ingresos_mm"): T(f, XR - 0.42, 0.285, "مليار دولار", MUTED, 28, alpha=c)
-    return with_logo(to_arr(f), LG, x=90, y=150)
+    arr = to_arr(f); fotos.fondo(arr, e.get("foto") or e["ticker"], BG, op=0.35 * a, credito_y=int(H * 0.745))  # foto de fondo + crédito
+    return with_logo(arr, LG, x=90, y=150)
 
 
 def s_cierre(e, t):
