@@ -86,3 +86,8 @@
   chilenas de lunes a viernes, los ya anunciados y los pagados la semana anterior; voz Lorenzo, 45-60 s. Lee `dividendos-cl/README.md` antes de cada episodio.
 - **AIAcciones Chile, foto de la empresa en cada video de acciones (13-dic-2026, Daniel, permanente):** si se habla de una empresa, sale una foto
   de ella. Solo Wikimedia Commons con licencia libre y crédito en pantalla; sin foto libre, el video sale sin foto. Biblioteca y pasos en `fotos-cl/README.md`.
+- **Arabia Saudita, Short semanal «توزيعات الأسبوع» (domingos 12:00-14:00 Riad, `saudi/dividendos/`, pedido de Daniel del 13-dic-2026):** dividendos que pagan
+  las acciones de Tadawul de domingo a jueves, los ya anunciados y los pagados la semana anterior; una empresa por escena, dos fuentes por dato.
+  Lee `saudi/dividendos/CLAUDE.md` antes de cada episodio: prevalece sobre el texto de su tarea programada.
+- **Arabia Saudita, foto de la empresa en cada vídeo de acciones (13-dic-2026, Daniel, permanente):** foto libre de Wikimedia Commons con crédito;
+  sin foto libre, la escena sale sin foto. Biblioteca y pasos en `saudi/fotos/README.md` (la usan dividendos, «سهم X», calendario, Short del diario y resultados).
