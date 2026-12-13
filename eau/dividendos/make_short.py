@@ -40,11 +40,11 @@ def top(f, e):
 def con_foto(arr, t, fy0, fy1, a, credito_y):
     """Foto de la empresa entre las alturas de figura fy1 (arriba) y fy0 (abajo), a todo el ancho útil; crédito debajo."""
     x0, x1 = int(0.08 * W), int(0.92 * W); y0, y1 = PX(fy1), PX(fy0)
-    return fotos.pegar(arr, t, x0, y0, x1 - x0, y1 - y0, alpha=a)
+    return fotos.pegar(arr, t, x0, y0, x1 - x0, y1 - y0, radio=28, alpha=a, degradado=True)
 
 
 def credito(f, t, y, a):
-    c = fotos.credito(t)
+    c = fotos.credito_ar(t)
     if c: f.text(XR, y, ar(c), color=MUTED, fontsize=17, ha="right", alpha=a)
 
 
@@ -109,7 +109,7 @@ def s_lista(e, t):
         if hay: fotos_px.append((r["foto"], y, b))
     tks = [r["foto"] for r in filas if fotos.tiene(r.get("foto"))]
     if tks:
-        cr = "\n".join(fotos.credito(k) for k in dict.fromkeys(tks))  # una línea de crédito por foto
+        cr = "\n".join(fotos.credito_ar(k) for k in dict.fromkeys(tks))  # una línea de crédito por foto
         T(f, XR, 0.625 - len(filas) * paso + 0.025, cr, MUTED, 17, alpha=a, va="top", linespacing=1.5)
     arr = to_arr(f)
     for k, y, b in fotos_px:  # miniatura cuadrada a la derecha de la fila

@@ -1,6 +1,6 @@
 {
  "EMAAR": {
-  "archivo": "img/EMAAR.jpg",
+  "archivo": "img/emaar.jpg",
   "titulo": "File:Emaar Logo on Fence in Dubai Marina on 9 March 2007.jpg",
   "autor": "Imre Solt",
   "licencia": "CC BY-SA 3.0",
@@ -9,7 +9,7 @@
   "que": "شعار إعمار في دبي مارينا"
  },
  "EMIRATESNBD": {
-  "archivo": "img/EMIRATESNBD.jpg",
+  "archivo": "img/emiratesnbd.jpg",
   "titulo": "File:Emirates NBD, 25 Knightsbridge, Knightsbridge, March 2026.jpg",
   "autor": "No Swan So Fine",
   "licencia": "CC BY-SA 4.0",
@@ -18,7 +18,7 @@
   "que": "مبنى بنك الإمارات دبي الوطني في لندن"
  },
  "DIB": {
-  "archivo": "img/DIB.jpg",
+  "archivo": "img/dib.jpg",
   "titulo": "File:Dubai Islamic Bank - panoramio.jpg",
   "autor": "Mahmoud Farrag",
   "licencia": "CC BY 3.0",
@@ -27,7 +27,7 @@
   "que": "مبنى بنك دبي الإسلامي"
  },
  "SALIK": {
-  "archivo": "img/SALIK.jpg",
+  "archivo": "img/salik.jpg",
   "titulo": "File:Road sign Salik Dubai.JPG",
   "autor": "Steven Lek",
   "licencia": "CC BY-SA 4.0",
@@ -36,7 +36,7 @@
   "que": "لافتة بوابة سالك"
  },
  "DTC": {
-  "archivo": "img/DTC.jpg",
+  "archivo": "img/dtc.jpg",
   "titulo": "File:Dubai taxi camry.jpg",
   "autor": "Shahroozporia",
   "licencia": "CC BY-SA 3.0",
@@ -45,7 +45,7 @@
   "que": "سيارة أجرة من تاكسي دبي"
  },
  "TECOM": {
-  "archivo": "img/TECOM.jpg",
+  "archivo": "img/tecom.jpg",
   "titulo": "File:Dubai Internet City Sign.jpg",
   "autor": "Nowitscorrect",
   "licencia": "CC BY-SA 4.0",
@@ -54,7 +54,7 @@
   "que": "مدينة دبي للإنترنت (تيكوم)"
  },
  "AIRARABIA": {
-  "archivo": "img/AIRARABIA.jpg",
+  "archivo": "img/airarabia.jpg",
   "titulo": "File:Air Arabia Airbus A320 A6-ANR at Schiphol 27-08-2021.jpg",
   "autor": "Robbie Klinkenberg",
   "licencia": "CC BY-SA 4.0",
@@ -63,7 +63,7 @@
   "que": "طائرة العربية للطيران A320"
  },
  "ETISALAT": {
-  "archivo": "img/ETISALAT.jpg",
+  "archivo": "img/etisalat.jpg",
   "titulo": "File:Etisalat tower - panoramio.jpg",
   "autor": "patano",
   "licencia": "CC BY-SA 3.0",
@@ -72,7 +72,7 @@
   "que": "برج اتصالات (e&)"
  },
  "AGILITY": {
-  "archivo": "img/AGILITY.jpg",
+  "archivo": "img/agility.jpg",
   "titulo": "File:Agility Logistics in Hannover, Germany.jpg",
   "autor": "Gerd Fahrenhorst",
   "licencia": "CC BY 4.0",

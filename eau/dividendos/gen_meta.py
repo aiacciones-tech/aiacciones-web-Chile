@@ -25,6 +25,7 @@ bloque_listas = "\n\n".join(x["titular"] + ":\n" + "\n".join("• " + lin_fila(r
 cortas = [f"• {e['dia'].split(' · ')[0]}: {e['nombre']} {e['monto']}" for e in pagos]
 tks = [e.get("foto") for e in E if e.get("foto")] + [r.get("foto") for x in listas for r in x["filas"] if r.get("foto")]
 cred = fotos.creditos_desc(tks)
+cred = ("الصور من ويكيميديا كومنز (رخصة حرة):\n" + cred) if cred else ""
 
 desc = (f"توزيعات الأسبوع ({I['semana_txt']}): ما تدفعه أسهم سوق أبوظبي وسوق دبي من الاثنين إلى الجمعة، أولًا شركات مؤشري فوتسي سوق أبوظبي العام وسوق دبي العام.\n\n"
         + "\n".join("• " + lin_pago(e) for e in pagos) + (f"\n\n{bloque_listas}" if listas else "")

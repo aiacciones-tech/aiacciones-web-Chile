@@ -1,30 +1,29 @@
-# Fotos de empresas de ADX y DFM (módulo compartido de los videos de @AIStocksUAE)
+# Fotos de las empresas en los vídeos de @AIStocksUAE (biblioteca común del canal)
 
-Regla de Daniel (13-dic-2026, todos los videos de acciones): **cada video lleva una foto de la empresa de la que habla**. Solo fotos de
-Wikimedia Commons con licencia libre (CC0, dominio público, CC BY, CC BY-SA), con autor y licencia en pantalla y en la descripción.
-Si no hay una foto libre y clara de la empresa (sede, planta, flota, productos, su activo emblemático), la escena sale sin foto: nunca
-fotos de bancos de imágenes, de la prensa o de la web de la empresa.
+Regla de Daniel (13-dic-2026, permanente): **cada vídeo de acciones lleva una foto de la empresa de la que habla.** Solo fotos de Wikimedia
+Commons con licencia libre (CC0, dominio público, CC BY, CC BY-SA), con el autor y la licencia en pantalla y en la descripción. Si una empresa
+no tiene una foto libre que la muestre de verdad (sede, planta, flota, productos, un proyecto suyo reconocible), su escena va sin foto: nunca
+fotos de bancos de imágenes, de la prensa ni de las webs de las empresas.
 
-## Uso desde cualquier generador de `eau/` (diario, calendario, fundamental, resultados, dividendos)
-```python
-sys.path.insert(0, os.path.join(HERE, "..", "fotos")); import fotos
-fotos.tiene("EMAAR")                       # ¿hay foto?
-fotos.pegar(arr, "EMAAR", x, y, w, h)      # pega la foto recortada (esquinas redondeadas, degradado abajo) en un fotograma RGB
-fotos.foto("EMAAR", w, h)                  # o el recorte como array, o None
-fotos.credito("EMAAR")                     # crédito corto para pantalla (obligatorio si sale la foto)
-fotos.creditos_desc(["EMAAR", "DEWA"])     # bloque de créditos para la descripción de YouTube
-```
-Lo usa `eau/dividendos/make_short.py` (y su `gen_meta.py` para los créditos). La clave es el ticker de ADX/DFM.
+Una sola biblioteca para todo el canal (diario, serie fundamental, calendario, dividendos...): no crees otra; añade aquí las empresas que falten.
 
-## Biblioteca
-`fotos.json`: `{"<TICKER>": {"archivo": "img/<TICKER>.jpg", "titulo", "autor", "licencia", "pagina", "y", "que"}}`
-(`y` 0-1 = encuadre vertical del recorte; `que` = qué se ve, en una línea). Imágenes de 1280 px en `img/`.
+## Piezas
+- `fotos.json`: `{"<TICKER>": {"archivo": "img/<ticker>.jpg", "titulo": "File:...", "autor", "licencia", "pagina" (URL de la ficha en Commons), "y", "que"}}`.
+  Ticker = el de TradingView sin mercado (`EMAAR`, `FAB`, `ADNOCGAS`...). `y` (0-1) es el encuadre vertical del recorte; `que`, qué se ve.
+- `fotos.py`: `tiene(ticker)`, `foto(ticker, w, h)` (recorte RGB o `None`), `pegar(arr, ticker, x, y, w, h, radio=, alpha=, degradado=)`,
+  `credito(ticker)` (pantalla, en latín), `credito_ar(ticker)`, `credito_desc(ticker)` y `creditos_desc([tickers])` (descripción). Acepta `DFM:EMAAR` o `EMAAR`.
+- Vídeo diario: `comun.con_foto()`; ver «Foto de la empresa» en `eau/diario/README.md`. Short de dividendos: `eau/dividendos/make_short.py`.
+- Hoy en la biblioteca: EMAAR, EMIRATESNBD, DIB, SALIK, DTC, TECOM, AIRARABIA, ETISALAT, AGILITY. Buscadas sin foto libre clara (13-dic-2026):
+  filiales de ADNOC, FAB, ADCB, ADIB, ALDAR, BOROUGE, EMPOWER, PARKIN, du (EITC), Mashreq y DEWA (solo una oficina sin rótulo).
 
 ## Añadir una empresa
-El contenedor de Claude no llega a Wikimedia: la búsqueda y la descarga las hace GitHub Actions (`.github/workflows/fotos-eau.yml`, que usa
-`fotos-cl/commons.py` de Chile a través de `commons_eau.py`). Desde una rama `claude/...`:
-1. `bash eau/fotos/pedir.sh buscar <id> <pedido.json> <scratch>/c` con `{"buscar": {"EMAAR": ["Emaar Properties", "Emaar Square"]}}`:
-   deja `candidatos.json` y miniaturas `EMAAR-<n>.jpg` (solo licencias libres y más de 900 px de ancho). Mira las miniaturas y elige una
-   que muestre claramente a la empresa (su logotipo, sede o activo propio; no una vista genérica de la ciudad).
-2. `bash eau/fotos/pedir.sh bajar <id> <pedido.json> <scratch>/b` con `{"bajar": {"EMAAR": "File:Nombre.jpg"}}`: deja `EMAAR.jpg` y `creditos.json`.
-3. Copia el jpg a `img/`, añade la entrada a `fotos.json` con los datos de `creditos.json` y súbelo con el resto. Borra los pedidos de `pedidos/` antes del PR.
+La sesión de Claude no llega a Wikimedia; la búsqueda y la descarga se hacen en GitHub Actions. Dos caminos (mismo filtro de licencias, `fotos-cl/commons.py`):
+- **`eau/fotos/pedir.sh`** (desde una rama `claude/...`, workflow `fotos-eau.yml`; usa `commons_eau.py`, con User-Agent conforme a Wikimedia y
+  reintentos: el 13-dic-2026 Wikimedia devolvió 429 a la versión sin ellos). Sube el pedido en la rama actual: bórralo de `pedidos/` antes del PR.
+- `fotos-cl/pedir.sh` (workflow de Chile, sin tocar sus archivos), con ids que empiecen por `eau-`.
+
+1. `bash eau/fotos/pedir.sh buscar eau-<id> <pedido.json> <scratch>/c` con `{"buscar": {"ALDAR": ["Aldar headquarters Abu Dhabi"]}}`: deja
+   `candidatos.json` y miniaturas (solo licencias libres, más de 900 px). Mira las miniaturas y elige la que muestre claramente a la empresa.
+2. `bash eau/fotos/pedir.sh bajar eau-<id> <pedido.json> <scratch>/b` con `{"bajar": {"ALDAR": "File:Nombre.jpg"}}`: deja `ALDAR.jpg` (1280 px) y `creditos.json`.
+3. Copia el jpg a `img/<ticker en minúsculas>.jpg`, añade la entrada a `fotos.json` con los datos de `creditos.json`, comprueba el recorte
+   (`y`) y súbelo en un PR.
