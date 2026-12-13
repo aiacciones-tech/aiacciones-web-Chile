@@ -1,0 +1,181 @@
+{
+ "base": "dividendos-2026-12-14",
+ "semana": [
+  "2026-12-14",
+  "2026-12-18"
+ ],
+ "fuentes": "المصادر: بيانات الشركات وملفات SEC، وجداول توزيع State Street وInvesco وiShares، وHargreaves Lansdown وDivvyDiary وMarket Chameleon وDividend Vision.",
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "destacada": "ألفابت",
+   "linea1": "تصرف توزيعاتها هذا الأسبوع",
+   "foto": "GOOGL",
+   "lineas": [
+    "برودكوم: آخر يوم للشراء الجمعة",
+    "ومواعيد صناديق المؤشرات الكبرى"
+   ],
+   "voz": "توزيعات الأسبوع في وول ستريت: ألفابت تصرف أرباحها يوم الاثنين، وبرودكوم ترفع توزيعها، ومواعيد صناديق المؤشرات الكبرى."
+  },
+  {
+   "tipo": "pago",
+   "seccion": "semana",
+   "nombre": "ألفابت",
+   "ticker": "GOOGL",
+   "foto": "GOOGL",
+   "monto": 0.22,
+   "tipo_div": "توزيع نقدي ربع سنوي",
+   "nota": "لحاملي السهمين A وC",
+   "ex": "2026-12-07",
+   "registro": "2026-12-07",
+   "pago": "2026-12-14",
+   "fuentes_dato": [
+    "Hargreaves Lansdown (ex 7-dic, pago 14-dic, 0,22 $)",
+    "DivvyDiary (ex 7-dic, pago 14-dic, 0,22 $)",
+    "Pluang (registro 7-dic, pago 14-dic)"
+   ],
+   "voz": "ألفابت، الشركة الأم لغوغل، تصرف يوم الاثنين توزيعاً نقدياً ربع سنوي قدره اثنان وعشرون سنتاً للسهم، لمن كان يملك السهم في السابع من ديسمبر."
+  },
+  {
+   "tipo": "pago",
+   "seccion": "limite",
+   "nombre": "برودكوم",
+   "ticker": "AVGO",
+   "foto": "AVGO",
+   "monto": 0.72,
+   "tipo_div": "توزيع نقدي ربع سنوي",
+   "nota": "رفعته نحو 11% (أُعلن في 9 ديسمبر)",
+   "registro": "2026-12-21",
+   "pago": "2026-12-31",
+   "fuentes_dato": [
+    "Broadcom, nota de resultados del 9-dic-2026 (8-K SEC): 0,72 $, registro 21-dic, pago 31-dic",
+    "FourWeekMBA: sube 11 % a 72 centavos, pago 31-dic, registro 21-dic"
+   ],
+   "voz": "برودكوم رفعت توزيعها الفصلي نحو أحد عشر بالمئة، إلى اثنين وسبعين سنتاً للسهم. آخر يوم للشراء للحصول عليه هو الجمعة الثامن عشر من ديسمبر، والصرف في الحادي والثلاثين."
+  },
+  {
+   "tipo": "pago",
+   "seccion": "nuevo",
+   "nombre": "إيلي ليلي",
+   "ticker": "LLY",
+   "foto": "LLY",
+   "monto": 1.99,
+   "tipo_div": "توزيع نقدي ربع سنوي",
+   "nota": "زيادة 15% (أُعلنت في 7 ديسمبر)",
+   "registro": "2027-02-12",
+   "pago": "2027-03-10",
+   "fuentes_dato": [
+    "Lilly 8-K SEC del 7-dic-2026: 1,99 $, registro 12-feb-2027, pago 10-mar-2027",
+    "Panabee: sube 15 %, 1,99 $, registro 12-feb, pago 10-mar"
+   ],
+   "voz": "وإيلي ليلي أعلنت زيادة توزيعها خمسة عشر بالمئة، إلى دولار وتسعة وتسعين سنتاً للسهم، يُصرف في العاشر من مارس."
+  },
+  {
+   "tipo": "lista",
+   "titulo": "صناديق المؤشرات هذا الأسبوع",
+   "subtitulo": "قيمة التوزيع تُعلن قرب الموعد",
+   "color": "#D4AF37",
+   "filas": [
+    {
+     "nombre": "صندوق إس آند بي 500",
+     "ticker": "SPY",
+     "ex": "2026-12-18",
+     "pago": "2027-01-29",
+     "fuentes_dato": [
+      "State Street, calendario 2026",
+      "Dividend Vision",
+      "Market Chameleon"
+     ]
+    },
+    {
+     "nombre": "صندوق ناسداك 100",
+     "ticker": "QQQ",
+     "ex": "2026-12-21",
+     "fuentes_dato": [
+      "Dividend Vision (calendario de Invesco)",
+      "Market Chameleon"
+     ]
+    },
+    {
+     "nombre": "صندوق داو جونز",
+     "ticker": "DIA",
+     "ex": "2026-12-18",
+     "pago": "2026-12-14",
+     "detalle": "يُصرف الاثنين 14 ديسمبر · آخر يوم للشراء: الخميس 17",
+     "fuentes_dato": [
+      "State Street, calendario 2026 (pago 14-dic, ex 18-dic)",
+      "Market Chameleon"
+     ]
+    },
+    {
+     "nombre": "صندوق راسل 2000",
+     "ticker": "IWM",
+     "ex": "2026-12-15",
+     "fuentes_dato": [
+      "Dividend Vision (calendario de iShares)",
+      "Market Chameleon"
+     ]
+    }
+   ],
+   "voz": "ومن صناديق المؤشرات: آخر يوم لشراء صندوق إس آند بي خمسمئة هو الخميس، وصندوق ناسداك مئة الجمعة، وصندوق راسل ألفين الاثنين. وصندوق داو جونز يصرف توزيعه يوم الاثنين."
+  },
+  {
+   "tipo": "lista",
+   "titulo": "صُرفت الأسبوع الماضي",
+   "color": "#22C55E",
+   "filas": [
+    {
+     "nombre": "مايكروسوفت",
+     "ticker": "MSFT",
+     "foto": "MSFT",
+     "derecha": "$0.98",
+     "pago": "2026-12-10",
+     "fuentes_dato": [
+      "Microsoft, 15-sep-2026",
+      "DivvyDiary"
+     ]
+    },
+    {
+     "nombre": "إيلي ليلي",
+     "ticker": "LLY",
+     "foto": "LLY",
+     "derecha": "$1.73",
+     "pago": "2026-12-10",
+     "fuentes_dato": [
+      "Lilly, dividendo del 4.º trimestre 2026 (grafa/kalkine)",
+      "DivvyDiary"
+     ]
+    },
+    {
+     "nombre": "جونسون آند جونسون",
+     "ticker": "JNJ",
+     "foto": "JNJ",
+     "derecha": "$1.34",
+     "pago": "2026-12-08",
+     "fuentes_dato": [
+      "J&J, 13-oct-2026",
+      "Snowball Analytics",
+      "DivvyDiary"
+     ]
+    },
+    {
+     "nombre": "إكسون موبيل",
+     "ticker": "XOM",
+     "foto": "XOM",
+     "derecha": "$1.07",
+     "pago": "2026-12-10",
+     "fuentes_dato": [
+      "ExxonMobil, resultados 3T-2026",
+      "Snowball Analytics",
+      "DivvyDiary"
+     ]
+    }
+   ],
+   "voz": "وفي الأسبوع الماضي صرفت مايكروسوفت وإيلي ليلي وجونسون آند جونسون وإكسون موبيل توزيعاتها الفصلية."
+  },
+  {
+   "tipo": "cierre",
+   "voz": "تابع القناة لتوزيعات كل أسبوع. محتوى إعلامي، وليس توصية استثمارية."
+  }
+ ]
+}
