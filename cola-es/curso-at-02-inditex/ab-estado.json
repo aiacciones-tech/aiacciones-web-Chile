@@ -1,0 +1,25 @@
+{
+ "slug": "curso-at-02-inditex",
+ "videoId": "zgRRgGwHdic",
+ "que": "titulo",
+ "variantes": {
+  "A": {
+   "estilo": "serie",
+   "titulo": "El RSI: en sobrecompra 6 veces y Inditex siguió subiendo un 14 % | Análisis técnico fácil, cap. 2"
+  },
+  "B": {
+   "estilo": "pregunta",
+   "titulo": "¿Qué es el RSI? Sobrecompra y sobreventa con el gráfico real de Inditex"
+  }
+ },
+ "orden": "BA",
+ "inicio": "2026-12-13",
+ "mostrada": "A",
+ "cambios": [
+  {
+   "variante": "A",
+   "utc": "2026-12-13T08:58:49+00:00"
+  }
+ ],
+ "dias": []
+}

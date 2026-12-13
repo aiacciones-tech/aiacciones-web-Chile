@@ -14,7 +14,7 @@
  },
  "orden": "AB",
  "inicio": "2026-12-03",
- "mostrada": "A",
+ "mostrada": "B",
  "contadores": {},
  "cambios": [
   {
@@ -52,6 +52,10 @@
   {
    "variante": "A",
    "utc": "2026-12-12T23:59:24+00:00"
+  },
+  {
+   "variante": "B",
+   "utc": "2026-12-13T23:43:50+00:00"
   }
  ],
  "dias": [

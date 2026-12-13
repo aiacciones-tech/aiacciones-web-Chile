@@ -14,7 +14,7 @@
  },
  "orden": "AB",
  "inicio": "2026-12-02",
- "mostrada": "B",
+ "mostrada": "A",
  "contadores": {
   "2026-12-03": {
    "vistas": 12,
@@ -61,13 +61,45 @@
   {
    "variante": "B",
    "utc": "2026-12-12T23:59:21+00:00"
+  },
+  {
+   "variante": "A",
+   "utc": "2026-12-13T23:43:47+00:00"
   }
  ],
  "dias": [
   {
    "fecha": "2026-12-03",
    "variante": "A",
-   "vistas": null
+   "vistas": 9,
+   "impresiones": 0
   }
- ]
+ ],
+ "fin_alternancia": "2026-12-13",
+ "resultado": {
+  "A": {
+   "vistas": 9,
+   "dias": 1
+  },
+  "B": {
+   "vistas": 0,
+   "dias": 0
+  }
+ },
+ "analytics": {
+  "A": {
+   "vistas": 9,
+   "impresiones": 0,
+   "ctr": null
+  },
+  "B": {
+   "vistas": 0,
+   "impresiones": 0,
+   "ctr": null
+  }
+ },
+ "analytics_hecho": "2026-12-13T23:43:44+00:00",
+ "ganador": "A",
+ "metrica": "sin datos (se deja la A)",
+ "cerrado": "2026-12-13T23:43:44+00:00"
 }
