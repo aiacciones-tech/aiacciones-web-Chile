@@ -1,0 +1,41 @@
+{
+ "semana": "14 al 18 de diciembre de 2026",
+ "rango": "14-18 DIC",
+ "out": "dividendos-semana-2026-12-14.mp4",
+ "fuente": "Montos y fechas: hechos esenciales a la CMF, Bolsa de Santiago\n(vía trii.cl), Dividendera y Diario Estrategia (13-dic-2026).",
+ "escenas": [
+  {"tipo": "gancho", "frase": "Esta semana paga", "top": "Andina", "n_mas": 3,
+   "voz": "Esta semana paga dividendos Embotelladora Andina… y tres empresas más de la bolsa chilena."},
+  {"tipo": "pago", "dia": "lunes 14", "nombre": "Sigdo Koppers", "ticker": "SK",
+   "montos": [{"lab": "Provisorio", "v": "US$0,00656"}], "nota": "Fijado en dólares, se paga en pesos",
+   "limite": "7 dic", "pago": "14 dic", "src": "hecho esencial CMF (1-dic), Stock Events",
+   "voz": "El lunes abre Sigdo Koppers, con un dividendo provisorio fijado en dólares que se paga en pesos."},
+  {"tipo": "pago", "dia": "miércoles 16", "nombre": "IAM", "ticker": "IAM · IPSA",
+   "montos": [{"lab": "Provisorio", "v": "$22,55"}], "nota": "Controladora de Aguas Andinas",
+   "limite": "10 dic", "pago": "16 dic", "src": "hecho esencial CMF (25-nov), Bolsa de Santiago",
+   "voz": "El miércoles, IAM, la controladora de Aguas Andinas: veintidós pesos con cincuenta y cinco por acción."},
+  {"tipo": "pago", "dia": "miércoles 16", "nombre": "Naturgy Chile", "ticker": "NTGCLGAS",
+   "montos": [{"lab": "Provisorio", "v": "$32"}, {"lab": "Eventual", "v": "$50"}], "nota": "Dueña de Metrogas · $82 en total",
+   "limite": "10 dic", "pago": "16 dic", "src": "hecho esencial CMF (25-nov), Bolsa de Santiago",
+   "voz": "El mismo día, Naturgy Chile, dueña de Metrogas: treinta y dos pesos provisorios más cincuenta de un dividendo eventual. Ochenta y dos en total."},
+  {"tipo": "pago", "dia": "jueves 17", "nombre": "Embotelladora Andina", "ticker": "ANDINA-B · IPSA",
+   "montos": [{"lab": "Serie B", "v": "$56,10"}, {"lab": "Serie A", "v": "$51,00"}], "nota": "Dividendo provisorio",
+   "limite": "11 dic", "pago": "17 dic", "src": "hecho esencial CMF (25-nov), Bolsa de Santiago",
+   "voz": "Y el jueves, Embotelladora Andina: cincuenta y seis pesos con diez por la serie B y cincuenta y uno por la serie A."},
+  {"tipo": "lista", "titulo": "Ya anunciados", "sub": "Pagos de las próximas semanas",
+   "items": [
+    {"nombre": "Lipigas", "det": "Provisorio · límite 15 dic · pago 21 dic", "monto": "$170"},
+    {"nombre": "Quiñenco", "det": "Provisorio · límite 17 dic · pago 23 dic", "monto": "$60"},
+    {"nombre": "SAAM", "det": "Provisorio · límite 21 dic · pago 28 dic", "monto": "US$0,0041"}],
+   "src": "Diario Estrategia (hechos esenciales), Dividendera, trii.cl",
+   "voz": "Ya anunciados para después: Lipigas, ciento setenta pesos el veintiuno; Quiñenco, sesenta pesos el veintitrés; y SAAM, en dólares, el veintiocho."},
+  {"tipo": "lista", "titulo": "Ya pagaron", "sub": "Viernes 11 de diciembre",
+   "items": [
+    {"nombre": "Aguas Andinas", "det": "Provisorio · series A y B", "monto": "$7,35"},
+    {"nombre": "Colbún", "det": "Provisorio · fijado en dólares", "monto": "US$0,0078"}],
+   "src": "hechos esenciales CMF (25-nov), Bolsa de Santiago",
+   "voz": "Y el viernes pasado pagaron Aguas Andinas, siete pesos con treinta y cinco, y Colbún."},
+  {"tipo": "fin",
+   "voz": "Sigue el canal para los dividendos de cada semana."}
+ ]
+}
