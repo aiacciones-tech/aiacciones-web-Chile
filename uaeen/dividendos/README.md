@@ -6,7 +6,8 @@ Pedido por Daniel el 13-dic-2026 (misma plantilla que el Short de dividendos de 
 (elección de Daniel), con los pagos de lunes a viernes de la semana que empieza. **Si de lunes a viernes no paga ninguna empresa, no se publica.**
 
 ## Contenido
-- Solo acciones de DFM y ADX (nada de Nasdaq Dubai ni fondos/ETF como SUKUK, USTBILL, CHADX…). Primero las del índice principal:
+- Solo empresas emiratíes de DFM y ADX: fuera fondos/ETF (SUKUK, USTBILL, CHADX…), Nasdaq Dubai y extranjeras con doble cotización
+  (Agility, GFH, Sudatel, Saudia, bancos de Kuwait/Qatar/Bahréin, Air Arabia sí es local…). Ante la duda, mira el país de la sede. Primero las del índice principal:
   FTSE ADX General (FADGI) y DFM General (DFMGI). Menos empresas está bien.
 - Escenas (`short.json`, ver `semanas/plantilla/`):
   1. `gancho`: abre con la frase obligatoria de los Shorts, "I'm Oliver, AI presenter of UAE Stocks and Dividends." y sigue
