@@ -34,7 +34,7 @@ publica** (`make_dividendos.py` lo rechaza) y se avisa en el resumen.
 una escena por empresa (~6-9 s) → ETF (~8 s) → «صُرفت الأسبوع الماضي» (~6 s) → cierre «تابع القناة لتوزيعات كل أسبوع. محتوى إعلامي، وليس توصية استثمارية.»
 Título con gancho y cifra en `"titulo"` (p. ej. «توزيعات الأسبوع: ألفابت تصرف 0.22$ وبرودكوم ترفع توزيعها 11%»), sin la fecha al inicio.
 
-## Pasos de cada domingo (tarea programada ~07:30 UTC)
+## Pasos de cada domingo (tarea programada 06:17 UTC = 09:17 Riad)
 0. Lee este archivo. `pip install matplotlib arabic_reshaper python-bidi imageio-ffmpeg`. Rama `claude/nabd-dividendos-<lunes>` desde main.
    `<base>` = `dividendos-<fecha del lunes>`.
 1. Busca en la web (WebSearch/WebFetch) los dividendos de las 15 que pagan y de los 4 ETF: pagos de lunes a viernes, fechas límite de la

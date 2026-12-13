@@ -77,9 +77,25 @@ def poner_foto(arr, t, x, y, w, h, alpha=1.0, credito_en_pantalla=True, r=22, fs
     al = _mascara(w, h, r) * alpha
     reg = arr[y:y + h, x:x + w].astype(np.float32); arr[y:y + h, x:x + w] = (reg * (1 - al) + im.astype(np.float32) * al).astype(np.uint8)
     if credito_en_pantalla:
-        c = _texto(credito(t), fs); ch, cw = c.shape[:2]; cw = min(cw, w); c = c[:, :cw]
+        c = _texto(credito(t), fs); ch, cw = c.shape[:2]; cw = min(cw, x + w); c = c[:, c.shape[1] - cw:]
         cx, cy = x + w - cw, y + h + 4
         if cy + ch <= arr.shape[0]:
             a2 = c[:, :, 3:4].astype(np.float32) / 255.0 * alpha
             reg = arr[cy:cy + ch, cx:cx + cw].astype(np.float32); arr[cy:cy + ch, cx:cx + cw] = (reg * (1 - a2) + c[:, :, :3] * a2).astype(np.uint8)
+    return True
+
+
+def fondo(arr, t, bg, op=0.24, credito_y=None, fs=18):
+    """Foto de la empresa como fondo oscurecido detrás de la escena ya dibujada (para escenas sin hueco libre, p. ej. los Shorts del
+    calendario): los píxeles del color de fondo bg pasan a bg*(1-op) + foto*op. credito_y (px) pone el crédito abajo a la izquierda."""
+    H_, W_ = arr.shape[:2]; im = foto(t, W_, H_)
+    if im is None: return False
+    b = np.array([int(bg[i:i + 2], 16) for i in (1, 3, 5)], np.float32)
+    m = (np.abs(arr.astype(np.float32) - b).sum(axis=2, keepdims=True) < 18).astype(np.float32) * op
+    arr[:] = (arr * (1 - m) + (b * (1 - op) + im.astype(np.float32) * op) * m).astype(np.uint8)
+    if credito_y is not None:
+        c = _texto(credito(t), fs); ch, cw = c.shape[:2]; cw = min(cw, W_ - 60)
+        a2 = c[:, :cw, 3:4].astype(np.float32) / 255.0; cx = 60
+        reg = arr[credito_y:credito_y + ch, cx:cx + cw].astype(np.float32)
+        arr[credito_y:credito_y + ch, cx:cx + cw] = (reg * (1 - a2) + c[:, :cw, :3] * a2).astype(np.uint8)
     return True

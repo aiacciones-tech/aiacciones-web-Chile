@@ -11,7 +11,10 @@ de bancos de imágenes, prensa o webs de las empresas.
   Sin foto libre clara: ORCL, PLTR, MA, ANT (vuelve a buscar de vez en cuando con otras consultas).
 - `fotos.py`: `foto()`, `tiene()`, `credito()`, `creditos_desc(tickers)` (bloque «📷 الصور» para la descripción) y
   `poner_foto(arr, ticker, x, y, w, h, alpha)` (pega con esquinas redondeadas y el crédito debajo). GOOG → GOOGL, BRK.B → BRK.
-- Lo usa `nabd/dividendos/` (y el resto de generadores de Nabd a medida que se conectan; ver la lista de abajo).
+- Lo usan: `nabd/dividendos/` (cada escena), `nabd/calendario/` (fondo de cada empresa), `nabd/serie20/make_episodio.py` (portada),
+  `nabd/fundamental/make_capitulo.py` (portada; también exprés y guías evergreen con `"foto"`), el diario `nabd/diario/make_video.py`
+  (escenas «أسهم اليوم») y `make_short.py` (`"foto"` en el JSON del Short: fondo). Los generadores de metadatos añaden los créditos.
+- Las acciones del diario suelen estar fuera de las 22: la biblioteca crece pidiendo las que falten (paso de cada CLAUDE.md).
 - `commons.py` + `.github/workflows/fotos-Nabd.yml` + `pedir.sh`: el contenedor de Claude no llega a Wikimedia; la búsqueda y la descarga
   van por GitHub Actions, con cola propia (la de `fotos-cl/` la comparten los demás canales y cancela pedidos).
 
