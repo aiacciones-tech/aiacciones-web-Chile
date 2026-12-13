@@ -4,7 +4,7 @@
 #   buscar: {"buscar": {"EMAAR": ["Burj Khalifa", "Emaar Properties"]}}  -> candidatos.json + miniaturas <TICKER>-<n>.jpg (solo licencias libres, ≥900 px)
 #   bajar:  {"bajar": {"EMAAR": "File:Nombre.jpg"}}                        -> EMAAR.jpg (1280 px) + creditos.json
 # Sube eau/fotos/pedidos/<id>.json en la rama actual (commit + push); el workflow deja <id>/ en la rama fotos-eau-res (sin historial).
-# La búsqueda y la descarga las hace fotos-cl/commons.py (el mismo de Chile: solo licencias libres, sin NC ni ND).
+# La búsqueda y la descarga las hace fotos-cl/commons.py (el de Chile: solo licencias libres, sin NC ni ND) vía eau/fotos/commons_eau.py.
 set -e
 MODO="$1"; ID="$2"; PED="$3"; DEST="$4"
 [[ "$ID" =~ ^[a-z0-9][a-z0-9-]*$ ]] || { echo "id inválido: $ID"; exit 1; }

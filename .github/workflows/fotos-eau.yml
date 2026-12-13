@@ -1,6 +1,6 @@
 # Fotos de empresas de ADX y DFM para los videos de @AIStocksUAE (Daniel, 13-dic-2026: cada video de acciones lleva una foto de la empresa).
 # Se lanza cuando eau/fotos/pedir.sh sube eau/fotos/pedidos/<id>.json a una rama claude/**. Solo Wikimedia Commons con licencia libre
-# (la búsqueda y la descarga las hace fotos-cl/commons.py, el mismo script de Chile). Deja <id>/ en la rama fotos-eau-res (un solo commit
+# (la búsqueda y la descarga las hace fotos-cl/commons.py, el script de Chile, por eau/fotos/commons_eau.py). Deja <id>/ en la rama fotos-eau-res (un solo commit
 # sin historial; carpetas de más de 15 días se borran).
 name: Fotos de empresas (EAU)
 on:
@@ -30,7 +30,7 @@ jobs:
           for p in $(git diff --name-only HEAD~1 HEAD -- 'eau/fotos/pedidos/*.json' 2>/dev/null || ls eau/fotos/pedidos/*.json); do
             [ -f "$p" ] || continue
             id=$(basename "$p" .json); modo=$(python3 -c "import json,sys;print(json.load(open(sys.argv[1]))['modo'])" "$p")
-            echo "pedido $id ($modo)"; rm -rf "/tmp/res/$id"; python3 fotos-cl/commons.py "$modo" "$p" "/tmp/res/$id"
+            echo "pedido $id ($modo)"; rm -rf "/tmp/res/$id"; python3 eau/fotos/commons_eau.py "$modo" "$p" "/tmp/res/$id"
             sha1sum "$p" | cut -c1-16 > "/tmp/res/$id/pedido.sha"
           done
       - name: Subir a la rama fotos-eau-res
