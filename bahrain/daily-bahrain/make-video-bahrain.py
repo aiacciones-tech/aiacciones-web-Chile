@@ -18,6 +18,21 @@ OUT = f"{DIR}/video-{R['fecha']}-bahrain.mp4"
 SECS = ["الأخبار", "التحليل الأساسي", "الأسهم", "التحليل الفني", "الأجندة"]; NS = len(SECS)
 LG = load_logo(130); LGS = load_logo(95); LGB = load_logo(230)
 NB = 126  # unas 6 meses de sesiones
+sys.path.insert(0, os.path.join(HERE, "..", "photos")); import photos_bahrain as PH
+
+
+def foto_empresa():
+    """Company photo for the news scene (Daniel, 13-dic-2026: every stock video shows a photo of the company it talks about).
+    video-bahrain.json "foto": "<TICKER>" (the company the day's news or session is about; "" = none). Without it: the biggest
+    mover of the day that has a free photo in ../photos/photos-bahrain.json. No free photo -> no photo."""
+    nombres = {m["ticker"]: m["nombre"] for m in R["mejores"] + R["peores"]}
+    if "foto" in VJ:
+        tk = VJ["foto"]
+    else:
+        tk = next((m["ticker"] for m in sorted(R["mejores"] + R["peores"], key=lambda m: -abs(m["cambio"])) if PH.entry(m["ticker"])), "")
+    if not tk or not PH.entry(tk): return None
+    return tk, nombres.get(tk) or PH.entry(tk).get("nombre") or tk
+FOTO = foto_empresa()
 
 
 def T(f, x, y, s, c=FG, fs=24, w="normal", ha="right", **k):
@@ -77,6 +92,9 @@ def s_news(t):
         f.patches.append(plt.Rectangle((0.945, y - 0.035), 0.006, 0.09, transform=f.transFigure, color=cc, alpha=b, figure=f))
         T(f, 0.93, y + 0.02, tag, cc, 28, "bold", alpha=b)
         T(f, 0.93, y - 0.03, txt, FG, 25 if len(txt) <= 95 else 22, alpha=b)
+    if FOTO:
+        T(f, 0.385, 0.715, f"{FOTO[1]} ({FOTO[0]})", GOLD, 22, "bold")
+        a = to_arr(f); PH.paste(a, FOTO[0], 120, 320, 620, 400); return a
     return to_arr(f)
 
 

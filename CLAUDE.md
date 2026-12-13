@@ -91,3 +91,8 @@
   Lee `saudi/dividendos/CLAUDE.md` antes de cada episodio: prevalece sobre el texto de su tarea programada.
 - **Arabia Saudita, foto de la empresa en cada vídeo de acciones (13-dic-2026, Daniel, permanente):** foto libre de Wikimedia Commons con crédito;
   sin foto libre, la escena sale sin foto. Biblioteca y pasos en `saudi/fotos/README.md` (la usan dividendos, «سهم X», calendario, Short del diario y resultados).
+- **Nabd Wall Street, Short semanal «توزيعات الأسبوع» (domingos 12:00-14:00 Riad, `nabd/dividendos/`, pedido de Daniel del 13-dic-2026):** dividendos
+  de las acciones del canal y de los ETF SPY, QQQ, DIA e IWM; cada dato en dos fuentes; sin pagos en la semana no se publica. Lee `nabd/dividendos/CLAUDE.md`
+  antes de cada episodio: prevalece sobre el texto de su tarea programada.
+- **Nabd Wall Street, foto de la empresa en cada vídeo de acciones (13-dic-2026, Daniel, permanente):** solo Wikimedia Commons con licencia libre y
+  crédito del autor; sin foto libre, la escena va sin foto. Biblioteca y pasos en `nabd/fotos/README.md` (workflow `fotos-Nabd.yml`, no el de Chile).
