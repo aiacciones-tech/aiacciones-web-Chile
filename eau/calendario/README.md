@@ -49,7 +49,7 @@ salió de ahí (hoy el consenso sale de Earnings Whispers, LSEG y TipRanks, así
 2. `AUD=<scratch> python3 make_short.py <dir>/short.json preview` y revisa los PNG.
 3. Commit y push de `short.json` a la rama `claude/...`: `voz-eau.yml` genera la voz Azure `ar-AE-HamdanNeural` (~1 min) en `<fecha>/`
    de la rama `voz-eau`. Clave: `AZURE_SPEECH_KEY_EAU` o, si no existe, la de Nabd (plan F0 compartido; esto gasta ~700 caracteres/semana).
-4. `git fetch origin voz-eau && git archive FETCH_HEAD <fecha> | tar -x -C <scratch>/voz` y
+4. Desde la raíz del repo (dentro de `eau/calendario` `git archive`/`git show` con `rama:ruta` no encuentra la carpeta y sale Piper sin avisar): `git fetch origin voz-eau && git archive origin/voz-eau <fecha> | tar -x -C <scratch>/voz` y
    `VOZ_DIR=<scratch>/voz/<fecha> AUD=<scratch> python3 make_short.py <dir>/short.json` (sale con error si pasa de 60 s; avisa si baja de 45).
    Si Azure falla, sin `VOZ_DIR` sale con Piper (más lenta: acorta la voz) y se dice en el hilo.
 5. `python3 gen_meta.py <dir>`: meta del Short y posts de X, LinkedIn, TikTok, Instagram, Telegram y Threads, todos `-UAE`.
