@@ -67,14 +67,21 @@ def s_title(t):
 
 def s_news(t):
     N_ = VJ["noticias"]; f = base_fig(1, "أخبار اليوم", N_["titulo"], N_["fuente"]); pal = [GOLD, TEAL, BLUE, NEG, FG]
+    fx = N_.get("foto") if FOTOS.foto(N_.get("foto"), NFW, NFH) is not None else None
     for i, (tag, txt) in enumerate(N_["items"]):
         b = ease((t - i * 0.15) / 0.4)
         if b <= 0: continue
         y = 0.66 - i * 0.14; cc = pal[i % 5]
         f.patches.append(plt.Rectangle((0.945, y - 0.035), 0.006, 0.09, transform=f.transFigure, color=cc, alpha=b, figure=f))
         T(f, 0.93, y + 0.02, tag, cc, 28, "bold", alpha=b)
-        T(f, 0.93, y - 0.03, txt, FG, 25 if len(txt) <= 95 else 22, alpha=b)
-    return to_arr(f)
+        T(f, 0.93, y - 0.03, txt, FG, (25 if len(txt) <= 95 else 22) if not fx else (23 if len(txt) <= 80 else 20), alpha=b)
+    if fx: T(f, 0.04, 0.215, FOTOS.credito(fx), MUTED, 12, ha="left")
+    arr = to_arr(f)
+    return con_foto(arr, fx, NFX, NFY, NFW, NFH, ease(t / 0.4)) if fx else arr
+
+
+# Foto de la empresa de la noticia principal (Daniel, 13-dic-2026): video.json → noticias.foto = "<TICKER>" (eau/fotos/), a la izquierda.
+NFX, NFW = round(0.035 * W), round(0.175 * W); NFY, NFH = round((1 - 0.72) * H), round(0.48 * H)
 
 
 def s_fact(t):

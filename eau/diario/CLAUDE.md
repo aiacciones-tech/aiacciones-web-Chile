@@ -10,3 +10,7 @@ incluye también el enlace del Short «سهم اليوم» si lo hubo. Facebook 
 https://aiacciones.es/uae/?utm_source=youtube&utm_medium=descripcion&utm_campaign=herramientas con el aviso de afiliado. Lo pone solo
 `gen_meta.py` (`HERR_LINEA` en `comun.py`). TradingView se nombra solo como fuente de los datos, nunca en tono de recomendación.
 No toques `eau/landing/` desde esta tarea (ver `eau/landing/README.md`).
+
+**Foto de la empresa (Daniel, 13-dic-2026, permanente):** donde el vídeo habla de una empresa concreta (Short «سهم اليوم», escenas `cifra` de
+empresa del Short y la noticia principal del largo) va su foto de `eau/fotos/` con crédito en pantalla y en la descripción: `"foto": "<TICKER>"`
+en la escena del Short y `noticias.foto` en `video.json`. Solo Commons con licencia libre; sin foto libre, sin foto. Detalles en «Foto de la empresa» de `README.md`.
