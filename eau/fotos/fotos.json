@@ -1,21 +1,19 @@
 {
- "EMAAR": {
-  "archivo": "img/emaar.jpg",
-  "titulo": "File:Emaar Logo on Fence in Dubai Marina on 9 March 2007.jpg",
-  "autor": "Imre Solt",
-  "licencia": "CC BY-SA 3.0",
-  "pagina": "https://commons.wikimedia.org/wiki/File:Emaar_Logo_on_Fence_in_Dubai_Marina_on_9_March_2007.jpg",
-  "y": 0.5,
-  "que": "شعار إعمار في دبي مارينا"
- },
- "EMIRATESNBD": {
-  "archivo": "img/emiratesnbd.jpg",
-  "titulo": "File:Emirates NBD, 25 Knightsbridge, Knightsbridge, March 2026.jpg",
-  "autor": "No Swan So Fine",
+ "AIRARABIA": {
+  "archivo": "img/airarabia.jpg",
+  "titulo": "File:Air Arabia Airbus A320 A6-ANR at Schiphol 27-08-2021.jpg",
+  "autor": "Robbie Klinkenberg",
   "licencia": "CC BY-SA 4.0",
-  "pagina": "https://commons.wikimedia.org/wiki/File:Emirates_NBD,_25_Knightsbridge,_Knightsbridge,_March_2026.jpg",
-  "y": 0.88,
-  "que": "مبنى بنك الإمارات دبي الوطني في لندن"
+  "pagina": "https://commons.wikimedia.org/wiki/File:Air_Arabia_Airbus_A320_A6-ANR_at_Schiphol_27-08-2021.jpg",
+  "y": 0.55
+ },
+ "DEWA": {
+  "archivo": "img/dewa.jpg",
+  "titulo": "File:DEWA Head Office in 2014.jpg",
+  "autor": "Yourusernamewillbepublic2",
+  "licencia": "CC0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:DEWA_Head_Office_in_2014.jpg",
+  "y": 0.5
  },
  "DIB": {
   "archivo": "img/dib.jpg",
@@ -23,8 +21,63 @@
   "autor": "Mahmoud Farrag",
   "licencia": "CC BY 3.0",
   "pagina": "https://commons.wikimedia.org/wiki/File:Dubai_Islamic_Bank_-_panoramio.jpg",
-  "y": 0.5,
-  "que": "مبنى بنك دبي الإسلامي"
+  "y": 0.6
+ },
+ "EMAAR": {
+  "archivo": "img/emaar.jpg",
+  "titulo": "File:Dubai fountain pond and Emaar towers view from Dubai Mall.jpg",
+  "autor": "Khurram Shahbaz",
+  "licencia": "CC BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Dubai_fountain_pond_and_Emaar_towers_view_from_Dubai_Mall.jpg",
+  "y": 0.5
+ },
+ "EMAARDEV": {
+  "archivo": "img/emaardev.jpg",
+  "titulo": "File:Dubai creek harbour skyline.jpg",
+  "autor": "Sajitkk",
+  "licencia": "CC BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Dubai_creek_harbour_skyline.jpg",
+  "y": 0.4
+ },
+ "EMIRATESNBD": {
+  "archivo": "img/emiratesnbd.jpg",
+  "titulo": "File:Аэростат-шелапутин-2017-7385.jpg",
+  "autor": "Igor Shelaputin",
+  "licencia": "CC BY-SA 3.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:%D0%90%D1%8D%D1%80%D0%BE%D1%81%D1%82%D0%B0%D1%82-%D1%88%D0%B5%D0%BB%D0%B0%D0%BF%D1%83%D1%82%D0%B8%D0%BD-2017-7385.jpg",
+  "y": 0.4
+ },
+ "ETISALAT": {
+  "archivo": "img/etisalat.jpg",
+  "titulo": "File:Etisalat is one of the main Internet hubs in the Middle East.jpg",
+  "autor": "Fullquarter",
+  "licencia": "CC0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Etisalat_is_one_of_the_main_Internet_hubs_in_the_Middle_East.jpg",
+  "y": 1.0
+ },
+ "IHC": {
+  "archivo": "img/ihc.jpg",
+  "titulo": "File:IHC - International Holding Company Head Office in UAE.png",
+  "autor": "TrueBio100",
+  "licencia": "CC BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:IHC_-_International_Holding_Company_Head_Office_in_UAE.png",
+  "y": 0.2
+ },
+ "MODON": {
+  "archivo": "img/modon.jpg",
+  "titulo": "File:HUDAYRIYAT.jpg",
+  "autor": "Ashwin paru",
+  "licencia": "CC BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:HUDAYRIYAT.jpg",
+  "y": 0.5
+ },
+ "PARKIN": {
+  "archivo": "img/parkin.jpg",
+  "titulo": "File:Parking Ticket Machine Dubai,UAE.jpg",
+  "autor": "Priyag",
+  "licencia": "CC BY-SA 3.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Parking_Ticket_Machine_Dubai,UAE.jpg",
+  "y": 0.45
  },
  "SALIK": {
   "archivo": "img/salik.jpg",
@@ -32,8 +85,87 @@
   "autor": "Steven Lek",
   "licencia": "CC BY-SA 4.0",
   "pagina": "https://commons.wikimedia.org/wiki/File:Road_sign_Salik_Dubai.JPG",
-  "y": 0.5,
-  "que": "لافتة بوابة سالك"
+  "y": 0.5
+ },
+ "ORCL": {
+  "archivo": "img/orcl.jpg",
+  "titulo": "File:Oracle Campus in Austin 2018.jpg",
+  "autor": "DronePhotographer",
+  "licencia": "CC0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Oracle_Campus_in_Austin_2018.jpg",
+  "y": 0.5
+ },
+ "MU": {
+  "archivo": "img/mu.jpg",
+  "titulo": "File:Micron Fab in Taichung, Taiwan.jpeg",
+  "autor": "Thingreenline4546",
+  "licencia": "CC BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Micron_Fab_in_Taichung,_Taiwan.jpeg",
+  "y": 0.4
+ },
+ "FDX": {
+  "archivo": "img/fdx.jpg",
+  "titulo": "File:FedEx Express, Boeing 777-200F N885FD NRT (23609926701).jpg",
+  "autor": "Masakatsu Ukon",
+  "licencia": "CC BY-SA 2.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:FedEx_Express,_Boeing_777-200F_N885FD_NRT_(23609926701).jpg",
+  "y": 0.5
+ },
+ "NKE": {
+  "archivo": "img/nke.jpg",
+  "titulo": "File:Nike Headquarters Oregon.jpg",
+  "autor": "Carson, Brandon",
+  "licencia": "CC BY 2.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Nike_Headquarters_Oregon.jpg",
+  "y": 0.5
+ },
+ "ACN": {
+  "archivo": "img/acn.jpg",
+  "titulo": "File:Accenture Argentina.jpg",
+  "autor": "Roberto Fiadone",
+  "licencia": "CC BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Accenture_Argentina.jpg",
+  "y": 0.5
+ },
+ "LEN": {
+  "archivo": "img/len.jpg",
+  "titulo": "File:Lennar headquarters.jpg",
+  "autor": "Coolcaesar at English Wikipedia",
+  "licencia": "CC BY-SA 3.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Lennar_headquarters.jpg",
+  "y": 0.5
+ },
+ "GIS": {
+  "archivo": "img/gis.jpg",
+  "titulo": "File:General Mills World Headquarters.jpg",
+  "autor": "Chad Davis",
+  "licencia": "CC BY-SA 2.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:General_Mills_World_Headquarters.jpg",
+  "y": 0.55
+ },
+ "AVGO": {
+  "archivo": "img/avgo.jpg",
+  "titulo": "File:Broadcomheadquarters.jpg",
+  "autor": "Coolcaesar",
+  "licencia": "CC BY-SA 3.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Broadcomheadquarters.jpg",
+  "y": 0.8
+ },
+ "COST": {
+  "archivo": "img/cost.jpg",
+  "titulo": "File:Costco Wholesale Club.jpg",
+  "autor": "Jacob Blanck",
+  "licencia": "CC BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Costco_Wholesale_Club.jpg",
+  "y": 0.5
+ },
+ "ADBE": {
+  "archivo": "img/adbe.jpg",
+  "titulo": "File:Adobe World Headquarters.jpg",
+  "autor": "Coolcaesar",
+  "licencia": "CC BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Adobe_World_Headquarters.jpg",
+  "y": 0.5
  },
  "DTC": {
   "archivo": "img/dtc.jpg",
@@ -52,24 +184,6 @@
   "pagina": "https://commons.wikimedia.org/wiki/File:Dubai_Internet_City_Sign.jpg",
   "y": 0.5,
   "que": "مدينة دبي للإنترنت (تيكوم)"
- },
- "AIRARABIA": {
-  "archivo": "img/airarabia.jpg",
-  "titulo": "File:Air Arabia Airbus A320 A6-ANR at Schiphol 27-08-2021.jpg",
-  "autor": "Robbie Klinkenberg",
-  "licencia": "CC BY-SA 4.0",
-  "pagina": "https://commons.wikimedia.org/wiki/File:Air_Arabia_Airbus_A320_A6-ANR_at_Schiphol_27-08-2021.jpg",
-  "y": 0.5,
-  "que": "طائرة العربية للطيران A320"
- },
- "ETISALAT": {
-  "archivo": "img/etisalat.jpg",
-  "titulo": "File:Etisalat tower - panoramio.jpg",
-  "autor": "patano",
-  "licencia": "CC BY-SA 3.0",
-  "pagina": "https://commons.wikimedia.org/wiki/File:Etisalat_tower_-_panoramio.jpg",
-  "y": 0.05,
-  "que": "برج اتصالات (e&)"
  },
  "AGILITY": {
   "archivo": "img/agility.jpg",

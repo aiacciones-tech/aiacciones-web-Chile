@@ -35,3 +35,7 @@ Pedido por Daniel el 22-nov-2026. Estas instrucciones prevalecen sobre el texto 
 Dependencias: `pip install piper-tts "matplotlib>=3.11" imageio-ffmpeg pillow numpy arabic-reshaper python-bidi`.
 
 - **Enlace de herramientas (afiliado) en la descripción (Daniel, 11-dic-2026):** toda descripción de YouTube (vídeo largo y Short) lleva la línea `HERR` de `qatar/diario/herramientas_qatar.py` (https://aiacciones.es/qatar/ con UTM y aviso de afiliado en árabe), antes del enlace final al canal; los generadores la ponen con `con_herramientas()`. En la locución y en pantalla, TradingView solo se nombra si el dato salió de ahí (como fuente) y nunca en tono de recomendación.
+
+- **Foto de la empresa (Daniel, 13-dic-2026, permanente):** toda escena que hable de una empresa concreta lleva `"foto": "<TICKER>"` (biblioteca `qatar/fotos/fotos.json`, solo Wikimedia Commons con licencia libre y crédito; el renderizador la pone con `fotos.aplicar` y el generador de textos añade los créditos a la descripción). Si la empresa no tiene foto libre, búscala con `qatar/fotos/pedir.sh` (ver `qatar/fotos/README.md`); si no hay ninguna clara, la escena va sin foto.
+
+- **Calendario:** `"foto"` en cada escena `empresa` (también las de EE. UU. si hay foto libre) y en el gancho con el ticker de la estrella.

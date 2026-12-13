@@ -1,0 +1,110 @@
+{
+ "semana": "Week of DD-DD Month YYYY",
+ "rango": "DD-DD MON",
+ "out": "dividends-week-AAAA-MM-DD.mp4",
+ "fuente": "Amounts and dates: DFM corporate actions calendar, ADX dividend\ntable and [press source] (checked DD Mon YYYY).",
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "frase": "Paying this week:",
+   "top": "ADNOC Gas",
+   "n_mas": 2,
+   "voz": "I'm Oliver, AI presenter of UAE Stocks and Dividends. This week ADNOC Gas pays its dividend, and two more companies on the Dubai and Abu Dhabi exchanges.",
+   "foto": "ADNOCGAS"
+  },
+  {
+   "tipo": "pago",
+   "dia": "Tuesday 15",
+   "nombre": "ADNOC Gas",
+   "ticker": "ADNOCGAS · ADX · FADGI",
+   "montos": [
+    {
+     "lab": "Quarterly",
+     "v": "AED 0.0472"
+    }
+   ],
+   "nota": "Third-quarter 2026 dividend",
+   "limite": "17 Nov",
+   "pago": "15 Dec",
+   "src": "ADX dividend table, company announcement",
+   "voz": "On Tuesday, ADNOC Gas pays its third-quarter dividend: four point seven fils per share.",
+   "foto": "ADNOCGAS"
+  },
+  {
+   "tipo": "pago",
+   "dia": "Wednesday 16",
+   "nombre": "Taaleem Holdings",
+   "ticker": "TAALEEM · DFM",
+   "montos": [
+    {
+     "lab": "Cash",
+     "v": "AED 0.12"
+    }
+   ],
+   "nota": "120% of nominal value",
+   "limite": "18 Nov",
+   "pago": "16 Dec",
+   "src": "DFM calendar, Zawya",
+   "voz": "On Wednesday, Taaleem Holdings: twelve fils per share."
+  },
+  {
+   "tipo": "pago",
+   "dia": "Thursday 17",
+   "nombre": "ADNOC Logistics & Services",
+   "ticker": "ADNOCLS · ADX · FADGI",
+   "montos": [
+    {
+     "lab": "Interim",
+     "v": "AED 0.0412"
+    },
+    {
+     "lab": "Special",
+     "v": "AED 0.01"
+    }
+   ],
+   "limite": "19 Nov",
+   "pago": "17 Dec",
+   "src": "ADX dividend table, Gulf News",
+   "voz": "And on Thursday, ADNOC Logistics and Services: an interim dividend plus a small special payout."
+  },
+  {
+   "tipo": "lista",
+   "titulo": "Newly announced",
+   "sub": "Payments in the coming weeks",
+   "items": [
+    {
+     "nombre": "Emaar Properties",
+     "det": "One-off · last day 12 Jan · paid 27 Jan",
+     "monto": "AED 0.50",
+     "foto": "EMAAR"
+    },
+    {
+     "nombre": "ADNOC Drilling",
+     "det": "Quarterly · last day 3 Feb · paid 25 Feb",
+     "monto": "AED 0.0803"
+    }
+   ],
+   "src": "DFM calendar, ADX dividend table, The National",
+   "voz": "Newly announced: Emaar Properties, fifty fils on the twenty-seventh of January, and ADNOC Drilling in February."
+  },
+  {
+   "tipo": "lista",
+   "titulo": "Paid last week",
+   "sub": "8-11 December",
+   "items": [
+    {
+     "nombre": "Agility",
+     "det": "Interim · paid 8 Dec",
+     "monto": "AED 0.03"
+    }
+   ],
+   "src": "ADX dividend table, Argaam",
+   "voz": "Last week, Agility paid its interim dividend."
+  },
+  {
+   "tipo": "fin",
+   "voz": "Follow the channel for UAE dividends every Sunday."
+  }
+ ],
+ "_nota": "PLANTILLA: todos los nombres, importes y fechas son de ejemplo. Sustituye todo con datos verificados en dos fuentes (README)."
+}

@@ -7,6 +7,7 @@
 import os, sys, json, textwrap, numpy as np
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 from comun_fund import *
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "fotos")); import fotos  # foto de la empresa (Daniel, 13-dic-2026)
 
 DIR = os.path.abspath(sys.argv[1]) if len(sys.argv) > 1 else ""; PREVIEW = len(sys.argv) > 2 and sys.argv[2] == "preview"
 AUD = os.environ.get("AUD", "aud"); os.makedirs(AUD, exist_ok=True)
@@ -229,7 +230,7 @@ def overlay(marcas, leads):
 
 
 def frame(i, t):
-    e = ESC[i]; a = TIPOS[e["tipo"]](i, e, t)
+    e = ESC[i]; a = fotos.aplicar(TIPOS[e["tipo"]](i, e, t), e, t)  # "foto": ticker de qatar/fotos/fotos.json
     return a if e["tipo"] in BIG else with_logo(a, LG, x=40, y=40)
 
 

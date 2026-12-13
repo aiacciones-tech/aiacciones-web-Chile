@@ -1,0 +1,258 @@
+{
+ "ACS": {
+  "archivo": "img/acs.jpg",
+  "titulo": "File:Madrid - Edificio ACS 3.JPG",
+  "autor": "Zarateman",
+  "licencia": "CC0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Madrid_-_Edificio_ACS_3.JPG",
+  "y": 0.1
+ },
+ "ACX": {
+  "archivo": "img/acx.jpg",
+  "titulo": "File:Oficinas de Acerinox (Madrid) 01.jpg",
+  "autor": "Luis García (Zaqarbal)",
+  "licencia": "CC BY-SA 3.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Oficinas_de_Acerinox_(Madrid)_01.jpg",
+  "y": 0.5
+ },
+ "AENA": {
+  "archivo": "img/aena.jpg",
+  "titulo": "File:Aena, sede en Arturo Soria.JPG",
+  "autor": "Malopez 21",
+  "licencia": "CC BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Aena,_sede_en_Arturo_Soria.JPG",
+  "y": 0.5
+ },
+ "AMS": {
+  "archivo": "img/ams.jpg",
+  "titulo": "File:Amadeus - Nice, main offices entrance.jpg",
+  "autor": "Ddraft at Italian Wikipedia",
+  "licencia": "CC BY-SA 3.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Amadeus_-_Nice,_main_offices_entrance.jpg",
+  "y": 0.5
+ },
+ "ANA": {
+  "archivo": "img/ana.jpg",
+  "titulo": "File:Sede de Acciona (Alcobendas) 01.jpg",
+  "autor": "Luis García (Zaqarbal)",
+  "licencia": "CC BY-SA 3.0 es",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Sede_de_Acciona_(Alcobendas)_01.jpg",
+  "y": 0.5
+ },
+ "ANE": {
+  "archivo": "img/ane.jpg",
+  "titulo": "File:Briviesca - Planta de Biomasa (Acciona Energía) 1.jpg",
+  "autor": "Zarateman",
+  "licencia": "CC0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Briviesca_-_Planta_de_Biomasa_(Acciona_Energ%C3%ADa)_1.jpg",
+  "y": 0.5
+ },
+ "BBVA": {
+  "archivo": "img/bbva.jpg",
+  "titulo": "File:Torre BBVA Mexico 2019.jpg",
+  "autor": "Drkgk",
+  "licencia": "CC BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Torre_BBVA_Mexico_2019.jpg",
+  "y": 0.04
+ },
+ "BKT": {
+  "archivo": "img/bkt.jpg",
+  "titulo": "File:Edificio Bankinter (Madrid) 01.jpg",
+  "autor": "Luis García (Zaqarbal)",
+  "licencia": "CC BY-SA 3.0 es",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Edificio_Bankinter_(Madrid)_01.jpg",
+  "y": 0.5
+ },
+ "CABK": {
+  "archivo": "img/cabk.jpg",
+  "titulo": "File:CaixaBank France.jpg",
+  "autor": "jcorrius",
+  "licencia": "CC BY 2.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:CaixaBank_France.jpg",
+  "y": 0.5
+ },
+ "CLNX": {
+  "archivo": "img/clnx.jpg",
+  "titulo": "File:Zuidas Vivaldi 15.jpg",
+  "autor": "MrAronymous",
+  "licencia": "CC BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Zuidas_Vivaldi_15.jpg",
+  "y": 0.5
+ },
+ "COL": {
+  "archivo": "img/col.jpg",
+  "titulo": "File:Edificio Recoletos-Colonial (Madrid) 02.jpg",
+  "autor": "Luis García (Zaqarbal)",
+  "licencia": "CC BY-SA 3.0 es",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Edificio_Recoletos-Colonial_(Madrid)_02.jpg",
+  "y": 0.5
+ },
+ "ELE": {
+  "archivo": "img/ele.jpg",
+  "titulo": "File:Sede de Endesa (Madrid) 04.jpg",
+  "autor": "Luis García (Zaqarbal)",
+  "licencia": "CC BY-SA 3.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Sede_de_Endesa_(Madrid)_04.jpg",
+  "y": 0.5
+ },
+ "ENG": {
+  "archivo": "img/eng.jpg",
+  "titulo": "File:Enagas.jpg",
+  "autor": "Moríñigo",
+  "licencia": "CC BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Enagas.jpg",
+  "y": 0.5
+ },
+ "FER": {
+  "archivo": "img/fer.jpg",
+  "titulo": "File:Edificio Príncipe de Vergara 135 (Madrid) 01.jpg",
+  "autor": "Luis García (Zaqarbal)",
+  "licencia": "CC BY-SA 3.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Edificio_Pr%C3%ADncipe_de_Vergara_135_(Madrid)_01.jpg",
+  "y": 0.5
+ },
+ "GRF": {
+  "archivo": "img/grf.jpg",
+  "titulo": "File:Oficines centrals Grifols.jpg",
+  "autor": "Rod Doors",
+  "licencia": "CC BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Oficines_centrals_Grifols.jpg",
+  "y": 0.5
+ },
+ "IAG": {
+  "archivo": "img/iag.jpg",
+  "titulo": "File:Iberia, EC-NDR, Airbus A350-941 (49592510478).jpg",
+  "autor": "Anna Zvereva from Tallinn, Estonia",
+  "licencia": "CC BY-SA 2.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Iberia,_EC-NDR,_Airbus_A350-941_(49592510478).jpg",
+  "y": 0.5
+ },
+ "IBE": {
+  "archivo": "img/ibe.jpg",
+  "titulo": "File:Bilbao - Torre Iberdrola 01.jpg",
+  "autor": "Basotxerri",
+  "licencia": "CC BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Bilbao_-_Torre_Iberdrola_01.jpg",
+  "y": 0.5
+ },
+ "IDR": {
+  "archivo": "img/idr.jpg",
+  "titulo": "File:INDRA San Fernando de Henares.jpg",
+  "autor": "Luisangelzas",
+  "licencia": "CC BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:INDRA_San_Fernando_de_Henares.jpg",
+  "y": 0.5
+ },
+ "ITX": {
+  "archivo": "img/itx.jpg",
+  "titulo": "File:Zara (Princesa 58, Madrid) 01.jpg",
+  "autor": "Luis García (Zaqarbal)",
+  "licencia": "CC BY-SA 3.0 es",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Zara_(Princesa_58,_Madrid)_01.jpg",
+  "y": 0.5
+ },
+ "MAP": {
+  "archivo": "img/map.jpg",
+  "titulo": "File:Barcelona - Torre Mapfre 02.jpg",
+  "autor": "Zarateman",
+  "licencia": "CC0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Barcelona_-_Torre_Mapfre_02.jpg",
+  "y": 0.45
+ },
+ "MRL": {
+  "archivo": "img/mrl.jpg",
+  "titulo": "File:MERLIN PROPERTIES MARINEDA CITY FACHADA.jpg",
+  "autor": "ElenaSalazarOrtiz",
+  "licencia": "CC0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:MERLIN_PROPERTIES_MARINEDA_CITY_FACHADA.jpg",
+  "y": 0.5
+ },
+ "MTS": {
+  "archivo": "img/mts.jpg",
+  "titulo": "File:ArcelorMittal Gijón.jpg",
+  "autor": "RAntonio",
+  "licencia": "CC BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:ArcelorMittal_Gij%C3%B3n.jpg",
+  "y": 0.5
+ },
+ "NTGY": {
+  "archivo": "img/ntgy.jpg",
+  "titulo": "File:Barcelona - Edifici Gas Natural (Torre Mare Nostrum) 12.jpg",
+  "autor": "Zarateman",
+  "licencia": "CC0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Barcelona_-_Edifici_Gas_Natural_(Torre_Mare_Nostrum)_12.jpg",
+  "y": 0.5
+ },
+ "PUIG": {
+  "archivo": "img/puig.jpg",
+  "titulo": "File:Hospitalet de Llobregat - Plaza de Europa, Torre Puig 2.JPG",
+  "autor": "Zarateman",
+  "licencia": "CC BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Hospitalet_de_Llobregat_-_Plaza_de_Europa,_Torre_Puig_2.JPG",
+  "y": 0.5
+ },
+ "RED": {
+  "archivo": "img/red.jpg",
+  "titulo": "File:068 Edifici Red Eléctrica, av. Paral·lel 55 - c. Cabanes (Barcelona), al fons l'hotel Apolo.jpg",
+  "autor": "Enric",
+  "licencia": "CC BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:068_Edifici_Red_El%C3%A9ctrica,_av._Paral%C2%B7lel_55_-_c._Cabanes_(Barcelona),_al_fons_l%27hotel_Apolo.jpg",
+  "y": 0.5
+ },
+ "REP": {
+  "archivo": "img/rep.jpg",
+  "titulo": "File:Campus Repsol (Madrid) 04.jpg",
+  "autor": "Luis García (Zaqarbal)",
+  "licencia": "CC BY-SA 3.0 es",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Campus_Repsol_(Madrid)_04.jpg",
+  "y": 0.5
+ },
+ "ROVI": {
+  "archivo": "img/rovi.jpg",
+  "titulo": "File:Syringe Enoxaparin Becat, 6000 I.E., Rovi-5480.jpg",
+  "autor": "Raimond Spekking",
+  "licencia": "CC BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Syringe_Enoxaparin_Becat,_6000_I.E.,_Rovi-5480.jpg",
+  "y": 0.5
+ },
+ "SAB": {
+  "archivo": "img/sab.jpg",
+  "titulo": "File:Edificio Corporativo Banco Sabadell en Sant Cugat.jpg",
+  "autor": "Folguerola Angela",
+  "licencia": "CC BY-SA 3.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Edificio_Corporativo_Banco_Sabadell_en_Sant_Cugat.jpg",
+  "y": 0.5
+ },
+ "SAN": {
+  "archivo": "img/san.jpg",
+  "titulo": "File:Banco Santander (13055941514).jpg",
+  "autor": "Nacho from Oviedo, España",
+  "licencia": "CC BY 2.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Banco_Santander_(13055941514).jpg",
+  "y": 0.5
+ },
+ "SCYR": {
+  "archivo": "img/scyr.jpg",
+  "titulo": "File:Sede Sacyr en Madrid.jpg",
+  "autor": "Luis Cerdeira",
+  "licencia": "CC BY 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Sede_Sacyr_en_Madrid.jpg",
+  "y": 0.2
+ },
+ "TEF": {
+  "archivo": "img/tef.jpg",
+  "titulo": "File:Distrito Telefónica (Madrid) 17.jpg",
+  "autor": "Luis García (Zaqarbal)",
+  "licencia": "CC BY-SA 3.0 es",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Distrito_Telef%C3%B3nica_(Madrid)_17.jpg",
+  "y": 0.5
+ },
+ "UNI": {
+  "archivo": "img/uni.jpg",
+  "titulo": "File:Medina del Campo - Unicaja Banco 1.jpg",
+  "autor": "Zarateman",
+  "licencia": "CC0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Medina_del_Campo_-_Unicaja_Banco_1.jpg",
+  "y": 0.5
+ }
+}

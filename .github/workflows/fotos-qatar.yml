@@ -1,0 +1,39 @@
+# Fotos de empresas para los vídeos de Qatar AI Stocks (Daniel, 13-dic-2026: cada vídeo de acciones lleva una foto de la empresa).
+# Se lanza cuando qatar/fotos/pedir.sh sube qatar/fotos/pedidos/<id>.json a la rama fotos-qa-pedido-<id>. Solo Wikimedia Commons con licencia libre.
+# Deja <id>/ en la rama fotos-qa-res (un solo commit sin historial) y borra la rama del pedido.
+name: Fotos de empresas (Qatar)
+on:
+  push:
+    branches: ["fotos-qa-pedido-*"]
+    paths: ["qatar/fotos/pedidos/*.json"]
+permissions:
+  contents: write
+concurrency:
+  group: fotos-qatar
+  cancel-in-progress: false
+jobs:
+  fotos:
+    runs-on: ubuntu-latest
+    env:
+      RAMA: ${{ github.ref_name }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Buscar o bajar
+        run: |
+          mkdir -p /tmp/res && cd /tmp/res && git init -q -b fotos-qa-res
+          git remote add origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
+          if git fetch -q --depth 1 origin fotos-qa-res 2>/dev/null; then git read-tree FETCH_HEAD && git checkout-index -a; fi
+          find /tmp/res -mindepth 1 -maxdepth 1 -type d ! -name .git -mtime +10 -exec rm -rf {} + || true
+          cd "$GITHUB_WORKSPACE"
+          id="${RAMA#fotos-qa-pedido-}"; p="qatar/fotos/pedidos/$id.json"
+          modo=$(python3 -c "import json,sys;print(json.load(open(sys.argv[1]))['modo'])" "$p")
+          rm -rf "/tmp/res/$id"; python3 qatar/fotos/commons_qatar.py "$modo" "$p" "/tmp/res/$id"
+          sha1sum "$p" | cut -c1-16 > "/tmp/res/$id/pedido.sha"
+      - name: Subir a la rama fotos-qa-res
+        run: |
+          cd /tmp/res && git add -A
+          git -c user.name="aiacciones-bot" -c user.email="aiacciones-bot@users.noreply.github.com" commit -qm "Fotos Qatar ($RAMA)"
+          for i in 1 2 3 4; do git push -qf origin HEAD:fotos-qa-res && break; sleep $((i*5)); done
+      - name: Borrar la rama del pedido
+        if: always()
+        run: git push -q origin --delete "$RAMA" || true

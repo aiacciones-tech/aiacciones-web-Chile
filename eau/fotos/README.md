@@ -13,8 +13,8 @@ Una sola biblioteca para todo el canal (diario, serie fundamental, calendario, d
 - `fotos.py`: `tiene(ticker)`, `foto(ticker, w, h)` (recorte RGB o `None`), `pegar(arr, ticker, x, y, w, h, radio=, alpha=, degradado=)`,
   `credito(ticker)` (pantalla, en latín), `credito_ar(ticker)`, `credito_desc(ticker)` y `creditos_desc([tickers])` (descripción). Acepta `DFM:EMAAR` o `EMAAR`.
 - Vídeo diario: `comun.con_foto()`; ver «Foto de la empresa» en `eau/diario/README.md`. Short de dividendos: `eau/dividendos/make_short.py`.
-- Hoy en la biblioteca: EMAAR, EMIRATESNBD, DIB, SALIK, DTC, TECOM, AIRARABIA, ETISALAT, AGILITY. Buscadas sin foto libre clara (13-dic-2026):
-  filiales de ADNOC, FAB, ADCB, ADIB, ALDAR, BOROUGE, EMPOWER, PARKIN, du (EITC), Mashreq y DEWA (solo una oficina sin rótulo).
+- La lista de empresas con foto está en `fotos.json` (ADX/DFM y algunas de EE. UU. del calendario). Buscadas sin foto libre clara (13-dic-2026):
+  filiales de ADNOC, FAB, ADCB, ADIB, ALDAR, BOROUGE, EMPOWER, du (EITC) y Mashreq.
 
 ## Añadir una empresa
 La sesión de Claude no llega a Wikimedia; la búsqueda y la descarga se hacen en GitHub Actions. Dos caminos (mismo filtro de licencias, `fotos-cl/commons.py`):

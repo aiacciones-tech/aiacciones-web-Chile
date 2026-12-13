@@ -30,6 +30,11 @@
   (prevalecen sobre el texto de su tarea programada). Plan de 10 temas en `bahrain/educativo/plan-lessons-bahrain.json`.
 - **Qatar AI Stocks, Short semanal «تقويم النتائج الأسبوعي» (`qatar/calendario/`):** cada sábado entre las 20:00 y las 21:00 de Doha.
   Antes de cada Short lee `qatar/calendario/CLAUDE.md`: prevalece sobre el texto de su tarea programada donde difieran.
+- **Qatar AI Stocks, Short semanal «توزيعات الأسبوع» (dividendos de la semana, `qatar/dividendos/`, pedido de Daniel del 13-dic-2026):** domingos 12:00-14:00 Doha,
+  automático y sin revisión; solo acciones de la QSE (índice QE primero) con datos en dos fuentes; sin dividendos en la semana, no se publica.
+  Lee `qatar/dividendos/CLAUDE.md` antes de cada edición: prevalece sobre el texto de su tarea programada.
+- **Qatar AI Stocks, foto de la empresa en cada vídeo de acciones (13-dic-2026, Daniel, permanente):** biblioteca y pasos en `qatar/fotos/README.md`
+  (solo Wikimedia Commons con licencia libre y crédito; sin foto libre, sin foto). Qatar usa su propio workflow `fotos-qatar.yml`.
 - **Bahrain AI Stocks, Short semanal «تقويم النتائج الأسبوعي» (sábados 20:00-21:00 Manama, `bahrain/calendar/`):** voz Azure `ar-BH-AliNeural`.
   Antes de cada semana lee `bahrain/calendar/CLAUDE.md`: prevalece sobre el texto de su tarea programada donde difieran.
 - **Wall Street auf Deutsch, Short semanal «Wochenkalender der Quartalszahlen» (domingos 18:00-20:00 Berlín, `ge/calendario/`):** calendario de resultados
@@ -45,6 +50,7 @@
   Lee `espana/resultados-anuales/CLAUDE.md` antes de cada vídeo de resultados anuales: prevalece sobre el texto de las tareas programadas de resultados.
 - **AIAcciones España, Short semanal «Calendario semanal de resultados» (domingos 18:00-20:00 Madrid, `espana/semanal/`):** antes de cada
   edición lee `espana/semanal/CLAUDE.md`: prevalece sobre el texto de su tarea programada donde difieran.
+  Si sale la variante «Dividendos de la semana», cada escena de empresa lleva su foto libre con crédito (Daniel, 13-dic-2026; biblioteca `fotos-es/`).
 - **Wall Street auf Deutsch, Short diario «DAX am Abend» (prueba desde el 24-nov-2026, `ge/dax/`):** L-V tras el cierre de Xetra (18:30-20:00 Berlín).
   Antes de cada Short lee `ge/dax/CLAUDE.md`: prevalece sobre el texto de su tarea programada donde difieran.
 - **Arabia Saudita, playlists de YouTube (por empresa, sector y formato):** se crean y rellenan solas tras cada subida (`scripts/playlists-saudi.py`,
@@ -86,11 +92,24 @@
   chilenas de lunes a viernes, los ya anunciados y los pagados la semana anterior; voz Lorenzo, 45-60 s. Lee `dividendos-cl/README.md` antes de cada episodio.
 - **AIAcciones Chile, foto de la empresa en cada video de acciones (13-dic-2026, Daniel, permanente):** si se habla de una empresa, sale una foto
   de ella. Solo Wikimedia Commons con licencia libre y crédito en pantalla; sin foto libre, el video sale sin foto. Biblioteca y pasos en `fotos-cl/README.md`.
+- **Arabia Saudita, Short semanal «توزيعات الأسبوع» (domingos 12:00-14:00 Riad, `saudi/dividendos/`, pedido de Daniel del 13-dic-2026):** dividendos que pagan
+  las acciones de Tadawul de domingo a jueves, los ya anunciados y los pagados la semana anterior; una empresa por escena, dos fuentes por dato.
+  Lee `saudi/dividendos/CLAUDE.md` antes de cada episodio: prevalece sobre el texto de su tarea programada.
+- **Arabia Saudita, foto de la empresa en cada vídeo de acciones (13-dic-2026, Daniel, permanente):** foto libre de Wikimedia Commons con crédito;
+  sin foto libre, la escena sale sin foto. Biblioteca y pasos en `saudi/fotos/README.md` (la usan dividendos, «سهم X», calendario, Short del diario y resultados).
+- **AI Stocks UAE, foto de la empresa en cada vídeo de acciones (13-dic-2026, Daniel, permanente):** biblioteca común del canal en `eau/fotos/`
+  (diario, serie fundamental, calendario, dividendos); solo Wikimedia Commons con licencia libre y crédito. Lee `eau/fotos/README.md`; no crees otra biblioteca para EAU.
 - **Nabd Wall Street, Short semanal «توزيعات الأسبوع» (domingos 12:00-14:00 Riad, `nabd/dividendos/`, pedido de Daniel del 13-dic-2026):** dividendos
   de las acciones del canal y de los ETF SPY, QQQ, DIA e IWM; cada dato en dos fuentes; sin pagos en la semana no se publica. Lee `nabd/dividendos/CLAUDE.md`
   antes de cada episodio: prevalece sobre el texto de su tarea programada.
 - **Nabd Wall Street, foto de la empresa en cada vídeo de acciones (13-dic-2026, Daniel, permanente):** solo Wikimedia Commons con licencia libre y
   crédito del autor; sin foto libre, la escena va sin foto. Biblioteca y pasos en `nabd/fotos/README.md` (workflow `fotos-Nabd.yml`, no el de Chile).
+- **Wall Street auf Deutsch, Short semanal «Dividenden der Woche» (domingos 12:00-14:00 Berlín, automático, `ge/dividendos/`, Daniel 13-dic-2026):**
+  dividendos de las 22 acciones del canal y de los ETF SPY, QQQ, DIA e IWM. Lee `ge/dividendos/CLAUDE.md` antes de cada edición. Desde el mismo día,
+  cada vídeo de acciones del canal alemán lleva una foto libre de la empresa (Wikimedia, con crédito): biblioteca y pasos en `ge/fotos/README.md`.
+- **UAE Stocks & Dividends (@UAEDividends, canal inglés `uaeen/`), Short semanal «UAE Dividends This Week» (pedido de Daniel del 13-dic-2026):** domingos
+  12:00-14:00 EAU, automático y sin revisión; pagos de DFM y ADX de lunes a viernes, anuncios nuevos y lo pagado la semana anterior, presentado por Oliver.
+  Lee `uaeen/dividendos/README.md` antes de cada episodio. Foto de la empresa en todos los vídeos del canal: `uaeen/fotos/README.md`.
 - **AI Stocks UAE, Short semanal «توزيعات الأسبوع» (dividendos de la semana, `eau/dividendos/`, pedido de Daniel del 13-dic-2026):** domingos 12:00-14:00 EAU,
   automático; sin dividendos verificados en dos fuentes, no se publica. Lee `eau/dividendos/README.md`. Fotos libres de las empresas de ADX/DFM: módulo
   compartido `eau/fotos/` (lo pueden usar todos los generadores de EAU).

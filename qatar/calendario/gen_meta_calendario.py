@@ -5,6 +5,7 @@
 import os, sys, json
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "diario"))
 from herramientas_qatar import con_herramientas  # enlace de afiliado en la descripción (Daniel, 11-dic-2026)
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "fotos")); import fotos  # créditos de las fotos (Daniel, 13-dic-2026)
 D = os.path.abspath(sys.argv[1]); S = json.load(open(os.path.join(D, "calendario.json"))); F = S["semana"]
 CANAL = "https://www.youtube.com/@QatarAIStocks"; NABD = "https://www.youtube.com/@NabdWallStreet"
 AVISO = "محتوى معلوماتي، وليس توصية استثمارية."
@@ -36,7 +37,7 @@ meta = {
     "tags": ["تقويم النتائج الأسبوعي", "نتائج الشركات", "أسهم قطر", "بورصة قطر", "Qatar AI Stocks", "وول ستريت"] + [e["nombre"] for e in E] + ["Shorts"],
     "privacy": "public", "language": "ar", "categoryId": "25",
 }
-meta["description"] = con_herramientas(meta["description"].replace("\n\n\n", "\n\n"))
+meta["description"] = fotos.con_creditos(con_herramientas(meta["description"].replace("\n\n\n", "\n\n")), fotos.tickers_de(S["escenas"]))
 assert len(meta["title"]) <= 100, len(meta["title"])
 
 x = f"📅 تقويم النتائج الأسبوعي ({G['semana']})\n{gancho}\n" + "\n".join(f"• {e['ticker']}" + f" {e['dia'].split(' · ')[0].split(' ')[0]}" for e in E) + \
