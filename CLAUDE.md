@@ -86,3 +86,8 @@
   chilenas de lunes a viernes, los ya anunciados y los pagados la semana anterior; voz Lorenzo, 45-60 s. Lee `dividendos-cl/README.md` antes de cada episodio.
 - **AIAcciones Chile, foto de la empresa en cada video de acciones (13-dic-2026, Daniel, permanente):** si se habla de una empresa, sale una foto
   de ella. Solo Wikimedia Commons con licencia libre y crédito en pantalla; sin foto libre, el video sale sin foto. Biblioteca y pasos en `fotos-cl/README.md`.
+- **Nabd Wall Street, Short semanal «توزيعات الأسبوع» (domingos 12:00-14:00 Riad, `nabd/dividendos/`, pedido de Daniel del 13-dic-2026):** dividendos
+  de las acciones del canal y de los ETF SPY, QQQ, DIA e IWM; cada dato en dos fuentes; sin pagos en la semana no se publica. Lee `nabd/dividendos/CLAUDE.md`
+  antes de cada episodio: prevalece sobre el texto de su tarea programada.
+- **Nabd Wall Street, foto de la empresa en cada vídeo de acciones (13-dic-2026, Daniel, permanente):** solo Wikimedia Commons con licencia libre y
+  crédito del autor; sin foto libre, la escena va sin foto. Biblioteca y pasos en `nabd/fotos/README.md` (workflow `fotos-Nabd.yml`, no el de Chile).
