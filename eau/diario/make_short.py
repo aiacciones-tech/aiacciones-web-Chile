@@ -1,6 +1,6 @@
 # YouTube Short vertical (1080x1920, < 60 s) del video diario en árabe de @AIStocksUAE, con voz Piper y logo.
 # Uso: AUD=<scratch> python3 make_short.py <carpeta del día>/short.json [preview]
-# Escenas: titulo (fecha de la sesión EN GRANDE y los dos índices), cifra, kpis, fin. "foto": "<TICKER>" en una escena cifra (sin barras)
+# Escenas: titulo (fecha de la sesión EN GRANDE y los dos índices), cifra, kpis, fin. "foto": "<TICKER>" en una escena cifra (sin barras) o titulo (un solo índice)
 # pone la foto de la empresa de eau/fotos/ con su crédito (Daniel, 13-dic-2026); sin foto libre, la escena sale igual. "out" relativo a la carpeta del JSON.
 # Zonas seguras de Shorts: arriba ~8 % (búsqueda), abajo ~22 % (título, canal) y franja derecha (botones): el texto va entre y=0.25 y 0.90
 # y alineado a la derecha en x=0.86 para no quedar bajo los botones.
@@ -34,8 +34,13 @@ def s_titulo(e, t):
         T(f, XR, y, nom, MUTED, 38, "bold", alpha=b)
         f.text(XR, y - 0.075, big, color=col(c), fontsize=110, weight="bold", ha="right", alpha=b)
         f.text(0.10, y - 0.06, sub, color=FG, fontsize=40, weight="bold", ha="left", alpha=b)
-    if e.get("pregunta"): T(f, XR, 0.295, e["pregunta"], BLUE, 38, "bold", alpha=ease((t - 0.4) / 0.5), va="top", linespacing=1.4)
-    return with_logo(to_arr(f), LG, x=90, y=150)
+    # "foto": "<TICKER>" (Daniel, 13-dic-2026): con un solo índice/cifra, la foto ocupa el hueco del segundo, con su crédito debajo.
+    fx = e.get("foto") if len(e["indices"]) <= 1 and FOTOS.foto(e.get("foto"), FW, TFH) is not None else None
+    if fx: f.text(XR, 0.313, FOTOS.credito(fx), color=MUTED, fontsize=17, ha="right", alpha=ease((t - 0.3) / 0.4))
+    if e.get("pregunta"): T(f, XR, 0.29 if fx else 0.295, e["pregunta"], BLUE, 38, "bold", alpha=ease((t - 0.4) / 0.5), va="top", linespacing=1.4)
+    arr = to_arr(f)
+    if fx: con_foto(arr, fx, FX, TFY, FW, TFH, ease((t - 0.3) / 0.4))
+    return with_logo(arr, LG, x=90, y=150)
 
 
 def s_cifra(e, t):
@@ -61,6 +66,7 @@ def s_cifra(e, t):
 
 
 FX, FW = round(0.14 * W), round(0.72 * W); FY, FH = round((1 - 0.535) * H), round(0.17 * H)
+TFY, TFH = round((1 - 0.475) * H), round(0.15 * H)  # foto en la escena titulo
 
 
 def s_kpis(e, t):

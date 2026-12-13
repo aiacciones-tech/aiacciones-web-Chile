@@ -71,6 +71,7 @@ largos casi todos se van en los primeros 30 s, la búsqueda trae un 7 % y hay ~1
 Cada vez que el vídeo habla de una empresa concreta sale una foto de ella, de la biblioteca común `eau/fotos/` (solo Wikimedia Commons con
 licencia libre; ver `eau/fotos/README.md`). Sin foto libre en la biblioteca, la escena sale igual, sin foto.
 - Short «سهم اليوم» (siempre) y Short del día cuando una escena `cifra` trata de una empresa: `"foto": "<TICKER>"` en esa escena (sin `barras`).
+  También vale en la escena `titulo` con un solo índice o cifra (la usa la serie fundamental): la foto ocupa el hueco del segundo.
   La foto va entre la cifra y la nota, con el crédito debajo.
 - Vídeo largo: `video.json` → `noticias.foto` = ticker de la empresa de la noticia principal (p. ej. la del «سهم اليوم»); va a la izquierda de las noticias.
 - `gen_meta.py` añade a cada descripción la línea «📷 صورة <TICKER>: autor، licencia… <ficha de Commons>» de las fotos que salen en esa pieza.
