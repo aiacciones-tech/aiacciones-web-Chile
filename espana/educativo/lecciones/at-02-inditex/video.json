@@ -14,29 +14,321 @@
    "id": "intro",
    "tipo": "portada",
    "capitulo": "Introducción",
-   "sub": "El RSI",
-   "voz": "El RSI."
+   "sub": "De 0 a 100: la fuerza de las subidas frente a las bajadas",
+   "voz": "El RSI es un indicador que mide, en una escala de 0 a 100, la fuerza de las subidas frente a la de las bajadas en las últimas 14 sesiones. Por encima de 70 se habla de sobrecompra, y por debajo de 30, de sobreventa. Al cierre del viernes 11 de diciembre, el RSI de Inditex estaba en 50,4, justo en el centro de la escala. Bienvenido al capítulo dos de «Análisis técnico, explicado fácil», la serie de AIAcciones España que cada domingo explica un concepto sobre el gráfico real de Inditex, la mayor empresa del IBEX 35. Hoy: cómo se calcula el RSI, cómo se lee y por qué la sobrecompra no significa que el precio vaya a caer. Es contenido educativo, no una recomendación de inversión."
+  },
+  {
+   "id": "que_es",
+   "tipo": "puntos",
+   "capitulo": "Qué es el RSI",
+   "kicker": "El concepto",
+   "titulo": "El RSI compara las subidas con las bajadas recientes",
+   "puntos": [
+    [
+     "Su nombre",
+     "Índice de fuerza relativa, en inglés Relative Strength Index. Lo creó J. Welles Wilder en 1978."
+    ],
+    [
+     "Se calcula",
+     "Media de las subidas de las últimas 14 sesiones frente a la media de las bajadas, llevada a una escala de 0 a 100."
+    ],
+    [
+     "Cerca de 100",
+     "En esas sesiones han dominado las subidas."
+    ],
+    [
+     "Cerca de 0",
+     "En esas sesiones han dominado las bajadas."
+    ],
+    [
+     "En 50",
+     "Subidas y bajadas se compensan."
+    ]
+   ],
+   "voz": "Empecemos por el nombre. RSI son las siglas en inglés de índice de fuerza relativa, y lo creó el analista J. Welles Wilder en 1978. La idea es sencilla. Se toman las últimas 14 sesiones, se calcula la media de lo que subió el precio en los días de subida y la media de lo que bajó en los días de bajada, y se comparan. El resultado se lleva a una escala de 0 a 100. Si en esas sesiones han dominado las subidas, el RSI se acerca a 100. Si han dominado las bajadas, se acerca a 0. Y si unas y otras se compensan, se queda en torno a 50. No hace falta calcularlo a mano: cualquier plataforma de gráficos lo dibuja solo."
+  },
+  {
+   "id": "esquema",
+   "tipo": "esquema",
+   "modo": "rsi",
+   "kicker": "Cómo se ve",
+   "titulo": "El RSI va debajo del precio, en una escala de 0 a 100",
+   "notas": [
+    "70 o más: sobrecompra, las subidas han sido muy fuertes",
+    "30 o menos: sobreventa, las bajadas han sido muy fuertes",
+    "La línea de 50 separa el dominio de subidas y bajadas"
+   ],
+   "voz": "Así se ve en un esquema. Arriba, el precio. Abajo, su RSI, que se mueve entre 0 y 100. Cuando el precio sube con fuerza varios días seguidos, el RSI sube hacia la zona de arriba. Por encima de 70 se dice que hay sobrecompra: las subidas recientes han sido muy fuertes. Cuando el precio cae con fuerza, el RSI baja, y por debajo de 30 se habla de sobreventa. Entre las dos zonas, la línea de 50 separa los periodos en los que dominan las subidas de los periodos en los que dominan las bajadas."
+  },
+  {
+   "id": "como_leer",
+   "tipo": "puntos",
+   "kicker": "Cómo se lee",
+   "titulo": "Tres formas de leer el RSI",
+   "puntos": [
+    [
+     "Las zonas de 70 y 30",
+     "Dicen que el movimiento reciente ha sido muy fuerte, al alza o a la baja. No dicen cuándo termina."
+    ],
+    [
+     "La línea de 50",
+     "Por encima, dominan las subidas de las últimas 14 sesiones; por debajo, las bajadas."
+    ],
+    [
+     "Las divergencias",
+     "El precio marca un nuevo mínimo, o máximo, y el RSI no lo acompaña: el movimiento pierde fuerza."
+    ]
+   ],
+   "colores": [
+    "#2FB7A3",
+    "#4C8DF0",
+    "#F2A541"
+   ],
+   "voz": "En la práctica, el RSI se lee de tres formas. La primera, con las zonas de 70 y 30. Indican que el movimiento reciente ha sido muy fuerte, hacia arriba o hacia abajo. Ojo: dicen que ha sido fuerte, no cuándo va a terminar. La segunda, con la línea de 50: por encima, dominan las subidas de las últimas 14 sesiones; por debajo, las bajadas. Y la tercera, con las divergencias. Hay divergencia cuando el precio marca un nuevo mínimo, o un nuevo máximo, y el RSI no lo acompaña. Es una señal de que el movimiento pierde fuerza. Vamos a ver las tres con Inditex."
+  },
+  {
+   "id": "tres_anos",
+   "tipo": "grafico",
+   "capitulo": "Inditex: el RSI en dos años y medio",
+   "kicker": "Gráfico real",
+   "titulo": "Inditex y su RSI: casi siempre entre 30 y 70",
+   "desde": "2024-06-03",
+   "panel": "rsi",
+   "nota": "RSI de 14 sesiones, calculado",
+   "rsi_marcas": [
+    {
+     "fecha": "2024-09-24",
+     "texto": "77,7"
+    },
+    {
+     "fecha": "2025-03-13",
+     "texto": "21,5"
+    },
+    {
+     "fecha": "2026-09-18",
+     "texto": "27,0"
+    }
+   ],
+   "voz": "Pasemos al gráfico real. Arriba, las velas diarias de Inditex desde junio de 2024. Abajo, su RSI de 14 sesiones, con las zonas de 70 y 30 marcadas. Lo primero que se ve es que el RSI pasa la mayor parte del tiempo entre las dos zonas. En el último año, casi el 96 % de las sesiones cerró con el RSI entre 30 y 70. Solo 5 sesiones lo dejaron por encima de 70, y 6 por debajo de 30. Los extremos son raros. El más alto del periodo fue 77,7, el 24 de septiembre de 2024. El más bajo, 21,5, el 13 de marzo de 2025."
+  },
+  {
+   "id": "tendencia",
+   "tipo": "grafico",
+   "capitulo": "Sobrecompra no es señal de caída",
+   "kicker": "La trampa más común",
+   "titulo": "2024: en sobrecompra seis veces, y el precio siguió subiendo",
+   "desde": "2024-07-15",
+   "hasta": "2024-11-15",
+   "panel": "rsi",
+   "ultimo": false,
+   "tramo": [
+    "2024-08-20",
+    "2024-10-17",
+    "El RSI supera 70 en seis ocasiones"
+   ],
+   "rsi_marcas": [
+    {
+     "fecha": "2024-08-23",
+     "texto": "77,0"
+    },
+    {
+     "fecha": "2024-09-24",
+     "texto": "77,7"
+    },
+    {
+     "fecha": "2024-10-16",
+     "texto": "74,4"
+    }
+   ],
+   "voz": "Y aquí está la trampa más común. Mucha gente lee la sobrecompra como una señal de que el precio va a caer. Mira lo que pasó en 2024. Entre el 20 de agosto y el 17 de octubre, el RSI de Inditex superó 70 en seis ocasiones distintas. Y el precio no cayó: pasó de 48,14 euros al cierre del 20 de agosto a 54,96 euros el 16 de octubre, un 14 % más. En una tendencia alcista fuerte, el RSI puede pasar semanas cerca de la zona de sobrecompra. Lo que dice la sobrecompra es que las subidas han sido fuertes, no que se hayan acabado."
+  },
+  {
+   "id": "giro",
+   "tipo": "grafico",
+   "kicker": "De un extremo al otro",
+   "titulo": "2025: de la sobrecompra a la sobreventa en menos de un mes",
+   "desde": "2025-01-02",
+   "hasta": "2025-04-30",
+   "panel": "rsi",
+   "ultimo": false,
+   "marcas": [
+    {
+     "fecha": "2025-02-18",
+     "tipo": "techo",
+     "texto": "55,58\n18 feb"
+    },
+    {
+     "fecha": "2025-03-13",
+     "tipo": "suelo",
+     "texto": "44,61\n13 mar"
+    }
+   ],
+   "rsi_marcas": [
+    {
+     "fecha": "2025-02-18",
+     "texto": "74,2"
+    },
+    {
+     "fecha": "2025-03-13",
+     "texto": "21,5"
+    }
+   ],
+   "voz": "El RSI también puede ir de un extremo al otro muy rápido. El 18 de febrero de 2025, Inditex cerró en 55,58 euros con el RSI en 74,2, en sobrecompra. Menos de un mes después, el 13 de marzo, cerraba en 44,61 euros, casi un 20 % menos, con el RSI en 21,5, el nivel más bajo de todo el periodo. El indicador no anticipó la caída: la fue reflejando a medida que ocurría. Y llegar a la sobreventa tampoco marcó el final de la bajada, como vamos a ver ahora."
+  },
+  {
+   "id": "divergencia",
+   "tipo": "grafico",
+   "capitulo": "Las divergencias",
+   "kicker": "Divergencia alcista",
+   "titulo": "Abril de 2025: el precio marca un mínimo más bajo, el RSI no",
+   "desde": "2025-02-17",
+   "hasta": "2025-08-29",
+   "panel": "rsi",
+   "ultimo": false,
+   "divergencia": {
+    "fechas": [
+     "2025-03-13",
+     "2025-04-07"
+    ],
+    "tipo": "alcista",
+    "texto": "Divergencia alcista",
+    "color": "acc2"
+   },
+   "marcas": [
+    {
+     "fecha": "2025-08-04",
+     "tipo": "suelo",
+     "texto": "Mínimo 40,80\n4 ago"
+    }
+   ],
+   "rsi_marcas": [
+    {
+     "fecha": "2025-03-13",
+     "texto": "21,5"
+    },
+    {
+     "fecha": "2025-04-07",
+     "texto": "24,0"
+    }
+   ],
+   "voz": "Vamos con las divergencias. El 7 de abril de 2025, Inditex cerró en 42,48 euros, por debajo de los 44,61 del 13 de marzo. Un mínimo más bajo. Pero el RSI no hizo lo mismo: marcó 24, por encima del 21,5 de marzo. El precio caía, pero con menos fuerza. Eso es una divergencia alcista. En las semanas siguientes el precio rebotó, y el 8 de mayo cerraba en 46,24 euros. Pero fíjate en lo que vino después: el 4 de agosto marcó un nuevo mínimo, de 40,80 euros. La divergencia describió una pérdida de fuerza, no el final de la caída."
+  },
+  {
+   "id": "limites",
+   "tipo": "puntos",
+   "kicker": "Para recordar",
+   "titulo": "Lo que el RSI puede y no puede hacer",
+   "puntos": [
+    [
+     "Mide la fuerza",
+     "Resume si han dominado las subidas o las bajadas en las últimas 14 sesiones."
+    ],
+    [
+     "No predice",
+     "Se calcula con el pasado: no dice qué hará el precio mañana."
+    ],
+    [
+     "Extremos largos",
+     "En tendencias fuertes pasa semanas cerca de 70, o de 30."
+    ],
+    [
+     "Divergencias, sin fecha",
+     "Avisan de que el movimiento pierde fuerza, sin fecha."
+    ],
+    [
+     "Se combina",
+     "Se lee junto a las medias, el volumen o los soportes."
+    ]
+   ],
+   "voz": "Resumamos lo que el RSI puede y no puede hacer. Mide la fuerza de las subidas frente a las bajadas recientes. No predice lo que hará el precio, porque se calcula con datos pasados. En tendencias fuertes puede quedarse semanas en un extremo. Las divergencias avisan de que un movimiento pierde fuerza, pero no dicen cuándo termina. Y por eso se lee junto a otras herramientas, como las medias móviles del capítulo uno o el volumen, que veremos el próximo domingo."
+  },
+  {
+   "id": "ahora",
+   "tipo": "grafico",
+   "capitulo": "La situación actual",
+   "kicker": "Situación actual, como condiciones",
+   "titulo": "Inditex hoy: RSI en 50,4, en zona neutral",
+   "desde": "2026-07-01",
+   "panel": "rsi",
+   "nota": "Datos, no señales",
+   "divergencia": {
+    "fechas": [
+     "2026-11-05",
+     "2026-11-16"
+    ],
+    "tipo": "bajista",
+    "texto": "Divergencia bajista",
+    "color": "neg"
+   },
+   "marcas": [
+    {
+     "fecha": "2026-11-16",
+     "tipo": "techo",
+     "texto": "Máximo 60,80\n16 nov"
+    }
+   ],
+   "rsi_marcas": [
+    {
+     "fecha": "2026-09-18",
+     "texto": "27,0"
+    }
+   ],
+   "voz": "¿Y cómo está Inditex ahora? En septiembre, el RSI bajó a la zona de sobreventa: marcó 27 el 18 de septiembre, con la acción en 51,78 euros. Después llegó la subida de octubre y noviembre. Y en noviembre apareció una pequeña divergencia bajista. El 5 de noviembre, el precio cerró en 60,06 euros con el RSI en 69,1. El 16 de noviembre marcó un máximo más alto, 60,80 euros, pero el RSI se quedó en 65,8. El 20 de noviembre, la acción cerraba en 57,78 euros. Al cierre del viernes 11 de diciembre estaba en 58,64 euros, con el RSI en 50,4, en zona neutral. Lo planteamos como condiciones, no como previsión. Si el RSI volviera a superar 70, indicaría subidas fuertes, sin que eso anuncie una caída. Si bajara de 30, indicaría bajadas fuertes, como en septiembre. Y mientras siga cerca de 50, subidas y bajadas recientes estarán compensadas."
+  },
+  {
+   "id": "fin",
+   "tipo": "fin",
+   "capitulo": "Resumen",
+   "claves": [
+    "RSI: fuerza de subidas frente a bajadas, de 0 a 100",
+    "70 o más, sobrecompra; 30 o menos, sobreventa",
+    "Sobrecompra no significa que el precio vaya a caer",
+    "Divergencias: el movimiento pierde fuerza, sin fecha"
+   ],
+   "siguiente": "el volumen, el combustible de los movimientos",
+   "voz": "En resumen: el RSI mide de 0 a 100 la fuerza de las subidas frente a las bajadas de las últimas 14 sesiones. Por encima de 70 hay sobrecompra, y por debajo de 30, sobreventa, pero ninguna de las dos dice cuándo cambia el precio. Las divergencias indican que un movimiento pierde fuerza. El próximo domingo, en el capítulo tres, explicamos el volumen, también sobre el gráfico de Inditex. Esto es contenido educativo: no es una recomendación de inversión."
   }
  ],
  "short": [
   {
+   "id": "s_titulo",
+   "tipo": "titulo",
+   "pregunta": "¿Qué es la sobrecompra?",
+   "voz": "El RSI de Inditex superó 70, la zona de sobrecompra, seis veces en dos meses de 2024. ¿Y cayó el precio? No: subió un 14 %. Te explicamos el RSI en un minuto."
+  },
+  {
+   "id": "s_tendencia",
+   "tipo": "grafico",
+   "grafico": "tendencia",
+   "titulo": "2024: seis veces en sobrecompra",
+   "voz": "El RSI mide de 0 a 100 la fuerza de las subidas frente a las bajadas de las últimas 14 sesiones. Por encima de 70, sobrecompra; por debajo de 30, sobreventa. En tendencias fuertes puede quedarse ahí semanas."
+  },
+  {
+   "id": "s_ahora",
+   "tipo": "grafico",
+   "grafico": "ahora",
+   "titulo": "Hoy: RSI en 50,4",
+   "voz": "Al cierre del 11 de diciembre, Inditex estaba en 58,64 euros, con el RSI en 50,4, en zona neutral. Si superara 70 o bajara de 30, la lectura cambiaría. Son condiciones, no previsiones."
+  },
+  {
    "id": "s_fin",
    "tipo": "fin",
-   "voz": "El RSI."
+   "voz": "El capítulo completo, en nuestro canal. Contenido educativo, no es una recomendación."
   }
  ],
  "info": {
-  "titulo": "Medias móviles: Inditex, un 9 % sobre su media de 200 | Análisis técnico fácil, cap. 1",
-  "titulo_short": "¿Qué es el cruce dorado? Medias móviles con Inditex en 1 minuto #Shorts",
-  "resumen": "Primer capítulo de «Análisis técnico, explicado fácil», la serie semanal de AIAcciones España: qué es una media móvil, cómo se calcula, cómo se leen las de 50 y 200 sesiones, qué son el cruce dorado y el cruce de la muerte y por qué fallan en mercados laterales. Todo sobre el gráfico real de Inditex (ITX), la mayor empresa del IBEX 35, con velas diarias hasta el cierre del 4 de diciembre de 2026.",
-  "fuentes": "TradingView (velas diarias de Inditex, BME:ITX, hasta el cierre del 4 de diciembre de 2026); medias móviles: calculado",
-  "hashtags": "#AnálisisTécnico #MediasMóviles #Inditex #IBEX35 #Bolsa #AprenderBolsa",
-  "hashtags_short": "#AnálisisTécnico #MediasMóviles #Inditex #IBEX35 #Shorts",
+  "titulo": "El RSI: en sobrecompra 6 veces y Inditex siguió subiendo un 14 % | Análisis técnico fácil, cap. 2",
+  "titulo_short": "¿Sobrecompra significa que va a caer? El RSI con Inditex en 1 minuto #Shorts",
+  "resumen": "Capítulo 2 de «Análisis técnico, explicado fácil», la serie semanal de AIAcciones España: qué es el RSI (índice de fuerza relativa), cómo se calcula, qué significan la sobrecompra (70) y la sobreventa (30), la línea de 50 y las divergencias, y por qué la sobrecompra no es una señal de caída. Todo sobre el gráfico real de Inditex (ITX), la mayor empresa del IBEX 35, con velas diarias hasta el cierre del 11 de diciembre de 2026.",
+  "fuentes": "TradingView (velas diarias de Inditex, BME:ITX, hasta el cierre del 11 de diciembre de 2026); RSI de 14 sesiones: calculado",
+  "hashtags": "#AnálisisTécnico #RSI #Inditex #IBEX35 #Bolsa #AprenderBolsa",
+  "hashtags_short": "#AnálisisTécnico #RSI #Inditex #IBEX35 #Shorts",
   "tags": [
-   "medias móviles",
-   "media móvil 200",
-   "cruce dorado",
-   "cruce de la muerte",
+   "RSI",
+   "índice de fuerza relativa",
+   "sobrecompra",
+   "sobreventa",
+   "divergencia RSI",
    "análisis técnico",
    "aprender bolsa",
    "Inditex",
@@ -44,23 +336,23 @@
    "IBEX 35",
    "bolsa española"
   ],
-  "x": "Análisis técnico, explicado fácil | Cap. 1: medias móviles\nInditex: cruce de la muerte el 8-abr-2025 y cruce dorado el 7-nov-2025. Hoy, 59,66 €, sobre sus medias de 50 (56,89) y 200 (54,76).",
-  "tiktok": "Medias móviles en 1 minuto, con el gráfico real de Inditex: el cruce de la muerte de abril de 2025, el cruce dorado de noviembre de 2025 y dónde está hoy el precio frente a sus medias de 50 y 200 sesiones. Condiciones, no previsiones.",
+  "x": "Análisis técnico, explicado fácil | Cap. 2: el RSI\nEn 2024 el RSI de Inditex pasó de 70 seis veces y el precio subió un 14 %. Sobrecompra no es señal de caída. Hoy: RSI 50,4.",
+  "tiktok": "El RSI en 1 minuto, con el gráfico real de Inditex: qué son la sobrecompra y la sobreventa, por qué en 2024 el RSI pasó de 70 seis veces mientras el precio subía un 14 % y dónde está hoy. Condiciones, no previsiones.",
   "linkedin": {
    "datos": [
-    "Cruce de la muerte en Inditex: la media de 50 sesiones cruzó por debajo de la de 200 el 8-abr-2025, con la acción en 44 €. Cruce dorado el 7-nov-2025, en 47,54 €.",
-    "En 2025 el precio pasó casi siete meses por debajo de la media de 200 (11-mar a 30-sep), con un mínimo de 40,80 € el 4-ago.",
-    "Entre el 10-abr y el 25-may-2026 el precio cruzó su media de 50 nueve veces: en mercados laterales las medias dan cruces falsos.",
-    "Al cierre del 4-dic-2026: 59,66 €, un 4,9 % por encima de la media de 50 (56,89) y un 8,9 % por encima de la de 200 (54,76); máximo de 60,80 € el 16-nov."
+    "Entre el 20-ago y el 17-oct-2024, el RSI de Inditex superó 70 (sobrecompra) en seis ocasiones, y el precio pasó de 48,14 € a 54,96 € (+14 %).",
+    "Del 18-feb al 13-mar-2025, de la sobrecompra (RSI 74,2, 55,58 €) a la sobreventa (RSI 21,5, 44,61 €): casi un 20 % de caída en menos de un mes.",
+    "Divergencia alcista en abril de 2025: el precio marcó un mínimo más bajo (42,48 €) y el RSI uno más alto (24 frente a 21,5); aun así, el 4-ago llegó un nuevo mínimo de 40,80 €.",
+    "Al cierre del 11-dic-2026: 58,64 € y RSI de 50,4, en zona neutral; en el último año, casi el 96 % de las sesiones cerró con el RSI entre 30 y 70."
    ],
-   "conclusion": "Las medias móviles describen la tendencia y la confirman tarde; no predicen. Por eso se leen junto a otras herramientas, que iremos explicando cada domingo."
+   "conclusion": "El RSI mide la fuerza de las subidas frente a las bajadas; no predice. La sobrecompra describe subidas fuertes, no su final, y por eso se lee junto a otras herramientas."
   },
-  "titulo_b": "¿Qué es el cruce dorado? Las medias móviles con el gráfico real de Inditex"
+  "titulo_b": "¿Qué es el RSI? Sobrecompra y sobreventa con el gráfico real de Inditex"
  },
  "miniatura": {
-  "etiqueta": "ANÁLISIS TÉCNICO, EXPLICADO FÁCIL · CAP. 1",
-  "titulo": "Medias móviles",
-  "sub": "El cruce dorado, con el gráfico real de Inditex",
-  "grafico": "dos_anos"
+  "etiqueta": "ANÁLISIS TÉCNICO, EXPLICADO FÁCIL · CAP. 2",
+  "titulo": "El RSI",
+  "sub": "Sobrecompra y sobreventa, con el gráfico real de Inditex",
+  "grafico": "tres_anos"
  }
 }
