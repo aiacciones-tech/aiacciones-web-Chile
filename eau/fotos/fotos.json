@@ -86,5 +86,85 @@
   "licencia": "CC BY-SA 4.0",
   "pagina": "https://commons.wikimedia.org/wiki/File:Road_sign_Salik_Dubai.JPG",
   "y": 0.5
+ },
+ "ORCL": {
+  "archivo": "img/orcl.jpg",
+  "titulo": "File:Oracle Campus in Austin 2018.jpg",
+  "autor": "DronePhotographer",
+  "licencia": "CC0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Oracle_Campus_in_Austin_2018.jpg",
+  "y": 0.5
+ },
+ "MU": {
+  "archivo": "img/mu.jpg",
+  "titulo": "File:Micron Fab in Taichung, Taiwan.jpeg",
+  "autor": "Thingreenline4546",
+  "licencia": "CC BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Micron_Fab_in_Taichung,_Taiwan.jpeg",
+  "y": 0.5
+ },
+ "FDX": {
+  "archivo": "img/fdx.jpg",
+  "titulo": "File:FedEx Express, Boeing 777-200F N885FD NRT (23609926701).jpg",
+  "autor": "Masakatsu Ukon",
+  "licencia": "CC BY-SA 2.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:FedEx_Express,_Boeing_777-200F_N885FD_NRT_(23609926701).jpg",
+  "y": 0.5
+ },
+ "NKE": {
+  "archivo": "img/nke.jpg",
+  "titulo": "File:Nike Headquarters Oregon.jpg",
+  "autor": "Carson, Brandon",
+  "licencia": "CC BY 2.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Nike_Headquarters_Oregon.jpg",
+  "y": 0.5
+ },
+ "ACN": {
+  "archivo": "img/acn.jpg",
+  "titulo": "File:Accenture Argentina.jpg",
+  "autor": "Roberto Fiadone",
+  "licencia": "CC BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Accenture_Argentina.jpg",
+  "y": 0.5
+ },
+ "LEN": {
+  "archivo": "img/len.jpg",
+  "titulo": "File:Lennar headquarters.jpg",
+  "autor": "Coolcaesar at English Wikipedia",
+  "licencia": "CC BY-SA 3.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Lennar_headquarters.jpg",
+  "y": 0.5
+ },
+ "GIS": {
+  "archivo": "img/gis.jpg",
+  "titulo": "File:General Mills World Headquarters.jpg",
+  "autor": "Chad Davis",
+  "licencia": "CC BY-SA 2.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:General_Mills_World_Headquarters.jpg",
+  "y": 0.5
+ },
+ "AVGO": {
+  "archivo": "img/avgo.jpg",
+  "titulo": "File:Broadcomheadquarters.jpg",
+  "autor": "Coolcaesar",
+  "licencia": "CC BY-SA 3.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Broadcomheadquarters.jpg",
+  "y": 0.5
+ },
+ "COST": {
+  "archivo": "img/cost.jpg",
+  "titulo": "File:Costco Wholesale Club.jpg",
+  "autor": "Jacob Blanck",
+  "licencia": "CC BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Costco_Wholesale_Club.jpg",
+  "y": 0.5
+ },
+ "ADBE": {
+  "archivo": "img/adbe.jpg",
+  "titulo": "File:Adobe World Headquarters.jpg",
+  "autor": "Coolcaesar",
+  "licencia": "CC BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Adobe_World_Headquarters.jpg",
+  "y": 0.5
  }
 }
