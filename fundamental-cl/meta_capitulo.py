@@ -22,14 +22,16 @@ AVISO = f"""AVISO IMPORTANTE
 HERR = "🛠️ Herramientas que usamos (con enlaces de afiliado): https://aiacciones.cl/herramientas/?utm_source=youtube&utm_medium=descripcion&utm_campaign=herramientas"  # Daniel, 6-dic-2026
 serie_txt = f"Serie «{SERIE}»: un capítulo cada domingo, un concepto de análisis fundamental explicado con las cifras reales de una empresa del IPSA."
 TG = "📲 Únete a nuestro canal de Telegram: https://t.me/aiaccioneschile\n"  # Daniel, 9-dic-2026: primera línea de toda descripción de Chile
+_fe = __import__("json").load(open(os.path.join(HERE, "..", "fotos-cl", "fotos.json"))).get(VJ.get("foto", ""), {})
+FOTO = f"\n📷 Foto: {_fe['titulo']}, de {_fe['autor']} ({_fe['licencia']}), Wikimedia Commons: {_fe['pagina']}" if _fe else ""  # Daniel, 13-dic-2026
 desc = (f"{TG}{I['resumen']}{CTA}\n\n" + "\n".join("• " + c for c in fin["claves"]) + f"\n\nCapítulos\n{cap}\n\nFuentes: {I['fuentes']}.\n\n{serie_txt}"
-        + (f" Próximo capítulo: {fin['siguiente']}." if fin.get("siguiente") else "") + f"\n\nMás análisis de acciones chilenas: {WEB}\n{HERR}\nCanal: {CANAL}\n\n{AVISO}\n\n{I['hashtags']}")
+        + (f" Próximo capítulo: {fin['siguiente']}." if fin.get("siguiente") else "") + f"\n\nMás análisis de acciones chilenas: {WEB}\n{HERR}{FOTO}\nCanal: {CANAL}\n\n{AVISO}\n\n{I['hashtags']}")
 assert len(I["titulo"]) <= 100 and "<" not in desc and ">" not in desc and len(desc.encode()) < 5000, (len(I["titulo"]), len(desc.encode()))
 tags = list(dict.fromkeys([SERIE, "análisis fundamental", "acciones chilenas", "IPSA", "Bolsa de Santiago", "AIAcciones Chile", VJ["nombre"], VJ["ticker"], VJ["tema"]] + I.get("tags", [])))
 json.dump({"title": I["titulo"], "description": desc, "tags": tags, "privacy": "public", "language": "es", "categoryId": "27"},
           open(f"{D}/meta-youtube-{BASE}.json", "w"), ensure_ascii=False, indent=1)
 sd = (f"{TG}{I['resumen']}{CTA}\nCapítulo completo ({dur} minutos): {{video:{BASE}}}\nFuentes: {I['fuentes']}. Contenido educativo: no es una recomendación de inversión. "
-      f"Sin posiciones en las acciones citadas. Invertir conlleva riesgo de pérdida. Hecho con inteligencia artificial.\n{WEB}\n{HERR}\n{CANAL}\n{I['hashtags_short']}")
+      f"Sin posiciones en las acciones citadas. Invertir conlleva riesgo de pérdida. Hecho con inteligencia artificial.\n{WEB}\n{HERR}{FOTO}\n{CANAL}\n{I['hashtags_short']}")
 assert len(I["titulo_short"]) <= 100 and len(sd.encode()) < 5000
 json.dump({"title": I["titulo_short"], "description": sd, "tags": tags[:8] + ["Shorts"], "privacy": "public", "language": "es", "categoryId": "27"},
           open(f"{D}/meta-short-{BASE}.json", "w"), ensure_ascii=False, indent=1)
