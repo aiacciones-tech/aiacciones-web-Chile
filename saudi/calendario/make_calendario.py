@@ -6,9 +6,9 @@
 # Uso: AUD=<scratch> [VOZ_DIR=<wav de Azure>] python3 make_calendario.py <carpeta de la semana> [preview]
 import os, sys, json
 HERE = os.path.dirname(os.path.abspath(__file__))
-sys.path[:0] = [HERE, os.path.join(HERE, "..", "educativo"), os.path.join(HERE, "..", "diario")]
+sys.path[:0] = [HERE, os.path.join(HERE, "..", "educativo"), os.path.join(HERE, "..", "diario"), os.path.join(HERE, "..", "fotos")]
 from comun_leccion import *
-import campana
+import campana, fotos
 
 DIR = os.path.abspath(sys.argv[1]); PREVIEW = len(sys.argv) > 2 and sys.argv[2] == "preview"
 AUD = os.environ.get("AUD", "aud"); os.makedirs(AUD, exist_ok=True)
@@ -74,20 +74,30 @@ def s_tasi(e, t):
 def s_empresa(e, t):
     n = 1 + EMP.index(next(x for x in EMP if x["id"] == e["id"]))
     f = fig(W, H); top(f, n); a = ease(t / 0.35)
-    T(f, XR, 0.805, e["dia"], GOLD, 50, "bold", alpha=a)
-    T(f, XR, 0.765, e["hora"], MUTED, 32, "bold", alpha=a)
-    T(f, XR, 0.675, e["nombre"], FG, 78 if len(e["nombre"]) <= 12 else 62, "bold", va="center", alpha=ease((t - 0.1) / 0.35))
-    T(f, XR, 0.615, f"{e['latino']}  ·  {e['ticker']}", BLUE, 38, "bold", va="center", alpha=ease((t - 0.15) / 0.35))
+    # Foto libre de la empresa (regla de Daniel 13-dic-2026, saudi/fotos/): clave "foto" de la escena (ticker) o el propio ticker
+    tf = str(e.get("foto") or e["ticker"]); hayf = fotos.hay(tf)
+    if hayf:  # versión compacta: día y hora arriba, foto, nombre, cajas
+        T(f, XR, 0.828, f"{e['dia']} · {e['hora']}", GOLD, 36, "bold", alpha=a)
+        T(f, XR, 0.585, e["nombre"], FG, 66 if len(e["nombre"]) <= 12 else 54, "bold", va="center", alpha=ease((t - 0.1) / 0.35))
+        T(f, XR, 0.54, f"{e['latino']}  ·  {e['ticker']}", BLUE, 34, "bold", va="center", alpha=ease((t - 0.15) / 0.35))
+    else:
+        T(f, XR, 0.805, e["dia"], GOLD, 50, "bold", alpha=a)
+        T(f, XR, 0.765, e["hora"], MUTED, 32, "bold", alpha=a)
+        T(f, XR, 0.675, e["nombre"], FG, 78 if len(e["nombre"]) <= 12 else 62, "bold", va="center", alpha=ease((t - 0.1) / 0.35))
+        T(f, XR, 0.615, f"{e['latino']}  ·  {e['ticker']}", BLUE, 38, "bold", va="center", alpha=ease((t - 0.15) / 0.35))
     cajas = [(k, v) for k, v in (("ربحية السهم المتوقعة", e.get("eps") and f"{e['eps']} دولار"),
                                  ("الإيرادات المتوقعة", e.get("ingresos") and f"{e['ingresos']} دولار")) if v]
     nb = len(cajas); gap = 0.03; bw = (0.80 - gap * (nb - 1)) / nb
     for i, (k, v) in enumerate(cajas):
         b = ease((t - 0.25 - i * 0.1) / 0.35); x1 = 0.90 - i * (bw + gap)
-        caja(f, x1 - bw, 0.40, bw, 0.15, alpha=b)
-        T(f, x1 - bw / 2, 0.515, k, MUTED, 30, "bold", ha="center", va="center", alpha=b)
-        T(f, x1 - bw / 2, 0.45, v, TEAL, 44 if nb == 2 else 60, "bold", ha="center", va="center", alpha=b)
-    T(f, XR, 0.365, "متوسط توقعات المحللين · الربحية المعدّلة · الربع المالي الأخير", MUTED, 22, alpha=a)
-    return with_logo(to_arr(f), LG, x=80, y=150)
+        yb, hb = (0.375, 0.13) if hayf else (0.40, 0.15)
+        caja(f, x1 - bw, yb, bw, hb, alpha=b)
+        T(f, x1 - bw / 2, yb + hb * 0.77, k, MUTED, 30, "bold", ha="center", va="center", alpha=b)
+        T(f, x1 - bw / 2, yb + hb * 0.33, v, TEAL, 44 if nb == 2 else 60, "bold", ha="center", va="center", alpha=b)
+    T(f, XR, 0.345 if hayf else 0.365, "متوسط توقعات المحللين · الربحية المعدّلة · الربع المالي الأخير", MUTED, 22, alpha=a)
+    arr = to_arr(f)
+    if hayf: fotos.poner(arr, tf, int(0.10 * W), int((1 - 0.80) * H), int(0.80 * W), int(0.17 * H), alpha=ease((t - 0.05) / 0.35))
+    return with_logo(arr, LG, x=80, y=150)
 
 
 def s_fin(e, t):

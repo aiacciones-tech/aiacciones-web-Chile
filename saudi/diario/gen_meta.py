@@ -2,9 +2,9 @@
 # Uso: python3 gen_meta.py <carpeta del día>   (lee info.json y times.json, que escribe make_video.py)
 # Todos los archivos que se entregan terminan en -SA (regla de Daniel, 7-nov-2026); encolar.sh los copia a cola-sa/ con los nombres de la cola.
 import json, sys, os, re
-HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
+HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE); sys.path.insert(1, os.path.join(HERE, "..", "fotos"))
 from comun import *
-import campana
+import campana, fotos
 D = sys.argv[1]; I = json.load(open(f"{D}/info.json")); T = dict(json.load(open(f"{D}/times.json")))
 slug = f"bolsa-{I['fecha']}"; F = I["fecha"]
 # Campaña de comentarios y suscripción (campana.py): se añade sola hasta campana.HASTA y luego desaparece.
@@ -32,9 +32,13 @@ while len(desc) >= 5000 and len(claves) > 2:
 assert len(I["titulo"]) <= 100 and "<" not in desc and ">" not in desc and len(desc) < 5000, (len(I["titulo"]), len(desc))
 assert HERRAMIENTAS in desc, "falta el enlace de afiliado (regla de Daniel 11-dic-2026)"
 json.dump({"title": I["titulo"], "description": desc, "tags": I["tags"], "privacy": "public", "language": "ar", "categoryId": "27"}, open(f"{D}/meta-youtube-{F}-SA.json", "w"), ensure_ascii=False, indent=1)
+# Crédito de las fotos libres de empresas que salen en el Short (escenas "cifra" con "foto", regla de Daniel 13-dic-2026)
+_SJ = json.load(open(f"{D}/short.json")) if os.path.exists(f"{D}/short.json") else {"escenas": []}
+_cf = fotos.creditos([e.get("foto") for e in _SJ["escenas"] if e.get("foto") and not e.get("barras")])
+fotos_sd = ("الصور (Wikimedia Commons، رخص حرة): " + " | ".join(_cf) + "\n") if _cf else ""
 sd = (f"{I['resumen']}\nالفيديو الكامل (الأخبار والتحليل الأساسي والفني): {{video:{slug}}}\n"
       f"المصادر: {I['fuentes']}. أعدّته Saudi Arabia AI Stocks في {I['elaborado']} (بتوقيت الرياض). محتوى تعليمي وإعلامي فقط ولا يُعد نصيحة استثمارية. "
-      f"التحليل الفني بيانات وليس إشارات شراء أو بيع. لا نملك مراكز في الأسهم المذكورة. الاستثمار ينطوي على مخاطر.\n{cta_post}{AFILIADO}\nاشترك في القناة: {CANAL}\n#Shorts #أسهم_السعودية #تاسي #تداول")
+      f"التحليل الفني بيانات وليس إشارات شراء أو بيع. لا نملك مراكز في الأسهم المذكورة. الاستثمار ينطوي على مخاطر.\n{cta_post}{fotos_sd}{AFILIADO}\nاشترك في القناة: {CANAL}\n#Shorts #أسهم_السعودية #تاسي #تداول")
 assert len(I["titulo_short"]) <= 100 and len(sd) < 5000
 assert HERRAMIENTAS in sd, "falta el enlace de afiliado (regla de Daniel 11-dic-2026)"
 json.dump({"title": I["titulo_short"], "description": sd, "tags": I["tags"][:6] + ["Shorts"], "privacy": "public", "language": "ar", "categoryId": "27"}, open(f"{D}/meta-short-{F}-SA.json", "w"), ensure_ascii=False, indent=1)

@@ -4,9 +4,9 @@
 # Zonas seguras de Shorts: arriba ~8 % (búsqueda), abajo ~22 % (título, canal) y franja derecha (botones): el texto va entre y=0.25 y 0.90
 # y alineado a la derecha en x=0.86 para no quedar bajo los botones.
 import os, sys, json, numpy as np
-HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
+HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE); sys.path.insert(1, os.path.join(HERE, "..", "fotos"))
 from comun import *
-import campana
+import campana, fotos
 W, H, FPS = 1080, 1920, 30
 AUD = os.environ.get("AUD", "aud"); MAXDUR = 59.0
 CTA = campana.activa()
@@ -53,7 +53,12 @@ def s_cifra(e, t):
         if t >= 0.5:
             for yy, x in zip(y, v): ax.text(abs(x) * ee + max(abs(q) for q in v) * 0.05, yy, pct(x), va="center", ha="right", color=FG, fontsize=30, weight="bold")
     if e.get("nota"): T(f, XR, 0.33, e["nota"], MUTED, 32, alpha=ease((t - 0.4) / 0.5), linespacing=1.4, va="top")
-    return with_logo(to_arr(f), LG, x=90, y=150)
+    arr = to_arr(f)
+    # Escena sobre UNA empresa: "foto": ticker -> foto libre de la empresa con crédito (regla de Daniel 13-dic-2026, saudi/fotos/).
+    # Va donde irían las barras; sin foto libre en la biblioteca, la escena sale como siempre.
+    if e.get("foto") and not e.get("barras") and fotos.hay(e["foto"]):
+        fotos.poner(arr, e["foto"], int(0.10 * W), int((1 - 0.535) * H), int(0.80 * W), int(0.175 * H), alpha=ease((t - 0.2) / 0.4))
+    return with_logo(arr, LG, x=90, y=150)
 
 
 def s_kpis(e, t):

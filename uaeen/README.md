@@ -49,3 +49,12 @@ Canal verificado por teléfono (youtube.com/verify) o las miniaturas dan 403.
 - Queda `telegram.json` en la carpeta y no se repite. `prueba-*` y vídeos no públicos se ignoran.
 - *Run workflow* > `modo` = `verificar` (bot y canal), `ver` (muestra los posts sin publicar) o `publicar`.
 - Secretos: `TELEGRAM_BOT_TOKEN_UAEEN` y `TELEGRAM_CHANNEL_UAEEN` (si falta el canal, usa `@UAEDividends`).
+
+## Short semanal «UAE Dividends This Week» (domingos 12:00-14:00 EAU)
+Pedido de Daniel del 13-dic-2026: dividendos que pagan las acciones de DFM y ADX de lunes a viernes, los nuevos anuncios y lo pagado la
+semana anterior, 45-60 s, Oliver con voz Piper. Si en la semana no paga nadie, no se publica. Todo en `uaeen/dividendos/README.md`
+(datos: `dividendos-semana-UAEEN.yml` → `semana/` de la rama `datos-uaeen`).
+
+## Foto de la empresa en cada vídeo (13-dic-2026, Daniel, permanente)
+Cada vídeo de acciones lleva una foto de la empresa de la que habla, solo de Wikimedia Commons con licencia libre y crédito; sin foto libre,
+sin foto. Biblioteca y pasos en `uaeen/fotos/README.md` (`fotos-UAEEN.yml`).
