@@ -6,6 +6,7 @@
 import os, sys, json
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(HERE, "..", "diario"))
 from comun import *  # noqa: F401,F403  (ar, fig, to_arr, with_logo, load_logo, voz, render, colores)
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "fotos")); import fotos  # foto de la empresa (Daniel, 13-dic-2026)
 W, H, FPS = 1080, 1920, 30
 AUD = os.environ.get("AUD", "aud"); MAXDUR = 59.0; MINDUR = 45.0; MINEMP = float(os.environ.get("MINEMP", "6.0"))  # 6-8 s por empresa (Daniel)
 LG = load_logo(150); LGB = load_logo(260)
@@ -81,7 +82,7 @@ def s_fin(e, t):
 
 
 RX = {"gancho": s_gancho, "empresa": s_empresa, "fin": s_fin}
-def frame(e, t): return RX[e["tipo"]](e, t)
+def frame(e, t): return fotos.aplicar(RX[e["tipo"]](e, t), e, t)  # "foto": ticker de qatar/fotos/fotos.json
 
 
 if __name__ == "__main__":

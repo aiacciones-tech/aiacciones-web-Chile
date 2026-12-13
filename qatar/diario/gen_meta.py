@@ -4,6 +4,7 @@
 import json, sys, os, re
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 from comun import *
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "fotos")); import fotos  # créditos de las fotos (Daniel, 13-dic-2026)
 D = sys.argv[1]; I = json.load(open(f"{D}/info.json")); T = dict(json.load(open(f"{D}/times.json"))) if os.path.exists(f"{D}/times.json") else {}
 slug = f"bolsa-{I['fecha']}"; F = I["fecha"]
 import datetime as dt
@@ -102,7 +103,7 @@ def accion_meta():
     ad = (f"{KW_LINEA}{A_['resumen']}\nملخص الجلسة: {{video:{slug}-short}}\n"
           f"المصادر: {A_.get('fuentes', I['fuentes'])}. أعدّته Qatar AI Stocks في {I['elaborado']} (بتوقيت الدوحة). محتوى تعليمي وإعلامي فقط ولا يُعد نصيحة استثمارية. "
           f"التحليل الفني بيانات وليس إشارات شراء أو بيع. لا نملك مراكز في الأسهم المذكورة. الاستثمار ينطوي على مخاطر.\nاشترك في القناة: {CANAL}\n#Shorts #أسهم_قطر #بورصة_قطر #{A_['nombre'].replace(' ', '_')}")
-    ad = con_herramientas(ad)
+    ad = fotos.con_creditos(con_herramientas(ad), fotos.tickers_de(json.load(open(f"{D}/short-accion.json")).get("escenas", []) if os.path.exists(f"{D}/short-accion.json") else []))
     assert len(ad) < 5000 and "<" not in ad and ">" not in ad
     json.dump({"title": A_["titulo"], "description": ad, "tags": etiquetas([A_["nombre"], A_.get("ticker", "")], KW_TAGS, A_.get("tags", []), I["tags"][:5], ["Shorts"]), "language": "ar", "privacy": "public"},
               open(f"{D}/meta-accion-{F}-qatar.json", "w"), ensure_ascii=False, indent=1)

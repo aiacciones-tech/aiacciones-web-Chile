@@ -30,6 +30,11 @@
   (prevalecen sobre el texto de su tarea programada). Plan de 10 temas en `bahrain/educativo/plan-lessons-bahrain.json`.
 - **Qatar AI Stocks, Short semanal «تقويم النتائج الأسبوعي» (`qatar/calendario/`):** cada sábado entre las 20:00 y las 21:00 de Doha.
   Antes de cada Short lee `qatar/calendario/CLAUDE.md`: prevalece sobre el texto de su tarea programada donde difieran.
+- **Qatar AI Stocks, Short semanal «توزيعات الأسبوع» (dividendos de la semana, `qatar/dividendos/`, pedido de Daniel del 13-dic-2026):** domingos 12:00-14:00 Doha,
+  automático y sin revisión; solo acciones de la QSE (índice QE primero) con datos en dos fuentes; sin dividendos en la semana, no se publica.
+  Lee `qatar/dividendos/CLAUDE.md` antes de cada edición: prevalece sobre el texto de su tarea programada.
+- **Qatar AI Stocks, foto de la empresa en cada vídeo de acciones (13-dic-2026, Daniel, permanente):** biblioteca y pasos en `qatar/fotos/README.md`
+  (solo Wikimedia Commons con licencia libre y crédito; sin foto libre, sin foto). Qatar usa su propio workflow `fotos-qatar.yml`.
 - **Bahrain AI Stocks, Short semanal «تقويم النتائج الأسبوعي» (sábados 20:00-21:00 Manama, `bahrain/calendar/`):** voz Azure `ar-BH-AliNeural`.
   Antes de cada semana lee `bahrain/calendar/CLAUDE.md`: prevalece sobre el texto de su tarea programada donde difieran.
 - **Wall Street auf Deutsch, Short semanal «Wochenkalender der Quartalszahlen» (domingos 18:00-20:00 Berlín, `ge/calendario/`):** calendario de resultados
