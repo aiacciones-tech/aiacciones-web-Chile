@@ -86,3 +86,6 @@
   chilenas de lunes a viernes, los ya anunciados y los pagados la semana anterior; voz Lorenzo, 45-60 s. Lee `dividendos-cl/README.md` antes de cada episodio.
 - **AIAcciones Chile, foto de la empresa en cada video de acciones (13-dic-2026, Daniel, permanente):** si se habla de una empresa, sale una foto
   de ella. Solo Wikimedia Commons con licencia libre y crédito en pantalla; sin foto libre, el video sale sin foto. Biblioteca y pasos en `fotos-cl/README.md`.
+- **AI Stocks UAE, Short semanal «توزيعات الأسبوع» (dividendos de la semana, `eau/dividendos/`, pedido de Daniel del 13-dic-2026):** domingos 12:00-14:00 EAU,
+  automático; sin dividendos verificados en dos fuentes, no se publica. Lee `eau/dividendos/README.md`. Fotos libres de las empresas de ADX/DFM: módulo
+  compartido `eau/fotos/` (lo pueden usar todos los generadores de EAU).

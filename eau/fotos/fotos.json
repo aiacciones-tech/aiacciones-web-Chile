@@ -1,1 +1,83 @@
-{}
+{
+ "EMAAR": {
+  "archivo": "img/EMAAR.jpg",
+  "titulo": "File:Emaar Logo on Fence in Dubai Marina on 9 March 2007.jpg",
+  "autor": "Imre Solt",
+  "licencia": "CC BY-SA 3.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Emaar_Logo_on_Fence_in_Dubai_Marina_on_9_March_2007.jpg",
+  "y": 0.5,
+  "que": "شعار إعمار في دبي مارينا"
+ },
+ "EMIRATESNBD": {
+  "archivo": "img/EMIRATESNBD.jpg",
+  "titulo": "File:Emirates NBD, 25 Knightsbridge, Knightsbridge, March 2026.jpg",
+  "autor": "No Swan So Fine",
+  "licencia": "CC BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Emirates_NBD,_25_Knightsbridge,_Knightsbridge,_March_2026.jpg",
+  "y": 0.88,
+  "que": "مبنى بنك الإمارات دبي الوطني في لندن"
+ },
+ "DIB": {
+  "archivo": "img/DIB.jpg",
+  "titulo": "File:Dubai Islamic Bank - panoramio.jpg",
+  "autor": "Mahmoud Farrag",
+  "licencia": "CC BY 3.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Dubai_Islamic_Bank_-_panoramio.jpg",
+  "y": 0.5,
+  "que": "مبنى بنك دبي الإسلامي"
+ },
+ "SALIK": {
+  "archivo": "img/SALIK.jpg",
+  "titulo": "File:Road sign Salik Dubai.JPG",
+  "autor": "Steven Lek",
+  "licencia": "CC BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Road_sign_Salik_Dubai.JPG",
+  "y": 0.5,
+  "que": "لافتة بوابة سالك"
+ },
+ "DTC": {
+  "archivo": "img/DTC.jpg",
+  "titulo": "File:Dubai taxi camry.jpg",
+  "autor": "Shahroozporia",
+  "licencia": "CC BY-SA 3.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Dubai_taxi_camry.jpg",
+  "y": 0.5,
+  "que": "سيارة أجرة من تاكسي دبي"
+ },
+ "TECOM": {
+  "archivo": "img/TECOM.jpg",
+  "titulo": "File:Dubai Internet City Sign.jpg",
+  "autor": "Nowitscorrect",
+  "licencia": "CC BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Dubai_Internet_City_Sign.jpg",
+  "y": 0.5,
+  "que": "مدينة دبي للإنترنت (تيكوم)"
+ },
+ "AIRARABIA": {
+  "archivo": "img/AIRARABIA.jpg",
+  "titulo": "File:Air Arabia Airbus A320 A6-ANR at Schiphol 27-08-2021.jpg",
+  "autor": "Robbie Klinkenberg",
+  "licencia": "CC BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Air_Arabia_Airbus_A320_A6-ANR_at_Schiphol_27-08-2021.jpg",
+  "y": 0.5,
+  "que": "طائرة العربية للطيران A320"
+ },
+ "ETISALAT": {
+  "archivo": "img/ETISALAT.jpg",
+  "titulo": "File:Etisalat tower - panoramio.jpg",
+  "autor": "patano",
+  "licencia": "CC BY-SA 3.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Etisalat_tower_-_panoramio.jpg",
+  "y": 0.05,
+  "que": "برج اتصالات (e&)"
+ },
+ "AGILITY": {
+  "archivo": "img/AGILITY.jpg",
+  "titulo": "File:Agility Logistics in Hannover, Germany.jpg",
+  "autor": "Gerd Fahrenhorst",
+  "licencia": "CC BY 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Agility_Logistics_in_Hannover,_Germany.jpg",
+  "y": 0.5,
+  "que": "مبنى أجيليتي للخدمات اللوجستية"
+ }
+}

@@ -10,7 +10,7 @@ MODO="$1"; ID="$2"; PED="$3"; DEST="$4"
 [[ "$ID" =~ ^[a-z0-9][a-z0-9-]*$ ]] || { echo "id inválido: $ID"; exit 1; }
 R="$(cd "$(dirname "$0")/../.." && pwd)"; RAMA=$(git -C "$R" rev-parse --abbrev-ref HEAD)
 [[ "$RAMA" == claude/* ]] || { echo "hay que estar en una rama claude/... (ahora: $RAMA)"; exit 1; }
-P="$R/eau/fotos/pedidos/$ID.json"
+mkdir -p "$R/eau/fotos/pedidos"; P="$R/eau/fotos/pedidos/$ID.json"
 python3 -c "import json,sys,time;p=json.load(open(sys.argv[1]));p['modo']=sys.argv[2];p['t']=int(time.time());json.dump(p,open(sys.argv[3],'w'),ensure_ascii=False)" "$PED" "$MODO" "$P"
 SHA=$(sha1sum "$P" | cut -c1-16)
 git -C "$R" add "$P"; git -C "$R" commit -qm "Fotos EAU: pedido $ID ($MODO)" -- "$P"
