@@ -74,6 +74,11 @@ def textos(carpeta):
     VJ = json.load(open(os.path.join(carpeta, "video.json")))
     T = [e["voz"] for e in VJ.get("escenas", []) if e.get("voz")] + [e["voz"] for e in VJ.get("short", []) if e.get("voz")]
     if cta(VJ): T += [CTA_VOZ, CTA_VOZ_CORTA]
+    # make_leccion.py añade al final la frase de TradingView (afiliados, 6-dic-2026): genera también esa versión de la última escena
+    tv = "Las velas de este gráfico vienen de TradingView; tienes el enlace en la descripción."
+    if VJ.get("escenas") and "TradingView" not in VJ["escenas"][-1].get("voz", ""):
+        v = VJ["escenas"][-1]["voz"]; i = v.find("Contenido")
+        T.append((v[:i] + tv + " " + v[i:]) if i > 0 else v.rstrip() + " " + tv)
     F, vistos = [], set()
     for t in T:
         for x in frases(t):
