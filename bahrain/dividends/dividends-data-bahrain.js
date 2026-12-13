@@ -1,0 +1,31 @@
+// Bahrain Bourse «AGM / Dividends Distribution» table (official source 1 for the weekly dividends Short of @BahrainAIStocks).
+// The table is drawn by the page's own JavaScript, so the page is opened in a headless browser like a visitor would, and the rendered
+// rows of the latest periods in the "Year" list are read. Runs in GitHub Actions (dividends-data-bahrain.yml): the Claude container
+// cannot reach bahrainbourse.com. Usage: node dividends-data-bahrain.js <out.json> [n_periods=3]
+const { chromium } = require("playwright");
+const fs = require("fs");
+const URL = "https://bahrainbourse.com/en/Quotes%20and%20Market/Stocks/Pages/DividendsDistributionSummary.aspx";
+(async () => {
+  const out = process.argv[2] || "dividends-bahrain.json", N = +(process.argv[3] || 3);
+  const b = await chromium.launch(); const p = await b.newPage();
+  await p.goto(URL, { waitUntil: "networkidle", timeout: 90000 });
+  await p.waitForSelector("table.dyn-table", { timeout: 60000 });
+  const periods = await p.evaluate(() => { const s = [...document.querySelectorAll("select")].find(x => [...x.options].some(o => /\d{4} Q\d/.test(o.text)));
+    return s ? [...s.options].map(o => o.value) : []; });
+  const res = { source: URL, fetched_utc: new Date().toISOString(), periods: {} };
+  for (const per of periods.slice(0, N)) {
+    await p.evaluate(v => { const s = [...document.querySelectorAll("select")].find(x => [...x.options].some(o => o.value === v));
+      s.value = v; s.dispatchEvent(new Event("change", { bubbles: true })); }, per);
+    await p.waitForTimeout(6000);
+    res.periods[per] = await p.evaluate(() => {
+      const head = [...document.querySelectorAll("table.dyn-table thead th")].map(t => t.innerText.trim()); const rows = []; let sector = "";
+      for (const tr of document.querySelectorAll("table.dyn-table tbody tr")) {
+        const td = [...tr.querySelectorAll("td")];
+        if (td.length === 1) { sector = td[0].innerText.trim(); continue; }
+        const r = { sector }; td.forEach((c, i) => r[head[i] || i] = c.innerText.trim()); rows.push(r);
+      }
+      return rows; });
+    console.log(per, res.periods[per].length, "rows");
+  }
+  fs.writeFileSync(out, JSON.stringify(res, null, 1)); await b.close();
+})().catch(e => { console.error(e); process.exit(1); });

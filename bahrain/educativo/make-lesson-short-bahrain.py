@@ -13,6 +13,8 @@ DIR = os.path.abspath(sys.argv[1]); PREVIEW = len(sys.argv) > 2 and sys.argv[2] 
 AUD = os.environ.get("AUD", "aud"); os.makedirs(AUD, exist_ok=True)
 VJ = json.load(open(f"{DIR}/video-bahrain.json")); VEL = json.load(open(os.environ.get("VELAS", f"{DIR}/velas-bahrain.json")))
 W, H, FPS, MAXDUR = 1080, 1920, 30, 59.0
+sys.path.insert(0, os.path.join(HERE, "..", "photos")); import photos_bahrain as PH
+FOTO = VJ.get("foto", VJ["ticker"])  # company photo on the title scene (Daniel, 13-dic-2026); "" = none; not in the library -> none
 BASE = VJ["base"]; OUT = f"{DIR}/short-{BASE}-bahrain.mp4"
 ESC = [dict(e) for e in VJ["short"]]
 LARGAS = {e["id"]: e for e in VJ["escenas"]}
@@ -35,13 +37,16 @@ def top(f, n):
 
 def s_titulo(e, t):
     f = fig(W, H); a = ease(t / 0.5)
+    fo = bool(FOTO and PH.entry(FOTO)); Y = (0.44, 0.39, 0.34) if fo else (0.57, 0.47, 0.38)  # with photo the lines move down
     T(f, XR, 0.80, f"{SERIE} · الحلقة {VJ['folge']}", GOLD, 34, "bold", alpha=a)
     f.patches.append(plt.Rectangle((0, 0.64), 1.0, 0.13, transform=f.transFigure, color=GOLD, alpha=a, figure=f))
     T(f, XR, 0.705, VJ["tema"], BG, 84 if len(VJ["tema"]) <= 16 else (62 if len(VJ["tema"]) <= 20 else 46), "bold", va="center", alpha=a)
-    T(f, XR, 0.57, f"مثال: سهم {VJ.get('nombre_corto', VJ['nombre'])} ({VJ['ticker']})", FG, 44, "bold", alpha=ease((t - 0.15) / 0.5))
-    if e.get("pregunta"): T(f, XR, 0.47, e["pregunta"], BLUE, 44, "bold", alpha=ease((t - 0.3) / 0.5))
-    T(f, XR, 0.38, "محتوى تعليمي وليس توصية استثمارية", MUTED, 30, "bold", alpha=ease((t - 0.4) / 0.5))
-    return with_logo(to_arr(f), LG, x=80, y=170)
+    T(f, XR, Y[0], f"مثال: سهم {VJ.get('nombre_corto', VJ['nombre'])} ({VJ['ticker']})", FG, 44, "bold", alpha=ease((t - 0.15) / 0.5))
+    if e.get("pregunta"): T(f, XR, Y[1], e["pregunta"], BLUE, 44, "bold", alpha=ease((t - 0.3) / 0.5))
+    T(f, XR, Y[2], "محتوى تعليمي وليس توصية استثمارية", MUTED, 30, "bold", alpha=ease((t - 0.4) / 0.5))
+    a = with_logo(to_arr(f), LG, x=80, y=170)
+    if fo: PH.paste(a, FOTO, 110, 715, 860, 270, fs=19)
+    return a
 
 
 def s_grafico(e, t):
