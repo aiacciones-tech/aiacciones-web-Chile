@@ -17,6 +17,7 @@ BASE = VJ.get("base", ""); OUT = f"{DIR}/{BASE}-UAE.mp4"
 ESC = VJ.get("escenas", [])
 XR = 0.94   # margen derecho (texto árabe alineado a la derecha)
 LG = load_logo(130); LGB = load_logo(230)
+FOTO = foto_empresa(VJ["simbolo"], 691, 400) if VJ else None; CRED_FOTO = credito_foto(VJ["simbolo"]) if FOTO is not None else ""
 CAP = [e.get("capitulo") for e in ESC if e.get("capitulo")]
 CAP_IDX = [sum(1 for x in ESC[:i + 1] if x.get("capitulo")) for i in range(len(ESC))]
 ORD = ["", "الأولى", "الثانية", "الثالثة", "الرابعة", "الخامسة", "السادسة", "السابعة", "الثامنة", "التاسعة", "العاشرة", "الحادية عشرة", "الثانية عشرة"]
@@ -63,8 +64,13 @@ def s_portada(i, e, t):
     T(f, XR, 0.665, VJ["tema"], BG, 70 if len(VJ["tema"]) <= 28 else 54, "bold", va="center", alpha=a)
     T(f, XR, 0.50, f"بالأرقام الحقيقية لشركة {VJ['nombre']}", FG, 42, "bold", alpha=ease((t - 0.15) / 0.5))
     T(f, XR, 0.44, f"({VJ['ticker']})", MUTED, 28, "bold", alpha=ease((t - 0.2) / 0.5))
+    ph = FOTO is not None  # foto de la empresa a la izquierda, con su crédito (Daniel, 13-dic-2026)
+    if ph:
+        ax = f.add_axes([0.05, 0.215, 0.36, 0.37]); ax.imshow(FOTO, alpha=ease((t - 0.1) / 0.5)); ax.axis("off")
+        T(f, 0.05, 0.19, CRED_FOTO, MUTED, 14, ha="left", alpha=ease((t - 0.1) / 0.5))
     if e.get("gancho"):  # la conclusión con la cifra clave, en pantalla desde el primer segundo (Daniel, 6-dic-2026)
-        rect(f, 0.06, 0.315, 0.88, 0.085, NAVY, ease((t - 0.2) / 0.5)); rect(f, XR - 0.004, 0.315, 0.004, 0.085, GOLD, ease((t - 0.2) / 0.5))
+        gx = 0.44 if ph else 0.06
+        rect(f, gx, 0.315, XR - gx, 0.085, NAVY, ease((t - 0.2) / 0.5)); rect(f, XR - 0.004, 0.315, 0.004, 0.085, GOLD, ease((t - 0.2) / 0.5))
         T(f, XR - 0.02, 0.357, e["gancho"], GOLD, 34, "bold", va="center", alpha=ease((t - 0.2) / 0.5))
     elif e.get("sub"): T(f, XR, 0.36, e["sub"], MUTED, 28, alpha=ease((t - 0.25) / 0.5))
     T(f, XR, 0.25, "محتوى تعليمي، وليس توصية استثمارية", BLUE, 28, "bold", alpha=ease((t - 0.35) / 0.5))

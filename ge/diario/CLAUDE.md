@@ -6,6 +6,8 @@ todo lo que ve o escucha el público va en **alemán** (Hochdeutsch, trato de «
 
 > **Enlace de herramientas (afiliado), Daniel 11-dic-2026, permanente:** la descripción de cada vídeo nuevo lleva el enlace a `https://aiacciones.es/wallstreet/?utm_source=youtube&utm_medium=descripcion&utm_campaign=herramientas` con el aviso «*Affiliate-Link (Werbung)». Lo ponen solos los generadores de metadatos (`HERRAMIENTAS` en `ge/diario/comun.py`); no lo quites. En la locución o en pantalla, TradingView solo se nombra si el dato salió de ahí, como fuente y nunca en tono de recomendación. Ver `ge/landing/README.md`.
 
+> **Foto de la empresa, Daniel 13-dic-2026, permanente (todos los vídeos de acciones del canal: Tagesbericht, Shorts, Giganten, Charttechnik, calendario, dividendos, DAX):** si se habla de una empresa, sale una foto de ella, solo de Wikimedia Commons con licencia libre (CC0, dominio público, CC BY, CC BY-SA) y con el crédito del autor en pantalla y en la descripción. Sin foto libre, la escena va sin foto. Biblioteca (`ge/fotos/fotos.json`, `foto()`/`credito()`/`creditos_desc()` de `ge/fotos/fotos.py`) y cómo añadir empresas en `ge/fotos/README.md`. Ya la usan `ge/dividendos/` y `ge/calendario/`; en los demás formatos, añádela al tocarlos (y siempre en la escena de la acción protagonista).
+
 Cada día de sesión en Nueva York (lunes a viernes; cierre a las 16:00 ET = **22:00 en Berlín** casi todo el año; 21:00 en las
 semanas de marzo y de octubre/noviembre en que EE. UU. y Europa cambian de hora en fechas distintas; sin vídeo en festivos de EE. UU.):
 un vídeo de **unos 5 minutos** («Der Tagesbericht»; 8-10 min hasta el 5-dic-2026) y **tres Shorts** para el canal Wall Street auf Deutsch (https://www.youtube.com/channel/UC23KiHTq_lULliZwAM3dEpA).

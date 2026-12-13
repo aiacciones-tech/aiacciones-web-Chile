@@ -14,13 +14,22 @@ try:
     from buffer import largo_x
 except Exception:
     largo_x = lambda s: len(re.sub(r"https?://\S+", "x" * 23, s))
+# Créditos de las fotos de las empresas (Daniel, 13-dic-2026: licencia libre y con crédito del autor), de la biblioteca común eau/fotos/
+try:
+    sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "fotos")); import fotos as _fotos
+    _sj = json.load(open(f"{D}/short.json")); _ts = list(dict.fromkeys(e["foto"] for e in _sj["escenas"] if e.get("foto")))
+    creditos = [c for c in _fotos.creditos_desc(_ts).splitlines() if c.strip()] if _ts else []
+except Exception:
+    creditos = []
 w = lambda n, s: open(f"{D}/{n}-{F}-UAE.txt", "w").write(s.strip() + "\n")
 
 desc = (f"تقويم النتائج الأسبوعي ({I['semana_txt']}): الشركات الأهم التي تعلن نتائجها من الاثنين إلى الجمعة، "
         f"أولًا سوق أبوظبي وسوق دبي ثم كبرى الشركات الأمريكية.\n\n• {I['local']}\n{lista}\n• {I['nota_semana']}\n\n"
         f"التقديرات هي متوسط توقعات المحللين (الربحية المعدلة للسهم والإيرادات) كما نشرتها المصادر في {I['elaborado']}، وقد تتغير قبل الإعلان.\n"
         f"المصادر: {I['fuentes']}.\n\n{nabd}\n\n{AVISO} لا نملك مراكز في الأسهم المذكورة. الاستثمار ينطوي على مخاطر. "
-        f"النص والرسوم والصوت (صوت اصطناعي) من إعداد أدوات الذكاء الاصطناعي ومراجعة مع المصادر.\n\nاشترك ليصلك تقويم النتائج كل أحد وتحليل كل تقرير فور صدوره: {CANAL}\n\n"
+        f"النص والرسوم والصوت (صوت اصطناعي) من إعداد أدوات الذكاء الاصطناعي ومراجعة مع المصادر.\n"
+        + ("".join(c + "\n" for c in creditos)) + "\n"
+        f"اشترك ليصلك تقويم النتائج كل أحد وتحليل كل تقرير فور صدوره: {CANAL}\n\n"
         f"أدوات التحليل التي نستخدمها (رابط تسويق بالعمولة، قد نحصل على عمولة دون أي تكلفة إضافية عليك): {LANDING}\n#Shorts {I['hashtags']}")
 # título con la cifra clave y sin empezar por la fecha ni por «تقويم» (Daniel, 6-dic-2026; ver README)
 assert any(c.isdigit() for c in I["titulo_short"].split("·")[0]) and not I["titulo_short"].startswith("تقويم"), "título sin cifra clave al inicio"
