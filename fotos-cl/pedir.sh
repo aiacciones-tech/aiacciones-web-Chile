@@ -1,8 +1,8 @@
 #!/bin/bash
 # Pide fotos a Wikimedia Commons por GitHub Actions (fotos-chile.yml) y espera el resultado.
 # uso: bash fotos-cl/pedir.sh <buscar|bajar> <id> <pedido.json> <dir_destino>
-# Sube fotos-cl/pedidos/<id>.json a la rama fotos-cl-pedido-<id> (desde main, que ya tiene el workflow); el workflow deja <id>/ en la rama fotos-cl-res
-# (sin historial) y borra la rama del pedido. Luego copia <id>/ a <dir_destino>.
+# Sube fotos-cl/pedidos/<id>.json a la rama fotos-cl-pedido-<id> (desde main, que ya tiene el workflow); el workflow deja <id>/ en la rama fotos-cl-res-<id>
+# (una por pedido) y borra la rama del pedido. Luego copia <id>/ a <dir_destino>.
 set -e
 MODO="$1"; ID="$2"; PED="$3"; DEST="$4"
 [[ "$ID" =~ ^[a-z0-9][a-z0-9-]*$ ]] || { echo "id inválido: $ID"; exit 1; }
@@ -17,12 +17,12 @@ git -C "$TMP/w" -c user.name="aiacciones-bot" -c user.email="aiacciones-bot@user
 for i in 1 2 3 4; do git -C "$TMP/w" push -qf origin "HEAD:refs/heads/fotos-cl-pedido-$ID" && break; sleep $((i*5)); done
 git -C "$R" worktree remove --force "$TMP/w"
 echo "esperando las fotos (fotos-chile.yml)..."
-for i in $(seq 1 40); do
+for i in $(seq 1 60); do
   sleep 15
-  git -C "$R" fetch -q --depth 1 origin fotos-cl-res 2>/dev/null || continue
+  git -C "$R" fetch -q --depth 1 origin "fotos-cl-res-$ID" 2>/dev/null || continue
   if [ "$(git -C "$R" show "FETCH_HEAD:$ID/pedido.sha" 2>/dev/null)" = "$SHA" ]; then
     rm -rf "$DEST"; mkdir -p "$DEST"; git -C "$R" archive FETCH_HEAD "$ID" | tar -x -C "$TMP" && cp -r "$TMP/$ID/." "$DEST/"
     ls "$DEST"; exit 0
   fi
 done
-echo "Sin respuesta en 10 min."; exit 1
+echo "Sin respuesta en 15 min (mira el run de fotos-chile.yml de la rama fotos-cl-pedido-$ID)."; exit 1
