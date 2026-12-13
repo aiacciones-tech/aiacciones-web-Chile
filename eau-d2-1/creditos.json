@@ -1,0 +1,42 @@
+{
+ "PARKIN": {
+  "titulo": "File:Parking Ticket Machine Dubai,UAE.jpg",
+  "licencia": "CC BY-SA 3.0",
+  "libre": true,
+  "autor": "Priyag",
+  "ancho": 1536,
+  "alto": 2048,
+  "pagina": "https://commons.wikimedia.org/wiki/File:Parking_Ticket_Machine_Dubai,UAE.jpg",
+  "desc": "Ticket machine at parking area Dubai, UAE"
+ },
+ "DIC": {
+  "titulo": "File:Dubai Investments Park 20181112 123713.jpg",
+  "licencia": "CC BY 2.0",
+  "libre": true,
+  "autor": "Syed Ali",
+  "ancho": 4032,
+  "alto": 3024,
+  "pagina": "https://commons.wikimedia.org/wiki/File:Dubai_Investments_Park_20181112_123713.jpg",
+  "desc": "Dubai Investment Park"
+ },
+ "AIRARABIA": {
+  "titulo": "File:Air Arabia Airbus A320 A6-ANR at Schiphol 27-08-2021.jpg",
+  "licencia": "CC BY-SA 4.0",
+  "libre": true,
+  "autor": "Robbie Klinkenberg",
+  "ancho": 3713,
+  "alto": 1957,
+  "pagina": "https://commons.wikimedia.org/wiki/File:Air_Arabia_Airbus_A320_A6-ANR_at_Schiphol_27-08-2021.jpg",
+  "desc": "Air Arabia Airbus A320 A6-ANR at Schiphol"
+ },
+ "DEWA": {
+  "titulo": "File:DEWA Head Office in 2014.jpg",
+  "licencia": "CC0",
+  "libre": true,
+  "autor": "Yourusernamewillbepublic2",
+  "ancho": 3264,
+  "alto": 2448,
+  "pagina": "https://commons.wikimedia.org/wiki/File:DEWA_Head_Office_in_2014.jpg",
+  "desc": "DEWA Head Office in 2014"
+ }
+}

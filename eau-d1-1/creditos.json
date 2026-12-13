@@ -1,0 +1,42 @@
+{
+ "DIB": {
+  "titulo": "File:Dubai Islamic Bank - panoramio.jpg",
+  "licencia": "CC BY 3.0",
+  "libre": true,
+  "autor": "Mahmoud Farrag",
+  "ancho": 3280,
+  "alto": 2460,
+  "pagina": "https://commons.wikimedia.org/wiki/File:Dubai_Islamic_Bank_-_panoramio.jpg",
+  "desc": "Dubai Islamic Bank"
+ },
+ "EMAARDEV": {
+  "titulo": "File:Dubai creek harbour skyline.jpg",
+  "licencia": "CC BY-SA 4.0",
+  "libre": true,
+  "autor": "Sajitkk",
+  "ancho": 4000,
+  "alto": 3000,
+  "pagina": "https://commons.wikimedia.org/wiki/File:Dubai_creek_harbour_skyline.jpg",
+  "desc": "Dubai Creek Harbour skyline, Dubai, UAE. This illustration is part of the Images from UAE in Lens Competition."
+ },
+ "MODON": {
+  "titulo": "File:HUDAYRIYAT.jpg",
+  "licencia": "CC BY-SA 4.0",
+  "libre": true,
+  "autor": "Ashwin paru",
+  "ancho": 4624,
+  "alto": 2080,
+  "pagina": "https://commons.wikimedia.org/wiki/File:HUDAYRIYAT.jpg",
+  "desc": ""
+ },
+ "SALIK": {
+  "titulo": "File:Road sign Salik Dubai.JPG",
+  "licencia": "CC BY-SA 4.0",
+  "libre": true,
+  "autor": "Steven Lek",
+  "ancho": 4608,
+  "alto": 3072,
+  "pagina": "https://commons.wikimedia.org/wiki/File:Road_sign_Salik_Dubai.JPG",
+  "desc": "Verkeersbord in Dubai."
+ }
+}
