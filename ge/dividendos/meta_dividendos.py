@@ -22,7 +22,8 @@ def main():
         return s + (f". {e['nota']}" if e.get("nota") else "")
     def ll(r): return f"{r['nombre']} ({r['ticker']}): {r['betrag']}" + (f" {r['extra']}" if r.get("extra") else "") + f" – {r['detalle']}"
     cifra = next((e for e in pg if e.get("fijo", True)), pg[0])
-    titulo = f"{cifra['nombre']} Dividende {cifra['betrag']}: Dividenden der Woche ({S['rango'].replace(' 2026', '')})"
+    # títulos «<Empresa> Aktie <cifra>» (Daniel, 5-dic-2026: la búsqueda del canal es «<empresa> aktie»)
+    titulo = f"{cifra['nombre']} Aktie: Dividende {cifra['betrag']} – Dividenden der Woche ({S['rango'].replace(' 2026', '')})"
     if len(titulo) > 90: titulo = f"Dividenden der Woche: {', '.join(e['nombre'] for e in pg)}"[:90]
     titulo += " #Shorts"
     bloques = "Zahltage diese Woche:\n" + "\n".join("• " + lp(e) for e in pg)
@@ -34,7 +35,7 @@ def main():
     hashtags = "#Dividende #Dividenden #Aktien #ETF #Börse " + " ".join("#" + n.replace(" ", "").replace("&", "") for n in nombres[:6])
     intro = f"Dividenden der Woche ({S['rango']}) – unsere 22 US-Aktien und die großen Index-ETFs (SPY, QQQ, DIA, IWM)."
     desc = (f"{intro}\n\n{bloques}\n\nBeträge brutto je Aktie bzw. ETF-Anteil, vor Quellensteuer. €-Werte umgerechnet ({S['kurs']}). "
-            f"Ex-Tag: wer die Aktie davor besitzt, erhält die Dividende. Termine können sich ändern.\n{S['fuente'].replace(chr(10), ' ')}\n"
+            f"Ex-Tag: Wer die Aktie vor dem Ex-Tag besitzt, erhält die Dividende. Termine können sich ändern.\n{S['fuente'].replace(chr(10), ' ')}\n"
             + (f"{cred}\n" if cred else "") +
             f"{AVISO} Keine Kauf- oder Verkaufsempfehlung. {KI}\n{HERRAMIENTAS}\nKanal abonnieren: {CANAL}\n#Shorts {hashtags}")
     json.dump({"title": titulo, "description": desc[:5000], "tags": tags, "privacy": "public", "language": "de", "categoryId": "27"},

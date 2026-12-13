@@ -1,1 +1,146 @@
-{}
+{
+ "AAPL": {
+  "archivo": "img/aapl.jpg",
+  "titulo": "File:Apple Park 2022.jpg",
+  "autor": "InvadingInvader",
+  "licencia": "CC BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Apple_Park_2022.jpg",
+  "y": 0.5
+ },
+ "AMZN": {
+  "archivo": "img/amzn.jpg",
+  "titulo": "File:Amazon Spheres from 6th Avenue, April 2020.jpg",
+  "autor": "SounderBruce",
+  "licencia": "CC BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Amazon_Spheres_from_6th_Avenue,_April_2020.jpg",
+  "y": 0.5
+ },
+ "AVGO": {
+  "archivo": "img/avgo.jpg",
+  "titulo": "File:Broadcomheadquarters.jpg",
+  "autor": "Coolcaesar",
+  "licencia": "CC BY-SA 3.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Broadcomheadquarters.jpg",
+  "y": 0.5
+ },
+ "COST": {
+  "archivo": "img/cost.jpg",
+  "titulo": "File:Costco Wholesale Club.jpg",
+  "autor": "Jacob Blanck",
+  "licencia": "CC BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Costco_Wholesale_Club.jpg",
+  "y": 0.5
+ },
+ "GOOGL": {
+  "archivo": "img/googl.jpg",
+  "titulo": "File:Googleplex HQ (cropped).jpg",
+  "autor": "Asoundd",
+  "licencia": "CC BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Googleplex_HQ_(cropped).jpg",
+  "y": 0.5
+ },
+ "JNJ": {
+  "archivo": "img/jnj.jpg",
+  "titulo": "File:Johnson & Johnson (J&J) (55143119004).jpg",
+  "autor": "ajay_suresh",
+  "licencia": "CC BY 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Johnson_%26_Johnson_(J%26J)_(55143119004).jpg",
+  "y": 0.5
+ },
+ "JPM": {
+  "archivo": "img/jpm.jpg",
+  "titulo": "File:A Chase Bank branch in Knoxville, Tennessee.jpg",
+  "autor": "Harrison Keely",
+  "licencia": "CC BY 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:A_Chase_Bank_branch_in_Knoxville,_Tennessee.jpg",
+  "y": 0.5
+ },
+ "LLY": {
+  "archivo": "img/lly.jpg",
+  "titulo": "File:Eli Lilly Corporate Center, Indianapolis, Indiana, USA.jpg",
+  "autor": "Momoneymoproblemz",
+  "licencia": "CC BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Eli_Lilly_Corporate_Center,_Indianapolis,_Indiana,_USA.jpg",
+  "y": 0.5
+ },
+ "META": {
+  "archivo": "img/meta.jpg",
+  "titulo": "File:Meta Headquarters Sign.jpg",
+  "autor": "Nokia621",
+  "licencia": "CC BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Meta_Headquarters_Sign.jpg",
+  "y": 0.4
+ },
+ "MSFT": {
+  "archivo": "img/msft.jpg",
+  "titulo": "File:Building 92 of Microsoft Redmond Campus - panoramio.jpg",
+  "autor": "Jiaqian AirplaneFan",
+  "licencia": "CC BY 3.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Building_92_of_Microsoft_Redmond_Campus_-_panoramio.jpg",
+  "y": 0.5
+ },
+ "NFLX": {
+  "archivo": "img/nflx.jpg",
+  "titulo": "File:101 Albright Way.jpg",
+  "autor": "Coolcaesar",
+  "licencia": "CC BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:101_Albright_Way.jpg",
+  "y": 0.5
+ },
+ "NVDA": {
+  "archivo": "img/nvda.jpg",
+  "titulo": "File:NVIDIA Headquarters.jpg",
+  "autor": "Coolcaesar",
+  "licencia": "CC BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:NVIDIA_Headquarters.jpg",
+  "y": 0.55
+ },
+ "ORCL": {
+  "archivo": "img/orcl.jpg",
+  "titulo": "File:Oracle Headquarters Redwood Shores.jpg",
+  "autor": "Håkan Dahlström",
+  "licencia": "CC BY 2.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Oracle_Headquarters_Redwood_Shores.jpg",
+  "y": 0.5
+ },
+ "SPCX": {
+  "archivo": "img/spcx.jpg",
+  "titulo": "File:2016 Falcon 9 at Vandenberg Air Force Base.jpg",
+  "autor": "SpaceX",
+  "licencia": "CC0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:2016_Falcon_9_at_Vandenberg_Air_Force_Base.jpg",
+  "y": 0.35
+ },
+ "TSLA": {
+  "archivo": "img/tsla.jpg",
+  "titulo": "File:New Teslas at the factory.jpg",
+  "autor": "Steve Jurvetson",
+  "licencia": "CC BY 2.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:New_Teslas_at_the_factory.jpg",
+  "y": 0.5
+ },
+ "V": {
+  "archivo": "img/v.jpg",
+  "titulo": "File:300 Toni Stone Crossing.jpg",
+  "autor": "Coolcaesar",
+  "licencia": "CC BY 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:300_Toni_Stone_Crossing.jpg",
+  "y": 0.5
+ },
+ "WMT": {
+  "archivo": "img/wmt.jpg",
+  "titulo": "File:Walmart store exterior 5266815680.jpg",
+  "autor": "Walmart Corporate from Bentonville, USA",
+  "licencia": "CC BY 2.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Walmart_store_exterior_5266815680.jpg",
+  "y": 0.5
+ },
+ "XOM": {
+  "archivo": "img/xom.jpg",
+  "titulo": "File:An ExxonMobil gas station in Hiawassee, Georgia.jpg",
+  "autor": "Harrison Keely",
+  "licencia": "CC BY 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:An_ExxonMobil_gas_station_in_Hiawassee,_Georgia.jpg",
+  "y": 0.5
+ }
+}
