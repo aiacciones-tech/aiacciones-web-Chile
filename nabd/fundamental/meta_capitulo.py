@@ -4,6 +4,7 @@
 import json, os, re, sys
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 from comun_fund import *
+sys.path.insert(0, os.path.join(HERE, "..", "fotos")); import fotos  # noqa: E402  (crédito de la foto libre, 13-dic-2026)
 
 D = os.path.abspath(sys.argv[1]); VJ = json.load(open(f"{D}/video.json")); T_ = dict(json.load(open(f"{D}/times.json")))
 BASE = VJ["base"]; I = VJ["info"]; N = VJ.get("capitulo_n", "")
@@ -24,7 +25,7 @@ AVISO = f"""إخلاء مسؤولية مهم
 • الاستثمار في الأسهم ينطوي على مخاطر قد تصل إلى خسارة رأس المال، والأداء السابق لا يضمن النتائج المستقبلية. قد تحتوي البيانات على أخطاء، فتحقق منها في مصادرها الأصلية.
 • الإنتاج: النص والرسوم والصوت (صوت اصطناعي) من إعداد أدوات الذكاء الاصطناعي، ومراجعة مع المصادر المذكورة."""
 serie_txt = VJ.get("serie_txt") or f"سلسلة «{SERIE}»: حلقة كل سبت، نشرح فيها مفهومًا واحدًا من التحليل الأساسي على الأرقام الحقيقية لشركة أمريكية كبرى."
-desc = (f"{I['resumen']}\n\n{tg_linea}\n\n{HERRAMIENTAS_LINEA}\n\n" + "\n".join("• " + c for c in fin["claves"]) + f"\n\nالفصول\n{cap}\n\nالمصادر: {I['fuentes']}.\n\n{serie_txt}"
+desc = (f"{I['resumen']}\n\n{tg_linea}\n\n{HERRAMIENTAS_LINEA}\n\n" + (fotos.creditos_desc([VJ.get("foto") or VJ.get("ticker") or ""]) + "\n\n" if fotos.creditos_desc([VJ.get("foto") or VJ.get("ticker") or ""]) else "") + "\n".join("• " + c for c in fin["claves"]) + f"\n\nالفصول\n{cap}\n\nالمصادر: {I['fuentes']}.\n\n{serie_txt}"
         + (f" {'الفيديو القادم' if GUIA else 'الحلقة القادمة'}: {fin['siguiente']}." if fin.get("siguiente") else "") + f"\n\n{AVISO}\n\n{HS} #نبض_وول_ستريت {I['hashtags']}"
         f"\n\nاشترك في القناة: {CANAL}\n{tg_linea}")
 desc = ajustar_desc(desc, tg_linea)

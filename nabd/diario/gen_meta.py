@@ -45,6 +45,12 @@ tg_linea = f"📢 انضموا مجانًا إلى قناتنا على تيلي�
 desc = (f"{I['resumen']}\n\n{tg_linea}\n\n{HERRAMIENTAS_LINEA}\n\n{cta_desc}" + "\n\n".join("• " + c for c in I["claves"]) +
         f"\n\nالفصول\n{cap}\n\nالمصادر: {I['fuentes']}. لا نملك مراكز في الأسهم المذكورة.\n\n{AVISO}\n\n{I['hashtags']}\n\nاشترك في القناة: {CANAL}\n{tg_linea}")
 desc = ajustar_desc(desc, tg_linea)
+# Crédito de las fotos libres de las empresas (Daniel, 13-dic-2026; nabd/fotos/): antes del aviso legal, si cabe en los 5000 caracteres
+sys.path.insert(0, os.path.join(HERE, "..", "fotos")); import fotos  # noqa: E402
+try: _tk = [a.get("foto") or a["ticker"] for a in json.load(open(f"{D}/video.json")).get("acciones", [])]
+except Exception: _tk = []
+_cred = fotos.creditos_desc(_tk)
+if _cred and len(desc) + len(_cred) + 2 < 4990: desc = desc.replace(f"\n\n{AVISO}", f"\n\n{_cred}\n\n{AVISO}", 1)
 assert len(I["titulo"]) <= 100 and "<" not in desc and ">" not in desc and len(desc) < 5000, (len(I["titulo"]), len(desc))
 json.dump({"title": I["titulo"], "description": desc, "tags": I["tags"], "privacy": "public", "language": "ar", "categoryId": "27"}, open(f"{D}/meta-youtube-{F}-Nabd.json", "w"), ensure_ascii=False, indent=1)
 sd = (f"{I['resumen']}\nالفيديو الكامل (الأخبار والتحليل الأساسي والفني): {{video:{slug}}}\n"
@@ -96,6 +102,9 @@ for X in I.get("shorts_extra", []):
           f"المصادر: {I['fuentes']}. أعدّته نبض وول ستريت في {I['elaborado']} (بتوقيت الرياض). محتوى تعليمي وإعلامي فقط ولا يُعد نصيحة استثمارية. "
           f"التحليل الفني بيانات وليس إشارات شراء أو بيع، والسيناريوهات مشروطة وليست توقعات. لا نملك مراكز في الأسهم المذكورة. الاستثمار ينطوي على مخاطر.\n"
           f"{HERRAMIENTAS_CORTA}\n{cta_post}اشترك في القناة: {CANAL}\n{X.get('hashtags', '#Shorts #وول_ستريت #الأسهم_الأمريكية')}")
+    try: _fx = json.load(open(f"{D}/short-{n}.json")).get("foto")  # foto libre de la empresa del Short (nabd/fotos/)
+    except Exception: _fx = None
+    if _fx and fotos.creditos_desc([_fx]): sx = sx.replace(f"\n{HERRAMIENTAS_CORTA}", "\n" + fotos.creditos_desc([_fx]) + f"\n{HERRAMIENTAS_CORTA}", 1)
     assert len(sx) < 5000 and "<" not in sx and ">" not in sx
     json.dump({"title": X["titulo"], "description": sx, "tags": (X.get("tags") or I["tags"])[:8] + ["Shorts"], "privacy": "public", "language": "ar", "categoryId": "27"},
               open(f"{D}/meta-short{n}-{F}-Nabd.json", "w"), ensure_ascii=False, indent=1)

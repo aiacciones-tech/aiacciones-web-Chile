@@ -7,6 +7,7 @@ import os, sys, json, numpy as np
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 from comun import *
 import campana
+sys.path.insert(0, os.path.join(HERE, "..", "fotos")); import fotos  # noqa: E402  (foto libre de la empresa, Daniel 13-dic-2026)
 W, H, FPS = 1080, 1920, 30
 AUD = os.environ.get("AUD", "aud"); MAXDUR = 59.0
 CTA = campana.activa()
@@ -81,7 +82,12 @@ def s_fin(e, t):
 
 
 RX = {"titulo": s_titulo, "cifra": s_cifra, "kpis": s_kpis, "fin": s_fin}
-def frame(e, t): return RX[e["tipo"]](e, t)
+def frame(e, t):
+    """"foto": "<TICKER>" en el JSON del Short (p. ej. «سهم اليوم» o «لماذا تحرك السهم؟»): la foto libre de la empresa va de fondo
+    oscurecido en las escenas (no en el cierre), con su crédito abajo. Sin foto en nabd/fotos/, el Short sale igual."""
+    arr = RX[e["tipo"]](e, t)
+    if S.get("foto") and e["tipo"] != "fin": fotos.fondo(arr, S["foto"], BG, op=0.33 * ease(t / 0.5), credito_y=int(H * 0.775))
+    return arr
 
 
 if __name__ == "__main__":
