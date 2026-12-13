@@ -132,3 +132,35 @@ def srt(marcas_por_escena, inicios, leads, path):
         for a, b, s in M:
             n += 1; L.append(f"{n}\n{ts(t0 + ld + a)} --> {ts(t0 + ld + b + 0.2)}\n{s}\n")
     open(path, "w").write("\n".join(L))
+
+# Foto de la empresa (Daniel, 13-dic-2026: cada vídeo de acciones lleva una foto de la empresa de la que habla). Biblioteca común del canal en
+# eau/fotos/ (fotos.json + img/ + fotos.py, la mantiene el hilo del diario): solo Wikimedia Commons con licencia libre y crédito del autor.
+# Sin foto libre (o sin biblioteca), la escena va sin foto. Claves = ticker sin mercado («ADX:ALDAR» → «ALDAR»).
+import json
+_FD = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "fotos")
+def _flib():
+    try: return json.load(open(os.path.join(_FD, "fotos.json"), encoding="utf-8"))
+    except Exception: return {}
+def _tk(simbolo): return str(simbolo).split(":")[-1].strip().upper()
+def foto_empresa(simbolo, w, h):
+    """Recorte RGB w×h de la foto libre de la empresa, o None."""
+    e = _flib().get(_tk(simbolo))
+    if not e: return None
+    try:
+        from PIL import Image
+        import numpy as _np
+        im = Image.open(os.path.join(_FD, e["archivo"])).convert("RGB"); s = max(w / im.width, h / im.height)
+        im = im.resize((max(w, round(im.width * s)), max(h, round(im.height * s))), Image.LANCZOS)
+        y0 = round((im.height - h) * e.get("y", 0.5)); x0 = (im.width - w) // 2
+        return _np.asarray(im.crop((x0, y0, x0 + w, y0 + h)))
+    except Exception as ex:
+        print("foto sin cargar:", simbolo, ex); return None
+def credito_foto(simbolo):
+    """Crédito corto en pantalla (en latín, para que el nombre del autor no se desordene dentro del árabe)."""
+    e = _flib().get(_tk(simbolo))
+    return f"Photo: {(e.get('autor') or 'Wikimedia Commons')[:40]}, {e['licencia']}, Wikimedia Commons" if e else ""
+def credito_foto_desc(simbolo):
+    """Línea de crédito para la descripción de YouTube, con el enlace a la ficha de Commons."""
+    e = _flib().get(_tk(simbolo))
+    if not e: return ""
+    return f"📷 الصورة: {e.get('autor') or 'Wikimedia Commons'}، {e['licencia']}، عبر Wikimedia Commons" + (f": {e['pagina']}" if e.get("pagina") else "")
