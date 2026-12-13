@@ -14,7 +14,7 @@ ADX y DFM y después las grandes de EE. UU. que más mueven el mercado, en orden
 3. `empresa` (una por compañía, 6-8 s): nombre y ticker, día y antes de la apertura / después del cierre (con la hora de EAU), BPA ajustado
    de consenso e ingresos de consenso. En pantalla van las dos cifras; en la voz, el BPA (y los ingresos solo de la principal) para no pasar de 60 s.
    Si falta una estimación verificada, se quita la línea; si la compañía solo da guía, se rotula «توجيه الشركة».
-4. `fin`: suscripción **con un motivo concreto** (Daniel, 6-dic-2026): `cta` «اشترك ليصلك تحليل كل تقرير فور صدوره» y en la voz
+4. `fin`: suscripción **con un motivo concreto** (Daniel, 6-dic-2026): `cta` «اشترك لتحليل كل تقرير فور صدوره» (más largo se sale de la pantalla) y en la voz
    «اشترك ليصلك تقويم النتائج كل أحد وتحليل كل تقرير فور صدوره». `make_short.py` se niega a renderizar sin «اشترك» ni `cifra`. Canal, aviso «محتوى إعلامي، وليس توصية استثمارية.» y, si hay empresas de EE. UU.,
    recomendación de **Nabd Wall Street** https://www.youtube.com/@NabdWallStreet (Daniel, 22-nov-2026).
 
