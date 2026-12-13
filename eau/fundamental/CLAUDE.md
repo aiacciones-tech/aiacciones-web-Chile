@@ -55,6 +55,15 @@ Obligatorio desde el capítulo 4 (`make_capitulo.py` y `meta_capitulo.py` lo com
   nunca como recomendación («أفضل منصة», «ننصح», descuentos). Si todas las cifras son del informe oficial, no se nombra.
 - La página vive en `eau/landing/` (lee su README antes de tocarla; normalmente no hace falta). No toques las landings de otros canales ni `espana/`.
 
+## Foto de la empresa (Daniel, 13-dic-2026, permanente)
+- Cada vídeo lleva una foto de la empresa de la que habla: en la portada del vídeo largo (izquierda, con el crédito «Photo: autor, licencia,
+  Wikimedia Commons» debajo) y crédito con enlace a la ficha de Commons en las descripciones (`foto_empresa`, `credito_foto*` de `comun_fund.py`).
+- La biblioteca es la común del canal, `eau/fotos/` (fotos.json + img/, la mantiene el hilo del diario; clave = ticker sin mercado, p. ej. `ALDAR`).
+  Solo Wikimedia Commons con licencia libre (CC0, dominio público, CC BY, CC BY-SA). Si la empresa del capítulo no está, búscala con
+  `bash fotos-cl/pedir.sh buscar ...` (ver `fotos-cl/README.md`), elige una foto que muestre claramente la empresa (sede, planta, flota, proyecto)
+  y añádela a `eau/fotos/` en la rama del capítulo. Sin foto libre y clara, el vídeo sale sin foto (`make_capitulo.py` lo hace solo).
+- En el Short, la escena `titulo` lleva `"foto": "<TICKER>"` cuando `../diario/make_short.py` lo admita.
+
 ## Pasos de cada sábado
 1. Siguiente capítulo de `plan.json` que no esté en `/mnt/project-files/aistocksuae/fundamental/`. Busca (WebSearch) el último informe oficial de la empresa
    (cuentas anuales auditadas y, si hay, las últimas trimestrales; feeds.dfm.ae, adx.ae, candidocs.nasdaqdubai.com, web de relación con inversores).
