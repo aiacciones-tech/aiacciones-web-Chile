@@ -4,8 +4,506 @@
  "simbolo": "BCS:CCU",
  "simbolos_extra": [],
  "documentos": [
-  {"id": "release-3t26", "url": "https://ccuinvestor.com/wp-content/uploads/2026/11/Press-Release-3T26_Final.pdf"},
-  {"id": "eeff-3t26", "url": "https://ccuinvestor.com/wp-content/uploads/2026/11/Estados_financieros_pdf90413000_202609.pdf"}
+  {
+   "id": "release-3t26",
+   "url": "https://ccuinvestor.com/wp-content/uploads/2026/11/Press-Release-3T26_Final.pdf"
+  },
+  {
+   "id": "eeff-3t26",
+   "url": "https://ccuinvestor.com/wp-content/uploads/2026/11/Estados_financieros_pdf90413000_202609.pdf"
+  }
  ],
- "escenas": []
+ "escenas": [
+  {
+   "id": "intro",
+   "tipo": "portada",
+   "capitulo": "Introducción",
+   "sub": "Bruto, EBITDA y neto: cuánto queda de cada peso vendido",
+   "voz": "Bienvenido al capítulo dos de Análisis fundamental en simple, la serie de AIAcciones Chile. El domingo pasado, con SQM, aprendimos a leer un estado de resultados. Hoy vemos los márgenes: cuánto queda de cada peso que una empresa factura. Nuestro ejemplo es CCU, la Compañía Cervecerías Unidas, con su reporte del tercer trimestre de dos mil veintiséis. CCU es solo un ejemplo para explicar el concepto: esto es contenido educativo y no una recomendación de inversión."
+  },
+  {
+   "id": "que_es",
+   "tipo": "puntos",
+   "capitulo": "Qué es un margen",
+   "kicker": "Margen = utilidad ÷ ingresos",
+   "titulo": "Cuatro márgenes, cuatro preguntas distintas",
+   "puntos": [
+    [
+     "Margen bruto",
+     "Ganancia bruta ÷ ingresos. ¿Cuánto deja el producto después de fabricarlo?"
+    ],
+    [
+     "Margen EBITDA",
+     "EBITDA ÷ ingresos. ¿Cuánto deja la operación, antes de depreciación?"
+    ],
+    [
+     "Margen operacional",
+     "Resultado operacional (EBIT) ÷ ingresos. Ya descuenta la depreciación."
+    ],
+    [
+     "Margen neto",
+     "Utilidad ÷ ingresos. ¿Cuánto llega al final a los accionistas?"
+    ]
+   ],
+   "fuente": "Definiciones generales (normas IFRS). EBITDA: resultado operacional + depreciación y amortización.",
+   "voz": "Un margen es una utilidad dividida por los ingresos, en porcentaje. Si una empresa factura cien pesos y le quedan diez, su margen es de diez por ciento. Hay un margen por cada escalón del estado de resultados. El margen bruto dice cuánto deja el producto después de fabricarlo. El margen EBITDA mide la operación, antes de la depreciación. El margen operacional ya la descuenta. Y el margen neto dice cuánto llega al final a los accionistas. Cada uno responde una pregunta distinta."
+  },
+  {
+   "id": "cuenta",
+   "tipo": "cuenta",
+   "capitulo": "Las cifras de CCU",
+   "kicker": "El estado de resultados de CCU",
+   "titulo": "Tercer trimestre: 2026 frente a 2025",
+   "unidad": "$ millones",
+   "columnas": [
+    "3T 2026",
+    "3T 2025"
+   ],
+   "filas": [
+    {
+     "t": "Ingresos",
+     "v": [
+      760388,
+      658628
+     ],
+     "tipo": "ingreso",
+     "d": 0
+    },
+    {
+     "t": "Costo de ventas",
+     "v": [
+      431232,
+      378692
+     ],
+     "tipo": "resta",
+     "d": 0
+    },
+    {
+     "t": "Ganancia bruta",
+     "v": [
+      329156,
+      279936
+     ],
+     "tipo": "sub",
+     "d": 0
+    },
+    {
+     "t": "Marketing, distribución y administración",
+     "v": [
+      290745,
+      242434
+     ],
+     "tipo": "resta",
+     "d": 0
+    },
+    {
+     "t": "Otros resultados operacionales",
+     "v": [
+      101,
+      -1110
+     ],
+     "tipo": "suma",
+     "d": 0,
+     "sin_var": true
+    },
+    {
+     "t": "Resultado operacional (EBIT)",
+     "v": [
+      38512,
+      36392
+     ],
+     "tipo": "sub",
+     "d": 0
+    },
+    {
+     "t": "Financiero, cambio, impuestos y minoritarios",
+     "v": [
+      22241,
+      20896
+     ],
+     "tipo": "resta",
+     "d": 0,
+     "sin_var": true
+    },
+    {
+     "t": "Utilidad de los controladores",
+     "v": [
+      16271,
+      15496
+     ],
+     "tipo": "final",
+     "d": 0
+    }
+   ],
+   "nota": "Ingresos +15,5%, utilidad +5,0%: la utilidad creció menos que las ventas.",
+   "fuente": "Fuente: CCU, Reporte de resultados 3T26 (3-nov-2026) y estados financieros consolidados al 30-sep-2026. Costo de ventas = ingresos − ganancia bruta; otros resultados operacionales y línea financiera, cambio, impuestos y minoritarios por diferencia (calculado). Variaciones: calculado.",
+   "voz": "Veamos las cifras de CCU. Entre julio y septiembre de dos mil veintiséis facturó setecientos sesenta mil millones de pesos, quince coma cinco por ciento más que un año antes. Producir lo facturado costó cuatrocientos treinta y un mil millones, y quedó una ganancia bruta de trescientos veintinueve mil millones. Los gastos de marketing, distribución y administración sumaron doscientos noventa mil millones, y el resultado operacional fue de treinta y ocho mil quinientos millones. Tras los gastos financieros, el tipo de cambio, los impuestos y los minoritarios, la utilidad de los controladores fue de dieciséis mil doscientos setenta y un millones, cinco por ciento más. Las ventas crecieron quince coma cinco por ciento, pero la utilidad solo cinco. Los márgenes explican por qué."
+  },
+  {
+   "id": "bruto",
+   "tipo": "formula",
+   "capitulo": "Margen bruto",
+   "kicker": "Escalón 1",
+   "titulo": "Margen bruto: lo que deja el producto",
+   "formula": "Margen bruto = ganancia bruta ÷ ingresos",
+   "ejemplo": [
+    [
+     "3T 2026: 329.156 ÷ 760.388",
+     "43,3%"
+    ],
+    [
+     "3T 2025: 279.936 ÷ 658.628",
+     "42,5%"
+    ],
+    [
+     "Cambio",
+     "+0,8 puntos"
+    ]
+   ],
+   "nota": "De cada 100 pesos facturados, a CCU le quedaron 43,3 después de pagar el costo de fabricar y envasar lo que vendió (materias primas, envases, energía, mano de obra de las plantas).",
+   "fuente": "Fuente: CCU, Reporte de resultados 3T26 (3-nov-2026) y estados financieros consolidados al 30-sep-2026. Márgenes y cambio en puntos porcentuales: calculado.",
+   "voz": "El primer escalón es el margen bruto: ganancia bruta dividida por ingresos. En el tercer trimestre fue de cuarenta y tres coma tres por ciento, contra cuarenta y dos coma cinco un año antes. De cada cien pesos facturados, a CCU le quedaron cuarenta y tres coma tres después de pagar materias primas, envases, energía y el trabajo de sus plantas. Subió ocho décimas: la empresa logró precios que cubren mejor sus costos, o produjo con más eficiencia. Y un punto parece poco, pero sobre setecientos sesenta mil millones de ventas son más de siete mil millones de pesos."
+  },
+  {
+   "id": "ebitda",
+   "tipo": "formula",
+   "capitulo": "Margen EBITDA",
+   "kicker": "Escalones 2 y 3",
+   "titulo": "EBITDA y margen operacional: lo que deja la operación",
+   "formula": "Margen EBITDA = EBITDA ÷ ingresos",
+   "ejemplo": [
+    [
+     "EBITDA 3T 2026 = 38.512 + 44.976 de depreciación",
+     "83.488"
+    ],
+    [
+     "Margen EBITDA 3T 2026 (3T 2025: 11,2%)",
+     "11,0%"
+    ],
+    [
+     "Margen operacional 3T 2026 (3T 2025: 5,5%)",
+     "5,1%"
+    ]
+   ],
+   "nota": "Los gastos de marketing, distribución y administración subieron de 36,8% a 38,2% de las ventas. Incluyen 9.656 millones de reestructuración, según CCU.",
+   "fuente": "Fuente: CCU, Reporte de resultados 3T26 (3-nov-2026) y estados financieros consolidados al 30-sep-2026. Depreciación y amortización = EBITDA − resultado operacional (calculado). Márgenes: calculado.",
+   "voz": "El segundo escalón descuenta los gastos de marketing, distribución y administración. Aquí la historia cambia. El EBITDA, que es el resultado operacional más la depreciación y la amortización, fue de ochenta y tres mil cuatrocientos ochenta y ocho millones: un margen de once por ciento, algo menos que el once coma dos de un año antes. Y el margen operacional bajó de cinco coma cinco a cinco coma uno por ciento. ¿Por qué, si el margen bruto subió? Porque esos gastos crecieron más que las ventas: de treinta y seis coma ocho a treinta y ocho coma dos por ciento de los ingresos. Según la empresa, incluyen nueve mil seiscientos cincuenta y seis millones de reestructuración."
+  },
+  {
+   "id": "cascada",
+   "tipo": "cascada",
+   "capitulo": "De cada 100 pesos",
+   "kicker": "El camino de un peso",
+   "titulo": "De cada 100 pesos facturados, a los accionistas llegaron 2,1",
+   "unidad": "Pesos de cada 100 facturados, 3T 2026",
+   "pasos": [
+    {
+     "t": "Ingresos",
+     "v": 100,
+     "tipo": "total",
+     "d": 1
+    },
+    {
+     "t": "Costo de ventas",
+     "v": 56.7,
+     "tipo": "resta",
+     "d": 1
+    },
+    {
+     "t": "Marketing, distrib., admin. y otros",
+     "v": 38.2,
+     "tipo": "resta",
+     "d": 1
+    },
+    {
+     "t": "Resultado operacional",
+     "v": 5.1,
+     "tipo": "total",
+     "d": 1
+    },
+    {
+     "t": "Financiero, impuestos y otros",
+     "v": 2.9,
+     "tipo": "resta",
+     "d": 1
+    },
+    {
+     "t": "Utilidad de los controladores",
+     "v": 2.1,
+     "tipo": "total",
+     "d": 1
+    }
+   ],
+   "nota": "Cifras redondeadas (calculado)",
+   "fuente": "Fuente: CCU, Reporte de resultados 3T26 (3-nov-2026) y estados financieros consolidados al 30-sep-2026. Porcentajes sobre los ingresos: calculado.",
+   "voz": "Este gráfico resume el camino de cada cien pesos. Cincuenta y seis coma siete se van en el costo de ventas. Treinta y ocho coma dos, en marketing, distribución, administración y otros. Quedan cinco coma uno de resultado operacional. Los gastos financieros, el tipo de cambio, los impuestos y los minoritarios se llevan casi tres pesos más. Al final, a los accionistas llegaron dos coma uno pesos de cada cien. Ese es el margen neto: dos coma uno por ciento, contra dos coma cuatro un año antes."
+  },
+  {
+   "id": "segmentos",
+   "tipo": "kpis",
+   "capitulo": "Margen por negocio",
+   "kicker": "El promedio esconde diferencias",
+   "titulo": "Margen EBITDA por segmento, 3T 2026",
+   "items": [
+    {
+     "big": "15,9%",
+     "label": "Chile",
+     "sub": "3T 2025: 14,5% · EBITDA 73.009 millones",
+     "color": "acc"
+    },
+    {
+     "big": "4,8%",
+     "label": "Negocios Internacionales",
+     "sub": "3T 2025: 4,2% · Argentina, Bolivia, Paraguay y Uruguay",
+     "color": "acc2"
+    },
+    {
+     "big": "9,0%",
+     "label": "Vinos",
+     "sub": "3T 2025: 14,5% · EBITDA 7.106 millones",
+     "color": "neg"
+    },
+    {
+     "big": "11,0%",
+     "label": "CCU consolidado",
+     "sub": "3T 2025: 11,2%",
+     "color": "muted"
+    }
+   ],
+   "nota": "El margen total depende de cuánto pesa cada negocio en las ventas: eso se llama mezcla.",
+   "fuente": "Fuente: CCU, Reporte de resultados 3T26 (3-nov-2026) y estados financieros consolidados al 30-sep-2026. Márgenes EBITDA por segmento: según CCU.",
+   "voz": "Un margen consolidado es un promedio, y los promedios esconden diferencias. En Chile, su negocio más grande, el margen EBITDA de CCU fue de quince coma nueve por ciento, mejor que el catorce coma cinco de un año antes. En Negocios Internacionales, con Argentina, Bolivia, Paraguay y Uruguay, fue de cuatro coma ocho por ciento. Y en Vinos cayó de catorce coma cinco a nueve por ciento. Por eso el margen total depende de la mezcla: si crece más el negocio de menor margen, el total puede bajar aunque ningún negocio empeore."
+  },
+  {
+   "id": "estacional",
+   "tipo": "barras",
+   "capitulo": "Estacionalidad",
+   "kicker": "No compares manzanas con peras",
+   "titulo": "Márgenes de CCU por trimestre: el verano pesa",
+   "unidad": "% de los ingresos",
+   "d": 1,
+   "categorias": [
+    "3T 2025",
+    "4T 2025",
+    "1T 2026",
+    "2T 2026",
+    "3T 2026"
+   ],
+   "series": [
+    {
+     "nombre": "Margen bruto",
+     "valores": [
+      42.5,
+      46.0,
+      47.3,
+      41.6,
+      43.3
+     ],
+     "color": "acc"
+    },
+    {
+     "nombre": "Margen neto",
+     "valores": [
+      2.4,
+      6.5,
+      6.6,
+      -3.4,
+      2.1
+     ],
+     "color": "acc2"
+    }
+   ],
+   "nota": "Por eso se compara con el mismo trimestre del año anterior.",
+   "fuente": "Fuente: TradingView (BCS:CCU, ingresos, ganancia bruta y utilidad trimestrales, en pesos); 3T 2025 y 3T 2026 coinciden con los reportes de CCU. Márgenes: calculado.",
+   "voz": "Otro detalle clave es la estacionalidad. Las cifras de este gráfico salen de TradingView. CCU factura mucho más en el verano chileno, en el cuarto y el primer trimestre: ahí su margen neto rondó el seis coma cinco por ciento. En cambio, en el segundo trimestre de dos mil veintiséis, en otoño, tuvo pérdida, con un margen neto de menos tres coma cuatro por ciento. Muchos gastos son fijos: cuando las ventas suben, se reparten entre más pesos y el margen crece; cuando bajan, ocurre lo contrario. Eso se llama apalancamiento operativo. Por eso un trimestre se compara con el mismo trimestre del año anterior."
+  },
+  {
+   "id": "historia",
+   "tipo": "barras",
+   "capitulo": "Varios años",
+   "kicker": "La película, no la foto",
+   "titulo": "Márgenes anuales de CCU, 2021-2025",
+   "unidad": "% de los ingresos",
+   "d": 1,
+   "categorias": [
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025"
+   ],
+   "series": [
+    {
+     "nombre": "Margen bruto",
+     "valores": [
+      48.0,
+      44.1,
+      46.3,
+      45.2,
+      44.4
+     ],
+     "color": "acc"
+    },
+    {
+     "nombre": "Margen EBITDA",
+     "valores": [
+      17.9,
+      13.1,
+      14.7,
+      13.2,
+      12.7
+     ],
+     "color": "acc2"
+    },
+    {
+     "nombre": "Margen neto",
+     "valores": [
+      8.0,
+      4.4,
+      4.1,
+      5.5,
+      4.0
+     ],
+     "color": "neg"
+    }
+   ],
+   "nota": "El margen neto pasó de 8,0% en 2021 a 4,0% en 2025.",
+   "fuente": "Fuente: TradingView (BCS:CCU, cifras anuales en pesos, normalizadas por TradingView; su EBITDA 2025 da 12,7% y el que informa CCU, 12,9%). Márgenes: calculado.",
+   "voz": "Ahora, varios años, también con datos de TradingView. En dos mil veintiuno, CCU tuvo un margen bruto de cuarenta y ocho por ciento, un margen EBITDA de diecisiete coma nueve y un margen neto de ocho por ciento. En dos mil veinticinco fueron de cuarenta y cuatro coma cuatro, doce coma siete y cuatro por ciento: el margen neto se redujo a la mitad. La pregunta del analista es si eso es pasajero, como un alza de costos, o algo que se mantiene. Los márgenes no lo responden, pero muestran dónde mirar."
+  },
+  {
+   "id": "sqm",
+   "tipo": "barras",
+   "capitulo": "CCU frente a SQM",
+   "kicker": "Cada industria tiene sus márgenes",
+   "titulo": "Margen bruto parecido, margen neto muy distinto (3T 2026)",
+   "unidad": "% de los ingresos",
+   "d": 1,
+   "categorias": [
+    "Margen bruto",
+    "Gastos operacionales",
+    "Margen neto"
+   ],
+   "series": [
+    {
+     "nombre": "SQM",
+     "valores": [
+      45.6,
+      2.4,
+      25.8
+     ],
+     "color": "acc2"
+    },
+    {
+     "nombre": "CCU",
+     "valores": [
+      43.3,
+      38.2,
+      2.1
+     ],
+     "color": "acc"
+    }
+   ],
+   "nota": "Compara márgenes entre empresas de la misma industria.",
+   "fuente": "Fuente: SQM, comunicado de resultados del 3T 2026 (gastos de administración) y CCU, Reporte de resultados 3T26 (3-nov-2026) y estados financieros consolidados al 30-sep-2026. Gastos operacionales: administración en SQM; marketing, distribución y administración en CCU. Porcentajes: calculado.",
+   "voz": "Comparemos con SQM, el ejemplo del capítulo uno. En el mismo trimestre, SQM tuvo un margen bruto de cuarenta y cinco coma seis por ciento, parecido al de CCU, pero un margen neto de veinticinco coma ocho, contra dos coma uno. ¿La diferencia? Una minera no gasta mucho en publicidad ni en camiones que reparten a miles de almacenes: su gasto de administración fue de dos coma cuatro por ciento de las ventas. CCU gasta treinta y ocho coma dos por ciento en marketing, distribución y administración, porque así funciona el negocio de bebidas. Por eso un margen se compara dentro de la misma industria."
+  },
+  {
+   "id": "claves_lectura",
+   "tipo": "puntos",
+   "capitulo": "Cómo leerlos bien",
+   "kicker": "Cuatro preguntas al mirar márgenes",
+   "titulo": "Antes de sacar conclusiones",
+   "puntos": [
+    [
+     "¿Contra qué comparo?",
+     "Con el mismo trimestre del año anterior y con empresas de la misma industria."
+    ],
+    [
+     "¿Dónde se pierde el margen?",
+     "Sigue la escalera: bruto, EBITDA, operacional y neto."
+    ],
+    [
+     "¿Hubo algo extraordinario?",
+     "Por ejemplo, gastos de reestructuración que no se repiten."
+    ],
+    [
+     "¿Qué negocio lo mueve?",
+     "El margen total es un promedio: mira los segmentos y la mezcla."
+    ]
+   ],
+   "fuente": "Fuente: CCU, Reporte de resultados 3T26 (3-nov-2026) y estados financieros consolidados al 30-sep-2026. Márgenes: calculado.",
+   "voz": "Para leer bien los márgenes, hazte cuatro preguntas. ¿Contra qué comparo? Con el mismo trimestre del año anterior y con la misma industria. ¿Dónde se pierde el margen? Sigue la escalera: en CCU mejoró el bruto, pero se perdió en los gastos. ¿Hubo algo extraordinario? Como la reestructuración de este trimestre. Y ¿qué negocio lo mueve? En CCU, Chile mejoró y Vinos empeoró."
+  },
+  {
+   "id": "fin",
+   "tipo": "fin",
+   "capitulo": "En resumen",
+   "claves": [
+    "Margen = utilidad ÷ ingresos. Hay uno por escalón: bruto, EBITDA, operacional y neto.",
+    "CCU, 3T 2026: margen bruto 43,3% (+0,8 pts), EBITDA 11,0% y neto 2,1% (calculado).",
+    "El margen bruto subió, pero los gastos crecieron más que las ventas.",
+    "Compara con el mismo trimestre y con la misma industria: SQM y CCU no se comparan."
+   ],
+   "siguiente": "Precio/utilidad (P/U), con Banco de Chile (20 de diciembre)",
+   "voz": "En resumen: un margen es una utilidad dividida por los ingresos, y hay uno por cada escalón. En el tercer trimestre de dos mil veintiséis, CCU tuvo un margen bruto de cuarenta y tres coma tres por ciento, un margen EBITDA de once y un margen neto de dos coma uno. El margen bruto mejoró, pero los gastos crecieron más que las ventas. El próximo domingo, veinte de diciembre, vemos la razón precio utilidad con el Banco de Chile. Este video es educativo y no una recomendación de inversión. Más análisis en aiacciones punto ce ele. Los datos de varios años salen de TradingView; tienes el enlace en la descripción."
+  }
+ ],
+ "ticker": "CCU",
+ "nombre": "CCU",
+ "tema": "Márgenes",
+ "publicar": "2026-12-13",
+ "foto": "CCU",
+ "fuente_general": "Fuente: CCU, Reporte de resultados 3T26 (3-nov-2026) y estados financieros consolidados al 30-sep-2026. Márgenes y variaciones: calculado.",
+ "info": {
+  "titulo": "Márgenes bruto, EBITDA y neto explicados con CCU: cuánto queda de cada $100 | Análisis fundamental 2",
+  "titulo_short": "De cada $100 que factura CCU, ¿cuánto queda? Márgenes en simple #Shorts",
+  "resumen": "Capítulo 2 de «Análisis fundamental en simple»: qué son los márgenes bruto, EBITDA, operacional y neto, cómo se calculan y cómo se comparan, con las cifras reales de CCU en el tercer trimestre de 2026.",
+  "fuentes": "CCU (Reporte de resultados 3T26 del 3-nov-2026 y estados financieros consolidados al 30-sep-2026), SQM (comunicado de resultados 3T 2026) y TradingView (series trimestral y anual)",
+  "x": "📚 Análisis fundamental en simple, cap. 2: los márgenes.\nCCU 3T26: margen bruto 43,3%, EBITDA 11,0%, neto 2,1%. De cada $100 facturados, a los accionistas llegaron ~$2,1.",
+  "linkedin": {
+   "datos": [
+    "Margen bruto de CCU en el 3T 2026: 43,3%, ocho décimas más que un año antes (calculado).",
+    "Pero los gastos de marketing, distribución y administración subieron de 36,8% a 38,2% de las ventas, y el margen EBITDA quedó en 11,0% (11,2% un año antes).",
+    "Margen neto: 2,1%. De cada $100 facturados, a los accionistas llegaron unos $2,1.",
+    "SQM tuvo un margen bruto parecido (45,6%) y un margen neto de 25,8%: cada industria tiene su estructura de gastos."
+   ],
+   "conclusion": "los márgenes dicen en qué escalón del estado de resultados se queda el dinero. Se comparan con el mismo trimestre del año anterior y con empresas de la misma industria."
+  },
+  "hashtags": "#AnálisisFundamental #CCU #IPSA #AccionesChilenas #EducaciónFinanciera #BolsaDeSantiago",
+  "hashtags_short": "#Shorts #AnálisisFundamental #CCU #IPSA #EducaciónFinanciera",
+  "tags": [
+   "márgenes",
+   "margen bruto",
+   "margen EBITDA",
+   "margen neto",
+   "EBITDA",
+   "CCU",
+   "Cervecerías Unidas",
+   "educación financiera"
+  ]
+ },
+ "miniatura": {
+  "etiqueta": "ANÁLISIS FUNDAMENTAL · CAP. 2",
+  "titulo": "¿Cuánto queda de cada $100?",
+  "sub": "Márgenes bruto, EBITDA y neto, con las cifras reales de CCU",
+  "cifras": [
+   [
+    "43,3%",
+    "Margen bruto 3T26",
+    "acc"
+   ],
+   [
+    "11,0%",
+    "Margen EBITDA 3T26",
+    "acc2"
+   ],
+   [
+    "2,1%",
+    "Margen neto 3T26",
+    "neg"
+   ]
+  ],
+  "pie": "Contenido educativo · aiacciones.cl"
+ }
 }

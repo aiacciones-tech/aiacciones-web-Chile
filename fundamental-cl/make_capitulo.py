@@ -7,6 +7,7 @@
 import os, sys, json, textwrap, numpy as np
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 from comun_fund import *
+sys.path.insert(0, os.path.join(HERE, "..", "fotos-cl")); import fotos   # foto libre de la empresa (Daniel, 13-dic-2026)
 
 DIR = os.path.abspath(sys.argv[1]) if len(sys.argv) > 1 else ""; PREVIEW = len(sys.argv) > 2 and sys.argv[2] == "preview"
 AUD = os.environ.get("AUD", "aud"); os.makedirs(AUD, exist_ok=True)
@@ -60,9 +61,13 @@ def s_portada(i, e, t):
     T(f, XL, 0.665, VJ["tema"], BG, 64 if len(VJ["tema"]) <= 34 else 50, "bold", va="center", alpha=a)
     T(f, XL, 0.50, f"Con las cifras reales de {VJ['nombre']}", FG, 42, "bold", alpha=ease((t - 0.15) / 0.5))
     T(f, XL, 0.44, f"({VJ['ticker']})", MUTED, 28, "bold", alpha=ease((t - 0.2) / 0.5))
-    if e.get("sub"): T(f, XL, 0.36, e["sub"], MUTED, 28, alpha=ease((t - 0.25) / 0.5))
-    T(f, XL, 0.25, "Contenido educativo, no es una recomendación de inversión", ACC2, 28, "bold", alpha=ease((t - 0.35) / 0.5))
-    return with_logo(to_arr(f), LGB, x=W - 520 - 60, y=40)
+    ft = fotos.foto(VJ["foto"], 640, 360) if VJ.get("foto") else None
+    if e.get("sub"): T(f, XL, 0.395 if ft is not None else 0.36, wrap(e["sub"], 52) if ft is not None else e["sub"], MUTED, 28, alpha=ease((t - 0.25) / 0.5), va="top" if ft is not None else "baseline")
+    T(f, XL, 0.25, "Contenido educativo, no es una recomendación de inversión", ACC2, 24 if ft is not None else 28, "bold", alpha=ease((t - 0.35) / 0.5))
+    if ft is not None: T(f, 1220 / W, 1 - 848 / H, fotos.credito(VJ["foto"]), MUTED, 13, style="italic", va="top", alpha=a)
+    arr = to_arr(f)
+    if ft is not None: arr[470:830, 1220:1860] = (arr[470:830, 1220:1860] * (1 - a) + ft * a).astype(np.uint8)
+    return with_logo(arr, LGB, x=W - 520 - 60, y=40)
 
 
 def s_puntos(i, e, t):
@@ -149,8 +154,9 @@ def s_barras(i, e, t):
                     ax.text(xx, v * a + span * 0.025 if v >= 0 else span * 0.025, U(v, e.get("d", 0)), color=FG if v >= 0 else NEG, fontsize=19 if m > 1 else 23, weight="bold", ha="center")
     if bot < 0: ax.axhline(0, color=MUTED, lw=1)
     ax.set_xticks(np.arange(n), C); ax.tick_params(colors=FG, labelsize=21); ax.set_yticks([]); ax.set_ylim(bot * 1.25 if bot < 0 else 0, top * 1.15)
-    for j, s in enumerate(S):   # leyenda arriba a la izquierda
-        rect(f, XL, 0.762 - j * 0.04, 0.012, 0.022, s.get("color", "acc")); T(f, XL + 0.018, 0.765 - j * 0.04, s["nombre"], FG, 20, "bold", va="bottom")
+    for j, s in enumerate(S):   # leyenda arriba a la izquierda (en fila si hay más de dos series)
+        lx, ly = (XL + j * 0.2, 0.762) if m > 2 else (XL, 0.762 - j * 0.04)
+        rect(f, lx, ly, 0.012, 0.022, s.get("color", "acc")); T(f, lx + 0.018, ly + 0.003, s["nombre"], FG, 20, "bold", va="bottom")
     T(f, 0.94, 0.765, e.get("unidad", "US$ millones"), MUTED, 18, "bold", ha="right")
     if e.get("nota"): T(f, XL, 0.255, e["nota"], ACC2, 21, "bold", alpha=ease((t - 0.6) / 0.4))
     fuente(f, e)

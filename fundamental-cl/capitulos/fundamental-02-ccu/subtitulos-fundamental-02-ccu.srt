@@ -1,0 +1,459 @@
+1
+00:00:00,250 --> 00:00:05,050
+Bienvenido al capítulo dos de Análisis fundamental en simple, la serie de AIAcciones Chile.
+
+2
+00:00:05,224 --> 00:00:09,548
+El domingo pasado, con SQM, aprendimos a leer un estado de resultados.
+
+3
+00:00:09,722 --> 00:00:13,477
+Hoy vemos los márgenes: cuánto queda de cada peso que una empresa factura.
+
+4
+00:00:13,651 --> 00:00:16,884
+Nuestro ejemplo es CCU, la Compañía Cervecerías Unidas,
+
+5
+00:00:16,904 --> 00:00:19,854
+con su reporte del tercer trimestre de dos mil veintiséis.
+
+6
+00:00:20,028 --> 00:00:22,697
+CCU es solo un ejemplo para explicar el concepto:
+
+7
+00:00:22,717 --> 00:00:25,840
+esto es contenido educativo y no una recomendación de inversión.
+
+8
+00:00:26,680 --> 00:00:30,258
+Un margen es una utilidad dividida por los ingresos, en porcentaje.
+
+9
+00:00:30,432 --> 00:00:33,119
+Si una empresa factura cien pesos y le quedan diez,
+
+10
+00:00:33,139 --> 00:00:34,849
+su margen es de diez por ciento.
+
+11
+00:00:35,023 --> 00:00:37,847
+Hay un margen por cada escalón del estado de resultados.
+
+12
+00:00:38,021 --> 00:00:41,272
+El margen bruto dice cuánto deja el producto después de fabricarlo.
+
+13
+00:00:41,446 --> 00:00:44,619
+El margen EBITDA mide la operación, antes de la depreciación.
+
+14
+00:00:44,793 --> 00:00:46,883
+El margen operacional ya la descuenta.
+
+15
+00:00:47,057 --> 00:00:50,164
+Y el margen neto dice cuánto llega al final a los accionistas.
+
+16
+00:00:50,338 --> 00:00:52,497
+Cada uno responde una pregunta distinta.
+
+17
+00:00:53,350 --> 00:00:54,975
+Veamos las cifras de CCU.
+
+18
+00:00:55,149 --> 00:00:59,918
+Entre julio y septiembre de dos mil veintiséis facturó setecientos sesenta mil millones de pesos,
+
+19
+00:00:59,938 --> 00:01:02,549
+quince coma cinco por ciento más que un año antes.
+
+20
+00:01:02,723 --> 00:01:06,082
+Producir lo facturado costó cuatrocientos treinta y un mil millones,
+
+21
+00:01:06,102 --> 00:01:09,385
+y quedó una ganancia bruta de trescientos veintinueve mil millones.
+
+22
+00:01:09,559 --> 00:01:14,260
+Los gastos de marketing, distribución y administración sumaron doscientos noventa mil millones,
+
+23
+00:01:14,280 --> 00:01:17,810
+y el resultado operacional fue de treinta y ocho mil quinientos millones.
+
+24
+00:01:17,984 --> 00:01:22,291
+Tras los gastos financieros, el tipo de cambio, los impuestos y los minoritarios,
+
+25
+00:01:22,311 --> 00:01:26,438
+la utilidad de los controladores fue de dieciséis mil doscientos setenta y un millones,
+
+26
+00:01:26,458 --> 00:01:27,858
+cinco por ciento más.
+
+27
+00:01:28,032 --> 00:01:32,239
+Las ventas crecieron quince coma cinco por ciento, pero la utilidad solo cinco.
+
+28
+00:01:32,413 --> 00:01:34,094
+Los márgenes explican por qué.
+
+29
+00:01:34,950 --> 00:01:38,934
+El primer escalón es el margen bruto: ganancia bruta dividida por ingresos.
+
+30
+00:01:39,108 --> 00:01:42,180
+En el tercer trimestre fue de cuarenta y tres coma tres por ciento,
+
+31
+00:01:42,200 --> 00:01:44,601
+contra cuarenta y dos coma cinco un año antes.
+
+32
+00:01:44,775 --> 00:01:46,665
+De cada cien pesos facturados,
+
+33
+00:01:46,685 --> 00:01:50,524
+a CCU le quedaron cuarenta y tres coma tres después de pagar materias primas,
+
+34
+00:01:50,544 --> 00:01:53,255
+envases, energía y el trabajo de sus plantas.
+
+35
+00:01:53,429 --> 00:01:57,370
+Subió ocho décimas: la empresa logró precios que cubren mejor sus costos,
+
+36
+00:01:57,390 --> 00:01:59,107
+o produjo con más eficiencia.
+
+37
+00:01:59,281 --> 00:02:00,751
+Y un punto parece poco,
+
+38
+00:02:00,771 --> 00:02:05,225
+pero sobre setecientos sesenta mil millones de ventas son más de siete mil millones de pesos.
+
+39
+00:02:06,080 --> 00:02:10,092
+El segundo escalón descuenta los gastos de marketing, distribución y administración.
+
+40
+00:02:10,266 --> 00:02:11,662
+Aquí la historia cambia.
+
+41
+00:02:11,836 --> 00:02:15,965
+El EBITDA, que es el resultado operacional más la depreciación y la amortización,
+
+42
+00:02:15,985 --> 00:02:18,988
+fue de ochenta y tres mil cuatrocientos ochenta y ocho millones:
+
+43
+00:02:19,008 --> 00:02:20,661
+un margen de once por ciento,
+
+44
+00:02:20,681 --> 00:02:23,142
+algo menos que el once coma dos de un año antes.
+
+45
+00:02:23,316 --> 00:02:27,253
+Y el margen operacional bajó de cinco coma cinco a cinco coma uno por ciento.
+
+46
+00:02:27,427 --> 00:02:29,380
+¿Por qué, si el margen bruto subió?
+
+47
+00:02:29,554 --> 00:02:31,953
+Porque esos gastos crecieron más que las ventas:
+
+48
+00:02:31,973 --> 00:02:34,023
+de treinta y seis coma ocho a treinta y
+
+49
+00:02:34,043 --> 00:02:36,231
+ocho coma dos por ciento de los ingresos.
+
+50
+00:02:36,405 --> 00:02:40,985
+Según la empresa, incluyen nueve mil seiscientos cincuenta y seis millones de reestructuración.
+
+51
+00:02:41,850 --> 00:02:44,536
+Este gráfico resume el camino de cada cien pesos.
+
+52
+00:02:44,710 --> 00:02:47,545
+Cincuenta y seis coma siete se van en el costo de ventas.
+
+53
+00:02:47,719 --> 00:02:52,153
+Treinta y ocho coma dos, en marketing, distribución, administración y otros.
+
+54
+00:02:52,327 --> 00:02:54,854
+Quedan cinco coma uno de resultado operacional.
+
+55
+00:02:55,028 --> 00:02:57,426
+Los gastos financieros, el tipo de cambio,
+
+56
+00:02:57,446 --> 00:03:00,681
+los impuestos y los minoritarios se llevan casi tres pesos más.
+
+57
+00:03:00,855 --> 00:03:04,495
+Al final, a los accionistas llegaron dos coma uno pesos de cada cien.
+
+58
+00:03:04,669 --> 00:03:07,420
+Ese es el margen neto: dos coma uno por ciento,
+
+59
+00:03:07,440 --> 00:03:09,436
+contra dos coma cuatro un año antes.
+
+60
+00:03:10,280 --> 00:03:14,205
+Un margen consolidado es un promedio, y los promedios esconden diferencias.
+
+61
+00:03:14,379 --> 00:03:16,367
+En Chile, su negocio más grande,
+
+62
+00:03:16,387 --> 00:03:19,545
+el margen EBITDA de CCU fue de quince coma nueve por ciento,
+
+63
+00:03:19,565 --> 00:03:22,150
+mejor que el catorce coma cinco de un año antes.
+
+64
+00:03:22,324 --> 00:03:28,311
+En Negocios Internacionales, con Argentina, Bolivia, Paraguay y Uruguay, fue de cuatro coma ocho por ciento.
+
+65
+00:03:28,485 --> 00:03:31,348
+Y en Vinos cayó de catorce coma cinco a nueve por ciento.
+
+66
+00:03:31,522 --> 00:03:33,789
+Por eso el margen total depende de la mezcla:
+
+67
+00:03:33,809 --> 00:03:35,892
+si crece más el negocio de menor margen,
+
+68
+00:03:35,912 --> 00:03:38,429
+el total puede bajar aunque ningún negocio empeore.
+
+69
+00:03:39,280 --> 00:03:41,365
+Otro detalle clave es la estacionalidad.
+
+70
+00:03:41,539 --> 00:03:43,917
+Las cifras de este gráfico salen de TradingView.
+
+71
+00:03:44,091 --> 00:03:48,356
+CCU factura mucho más en el verano chileno, en el cuarto y el primer trimestre:
+
+72
+00:03:48,376 --> 00:03:51,293
+ahí su margen neto rondó el seis coma cinco por ciento.
+
+73
+00:03:51,467 --> 00:03:56,041
+En cambio, en el segundo trimestre de dos mil veintiséis, en otoño, tuvo pérdida,
+
+74
+00:03:56,061 --> 00:03:58,820
+con un margen neto de menos tres coma cuatro por ciento.
+
+75
+00:03:58,994 --> 00:04:01,615
+Muchos gastos son fijos: cuando las ventas suben,
+
+76
+00:04:01,635 --> 00:04:06,027
+se reparten entre más pesos y el margen crece; cuando bajan, ocurre lo contrario.
+
+77
+00:04:06,201 --> 00:04:08,234
+Eso se llama apalancamiento operativo.
+
+78
+00:04:08,408 --> 00:04:11,786
+Por eso un trimestre se compara con el mismo trimestre del año anterior.
+
+79
+00:04:12,650 --> 00:04:15,810
+Ahora, varios años, también con datos de TradingView.
+
+80
+00:04:15,984 --> 00:04:20,058
+En dos mil veintiuno, CCU tuvo un margen bruto de cuarenta y ocho por ciento,
+
+81
+00:04:20,078 --> 00:04:23,969
+un margen EBITDA de diecisiete coma nueve y un margen neto de ocho por ciento.
+
+82
+00:04:24,143 --> 00:04:27,026
+En dos mil veinticinco fueron de cuarenta y cuatro coma cuatro,
+
+83
+00:04:27,046 --> 00:04:30,854
+doce coma siete y cuatro por ciento: el margen neto se redujo a la mitad.
+
+84
+00:04:31,028 --> 00:04:33,421
+La pregunta del analista es si eso es pasajero,
+
+85
+00:04:33,441 --> 00:04:35,953
+como un alza de costos, o algo que se mantiene.
+
+86
+00:04:36,127 --> 00:04:39,084
+Los márgenes no lo responden, pero muestran dónde mirar.
+
+87
+00:04:39,950 --> 00:04:42,943
+Comparemos con SQM, el ejemplo del capítulo uno.
+
+88
+00:04:43,117 --> 00:04:44,395
+En el mismo trimestre,
+
+89
+00:04:44,415 --> 00:04:47,936
+SQM tuvo un margen bruto de cuarenta y cinco coma seis por ciento,
+
+90
+00:04:47,956 --> 00:04:52,690
+parecido al de CCU, pero un margen neto de veinticinco coma ocho, contra dos coma uno.
+
+91
+00:04:52,864 --> 00:04:53,830
+¿La diferencia?
+
+92
+00:04:54,004 --> 00:04:58,274
+Una minera no gasta mucho en publicidad ni en camiones que reparten a miles de almacenes:
+
+93
+00:04:58,294 --> 00:05:01,868
+su gasto de administración fue de dos coma cuatro por ciento de las ventas.
+
+94
+00:05:02,042 --> 00:05:05,071
+CCU gasta treinta y ocho coma dos por ciento en marketing,
+
+95
+00:05:05,091 --> 00:05:08,900
+distribución y administración, porque así funciona el negocio de bebidas.
+
+96
+00:05:09,074 --> 00:05:11,817
+Por eso un margen se compara dentro de la misma industria.
+
+97
+00:05:12,680 --> 00:05:15,363
+Para leer bien los márgenes, hazte cuatro preguntas.
+
+98
+00:05:15,537 --> 00:05:16,635
+¿Contra qué comparo?
+
+99
+00:05:16,809 --> 00:05:19,807
+Con el mismo trimestre del año anterior y con la misma industria.
+
+100
+00:05:19,981 --> 00:05:21,421
+¿Dónde se pierde el margen?
+
+101
+00:05:21,595 --> 00:05:25,673
+Sigue la escalera: en CCU mejoró el bruto, pero se perdió en los gastos.
+
+102
+00:05:25,847 --> 00:05:27,279
+¿Hubo algo extraordinario?
+
+103
+00:05:27,453 --> 00:05:29,560
+Como la reestructuración de este trimestre.
+
+104
+00:05:29,734 --> 00:05:31,121
+Y ¿qué negocio lo mueve?
+
+105
+00:05:31,295 --> 00:05:33,735
+En CCU, Chile mejoró y Vinos empeoró.
+
+106
+00:05:34,580 --> 00:05:38,022
+En resumen: un margen es una utilidad dividida por los ingresos,
+
+107
+00:05:38,042 --> 00:05:39,592
+y hay uno por cada escalón.
+
+108
+00:05:39,766 --> 00:05:42,133
+En el tercer trimestre de dos mil veintiséis,
+
+109
+00:05:42,153 --> 00:05:45,436
+CCU tuvo un margen bruto de cuarenta y tres coma tres por ciento,
+
+110
+00:05:45,456 --> 00:05:48,520
+un margen EBITDA de once y un margen neto de dos coma uno.
+
+111
+00:05:48,694 --> 00:05:52,306
+El margen bruto mejoró, pero los gastos crecieron más que las ventas.
+
+112
+00:05:52,480 --> 00:05:57,398
+El próximo domingo, veinte de diciembre, vemos la razón precio utilidad con el Banco de Chile.
+
+113
+00:05:57,572 --> 00:06:00,604
+Este video es educativo y no una recomendación de inversión.
+
+114
+00:06:00,778 --> 00:06:03,241
+Más análisis en aiacciones punto ce ele.
+
+115
+00:06:03,415 --> 00:06:07,332
+Los datos de varios años salen de TradingView; tienes el enlace en la descripción.
