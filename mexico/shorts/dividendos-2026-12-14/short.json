@@ -32,7 +32,7 @@
    "limite": "lun 14 dic",
    "pago": "mié 16 dic",
    "src": "aviso de Cemex a la BMV (8-dic), Revista Flow, Futu",
-   "voz": "El miércoles paga Cemex la tercera parte de su dividendo: unos tres milésimos de dólar por CPO, que se pagan en pesos. Para recibirlo, hay que tener la acción al cierre del lunes catorce."
+   "voz": "El miércoles paga Cemex la tercera parte de su dividendo, fijada en dólares y pagada en pesos. Hay que tener la acción al cierre del lunes."
   },
   {
    "tipo": "pago",
@@ -104,7 +104,7 @@
     }
    ],
    "src": "Investing.com México (3-dic), dividendosmx.com",
-   "voz": "Y la semana pasada pagaron Coca-Cola FEMSA, casi un peso con noventa y cuatro centavos, y Walmex, cincuenta y ocho centavos por acción."
+   "voz": "La semana pasada pagaron Coca-Cola FEMSA, casi un peso noventa y cuatro, y Walmex, cincuenta y ocho centavos."
   },
   {
    "tipo": "fin",
