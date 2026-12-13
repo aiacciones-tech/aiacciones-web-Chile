@@ -148,7 +148,12 @@
    "nombre_completo": "بنك الرياض",
    "latino": "Riyad Bank",
    "busqueda": "سهم الرياض",
-   "hechos": []
+   "hechos": [
+    {
+     "fecha": "2026-12-13",
+     "youtube": "moGVQer8Nw4"
+    }
+   ]
   },
   {
    "id": "elm",
