@@ -1,6 +1,6 @@
 #!/bin/bash
 # bash dividendos-cl/encolar.sh <carpeta de la semana>: publica el Short «Dividendos de la semana». Franja en hora de Chile con
-# DESDE y HASTA (HHMM, p. ej. DESDE=1802 HASTA=2000): antes de DESDE espera; desde HASTA no publica. Día y franja por definir con Daniel.
+# DESDE y HASTA (HHMM, p. ej. DESDE=1802 HASTA=2000): antes de DESDE espera; desde HASTA no publica. Daniel (13-dic-2026): domingos, DESDE=1202 HASTA=1400.
 # Encola en cola/dividendos-<lunes>-short/ de la rama youtube-cola: youtube.yml sube el Short (público); buffer.yml publica TikTok,
 # Instagram (Reel) y Threads; telegram-chile.yml, Telegram (con el enlace del Short).
 set -e
