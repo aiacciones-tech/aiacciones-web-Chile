@@ -1,0 +1,39 @@
+# Fotos de empresas para los videos de @AIAccionesEspaña (Daniel, 13-dic-2026: foto de cada empresa en el Short «Dividendos de la semana»).
+# Se lanza cuando fotos-es/pedir.sh sube fotos-es/pedidos/<id>.json a la rama fotos-es-pedido-<id>. Solo Wikimedia Commons con licencia libre.
+# Deja <id>/ en la rama fotos-es-res (un solo commit sin historial; carpetas de más de 10 días se borran) y borra la rama del pedido.
+name: Fotos de empresas (España)
+on:
+  push:
+    branches: ["fotos-es-pedido-*"]
+    paths: ["fotos-es/pedidos/*.json"]
+permissions:
+  contents: write
+concurrency:
+  group: fotos-espana
+  cancel-in-progress: false
+jobs:
+  fotos:
+    runs-on: ubuntu-latest
+    env:
+      RAMA: ${{ github.ref_name }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Buscar o bajar
+        run: |
+          mkdir -p /tmp/res && cd /tmp/res && git init -q -b fotos-es-res
+          git remote add origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
+          if git fetch -q --depth 1 origin fotos-es-res 2>/dev/null; then git read-tree FETCH_HEAD && git checkout-index -a; fi
+          cd "$GITHUB_WORKSPACE"
+          for p in fotos-es/pedidos/*.json; do
+            id=$(basename "$p" .json); modo=$(python3 -c "import json,sys;print(json.load(open(sys.argv[1]))['modo'])" "$p")
+            rm -rf "/tmp/res/$id"; python3 fotos-es/commons.py "$modo" "$p" "/tmp/res/$id"
+            sha1sum "$p" | cut -c1-16 > "/tmp/res/$id/pedido.sha"
+          done
+      - name: Subir a la rama fotos-es-res
+        run: |
+          cd /tmp/res && git add -A
+          git -c user.name="aiacciones-bot" -c user.email="aiacciones-bot@users.noreply.github.com" commit -qm "Fotos España ($RAMA)"
+          for i in 1 2 3 4; do git push -qf origin HEAD:fotos-es-res && break; sleep $((i*5)); done
+      - name: Borrar la rama del pedido
+        if: always()
+        run: git push -q origin --delete "$RAMA" || true

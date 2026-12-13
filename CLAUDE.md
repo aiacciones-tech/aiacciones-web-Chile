@@ -45,6 +45,7 @@
   Lee `espana/resultados-anuales/CLAUDE.md` antes de cada vídeo de resultados anuales: prevalece sobre el texto de las tareas programadas de resultados.
 - **AIAcciones España, Short semanal «Calendario semanal de resultados» (domingos 18:00-20:00 Madrid, `espana/semanal/`):** antes de cada
   edición lee `espana/semanal/CLAUDE.md`: prevalece sobre el texto de su tarea programada donde difieran.
+  Si sale la variante «Dividendos de la semana», cada escena de empresa lleva su foto libre con crédito (Daniel, 13-dic-2026; biblioteca `fotos-es/`).
 - **Wall Street auf Deutsch, Short diario «DAX am Abend» (prueba desde el 24-nov-2026, `ge/dax/`):** L-V tras el cierre de Xetra (18:30-20:00 Berlín).
   Antes de cada Short lee `ge/dax/CLAUDE.md`: prevalece sobre el texto de su tarea programada donde difieran.
 - **Arabia Saudita, playlists de YouTube (por empresa, sector y formato):** se crean y rellenan solas tras cada subida (`scripts/playlists-saudi.py`,
