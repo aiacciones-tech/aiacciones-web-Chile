@@ -1,4 +1,4 @@
-# Diagnóstico Wall Street auf Deutsch (2026-12-13 06:03 UTC, últimos 7 días)
+# Diagnóstico Wall Street auf Deutsch (2026-12-13 06:04 UTC, últimos 14 días)
 
 Canal Wall Street auf Deutsch (@wallstreetaufdeutsch): **5 suscriptores**, 4107 vistas, 83 videos.
 
@@ -8,7 +8,7 @@ Privacidad: {'public': 83} · para niños: {False: 83} · idioma: {'de': 83} · 
 
 Playlists: [{'titulo': 'Quartalszahlen-Kalender der Woche | US-Aktien', 'videos': 3}, {'titulo': 'Quartalszahlen der Wall-Street-Giganten | Nvidia, Apple, Microsoft & Co.', 'videos': 4}, {'titulo': 'Charttechnik für Anfänger – einfach erklärt', 'videos': 5}, {'titulo': 'DAX am Abend | Der DAX nach Xetra-Schluss in 60 Sekunden', 'videos': 14}, {'titulo': 'Die Marken für heute | S&P 500 Charttechnik in 60 Sekunden', 'videos': 7}, {'titulo': 'Wall Street in 60 Sekunden | Shorts', 'videos': 19}, {'titulo': 'Aktie des Tages | US-Aktien in 60 Sekunden', 'videos': 11}, {'titulo': 'Wall Street über Nacht – der Tagesbericht zur US-Börse auf Deutsch', 'videos': 19}]
 
-- Shorts: 54 videos, 3986 vistas, media 73.8
+- Shorts: 54 videos, 3987 vistas, media 73.8
 - Largos: 29 videos, 133 vistas, media 4.6
 
 ## Top 15 por vistas
@@ -23,7 +23,7 @@ Playlists: [{'titulo': 'Quartalszahlen-Kalender der Woche | US-Aktien', 'videos'
 - 102 · 29s · 2026-11-28 · Aktie des Tages: Amazon +4 % am Black Friday #Shorts
 - 100 · 25s · 2026-12-02 · Tesla +2,6 %: Fusion mit SpaceX in Prüfung? #Shorts
 - 100 · 35s · 2026-11-23 · Wall Street am 23. November 2026: Nvidia +31 %, S&P 500 +4,7 % #Shorts
-- 96 · 30s · 2026-12-11 · Nvidia Aktie −5,5 %: Was ist mit den China-Chips? #Shorts
+- 97 · 30s · 2026-12-11 · Nvidia Aktie −5,5 %: Was ist mit den China-Chips? #Shorts
 - 96 · 36s · 2026-11-25 · Analog Devices −17 % trotz Rekordumsatz – warum? #Shorts
 - 93 · 35s · 2026-11-18 · Wall Street am 17. November 2026: Software-Ausverkauf, Nvidia-Umsatz +103 % #Shorts
 - 89 · 50s · 2026-11-24 · DAX fällt 1,3 %: Tech-Rally verpufft – Infineon −9,7 %, SAP und Telekom im Plus #Shorts
@@ -39,7 +39,7 @@ Playlists: [{'titulo': 'Quartalszahlen-Kalender der Woche | US-Aktien', 'videos'
 - 2026-12-11T14:15 · 62 vistas · 35s · public · S&P 500: die Marken für heute (11. Dezember 2026) #Shorts
 - 2026-12-11T13:58 · 0 vistas · 187s · public · Costco Aktie: Quartalszahlen – Umsatz +12,6 %, Gewinn +26 % mit Sondereffekten | Analyse
 - 2026-12-11T11:28 · 55 vistas · 30s · public · Costco Aktie: Umsatz +12,7 % – wie viel ist Sondereffekt? #Shorts
-- 2026-12-11T04:36 · 96 vistas · 30s · public · Nvidia Aktie −5,5 %: Was ist mit den China-Chips? #Shorts
+- 2026-12-11T04:36 · 97 vistas · 30s · public · Nvidia Aktie −5,5 %: Was ist mit den China-Chips? #Shorts
 - 2026-12-11T04:36 · 9 vistas · 325s · public · Nvidia Aktie −5,5 %: Fragen zu China-Chips – S&P 500 −2,9 % | Wall Street über Nacht (10.12.)
 - 2026-12-10T17:33 · 84 vistas · 47s · public · SAP Aktie −3,4 % nach Adobe-Ausblick – DAX −1,4 % nach der Fed #Shorts
 - 2026-12-10T13:58 · 4 vistas · 201s · public · Broadcom Aktie: Quartalszahlen – Umsatz +97 %, KI-Chips 22,3 Mrd. $ | Analyse
@@ -75,75 +75,92 @@ Playlists: [{'titulo': 'Quartalszahlen-Kalender der Woche | US-Aktien', 'videos'
 ## total
 
 ['views', 'estimatedMinutesWatched', 'averageViewDuration', 'averageViewPercentage', 'subscribersGained', 'subscribersLost', 'likes', 'shares', 'comments']
-[950, 94, 18, 38.5, 2, 0, 3, 0, 0]
+[2298, 293, 27, 49.74, 3, 0, 5, 0, 0]
 
 ## tipo
 
 ['creatorContentType', 'views', 'estimatedMinutesWatched', 'averageViewDuration', 'averageViewPercentage', 'subscribersGained']
-['shorts', 939, 86, 16, 45.34, 2]
-['videoOnDemand', 19, 8, 53, 16.48, 0]
+['shorts', 2249, 243, 23, 62.22, 3]
+['videoOnDemand', 57, 49, 101, 27.01, 0]
 
 ## trafico
 
 ['insightTrafficSourceType', 'views', 'estimatedMinutesWatched']
-['SHORTS', 816, 71]
-['YT_SEARCH', 106, 16]
-['YT_OTHER_PAGE', 18, 5]
-['EXT_URL', 2, 0]
-['NO_LINK_OTHER', 1, 0]
+['SHORTS', 1947, 201]
+['YT_SEARCH', 269, 49]
+['YT_OTHER_PAGE', 51, 19]
+['EXT_URL', 14, 20]
+['NO_LINK_OTHER', 4, 0]
+['YT_CHANNEL', 3, 1]
+['SUBSCRIBER', 2, 0]
+['PLAYLIST', 1, 0]
 
 ## trafico_tipo
 
 ['creatorContentType', 'insightTrafficSourceType', 'views']
-['shorts', 'SHORTS', 816]
-['shorts', 'YT_SEARCH', 89]
-['shorts', 'YT_OTHER_PAGE', 18]
-['videoOnDemand', 'YT_SEARCH', 17]
-['shorts', 'EXT_URL', 1]
-['videoOnDemand', 'NO_LINK_OTHER', 1]
-['videoOnDemand', 'EXT_URL', 1]
+['shorts', 'SHORTS', 1947]
+['shorts', 'YT_SEARCH', 227]
+['shorts', 'YT_OTHER_PAGE', 50]
+['videoOnDemand', 'YT_SEARCH', 42]
+['videoOnDemand', 'EXT_URL', 9]
+['shorts', 'EXT_URL', 5]
+['videoOnDemand', 'NO_LINK_OTHER', 3]
+['shorts', 'YT_CHANNEL', 2]
+['shorts', 'NO_LINK_OTHER', 1]
+['shorts', 'SUBSCRIBER', 1]
+['shorts', 'PLAYLIST', 1]
+['videoOnDemand', 'SUBSCRIBER', 1]
+['videoOnDemand', 'YT_CHANNEL', 1]
+['videoOnDemand', 'YT_OTHER_PAGE', 1]
 
 ## pais
 
 ['country', 'views', 'estimatedMinutesWatched', 'subscribersGained']
-['DE', 712, 56, 0]
+['DE', 1737, 198, 0]
+['AT', 0, 0, 0]
 
 ## suscrito
 
 ['subscribedStatus', 'views', 'estimatedMinutesWatched']
-['UNSUBSCRIBED', 936, 93]
-['SUBSCRIBED', 7, 1]
+['UNSUBSCRIBED', 2272, 289]
+['SUBSCRIBED', 19, 3]
 
 ## dispositivo
 
 ['deviceType', 'views']
-['MOBILE', 726]
-['DESKTOP', 119]
-['TABLET', 75]
-['TV', 23]
+['MOBILE', 1762]
+['DESKTOP', 275]
+['TABLET', 212]
+['TV', 42]
 
 ## busquedas
 
 ['insightTrafficSourceDetail', 'views']
-['wallstreet online', 14]
-['aktien dezember 2026', 7]
-['infineon aktie', 5]
+['aktien dezember 2026', 17]
+['wallstreet online', 15]
+['infineon aktie', 10]
+['aktien', 9]
+['oracle aktie', 6]
+['bloom energy aktie', 5]
+['broadcom aktie', 5]
 ['nvidia aktie', 5]
-['broadcom aktie', 3]
+['bloom energy', 4]
 ['broadcom aktie prognose', 3]
+['börse', 3]
 ['micron aktie', 3]
 ['micron technology aktie', 3]
-['aktien', 2]
+['wallstreet', 3]
+['aktien news', 2]
+['boerse', 2]
+['börse heute aktuell', 2]
 ['börse live', 2]
-['oracle aktie', 2]
+['börse live stream', 2]
+['commerzbank aktie', 2]
+['dax live trading', 2]
+['novo nordisk aktie', 2]
+['rheinmetall aktie', 2]
+['tesla deutsch', 2]
 ['adobe aktie', 1]
-['broadcom', 1]
-['dax analyse', 1]
-['microsoft aktie', 1]
-['tesla aktie', 1]
-['tesla deutsch', 1]
-['wall street', 1]
-['wallstreetonline börsenlounge', 1]
 
 ## demografia
 
