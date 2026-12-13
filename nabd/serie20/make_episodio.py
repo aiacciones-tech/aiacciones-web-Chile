@@ -5,8 +5,9 @@
 # Uso: AUD=<scratch> [VOZ_DIR=<wav de Azure>] python3 make_episodio.py <carpeta del episodio> [preview]
 #   La carpeta tiene video.json y datos.json. Escribe serie20-<ticker>-<fecha>-Nabd.mp4, times.json y guion-<...>-Nabd.md.
 import os, sys, json, textwrap, datetime as dt, numpy as np
-HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(HERE, "..", "diario"))
+HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(HERE, "..", "diario")); sys.path.insert(0, os.path.join(HERE, "..", "fotos"))
 from comun import *
+import fotos  # foto libre de la empresa en la portada (Daniel, 13-dic-2026; nabd/fotos/README.md)
 
 DIR = os.path.abspath(sys.argv[1]); PREVIEW = len(sys.argv) > 2 and sys.argv[2] == "preview"
 AUD = os.environ.get("AUD", "aud"); os.makedirs(AUD, exist_ok=True)
@@ -68,7 +69,8 @@ def s_portada(t):
     T(f, 0.94, 0.55, VJ["trimestre"], FG, 42, "bold", alpha=ease((t - 0.15) / 0.5))
     T(f, 0.94, 0.48, f"إعلان النتائج: {fecha_ar(VJ['fecha_resultados'])} · {VJ['sector']}", MUTED, 28, alpha=ease((t - 0.25) / 0.5))
     if VJ.get("titular"): T(f, 0.94, 0.33, VJ["titular"], BLUE, 34, "bold", alpha=ease((t - 0.35) / 0.5))
-    return with_logo(to_arr(f), LGB, x=110, y=40)
+    arr = to_arr(f); fotos.poner_foto(arr, VJ.get("foto") or VJ["ticker"], 110, 400, 560, 300, alpha=ease((t - 0.2) / 0.5), fs=16)
+    return with_logo(arr, LGB, x=110, y=40)
 
 
 def yoy(v): return "" if v is None else f"{v:+.1f}% على أساس سنوي"

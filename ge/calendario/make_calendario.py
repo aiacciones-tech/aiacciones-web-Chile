@@ -3,10 +3,11 @@
 # con día, antes/después de la apertura y el consenso (BPA e ingresos). Si no reporta ninguna (o muy pocas), modo «proximos»: las siguientes fechas.
 # Voz: Azure de-DE-ConradNeural si VOZ_DIR tiene los wav de TODAS las frases (calendario-voz-GE.yml); si no, Piper (nunca se mezclan).
 # Uso: AUD=<scratch> [VOZ_DIR=<wav>] python3 make_calendario.py <carpeta de la semana>/calendario.json [preview]
-# Escenas: gancho, empresa (una por acción, orden cronológico), fin. Zonas seguras de Shorts: el texto va entre y=0.22 y 0.90, x desde 0.08.
+# Escenas: gancho, empresa (una por acción, orden cronológico; con la foto de ge/fotos/ si la hay), fin. Zonas seguras de Shorts: el texto va entre y=0.22 y 0.90, x desde 0.08.
 import os, sys, json
-HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(HERE, "..", "diario"))
+HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(HERE, "..", "diario")); sys.path.insert(0, os.path.join(HERE, "..", "fotos"))
 from comun import *
+import fotos   # foto de la empresa (Daniel, 13-dic-2026, permanente): ge/fotos/fotos.json por ticker; sin foto libre, sin foto
 from PIL import Image
 W, H, FPS = 1080, 1920, 30
 AUD = os.environ.get("AUD", "aud"); MAXDUR, MINDUR = 60.0, 40.0
@@ -51,6 +52,13 @@ def s_empresa(e, t):
     T(f, XL, 0.655, e["momento"], FG, 40, "bold", va="top", alpha=a)
     T(f, XL, 0.617, e["hora"], MUTED, 30, va="top", alpha=a)
     b = ease((t - 0.12) / 0.4)
+    px = fotos.foto(e.get("foto", e["ticker"]), W, int(0.17 * H))
+    if px is not None:   # foto detrás del nombre, fundida con el fondo; crédito arriba a la derecha
+        ax = f.add_axes([0, 0.425, 1, 0.17]); ax.axis("off"); ax.imshow(px, aspect="auto", alpha=b)
+        g = np.zeros((px.shape[0], 1, 4)); g[:, :, :3] = [int(BG[i:i + 2], 16) / 255 for i in (1, 3, 5)]
+        n = px.shape[0]; g[:, 0, 3] = np.concatenate([np.linspace(0.75, 0.5, n // 2), np.linspace(0.5, 1.0, n - n // 2)])
+        ax.imshow(g, aspect="auto", extent=(0, px.shape[1], px.shape[0], 0))
+        T(f, 0.86, 0.582, fotos.credito(e.get("foto", e["ticker"])), FG, 16, ha="right", alpha=b)
     f.text(XL, 0.50, e["nombre"], color=FG, fontsize=110 if len(e["nombre"]) < 10 else 88, weight="bold", ha="left", alpha=b)
     T(f, XL, 0.465, e["ticker"], GOLD, 40, "bold", alpha=b)
     est = e.get("estado", "")

@@ -1,0 +1,41 @@
+# Fotos de empresas para los vídeos de Nabd Wall Street (Daniel, 13-dic-2026: cada vídeo de acciones lleva una foto libre de la empresa).
+# Se lanza cuando nabd/fotos/pedir.sh sube nabd/fotos/pedidos/<id>.json a la rama fotos-nabd-pedido-<id>. Solo Wikimedia Commons con licencia libre.
+# Deja <id>/ en la rama fotos-nabd-res (un commit sin historial) y borra la rama del pedido. Cola propia (no comparte la de los otros canales).
+name: Fotos de empresas (Nabd)
+on:
+  push:
+    branches: ["fotos-nabd-pedido-*"]
+    paths: ["nabd/fotos/pedidos/*.json"]
+permissions:
+  contents: write
+concurrency:
+  group: fotos-nabd-${{ github.ref_name }}
+  cancel-in-progress: false
+jobs:
+  fotos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      RAMA: ${{ github.ref_name }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Buscar o bajar
+        run: |
+          id=${RAMA#fotos-nabd-pedido-}; p=nabd/fotos/pedidos/$id.json
+          modo=$(python3 -c "import json,sys;print(json.load(open(sys.argv[1]))['modo'])" "$p")
+          python3 nabd/fotos/commons.py "$modo" "$p" "/tmp/out/$id" || true
+          sha1sum "$p" | cut -c1-16 > "/tmp/out/$id/pedido.sha"; echo "ID=$id" >> $GITHUB_ENV
+      - name: Subir a la rama fotos-nabd-res
+        run: |
+          # Un solo commit sin historial; force-with-lease para no pisar el resultado de otro pedido que suba a la vez.
+          for i in 1 2 3 4 5 6; do
+            rm -rf /tmp/res && mkdir -p /tmp/res && cd /tmp/res && git init -q -b fotos-nabd-res
+            git remote add origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
+            OLD=""; if git fetch -q --depth 1 origin fotos-nabd-res 2>/dev/null; then OLD=$(git rev-parse FETCH_HEAD); git read-tree FETCH_HEAD && git checkout-index -a; fi
+            rm -rf "$ID" && cp -r "/tmp/out/$ID" . && git add -A
+            git -c user.name="aiacciones-bot" -c user.email="aiacciones-bot@users.noreply.github.com" commit -qm "Fotos Nabd ($RAMA)"
+            git push -q --force-with-lease=fotos-nabd-res:$OLD origin HEAD:fotos-nabd-res && break; sleep $((i*5))
+          done
+      - name: Borrar la rama del pedido
+        if: always()
+        run: git push -q origin --delete "$RAMA" || true

@@ -1,5 +1,5 @@
 # Publica a su hora (Riad) el diario de Nabd Wall Street (Daniel, 5-dic-2026): video 7:30, Short 13:00, Short 3 «مستويات اليوم» 16:45
-# y Short 2 «سهم اليوم» 21:00. encolar.sh deja cada pieza en espera-nabd/<slug>/ de la rama youtube-cola con publicar.txt (hora UTC ISO);
+# y Short 2 «سهم اليوم» 21:00; también el Short semanal «توزيعات الأسبوع» (domingos 12:05 Riad, nabd/dividendos/encolar.sh). encolar.sh deja cada pieza en espera-nabd/<slug>/ de la rama youtube-cola con publicar.txt (hora UTC ISO);
 # este workflow, cada 20 min, pasa a cola-nabd/ las que ya tocan y lanza youtube-Nabd.yml (modo=subir); al terminar lanza también
 # telegram-Nabd.yml y buffer-Nabd.yml (un push o una subida lanzados por el bot no siempre disparan sus workflow_run).
 # Un Short no sale antes que su video largo (su descripción lo enlaza). Una pieza con más de 10 h de retraso no se publica (caducado.txt).
@@ -53,7 +53,8 @@ jobs:
               if ahora - t > dt.timedelta(hours=10):
                   open(os.path.join(c, 'caducado.txt'), 'w').write(ahora.isoformat(timespec='minutes')); print('CAD', slug); continue
               largo = slug.split('-short')[0]
-              if largo != slug and not os.path.exists(os.path.join('cola-nabd', largo)) and largo not in movidos:
+              # sin_largo.txt: Short suelto (p. ej. «توزيعات الأسبوع» de los domingos, nabd/dividendos/), no espera a ningún vídeo largo
+              if largo != slug and not os.path.exists(os.path.join(c, 'sin_largo.txt')) and not os.path.exists(os.path.join('cola-nabd', largo)) and largo not in movidos:
                   print('ESPERA', slug, '(su video largo aún no salió)'); continue
               if libres < 1:
                   print('ESPERA', slug, f'(sin cupo: {usadas} subidas en 24 h)'); continue

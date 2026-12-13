@@ -29,6 +29,8 @@ LG = load_logo(120); LGB = load_logo(230)
 CAP = [e.get("capitulo") for e in ESC if e.get("capitulo")]
 CAP_IDX = [sum(1 for x in ESC[:i + 1] if x.get("capitulo")) for i in range(len(ESC))]
 XR = 0.94
+sys.path.insert(0, os.path.join(HERE, "..", "photos")); import photos_bahrain as PH
+FOTO = VJ.get("foto", VJ["ticker"])  # company photo on the cover (Daniel, 13-dic-2026); "" = none; not in the library -> none
 
 
 def T(f, x, y, s, c=FG, fs=24, w="normal", ha="right", ancho=None, **k):
@@ -64,7 +66,9 @@ def s_portada(i, e, t):
     T(f, XR, 0.52, f"شرح على الرسم البياني الحقيقي لسهم {VJ['nombre']} ({VJ['ticker']})", FG, 40, "bold", alpha=ease((t - 0.15) / 0.5))
     if e.get("sub"): T(f, XR, 0.44, e["sub"], MUTED, 28, alpha=ease((t - 0.25) / 0.5))
     T(f, XR, 0.30, "محتوى تعليمي وليس توصية استثمارية", BLUE, 28, "bold", alpha=ease((t - 0.35) / 0.5))
-    return with_logo(to_arr(f), LGB, x=80, y=40)
+    a = with_logo(to_arr(f), LGB, x=80, y=40)
+    if FOTO: PH.paste(a, FOTO, 80, 600, 500, 260, fs=16)
+    return a
 
 
 def s_puntos(i, e, t):

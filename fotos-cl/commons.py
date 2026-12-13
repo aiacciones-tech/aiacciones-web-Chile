@@ -2,14 +2,23 @@
 # (fotos-chile.yml): el contenedor de Claude no llega a Wikimedia.
 #   python3 commons.py buscar <pedido.json> <salida>   pedido {"buscar": {"<ticker>": ["consulta", ...]}} -> candidatos.json + miniaturas
 #   python3 commons.py bajar  <pedido.json> <salida>   pedido {"bajar": {"<ticker>": "File:Nombre.jpg"}} -> <ticker>.jpg (1280 px) + creditos.json
-import json, os, re, sys, time, urllib.parse, urllib.request
+import json, os, re, sys, time, urllib.error, urllib.parse, urllib.request
 API = "https://commons.wikimedia.org/w/api.php"
 UA = "aiacciones-fotos/1.0 (GitHub Actions)"
 OK = re.compile(r"^(CC0( [0-9.]+)?|CC BY(-SA)? [0-9.]+( [a-z]+)?|Public domain|PD.*)$", re.I)
 
+def abrir(url, timeout=40):
+    # Wikimedia limita a los runners de GitHub (HTTP 429): reintenta con espera creciente (o la que pida Retry-After).
+    for i in range(6):
+        try:
+            return urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": UA}), timeout=timeout).read()
+        except urllib.error.HTTPError as e:
+            if e.code not in (429, 500, 502, 503, 504) or i == 5: raise
+            w = int(e.headers.get("Retry-After") or 0) or 15 * 2 ** i; print("HTTP", e.code, "espero", w, "s"); time.sleep(min(w, 120))
+
 def get(params):
-    url = API + "?" + urllib.parse.urlencode({**params, "format": "json", "formatversion": 2})
-    return json.loads(urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": UA}), timeout=40).read())
+    url = API + "?" + urllib.parse.urlencode({**params, "format": "json", "formatversion": 2, "maxlag": 5})
+    return json.loads(abrir(url))
 
 def limpio(html):
     return re.sub(r"\s+", " ", re.sub(r"<[^>]+>", "", html or "")).strip()
@@ -23,7 +32,7 @@ def info(p):
 
 def bajar_url(url, dest):
     with open(dest, "wb") as f:
-        f.write(urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": UA}), timeout=60).read())
+        f.write(abrir(url, 60))
 
 def buscar(P, out):
     res = {}
@@ -32,6 +41,7 @@ def buscar(P, out):
         for q in qs:
             d = get({"action": "query", "generator": "search", "gsrsearch": q + " filetype:bitmap", "gsrnamespace": 6, "gsrlimit": 8,
                      "prop": "imageinfo", "iiprop": "url|extmetadata|size", "iiurlwidth": 480})
+            time.sleep(1)
             for p in sorted(d.get("query", {}).get("pages", []), key=lambda p: p.get("index", 99)):
                 if p["title"] in vistos: continue
                 vistos.add(p["title"]); c = info(p)
@@ -39,7 +49,7 @@ def buscar(P, out):
                 c["n"] = f"{t}-{len(res[t]) + 1}"
                 try: bajar_url(c["thumb"], os.path.join(out, c["n"] + ".jpg"))
                 except Exception as e: print("miniatura", c["titulo"], e); continue
-                res[t].append(c); time.sleep(0.3)
+                res[t].append(c); time.sleep(1)
     json.dump(res, open(os.path.join(out, "candidatos.json"), "w"), ensure_ascii=False, indent=1)
 
 def bajar(P, out):
@@ -48,7 +58,7 @@ def bajar(P, out):
         d = get({"action": "query", "titles": titulo, "prop": "imageinfo", "iiprop": "url|extmetadata|size", "iiurlwidth": 1280})
         c = info(d["query"]["pages"][0])
         if not c["libre"]: print("licencia no libre, se omite:", titulo, c["licencia"]); continue
-        bajar_url(c["thumb"], os.path.join(out, t + ".jpg")); c.pop("thumb"); cred[t] = c; time.sleep(0.3)
+        bajar_url(c["thumb"], os.path.join(out, t + ".jpg")); c.pop("thumb"); cred[t] = c; time.sleep(1)
     json.dump(cred, open(os.path.join(out, "creditos.json"), "w"), ensure_ascii=False, indent=1)
 
 if __name__ == "__main__":

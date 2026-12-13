@@ -44,6 +44,18 @@ Formato pedido por Daniel el 22-nov-2026. Estas instrucciones prevalecen sobre e
 6. Publicar **entre las 18:00 y las 20:00 de Madrid**: `SCRATCH=<scratch> bash espana/semanal/encolar_cal.sh <carpeta>`
    (sube al momento, público; comprueba el límite de ~10 subidas/24 h). Deja el ID en `<carpeta>/ids.txt`.
 
+## Variante «Dividendos de la semana» (cuando se hace)
+- Se hizo el 6-dic-2026 en lugar del calendario (semana sin resultados españoles), con el visto bueno de Daniel. Mismo horario,
+  formato y redes que el calendario. Plantilla: `/mnt/project-files/espana/semanal/2026-12-07-dividendos/calendario.json`
+  (claves `kicker`, `etiqueta`, `cifras` por empresa, `cierre_tit`, `cierre_sub`). Render con `make_short_cal.py` y publicación con
+  `encolar_div.sh` (en lugar de `encolar_cal.sh`); `meta-short.json` y los posts se escriben a mano, como aquella vez.
+- **Foto de la empresa (Daniel, 13-dic-2026, de ahora en adelante):** cada escena de empresa lleva una foto de esa empresa.
+  Pon `"foto": "<TICKER>"` en cada empresa de `calendario.json`; `make_short_cal.py` la pinta detrás del día y el nombre, con el
+  crédito (autor y licencia) en pantalla, y deja `fotos-creditos.txt`, que `encolar_div.sh` añade a la descripción de YouTube.
+  Solo fotos de Wikimedia Commons con licencia libre (CC0, dominio público, CC BY, CC BY-SA) de la biblioteca `fotos-es/`
+  (ver `fotos-es/README.md`). Si una empresa no tiene foto libre que la muestre claramente, su escena va sin foto (el script avisa).
+  Nunca fotos de bancos de imágenes, prensa o webs de las empresas.
+
 ## Redes
 - YouTube Short (`youtube-espana.yml`), X con enlace, LinkedIn con el Short como vídeo (regla permanente del 8-nov-2026:
   3-4 datos clave + conclusión, «Vídeo elaborado por AI Acciones España (@AIAccionesEspaña)», enlace al canal),

@@ -35,6 +35,9 @@ LISTAS = [
      "Die Quartalszahlen der größten US-Unternehmen verständlich erklärt: Umsatz, Gewinn, Marge, Cashflow und Prognose."),
     ("calendario", r"^calendario-", "Quartalszahlen-Kalender der Woche | US-Aktien",
      "Jeden Sonntag: Wann legen die großen US-Unternehmen in dieser Woche ihre Zahlen vor – mit deutscher Uhrzeit."),
+    ("dividenden", r"^dividenden-", "Dividenden der Woche | US-Aktien und Index-ETFs",
+     "Jeden Sonntag: Welche Dividenden zahlen Apple, Microsoft, Alphabet & Co. und die ETFs auf S&P 500, Nasdaq 100, Dow Jones und Russell 2000 "
+     "in dieser Woche – mit Ex-Tag, Zahltag und Betrag auch in Euro. Keine Anlageberatung."),
 ]
 
 
