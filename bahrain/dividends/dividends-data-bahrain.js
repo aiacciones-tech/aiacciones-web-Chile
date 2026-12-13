@@ -7,9 +7,12 @@ const fs = require("fs");
 const URL = "https://bahrainbourse.com/en/Quotes%20and%20Market/Stocks/Pages/DividendsDistributionSummary.aspx";
 (async () => {
   const out = process.argv[2] || "dividends-bahrain.json", N = +(process.argv[3] || 3);
-  const b = await chromium.launch(); const p = await b.newPage();
-  await p.goto(URL, { waitUntil: "networkidle", timeout: 90000 });
-  await p.waitForSelector("table.dyn-table", { timeout: 60000 });
+  const b = await chromium.launch();
+  const p = await (await b.newContext({ userAgent: "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36", locale: "en-US" })).newPage();
+  const r = await p.goto(URL, { waitUntil: "domcontentloaded", timeout: 90000 });
+  console.log("HTTP", r && r.status(), await p.title());
+  try { await p.waitForSelector("table.dyn-table", { timeout: 90000 }); }
+  catch (e) { console.error("no table:", await p.title(), (await p.content()).slice(0, 600)); throw e; }
   const periods = await p.evaluate(() => { const s = [...document.querySelectorAll("select")].find(x => [...x.options].some(o => /\d{4} Q\d/.test(o.text)));
     return s ? [...s.options].map(o => o.value) : []; });
   const res = { source: URL, fetched_utc: new Date().toISOString(), periods: {} };
