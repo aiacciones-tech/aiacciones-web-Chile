@@ -25,6 +25,14 @@ Con la **cifra clave al inicio** y sin empezar por la fecha ni por «تقويم�
 son los que más se ven). Plantilla: «[empresa principal] [cifra clave] [día] | تقويم النتائج [semana] #Shorts», p. ej.
 «برودكوم 34.9 مليار$ متوقعة الأربعاء | تقويم النتائج 7-11 ديسمبر #Shorts». `gen_meta.py` lo comprueba.
 
+## Foto de la empresa (Daniel, 13-dic-2026, permanente)
+Cada escena de empresa (y el gancho, con la empresa principal) lleva `"foto": "<TICKER>"` (ticker sin mercado: `AVGO`, `EMAAR`, `FAB`).
+La foto sale de la biblioteca común del canal `eau/fotos/` (`foto(ticker, w, h)`, `credito_ar(ticker)`; la mantiene el hilo del vídeo diario):
+solo Wikimedia Commons con licencia libre (CC0, dominio público, CC BY, CC BY-SA), con el crédito del autor en pantalla (debajo de la foto)
+y en la descripción (`gen_meta.py`). Si el ticker no está en la biblioteca, añádelo en ella (pasos de `fotos-cl/README.md`, con un id
+que empiece por `eau-`); si no hay una foto libre y clara de la empresa, la escena sale sin foto. Nunca fotos de prensa, bancos de imágenes
+o webs sin licencia explícita.
+
 ## Enlace de afiliado en la descripción (Daniel, 11-dic-2026)
 `gen_meta.py` añade a la descripción de YouTube la landing del canal `https://aiacciones.es/uae/?utm_source=youtube&utm_medium=descripcion&utm_campaign=herramientas`
 con el aviso de que es un enlace de afiliado (ver `eau/landing/README.md`). En el vídeo solo se nombra TradingView o Stock Analysis si el dato
