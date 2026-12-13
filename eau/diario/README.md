@@ -67,6 +67,16 @@ largos casi todos se van en los primeros 30 s, la búsqueda trae un 7 % y hay ~1
   `https://aiacciones.es/uae/?utm_source=youtube&utm_medium=descripcion&utm_campaign=herramientas` con aviso de afiliado (`HERR_LINEA` en
   `comun.py`). TradingView solo se nombra como fuente de los datos y nunca en tono de recomendación.
 
+## Foto de la empresa (Daniel, 13-dic-2026, permanente)
+Cada vez que el vídeo habla de una empresa concreta sale una foto de ella, de la biblioteca común `eau/fotos/` (solo Wikimedia Commons con
+licencia libre; ver `eau/fotos/README.md`). Sin foto libre en la biblioteca, la escena sale igual, sin foto.
+- Short «سهم اليوم» (siempre) y Short del día cuando una escena `cifra` trata de una empresa: `"foto": "<TICKER>"` en esa escena (sin `barras`).
+  También vale en la escena `titulo` con un solo índice o cifra (la usa la serie fundamental): la foto ocupa el hueco del segundo.
+  La foto va entre la cifra y la nota, con el crédito debajo.
+- Vídeo largo: `video.json` → `noticias.foto` = ticker de la empresa de la noticia principal (p. ej. la del «سهم اليوم»); va a la izquierda de las noticias.
+- `gen_meta.py` añade a cada descripción la línea «📷 صورة <TICKER>: autor، licencia… <ficha de Commons>» de las fotos que salen en esa pieza.
+- Si la empresa del día no está en la biblioteca, búscala y añádela antes de renderizar (pasos en `eau/fotos/README.md`).
+
 ## Campaña de comentarios y suscripción (hasta el 22-nov-2026)
 Daniel (8-nov-2026): durante dos semanas cada video y Short pide un comentario para mejorar el canal e invita a suscribirse.
 Va solo (constantes `CTA_*` de `comun.py`): se añade a la voz del cierre del video y del Short, a la pantalla final y al principio de la descripción

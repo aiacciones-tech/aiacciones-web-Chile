@@ -12,6 +12,7 @@ from zoneinfo import ZoneInfo
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 from comun import *
 from tecnico import calc, accion, INDICE, INDICE_CORTO, MESES, DIAS, TZ, fecha_ar
+sys.path.insert(0, os.path.join(HERE, "..", "fotos")); import fotos  # noqa: E402  (foto libre de la empresa, Daniel 13-dic-2026)
 DIR = os.path.abspath(sys.argv[1]); PREVIEW = len(sys.argv) > 2 and sys.argv[2] == "preview"
 W, H, FPS = 1920, 1080, 30
 AUD = os.environ.get("AUD", "aud")
@@ -258,7 +259,9 @@ def s_accion(i, t):
         ax2.bar(np.arange(m), np.nan_to_num(vol[:m]), color=[TEAL if c[j] >= o[j] else NEG for j in range(m)], alpha=0.75, width=0.7)
         ax2.set_xlim(-1, n); ax2.set_xticks([]); ax2.set_yticks([])
         T(f, 0.47, 0.75, "شموع يومية لآخر 3 أشهر وحجم التداول", MUTED, 17)
-    return to_arr(f)
+    arr = to_arr(f)  # foto libre de la empresa entre el gráfico y los datos (sin foto en nabd/fotos/, la escena queda igual)
+    fotos.poner_foto(arr, J.get("foto") or a["ticker"], 962, 290, 280, 175, alpha=e, fs=12, r=14)
+    return arr
 
 
 def fecha_vela_(t): return dt.datetime.fromtimestamp(t, dt.timezone.utc).date()
