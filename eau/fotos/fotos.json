@@ -166,5 +166,32 @@
   "licencia": "CC BY-SA 4.0",
   "pagina": "https://commons.wikimedia.org/wiki/File:Adobe_World_Headquarters.jpg",
   "y": 0.5
+ },
+ "DTC": {
+  "archivo": "img/dtc.jpg",
+  "titulo": "File:Dubai taxi camry.jpg",
+  "autor": "Shahroozporia",
+  "licencia": "CC BY-SA 3.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Dubai_taxi_camry.jpg",
+  "y": 0.5,
+  "que": "سيارة أجرة من تاكسي دبي"
+ },
+ "TECOM": {
+  "archivo": "img/tecom.jpg",
+  "titulo": "File:Dubai Internet City Sign.jpg",
+  "autor": "Nowitscorrect",
+  "licencia": "CC BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Dubai_Internet_City_Sign.jpg",
+  "y": 0.5,
+  "que": "مدينة دبي للإنترنت (تيكوم)"
+ },
+ "AGILITY": {
+  "archivo": "img/agility.jpg",
+  "titulo": "File:Agility Logistics in Hannover, Germany.jpg",
+  "autor": "Gerd Fahrenhorst",
+  "licencia": "CC BY 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Agility_Logistics_in_Hannover,_Germany.jpg",
+  "y": 0.5,
+  "que": "مبنى أجيليتي للخدمات اللوجستية"
  }
 }

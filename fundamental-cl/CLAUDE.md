@@ -23,6 +23,7 @@ se corrige el «Próximo capítulo» del capítulo anterior solo si aún no se p
 - Bancos: no hay «costo de ventas»; los ingresos son el margen de intereses + comisiones + otros.
 - Voz: números en palabras (dos mil ciento doce millones); en pantalla, formato chileno (2.112,0). Repite en una frase el capítulo anterior
   y anuncia el siguiente con su fecha.
+- **Foto de la empresa** (Daniel, 13-dic-2026, permanente; `fotos-cl/README.md`): `"foto": "<TICKER>"` en video.json la pone en la portada con su crédito, y meta_capitulo.py añade el crédito a las descripciones; en short.json, `"foto"` en una escena `cifra` sin `barras` (y sin `nota`). Si la empresa no está en `fotos-cl/fotos.json`, búscala con `fotos-cl/pedir.sh` (solo Wikimedia con licencia libre); sin foto libre, el capítulo sale sin foto. CCU ya está (cap. 2).
 - Todo lleva enlace a aiacciones.cl y al canal (reglas de Daniel); LinkedIn = el Short como video, con resumen y mención de AIAcciones Chile.
 - Descripciones con la línea de herramientas con UTM (Daniel, 6-dic-2026; lo pone meta_capitulo.py). En la narración, una frase breve tipo «Las cifras del gráfico salen de TradingView» donde sea verdad (ver herramientas-yt/mencion-herramientas.md; solo TradingView o Stock Analysis, nunca como recomendación).
   La campaña de comentarios (`diario/campana.py`, hasta el 22-nov-2026) se decide por la fecha `publicar` del capítulo: ya no aplica a la serie.
