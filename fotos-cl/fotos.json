@@ -1,1 +1,82 @@
-{}
+{
+ "SK": {
+  "archivo": "img/sk.jpg",
+  "titulo": "File:Edificio Sigdo Koppers, Las Condes, Santiago 20230813.jpg",
+  "autor": "Carlos Figueroa Rojas",
+  "licencia": "CC BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Edificio_Sigdo_Koppers,_Las_Condes,_Santiago_20230813.jpg",
+  "y": 0.55
+ },
+ "IAM": {
+  "archivo": "img/iam.jpg",
+  "titulo": "File:Biofactoría Gran Santiago.jpg",
+  "autor": "Valebe",
+  "licencia": "CC BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Biofactor%C3%ADa_Gran_Santiago.jpg",
+  "y": 0.5
+ },
+ "AGUAS-A": {
+  "archivo": "img/aguas-a.jpg",
+  "titulo": "File:Edificio Corporativo de Aguas Andinas, Santiago 20230327.jpg",
+  "autor": "Carlos Figueroa Rojas",
+  "licencia": "CC BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Edificio_Corporativo_de_Aguas_Andinas,_Santiago_20230327.jpg",
+  "y": 0.45
+ },
+ "NTGCLGAS": {
+  "archivo": "img/ntgclgas.jpg",
+  "titulo": "File:Oficina Metrogas.jpg",
+  "autor": "Rjcastillo",
+  "licencia": "CC BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Oficina_Metrogas.jpg",
+  "y": 0.5
+ },
+ "SMSAAM": {
+  "archivo": "img/smsaam.jpg",
+  "titulo": "File:Edificio SAAM, Valparaíso 20200207 44.jpg",
+  "autor": "Carlos Figueroa",
+  "licencia": "CC BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Edificio_SAAM,_Valpara%C3%ADso_20200207_44.jpg",
+  "y": 0.4
+ },
+ "COLBUN": {
+  "archivo": "img/colbun.jpg",
+  "titulo": "File:Lago Colbún desde camino a Paso Pehuenche.jpg",
+  "autor": "Xarucoponce",
+  "licencia": "CC BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Lago_Colb%C3%BAn_desde_camino_a_Paso_Pehuenche.jpg",
+  "y": 0.5
+ },
+ "ANDINA-B": {
+  "archivo": "img/andina-b.jpg",
+  "titulo": "File:Coca Cola Zero 02.jpg",
+  "autor": "Jorge Barrios",
+  "licencia": "Public domain",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Coca_Cola_Zero_02.jpg",
+  "y": 0.45
+ },
+ "QUINENCO": {
+  "archivo": "img/quinenco.jpg",
+  "titulo": "File:Logo Quiñenco.png",
+  "autor": "Wikimedia Commons",
+  "licencia": "Public domain",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Logo_Qui%C3%B1enco.png",
+  "y": 0.5
+ },
+ "AGUAS-B": {
+  "archivo": "img/aguas-a.jpg",
+  "titulo": "File:Edificio Corporativo de Aguas Andinas, Santiago 20230327.jpg",
+  "autor": "Carlos Figueroa Rojas",
+  "licencia": "CC BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Edificio_Corporativo_de_Aguas_Andinas,_Santiago_20230327.jpg",
+  "y": 0.45
+ },
+ "ANDINA-A": {
+  "archivo": "img/andina-b.jpg",
+  "titulo": "File:Coca Cola Zero 02.jpg",
+  "autor": "Jorge Barrios",
+  "licencia": "Public domain",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Coca_Cola_Zero_02.jpg",
+  "y": 0.45
+ }
+}
