@@ -110,3 +110,6 @@
 - **UAE Stocks & Dividends (@UAEDividends, canal inglés `uaeen/`), Short semanal «UAE Dividends This Week» (pedido de Daniel del 13-dic-2026):** domingos
   12:00-14:00 EAU, automático y sin revisión; pagos de DFM y ADX de lunes a viernes, anuncios nuevos y lo pagado la semana anterior, presentado por Oliver.
   Lee `uaeen/dividendos/README.md` antes de cada episodio. Foto de la empresa en todos los vídeos del canal: `uaeen/fotos/README.md`.
+- **AI Stocks UAE, Short semanal «توزيعات الأسبوع» (dividendos de la semana, `eau/dividendos/`, pedido de Daniel del 13-dic-2026):** domingos 12:00-14:00 EAU,
+  automático; sin dividendos verificados en dos fuentes, no se publica. Lee `eau/dividendos/README.md`. Fotos libres de las empresas de ADX/DFM: módulo
+  compartido `eau/fotos/` (lo pueden usar todos los generadores de EAU).

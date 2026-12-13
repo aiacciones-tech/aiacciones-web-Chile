@@ -1,0 +1,41 @@
+# Fotos de empresas de ADX y DFM para los videos de @AIStocksUAE (Daniel, 13-dic-2026: cada video de acciones lleva una foto de la empresa).
+# Se lanza cuando eau/fotos/pedir.sh sube eau/fotos/pedidos/<id>.json a una rama claude/**. Solo Wikimedia Commons con licencia libre
+# (la búsqueda y la descarga las hace fotos-cl/commons.py, el script de Chile, por eau/fotos/commons_eau.py). Deja <id>/ en la rama fotos-eau-res (un solo commit
+# sin historial; carpetas de más de 15 días se borran).
+name: Fotos de empresas (EAU)
+on:
+  push:
+    branches: ["claude/**"]
+    paths: ["eau/fotos/pedidos/*.json"]
+permissions:
+  contents: write
+concurrency:
+  group: fotos-eau
+  cancel-in-progress: false
+jobs:
+  fotos:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - name: Buscar o bajar
+        run: |
+          mkdir -p /tmp/res && cd /tmp/res && git init -q -b fotos-eau-res
+          git remote add origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
+          if git fetch -q --depth 1 origin fotos-eau-res 2>/dev/null; then git read-tree FETCH_HEAD && git checkout-index -a; fi
+          find /tmp/res -mindepth 1 -maxdepth 1 -type d ! -name .git -mtime +15 -exec rm -rf {} + || true
+          cd "$GITHUB_WORKSPACE"
+          # solo los pedidos que cambian en este push
+          for p in $(git diff --name-only HEAD~1 HEAD -- 'eau/fotos/pedidos/*.json' 2>/dev/null || ls eau/fotos/pedidos/*.json); do
+            [ -f "$p" ] || continue
+            id=$(basename "$p" .json); modo=$(python3 -c "import json,sys;print(json.load(open(sys.argv[1]))['modo'])" "$p")
+            echo "pedido $id ($modo)"; rm -rf "/tmp/res/$id"; python3 eau/fotos/commons_eau.py "$modo" "$p" "/tmp/res/$id"
+            sha1sum "$p" | cut -c1-16 > "/tmp/res/$id/pedido.sha"
+          done
+      - name: Subir a la rama fotos-eau-res
+        run: |
+          cd /tmp/res && git add -A
+          git diff --cached --quiet && { echo "sin pedidos nuevos"; exit 0; }
+          git -c user.name="aiacciones-bot" -c user.email="aiacciones-bot@users.noreply.github.com" commit -qm "Fotos EAU (${{ github.ref_name }})"
+          for i in 1 2 3 4; do git push -qf origin HEAD:fotos-eau-res && break; sleep $((i*5)); done
