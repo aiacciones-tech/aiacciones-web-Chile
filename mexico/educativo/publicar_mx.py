@@ -127,6 +127,12 @@ def lista(D, out):
 
 def redes(D, out):
     VJ = json.load(open(f"{D}/video.json")); B = VJ["base"]; R = json.load(open(f"{out}/ids.json"))
+    t = token("YT_MX_REFRESH_TOKEN")
+    for k in ("video", "short"):
+        it = jget(f"{API}/videos?part=status&id={R[k]}", t).get("items", [])
+        priv = it[0]["status"]["privacyStatus"] if it else "no existe"
+        print(k, R[k], priv)
+        if priv != "public": sys.exit(f"{k} {R[k]} aún no es público ({priv}): no se publica en redes")
     if not R.get("comentario"):
         try:
             tc = token("YT_MX_COMENTARIOS_REFRESH_TOKEN")
