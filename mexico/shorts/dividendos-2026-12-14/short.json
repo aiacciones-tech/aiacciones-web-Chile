@@ -1,0 +1,146 @@
+{
+ "plantilla": "dividendos",
+ "formato": "short",
+ "semana": "14 al 18 de diciembre de 2026",
+ "rango": "14-18 DIC",
+ "out": "short.mp4",
+ "voz": "es-MX-JorgeNeural",
+ "rate": "+5%",
+ "fuente": "Montos y fechas: avisos de las emisoras a la BMV, Investing.com\nMéxico, dividendosmx.com y prensa financiera (13-dic-2026).",
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "frase": "Esta semana paga",
+   "top": "Cemex",
+   "n_mas": 2,
+   "foto": "CEMEX",
+   "voz": "Soy Mateo, presentador con IA de AI Acciones México. Esta semana paga dividendos Cemex… y dos empresas más de la Bolsa Mexicana."
+  },
+  {
+   "tipo": "pago",
+   "dia": "miércoles 16",
+   "nombre": "Cemex",
+   "ticker": "CEMEX CPO · IPC",
+   "foto": "CEMEX",
+   "montos": [
+    {
+     "lab": "3.ª exhibición",
+     "v": "US$0.003117"
+    }
+   ],
+   "nota": "Monto estimado en dólares, se paga en pesos",
+   "limite": "lun 14 dic",
+   "pago": "mié 16 dic",
+   "src": "aviso de Cemex a la BMV (8-dic), Revista Flow, Futu",
+   "voz": "El miércoles paga Cemex la tercera parte de su dividendo: unos tres milésimos de dólar por CPO, que se pagan en pesos. Para recibirlo, hay que tener la acción al cierre del lunes catorce."
+  },
+  {
+   "tipo": "pago",
+   "dia": "viernes 18",
+   "nombre": "Grupo Carso",
+   "ticker": "GCARSO A1 · IPC",
+   "foto": "GCARSO",
+   "montos": [
+    {
+     "lab": "En efectivo",
+     "v": "$0.75"
+    }
+   ],
+   "nota": "Dueña de Sanborns y Condumex",
+   "limite": "mié 16 dic",
+   "pago": "vie 18 dic",
+   "src": "Investing.com México (3-dic), dividendosmx.com",
+   "voz": "El viernes paga Grupo Carso, la dueña de Sanborns: setenta y cinco centavos por acción. Hay que tenerla al cierre del miércoles dieciséis."
+  },
+  {
+   "tipo": "pago",
+   "dia": "viernes 18",
+   "nombre": "Chedraui",
+   "ticker": "CHDRAUI B · IPC",
+   "foto": "CHDRAUI",
+   "montos": [
+    {
+     "lab": "En efectivo",
+     "v": "$0.6497"
+    }
+   ],
+   "nota": "Supermercados en México y Estados Unidos",
+   "limite": "mié 16 dic",
+   "pago": "vie 18 dic",
+   "src": "Investing.com México (3-dic), dividendosmx.com",
+   "voz": "El mismo viernes, Chedraui: casi sesenta y cinco centavos por acción, con las mismas fechas."
+  },
+  {
+   "tipo": "lista",
+   "titulo": "Ya anunciados",
+   "sub": "Pagos de las próximas semanas",
+   "items": [
+    {
+     "nombre": "ASUR",
+     "det": "En efectivo · compra hasta 21 dic · pago 23 dic",
+     "monto": "$10.00",
+     "foto": "ASUR"
+    }
+   ],
+   "src": "Investing.com México, dividendosmx.com, ingresopasivo.mx",
+   "voz": "Ya anunciado para después: ASUR, el operador del aeropuerto de Cancún, paga diez pesos por acción el miércoles veintitrés."
+  },
+  {
+   "tipo": "lista",
+   "titulo": "Ya pagaron",
+   "sub": "Semana del 7 al 11 de diciembre",
+   "items": [
+    {
+     "nombre": "Coca-Cola FEMSA",
+     "det": "KOF UBL · pagó el martes 8 dic",
+     "monto": "$1.935",
+     "foto": "KOF"
+    },
+    {
+     "nombre": "Walmex",
+     "det": "WALMEX · pagó el miércoles 9 dic",
+     "monto": "$0.58",
+     "foto": "WALMEX"
+    }
+   ],
+   "src": "Investing.com México (3-dic), dividendosmx.com",
+   "voz": "Y la semana pasada pagaron Coca-Cola FEMSA, casi un peso con noventa y cuatro centavos, y Walmex, cincuenta y ocho centavos por acción."
+  },
+  {
+   "tipo": "fin",
+   "voz": "Son datos, no recomendación. Sigue el canal para ver los dividendos de cada semana."
+  }
+ ],
+ "youtube": {
+  "privacy": "public",
+  "title": "Dividendos de la semana en la Bolsa Mexicana: Cemex, Carso y Chedraui (14-18 dic) #Shorts",
+  "description": "Dividendos de la Bolsa Mexicana, semana del 14 al 18 de diciembre de 2026:\n\nEsta semana pagan\n• Cemex (CEMEX CPO): 3.ª exhibición, US$0.003117 por CPO (monto estimado, se paga en pesos al tipo de cambio de Banxico del 14-dic). Hay que tener la acción al cierre del lunes 14; pago el miércoles 16.\n• Grupo Carso (GCARSO A1): $0.75 por acción. Excupón el jueves 17; pago el viernes 18.\n• Chedraui (CHDRAUI B): $0.6497 por acción. Excupón el jueves 17; pago el viernes 18.\n\nYa anunciado\n• ASUR (ASUR B): $10.00 por acción, pago el miércoles 23 de diciembre.\n\nYa pagaron (semana del 7 al 11 de diciembre)\n• Coca-Cola FEMSA (KOF UBL): $1.935 por acción, el 8 de diciembre.\n• Walmex (WALMEX): $0.58 por acción, el 9 de diciembre.\n\nMontos brutos por acción. Solo incluimos datos que coinciden en al menos dos fuentes: avisos de las emisoras a la BMV, Investing.com México (3-dic-2026), Revista Flow, Futu, dividendosmx.com e ingresopasivo.mx.\n\nFotos (Wikimedia Commons, licencias libres):\n• CEMEX: «Cemex Cement Conveyor Truck.jpg», Dan Davison, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Cemex_Cement_Conveyor_Truck.jpg\n• GCARSO: «Sanborns Plaza Río Tijuana, Paseo de los Héroes 10130, 22010 Tijuana, Baja California.jpg», Keizers, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Sanborns_Plaza_R%C3%ADo_Tijuana,_Paseo_de_los_H%C3%A9roes_10130,_22010_Tijuana,_Baja_California.jpg\n• CHDRAUI: «Super Chedraui Isla Mujeres.jpg», Larry D. Moore, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Super_Chedraui_Isla_Mujeres.jpg\n• ASUR: «Cancún International Airport 2024a.jpg», Antony-22, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Canc%C3%BAn_International_Airport_2024a.jpg\n• KOF: «Coca Cola-FEMSA CDMX -i---i- (29950751183).jpg», Gobierno CDMX, CC0, https://commons.wikimedia.org/wiki/File:Coca_Cola-FEMSA_CDMX_-i---i-_(29950751183).jpg\n• WALMEX: «Bodega Aurrera en Aguascalientes.JPG», Kalificado, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Bodega_Aurrera_en_Aguascalientes.JPG\n\n🔧 Herramientas que usamos para seguir el mercado (enlace de afiliado: si te registras, el canal puede recibir una comisión sin costo para ti): https://aiacciones.es/mexico/?utm_source=youtube&utm_medium=descripcion&utm_campaign=herramientas\n\nPresenta Mateo, el presentador virtual de AI Acciones México: es una inteligencia artificial; su voz es sintética y los datos se revisan con las fuentes.\n\nSon datos, no recomendación de inversión. AI Acciones México no tiene posiciones en las empresas mencionadas.\n\n#Dividendos #BolsaMexicana #BMV #Cemex #Shorts",
+  "tags": [
+   "dividendos",
+   "dividendos México",
+   "Bolsa Mexicana de Valores",
+   "BMV",
+   "Cemex",
+   "Grupo Carso",
+   "Chedraui",
+   "ASUR",
+   "acciones mexicanas",
+   "AI Acciones México"
+  ]
+ },
+ "redes": {
+  "facebook": "Dividendos de la Bolsa Mexicana, semana del 14 al 18 de diciembre 💰\n\n• Cemex: US$0.003117 por CPO (3.ª exhibición, se paga en pesos) · pago mié 16\n• Grupo Carso: $0.75 · pago vie 18\n• Chedraui: $0.6497 · pago vie 18\n\nYa anunciado: ASUR, $10.00 el 23-dic.\nYa pagaron: Coca-Cola FEMSA ($1.935) y Walmex ($0.58).\n\nPresenta Mateo, presentador virtual con IA. Son datos, no recomendación.\n\n#Dividendos #BolsaMexicana #BMV #Cemex #GrupoCarso #Chedraui",
+  "instagram": "Dividendos de la Bolsa Mexicana, semana del 14 al 18 de diciembre 💰\n\n• Cemex: US$0.003117 por CPO (3.ª exhibición, se paga en pesos) · pago mié 16\n• Grupo Carso: $0.75 · pago vie 18\n• Chedraui: $0.6497 · pago vie 18\n\nYa anunciado: ASUR, $10.00 el 23-dic.\nYa pagaron: Coca-Cola FEMSA ($1.935) y Walmex ($0.58).\n\nPresenta Mateo, presentador virtual con IA. Son datos, no recomendación.\n\n#Dividendos #BolsaMexicana #BMV #Cemex #GrupoCarso #Chedraui #Inversiones\n\nShort en YouTube: @aiaccionesmexico (enlace en el perfil)",
+  "threads": "Dividendos de la Bolsa Mexicana, semana del 14 al 18 de diciembre 💰\n\n• Cemex: US$0.003117 por CPO, se paga en pesos el mié 16\n• Grupo Carso: $0.75 el vie 18\n• Chedraui: $0.6497 el vie 18\n\nYa anunciado: ASUR, $10.00 el 23-dic.\n\nShort con Mateo, presentador con IA: {youtube}\n\nSon datos, no recomendación.",
+  "telegram": "Dividendos de la Bolsa Mexicana, semana del 14 al 18 de diciembre 💰\n\n• Cemex: US$0.003117 por CPO (3.ª exhibición, se paga en pesos) · pago mié 16\n• Grupo Carso: $0.75 · pago vie 18\n• Chedraui: $0.6497 · pago vie 18\n\nYa anunciado: ASUR, $10.00 el 23-dic.\nYa pagaron: Coca-Cola FEMSA ($1.935) y Walmex ($0.58).\n\n▶️ {youtube}\n\nPresenta Mateo, presentador virtual con IA. Son datos, no recomendación."
+ },
+ "verificacion": {
+  "CEMEX": "US$0.003117/CPO, 3.ª exhibición, cupón 161, pago 16-dic, último día con derecho 14-dic: aviso a la BMV del 8-dic vía Revista Flow; Futu/moomoo: ex 15-dic US$0.03117 por ADS (=10 CPO); dividendosmx: ex 15, pago 16.",
+  "GCARSO": "$0.75, ex 17-dic, pago 18-dic: Investing.com México 3-dic-2026; dividendosmx.com; ingresopasivo.mx.",
+  "CHDRAUI": "$0.6497, ex 17-dic, pago 18-dic: Investing.com México 3-dic-2026; dividendosmx.com.",
+  "ASUR": "$10.00, ex 22-dic, pago 23-dic: Investing.com México; dividendosmx.com; ingresopasivo.mx.",
+  "KOF": "$1.935, ex 7-dic, pago 8-dic: Investing.com México; dividendosmx.com.",
+  "WALMEX": "$0.58, ex 8-dic, pago 9-dic: Investing.com México; dividendosmx.com.",
+  "fuera": "Banorte ($4.1796 el 10-dic: solo Investing), GISSA (US$0.049: una fuente), Moctezuma (sin monto), Gruma y FEMSA de enero (sin segunda fuente de 2026)."
+ }
+}

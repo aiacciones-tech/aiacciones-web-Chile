@@ -32,7 +32,12 @@ jobs:
         run: |
           case "$ID" in *[!A-Za-z0-9_-]*|"") echo "id no válido"; exit 1;; esac
           python3 mexico/shorts/voz_mx.py "mexico/shorts/$ID/short.json"
-          python3 mexico/shorts/make_short_mx.py "mexico/shorts/$ID/short.json"
+          # "plantilla": "dividendos" en short.json = Short semanal «Dividendos de la semana» (mexico/dividendos/README.md)
+          if [ "$(python3 -c "import json,sys;print(json.load(open(sys.argv[1])).get('plantilla',''))" "mexico/shorts/$ID/short.json")" = dividendos ]; then
+            python3 mexico/dividendos/make_dividendos_mx.py "mexico/shorts/$ID/short.json"
+          else
+            python3 mexico/shorts/make_short_mx.py "mexico/shorts/$ID/short.json"
+          fi
       - uses: actions/upload-artifact@v4
         with:
           name: short-${{ inputs.id }}
