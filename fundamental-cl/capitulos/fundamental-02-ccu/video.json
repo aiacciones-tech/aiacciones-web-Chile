@@ -1,0 +1,11 @@
+{
+ "base": "fundamental-02-ccu",
+ "capitulo_n": 2,
+ "simbolo": "BCS:CCU",
+ "simbolos_extra": [],
+ "documentos": [
+  {"id": "release-3t26", "url": "https://ccuinvestor.com/wp-content/uploads/2026/11/Press-Release-3T26_Final.pdf"},
+  {"id": "eeff-3t26", "url": "https://ccuinvestor.com/wp-content/uploads/2026/11/Estados_financieros_pdf90413000_202609.pdf"}
+ ],
+ "escenas": []
+}
