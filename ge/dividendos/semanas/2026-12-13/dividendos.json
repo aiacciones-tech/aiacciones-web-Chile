@@ -1,6 +1,9 @@
 {
  "fecha": "2026-12-13",
- "semana": ["2026-12-14", "2026-12-18"],
+ "semana": [
+  "2026-12-14",
+  "2026-12-18"
+ ],
  "out": "dividenden-2026-12-13-GE.mp4",
  "cabecera": "Dividenden der Woche",
  "rango": "14.–18. Dezember 2026",
@@ -8,25 +11,79 @@
  "fuente": "Quellen: Mitteilungen der Unternehmen (IR, SEC),\nState Street, iShares, Dividend Vision,\nMarket Chameleon (Stand 13.12.2026).",
  "verificacion": {
   "semana": "De las 22 acciones del canal y los ETF SPY, QQQ, DIA e IWM, del 14 al 18-dic pagan GOOGL (lun 14) e IWM (vie 18, importe aún sin fijar). MSFT, LLY, XOM y JNJ pagaron la semana anterior; AAPL, V y COST pagaron en noviembre/1-dic; WMT, JPM, ORCL, MA pagan en 2027. Revisado 13-dic 07:00 UTC.",
-  "GOOGL": {"fuentes": ["SEC 8-K ex. 99.1 Alphabet Q3 2026 (29-oct): 0,22 $ clase A, B y C, pago 14-dic-2026, registro 7-dic-2026", "pluang.com: 0,22 $, pago 14-dic, registro 7-dic"]},
-  "IWM": {"fuentes": ["dividendvision.com: ex 15-dic-2026, pago 18-dic-2026 (calendario del emisor), importe sin declarar; anterior 0,75 $ (ex 15-sep, pago 18-sep)", "marketchameleon.com: ex y registro 15-dic, pago 18-dic; último 0,7504 $ (15-sep / 18-sep)"]},
-  "LLY": {"fuentes": ["SEC 8-K Eli Lilly 7-dic-2026: 1,99 $ T1 2027 (+15 % sobre 1,73 $), registro 12-feb-2027, pago 10-mar-2027", "heygotrade.com: 1,99 $, +15 %, registro 12-feb, pago 10-mar-2027"]},
-  "AVGO": {"fuentes": ["SEC 8-K Broadcom 9-dic-2026: 0,72 $, registro 21-dic, pago 31-dic-2026", "fourweekmba.com: sube 11 % a 0,72 $ (antes 0,65 $), pago 31-dic, registro 21-dic"]},
-  "META": {"fuentes": ["Nota de Meta (IR) 3-dic-2026: 0,525 $, registro 14-dic, pago 22-dic-2026", "briefs.co: 0,525 $, registro 14-dic, pago 22-dic-2026"]},
-  "NVDA": {"fuentes": ["Nota de NVIDIA T3 FY2027 (IR): 0,25 $, registro 2-dic, pago 23-dic-2026", "Benzinga (copia de la nota): 0,25 $, registro 2-dic, pago 23-dic-2026"]},
-  "SPY": {"fuentes": ["State Street, calendario de distribuciones SPDR 2026: SPY ex y registro 18-dic-2026, pago 29-ene-2027", "dividendvision.com: ex 18-dic-2026, pago 29-ene-2027, importe sin declarar; último 1,88883 $ (ex 18-sep)"]},
-  "JNJ": {"fuentes": ["Nota de J&J 13-oct-2026: 1,34 $, registro 24-nov, pago 8-dic-2026", "investingnews.com: 1,34 $, pago 8-dic, registro 24-nov"]},
-  "MSFT": {"fuentes": ["Nota de Microsoft 15-sep-2026: 0,98 $, registro y ex 19-nov, pago 10-dic-2026", "placera.se (misma nota): 0,98 $, pago 10-dic-2026"]},
-  "XOM": {"fuentes": ["ExxonMobil, resultados T3 2026 (IR): 1,07 $, registro 16-nov, pago 10-dic-2026", "boereport.com: 1,07 $, pago 10-dic-2026, registro 16-nov"]},
+  "GOOGL": {
+   "fuentes": [
+    "SEC 8-K ex. 99.1 Alphabet Q3 2026 (29-oct): 0,22 $ clase A, B y C, pago 14-dic-2026, registro 7-dic-2026",
+    "pluang.com: 0,22 $, pago 14-dic, registro 7-dic"
+   ]
+  },
+  "IWM": {
+   "fuentes": [
+    "dividendvision.com: ex 15-dic-2026, pago 18-dic-2026 (calendario del emisor), importe sin declarar; anterior 0,75 $ (ex 15-sep, pago 18-sep)",
+    "marketchameleon.com: ex y registro 15-dic, pago 18-dic; último 0,7504 $ (15-sep / 18-sep)"
+   ]
+  },
+  "LLY": {
+   "fuentes": [
+    "SEC 8-K Eli Lilly 7-dic-2026: 1,99 $ T1 2027 (+15 % sobre 1,73 $), registro 12-feb-2027, pago 10-mar-2027",
+    "heygotrade.com: 1,99 $, +15 %, registro 12-feb, pago 10-mar-2027"
+   ]
+  },
+  "AVGO": {
+   "fuentes": [
+    "SEC 8-K Broadcom 9-dic-2026: 0,72 $, registro 21-dic, pago 31-dic-2026",
+    "fourweekmba.com: sube 11 % a 0,72 $ (antes 0,65 $), pago 31-dic, registro 21-dic"
+   ]
+  },
+  "META": {
+   "fuentes": [
+    "Nota de Meta (IR) 3-dic-2026: 0,525 $, registro 14-dic, pago 22-dic-2026",
+    "briefs.co: 0,525 $, registro 14-dic, pago 22-dic-2026"
+   ]
+  },
+  "NVDA": {
+   "fuentes": [
+    "Nota de NVIDIA T3 FY2027 (IR): 0,25 $, registro 2-dic, pago 23-dic-2026",
+    "Benzinga (copia de la nota): 0,25 $, registro 2-dic, pago 23-dic-2026"
+   ]
+  },
+  "SPY": {
+   "fuentes": [
+    "State Street, calendario de distribuciones SPDR 2026: SPY ex y registro 18-dic-2026, pago 29-ene-2027",
+    "dividendvision.com: ex 18-dic-2026, pago 29-ene-2027, importe sin declarar; último 1,88883 $ (ex 18-sep)"
+   ]
+  },
+  "JNJ": {
+   "fuentes": [
+    "Nota de J&J 13-oct-2026: 1,34 $, registro 24-nov, pago 8-dic-2026",
+    "investingnews.com: 1,34 $, pago 8-dic, registro 24-nov"
+   ]
+  },
+  "MSFT": {
+   "fuentes": [
+    "Nota de Microsoft 15-sep-2026: 0,98 $, registro y ex 19-nov, pago 10-dic-2026",
+    "placera.se (misma nota): 0,98 $, pago 10-dic-2026"
+   ]
+  },
+  "XOM": {
+   "fuentes": [
+    "ExxonMobil, resultados T3 2026 (IR): 1,07 $, registro 16-nov, pago 10-dic-2026",
+    "boereport.com: 1,07 $, pago 10-dic-2026, registro 16-nov"
+   ]
+  },
   "LLY-T4": "Pagado 10-dic: 1,73 $ (nota de Lilly 26-oct-2026 en investor.lilly.com y finviz: registro 13-nov, pago 10-dic). Va en la fila de LLY de «Letzte Woche»."
  },
  "escenas": [
   {
    "tipo": "gancho",
    "titulo": "Alphabet zahlt,\nIWM schüttet aus",
-   "lista": ["Alphabet · Montag", "ETF IWM · Freitag", "Eli Lilly erhöht um 15 %"],
+   "lista": [
+    "Alphabet · Montag",
+    "ETF IWM · Freitag",
+    "Eli Lilly erhöht um 15 %"
+   ],
    "foto": "GOOGL",
-   "voz": "Dividenden der Woche: Alphabet zahlt am Montag, der Small-Cap-ETF IWM schüttet am Freitag aus, und Eli Lilly erhöht um 15 Prozent."
+   "voz": "Dividenden der Woche: Alphabet zahlt, der ETF IWM schüttet aus, und Eli Lilly erhöht um 15 Prozent."
   },
   {
    "tipo": "pago",
@@ -40,7 +97,7 @@
    "zahltag": "Zahltag: Mo., 14. Dezember",
    "stichtag": "Stichtag war der 7. Dezember",
    "dia_corto": "Mo., 14.12.",
-   "voz": "Montag, 14. Dezember: Alphabet zahlt 22 Cent je Aktie, die Quartalsdividende. Stichtag war der 7. Dezember."
+   "voz": "Montag: Alphabet zahlt 22 Cent je Aktie, die Quartalsdividende. Stichtag war der 7. Dezember."
   },
   {
    "tipo": "pago",
@@ -56,38 +113,93 @@
    "nota": "Zuletzt 0,75 $ (≈ 0,70 €) im September.",
    "dia_corto": "Fr., 18.12.",
    "corto": "ETF IWM",
-   "voz": "Freitag, 18. Dezember: Ausschüttung beim ETF auf den Russell 2000, Ex-Tag ist Dienstag. Den Betrag legt der Anbieter kurz vorher fest, zuletzt 75 Cent."
+   "voz": "Freitag: Ausschüttung beim Russell-2000-ETF IWM, Ex-Tag ist Dienstag. Der Betrag kommt kurz vorher, zuletzt 75 Cent."
   },
   {
    "tipo": "lista",
    "titulo": "Neu angekündigt",
    "sub": "Erhöhungen der letzten Woche",
    "filas": [
-    {"nombre": "Eli Lilly", "ticker": "LLY", "foto": "LLY", "betrag": "1,99 $", "extra": "+15 %", "detalle": "≈ 1,85 € · Zahltag 10. März 2027"},
-    {"nombre": "Broadcom", "ticker": "AVGO", "foto": "AVGO", "betrag": "0,72 $", "extra": "+11 %", "detalle": "≈ 0,67 € · Zahltag 31. Dezember"}
+    {
+     "nombre": "Eli Lilly",
+     "ticker": "LLY",
+     "foto": "LLY",
+     "betrag": "1,99 $",
+     "extra": "+15 %",
+     "detalle": "≈ 1,85 € · Zahltag 10. März 2027"
+    },
+    {
+     "nombre": "Broadcom",
+     "ticker": "AVGO",
+     "foto": "AVGO",
+     "betrag": "0,72 $",
+     "extra": "+11 %",
+     "detalle": "≈ 0,67 € · Zahltag 31. Dezember"
+    }
    ],
-   "voz": "Neu angekündigt: Eli Lilly erhöht auf 1,99 Dollar je Quartal, Broadcom auf 72 Cent, zahlbar zu Silvester."
+   "voz": "Neu angekündigt: Lilly erhöht auf 1,99 Dollar, Broadcom auf 72 Cent."
   },
   {
    "tipo": "lista",
    "titulo": "Demnächst fällig",
    "sub": "Bereits festgelegt",
    "filas": [
-    {"nombre": "Meta", "ticker": "META", "foto": "META", "betrag": "0,525 $", "detalle": "≈ 0,49 € · Zahltag 22. Dezember"},
-    {"nombre": "Nvidia", "ticker": "NVDA", "foto": "NVDA", "betrag": "0,25 $", "detalle": "≈ 0,23 € · Zahltag 23. Dezember"},
-    {"nombre": "SPDR S&P 500 ETF", "ticker": "SPY", "betrag": "Ex-Tag 18.12.", "detalle": "Zahltag 29. Januar · Betrag folgt"}
+    {
+     "nombre": "Meta",
+     "ticker": "META",
+     "foto": "META",
+     "betrag": "0,525 $",
+     "detalle": "≈ 0,49 € · Zahltag 22. Dezember"
+    },
+    {
+     "nombre": "Nvidia",
+     "ticker": "NVDA",
+     "foto": "NVDA",
+     "betrag": "0,25 $",
+     "detalle": "≈ 0,23 € · Zahltag 23. Dezember"
+    },
+    {
+     "nombre": "SPDR S&P 500 ETF",
+     "ticker": "SPY",
+     "betrag": "Ex-Tag 18.12.",
+     "detalle": "Zahltag 29. Januar · Betrag folgt"
+    }
    ],
-   "voz": "Bald fällig: Meta am 22. und Nvidia am 23. Dezember. Beim S&P-500-ETF SPY ist Freitag Ex-Tag."
+   "voz": "Bald fällig: Meta am 22., Nvidia am 23. Dezember. Bei SPY ist Freitag Ex-Tag."
   },
   {
    "tipo": "lista",
    "titulo": "Letzte Woche gezahlt",
    "sub": "7.–11. Dezember",
    "filas": [
-    {"nombre": "Johnson & Johnson", "ticker": "JNJ", "foto": "JNJ", "betrag": "1,34 $", "detalle": "≈ 1,24 € · 8. Dezember"},
-    {"nombre": "Microsoft", "ticker": "MSFT", "foto": "MSFT", "betrag": "0,98 $", "detalle": "≈ 0,91 € · 10. Dezember"},
-    {"nombre": "Eli Lilly", "ticker": "LLY", "foto": "LLY", "betrag": "1,73 $", "detalle": "≈ 1,60 € · 10. Dezember"},
-    {"nombre": "ExxonMobil", "ticker": "XOM", "foto": "XOM", "betrag": "1,07 $", "detalle": "≈ 0,99 € · 10. Dezember"}
+    {
+     "nombre": "Johnson & Johnson",
+     "ticker": "JNJ",
+     "foto": "JNJ",
+     "betrag": "1,34 $",
+     "detalle": "≈ 1,24 € · 8. Dezember"
+    },
+    {
+     "nombre": "Microsoft",
+     "ticker": "MSFT",
+     "foto": "MSFT",
+     "betrag": "0,98 $",
+     "detalle": "≈ 0,91 € · 10. Dezember"
+    },
+    {
+     "nombre": "Eli Lilly",
+     "ticker": "LLY",
+     "foto": "LLY",
+     "betrag": "1,73 $",
+     "detalle": "≈ 1,60 € · 10. Dezember"
+    },
+    {
+     "nombre": "ExxonMobil",
+     "ticker": "XOM",
+     "foto": "XOM",
+     "betrag": "1,07 $",
+     "detalle": "≈ 0,99 € · 10. Dezember"
+    }
    ],
    "voz": "Letzte Woche gezahlt: Johnson & Johnson, Microsoft, Eli Lilly und ExxonMobil."
   },
