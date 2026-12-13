@@ -162,7 +162,12 @@
    "nombre_completo": "علم",
    "latino": "Elm",
    "busqueda": "سهم علم",
-   "hechos": []
+   "hechos": [
+    {
+     "fecha": "2026-12-13",
+     "youtube": "qREk3nmMAAw"
+    }
+   ]
   },
   {
    "id": "sab",
