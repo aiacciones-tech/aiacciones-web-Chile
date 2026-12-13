@@ -94,3 +94,6 @@
   antes de cada episodio: prevalece sobre el texto de su tarea programada.
 - **Nabd Wall Street, foto de la empresa en cada vídeo de acciones (13-dic-2026, Daniel, permanente):** solo Wikimedia Commons con licencia libre y
   crédito del autor; sin foto libre, la escena va sin foto. Biblioteca y pasos en `nabd/fotos/README.md` (workflow `fotos-Nabd.yml`, no el de Chile).
+- **Wall Street auf Deutsch, Short semanal «Dividenden der Woche» (domingos 12:00-14:00 Berlín, automático, `ge/dividendos/`, Daniel 13-dic-2026):**
+  dividendos de las 22 acciones del canal y de los ETF SPY, QQQ, DIA e IWM. Lee `ge/dividendos/CLAUDE.md` antes de cada edición. Desde el mismo día,
+  cada vídeo de acciones del canal alemán lleva una foto libre de la empresa (Wikimedia, con crédito): biblioteca y pasos en `ge/fotos/README.md`.

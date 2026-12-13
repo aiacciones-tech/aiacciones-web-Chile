@@ -3,6 +3,8 @@ uso: python3 meta_calendario.py <carpeta de la semana>
 Escribe meta-youtube-calendario-<fecha>-GE.json y post-{tiktok,instagram,threads,telegram}-calendario-<fecha>-GE.txt.
 Todos llevan «Keine Anlageberatung. Nur zu Informationszwecken.» y el aviso de IA (Reglamento de IA de la UE, art. 50)."""
 import json, os, sys
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "fotos"))
+import fotos   # crédito de las fotos de Wikimedia (Daniel, 13-dic-2026)
 
 CANAL = "https://www.youtube.com/channel/UC23KiHTq_lULliZwAM3dEpA"
 AVISO = "Keine Anlageberatung. Nur zu Informationszwecken."
@@ -40,7 +42,8 @@ def main():
     lineas = "\n".join("• " + linea(e) for e in emp)
     desc = (f"{intro}\n{lineas}\n\nKonsens = Durchschnitt der Analystenschätzungen. Termine können sich ändern. "
             f"US-Börsenschluss: 16 Uhr New York = 22 Uhr deutscher Zeit.\n{fuentes}\n"
-            f"{AVISO} Keine Kauf- oder Verkaufsempfehlung. {KI}\n{HERRAMIENTAS}\nKanal abonnieren: {CANAL}\n#Shorts {hashtags}")
+            + (fotos.creditos_desc([e.get("foto", e["ticker"]) for e in emp]) + "\n" if fotos.creditos_desc([e.get("foto", e["ticker"]) for e in emp]) else "")
+            + f"{AVISO} Keine Kauf- oder Verkaufsempfehlung. {KI}\n{HERRAMIENTAS}\nKanal abonnieren: {CANAL}\n#Shorts {hashtags}")
     json.dump({"title": titulo, "description": desc[:5000], "tags": tags, "privacy": "public", "language": "de", "categoryId": "27"},
               open(os.path.join(d, f"meta-youtube-calendario-{F}-GE.json"), "w"), ensure_ascii=False, indent=1)
     social = f"📅 {intro}\n{lineas}\n\nFolge dem Kanal für die Analyse jeder Zahlenvorlage.\n🤖 {KI}\n{AVISO}\n{hashtags}"
