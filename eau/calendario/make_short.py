@@ -11,7 +11,7 @@ from comun import *
 import comun
 from voz_textos import clave
 # Foto de la empresa (Daniel, 13-dic-2026: cada vídeo de acciones lleva una foto de la empresa, solo licencia libre y con crédito).
-# Biblioteca común del canal en eau/fotos/ (fotos.py: foto(ticker, w, h) -> array RGB o None; credito_ar(ticker) -> texto o "").
+# Biblioteca común del canal en eau/fotos/ (fotos.py: foto(ticker, w, h) -> array RGB o None; credito(ticker) -> crédito en latín o "").
 # Clave = campo "foto" de la escena (ticker sin mercado). Sin biblioteca o sin foto, la escena sale igual, sin foto.
 try:
     sys.path.insert(0, os.path.join(HERE, "..", "fotos")); import fotos as _fotos
@@ -42,13 +42,13 @@ def banda(f, t, a, y0, y1):
     if px is None: return ""
     ax = f.add_axes([0, y0, 1, y1 - y0]); ax.axis("off"); ax.imshow(px, aspect="auto", alpha=a)
     g = np.zeros((px.shape[0], 1, 4)); g[:, :, :3] = [int(BG[i:i + 2], 16) / 255 for i in (1, 3, 5)]
-    n = px.shape[0]; g[:, 0, 3] = np.concatenate([np.linspace(0.75, 0.45, n // 2), np.linspace(0.45, 1.0, n - n // 2)])
+    n = px.shape[0]; g[:, 0, 3] = np.concatenate([np.linspace(0.8, 0.55, n // 2), np.linspace(0.55, 1.0, n - n // 2)])
     ax.imshow(g, aspect="auto", extent=(0, px.shape[1], n, 0))
-    return _fotos.credito_ar(t) if hasattr(_fotos, "credito_ar") else ""
+    return _fotos.credito(t)
 
 
 def pie(f, c, a, y):
-    if c: T(f, 0.12, y, c, MUTED, 18, ha="left", alpha=a)
+    if c: L(f, 0.12, y, c, MUTED, 17, "normal", ha="left", alpha=a)
 
 
 def top(f, e):

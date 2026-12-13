@@ -18,7 +18,7 @@ except Exception:
 try:
     sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "fotos")); import fotos as _fotos
     _sj = json.load(open(f"{D}/short.json")); _ts = list(dict.fromkeys(e["foto"] for e in _sj["escenas"] if e.get("foto")))
-    creditos = [c for c in (_fotos.credito_ar(t) for t in _ts) if c]
+    creditos = [c for c in _fotos.creditos_desc(_ts).splitlines() if c.strip()] if _ts else []
 except Exception:
     creditos = []
 w = lambda n, s: open(f"{D}/{n}-{F}-UAE.txt", "w").write(s.strip() + "\n")
