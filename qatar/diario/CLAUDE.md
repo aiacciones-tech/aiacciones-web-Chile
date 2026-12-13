@@ -73,3 +73,7 @@ Informe del 11-dic: 952 vistas (+132%), pero la duración media bajó a 12 s.
   de subidas), (2) una acción líquida con noticia publicada ese día, (3) `accion_dia` (el mayor movimiento). Di en el gancho por qué es
   interesante («+3.28% في يوم تراجع فيه 34 سهمًا»), como el de Al Meera (183 vistas, el mejor «سهم اليوم» de la semana).
 - Los Shorts con récord en el título («6 جلسات متتالية لأول مرة منذ يوليو 2025», «أعلى إغلاق منذ يونيو») fueron los mejores: busca siempre el récord o la racha del día.
+
+- **Foto de la empresa (Daniel, 13-dic-2026, permanente):** toda escena que hable de una empresa concreta lleva `"foto": "<TICKER>"` (biblioteca `qatar/fotos/fotos.json`, solo Wikimedia Commons con licencia libre y crédito; el renderizador la pone con `fotos.aplicar` y el generador de textos añade los créditos a la descripción). Si la empresa no tiene foto libre, búscala con `qatar/fotos/pedir.sh` (ver `qatar/fotos/README.md`); si no hay ninguna clara, la escena va sin foto.
+
+- **«سهم اليوم»:** `"foto"` con el ticker en la escena `titulo` y en las escenas de esa acción de `short-accion.json`. El Short del día y el vídeo semanal hablan del índice: sin foto, salvo una escena dedicada a una sola empresa.

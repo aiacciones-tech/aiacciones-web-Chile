@@ -6,6 +6,7 @@
 import os, sys, json, datetime as dt, numpy as np
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 from comun_leccion import *
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "fotos")); import fotos  # foto de la empresa (Daniel, 13-dic-2026)
 import campana
 from tecnico import MESES
 
@@ -125,6 +126,6 @@ if __name__ == "__main__":
     durs = [0.1 + len(a) / sr + 0.45 for a, _, _, _ in VV]; durs[-1] += 1.0
     if sum(durs) > MAXDUR: sys.exit(f"Short de {sum(durs):.1f} s: acorta la locución (máx. {MAXDUR} s)")
     leads = [0.1] * len(ESC)
-    times, t0 = render([lambda t, e=e: TIPOS[e["tipo"]](e, t) for e in ESC], durs, ([v[0] for v in VV], leads), sr, W, H, FPS, OUT,
+    times, t0 = render([lambda t, e=e: fotos.aplicar(TIPOS[e["tipo"]](e, t), e, t) for e in ESC], durs, ([v[0] for v in VV], leads), sr, W, H, FPS, OUT,
                        os.path.join(AUD, "sh-silent.mp4"), os.path.join(AUD, "sh.wav"), overlay=overlay([v[2] for v in VV], leads))
     print("listo short", round(t0, 1), "s | voz:", VV[0][3], OUT)

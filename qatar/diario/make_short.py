@@ -7,6 +7,7 @@
 import os, sys, json, numpy as np
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 from comun import *
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "fotos")); import fotos  # foto de la empresa (Daniel, 13-dic-2026)
 W, H, FPS = 1080, 1920, 30
 AUD = os.environ.get("AUD", "aud")
 MAXDUR = 30.0  # Daniel, 12-dic-2026: Shorts de 25-30 s (la duración media era 12 s); short.json "max_dur" lo cambia solo si hace falta
@@ -95,7 +96,7 @@ def s_fin(e, t):
 
 
 RX = {"titulo": s_titulo, "cifra": s_cifra, "kpis": s_kpis, "fin": s_fin}
-def frame(e, t): return RX[e["tipo"]](e, t)
+def frame(e, t): return fotos.aplicar(RX[e["tipo"]](e, t), e, t)  # "foto": ticker de qatar/fotos/fotos.json
 
 
 if __name__ == "__main__":

@@ -86,3 +86,8 @@
   chilenas de lunes a viernes, los ya anunciados y los pagados la semana anterior; voz Lorenzo, 45-60 s. Lee `dividendos-cl/README.md` antes de cada episodio.
 - **AIAcciones Chile, foto de la empresa en cada video de acciones (13-dic-2026, Daniel, permanente):** si se habla de una empresa, sale una foto
   de ella. Solo Wikimedia Commons con licencia libre y crédito en pantalla; sin foto libre, el video sale sin foto. Biblioteca y pasos en `fotos-cl/README.md`.
+- **Qatar AI Stocks, Short semanal «توزيعات الأسبوع» (dividendos de la semana, `qatar/dividendos/`, pedido de Daniel del 13-dic-2026):** domingos 12:00-14:00 Doha,
+  automático y sin revisión; solo acciones de la QSE (índice QE primero) con datos en dos fuentes; sin dividendos en la semana, no se publica.
+  Lee `qatar/dividendos/CLAUDE.md` antes de cada edición: prevalece sobre el texto de su tarea programada.
+- **Qatar AI Stocks, foto de la empresa en cada vídeo de acciones (13-dic-2026, Daniel, permanente):** biblioteca y pasos en `qatar/fotos/README.md`
+  (solo Wikimedia Commons con licencia libre y crédito; sin foto libre, sin foto). Qatar usa su propio workflow `fotos-qatar.yml`.

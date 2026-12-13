@@ -62,7 +62,14 @@ def _font(px):
     return _FONT
 
 
-def aplicar(arr, e, t=1.0, opacidad=0.62):
+def _media(m, r):
+    """Media de m en una ventana cuadrada de lado 2r+1 (sumas acumuladas)."""
+    p = np.pad(m, r + 1, mode="edge"); c = p.cumsum(0).cumsum(1); k = 2 * r + 1
+    h, w = m.shape
+    return (c[k:k + h, k:k + w] - c[:h, k:k + w] - c[k:k + h, :w] + c[:h, :w]) / (k * k)
+
+
+def aplicar(arr, e, t=1.0, opacidad=0.8):
     """Devuelve el fotograma con la foto de e["foto"] detrás del contenido (si la hay). arr: (H, W, 3) uint8."""
     tk = e.get("foto") if isinstance(e, dict) else None
     if not tk or not hay(tk): return arr
@@ -73,9 +80,11 @@ def aplicar(arr, e, t=1.0, opacidad=0.62):
     if px is None: return arr
     bg = np.array(BG, np.float32)
     reg = arr[Y0:Y1, X0:X1].astype(np.float32)
-    ph = px.astype(np.float32) * 0.58 + bg * 0.42  # oscurecida hacia el granate de la marca: el texto blanco/dorado se sigue leyendo
+    ph = px.astype(np.float32) * 0.66 + bg * 0.34  # oscurecida hacia el granate de la marca: el texto blanco/dorado se sigue leyendo
     # Solo donde el píxel es fondo (o casi): texto, barras y gráficos no se tocan.
     m = np.clip(1.0 - np.abs(reg - bg).max(axis=2) / 38.0, 0, 1)
+    # ...y solo en zonas amplias de fondo: un texto oscuro (color del fondo) sobre una franja dorada no se rellena con la foto.
+    m = m * np.clip((_media(m, max(9, W // 36)) - 0.55) / 0.3, 0, 1)
     # Fundido en los bordes de la caja (más largo abajo / hacia el centro)
     h, w = m.shape
     fy = np.ones(h); fx = np.ones(w)
@@ -93,8 +102,10 @@ def aplicar(arr, e, t=1.0, opacidad=0.62):
     c = credito(tk)
     if c:
         im = Image.fromarray(out); dr = ImageDraw.Draw(im); f = _font(max(15, W // 60))
-        tx = X0 + int(0.03 * W) if X0 == 0 else X1 - int(0.03 * W) - int(dr.textlength(c, font=f))
-        ty = Y0 + int((Y1 - Y0) * 0.62) if H > W else Y1 - int(0.05 * H)
+        if H > W:  # vertical: arriba a la derecha, bajo la zona de búsqueda de Shorts y sobre la cabecera (no tapa texto)
+            tx = W - int(0.05 * W) - int(dr.textlength(c, font=f)); ty = int(0.088 * H)
+        else:  # horizontal: abajo, dentro de la caja
+            tx = X0 + int(0.02 * W) if X0 == 0 else X1 - int(0.02 * W) - int(dr.textlength(c, font=f)); ty = Y1 - int(0.05 * H)
         col = tuple(int(v) for v in (190 * a / opacidad + 28 * (1 - a / opacidad),) * 3)
         dr.text((tx, ty), c, font=f, fill=col, stroke_width=2, stroke_fill=BG)
         out = np.asarray(im).copy()
