@@ -36,5 +36,6 @@ jobs:
       - name: Subir a la rama fotos-eau-res
         run: |
           cd /tmp/res && git add -A
+          git diff --cached --quiet && { echo "sin pedidos nuevos"; exit 0; }
           git -c user.name="aiacciones-bot" -c user.email="aiacciones-bot@users.noreply.github.com" commit -qm "Fotos EAU (${{ github.ref_name }})"
           for i in 1 2 3 4; do git push -qf origin HEAD:fotos-eau-res && break; sleep $((i*5)); done
