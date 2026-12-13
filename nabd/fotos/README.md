@@ -7,8 +7,8 @@ de bancos de imágenes, prensa o webs de las empresas.
 
 ## Piezas
 - `fotos.json` + `img/`: biblioteca `{"<TICKER>": {"archivo", "titulo", "autor", "licencia", "pagina", "y"}}` (`y` 0-1 = encuadre vertical).
-  Hoy (13-dic-2026): AAPL, AMZN, AVGO, BRK, COST, GOOGL, JNJ, JPM, LLY, META, MSFT, NFLX, NVDA, SPCX, TSLA, V, WMT, XOM.
-  Sin foto libre clara: ORCL, PLTR, MA, ANT (vuelve a buscar de vez en cuando con otras consultas).
+  Hoy (13-dic-2026): AAPL, AMZN, AVGO, BRK, COST, GOOGL, JNJ, JPM, LLY, META, MSFT, NFLX, NVDA, ORCL, SPCX, TSLA, V, WMT, XOM.
+  ORCL desde el 13-dic (sede de Markham, CC0). Sin foto libre clara: PLTR, MA, ANT (vuelve a buscar de vez en cuando con otras consultas).
 - `fotos.py`: `foto()`, `tiene()`, `credito()`, `creditos_desc(tickers)` (bloque «📷 الصور» para la descripción) y
   `poner_foto(arr, ticker, x, y, w, h, alpha)` (pega con esquinas redondeadas y el crédito debajo). GOOG → GOOGL, BRK.B → BRK.
 - Lo usan: `nabd/dividendos/` (cada escena), `nabd/calendario/` (fondo de cada empresa), `nabd/serie20/make_episodio.py` (portada),

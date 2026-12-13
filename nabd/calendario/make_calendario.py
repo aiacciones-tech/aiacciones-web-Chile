@@ -72,7 +72,9 @@ def s_gancho(e, t):
         if len(EM) > 1: T(f, XR, 0.47, ("وسهم آخر" if len(EM) == 2 else f"و{len(EM) - 1} أسهم أخرى") + " من قائمتنا", FG, 40, "bold", alpha=b)
         y0, lab = 0.40, "بالترتيب الزمني:"
     else:
-        T(f, XR, 0.60, "لا نتائج من قائمتنا هذا الأسبوع", FG, 46, "bold", alpha=b)
+        a0, b0 = S["semana"]
+        una = any(x.get("fecha_et") and a0 <= x["fecha_et"] <= b0 for x in EM)  # 1 de la lista esa semana: no decir «لا نتائج»
+        T(f, XR, 0.60, "سهم واحد فقط هذا الأسبوع" if una else "لا نتائج من قائمتنا هذا الأسبوع", FG, 46, "bold", alpha=b)
         if S.get("nota_semana"): T(f, XR, 0.57, S["nota_semana"], MUTED, 28, alpha=b, va="top", linespacing=1.5, ancho=56)
         y0, lab = 0.49, "المواعيد القادمة بالترتيب الزمني:"
     if len(EM) > 4: return with_logo(to_arr(f), LG, x=90, y=150)  # más de 4: sin lista (no cabe; cada una tiene su escena)
@@ -95,7 +97,7 @@ def s_empresa(e, t):
     f = fig(W, H); n = [x for x in S["escenas"] if x["tipo"] == "empresa"].index(e) + 1; tot = sum(1 for x in S["escenas"] if x["tipo"] == "empresa")
     top(f, n); a = ease(t / 0.4); b = ease((t - 0.15) / 0.4); c = ease((t - 0.3) / 0.4)
     T(f, XR, 0.765, f"{n}/{tot} · {e.get('periodo', '')}", MUTED, 32, "bold", alpha=a)
-    T(f, XR, 0.69, e["nombre"], FG, 96, "bold", alpha=a)
+    T(f, XR, 0.69, e["nombre"], FG, min(96, int(880 / max(len(e["nombre"]), 1))), "bold", alpha=a)  # nombres largos: más pequeño (no pisa el ticker)
     f.text(0.10, 0.695, e["ticker"], color=GOLD, fontsize=70, weight="bold", ha="left", alpha=a)
     dia, riad = momento(e)
     f.patches.append(plt.Rectangle((0, 0.585), 1.0, 0.065, transform=f.transFigure, color=GOLD, alpha=b, figure=f))
