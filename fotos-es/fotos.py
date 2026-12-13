@@ -22,5 +22,12 @@ def foto(t, w, h):
 def credito(t):
     e = lib().get(t)
     if not e: return ""
-    a = e.get("autor") or "Wikimedia Commons"
-    return f"Foto: {a[:40]}, {e['licencia']} (Wikimedia Commons)"
+    a = (e.get("autor") or "Wikimedia Commons").split(" from ")[0]
+    a = a if len(a) <= 32 else a[:31] + "…"
+    return f"Foto: {a} · {e['licencia']} · Wikimedia Commons"
+def credito_largo(t):
+    # Línea para la descripción de YouTube: obra, autor, licencia y página de Commons.
+    e = lib().get(t)
+    if not e: return ""
+    a = e.get("autor") or "autor en Wikimedia Commons"
+    return f"{e['titulo'].replace('File:', '')}, de {a} ({e['licencia']}), {e['pagina']}"

@@ -6,9 +6,12 @@ import subprocess, os, sys, wave, json, numpy as np, matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from matplotlib.patches import FancyBboxPatch
+import matplotlib.patheffects as pe
 import imageio_ffmpeg
 from PIL import Image
 plt.rcParams['text.parse_math'] = False
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "fotos-es"))
+import fotos  # foto libre de la empresa en el Short «Dividendos de la semana» (Daniel, 13-dic-2026)
 
 W, H, FPS = 1080, 1920, 30
 BG = "#0B1E3A"; FG = "#FFFFFF"; MUTED = "#9FB3CC"; ACC = "#2FB7A3"; ACC2 = "#4C8DF0"; NEG = "#F2A541"; DIM = "#3A5378"; CARD = "#12294B"
@@ -38,7 +41,7 @@ def box(f, x, y, w, h, c, a=1.0):
 
 def s_gancho(e, t):
     f = fig(); a = ease(t / 0.4)
-    f.text(0.07, 0.735, "CALENDARIO DE RESULTADOS", color=ACC, fontsize=38, weight="bold", alpha=a)
+    f.text(0.07, 0.735, S.get("kicker", "CALENDARIO DE RESULTADOS"), color=ACC, fontsize=38, weight="bold", alpha=a)
     f.text(0.07, 0.665, S["rango"], color=FG, fontsize=88, weight="bold", alpha=a)
     f.text(0.07, 0.630, S["semana_txt"], color=ACC2, fontsize=34, weight="bold", alpha=a)
     b = ease((t - 0.15) / 0.4)
@@ -50,22 +53,40 @@ def s_gancho(e, t):
     return with_logo(to_arr(f), LGB, y=150)
 
 
+def banda(f, t, a, y0=0.455, y1=0.765):
+    # Foto de la empresa a todo lo ancho detrás del día y el nombre, oscurecida y fundida con el fondo abajo para que el texto
+    # se lea. Clave "foto" de la escena = ticker de fotos-es/fotos.json. Sin foto libre, nada (la escena sale como siempre).
+    px = fotos.foto(t, W, int(round((y1 - y0) * H))) if t else None
+    if px is None: return False
+    ax = f.add_axes([0, y0, 1, y1 - y0]); ax.axis("off"); ax.imshow(px, aspect="auto", alpha=a)
+    # Velo del color del fondo: opaco a la izquierda (donde va el texto) y casi transparente a la derecha, con los bordes de
+    # arriba y abajo fundidos con el fondo.
+    h, w = px.shape[:2]; xs = np.linspace(0, 1, w)[None, :]; ys = np.linspace(0, 1, h)[:, None]
+    hor = np.clip(0.88 - 0.75 * np.clip((xs - 0.25) / 0.6, 0, 1), 0, 1)
+    ver = np.clip(np.maximum(1 - ys / 0.18, (ys - 0.80) / 0.20), 0, 1)
+    g = np.zeros((h, w, 4)); g[:, :, :3] = [int(BG[i:i + 2], 16) / 255 for i in (1, 3, 5)]; g[:, :, 3] = np.maximum(hor, ver)
+    ax.imshow(g, aspect="auto", extent=(0, w, h, 0))
+    return True
+
+
 def s_empresa(e, t):
     f = fig(); n = e["n"]; tot = len(S["empresas"])
-    f.text(0.07, 0.79, f"RESULTADOS · {S['rango']}", color=ACC, fontsize=30, weight="bold")
+    hay_foto = banda(f, e.get("foto"), ease(t / 0.35))
+    f.text(0.07, 0.79, f"{S.get('etiqueta', 'RESULTADOS')} · {S['rango']}", color=ACC, fontsize=30, weight="bold")
     for i in range(tot):
         f.patches.append(plt.Rectangle((0.07 + i * (0.86 / tot), 0.772), 0.86 / tot - 0.012, 0.006, transform=f.transFigure,
                                        color=ACC if i < n else DIM, figure=f))
     a = ease(t / 0.35)
     box(f, 0.07, 0.675, 0.86, 0.075, ACC, a)
     f.text(0.10, 0.712, e["dia_largo"].upper(), color=BG, fontsize=46, weight="bold", va="center", alpha=a)
-    f.text(0.07, 0.640, e["hora"], color=ACC, fontsize=36, weight="bold", va="center", alpha=a)
+    SOM = [pe.withStroke(linewidth=6, foreground=BG)] if hay_foto else None  # contorno para leer el texto sobre la foto
+    f.text(0.07, 0.640, e["hora"], color=ACC, fontsize=36, weight="bold", va="center", alpha=a, path_effects=SOM)
     b = ease((t - 0.1) / 0.4)
     nombre = e["nombre"]; fs = 84 if len(nombre) <= 14 else (68 if len(nombre) <= 18 else 56)
-    f.text(0.07, 0.565, nombre, color=FG, fontsize=fs, weight="bold", alpha=b)
-    f.text(0.07, 0.530, f"{e['ticker']} · {e['bolsa']}", color=ACC2, fontsize=36, weight="bold", alpha=b)
-    if e.get("periodo"): f.text(0.07, 0.497, e["periodo"], color=MUTED, fontsize=30, alpha=b)
-    kp = [k for k in (("BPA esperado", e.get("bpa")), ("Beneficio neto esperado", e.get("beneficio")), ("Ebitda esperado", e.get("ebitda")),
+    f.text(0.07, 0.565, nombre, color=FG, fontsize=fs, weight="bold", alpha=b, path_effects=SOM)
+    f.text(0.07, 0.530, f"{e['ticker']} · {e['bolsa']}", color=ACC2, fontsize=36, weight="bold", alpha=b, path_effects=SOM)
+    if e.get("periodo"): f.text(0.07, 0.497, e["periodo"], color=MUTED if not hay_foto else FG, fontsize=30, alpha=b, path_effects=SOM)
+    kp = [tuple(c) for c in e["cifras"]] if e.get("cifras") else [k for k in (("BPA esperado", e.get("bpa")), ("Beneficio neto esperado", e.get("beneficio")), ("Ebitda esperado", e.get("ebitda")),
                       ("Ingresos esperados", e.get("ingresos"))) if k[1]][:2]
     for i, (lab, val) in enumerate(kp):
         c = ease((t - 0.25 - i * 0.12) / 0.4); y = 0.37 - i * 0.107
@@ -78,13 +99,15 @@ def s_empresa(e, t):
         f.text(0.10, 0.40, e["sin_consenso"], color=FG, fontsize=38, weight="bold", va="center", alpha=c, linespacing=1.3)
     if e.get("nota"):
         f.text(0.07, 0.205, e["nota"], color=MUTED, fontsize=27, alpha=ease((t - 0.4) / 0.4), linespacing=1.35)
+    if hay_foto:  # crédito obligatorio (autor y licencia); la línea completa va también en la descripción
+        f.text(0.07, 0.175 if e.get("nota") else 0.235, fotos.credito(e["foto"]), color=MUTED, fontsize=19, alpha=ease(t / 0.35))
     return with_logo(to_arr(f))
 
 
 def s_fin(e, t):
     f = fig(); a = ease(t / 0.4)
-    f.text(0.07, 0.68, "Sigue el canal", color=FG, fontsize=78, weight="bold", alpha=a)
-    f.text(0.07, 0.635, "para el análisis de cada reporte", color=ACC, fontsize=44, weight="bold", alpha=a)
+    f.text(0.07, 0.68, S.get("cierre_tit", "Sigue el canal"), color=FG, fontsize=78, weight="bold", alpha=a)
+    f.text(0.07, 0.635, S.get("cierre_sub", "para el análisis de cada reporte"), color=ACC, fontsize=44, weight="bold", alpha=a)
     f.text(0.07, 0.55, "▶ YouTube @AIAccionesEspaña", color=ACC2, fontsize=44, weight="bold", alpha=ease((t - 0.15) / 0.4))
     if S["fecha"] <= CTA_HASTA:
         f.text(0.07, 0.50, "Déjanos tu comentario y suscríbete", color=FG, fontsize=40, weight="bold", alpha=ease((t - 0.25) / 0.4))
@@ -105,6 +128,13 @@ if __name__ == "__main__":
     src = os.path.abspath(sys.argv[1]); D = os.path.dirname(src)
     S = json.load(open(src)); E = escenas(S); out = os.path.join(D, S["out"]); os.makedirs(AUD, exist_ok=True)
     assert 1 <= len(S["empresas"]) <= 7, "de 1 a 7 empresas (solo españolas; Daniel, 23-nov-2026)"
+    cr = [f"• {emp['nombre']}: {fotos.credito_largo(emp['foto'])}" for emp in S["empresas"]
+          if emp.get("foto") and fotos.foto(emp["foto"], 8, 8) is not None]
+    sin = [emp["nombre"] for emp in S["empresas"] if S.get("kicker", "").startswith("DIVIDENDOS") and fotos.foto(emp.get("foto") or "", 8, 8) is None]
+    if sin: print("AVISO: escenas sin foto (no hay foto libre en fotos-es/fotos.json):", ", ".join(sin))
+    fc = os.path.join(D, "fotos-creditos.txt")
+    if cr: open(fc, "w").write("Fotos (Wikimedia Commons):\n" + "\n".join(cr) + "\n")
+    elif os.path.exists(fc): os.remove(fc)
     if len(sys.argv) > 2 and sys.argv[2] == "preview":
         for i, e in enumerate(E): Image.fromarray(frame(e, 1.0)).save(os.path.join(AUD, f"cal_prev_{i}.png"))
         print("preview en", AUD); sys.exit()
