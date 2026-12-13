@@ -62,7 +62,8 @@ Obligatorio desde el capítulo 4 (`make_capitulo.py` y `meta_capitulo.py` lo com
   Solo Wikimedia Commons con licencia libre (CC0, dominio público, CC BY, CC BY-SA). Si la empresa del capítulo no está, búscala con
   `bash fotos-cl/pedir.sh buscar ...` (ver `fotos-cl/README.md`), elige una foto que muestre claramente la empresa (sede, planta, flota, proyecto)
   y añádela a `eau/fotos/` en la rama del capítulo. Sin foto libre y clara, el vídeo sale sin foto (`make_capitulo.py` lo hace solo).
-- En el Short, la escena `titulo` lleva `"foto": "<TICKER>"` cuando `../diario/make_short.py` lo admita.
+- En los Shorts (A y B), la escena `titulo` (con un solo índice) o una `cifra` sin barras lleva `"foto": "<TICKER>"` si la empresa está en `eau/fotos/`
+  (`../diario/make_short.py` pinta la foto con su crédito). Además, `"sin_cta": true` y `"aviso"` propio en cada short.json de la serie.
 
 ## Pasos de cada sábado
 1. Siguiente capítulo de `plan.json` que no esté en `/mnt/project-files/aistocksuae/fundamental/`. Busca (WebSearch) el último informe oficial de la empresa
