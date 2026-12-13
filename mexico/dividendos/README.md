@@ -37,11 +37,11 @@ y el aviso «Son datos, no recomendación de inversión». `subir_short.py` marc
 
 ## Pasos (cada domingo)
 1. Trabaja en la rama `claude/dividendos-mexico` (o en main si ya está fusionada). Copia `mexico/shorts/dividendos-2026-12-14/` a
-   `mexico/shorts/dividendos-<lunes>/` y cambia `short.json` (escenas, `youtube`, `redes`, `verificacion`). Threads máx. 500 con `{youtube}`.
+   `mexico/shorts/dividendos-<lunes>/` y cambia `short.json` (escenas, `youtube`, `redes`, `verificacion`). Threads máx. 500 y SIN `{youtube}` (en Threads sale como Reel y Buffer no sustituye el marcador; solo Telegram lo sustituye).
 2. `pip install matplotlib imageio-ffmpeg numpy pillow` y `AUD=<scratch> python3 mexico/dividendos/make_dividendos_mx.py <dir>/short.json preview`; mira los PNG.
 3. Commit y push de la rama. Prueba sin subir: `gh api -X POST repos/aiacciones-tech/aiacciones-web-Chile/actions/workflows/short-mexico.yml/dispatches -f ref=<rama> -f inputs[id]=dividendos-<lunes> -f inputs[subir]=no -f inputs[redes]=no`
    (falla si pasa de 59.5 s; acorta las locuciones).
 4. Entre las 12:00 y las 14:00 de CDMX, el mismo dispatch con `subir=si` y `redes=si`: YouTube público + Reel en Facebook e Instagram,
    Threads (Buffer de México) y Telegram. Si ya son las 14:00, no se publica y se avisa a Daniel.
 5. Comprueba `mexico/shorts/dividendos-<lunes>/` en la rama `redes-mexico` (youtube.json, buffer-*.json, telegram.json) y avisa a Daniel en el hilo
-   «Publicar Short semanal de dividendos» con el enlace.
+   «Publicar Short semanal de dividendos» con el enlace (la URL del Short sale en el log del paso de YouTube).
