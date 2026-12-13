@@ -87,7 +87,7 @@ def s_pago(e, t):
     T(f, XR, 0.71, e["nombre"], FG, 84 if len(e["nombre"]) < 12 else 66, "bold", alpha=a)
     f.text(0.10, 0.715, e["ticker"], color=GOLD, fontsize=62, weight="bold", ha="left", alpha=a)
     hay = fotos.tiene(e.get("foto", ""))
-    y0 = 0.47 if hay else 0.62  # sin foto, el bloque de cifras sube
+    y0 = 0.458 if hay else 0.62  # sin foto, el bloque de cifras sube
     T(f, XR, y0 - 0.005, "التوزيع للسهم", MUTED, 30, "bold", alpha=b)
     f.text(0.10, y0 - 0.045, monto_txt(e["monto"]), color=GOLD, fontsize=104, weight="bold", ha="left", va="center", alpha=b)
     T(f, XR, y0 - 0.05, e["tipo_div"], FG, 34, "bold", alpha=b)
@@ -96,7 +96,7 @@ def s_pago(e, t):
     u = ultimo_dia(e)
     if u:
         fin = D(S["semana"][0])
-        filas.append(("آخر يوم للشراء", fecha_ar(u) + (" (انتهى)" if u < fin else ""), MUTED if u < fin else GOLD))
+        filas.append(("آخر يوم للشراء", fecha_ar(u) + (" (مضى)" if u < fin else ""), MUTED if u < fin else GOLD))
     if e.get("registro"): filas.append(("تاريخ الاستحقاق", fecha_ar(e["registro"], True, D(e["registro"]).year != D(S["semana"][0]).year), FG))
     if e.get("pago"): filas.append(("تاريخ الصرف", fecha_ar(e["pago"], True, D(e["pago"]).year != D(S["semana"][0]).year), TEAL))
     for i, (k, v, cv) in enumerate(filas):
@@ -104,7 +104,7 @@ def s_pago(e, t):
         T(f, XR, y, k, MUTED, 30, "bold", alpha=ci)
         T(f, 0.50, y, v, cv, 34, "bold", alpha=ci)
     arr = to_arr(f)
-    if hay: fotos.poner_foto(arr, e["foto"], 108, int(H * (1 - 0.665)), 864, int(H * 0.17), alpha=a)
+    if hay: fotos.poner_foto(arr, e["foto"], 108, int(H * (1 - 0.665)), 864, int(H * 0.155), alpha=a)
     return with_logo(arr, LG, x=90, y=150)
 
 
@@ -127,7 +127,7 @@ def s_lista(e, t):
     for i, r in enumerate(F):
         c = ease((t - 0.15 - i * 0.1) / 0.4); y = 0.68 - i * paso
         hay = fotos.tiene(r.get("foto", "")); xr = XR - (0.17 if hay else 0)
-        T(f, xr, y, r["nombre"], FG, 40, "bold", alpha=c)
+        T(f, xr, y, r["nombre"], FG, 40 if len(r["nombre"]) <= 12 else 32, "bold", alpha=c)
         f.text(0.10, y, r.get("derecha", r["ticker"]), color=GOLD, fontsize=38, weight="bold", ha="left", alpha=c)
         T(f, xr, y - 0.034, detalle(r), MUTED, 26 if len(detalle(r)) > 34 else 28, "bold", alpha=c)
         if hay: thumbs.append((r["foto"], y, c))

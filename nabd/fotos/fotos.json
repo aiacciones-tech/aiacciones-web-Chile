@@ -1,1 +1,146 @@
-{}
+{
+ "AAPL": {
+  "archivo": "img/aapl.jpg",
+  "titulo": "File:Aerial view of Apple Park dllu.jpg",
+  "autor": "Daniel L. Lu (user:dllu)",
+  "licencia": "CC BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Apple_Park_dllu.jpg",
+  "y": 0.5
+ },
+ "AMZN": {
+  "archivo": "img/amzn.jpg",
+  "titulo": "File:Amazon Spheres from 6th Avenue, April 2020.jpg",
+  "autor": "SounderBruce",
+  "licencia": "CC BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Amazon_Spheres_from_6th_Avenue,_April_2020.jpg",
+  "y": 0.5
+ },
+ "AVGO": {
+  "archivo": "img/avgo.jpg",
+  "titulo": "File:Cambridge Science Park Broadcom.jpg",
+  "autor": "Cmglee",
+  "licencia": "CC BY-SA 3.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Cambridge_Science_Park_Broadcom.jpg",
+  "y": 0.5
+ },
+ "BRK": {
+  "archivo": "img/brk.jpg",
+  "titulo": "File:Berkshire Hathaway Annual Meeting 2025.jpg",
+  "autor": "Good-investing",
+  "licencia": "CC0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Berkshire_Hathaway_Annual_Meeting_2025.jpg",
+  "y": 0.5
+ },
+ "COST": {
+  "archivo": "img/cost.jpg",
+  "titulo": "File:Costco Wholesale Club.jpg",
+  "autor": "Jacob Blanck",
+  "licencia": "CC BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Costco_Wholesale_Club.jpg",
+  "y": 0.5
+ },
+ "GOOGL": {
+  "archivo": "img/googl.jpg",
+  "titulo": "File:Googleplex HQ (cropped).jpg",
+  "autor": "Asoundd",
+  "licencia": "CC BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Googleplex_HQ_(cropped).jpg",
+  "y": 0.5
+ },
+ "JNJ": {
+  "archivo": "img/jnj.jpg",
+  "titulo": "File:Johnson & Johnson (J&J) (55143119004).jpg",
+  "autor": "ajay_suresh",
+  "licencia": "CC BY 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Johnson_%26_Johnson_(J%26J)_(55143119004).jpg",
+  "y": 0.5
+ },
+ "JPM": {
+  "archivo": "img/jpm.jpg",
+  "titulo": "File:270 Park Avenue (WTM by official-ly cool 100).jpg",
+  "autor": "official-ly cool",
+  "licencia": "CC BY-SA 3.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:270_Park_Avenue_(WTM_by_official-ly_cool_100).jpg",
+  "y": 0.5
+ },
+ "LLY": {
+  "archivo": "img/lly.jpg",
+  "titulo": "File:Lilly - Building 44.jpg",
+  "autor": "Paul Sableman",
+  "licencia": "CC BY 2.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Lilly_-_Building_44.jpg",
+  "y": 0.5
+ },
+ "META": {
+  "archivo": "img/meta.jpg",
+  "titulo": "File:Meta Headquarters Sign.jpg",
+  "autor": "Nokia621",
+  "licencia": "CC BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Meta_Headquarters_Sign.jpg",
+  "y": 0.55
+ },
+ "MSFT": {
+  "archivo": "img/msft.jpg",
+  "titulo": "File:Building 92 of Microsoft Redmond Campus - panoramio.jpg",
+  "autor": "Jiaqian AirplaneFan",
+  "licencia": "CC BY 3.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Building_92_of_Microsoft_Redmond_Campus_-_panoramio.jpg",
+  "y": 0.5
+ },
+ "NFLX": {
+  "archivo": "img/nflx.jpg",
+  "titulo": "File:101 Albright Way.jpg",
+  "autor": "Coolcaesar",
+  "licencia": "CC BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:101_Albright_Way.jpg",
+  "y": 0.5
+ },
+ "NVDA": {
+  "archivo": "img/nvda.jpg",
+  "titulo": "File:NVIDIA Headquarters.jpg",
+  "autor": "Coolcaesar",
+  "licencia": "CC BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:NVIDIA_Headquarters.jpg",
+  "y": 0.5
+ },
+ "SPCX": {
+  "archivo": "img/spcx.jpg",
+  "titulo": "File:Starship SN9 Launch Pad and Build Site.jpg",
+  "autor": "Jared Krahn",
+  "licencia": "CC BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Starship_SN9_Launch_Pad_and_Build_Site.jpg",
+  "y": 0.35
+ },
+ "TSLA": {
+  "archivo": "img/tsla.jpg",
+  "titulo": "File:Gigafactory Texas Building 1 June 2022.jpg",
+  "autor": "Larry D. Moore",
+  "licencia": "CC BY 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Gigafactory_Texas_Building_1_June_2022.jpg",
+  "y": 0.6
+ },
+ "V": {
+  "archivo": "img/v.jpg",
+  "titulo": "File:Visa headquarters - August 2025 - Sarah Stierch.jpg",
+  "autor": "Missvain",
+  "licencia": "CC0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Visa_headquarters_-_August_2025_-_Sarah_Stierch.jpg",
+  "y": 0.5
+ },
+ "WMT": {
+  "archivo": "img/wmt.jpg",
+  "titulo": "File:Walmart Supercenter - panoramio (10).jpg",
+  "autor": "Corey Coyle",
+  "licencia": "CC BY 3.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Walmart_Supercenter_-_panoramio_(10).jpg",
+  "y": 0.5
+ },
+ "XOM": {
+  "archivo": "img/xom.jpg",
+  "titulo": "File:An ExxonMobil gas station in Hiawassee, Georgia.jpg",
+  "autor": "Harrison Keely",
+  "licencia": "CC BY 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:An_ExxonMobil_gas_station_in_Hiawassee,_Georgia.jpg",
+  "y": 0.5
+ }
+}
