@@ -38,6 +38,7 @@ def main():
         cuerpo += "\n".join(f"• {r['nombre']} ({r['ticker']})" + (f" {r['derecha']}" if r.get("derecha") else "") + f": {M.detalle(r)}" for r in l["filas"])
     nombres = [e["nombre"] for e in PG]
     titulo = f"{M.TITULO}: {G['destacada']} تصرف، و{'، '.join(n for n in nombres if n != G['destacada'])} · {sem}"
+    if S.get("titulo"): titulo = S["titulo"]  # título con gancho escrito a mano en video.json (preferible)
     if len(titulo) > 88: titulo = f"{M.TITULO} في وول ستريت · {sem}"
     titulo += " #Shorts"; assert len(titulo) <= 100, titulo
     fuentes = S["fuentes"].replace("\n", " ")
@@ -54,7 +55,7 @@ def main():
     out = lambda n, t: open(os.path.join(B, f"{n}-{base}-Nabd.{'json' if n.startswith('meta') else 'txt'}"), "w", encoding="utf-8").write(t)
     out("meta-short", json.dumps(meta, ensure_ascii=False, indent=1))
     largo = f"{cab}\n\n{cuerpo}\n\n{AVISO}"
-    x = f"💵 {M.TITULO}: {G['destacada']} تصرف هذا الأسبوع، و" + "، ".join(n for n in nombres if n != G["destacada"]) + f"\n▶️ {{youtube}}\n{AVISO}"
+    x = f"💵 {S.get('titulo') or M.TITULO + ': ' + G['destacada'] + ' تصرف هذا الأسبوع'}\n▶️ {{youtube}}\n{AVISO}"
     if largo_x(x + "\n" + TAGS_X) <= 280: x += "\n" + TAGS_X
     assert largo_x(x) <= 280, (largo_x(x), x)
     out("post-x", x)
