@@ -9,6 +9,8 @@ import imageio_ffmpeg
 from PIL import Image
 plt.rcParams['text.parse_math'] = False
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.join(R, "fotos-cl"))
+import fotos  # foto de la empresa (Daniel, 13-dic-2026)
 
 W, H, FPS = 1080, 1920, 30
 BG = "#0B1E3A"; FG = "#FFFFFF"; MUTED = "#9FB3CC"; ACC = "#2FB7A3"; ACC2 = "#4C8DF0"; NEG = "#F2A541"; DIM = "#3A5378"; CARD = "#12294B"
@@ -33,6 +35,19 @@ def with_logo(arr, lg=LG, y=170):
 def rect(f, x, y, w, h, c, a=1.0):
     f.patches.append(plt.Rectangle((x, y), w, h, transform=f.transFigure, color=c, alpha=a, figure=f))
 
+def banda(f, t, a, y0=0.555, y1=0.855):
+    # Foto de la empresa a todo lo ancho detrás del nombre, fundida con el fondo abajo para que el texto se lea. Sin foto, nada.
+    px = fotos.foto(t, W, int(round((y1 - y0) * H))) if t else None
+    if px is None: return False
+    ax = f.add_axes([0, y0, 1, y1 - y0]); ax.axis("off"); ax.imshow(px, aspect="auto", alpha=a)
+    g = np.zeros((px.shape[0], 1, 4)); g[:, :, :3] = [int(BG[i:i + 2], 16) / 255 for i in (1, 3, 5)]
+    g[:, 0, 3] = np.concatenate([np.linspace(0.62, 0.5, px.shape[0] // 3), np.linspace(0.5, 1.0, px.shape[0] - px.shape[0] // 3)])
+    ax.imshow(g, aspect="auto", extent=(0, px.shape[1], px.shape[0], 0))
+    return True
+def pie_foto(f, t, a, y=0.245):
+    c = fotos.credito(t) if t else ""
+    if c: f.text(0.07, y, c, color=MUTED, fontsize=19, alpha=a)
+
 def cabecera(f, e):
     f.text(0.07, 0.80, f"DIVIDENDOS DE LA SEMANA · {S['rango']}", color=ACC, fontsize=28, weight="bold")
     pg = [x for x in S["escenas"] if x["tipo"] == "pago"]
@@ -42,6 +57,7 @@ def cabecera(f, e):
 
 def s_gancho(e, t):
     f = fig(); a = ease(t / 0.45); b = ease((t - 0.25) / 0.45)
+    if banda(f, e.get("foto"), a, 0.33, 0.62): pie_foto(f, e.get("foto"), a, 0.30)
     f.text(0.07, 0.72, "DIVIDENDOS DE LA SEMANA", color=ACC, fontsize=40, weight="bold", alpha=a)
     f.text(0.07, 0.675, f"Semana del {S['semana']}", color=ACC2, fontsize=34, weight="bold", alpha=a)
     f.text(0.07, 0.56, e.get("frase", "Esta semana paga"), color=FG, fontsize=54, alpha=a)
@@ -56,7 +72,8 @@ def s_gancho(e, t):
 
 def s_pago(e, t):
     # Una empresa que paga esta semana: día de pago, nombre, monto(s) por acción, tipo y fecha límite.
-    f = fig(); cabecera(f, e); a = ease(t / 0.35); b = ease((t - 0.15) / 0.4); c = ease((t - 0.3) / 0.4)
+    f = fig(); a = ease(t / 0.35); b = ease((t - 0.15) / 0.4); c = ease((t - 0.3) / 0.4)
+    banda(f, e.get("foto"), a); cabecera(f, e)
     f.text(0.07, 0.715, "PAGA EL " + e["dia"].upper(), color=FG, fontsize=60, weight="bold", alpha=a)
     fs = 96 if len(e["nombre"]) <= 14 else (80 if len(e["nombre"]) <= 16 else 62)
     f.text(0.07, 0.62, e["nombre"], color=FG, fontsize=fs, weight="bold", alpha=b)
@@ -73,6 +90,7 @@ def s_pago(e, t):
     if e.get("nota"): f.text(0.07, y, e["nota"], color=FG, fontsize=32, alpha=c); y -= 0.035
     f.text(0.07, y, f"Fecha límite: {e['limite']}  ·  Pago: {e['pago']}", color=MUTED, fontsize=28, alpha=c)
     f.text(0.07, 0.27, "Fuente: " + e["src"], color=MUTED, fontsize=23, alpha=c)
+    pie_foto(f, e.get("foto"), c)
     return with_logo(to_arr(f))
 
 def s_lista(e, t):
@@ -85,11 +103,17 @@ def s_lista(e, t):
     for i, it in enumerate(e["items"]):
         c = ease((t - 0.12 - i * 0.12) / 0.35)
         rect(f, 0.07, y - 0.062, 0.86, 0.085, CARD, a=c)
-        f.text(0.10, y - 0.012, it["nombre"], color=FG, fontsize=44, weight="bold", alpha=c)
-        f.text(0.10, y - 0.048, it["det"], color=MUTED, fontsize=28, alpha=c)
+        px = fotos.foto(it["foto"], 163, 163) if it.get("foto") else None
+        x = 0.10
+        if px is not None:
+            ax = f.add_axes([0.07, y - 0.062, 163 / W, 0.085]); ax.axis("off"); ax.set_zorder(2); ax.imshow(px, aspect="auto", alpha=c); x = 0.07 + 163 / W + 0.02
+        f.text(x, y - 0.012, it["nombre"], color=FG, fontsize=44, weight="bold", alpha=c)
+        f.text(x, y - 0.048, it["det"], color=MUTED, fontsize=28, alpha=c)
         f.text(0.90, y - 0.024, it["monto"], color=ACC, fontsize=46 if len(it["monto"]) <= 8 else 36, weight="bold", alpha=c, ha="right")
         y -= 0.10
     f.text(0.07, 0.27, "Fuente: " + e["src"], color=MUTED, fontsize=23, alpha=a)
+    cr = [fotos.credito(it["foto"]) for it in e["items"] if it.get("foto") and fotos.credito(it["foto"])]
+    if cr: f.text(0.07, 0.245, "Fotos: Wikimedia Commons (autores y licencias en la descripción)", color=MUTED, fontsize=19, alpha=a)
     return with_logo(to_arr(f))
 
 def s_fin(e, t):

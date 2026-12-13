@@ -84,3 +84,5 @@
   solo toca su propia landing. El enlace para las descripciones de sus vídeos es `https://aiacciones.es/<carpeta-web>/?utm_source=youtube&utm_medium=descripcion&utm_campaign=herramientas`.
 - **AIAcciones Chile, Short semanal «Dividendos de la semana» (`dividendos-cl/`, pedido de Daniel del 13-dic-2026):** dividendos que pagan las acciones
   chilenas de lunes a viernes, los ya anunciados y los pagados la semana anterior; voz Lorenzo, 45-60 s. Lee `dividendos-cl/README.md` antes de cada episodio.
+- **AIAcciones Chile, foto de la empresa en cada video de acciones (13-dic-2026, Daniel, permanente):** si se habla de una empresa, sale una foto
+  de ella. Solo Wikimedia Commons con licencia libre y crédito en pantalla; sin foto libre, el video sale sin foto. Biblioteca y pasos en `fotos-cl/README.md`.

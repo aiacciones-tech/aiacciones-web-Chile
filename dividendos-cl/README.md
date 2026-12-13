@@ -15,6 +15,8 @@ Pedido por Daniel el 13-dic-2026. Short vertical 9:16 de 45-60 s, voz Azure `es-
 - Cada monto y fecha se comprueba en dos fuentes: hechos esenciales CMF (o su nota en Diario Estrategia), calendario de la Bolsa de Santiago
   (trii.cl lo publica), Dividendera, findata.cl y `fuente/divs.json`. Si no coinciden o hay una sola fuente, se saca. Nunca se inventa.
 - Dividendos fijados en dólares: se muestra el monto en US$ ("se paga en pesos") salvo que el monto en pesos coincida en dos fuentes.
+- Foto de cada empresa (regla de Daniel del 13-dic-2026): clave `"foto"` (ticker de `fotos-cl/fotos.json`) en el gancho, en cada `pago` y en cada fila
+  de las listas. Sin foto libre en la biblioteca, la escena sale sin foto. Ver `../fotos-cl/README.md`.
 - Sin rentabilidad por dividendo ni frases del tipo "aún estás a tiempo": son datos, no recomendaciones.
 
 ## Pasos
