@@ -7,6 +7,7 @@
 import os, re, sys, json, textwrap, numpy as np
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 from comun_fund import *
+sys.path.insert(0, os.path.join(HERE, "..", "fotos")); import fotos  # noqa: E402  (foto libre de la empresa, nabd/fotos/)
 
 DIR = os.path.abspath(sys.argv[1]) if len(sys.argv) > 1 else ""; PREVIEW = len(sys.argv) > 2 and sys.argv[2] == "preview"
 AUD = os.environ.get("AUD", "aud"); os.makedirs(AUD, exist_ok=True)
@@ -73,7 +74,10 @@ def s_portada(i, e, t):
     if VJ.get("ticker"): T(f, XR, 0.44, f"({VJ['ticker']})", MUTED, 28, "bold", alpha=ease((t - 0.2) / 0.5))
     if e.get("sub"): T(f, XR, 0.36, e["sub"], MUTED, 28, alpha=ease((t - 0.25) / 0.5))
     T(f, XR, 0.25, "محتوى تعليمي، وليس توصية استثمارية", BLUE, 28, "bold", alpha=ease((t - 0.35) / 0.5))
-    return with_logo(to_arr(f), LGB, x=60, y=40)
+    arr = to_arr(f)
+    tk = e.get("foto") or VJ.get("foto") or VJ.get("ticker")  # foto libre de la empresa (Daniel, 13-dic-2026; nabd/fotos/README.md)
+    if tk: fotos.poner_foto(arr, tk, 110, 470, 600, 300, alpha=ease((t - 0.2) / 0.5), fs=16)
+    return with_logo(arr, LGB, x=60, y=40)
 
 
 def s_puntos(i, e, t):
