@@ -13,6 +13,9 @@ W, H, FPS = 1080, 1920, 30
 AUD = os.environ.get("AUD", "aud"); MAXDUR = 59.0
 LG = load_logo(150); LGB = load_logo(260)
 XR = 0.86
+sys.path.insert(0, os.path.join(HERE, "..", "photos")); import photos_bahrain as PH
+# Company photo (Daniel, 13-dic-2026): a "cifra" scene about one company (no "barras") takes "foto": "<TICKER>"; free-licensed photo
+# from ../photos/photos-bahrain.json with its credit, under the figure. Not in the library -> no photo.
 
 
 def T(f, x, y, s, c=FG, fs=30, w="normal", ha="right", **k):
@@ -54,7 +57,9 @@ def s_cifra(e, t):
         if t >= 0.5:
             for yy, x in zip(y, v): ax.text(abs(x) * ee + max(abs(q) for q in v) * 0.05, yy, pct(x), va="center", ha="right", color=FG, fontsize=30, weight="bold")
     if e.get("nota"): T(f, XR, 0.33, e["nota"], MUTED, 32, alpha=ease((t - 0.4) / 0.5), linespacing=1.4, va="top")
-    return with_logo(to_arr(f), LG, x=90, y=150)
+    a = with_logo(to_arr(f), LG, x=90, y=150)
+    if e.get("foto") and not e.get("barras"): PH.paste(a, e["foto"], 110, 880, 820, 340)
+    return a
 
 
 def s_kpis(e, t):

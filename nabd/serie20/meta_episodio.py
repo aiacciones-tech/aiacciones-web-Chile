@@ -4,6 +4,7 @@
 import json, os, re, sys, datetime as dt
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(HERE, "..", "diario"))
 from comun import *
+sys.path.insert(0, os.path.join(HERE, "..", "fotos")); import fotos  # noqa: E402  (crédito de la foto libre, 13-dic-2026)
 
 D = os.path.abspath(sys.argv[1]); VJ = json.load(open(f"{D}/video.json")); T_ = dict(json.load(open(f"{D}/times.json")))
 SERIE = "عمالقة وول ستريت"; BASE = f"serie20-{VJ['ticker'].lower()}-{VJ['fecha_resultados']}"
@@ -20,7 +21,7 @@ AVISO = """إخلاء مسؤولية مهم
 • الإنتاج: النص والرسوم والصوت (صوت اصطناعي) من إعداد أدوات الذكاء الاصطناعي."""
 I = VJ["info"]
 titulo = I["titulo"]
-desc = (f"{I['resumen']}\n\n{tg_linea}\n\n{HERRAMIENTAS_LINEA}\n\n" + "\n".join("• " + c for c in VJ["claves"]) + f"\n\nالفصول\n{cap}\n\n"
+desc = (f"{I['resumen']}\n\n{tg_linea}\n\n{HERRAMIENTAS_LINEA}\n\n" + (fotos.creditos_desc([VJ.get("foto") or VJ["ticker"]]) + "\n\n" if fotos.creditos_desc([VJ.get("foto") or VJ["ticker"]]) else "") + "\n".join("• " + c for c in VJ["claves"]) + f"\n\nالفصول\n{cap}\n\n"
         f"المصادر: {I['fuentes']}\n\nسلسلة «{SERIE}»: حلقة عن كل شركة من كبرى الشركات الأمريكية بعد إعلان نتائجها.\n\n{AVISO}\n\n"
         f"#عمالقة_وول_ستريت #نبض_وول_ستريت {I['hashtags']}\n\nاشترك في القناة: {CANAL}\n{tg_linea}")
 desc = ajustar_desc(desc, tg_linea)

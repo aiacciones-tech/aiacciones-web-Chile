@@ -7,7 +7,9 @@
   python3 make-calendar-bahrain.py ... --silent   # timing check without voice
 
 Slide types: hook (title, subtitle, days [[day, [tickers]]]), note (kicker, title, subtitle), company (n, day, when, name, ticker,
-eps, rev; eps/rev optional: a missing estimate is simply left out), outro (title, items). Every slide needs "voice".
+eps, rev; eps/rev optional: a missing estimate is simply left out; "foto" = ticker in ../photos/photos-bahrain.json, default the
+slide's ticker, "" = none: the company photo with its credit, left out when the library has no free photo), outro (title, items).
+Every slide needs "voice".
 Outputs go to --outdir (default: the spec's folder); also writes cover.png (first slide) for Telegram/Threads.
 """
 import html, json, os, re, shutil, subprocess, sys, tempfile, wave
@@ -15,6 +17,8 @@ import html, json, os, re, shutil, subprocess, sys, tempfile, wave
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 from voz_calendar_bahrain import clave  # noqa: E402
+sys.path.insert(0, os.path.join(HERE, "..", "photos"))
+import photos_bahrain as PH  # noqa: E402  company photo (Daniel, 13-dic-2026): free-licensed, with credit; none -> no photo
 
 PIPE = "/mnt/project-files/bahrain-pipeline"
 FONTS = os.environ.get("FONTS_BH", os.path.join(PIPE, "fonts"))
@@ -65,6 +69,9 @@ h1 { font-size: 92px; font-weight: 800; line-height: 1.2; }
 ul { list-style: none; font-size: 54px; line-height: 1.5; margin-top: 40px; }
 li { margin: 18px 0; } li.t { font-size: 44px; color: #f3d6db; margin-bottom: 0; }
 li.h { font-family: Arial, sans-serif; font-weight: 800; direction: ltr; }
+.cphoto { width: 100%; height: 340px; border-radius: 22px; overflow: hidden; border: 4px solid rgba(255,255,255,.85); margin-top: 30px; }
+.cphoto img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.ccredit { font-size: 21px; color: #e7bcc4; margin-top: 8px; direction: ltr; font-family: Arial, sans-serif; }
 """
 
 
@@ -75,6 +82,11 @@ def esc(t):
 def num(t):
     """Numbers and Latin text keep left-to-right order inside the Arabic line."""
     return re.sub(r"([0-9][0-9.,]*)", r'<bdi dir="ltr">\1</bdi>', esc(t))
+
+
+def company_photo(t):
+    u = PH.data_uri(t, 940, 340) if t else None
+    return f'<div class="cphoto"><img src="{u}"></div><div class="ccredit">{esc(PH.credit(t))}</div>' if u else ""
 
 
 def body(sl):
@@ -96,7 +108,8 @@ def body(sl):
                 cards += f'<div class="card"><div class="l">{lbl}</div><div class="v">{num(sl[k])}</div></div>'
         return (f'<div class="pill">{num(sl["day"])}<span class="w">· {esc(sl.get("when", ""))}</span></div>'
                 f'<div class="name">{esc(sl["name"])}</div><div class="tk">{esc(sl["ticker"])}</div>'
-                + (f'<div class="cards">{cards}</div><div class="est">متوسط تقديرات المحللين للربع</div>' if cards else ""))
+                + (f'<div class="cards">{cards}</div><div class="est">متوسط تقديرات المحللين للربع</div>' if cards else "")
+                + company_photo(sl.get("foto", sl.get("ticker"))))
     if t == "outro":
         items = "".join(f'<li class="h">{esc(i)}</li>' if i.startswith("@") or not re.search(r"[؀-ۿ]", i)
                         else f'<li class="t">{esc(i)}</li>' for i in sl.get("items", []))
