@@ -1,6 +1,7 @@
 # YouTube Short vertical (1080x1920, < 60 s) del video diario en árabe de @AIStocksUAE, con voz Piper y logo.
 # Uso: AUD=<scratch> python3 make_short.py <carpeta del día>/short.json [preview]
-# Escenas: titulo (fecha de la sesión EN GRANDE y los dos índices), cifra, kpis, fin. "out" relativo a la carpeta del JSON.
+# Escenas: titulo (fecha de la sesión EN GRANDE y los dos índices), cifra, kpis, fin. "foto": "<TICKER>" en una escena cifra (sin barras)
+# pone la foto de la empresa de eau/fotos/ con su crédito (Daniel, 13-dic-2026); sin foto libre, la escena sale igual. "out" relativo a la carpeta del JSON.
 # Zonas seguras de Shorts: arriba ~8 % (búsqueda), abajo ~22 % (título, canal) y franja derecha (botones): el texto va entre y=0.25 y 0.90
 # y alineado a la derecha en x=0.86 para no quedar bajo los botones.
 import os, sys, re, json, numpy as np
@@ -51,7 +52,15 @@ def s_cifra(e, t):
         if t >= 0.5:
             for yy, x in zip(y, v): ax.text(abs(x) * ee + max(abs(q) for q in v) * 0.05, yy, pct(x), va="center", ha="right", color=FG, fontsize=30, weight="bold")
     if e.get("nota"): T(f, XR, 0.33, e["nota"], MUTED, 32, alpha=ease((t - 0.4) / 0.5), linespacing=1.4, va="top")
-    return with_logo(to_arr(f), LG, x=90, y=150)
+    # Foto de la empresa (Daniel, 13-dic-2026): "foto": "<TICKER>" en la escena, en la franja libre entre la cifra y la nota (sin barras).
+    fx = e.get("foto") if not e.get("barras") and FOTOS.foto(e.get("foto"), FW, FH) is not None else None
+    if fx: f.text(XR, 0.348, FOTOS.credito(fx), color=MUTED, fontsize=17, ha="right", alpha=ease((t - 0.2) / 0.4))
+    arr = to_arr(f)
+    if fx: con_foto(arr, fx, FX, FY, FW, FH, ease((t - 0.2) / 0.4))
+    return with_logo(arr, LG, x=90, y=150)
+
+
+FX, FW = round(0.14 * W), round(0.72 * W); FY, FH = round((1 - 0.535) * H), round(0.17 * H)
 
 
 def s_kpis(e, t):

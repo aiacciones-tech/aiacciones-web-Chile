@@ -5,6 +5,13 @@ import json, sys, os, re
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 from comun import *
 D = sys.argv[1]; I = json.load(open(f"{D}/info.json")); T = dict(json.load(open(f"{D}/times.json")))
+# Crédito de las fotos de empresa que salen en cada pieza (Daniel, 13-dic-2026; biblioteca eau/fotos/).
+def _fotos(nombre, clave):
+    p = f"{D}/{nombre}"
+    if not os.path.exists(p): return ""
+    J = json.load(open(p)); tt = [J.get("noticias", {}).get("foto")] if clave == "video" else [e.get("foto") for e in J.get("escenas", [])]
+    s = FOTOS.creditos_desc(tt); return "\n" + s if s else ""
+FOT_V, FOT_S, FOT_SA = _fotos("video.json", "video"), _fotos("short.json", "short"), _fotos("short-sahm.json", "short")
 slug = f"bolsa-{I['fecha']}"; F = I["fecha"]
 CTA = (cta(F)[2] + "\n\n") if cta(F) else ""
 NUEVO = F >= SUB_DESDE  # reglas de crecimiento (Analytics, Daniel 6-dic-2026)
@@ -26,7 +33,7 @@ AVISO = f"""إخلاء مسؤولية مهم
 • الإنتاج: النص والرسوم والصوت (صوت اصطناعي) من إعداد أدوات الذكاء الاصطناعي، ومراجعة مع المصادر المذكورة."""
 cap = "\n".join(f"{mmss(T[k]) if i else '0:00'} {t}" for i, (k, t) in enumerate(I["capitulos"]))
 desc = (f"{I['resumen']}\n\n{CTA}" + "\n\n".join("• " + c for c in I["claves"]) +
-        f"\n\nالفصول\n{cap}\n\nالمصادر: {I['fuentes']}. لا نملك مراكز في الأسهم المذكورة.\n\n{HERR_LINEA}\n\n{AVISO}\n\n{I['hashtags']}\n\nاشترك في القناة: {CANAL}")
+        f"\n\nالفصول\n{cap}\n\nالمصادر: {I['fuentes']}. لا نملك مراكز في الأسهم المذكورة.\n\n{HERR_LINEA}{FOT_V}\n\n{AVISO}\n\n{I['hashtags']}\n\nاشترك في القناة: {CANAL}")
 assert len(I["titulo"]) <= 100 and "<" not in desc and ">" not in desc and len(desc) < 5000, (len(I["titulo"]), len(desc))
 if NUEVO:  # título de búsqueda y cifra clave al principio
     assert I["titulo"].startswith("أسهم الإمارات اليوم"), "info.titulo debe empezar por «أسهم الإمارات اليوم»"
@@ -35,7 +42,7 @@ json.dump({"title": I["titulo"], "description": desc, "tags": etiquetas(I["tags"
 # El Short enlaza a su video largo en la primera línea de la descripción (lo que se ve sin abrir «más»).
 sd = (f"▶️ التحليل الكامل لمؤشري أبوظبي ودبي (أقل من 5 دقائق): {{video:{slug}}}\n{I['resumen']}\n{CTA}"
       f"المصادر: {I['fuentes']}. أعدّته AI Stocks UAE في {I['elaborado']} (بتوقيت الإمارات). محتوى تعليمي وإعلامي فقط ولا يُعد نصيحة استثمارية. "
-      f"التحليل الفني بيانات وليس إشارات شراء أو بيع. لا نملك مراكز في الأسهم المذكورة. الاستثمار ينطوي على مخاطر.\n{HERR_LINEA}\nاشترك في القناة: {CANAL}\n#Shorts #أسهم_الإمارات #سوق_دبي_المالي #سوق_أبوظبي")
+      f"التحليل الفني بيانات وليس إشارات شراء أو بيع. لا نملك مراكز في الأسهم المذكورة. الاستثمار ينطوي على مخاطر.\n{HERR_LINEA}{FOT_S}\nاشترك في القناة: {CANAL}\n#Shorts #أسهم_الإمارات #سوق_دبي_المالي #سوق_أبوظبي")
 assert len(I["titulo_short"]) <= 100 and len(sd) < 5000
 json.dump({"title": I["titulo_short"], "description": sd, "tags": etiquetas(I["tags"][:6] + ["Shorts"]), "privacy": "public"}, open(f"{D}/meta-short-{F}-UAE.json", "w"), ensure_ascii=False, indent=1)
 canal_linea = f"قناتنا على يوتيوب: {CANAL}"
@@ -76,7 +83,7 @@ if SA and os.path.exists(f"{D}/short-sahm-{F}-UAE.mp4"):
     sad = (f"▶️ ملخص جلسة اليوم كاملًا لمؤشري أبوظبي ودبي: {{video:{slug}}}\n{SA['resumen']}\n{CTA}"
            f"المصادر: {I['fuentes']}. أعدّته AI Stocks UAE في {I['elaborado']} (بتوقيت الإمارات). محتوى تعليمي وإعلامي فقط ولا يُعد نصيحة استثمارية. "
            f"لا نحكم على أن السهم رخيص أو مرتفع الثمن ولا نصدر أسعارًا مستهدفة. لا نملك مراكز في الأسهم المذكورة. الاستثمار ينطوي على مخاطر.\n"
-           f"{HERR_LINEA}\nاشترك في القناة: {CANAL}\n#Shorts #أسهم_الإمارات #سهم_اليوم")
+           f"{HERR_LINEA}{FOT_SA}\nاشترك في القناة: {CANAL}\n#Shorts #أسهم_الإمارات #سهم_اليوم")
     assert len(sad) < 5000 and "<" not in sad and ">" not in sad
     json.dump({"title": SA["titulo"], "description": sad, "tags": etiquetas(SA.get("tags", []) + ["سهم اليوم", "Shorts"]), "privacy": "public"},
               open(f"{D}/meta-sahm-{F}-UAE.json", "w"), ensure_ascii=False, indent=1)
