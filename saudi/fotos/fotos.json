@@ -1,1 +1,109 @@
-{}
+{
+ "2222": {
+  "archivo": "img/2222.jpg",
+  "empresa": "أرامكو السعودية",
+  "titulo": "File:Saudi Aramco Itra Museum, Dhahran - സൗദി അരാംകോ - ഇത്ര മ്യൂസിയം, ദഹ്റാൻ 02.jpg",
+  "autor": "Shijan Kaakkara",
+  "licencia": "CC BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Saudi_Aramco_Itra_Museum,_Dhahran_-_%E0%B4%B8%E0%B5%97%E0%B4%A6%E0%B4%BF_%E0%B4%85%E0%B4%B0%E0%B4%BE%E0%B4%82%E0%B4%95%E0%B5%8B_-_%E0%B4%87%E0%B4%A4%E0%B5%8D%E0%B4%B0_%E0%B4%AE%E0%B5%8D%E0%B4%AF%E0%B5%82%E0%B4%B8%E0%B4%BF%E0%B4%AF%E0%B4%82,_%E0%B4%A6%E0%B4%B9%E0%B5%8D%E0%B4%B1%E0%B4%BE%E0%B5%BB_02.jpg",
+  "y": 0.5
+ },
+ "1120": {
+  "archivo": "img/1120.jpg",
+  "empresa": "مصرف الراجحي",
+  "titulo": "File:BankPicture1996.jpg",
+  "autor": "Arbwiki",
+  "licencia": "CC BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:BankPicture1996.jpg",
+  "y": 0.5
+ },
+ "1180": {
+  "archivo": "img/1180.jpg",
+  "empresa": "البنك الأهلي السعودي",
+  "titulo": "File:National Commercial Bank, Jeddah.jpg",
+  "autor": "Tahir mq",
+  "licencia": "CC BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:National_Commercial_Bank,_Jeddah.jpg",
+  "y": 0.5
+ },
+ "2010": {
+  "archivo": "img/2010.jpg",
+  "empresa": "سابك",
+  "titulo": "File:SABIC office Sittard.jpg",
+  "autor": "LIZIT at en.wikipedia",
+  "licencia": "CC BY 2.5",
+  "pagina": "https://commons.wikimedia.org/wiki/File:SABIC_office_Sittard.jpg",
+  "y": 0.5
+ },
+ "1211": {
+  "archivo": "img/1211.jpg",
+  "empresa": "معادن",
+  "titulo": "File:MA'ADEN (Saudi Arabian Mining Co.) 01.JPG",
+  "autor": "haitham alfalah",
+  "licencia": "CC BY-SA 3.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:MA%27ADEN_(Saudi_Arabian_Mining_Co.)_01.JPG",
+  "y": 0.5
+ },
+ "1060": {
+  "archivo": "img/1060.jpg",
+  "empresa": "البنك السعودي الأول",
+  "titulo": "File:Saudi Awwal Bank SAB.jpg",
+  "autor": "Shariyar Nayeem",
+  "licencia": "CC0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Saudi_Awwal_Bank_SAB.jpg",
+  "y": 0.5
+ },
+ "2280": {
+  "archivo": "img/2280.jpg",
+  "empresa": "المراعي",
+  "titulo": "File:حافلات مبردة.jpg",
+  "autor": "الملك المصري",
+  "licencia": "CC BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:%D8%AD%D8%A7%D9%81%D9%84%D8%A7%D8%AA_%D9%85%D8%A8%D8%B1%D8%AF%D8%A9.jpg",
+  "y": 0.5
+ },
+ "4013": {
+  "archivo": "img/4013.jpg",
+  "empresa": "سليمان الحبيب",
+  "titulo": "File:Dr. Sulaiman Al Habib Hospital in Qassim.jpg",
+  "autor": "Sammar.shawki",
+  "licencia": "CC BY-SA 3.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Dr._Sulaiman_Al_Habib_Hospital_in_Qassim.jpg",
+  "y": 0.5
+ },
+ "5110": {
+  "archivo": "img/5110.jpg",
+  "empresa": "الكهرباء السعودية",
+  "titulo": "File:Saudi Electricity Company Riyadh Headquarter - panoramio.jpg",
+  "autor": "Ian Kim Madanguit",
+  "licencia": "CC BY-SA 3.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Saudi_Electricity_Company_Riyadh_Headquarter_-_panoramio.jpg",
+  "y": 0.0
+ },
+ "_sin_foto": {
+  "2082": "2026-12-13",
+  "1150": "2026-12-13",
+  "1010": "2026-12-13",
+  "1050": "2026-12-13",
+  "7203": "2026-12-13",
+  "4002": "2026-12-13",
+  "2020": "2026-12-13",
+  "8210": "2026-12-13",
+  "8010": "2026-12-13",
+  "4190": "2026-12-13",
+  "7020": "2026-12-13",
+  "7030": "2026-12-13",
+  "2223": "2026-12-13",
+  "4300": "2026-12-13",
+  "3030": "2026-12-13",
+  "7010": "2026-12-13",
+  "4191": "2026-12-13",
+  "4162": "2026-12-13",
+  "2288": "2026-12-13",
+  "2370": "2026-12-13",
+  "4194": "2026-12-13",
+  "4161": "2026-12-13",
+  "6014": "2026-12-13"
+ },
+ "_nota": "Regla de Daniel 13-dic-2026: solo Wikimedia Commons con licencia libre; ver README.md. _sin_foto = buscadas sin foto válida (repetir a los 90 días)."
+}

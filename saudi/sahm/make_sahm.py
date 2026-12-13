@@ -117,7 +117,7 @@ def s_cifras(e, t):
         T(f, x0 + bw / 2, y0 + bh * 0.33, cx[1], col(cx[2]) if len(cx) > 2 else GOLD, 46 if len(cx[1]) <= 10 else 36, "bold", ha="center", va="center", alpha=b)
     if e.get("fuente"): L(f, XR, 0.385 if hayf else 0.405, e["fuente"], MUTED, 22, 62, a, 1.5)
     arr = to_arr(f)
-    if hayf: fotos.poner(arr, TICKER, int(0.10 * W), int((1 - 0.80) * H), int(0.80 * W), int(0.135 * H), alpha=ease((t - 0.1) / 0.4))
+    if hayf: fotos.poner(arr, TICKER, int(0.10 * W), int((1 - 0.785) * H), int(0.80 * W), int(0.122 * H), alpha=ease((t - 0.1) / 0.4))
     return with_logo(arr, LG, x=80, y=150)
 
 

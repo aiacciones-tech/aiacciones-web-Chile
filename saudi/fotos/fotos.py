@@ -12,6 +12,17 @@ from PIL import Image, ImageDraw, ImageFont
 
 D = os.path.dirname(os.path.abspath(__file__))
 FUENTE = next((p for p in ("/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf", "/usr/share/fonts/dejavu/DejaVuSans.ttf") if os.path.exists(p)), None)
+FUENTE_AR = os.path.join(D, "..", "diario", "fonts", "NotoNaskhArabic-700.ttf")  # créditos con nombre de autor en árabe
+
+
+def _texto(c):
+    """(texto listo para dibujar, fuente): si el crédito lleva árabe, se da forma y orden visual con Noto Naskh."""
+    import re
+    if re.search(r"[\u0600-\u06FF]", c) and os.path.exists(FUENTE_AR):
+        import arabic_reshaper
+        from bidi.algorithm import get_display
+        return get_display(arabic_reshaper.reshape(c)), FUENTE_AR
+    return c, FUENTE
 _L = None; _C = {}
 
 
@@ -61,8 +72,8 @@ def poner(arr, t, x, y, w, h, alpha=1.0, radio=22):
     if f is None or alpha <= 0: return False
     m = Image.new("L", (w, h), 0); ImageDraw.Draw(m).rounded_rectangle((0, 0, w - 1, h - 1), radio, fill=int(255 * min(alpha, 1)))
     im = Image.fromarray(f.copy()); d = ImageDraw.Draw(im, "RGBA")
-    fs = 17; fnt = ImageFont.truetype(FUENTE, fs) if FUENTE else ImageFont.load_default()
-    c = credito(t); tw = d.textlength(c, font=fnt)
+    fs = 17; c, fu = _texto(credito(t)); fnt = ImageFont.truetype(fu, fs) if fu else ImageFont.load_default()
+    tw = d.textlength(c, font=fnt)
     d.rectangle((w - tw - 22, h - fs - 14, w, h), fill=(0, 0, 0, 150)); d.text((w - tw - 12, h - fs - 9), c, fill=(235, 235, 235, 255), font=fnt)
     reg = Image.fromarray(arr[y:y + h, x:x + w]); reg.paste(im, (0, 0), m); arr[y:y + h, x:x + w] = np.asarray(reg)
     return True
