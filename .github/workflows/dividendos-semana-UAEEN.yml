@@ -1,0 +1,44 @@
+# Calendario de dividendos de la semana (DFM + ADX) para el Short semanal «UAE Dividends This Week» de @UAEDividends (código uaeen).
+# El contenedor de Claude no llega a dfm.ae ni a adx.ae; GitHub Actions sí. Guarda semana/semana-<lunes>.json en la rama datos-uaeen.
+# Domingos 04:30 UTC (08:30 EAU), a mano (lunes opcional) o al subir cambios de uaeen/dividendos/ a una rama claude/**.
+# No toca nada del canal árabe @AIStocksUAE (eau/, datos-diario-eau, *-eau.yml).
+name: Dividendos de la semana (UAE Stocks & Dividends)
+on:
+  schedule:
+    - cron: "30 4 * * 0"
+  workflow_dispatch:
+    inputs:
+      lunes:
+        description: "Lunes de la semana (AAAA-MM-DD). Vacío = la semana que empieza (sábado/domingo) o la actual."
+        required: false
+        default: ""
+  push:
+    branches: ["claude/**"]
+    paths: ["uaeen/dividendos/semana-UAEEN.py", ".github/workflows/dividendos-semana-UAEEN.yml"]
+permissions:
+  contents: write
+concurrency: datos-uaeen
+jobs:
+  semana:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Navegador para la tabla de ADX
+        run: |
+          pip install -q playwright==1.49.1
+          python3 -m playwright install --with-deps chromium > /dev/null
+      - name: Leer DFM y ADX
+        env:
+          LUNES: ${{ github.event.inputs.lunes }}
+        run: python3 uaeen/dividendos/semana-UAEEN.py $LUNES
+      - name: Guardar en la rama datos-uaeen
+        run: |
+          mkdir -p /tmp/out && cp uaeen/dividendos/salida/*.json /tmp/out/
+          git config user.name "aiacciones-bot"
+          git config user.email "aiacciones-bot@users.noreply.github.com"
+          if git fetch -q origin datos-uaeen; then git checkout -q -B datos-uaeen origin/datos-uaeen; else git checkout -q --orphan datos-uaeen && git rm -rfq . ; fi
+          mkdir -p semana && cp /tmp/out/*.json semana/
+          git add semana
+          git diff --cached --quiet && exit 0
+          git commit -qm "Dividendos de la semana UAEEN $(date -u +%F)"
+          for i in 1 2 3; do git push -q origin datos-uaeen && break; sleep 5; git pull -q --rebase origin datos-uaeen; done

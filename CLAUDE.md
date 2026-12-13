@@ -86,3 +86,6 @@
   chilenas de lunes a viernes, los ya anunciados y los pagados la semana anterior; voz Lorenzo, 45-60 s. Lee `dividendos-cl/README.md` antes de cada episodio.
 - **AIAcciones Chile, foto de la empresa en cada video de acciones (13-dic-2026, Daniel, permanente):** si se habla de una empresa, sale una foto
   de ella. Solo Wikimedia Commons con licencia libre y crédito en pantalla; sin foto libre, el video sale sin foto. Biblioteca y pasos en `fotos-cl/README.md`.
+- **UAE Stocks & Dividends (@UAEDividends, canal inglés `uaeen/`), Short semanal «UAE Dividends This Week» (pedido de Daniel del 13-dic-2026):** domingos
+  12:00-14:00 EAU, automático y sin revisión; pagos de DFM y ADX de lunes a viernes, anuncios nuevos y lo pagado la semana anterior, presentado por Oliver.
+  Lee `uaeen/dividendos/README.md` antes de cada episodio. Foto de la empresa en todos los vídeos del canal: `uaeen/fotos/README.md`.
