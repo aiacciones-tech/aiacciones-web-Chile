@@ -46,8 +46,9 @@ jobs:
             redes)
               python3 mexico/educativo/publicar_mx.py redes $D $O; guardar "carpetas de redes"
               export BUFFER_COMMIT=$(cd _redes && git rev-parse HEAD)
-              python3 mexico/buffer/buffer_mx.py publicar $O/video || F=1
-              python3 mexico/buffer/buffer_mx.py publicar $O/short || F=1
+              # Buffer descarga el vídeo de raw.githubusercontent.com/<commit>/<carpeta>: la carpeta va relativa a la raíz de redes-mexico
+              (cd _redes && python3 ../mexico/buffer/buffer_mx.py publicar mexico/educativo/$C/video) || F=1
+              (cd _redes && python3 ../mexico/buffer/buffer_mx.py publicar mexico/educativo/$C/short) || F=1
               python3 mexico/telegram/telegram_mx.py publicar $O/video || F=1
               guardar "Buffer y Telegram" ;;
             *) echo "acción desconocida: $A"; exit 1 ;;
