@@ -1,0 +1,26 @@
+# TEMPORAL: publica la bienvenida de LinkedIn de México (se borra antes de fusionar).
+name: LinkedIn México (temporal)
+on:
+  push:
+    branches: [claude/linkedin-mexico]
+    paths: [mexico/buffer/linkedin-bienvenida/LANZAR]
+permissions:
+  contents: write
+jobs:
+  li:
+    runs-on: ubuntu-latest
+    env:
+      BUFFER_MX_TOKEN: ${{ secrets.BUFFER_MX_TOKEN }}
+      BUFFER_MX_TOKEN2: ${{ secrets.BUFFER_MX_TOKEN2 }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 mexico/buffer/buffer_mx.py verificar
+      - run: python3 mexico/buffer/buffer_mx.py publicar mexico/buffer/linkedin-bienvenida
+      - if: always()
+        run: |
+          git config user.name "aiacciones-bot"
+          git config user.email "aiacciones-bot@users.noreply.github.com"
+          git add mexico/buffer/linkedin-bienvenida
+          git diff --cached --quiet && exit 0
+          git commit -m "ID de Buffer LinkedIn México"
+          for i in 1 2 3; do git pull --rebase -q && git push && exit 0; sleep 5; done
