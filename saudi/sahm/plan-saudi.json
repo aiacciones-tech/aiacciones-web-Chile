@@ -190,7 +190,12 @@
    "nombre_completo": "البنك السعودي الفرنسي",
    "latino": "Banque Saudi Fransi",
    "busqueda": "سهم الفرنسي",
-   "hechos": []
+   "hechos": [
+    {
+     "fecha": "2026-12-14",
+     "youtube": "PJWMZ9IV6w8"
+    }
+   ]
   },
   {
    "id": "habib",
