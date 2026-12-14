@@ -23,6 +23,8 @@ jobs:
       BUFFER_CANAL_FACEBOOK_MX: ${{ vars.BUFFER_CANAL_FACEBOOK_MX }}
       BUFFER_CANAL_INSTAGRAM_MX: ${{ vars.BUFFER_CANAL_INSTAGRAM_MX }}
       BUFFER_CANAL_THREADS_MX: ${{ vars.BUFFER_CANAL_THREADS_MX }}
+      BUFFER_MX_TOKEN2: ${{ secrets.BUFFER_MX_TOKEN2 }}
+      BUFFER_CANAL_LINKEDIN_MX: ${{ vars.BUFFER_CANAL_LINKEDIN_MX }}
     steps:
       - name: Qué secreto hay
         env:
