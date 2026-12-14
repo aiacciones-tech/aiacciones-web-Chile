@@ -103,6 +103,14 @@
   "pagina": "https://commons.wikimedia.org/wiki/File:NVIDIA_Headquarters.jpg",
   "y": 0.5
  },
+ "ORCL": {
+  "archivo": "img/orcl.jpg",
+  "titulo": "File:OracleMarkham3.jpg",
+  "autor": "Raysonho (Open Grid Scheduler)",
+  "licencia": "CC0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:OracleMarkham3.jpg",
+  "y": 0.5
+ },
  "SPCX": {
   "archivo": "img/spcx.jpg",
   "titulo": "File:Starship SN9 Launch Pad and Build Site.jpg",

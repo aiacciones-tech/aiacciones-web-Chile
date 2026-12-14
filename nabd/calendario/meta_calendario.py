@@ -39,8 +39,10 @@ def main():
         cab = f"📅 {TITULO} ({sem}): يعلن نتائجه {EM[0]['nombre']}" + (("، وسهم آخر من قائمتنا" if len(EM) == 2 else f"، و{len(EM) - 1} أسهم أخرى من قائمتنا") if len(EM) > 1 else "") + "."
         titulo = f"{TITULO}: {lista_n} · {sem}"
     else:
-        cab = f"📅 {TITULO} ({sem}): لا نتائج من قائمتنا هذا الأسبوع. المواعيد القادمة بالترتيب الزمني:"
-        titulo = f"{TITULO}: لا نتائج هذا الأسبوع، والقادم {lista_n}"
+        una = next((e for e in EM if e.get("fecha_et") and S["semana"][0] <= e["fecha_et"] <= S["semana"][1]), None)  # 1 de la lista esa semana
+        ini = f"هذا الأسبوع {una['nombre']} فقط من قائمتنا" if una else "لا نتائج من قائمتنا هذا الأسبوع"
+        cab = f"📅 {TITULO} ({sem}): {ini}. المواعيد القادمة بالترتيب الزمني:"
+        titulo = f"{TITULO}: {una['nombre']} فقط هذا الأسبوع، والقادم {lista_n}" if una else f"{TITULO}: لا نتائج هذا الأسبوع، والقادم {lista_n}"
     if len(titulo) > 88: titulo = f"{TITULO} · {sem}: {EM[0]['nombre']} وأسهم أخرى"
     titulo += " #Shorts"
     assert len(titulo) <= 100, titulo
@@ -56,7 +58,7 @@ def main():
     out("meta-short", json.dumps(meta, ensure_ascii=False, indent=1))
     largo = f"{cab}\n\n{cuerpo}\n\n{AVISO}"
     # X: lo más corto (árabe cuenta doble); buffer.py añade el enlace al canal si cabe
-    x = f"📅 {TITULO}\n" + ("لا نتائج من قائمتنا هذا الأسبوع. القادم: " if S["modo"] != "semana" else "هذا الأسبوع: ") + lista_n + f"\n▶️ {{youtube}}\n{AVISO}"
+    x = f"📅 {TITULO}\n" + (f"{ini}. القادم: " if S["modo"] != "semana" else "هذا الأسبوع: ") + lista_n + f"\n▶️ {{youtube}}\n{AVISO}"
     if largo_x(x + "\n" + TAGS_X) <= 280: x += "\n" + TAGS_X
     assert largo_x(x) <= 280, (largo_x(x), x)
     out("post-x", x)

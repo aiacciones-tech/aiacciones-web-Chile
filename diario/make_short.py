@@ -73,7 +73,14 @@ def s_cifra(e,t):
     if e.get("barras"):
         ax=f.add_axes([0.27,0.31,0.55,0.20]); bars(ax,e["barras"],t,e.get("fmt","{:.1f}"),e["color"])
     if e.get("nota"): f.text(0.07,0.245,e["nota"],color=MUTED,fontsize=32,alpha=ease((t-0.4)/0.5),wrap=True)
-    return with_logo(to_arr(f))
+    ft=None
+    if e.get("foto") and not e.get("barras"):   # foto libre de la empresa (fotos-cl/, Daniel 13-dic-2026)
+        sys.path.insert(0,os.path.join(os.path.dirname(os.path.abspath(__file__)),"..","fotos-cl")); import fotos
+        ft=fotos.foto(e["foto"],760,428)
+        if ft is not None: f.text(0.07,1-1418/H,fotos.credito(e["foto"]),color=MUTED,fontsize=20,style="italic",va="top",alpha=a)
+    arr=to_arr(f)
+    if ft is not None: arr[975:1403,76:836]=(arr[975:1403,76:836]*(1-a)+ft*a).astype(np.uint8)
+    return with_logo(arr)
 
 def s_kpis(e,t):
     f=fig(); top(f,S,e)

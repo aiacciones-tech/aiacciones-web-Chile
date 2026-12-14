@@ -14,7 +14,7 @@ ADX y DFM y después las grandes de EE. UU. que más mueven el mercado, en orden
 3. `empresa` (una por compañía, 6-8 s): nombre y ticker, día y antes de la apertura / después del cierre (con la hora de EAU), BPA ajustado
    de consenso e ingresos de consenso. En pantalla van las dos cifras; en la voz, el BPA (y los ingresos solo de la principal) para no pasar de 60 s.
    Si falta una estimación verificada, se quita la línea; si la compañía solo da guía, se rotula «توجيه الشركة».
-4. `fin`: suscripción **con un motivo concreto** (Daniel, 6-dic-2026): `cta` «اشترك ليصلك تحليل كل تقرير فور صدوره» y en la voz
+4. `fin`: suscripción **con un motivo concreto** (Daniel, 6-dic-2026): `cta` «اشترك لتحليل كل تقرير فور صدوره» (más largo se sale de la pantalla) y en la voz
    «اشترك ليصلك تقويم النتائج كل أحد وتحليل كل تقرير فور صدوره». `make_short.py` se niega a renderizar sin «اشترك» ni `cifra`. Canal, aviso «محتوى إعلامي، وليس توصية استثمارية.» y, si hay empresas de EE. UU.,
    recomendación de **Nabd Wall Street** https://www.youtube.com/@NabdWallStreet (Daniel, 22-nov-2026).
 
@@ -49,7 +49,7 @@ salió de ahí (hoy el consenso sale de Earnings Whispers, LSEG y TipRanks, así
 2. `AUD=<scratch> python3 make_short.py <dir>/short.json preview` y revisa los PNG.
 3. Commit y push de `short.json` a la rama `claude/...`: `voz-eau.yml` genera la voz Azure `ar-AE-HamdanNeural` (~1 min) en `<fecha>/`
    de la rama `voz-eau`. Clave: `AZURE_SPEECH_KEY_EAU` o, si no existe, la de Nabd (plan F0 compartido; esto gasta ~700 caracteres/semana).
-4. `git fetch origin voz-eau && git archive FETCH_HEAD <fecha> | tar -x -C <scratch>/voz` y
+4. Desde la raíz del repo (dentro de `eau/calendario` `git archive`/`git show` con `rama:ruta` no encuentra la carpeta y sale Piper sin avisar): `git fetch origin voz-eau && git archive origin/voz-eau <fecha> | tar -x -C <scratch>/voz` y
    `VOZ_DIR=<scratch>/voz/<fecha> AUD=<scratch> python3 make_short.py <dir>/short.json` (sale con error si pasa de 60 s; avisa si baja de 45).
    Si Azure falla, sin `VOZ_DIR` sale con Piper (más lenta: acorta la voz) y se dice en el hilo.
 5. `python3 gen_meta.py <dir>`: meta del Short y posts de X, LinkedIn, TikTok, Instagram, Telegram y Threads, todos `-UAE`.

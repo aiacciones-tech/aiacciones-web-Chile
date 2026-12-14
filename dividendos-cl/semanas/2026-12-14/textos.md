@@ -51,6 +51,7 @@ SAAM (SMSAAM): US$0,0041083, provisorio, en pesos · fecha límite 21 dic · pag
 Aguas Andinas: $7,35 (series A y B) · Colbún: US$0,00781, en pesos
 
 Fuentes: hechos esenciales a la CMF, Bolsa de Santiago (vía trii.cl), Dividendera y Diario Estrategia (revisadas el 13-dic-2026). Montos brutos por acción; la fecha límite es el último día en que hay que estar inscrito en el registro de accionistas.
+Fotos (Wikimedia Commons): Andina: Jorge Barrios, Public domain; Sigdo Koppers: Carlos Figueroa Rojas, CC BY-SA 4.0; IAM: Valebe, CC BY-SA 4.0; Naturgy Chile: Rjcastillo, CC BY-SA 4.0; Quiñenco: Wikimedia Commons, Public domain; SAAM: Carlos Figueroa, CC BY-SA 4.0; Aguas Andinas: Carlos Figueroa Rojas, CC BY-SA 4.0; Colbún: Xarucoponce, CC BY-SA 4.0.
 Calendario completo de dividendos: https://aiacciones.cl/calendario
 Suscríbete para los dividendos de cada semana: https://www.youtube.com/@aiaccioneschile?sub_confirmation=1
 

@@ -1,10 +1,11 @@
-"""Escribe post-facebook.txt, post-instagram.txt y post-threads.txt de un Short de México junto a su short.json.
+"""Escribe post-facebook.txt, post-instagram.txt, post-threads.txt y post-linkedin.txt de un Short de México junto a su short.json.
 
   python3 mexico/buffer/textos_short.py mexico/shorts/<id>/short.json <carpeta_destino>
 
-Si short.json trae "redes": {"facebook": "...", "instagram": "...", "threads": "..."} usa esos textos; si no, los arma
+Si short.json trae "redes": {"facebook": "...", "instagram": "...", "threads": "...", "linkedin": "..."} usa esos textos; si no, los arma
 con el título (sin #Shorts) y la descripción de "youtube". Threads (máx. 500): si no hay texto propio, se recorta por
-párrafos el de Instagram (o el armado) y se quitan las líneas de solo hashtags. No pisa textos que ya existan.
+párrafos el de Instagram (o el armado) y se quitan las líneas de solo hashtags. LinkedIn (máx. 3000): si no hay texto
+propio, el de Facebook (o el armado). No pisa textos que ya existan.
 """
 import json, os, re, sys
 
@@ -30,13 +31,16 @@ def corto(texto, limite=500):
     return salida or texto[:limite - 1].rstrip() + "…"
 
 
-for red, limite in (("facebook", 63206), ("instagram", 2200), ("threads", 500)):
+for red, limite in (("facebook", 63206), ("instagram", 2200), ("threads", 500), ("linkedin", 3000)):
     archivo = os.path.join(destino, f"post-{red}.txt")
     if os.path.exists(archivo):
         continue
     texto = (redes.get(red) or "").strip()
     if not texto and red == "threads":
         texto = corto(redes.get("instagram") or base)
+    if not texto and red == "linkedin":
+        texto = (redes.get("facebook") or base).strip()
+        texto = texto if len(texto) <= limite else corto(texto, limite)
     texto = (texto or base).strip()
     if not texto:
         sys.exit(f"Sin texto para {red}: añade \"redes\" o \"youtube\" a {ruta}")
