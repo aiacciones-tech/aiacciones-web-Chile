@@ -176,7 +176,12 @@
    "nombre_completo": "البنك السعودي الأول",
    "latino": "SAB",
    "busqueda": "سهم الأول",
-   "hechos": []
+   "hechos": [
+    {
+     "fecha": "2026-12-14",
+     "youtube": "ybF5G-OWIZQ"
+    }
+   ]
   },
   {
    "id": "bsf",
