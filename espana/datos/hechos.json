@@ -1,6 +1,107 @@
 {
- "actualizado": "2026-12-11T21:45Z",
+ "actualizado": "2026-12-14T22:02Z",
  "items": [
+  {
+   "id": "356b9e52-97d8-4cf9-bd3f-74d881547b45",
+   "tipo": "OIR",
+   "fecha": "2026-12-14 20:44",
+   "entidad": "INTERNATIONAL CONSOLIDATED AIRLINES GROUP, S.A.",
+   "nif": "A85845535",
+   "categoria": "Programas de recompra de acciones, estabilización y autocartera",
+   "titulo": "La Sociedad remite información sobre las operaciones efectuadas al amparo de su programa de recompra de acciones",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b356b9e52-97d8-4cf9-bd3f-74d881547b45%7d",
+   "ticker": "IAG",
+   "temas": []
+  },
+  {
+   "id": "60b8f122-4a34-4e59-b9cc-f57c5ce948ab",
+   "tipo": "OIR",
+   "fecha": "2026-12-14 18:53",
+   "entidad": "PUIG BRANDS, S.A.",
+   "nif": "A66674904",
+   "categoria": "Otra información relevante",
+   "titulo": "La Sociedad comunica que ha acordado convocar Junta General Extraordinaria de Accionistas para las 11:00h del día 20 de enero de 2027 (en primera convocatoria) y remite orden del día.",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b60b8f122-4a34-4e59-b9cc-f57c5ce948ab%7d",
+   "ticker": "PUIG",
+   "temas": []
+  },
+  {
+   "id": "326b1a65-e5ce-486b-86a3-75e5a732a371",
+   "tipo": "OIR",
+   "fecha": "2026-12-14 18:07",
+   "entidad": "TELEFONICA, S.A.",
+   "nif": "A28015865",
+   "categoria": "Otra información relevante",
+   "titulo": "Telefónica ha resultado adjudicataria provisional de derechos de emisión en exclusiva de la Segunda División.",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b326b1a65-e5ce-486b-86a3-75e5a732a371%7d",
+   "ticker": "TEF",
+   "temas": [
+    "resultados"
+   ]
+  },
+  {
+   "id": "9e6941a4-c178-4e41-9348-821a966c3321",
+   "tipo": "OIR",
+   "fecha": "2026-12-14 12:29",
+   "entidad": "AMADEUS IT GROUP, S.A.",
+   "nif": "A",
+   "categoria": "Otra información relevante",
+   "titulo": "Política de dividendos y dividendo a cuenta resultados 2026",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b9e6941a4-c178-4e41-9348-821a966c3321%7d",
+   "ticker": "AMS",
+   "temas": [
+    "resultados",
+    "dividendos"
+   ]
+  },
+  {
+   "id": "881e523d-ae74-45b4-9e6a-ae547dfdb519",
+   "tipo": "OIR",
+   "fecha": "2026-12-14 11:03",
+   "entidad": "BANCO BILBAO VIZCAYA ARGENTARIA, S.A.",
+   "nif": "A48265169",
+   "categoria": "Programas de recompra de acciones, estabilización y autocartera",
+   "titulo": "La Sociedad comunica información relativa a la ejecución del programa de recompra de acciones.",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b881e523d-ae74-45b4-9e6a-ae547dfdb519%7d",
+   "ticker": "BBVA",
+   "temas": []
+  },
+  {
+   "id": "43dfb8f5-7e82-4945-8c47-a784697624c4",
+   "tipo": "OIR",
+   "fecha": "2026-12-14 10:29",
+   "entidad": "ARCELORMITTAL, S.A.",
+   "nif": "N0181056C",
+   "categoria": "Otra información relevante",
+   "titulo": "Relación de operaciones con acciones propias efectuadas entre el 7 y el 11 de diciembre de 2026, en el marco del programa de recompra de acciones anunciado el 30 de junio de 2026.",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b43dfb8f5-7e82-4945-8c47-a784697624c4%7d",
+   "ticker": "MTS",
+   "temas": []
+  },
+  {
+   "id": "392e2916-3c00-48d5-9faa-db49d58ea87e",
+   "tipo": "OIR",
+   "fecha": "2026-12-14 08:40",
+   "entidad": "TELEFONICA, S.A.",
+   "nif": "A28015865",
+   "categoria": "Sobre operaciones corporativas",
+   "titulo": "Relacionado con la comunicación nº 38923 del 18/02/2026 (15:00)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b392e2916-3c00-48d5-9faa-db49d58ea87e%7d",
+   "ticker": "TEF",
+   "temas": []
+  },
+  {
+   "id": "302da4e5-3fa6-4f90-aec2-a4be552793f5",
+   "tipo": "OIR",
+   "fecha": "2026-12-14 08:40",
+   "entidad": "TELEFONICA, S.A.",
+   "nif": "A28015865",
+   "categoria": "Sobre operaciones corporativas",
+   "titulo": "Telefónica informa acerca de la decisión de CMA en relación a la adquisición de Netomnia.",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b302da4e5-3fa6-4f90-aec2-a4be552793f5%7d",
+   "ticker": "TEF",
+   "temas": []
+  },
   {
    "id": "3230252b-49b4-4baf-a9ab-6afc9aea552e",
    "tipo": "OIR",
