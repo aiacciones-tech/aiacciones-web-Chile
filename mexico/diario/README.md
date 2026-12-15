@@ -18,7 +18,7 @@ Grupo México 3T26 (95.7 % de retención): una cifra grande de gancho y 3-4 cifr
 - Escenas: `titulo` (gancho con `big` = la cifra clave y «N cifras para entenderlo»), 3-4 `cifra`/`kpis` con `n`, `fin`.
 - Voz del gancho empieza por «Soy Mateo, presentador con IA de AI Acciones México.» La del `fin`: «Son datos, no recomendación. AI Acciones México
   no tiene posiciones en las empresas analizadas. Suscríbete para ver más acciones de la Bolsa Mexicana.»
-- Total 45-59 s (el render falla si pasa de 59 s): cada locución de 1-2 frases cortas. Números con comas de miles y punto decimal.
+- Total 45-55 s (el render falla si pasa de 59 s; amx-3t26 quedó en 59.0 s justo, apunta a ~50): cada locución de 1-2 frases cortas. Números con comas de miles y punto decimal.
 - `"foto"`: clave de `mexico/fotos/fotos.json` (regla de Daniel: foto libre de la empresa con crédito). Si falta, búscala con
   `bash fotos-cl/pedir.sh buscar mx-<id> <pedido.json> <scratch>/c` y `... bajar ...` (ver mexico/fotos y mexico/dividendos/README.md).
   Elige una foto que muestre claramente a la empresa (tienda, planta, sede con el logo, flota). Sin foto libre clara, quita `"foto"`.
