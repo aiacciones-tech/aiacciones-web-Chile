@@ -1,0 +1,33 @@
+{
+ "fecha": "2026-12-15",
+ "cabecera": "DAX am Abend · 15. Dezember 2026",
+ "out": "dax-2026-12-15-GE.mp4",
+ "fuente": "Quellen: TradingView (Xetra-Schlusskurse), dpa-AFX\nüber finanzen.net und onvista (15. Dezember 2026).",
+ "titulo_yt": "Heidelberg Materials Aktie −7,1 %: vorsichtige Töne – DAX −0,9 %",
+ "resumen": "Der DAX schließt am Dienstag, 15. Dezember, 0,85 % tiefer bei 25.141,77 Punkten. Laut dpa-AFX haben sich die ZEW-Konjunkturerwartungen stärker als erwartet eingetrübt, und vor dem Jahresende halten sich Anleger zurück.",
+ "claves": ["ZEW-Konjunkturerwartungen fallen stärker als erwartet auf 24 Punkte (dpa-AFX)",
+            "Heidelberg Materials −7,12 %: laut Händlern vorsichtige Töne bei einem Pre-Close-Call (dpa-AFX)",
+            "Rheinmetall +4,11 %: Rüstungswerte gefragt (dpa-AFX)",
+            "DAX nur noch 0,4 % über der 200-Tage-Linie (berechnet)"],
+ "tags": ["Heidelberg Materials", "Rheinmetall", "Deutsche Bank", "BMW", "ZEW"],
+ "escenas": [
+  {"tipo": "titulo", "kicker": "DAX · Handelstag vom", "fecha": "Di., 15. Dezember 2026",
+   "indices": [["DAX", "−0,85 %", "25.141,77", "neg"], ["MDAX", "−0,50 %", "30.073,19", "neg"]],
+   "pregunta": "Konjunktursorgen",
+   "voz": "DAX, Dienstag, 15. Dezember. Konjunktursorgen. Drei Punkte."},
+  {"tipo": "cifra", "n": 1, "label": "Das Wichtigste", "big": "−0,85 %", "delta": "DAX schließt bei 25.142 Punkten", "color": "neg",
+   "nota": "ZEW-Erwartungen fallen stärker\nals erwartet auf 24 Punkte\n(dpa-AFX).",
+   "voz": "Eins. Der DAX fällt um 0,9 Prozent auf 25.142 Punkte. Laut dpa-AFX haben sich die ZEW-Konjunkturerwartungen stärker als erwartet eingetrübt. Vor dem Jahresende halten sich Anleger zurück."},
+  {"tipo": "cifra", "n": 2, "label": "Gewinner und Verlierer", "big": "−7,12 %", "delta": "Heidelberg Materials hinten", "color": "neg",
+   "barras": [["Rheinmetall", 4.11], ["BMW", 1.93], ["Deutsche Bank", -3.46], ["Heidelberg Mat.", -7.12]],
+   "nota": "Heidelberg: vorsichtige Töne beim\nPre-Close-Call. Rheinmetall:\nRüstungswerte gefragt (dpa-AFX).",
+   "voz": "Zwei. Heidelberg Materials verliert 7,1 Prozent. Laut Händlern äußerte sich der Konzern vor den Jahreszahlen überraschend vorsichtig. Rheinmetall gewinnt 4,1 Prozent, Rüstungswerte sind gefragt."},
+  {"tipo": "kpis", "n": 3, "label": "Charttechnik DAX",
+   "items": [["42", "RSI 14", "blue"], ["+0,4 %", "über der 200-Tage-Linie (berechnet)", "teal"], ["−6,9 %", "unter dem Rekordhoch vom 12. November", "neg"]],
+   "nota": "Das sind Daten, keine Kauf- oder Verkaufssignale.",
+   "voz": "Drei. Der DAX liegt nur noch 0,4 Prozent über seiner 200-Tage-Linie und 6,9 Prozent unter dem Rekordhoch."},
+  {"tipo": "fin", "nombre": "Wall Street auf Deutsch", "titular": "Morgen früh:\nWall Street", "cta": "Tagesbericht vor Börsenstart",
+   "pregunta": "Hat Sie das Minus bei\nHeidelberg überrascht?",
+   "voz": "Hat Sie das Minus bei Heidelberg überrascht? Schreiben Sie es in die Kommentare. Den Tagesbericht gibt es morgen früh. Keine Anlageberatung."}
+ ]
+}
