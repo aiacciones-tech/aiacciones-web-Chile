@@ -62,5 +62,9 @@
    "utc": "2026-12-13T23:42:40+00:00"
   }
  ],
- "dias": []
+ "dias": [],
+ "fin_alternancia": "2026-12-14",
+ "ganador": "A",
+ "metrica": "sin datos (se deja la A)",
+ "cerrado": "2026-12-15T04:56:35+00:00"
 }
