@@ -84,7 +84,7 @@ def gql(consulta):
         cuerpo = e.read().decode("utf-8", "replace")
         if e.code == 401:
             sys.exit(f"Buffer rechazó la clave (401). Revisa el secreto {CLAVE}.")
-        sys.exit(f"Error HTTP {e.code} de Buffer: {cuerpo[:800]}")
+        sys.exit(f"Error HTTP {e.code} de Buffer (clave {CLAVE}): {cuerpo[:800]}")
     if datos.get("errors"):
         sys.exit(f"Error de Buffer: {json.dumps(datos['errors'], ensure_ascii=False)[:800]}")
     return datos["data"]
