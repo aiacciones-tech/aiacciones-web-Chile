@@ -61,7 +61,7 @@ fundamental, resultados). Lo manda .github/workflows/buffer-threads-EAU.yml con 
                               repetir en Threads los videos viejos
 Solo usa la biblioteca estándar de Python.
 """
-import json, os, re, subprocess, sys, unicodedata, urllib.request
+import hashlib, json, os, re, subprocess, sys, unicodedata, urllib.request
 from datetime import datetime, time, timedelta, timezone
 from zoneinfo import ZoneInfo
 
@@ -70,6 +70,10 @@ MODOS = {"ahora": "shareNow", "cola": "addToQueue", "borrador": "addToQueue"}
 
 
 CLAVE = "BUFFER_API_KEY"  # España usa BUFFER_API_KEY_ES (su propia cuenta de Buffer) si existe
+
+
+ULTIMO_HTTP = {}  # código y cabeceras de límite del último error HTTP de Buffer
+CACHE_HORAS = 6  # la lista de canales de cada cuenta se guarda 6 h (Daniel, 15-dic-2026)
 
 
 def gql(consulta):
@@ -82,6 +86,7 @@ def gql(consulta):
             datos = json.loads(r.read())
     except urllib.error.HTTPError as e:
         cuerpo = e.read().decode("utf-8", "replace")
+        ULTIMO_HTTP.update(codigo=e.code, retry=e.headers.get("Retry-After"), limite=e.headers.get("RateLimit"))
         if e.code == 401:
             sys.exit(f"Buffer rechazó la clave (401). Revisa el secreto {CLAVE}.")
         sys.exit(f"Error HTTP {e.code} de Buffer (clave {CLAVE}): {cuerpo[:800]}")
@@ -103,7 +108,57 @@ def largo_x(texto):
     return n
 
 
+def _cache_archivo():
+    """Archivo de caché de la cuenta de CLAVE en BUFFER_CACHE_DIR (buffer.yml lo guarda con actions/cache), o None.
+    El nombre es un hash corto de la clave: la clave nunca se escribe."""
+    carpeta = os.environ.get("BUFFER_CACHE_DIR")
+    if not carpeta:
+        return None
+    os.makedirs(carpeta, exist_ok=True)
+    return os.path.join(carpeta, hashlib.sha256(os.environ[CLAVE].encode()).hexdigest()[:16] + ".json")
+
+
 def canales():
+    """Canales de la cuenta de CLAVE. La lista se guarda CACHE_HORAS en BUFFER_CACHE_DIR para no gastar en cada corrida
+    el cupo de 30 días de la API (15-dic-2026: consultar los canales 15-20 veces al día agotó dos cuentas). Si la cuenta
+    da 429, se salta (lista vacía, sin error) y no se vuelve a consultar hasta pasadas CACHE_HORAS o el Retry-After."""
+    archivo = _cache_archivo()
+    ahora = datetime.now(timezone.utc).timestamp()
+    previo = {}
+    if archivo and os.path.exists(archivo):
+        try:
+            previo = json.load(open(archivo, encoding="utf-8"))
+        except ValueError:
+            previo = {}
+    if previo.get("bloqueada_hasta", 0) > ahora:
+        hasta = datetime.fromtimestamp(previo["bloqueada_hasta"], timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
+        print(f"Aviso: {CLAVE} tiene el límite de Buffer agotado (429); la salto hasta {hasta}.")
+        return []
+    if previo.get("canales") is not None and ahora - previo.get("fecha", 0) < CACHE_HORAS * 3600:
+        return [dict(c, clave=CLAVE) for c in previo["canales"]]
+    ULTIMO_HTTP.clear()
+    try:
+        todos = _canales_api()
+    except SystemExit:
+        if ULTIMO_HTTP.get("codigo") != 429:
+            raise
+        retry = ULTIMO_HTTP.get("retry")
+        espera = min(int(retry), CACHE_HORAS * 3600) if (retry or "").isdigit() else CACHE_HORAS * 3600
+        libre = (datetime.now(timezone.utc) + timedelta(seconds=int(retry))).strftime("%Y-%m-%d %H:%M UTC") \
+            if (retry or "").isdigit() else "sin fecha (Buffer no mandó Retry-After)"
+        print(f"Aviso: {CLAVE} da 429 (límite de la API de Buffer); la salto y sigo con las demás cuentas. "
+              f"Buffer la libera: {libre}. RateLimit: {ULTIMO_HTTP.get('limite') or '-'}")
+        if archivo:
+            json.dump({"bloqueada_hasta": ahora + espera, "retry_after": retry, "ratelimit": ULTIMO_HTTP.get("limite")},
+                      open(archivo, "w", encoding="utf-8"))
+        return []
+    if archivo:
+        json.dump({"fecha": ahora, "canales": [{k: v for k, v in c.items() if k != "clave"} for c in todos]},
+                  open(archivo, "w", encoding="utf-8"))
+    return todos
+
+
+def _canales_api():
     orgs = gql("query { account { organizations { id name } } }")["account"]["organizations"]
     todos = []
     for org in orgs:
@@ -254,8 +309,10 @@ def canales_espana():
     """Canales de España de sus propias cuentas de Buffer (BUFFER_API_KEY_ES y BUFFER_API_KEY_ES2)."""
     global CLAVE
     propios = []
-    for clave in CLAVES_ES:
-        if os.environ.get(clave):
+    for clave in CLAVES_ES + ("BUFFER_API_KEY_CL1",):
+        # BUFFER_API_KEY_CL1: la cuenta vieja de Chile, donde está la página de LinkedIn de España; solo si Chile ya
+        # publica con otra (BUFFER_API_KEY_CL2), para no volver a depender de la cuenta con la que publica Chile
+        if os.environ.get(clave) and not (clave == "BUFFER_API_KEY_CL1" and os.environ[clave] == os.environ.get("BUFFER_API_KEY")):
             CLAVE = clave
             try:  # si una cuenta de España falla (p. ej. 429 en la de Instagram), las demás redes de España salen igual
                 propios += [c for c in canales() if es_de(c, "espana")]
