@@ -168,7 +168,7 @@ def canales_chile():
     global CLAVE
     usar_clave("chile")
     lista = canales()
-    for clave in CLAVES_ES:
+    for clave in CLAVES_ES[:1]:  # BUFFER_API_KEY_ES2 es solo el Instagram de España: consultarla en cada corrida de Chile agotaba su cupo
         if os.environ.get(clave):
             CLAVE = clave
             try:  # si la cuenta de España falla (p. ej. 429), Chile sigue con su propia cuenta
@@ -211,7 +211,10 @@ def canales_espana():
     for clave in CLAVES_ES:
         if os.environ.get(clave):
             CLAVE = clave
-            propios += [c for c in canales() if es_de(c, "espana")]
+            try:  # si una cuenta de España falla (p. ej. 429 en la de Instagram), las demás redes de España salen igual
+                propios += [c for c in canales() if es_de(c, "espana")]
+            except SystemExit as e:
+                print(f"Aviso: no pude leer los canales de {clave}, sigo sin ellos: {str(e)[:200]}")
     return propios
 
 
@@ -341,15 +344,16 @@ def programar(base):
         return
     if pais in PROPIOS and not os.environ.get(PROPIOS[pais][0][0]):
         sys.exit(f"Falta el secreto {PROPIOS[pais][2]} para mandar {base}.")
-    # España: canales de su propia cuenta de Buffer (si hay clave) y, como respaldo, los de la cuenta de Chile
+    # España: solo los canales de sus propias cuentas de Buffer (BUFFER_API_KEY_ES y _ES2), sin consultar la de Chile
+    # (15-dic-2026: un 429 de otra cuenta dejaba a España sin publicar nada). Sin BUFFER_API_KEY_ES, usa la de Chile.
     # EAU y Qatar: solo los de su cuenta
-    lista = canales_eau(pais) if pais in PROPIOS else canales_chile()
-    if pais not in PROPIOS:
+    if pais == "espana" and os.environ.get("BUFFER_API_KEY_ES"):
+        lista = canales_espana()
         usar_clave(pais)
-    if pais == "espana" and CLAVE != "BUFFER_API_KEY":
-        propios = canales_espana()
-        servicios = {c["service"].lower() for c in propios}
-        lista = propios + [c for c in lista if c["service"].lower() not in servicios]
+    else:
+        lista = canales_eau(pais) if pais in PROPIOS else canales_chile()
+        if pais not in PROPIOS:
+            usar_clave(pais)
     fallas = []
     for slug, red in pendientes:
         r = REDES[red]
