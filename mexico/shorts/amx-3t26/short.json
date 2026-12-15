@@ -1,0 +1,44 @@
+{
+  "empresa": "América Móvil",
+  "periodo": "3T26",
+  "foto": "AMX",
+  "out": "short.mp4",
+  "voz": "es-MX-JorgeNeural",
+  "rate": "+5%",
+  "fuente": "Fuente: reporte 3T26 de América Móvil (oct-2026),\nvía DPL News y TeleSemana. Cifras en pesos.",
+  "escenas": [
+    {"tipo": "titulo", "kicker": "Bolsa Mexicana · AMX",
+     "titulo": "Gana 7% más\ncon el pospago", "big": "+7%", "color": "verde", "big_label": "utilidad neta del 3T26 vs. 3T25",
+     "pregunta": "4 cifras para entenderlo",
+     "voz": "Soy Mateo, presentador con IA de AI Acciones México. América Móvil, la dueña de Telcel, ganó siete por ciento más en el tercer trimestre. Te lo explico en cuatro cifras."},
+    {"tipo": "cifra", "n": 1, "label": "Ingresos del trimestre", "big": "$250,634 M", "delta": "+7.6% vs. 3T25", "color": "verde",
+     "nota": "Millones de pesos. Julio a septiembre de 2026.",
+     "voz": "Uno. Ingresó 250 mil 634 millones de pesos, 7.6 por ciento más que hace un año."},
+    {"tipo": "cifra", "n": 2, "label": "Utilidad neta", "big": "$24,282 M", "delta": "+7% vs. 3T25", "color": "verde",
+     "nota": "Millones de pesos.",
+     "voz": "Dos. Su utilidad neta fue de 24 mil 282 millones de pesos, siete por ciento más."},
+    {"tipo": "cifra", "n": 3, "label": "EBITDA (flujo operativo)", "big": "$102,156 M", "delta": "+8.9% · margen 40.8%", "color": "verde",
+     "nota": "Millones de pesos. Margen: +0.5 puntos en un año.",
+     "voz": "Tres. Su flujo operativo, el EBITDA, creció 8.9 por ciento, con un margen de 40.8 por ciento."},
+    {"tipo": "kpis", "n": 4, "label": "Cuatro: el pospago",
+     "items": [["+3.1 M", "altas netas de\npospago en el 3T26", "verde"], ["+8.9%", "clientes de pospago\nen un año (153 M)", "verde"]],
+     "voz": "Cuatro. Sumó 3.1 millones de clientes de pospago, los que pagan un plan cada mes. Esa base creció 8.9 por ciento en un año."},
+    {"tipo": "fin", "nombre": "América Móvil · 3T26", "titular": "El pospago empuja\nla utilidad.", "cta": "Suscríbete: más acciones BMV",
+     "voz": "Son datos, no recomendación. AI Acciones México no tiene posiciones en las empresas analizadas. Suscríbete para ver más acciones de la Bolsa Mexicana."}
+  ],
+  "youtube": {
+    "privacy": "public",
+    "title": "América Móvil (Telcel) gana 7% más: 4 cifras del 3T26 #Shorts",
+    "description": "América Móvil (AMX), la dueña de Telcel, en el tercer trimestre de 2026, en 4 cifras:\n• Ingresos: 250,634 millones de pesos (+7.6% anual).\n• Utilidad neta: 24,282 millones de pesos (+7%).\n• EBITDA: 102,156 millones de pesos (+8.9%), con margen de 40.8% (+0.5 puntos).\n• Pospago: 3.1 millones de altas netas en el trimestre; la base de pospago creció 8.9% en un año (unos 153 millones de clientes).\n\nFuente: reporte del 3T26 de América Móvil (octubre de 2026), vía DPL News y TeleSemana.\n\nFoto: Torre Telcel (sede de América Móvil) en Plaza Carso, Ciudad de México. «Plaza Carso Mexico.jpg», Gzzz, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Plaza_Carso_Mexico.jpg (recortada y oscurecida).\n\nHerramientas que usamos para seguir la Bolsa (enlace de afiliado: si te suscribes, el canal puede recibir una comisión sin costo extra para ti): https://aiacciones.es/mexico/?utm_source=youtube&utm_medium=descripcion&utm_campaign=herramientas\n\nPresenta Mateo, el presentador virtual de AI Acciones México: es una inteligencia artificial; su voz es sintética y el análisis se revisa con las fuentes oficiales.\n\nSon datos, no recomendación. AI Acciones México no tiene posiciones en las empresas analizadas. Invertir conlleva riesgo.\n\n#AmericaMovil #Telcel #BolsaMexicana #BMV #Shorts",
+    "tags": ["América Móvil", "AMX", "Telcel", "resultados 3T26", "Bolsa Mexicana de Valores", "BMV", "acciones mexicanas", "AI Acciones México"]
+  },
+  "redes": {
+    "facebook": "América Móvil (Telcel) ganó 7% más en el 3T26 📈\n\n• Ingresos: $250,634 M (+7.6%)\n• Utilidad neta: $24,282 M (+7%)\n• EBITDA: $102,156 M (+8.9%), margen 40.8%\n• Pospago: +3.1 M clientes en el trimestre\n\nMás acciones de la Bolsa Mexicana en YouTube 👉 https://www.youtube.com/@aiaccionesmexico\n\nPresenta Mateo, presentador virtual con IA (voz sintética). Son datos, no recomendación.\nFoto: Gzzz, CC BY-SA 4.0 (Wikimedia Commons).\n\n#AmericaMovil #AMX #Telcel #BolsaMexicana #BMV",
+    "instagram": "América Móvil (Telcel) ganó 7% más en el 3T26 📈\n\n• Ingresos: $250,634 M (+7.6%)\n• Utilidad neta: $24,282 M (+7%)\n• EBITDA: $102,156 M (+8.9%), margen 40.8%\n• Pospago: +3.1 M clientes en el trimestre\n\nMás acciones de la Bolsa Mexicana en YouTube: @aiaccionesmexico (enlace en el perfil)\n\nPresenta Mateo, presentador virtual con IA (voz sintética). Son datos, no recomendación.\nFoto: Gzzz, CC BY-SA 4.0 (Wikimedia Commons).\n\n#AmericaMovil #AMX #Telcel #BolsaMexicana #BMV #Inversiones",
+    "threads": "América Móvil (Telcel) ganó 7% más en el 3T26 📈\n\n• Ingresos: $250,634 M (+7.6%)\n• Utilidad neta: $24,282 M (+7%)\n• EBITDA: $102,156 M (+8.9%)\n• Pospago: +3.1 M clientes\n\nMás acciones de la BMV en YouTube: @aiaccionesmexico\n\nPresenta Mateo, presentador con IA (voz sintética). Son datos, no recomendación. Foto: Gzzz, CC BY-SA 4.0."
+  },
+  "verificacion": {
+    "fuentes": ["https://dplnews.com/america-movil-aumenta-ingresos-pese-caida-prepago/", "https://www.telesemana.com/blog/2026/10/21/america-movil-registro-una-utilidad-de-mas-de-us-1-300-millones-en-el-tercer-trimestre/"],
+    "fuera": ["Desconexiones de prepago en México (2.9 M): solo en una fuente"]
+  }
+}

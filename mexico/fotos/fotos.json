@@ -1,0 +1,59 @@
+{
+ "CEMEX": {
+  "archivo": "img/cemex.jpg",
+  "titulo": "File:Cemex Cement Conveyor Truck.jpg",
+  "autor": "Dan Davison",
+  "licencia": "CC BY 2.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Cemex_Cement_Conveyor_Truck.jpg",
+  "y": 0.5
+ },
+ "GCARSO": {
+  "archivo": "img/gcarso.jpg",
+  "titulo": "File:Sanborns Plaza Río Tijuana, Paseo de los Héroes 10130, 22010 Tijuana, Baja California.jpg",
+  "autor": "Keizers",
+  "licencia": "CC BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Sanborns_Plaza_R%C3%ADo_Tijuana,_Paseo_de_los_H%C3%A9roes_10130,_22010_Tijuana,_Baja_California.jpg",
+  "y": 0.45
+ },
+ "CHDRAUI": {
+  "archivo": "img/chdraui.jpg",
+  "titulo": "File:Super Chedraui Isla Mujeres.jpg",
+  "autor": "Larry D. Moore",
+  "licencia": "CC BY 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Super_Chedraui_Isla_Mujeres.jpg",
+  "y": 0.4
+ },
+ "ASUR": {
+  "archivo": "img/asur.jpg",
+  "titulo": "File:Cancún International Airport 2024a.jpg",
+  "autor": "Antony-22",
+  "licencia": "CC BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Canc%C3%BAn_International_Airport_2024a.jpg",
+  "y": 0.5
+ },
+ "KOF": {
+  "archivo": "img/kof.jpg",
+  "titulo": "File:Coca Cola-FEMSA CDMX -i---i- (29950751183).jpg",
+  "autor": "Gobierno CDMX",
+  "licencia": "CC0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Coca_Cola-FEMSA_CDMX_-i---i-_(29950751183).jpg",
+  "y": 0.5
+ },
+ "WALMEX": {
+  "archivo": "img/walmex.jpg",
+  "titulo": "File:Bodega Aurrera en Aguascalientes.JPG",
+  "autor": "Kalificado",
+  "licencia": "CC BY-SA 3.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Bodega_Aurrera_en_Aguascalientes.JPG",
+  "y": 0.55
+ },
+ "AMX": {
+  "archivo": "img/amx.jpg",
+  "titulo": "File:Plaza Carso Mexico.jpg",
+  "autor": "Gzzz",
+  "licencia": "CC BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Plaza_Carso_Mexico.jpg",
+  "y": 0.5,
+  "nota": "Recorte: Torre Telcel (sede de América Móvil) en Plaza Carso"
+ }
+}

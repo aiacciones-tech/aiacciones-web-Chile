@@ -19,6 +19,27 @@ C = {"verde": VERDE, "rojo": ROJO, "oro": ORO, "fg": FG, "muted": MUTED, "dim": 
 AQUI = os.path.dirname(os.path.abspath(__file__))
 LOGO = os.environ.get("LOGO", os.path.join(AQUI, "..", "marca", "logo-aiacciones-mexico.png"))
 MAXDUR = 59.0
+sys.path.insert(0, os.path.join(AQUI, "..", "fotos"))
+try:
+    import fotos_mx  # foto libre de la empresa (regla de Daniel, 13-dic-2026); clave "foto" de short.json
+except ImportError:
+    fotos_mx = None
+_FONDO = {}
+def fondo_foto(f):
+    """Pone de fondo la foto de la empresa (S["foto"]), oscurecida para que el texto se lea, y su crédito abajo."""
+    k = S.get("foto")
+    if not k or fotos_mx is None: return
+    if k not in _FONDO:
+        im = fotos_mx.foto(k, W, H)
+        if im is None: _FONDO[k] = None
+        else:
+            y = np.linspace(0, 1, H)[:, None, None]  # 0 arriba
+            al = np.clip(0.62 - 0.9 * y, 0.16, 0.62) + np.clip((y - 0.80) * 0.8, 0, 0.12)  # más visible arriba
+            bg = np.array([int(BG[i:i + 2], 16) for i in (1, 3, 5)], np.float32)
+            _FONDO[k] = (im.astype(np.float32) * al + bg * (1 - al)).astype(np.uint8)
+    if _FONDO[k] is None: return
+    f.figimage(_FONDO[k], 0, 0, zorder=-10, origin="upper")
+    f.text(0.07, 0.234, fotos_mx.credito(k), color=MUTED, fontsize=19, alpha=0.9)
 # Zonas seguras de Shorts: arriba ~8%, abajo ~22% y franja derecha. El contenido va entre y=0.25 y y=0.90.
 
 def ease(t): t = min(max(t, 0), 1); return 1 - (1 - t) ** 3
@@ -60,7 +81,7 @@ def bars(ax, b, t, fmt, hl):
         for yy, v in zip(y, vals): ax.text(v * e + max(vals) * 0.03, yy, fmt.format(v), va="center", color=FG, fontsize=32, weight="bold")
 
 def s_titulo(e, t):
-    f = fig(); a = ease(t / 0.5)
+    f = fig(); fondo_foto(f); a = ease(t / 0.5)
     # Insignia de Mateo (sin cara: aún no hay imagen aprobada del presentador)
     f.patches.append(plt.Circle((0.135, 0.735), 0.05, transform=f.transFigure, color=VERDE_OSC, figure=f, alpha=a))
     f.text(0.135, 0.735, "M", color=FG, fontsize=64, weight="bold", ha="center", va="center", alpha=a)
@@ -98,7 +119,7 @@ def s_kpis(e, t):
     return with_logo(to_arr(f))
 
 def s_fin(e, t):
-    f = fig(); a = ease(t / 0.5)
+    f = fig(); fondo_foto(f); a = ease(t / 0.5)
     f.text(0.07, 0.69, e["nombre"], color=FG, fontsize=58, weight="bold", alpha=a)
     f.text(0.07, 0.585, e["titular"], color=VERDE, fontsize=44, weight="bold", alpha=a, linespacing=1.3)
     f.text(0.07, 0.48, "▶ " + e["cta"], color=FG, fontsize=40, weight="bold", alpha=ease((t - 0.2) / 0.5))
