@@ -142,5 +142,21 @@
   "licencia": "CC BY 4.0",
   "pagina": "https://commons.wikimedia.org/wiki/File:An_ExxonMobil_gas_station_in_Hiawassee,_Georgia.jpg",
   "y": 0.5
+ },
+ "TTWO": {
+  "archivo": "img/ttwo.jpg",
+  "titulo": "File:20231022 Rockstar North.jpg",
+  "autor": "Discott",
+  "licencia": "CC0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:20231022_Rockstar_North.jpg",
+  "y": 0.55
+ },
+ "BMY": {
+  "archivo": "img/bmy.jpg",
+  "titulo": "File:Bristol-Myers Squibb building at 100 Nassau Park Boulevard 2010.jpg",
+  "autor": "Jonathan Schilling",
+  "licencia": "CC BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Bristol-Myers_Squibb_building_at_100_Nassau_Park_Boulevard_2010.jpg",
+  "y": 0.6
  }
 }

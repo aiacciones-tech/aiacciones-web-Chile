@@ -8,6 +8,8 @@ import os, sys, json, numpy as np
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 from comun import *
 import campana
+sys.path.insert(0, os.path.join(HERE, "..", "fotos"))
+import fotos   # foto de la empresa (Daniel, 13-dic-2026): en la escena titulo con "foto": "<TICKER>"; sin foto libre, sin foto
 W, H, FPS = 1080, 1920, 30
 AUD = os.environ.get("AUD", "aud"); MAXDUR = 59.0
 CTA = campana.activa()
@@ -36,7 +38,11 @@ def s_titulo(e, t):
         T(f, XL, y, nom, MUTED, 38, "bold", alpha=b)
         f.text(XL, y - 0.075, big, color=col(c), fontsize=110, weight="bold", ha="left", alpha=b)
         f.text(0.84, y - 0.06, sub, color=FG, fontsize=40, weight="bold", ha="right", alpha=b)
-    if e.get("pregunta"): T(f, XL, 0.295, e["pregunta"], BLUE, 38, "bold", alpha=ease((t - 0.4) / 0.5), va="top", linespacing=1.4)
+    px = fotos.foto(e["foto"], int(0.84 * W), int(0.15 * H)) if e.get("foto") else None
+    if px is not None:   # foto libre de la empresa bajo la cifra, con autor y licencia
+        b = ease((t - 0.3) / 0.5); ax = f.add_axes([XL, 0.31, 0.84, 0.15]); ax.axis("off"); ax.imshow(px, aspect="auto", alpha=b)
+        T(f, XL + 0.84, 0.297, fotos.credito(e["foto"], corto=True), MUTED, 18, ha="right", alpha=b, va="top")
+    if e.get("pregunta"): T(f, XL, 0.295 if px is None else 0.27, e["pregunta"], BLUE, 38, "bold", alpha=ease((t - 0.4) / 0.5), va="top", linespacing=1.4)
     return with_logo(to_arr(f), LG, x=W - 150 - 90, y=150)
 
 

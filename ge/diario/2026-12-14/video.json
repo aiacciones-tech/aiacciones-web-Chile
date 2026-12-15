@@ -1,0 +1,169 @@
+{
+ "fecha": "2026-12-14",
+ "titular": "Take-Two −9,4 %: GTA-Sorgen, S&P unter 7.000",
+ "nombres": {
+  "TTWO": "Take-Two",
+  "BMY": "Bristol-Myers Squibb",
+  "ORCL": "Oracle"
+ },
+ "ticker": [
+  "S&P 500 −1,15 %, Nasdaq 100 −1,37 %, Dow −1,01 %",
+  "Take-Two −9,40 %: Bericht zu GTA VI Online",
+  "Bristol-Myers −8,40 %: Studie verfehlt Ziel",
+  "Meta −4,10 % nach Störung bei Instagram und WhatsApp",
+  "Oracle nachbörslich +3,3 % nach Zahlen",
+  "VIX 24,60 (+5,9 %)"
+ ],
+ "voz": {
+  "s_gancho": "Take-Two minus 9,4 Prozent, Bristol-Myers minus 8,4 Prozent, und der S&P 500 rutscht unter 7.000 Punkte. Was dahintersteckt, erfahren Sie in fünf Minuten.",
+  "s_title": "Willkommen zum Tagesbericht von Wall Street auf Deutsch, Sitzung vom Montag, 14. Dezember. Das Fazit: Ein freundlicher Start drehte ins Minus, Technologiewerte führten den Rückgang an, und der S&P 500 schloss auf dem tiefsten Stand seit dem 20. November.",
+  "s_indices": "Der S&P 500 fiel um 1,15 Prozent auf 6.984,58 Punkte, der Nasdaq 100 um 1,37 Prozent. Der Dow Jones verlor 1,01 Prozent, der Russell 2000 0,97 Prozent. Im S&P 500 standen 141 Gewinnern 355 Verlierer gegenüber.",
+  "s_grandes": "Meta verlor 4,1 Prozent, Nvidia 3,1 und Microsoft 2,7 Prozent. Amazon und SpaceX legten leicht zu. Im Dow belasteten Goldman Sachs, Microsoft, JPMorgan und Boeing mit zusammen rund 258 Punkten, berechnet.",
+  "s_news": "Was bewegte den Markt? Laut Unusual Whales führten Technologie- und Kommunikationswerte den Rückgang an, nach einer schwachen Phase für KI-Aktien. Dazu kam eine Störung bei Meta: Facebook, Instagram und WhatsApp waren laut TipRanks über Stunden beeinträchtigt. Nach Börsenschluss meldete Oracle Zahlen über den Erwartungen, die Aktie stieg laut Unusual Whales nachbörslich um 3,3 Prozent.",
+  "s_sectores": "Von den sechs Sektoren, die wir verfolgen, schloss nur zyklischer Konsum knapp im Plus, mit 0,14 Prozent. Technologie war mit minus 1,85 Prozent der schwächste Sektor, vor Finanzen mit minus 1,2 Prozent.",
+  "s_macro": "Der Volatilitätsindex VIX stieg um 5,9 Prozent auf 24,60. Die Rendite der 10-jährigen US-Staatsanleihe fiel auf 4,85 Prozent, Gold verlor 1,7 Prozent, und WTI stieg leicht auf 77,45 Dollar. Für Anleger im Euroraum: Der Euro blieb mit 1,0739 Dollar fast unverändert, deshalb verlor der S&P 500 auch in Euro gerechnet 1,11 Prozent, berechnet. Der DAX hatte gestern 0,17 Prozent gewonnen.",
+  "s_tech_spx": "Charttechnik: Der S&P 500 liegt 5,3 Prozent unter seiner 200-Tage-Linie und 3,5 Prozent unter der 20-Tage-Linie. Der RSI fiel auf 34. Der Index schloss fast genau auf seinem Tagestief.",
+  "s_esc_spx": "Positiv wäre ein Schluss über der 20-Tage-Linie bei rund 7.239 Punkten. Negativ würde ein Schluss unter dem gestrigen Tief den Blick auf das Tief vom 20. November bei rund 6.883 lenken. Das sind Bedingungen, keine Prognosen.",
+  "s_tech_ndx": "Der Nasdaq 100 liegt 8 Prozent unter seiner 200-Tage-Linie und 2,7 Prozent unter der 20-Tage-Linie. Der RSI steht bei 41. Das Volumen lag 8 Prozent unter dem Zehn-Tage-Schnitt.",
+  "s_esc_ndx": "Für den Nasdaq 100 wäre ein Schluss über der 20-Tage-Linie bei rund 26.665 Punkten positiv. Unter dem Tief vom 20. November bei 24.910 würde sich das Bild eintrüben.",
+  "s_agenda": "New York öffnet heute um 15:30 Uhr unserer Zeit. Um 14:30 Uhr kommen die US-Erzeugerpreise für November. Laut Yahoo Finance endet heute die Haltefrist für rund 303 Millionen Anthropic-Aktien. Am Donnerstag legt Micron Zahlen vor.",
+  "s_fin": "Unser Fazit: Ein schwacher Wochenstart, angeführt von Technologie, mit Take-Two und Bristol-Myers unter den größten Verlierern. Folgen Sie uns kostenlos auf Telegram, der Link steht in der Beschreibung. Keine Anlageberatung. Text, Stimme und Grafiken sind mit KI erstellt. Bis morgen früh."
+ },
+ "indices": {
+  "titulo": "S&P 500 −1,15 %, Nasdaq 100 −1,37 %, Dow −1,01 %"
+ },
+ "grandes": {
+  "titulo": "Meta −4,1 %, Nvidia −3,1 % · Goldman belastet den Dow"
+ },
+ "noticias": {
+  "titulo": "Tech zieht den Markt nach unten",
+  "fuente": "Quellen: Unusual Whales, TipRanks, Benzinga (14. Dezember 2026).",
+  "items": [
+   [
+    "Tech",
+    "Technologie und Kommunikation führen den Rückgang an"
+   ],
+   [
+    "Meta",
+    "Störung bei Facebook, Instagram, WhatsApp"
+   ],
+   [
+    "Oracle",
+    "Zahlen über den Erwartungen; nachbörslich +3,3 %"
+   ],
+   [
+    "Breite",
+    "141 Gewinner, 355 Verlierer im S&P 500"
+   ]
+  ]
+ },
+ "sectores": {
+  "titulo": "Nur Konsum im Plus · Technologie −1,9 %",
+  "items": [
+   [
+    "Vorn",
+    "Zyklischer Konsum +0,14 %; Gesundheit −0,59 %; Industrie −0,84 %",
+    "teal"
+   ],
+   [
+    "Hinten",
+    "Technologie −1,85 %; Finanzen −1,20 %; Energie −0,92 %",
+    "neg"
+   ]
+  ]
+ },
+ "acciones": [
+  {
+   "ticker": "TTWO",
+   "noticia": "Unbestätigter Bericht: Online-Modus von GTA VI erst ab Sommer 2027 oder später (Unusual Whales).",
+   "lectura": "Laufende Ausgaben: 81 % der Buchungen (Q2).",
+   "fuente": "Kurs und Volumen: TradingView. Meldung: Unusual Whales (14. Dezember 2026). Euro berechnet.",
+   "voz": "Die erste Aktie: Take-Two, der Hersteller von GTA. Minus 9,40 Prozent auf 210,15 Dollar, umgerechnet rund 196 Euro. Laut Unusual Whales belastete ein unbestätigter Bericht, wonach der Online-Modus von GTA VI erst im Sommer 2027 oder später startet."
+  },
+  {
+   "ticker": "BMY",
+   "noticia": "Blutverdünner Milvexian verfehlt Hauptziel der Phase-3-Studie bei Schlaganfall (Yahoo Finance).",
+   "lectura": "Studie zu Vorhofflimmern folgt Anfang 2027.",
+   "fuente": "Kurs und Volumen: TradingView. Meldung: Yahoo Finance (14. Dezember 2026).",
+   "voz": "Bristol-Myers Squibb fiel um 8,40 Prozent, bei dreifachem Volumen. Laut Yahoo Finance verfehlte der Blutverdünner Milvexian in einer Studie der Phase 3 sein Hauptziel bei Schlaganfällen. Die Studie zum Vorhofflimmern folgt Anfang 2027."
+  },
+  {
+   "ticker": "META",
+   "noticia": "Störung bei Facebook, Instagram und WhatsApp; laut Meta kein Cyberangriff (TipRanks).",
+   "lectura": "Schwächster der großen Tech-Werte.",
+   "fuente": "Kurs und Volumen: TradingView. Meldung: TipRanks (14. Dezember 2026).",
+   "voz": "Meta verlor 4,10 Prozent auf 659,14 Dollar. Facebook, Instagram und WhatsApp waren laut TipRanks gestört. Meta sprach von einem technischen Problem in einem internen System, nicht von einem Cyberangriff."
+  },
+  {
+   "ticker": "ORCL",
+   "noticia": "Nach Börsenschluss: Umsatz 22,1 Mrd. $ (+38 %), Cloud +80 % (Benzinga); nachbörslich +3,3 % (Unusual Whales).",
+   "lectura": "Seit Jahresbeginn rund −50 %.",
+   "fuente": "Kurs und Volumen: TradingView. Meldung: Benzinga, Unusual Whales (14. Dezember 2026).",
+   "voz": "Oracle stieg im regulären Handel um 1,46 Prozent auf 98,60 Dollar. Nach Börsenschluss meldete der Konzern laut Benzinga 22,1 Milliarden Dollar Umsatz, ein Plus von 38 Prozent. Eine ausführliche Folge kommt in unserer Reihe «Die Wall-Street-Giganten»."
+  },
+  {
+   "ticker": "NVDA",
+   "noticia": "Keine eigene Meldung; KI-Werte insgesamt schwach (Unusual Whales).",
+   "lectura": "Seit Jahresbeginn rund −35 %.",
+   "fuente": "Kurs und Volumen: TradingView. Markt: Unusual Whales (14. Dezember 2026).",
+   "voz": "Nvidia fiel um 3,07 Prozent auf 123,62 Dollar und liegt seit Jahresbeginn rund 35 Prozent im Minus. Eine eigene Meldung fanden wir nicht. Unsere Giganten-Folge zu Nvidia finden Sie auf dem Kanal."
+  }
+ ],
+ "macro": {
+  "titulo": "VIX 24,60 · Gold −1,7 % · Euro stabil",
+  "items": {
+   "TVC:US10Y": "Rendite etwas tiefer",
+   "TVC:DXY": "Dollar etwas fester",
+   "TVC:VIX": "Volatilität steigt",
+   "TVC:USOIL": "Ölpreis leicht höher",
+   "TVC:GOLD": "Gold fällt"
+  },
+  "europa": "DAX +0,17 %, Euro Stoxx 50 unverändert am Montag: Xetra öffnet heute um 9:00 Uhr."
+ },
+ "tecnico": {
+  "spx": {
+   "titulo": "5,3 % unter der 200-Tage-Linie, RSI 34",
+   "rsi_txt": "neutral",
+   "leyenda": "lower left"
+  },
+  "ndx": {
+   "titulo": "8 % unter der 200-Tage-Linie, RSI 41",
+   "rsi_txt": "neutral",
+   "leyenda": "lower left"
+  }
+ },
+ "agenda": {
+  "titulo": "Heute: US-Erzeugerpreise",
+  "fuente": "Quellen: StockTitan (BLS-Termin), Yahoo Finance (10. Dezember 2026), Unusual Whales; Termine der Quartalszahlen: TradingView; NYSE-Handelskalender. Deutsche Zeit berechnet.",
+  "filas": [
+   [
+    "2026-12-15",
+    "US-Erzeugerpreise (PPI) November",
+    "08:30",
+    "geplant"
+   ],
+   [
+    "2026-12-15",
+    "Handelsbeginn New York",
+    "09:30",
+    "geplant"
+   ],
+   [
+    "2026-12-15",
+    "Anthropic: Haltefrist für rund 303 Mio. Aktien endet",
+    "",
+    "laut Yahoo Finance"
+   ],
+   [
+    "2026-12-17",
+    "Micron: Quartalszahlen",
+    "16:30",
+    "geplant"
+   ]
+  ]
+ },
+ "fin": {
+  "titular": "Take-Two −9,4 %: GTA-Sorgen, S&P unter 7.000",
+  "fuentes": "TradingView, Unusual Whales, TipRanks, Yahoo Finance, Benzinga"
+ }
+}
