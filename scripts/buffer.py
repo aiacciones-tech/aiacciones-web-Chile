@@ -15,6 +15,11 @@ Buffer, sus posts esperan sin dar error.
   python3 scripts/buffer.py programar cola # manda lo pendiente
 
 Secreto del repo: BUFFER_API_KEY (Buffer > Settings > API).
+Secreto BUFFER_API_KEY_CL2 (15-dic-2026): cuenta nueva de Buffer de Chile (X @aiacciones, LinkedIn AIAcciones Chile y
+LinkedIn AIAcciones España), porque la de BUFFER_API_KEY agotó su cupo mensual de la API. Si está, va primero; la
+antigua queda de respaldo, y una cuenta que responde 401 o 429 se salta sin parar a las demás.
+BUFFER_CACHE_DIR (opcional): carpeta donde se guarda la lista de canales de cada cuenta por 6 horas, para no gastar
+el cupo de la API en cada corrida (el workflow la conserva entre corridas con actions/cache). `verificar` la renueva.
 Variables del repo (opcionales, Settings > Secrets and variables > Actions > Variables):
   BUFFER_MODO   ahora (por defecto: se publica en X al tiro), cola (en el próximo horario
                 de la cola de Buffer) o borrador (queda en Borradores y Daniel lo aprueba)
@@ -61,7 +66,8 @@ fundamental, resultados). Lo manda .github/workflows/buffer-threads-EAU.yml con 
                               repetir en Threads los videos viejos
 Solo usa la biblioteca estándar de Python.
 """
-import json, os, re, subprocess, sys, unicodedata, urllib.request
+import hashlib, json, os, re, subprocess, sys, unicodedata, urllib.request
+import time as reloj
 from datetime import datetime, time, timedelta, timezone
 from zoneinfo import ZoneInfo
 
@@ -70,6 +76,10 @@ MODOS = {"ahora": "shareNow", "cola": "addToQueue", "borrador": "addToQueue"}
 
 
 CLAVE = "BUFFER_API_KEY"  # España usa BUFFER_API_KEY_ES (su propia cuenta de Buffer) si existe
+
+
+class ClaveCaida(Exception):
+    """La clave de Buffer no sirve ahora (401) o su cuenta agotó el cupo de la API (429)."""
 
 
 def gql(consulta):
@@ -83,7 +93,9 @@ def gql(consulta):
     except urllib.error.HTTPError as e:
         cuerpo = e.read().decode("utf-8", "replace")
         if e.code == 401:
-            sys.exit(f"Buffer rechazó la clave (401). Revisa el secreto {CLAVE}.")
+            raise ClaveCaida(f"Buffer rechazó la clave (401). Revisa el secreto {CLAVE}.")
+        if e.code == 429:
+            raise ClaveCaida(f"La cuenta de Buffer de {CLAVE} agotó su cupo de la API (429): {cuerpo[:300]}")
         sys.exit(f"Error HTTP {e.code} de Buffer: {cuerpo[:800]}")
     if datos.get("errors"):
         sys.exit(f"Error de Buffer: {json.dumps(datos['errors'], ensure_ascii=False)[:800]}")
@@ -103,7 +115,30 @@ def largo_x(texto):
     return n
 
 
+CACHE_HORAS = 6
+REFRESCAR = False  # verificar: siempre pide la lista a Buffer
+
+
 def canales():
+    """Canales de la cuenta de CLAVE (de BUFFER_CACHE_DIR si se pidieron hace menos de 6 horas)."""
+    carpeta = os.environ.get("BUFFER_CACHE_DIR")
+    ruta = None
+    if carpeta:
+        huella = hashlib.sha256(os.environ[CLAVE].encode()).hexdigest()[:16]
+        ruta = os.path.join(os.path.expanduser(carpeta), f"canales-{huella}.json")
+        if not REFRESCAR and os.path.exists(ruta) and reloj.time() - os.path.getmtime(ruta) < CACHE_HORAS * 3600:
+            try:
+                return [dict(c, clave=CLAVE) for c in json.load(open(ruta, encoding="utf-8"))]
+            except (ValueError, OSError):
+                pass
+    todos = canales_api()
+    if ruta:
+        os.makedirs(os.path.dirname(ruta), exist_ok=True)
+        json.dump(todos, open(ruta, "w", encoding="utf-8"), ensure_ascii=False)
+    return todos
+
+
+def canales_api():
     orgs = gql("query { account { organizations { id name } } }")["account"]["organizations"]
     todos = []
     for org in orgs:
@@ -171,6 +206,7 @@ def subido_antes(carpeta):
 
 
 CANAL_CL = "youtube.com/@aiaccioneschile"  # canal de YouTube de Chile
+CLAVES_CL = ("BUFFER_API_KEY_CL2", "BUFFER_API_KEY")  # cuentas de Buffer de Chile: la nueva (15-dic-2026) primero
 CLAVES_ES = ("BUFFER_API_KEY_ES", "BUFFER_API_KEY_ES2")  # cuentas de Buffer solo de España
 CLAVES_EAU = ("BUFFER_API_KEY_EAU", "BUFFER_API_KEY_EAU2")  # cuentas de Buffer solo de EAU (@AIStocksUAE)
 CANAL_EAU = "https://www.youtube.com/@AIStocksUAE"
@@ -209,15 +245,36 @@ def es_de(c, pais):
     return pais in nombre
 
 
+CHILE_SIN_CUENTA = False  # ninguna clave de Chile responde: X de Chile deja de ser obligatoria y espera
+
+
 def canales_chile():
-    """Canales de la cuenta de Chile, más los de las cuentas de España cuyo nombre dice "chile"."""
-    global CLAVE
-    usar_clave("chile")
-    lista = canales()
-    for clave in CLAVES_ES:
-        if os.environ.get(clave):
-            CLAVE = clave
-            lista += [c for c in canales() if es_de(c, "chile")]
+    """Canales de las cuentas de Chile (BUFFER_API_KEY_CL2 y BUFFER_API_KEY), más los de las cuentas de España cuyo
+    nombre dice "chile". Una cuenta caída (401/429) se salta; si un canal está en dos cuentas, vale la primera."""
+    global CLAVE, CHILE_SIN_CUENTA
+    lista, vistos, sirven = [], set(), 0
+    for clave in CLAVES_CL + CLAVES_ES:
+        if not os.environ.get(clave):
+            continue
+        CLAVE = clave
+        try:
+            nuevos = canales()
+        except ClaveCaida as e:
+            print(f"Aviso: {e}. Sigo con las otras cuentas.")
+            continue
+        if clave in CLAVES_CL:
+            sirven += 1
+        else:
+            nuevos = [c for c in nuevos if es_de(c, "chile")]
+        for c in nuevos:
+            marca = (c["service"].lower(), sin_tildes(c["name"]))
+            if marca not in vistos:
+                vistos.add(marca)
+                lista.append(c)
+    CHILE_SIN_CUENTA = not sirven
+    if CHILE_SIN_CUENTA:
+        print("Aviso: ninguna cuenta de Buffer de Chile responde (BUFFER_API_KEY_CL2 / BUFFER_API_KEY); "
+              "X y LinkedIn de Chile quedan pendientes.")
     usar_clave("chile")
     return lista
 
@@ -239,7 +296,7 @@ def elegir_canal(red, lista, pais="chile"):
             elegido = [c for c in elegido if not es_de(c, "espana")] or elegido
             if len(elegido) > 1:
                 elegido = [c for c in elegido if es_de(c, "chile")] or elegido
-    if not elegido and (pais != "chile" or not r["obligatoria"]):
+    if not elegido and (pais != "chile" or not r["obligatoria"] or CHILE_SIN_CUENTA):
         return None
     if len(elegido) != 1:
         sys.exit(f"Encontré {len(elegido)} canales de {r['nombre']} en Buffer; conecta uno o define la variable "
@@ -271,7 +328,10 @@ def canales_eau(pais="eau"):
 
 def usar_clave(pais):
     global CLAVE
-    CLAVE = "BUFFER_API_KEY_ES" if pais == "espana" and os.environ.get("BUFFER_API_KEY_ES") else "BUFFER_API_KEY"
+    if pais == "espana" and os.environ.get("BUFFER_API_KEY_ES"):
+        CLAVE = "BUFFER_API_KEY_ES"
+    else:
+        CLAVE = next((c for c in CLAVES_CL if os.environ.get(c)), "BUFFER_API_KEY")
 
 
 def verificar_propio(pais):
@@ -288,18 +348,21 @@ def verificar_propio(pais):
 
 
 def verificar():
+    global REFRESCAR
+    REFRESCAR = True
     lista = canales_chile()
     for c in lista:
         pausa = " (cola en pausa)" if c.get("isQueuePaused") else ""
         print(f"- {c['service']}: {c.get('displayName') or c['name']} [{c['id']}] en {c['org']}{pausa}")
     modo = os.environ.get("BUFFER_MODO") or "ahora"
     x = elegir_canal("x", lista)
-    print(f"OK: la clave funciona y los posts irán a X como @{x['name']} en modo {modo}.")
+    print(f"OK: la clave funciona y los posts irán a X como @{x['name']} ({x['clave']}) en modo {modo}." if x
+          else "X de Chile: sin cuenta de Buffer que responda.")
     hora = os.environ.get("BUFFER_HORA") or "no"
     print("Posts de noche: salen al tiro." if hora.strip().lower() == "no"
           else f"Posts mandados entre las 21:00 y las {hora} (hora de Chile) salen a las {hora}.")
     li = elegir_canal("linkedin", lista)
-    print(f"OK: LinkedIn como {li.get('displayName') or li['name']}." if li
+    print(f"OK: LinkedIn como {li.get('displayName') or li['name']} ({li['clave']})." if li
           else "LinkedIn todavía no está conectado en Buffer.")
     tt = elegir_canal("tiktok", lista)
     print(f"OK: TikTok como {tt.get('displayName') or tt['name']}." if tt
@@ -311,7 +374,7 @@ def verificar():
     print(f"OK: Instagram como {ig.get('displayName') or ig['name']}." if ig
           else "Instagram de Chile todavía no está conectado en Buffer.")
     usar_clave("espana")
-    if CLAVE != "BUFFER_API_KEY":
+    if CLAVE not in CLAVES_CL:
         print("España usa su propia cuenta de Buffer (BUFFER_API_KEY_ES):")
         propios = canales_espana()
         for c in propios:
@@ -403,7 +466,7 @@ def programar(base):
     lista = canales_eau(pais) if pais in PROPIOS else canales_chile()
     if pais not in PROPIOS:
         usar_clave(pais)
-    if pais == "espana" and CLAVE != "BUFFER_API_KEY":
+    if pais == "espana" and CLAVE not in CLAVES_CL:
         propios = canales_espana()
         servicios = {c["service"].lower() for c in propios}
         lista = propios + [c for c in lista if c["service"].lower() not in servicios]
@@ -484,11 +547,15 @@ def programar(base):
         if manana:
             # de noche: el post de Chile queda programado para la mañana
             modo_api, extra = "customScheduled", extra + f", dueAt: {json.dumps(manana)}"
-        resp = gql("mutation { createPost(input: {text: %s, channelId: %s, schedulingType: automatic, "
-                   "mode: %s%s}) { ... on PostActionSuccess { post { id dueAt } } "
-                   "... on MutationError { message } } }"
-                   % (json.dumps(texto, ensure_ascii=False), json.dumps(canal["id"]), modo_api,
-                      extra))["createPost"]
+        try:
+            resp = gql("mutation { createPost(input: {text: %s, channelId: %s, schedulingType: automatic, "
+                       "mode: %s%s}) { ... on PostActionSuccess { post { id dueAt } } "
+                       "... on MutationError { message } } }"
+                       % (json.dumps(texto, ensure_ascii=False), json.dumps(canal["id"]), modo_api,
+                          extra))["createPost"]
+        except ClaveCaida as e:
+            fallas.append(f"{slug} ({r['nombre']}): {e}")
+            continue
         if "post" not in resp:
             fallas.append(f"{slug} ({r['nombre']}): {resp.get('message')}")
             continue
@@ -503,7 +570,7 @@ def programar(base):
         sys.exit("No se mandaron:\n" + "\n".join(fallas))
 
 
-if __name__ == "__main__":
+def principal():
     if sys.argv[1:] == ["verificar"]:
         verificar()
     elif sys.argv[1:2] == ["verificar"] and len(sys.argv) == 3 and sys.argv[2] in PROPIOS:
@@ -512,3 +579,10 @@ if __name__ == "__main__":
         programar(sys.argv[2])
     else:
         sys.exit(__doc__)
+
+
+if __name__ == "__main__":
+    try:
+        principal()
+    except ClaveCaida as e:
+        sys.exit(str(e))

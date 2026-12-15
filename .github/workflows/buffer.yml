@@ -31,6 +31,10 @@ jobs:
     runs-on: ubuntu-latest
     env:
       BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+      # cuenta nueva de Buffer de Chile (15-dic-2026): X @aiacciones y LinkedIn Chile/España; va antes que BUFFER_API_KEY
+      BUFFER_API_KEY_CL2: ${{ secrets.BUFFER_API_KEY_CL2 }}
+      # lista de canales de cada cuenta guardada 6 horas entre corridas, para no agotar el cupo mensual de la API de Buffer
+      BUFFER_CACHE_DIR: ~/.cache/buffer-canales
       BUFFER_API_KEY_ES: ${{ secrets.BUFFER_API_KEY_ES }}
       BUFFER_API_KEY_ES2: ${{ secrets.BUFFER_API_KEY_ES2 }}
       BUFFER_API_KEY_EAU: ${{ secrets.BUFFER_ACCESS_TOKEN_EAU }}
@@ -73,6 +77,12 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: ${{ (github.event_name != 'workflow_dispatch' || inputs.modo == 'programar') && 'youtube-cola' || github.ref }}
+      - name: Recuperar canales de Buffer guardados
+        uses: actions/cache/restore@v4
+        with:
+          path: ~/.cache/buffer-canales
+          key: buffer-canales-${{ github.run_id }}
+          restore-keys: buffer-canales-
       - name: Verificar clave
         if: github.event_name == 'workflow_dispatch' && inputs.modo != 'programar'
         run: python3 scripts/buffer.py verificar
@@ -96,3 +106,9 @@ jobs:
           git commit -m "IDs de Buffer $(date -u +%F)"
           for i in 1 2 3; do git pull --rebase -q && git push && exit 0; sleep 5; done
           exit 1
+      - name: Guardar canales de Buffer
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: ~/.cache/buffer-canales
+          key: buffer-canales-${{ github.run_id }}-${{ github.run_attempt }}

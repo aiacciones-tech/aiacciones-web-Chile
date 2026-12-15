@@ -98,7 +98,7 @@ def buffer(ini_iso, fin_iso):
     """Posts enviados por Buffer (X, TikTok, LinkedIn...) en el período y sus métricas. Claves: BUFFER_API_KEY (Chile) y las de
     España (BUFFER_API_KEY_ES, _ES2), porque el TikTok aiaccioneschile está en la cuenta de Buffer de España. Clave = "servicio · cuenta"."""
     redes = {}
-    for var in ("BUFFER_API_KEY", "BUFFER_API_KEY_ES", "BUFFER_API_KEY_ES2"):
+    for var in ("BUFFER_API_KEY_CL2", "BUFFER_API_KEY", "BUFFER_API_KEY_ES", "BUFFER_API_KEY_ES2"):  # CL2: cuenta nueva de Chile (15-dic-2026)
         clave = os.environ.get(var, "").strip()
         if clave:
             buffer_cuenta(clave, ini_iso, fin_iso, redes, var)
