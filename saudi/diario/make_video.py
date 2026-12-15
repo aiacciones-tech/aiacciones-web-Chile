@@ -248,7 +248,7 @@ def s_osc(t):
         ax.set_xlim(-1, NBx); ax.yaxis.tick_right(); ax.tick_params(axis="y", labelsize=13); ax.set_xticks([])
         ax.legend(frameon=False, labelcolor=FG, fontsize=14, loc="upper left", ncol=3)
     ejes_fecha(ax3, dates, idx, NBx)
-    kd = r.get("cruce_k_d"); cm = r.get("cruce_macd"); sube = r["macd_hist"] >= r["macd_hist_prev"]
+    kd = r.get("cruce_k_d"); cm = r.get("cruce_macd"); sube = abs(r["macd_hist"]) >= abs(r["macd_hist_prev"])  # el histograma se ensancha si crece en valor absoluto
     filas = [("RSI 14 اليوم", num(r["rsi14"], 1), BLUE), ("RSI قبل 5 جلسات", num(r["rsi14_hace5"], 1), MUTED),
              ("مدى RSI في 3 أشهر", f"{num(r['rsi14_min_3m'], 1)} – {num(r['rsi14_max_3m'], 1)}", MUTED),
              ("العشوائي: K و D", f"{num(r['estoc_k'], 0)} · {num(r['estoc_d'], 0)}", TEAL)]
