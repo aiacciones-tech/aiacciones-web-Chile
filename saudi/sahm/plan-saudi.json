@@ -204,7 +204,12 @@
    "nombre_completo": "سليمان الحبيب",
    "latino": "Dr. Sulaiman Al Habib",
    "busqueda": "سهم الحبيب",
-   "hechos": []
+   "hechos": [
+    {
+     "fecha": "2026-12-15",
+     "youtube": "S3c_AB_hFl8"
+    }
+   ]
   },
   {
    "id": "mouwasat",
