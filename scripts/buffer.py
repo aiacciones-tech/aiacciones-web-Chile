@@ -217,7 +217,10 @@ def canales_chile():
     for clave in CLAVES_ES:
         if os.environ.get(clave):
             CLAVE = clave
-            lista += [c for c in canales() if es_de(c, "chile")]
+            try:  # si la cuenta de España falla (p. ej. 429), Chile sigue con su propia cuenta
+                lista += [c for c in canales() if es_de(c, "chile")]
+            except SystemExit as e:
+                print(f"Aviso: no pude leer los canales de {clave}, sigo sin ellos: {str(e)[:200]}")
     usar_clave("chile")
     return lista
 
