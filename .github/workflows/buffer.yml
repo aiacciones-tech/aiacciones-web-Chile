@@ -29,7 +29,7 @@ jobs:
   buffer:
     runs-on: ubuntu-latest
     env:
-      BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+      BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY_CL2 || secrets.BUFFER_API_KEY }}  # Chile: cuenta nueva (15-dic-2026)
       BUFFER_API_KEY_ES: ${{ secrets.BUFFER_API_KEY_ES }}
       BUFFER_API_KEY_ES2: ${{ secrets.BUFFER_API_KEY_ES2 }}
       BUFFER_API_KEY_EAU: ${{ secrets.BUFFER_ACCESS_TOKEN_EAU }}
