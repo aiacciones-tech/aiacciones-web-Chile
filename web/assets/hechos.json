@@ -1,6 +1,36 @@
 {
- "actualizado": "2026-12-15T15:41Z",
+ "actualizado": "2026-12-16T09:37Z",
  "items": [
+  {
+   "num": "2026120776364",
+   "id": "itau",
+   "ent": "BANCO ITAÚ CHILE",
+   "fecha": "2026-12-15 18:12",
+   "materias": [
+    "Colocaciones relacionadas"
+   ],
+   "url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=62cc031f44ee862583dfc9ef3f9c6c6bVFdwQmVVNXFSWGxOUkdNelRtcE5NazVCUFQwPQ==&secuencia=-1&t=1797413821"
+  },
+  {
+   "num": "2026120776299",
+   "id": "falabella",
+   "ent": "FALABELLA S.A.",
+   "fecha": "2026-12-15 17:46",
+   "materias": [
+    "Otros"
+   ],
+   "url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=a3065c00da5af298f77d6a4f52298020VFdwQmVVNXFSWGxOUkdNelRtcEpOVTlSUFQwPQ==&secuencia=-1&t=1797413821"
+  },
+  {
+   "num": "2026120775332",
+   "id": "bci",
+   "ent": "BANCO DE CREDITO E INVERSIONES",
+   "fecha": "2026-12-15 15:20",
+   "materias": [
+    "Otros"
+   ],
+   "url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=b640c173db8303b538475b290de0d206VFdwQmVVNXFSWGxOUkdNelRsUk5lazFuUFQwPQ==&secuencia=-1&t=1797413821"
+  },
   {
    "num": "2026120767445",
    "id": "itau",
@@ -9,7 +39,7 @@
    "materias": [
     "Colocaciones relacionadas"
    ],
-   "url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=9f932e370a3591717c0935f700f28f36VFdwQmVVNXFSWGxOUkdNeVRucFJNRTVSUFQwPQ==&secuencia=-1&t=1797349261"
+   "url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=9f932e370a3591717c0935f700f28f36VFdwQmVVNXFSWGxOUkdNeVRucFJNRTVSUFQwPQ==&secuencia=-1&t=1797413821"
   },
   {
    "num": "2026120767444",
@@ -19,7 +49,7 @@
    "materias": [
     "Colocaciones relacionadas"
    ],
-   "url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=63ff491f37ec3bcf81297e9a7484ecc6VFdwQmVVNXFSWGxOUkdNeVRucFJNRTVCUFQwPQ==&secuencia=-1&t=1797349261"
+   "url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=63ff491f37ec3bcf81297e9a7484ecc6VFdwQmVVNXFSWGxOUkdNeVRucFJNRTVCUFQwPQ==&secuencia=-1&t=1797413821"
   },
   {
    "num": "2026120755655",
