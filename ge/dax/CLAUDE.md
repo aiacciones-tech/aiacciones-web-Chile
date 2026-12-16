@@ -18,6 +18,9 @@ y los Shorts extra del diario a las 12:15 y 15:05: el DAX de la tarde no choca c
 ## Contenido (45-58 s, `short.json` con el `make_short.py` del diario)
 1. `titulo`: kicker «DAX · Handelstag vom», fecha corta, DAX y otro índice (MDAX o Euro Stoxx 50) con % y cierre, y un gancho de 2-4 palabras.
    Voz: «DAX, Dienstag, 24. November. [gancho]. Drei Punkte.»
+   **Foto (regla de Daniel del 13-dic-2026):** `"foto": "<TICKER>"` con la empresa protagonista de la escena 2 si está en `ge/fotos/fotos.json`
+   (si no, añádela con `ge/fotos/pedir.sh`, ver `ge/fotos/README.md`); con foto, solo el DAX en `indices` (el segundo índice se solapa).
+   `meta_dax.py` pone el crédito con enlace en la descripción. Sin foto libre, sin foto.
 2. `cifra` 1 «Das Wichtigste»: el porqué del día en el DAX (dato macro, noticia de empresa, Wall Street, aranceles…) con fuente.
    Solo lo publicado hoy (Handelsblatt, Börse Online, finanzen.net, boerse.de, Reuters Deutschland, dpa-AFX vía finanzen.net/onvista,
    notas de empresa). Sin motivo publicado: «Keine konkrete Meldung in der Presse».
