@@ -1,6 +1,54 @@
 {
- "actualizado": "2026-12-14T22:02Z",
+ "actualizado": "2026-12-16T15:51Z",
  "items": [
+  {
+   "id": "8aee8972-ad5f-4ba9-8c37-73ab664c5b3f",
+   "tipo": "OIR",
+   "fecha": "2026-12-16 15:34",
+   "entidad": "TELEFONICA, S.A.",
+   "nif": "A28015865",
+   "categoria": "Sobre Gobierno corporativo",
+   "titulo": "Telefónica informa sobre cambios en la composición de sus Comisiones.",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b8aee8972-ad5f-4ba9-8c37-73ab664c5b3f%7d",
+   "ticker": "TEF",
+   "temas": []
+  },
+  {
+   "id": "e09e1481-edef-4bd2-b9b1-58feb8d853b1",
+   "tipo": "OIR",
+   "fecha": "2026-12-16 15:17",
+   "entidad": "REPSOL, S.A.",
+   "nif": "A78374725",
+   "categoria": "Programas de recompra de acciones, estabilización y autocartera",
+   "titulo": "Operaciones realizadas por Repsol, S.A. al amparo de su Programa de Recompra de acciones entre el 9 y el 15 de diciembre de 2026",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7be09e1481-edef-4bd2-b9b1-58feb8d853b1%7d",
+   "ticker": "REP",
+   "temas": []
+  },
+  {
+   "id": "5c738043-434b-4811-803a-eaadda7933fb",
+   "tipo": "OIR",
+   "fecha": "2026-12-16 09:37",
+   "entidad": "IBERDROLA, S.A.",
+   "nif": "A",
+   "categoria": "Otra información relevante",
+   "titulo": "La Sociedad comunica el calendario financiero 2027",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b5c738043-434b-4811-803a-eaadda7933fb%7d",
+   "ticker": "IBE",
+   "temas": []
+  },
+  {
+   "id": "154df9a0-1b17-4523-b61b-854b2b326220",
+   "tipo": "OIR",
+   "fecha": "2026-12-16 08:04",
+   "entidad": "ENDESA, S.A.",
+   "nif": "A",
+   "categoria": "Sobre calificaciones crediticias",
+   "titulo": "S&P Global Ratings eleva la calificación crediticia a largo plazo de Endesa a BBB+",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b154df9a0-1b17-4523-b61b-854b2b326220%7d",
+   "ticker": "ELE",
+   "temas": []
+  },
   {
    "id": "356b9e52-97d8-4cf9-bd3f-74d881547b45",
    "tipo": "OIR",
