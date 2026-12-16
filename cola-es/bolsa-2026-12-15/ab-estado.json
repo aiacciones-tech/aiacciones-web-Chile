@@ -1,0 +1,25 @@
+{
+ "slug": "bolsa-2026-12-15",
+ "videoId": "bqHNfP3fe-M",
+ "que": "ambos",
+ "variantes": {
+  "A": {
+   "estilo": "fecha",
+   "titulo": "IBEX 35 hoy (15-dic-2026): -0,74%; pierde la media de 200 por la banca | Técnico y fundamental"
+  },
+  "B": {
+   "estilo": "gancho",
+   "titulo": "IBEX 35 hoy -0,74%: la banca cae tras el ciberataque a Redsys | Bolsa española (15-dic-2026)"
+  }
+ },
+ "orden": "BA",
+ "inicio": "2026-12-15",
+ "mostrada": "A",
+ "cambios": [
+  {
+   "variante": "A",
+   "utc": "2026-12-15T17:23:09+00:00"
+  }
+ ],
+ "dias": []
+}
