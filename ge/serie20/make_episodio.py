@@ -7,6 +7,8 @@
 import os, sys, json, textwrap, datetime as dt, numpy as np
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(HERE, "..", "diario"))
 from comun import *
+sys.path.insert(0, os.path.join(HERE, "..", "fotos"))
+import fotos   # foto de la empresa en la portada (Daniel, 13-dic-2026, permanente); sin foto libre, sin foto
 
 DIR = os.path.abspath(sys.argv[1]) if len(sys.argv) > 1 else ""; PREVIEW = len(sys.argv) > 2 and sys.argv[2] == "preview"
 AUD = os.environ.get("AUD", "aud"); os.makedirs(AUD, exist_ok=True)
@@ -67,6 +69,10 @@ def s_portada(t):
     f.text(0.80, 0.745, VJ["ticker"], color=BG, fontsize=64, weight="bold", ha="right", va="center", alpha=a)
     T(f, 0.06, 0.55, VJ["trimestre"], FG, 42, "bold", alpha=ease((t - 0.15) / 0.5))
     T(f, 0.06, 0.48, f"Zahlen vom {fecha_de(VJ['fecha_resultados'])} · {VJ['sector']}", MUTED, 28, alpha=ease((t - 0.25) / 0.5))
+    FOTO = fotos.foto(VJ.get("foto", VJ["ticker"]), int(0.34 * W), int(0.235 * H))
+    if FOTO is not None:
+        b = ease((t - 0.25) / 0.5); axf = f.add_axes([0.60, 0.41, 0.34, 0.235]); axf.axis("off"); axf.imshow(FOTO, aspect="auto", alpha=b)
+        f.text(0.94, 0.392, fotos.credito(VJ.get("foto", VJ["ticker"])), color=MUTED, fontsize=13, ha="right", alpha=b)
     if VJ.get("titular"): T(f, 0.06, 0.33, VJ["titular"], BLUE, 34 if len(VJ["titular"]) <= 70 else 28, "bold", alpha=ease((t - 0.35) / 0.5))
     return with_logo(to_arr(f), LGB, x=W - 340, y=40)
 

@@ -1,0 +1,71 @@
+{
+ "ticker": "ORCL",
+ "nombre": "Oracle",
+ "sector": "Software und Cloud",
+ "sector_tipo": "software",
+ "trimestre": "2. Quartal GJ 2027",
+ "fecha_resultados": "2026-12-14",
+ "titular": "22,1 Mrd. $ Umsatz (+37,6 %) – KI-Ausbau laut Oracle bis 2030 finanziert",
+ "titulo_resultados": "Die wichtigsten Zahlen: September bis November 2026",
+ "expectativas": {
+  "items": [
+   [
+    "Finanzierung",
+    "Keine neue Kapitalaufnahme bis GJ 2030, außer Refinanzierung (Benzinga)"
+   ],
+   [
+    "Kritik",
+    "Auftragsbestand (RPO) gegenüber dem Vorquartal gesunken (Kiplinger)"
+   ]
+  ],
+  "fuente": "Analystenschätzungen: TradingView. Finanzierung: Benzinga (15. Dezember 2026); Auftragsbestand: Kiplinger (15. Dezember 2026); neue Verträge: Reuters über Yahoo Finance."
+ },
+ "claves": [
+  "Umsatz 22,1 Mrd. $ (+37,6 % zum Vorjahr), 3,6 % über der Analystenschätzung (TradingView)",
+  "Investitionen im Quartal 30,8 Mrd. $, freier Cashflow −24,4 Mrd. $ (TradingView, berechnet)",
+  "KI-Ausbau laut Oracle bis zum Geschäftsjahr 2030 ohne neue Kapitalaufnahme finanziert (Benzinga)"
+ ],
+ "voz": {
+  "e_portada": "Willkommen zu «Die Wall-Street-Giganten», unserer Serie über die größten US-Unternehmen. Heute: Oracle, der Software-Konzern, der zum großen Anbieter von Rechenzentren für künstliche Intelligenz werden will. Oracle legte am Montag nach Börsenschluss die Zahlen für das zweite Quartal seines Geschäftsjahres 2027 vor, also für September bis November.",
+  "e_resultados": "Der Umsatz stieg um 37,6 Prozent auf 22,1 Milliarden Dollar. Der Nettogewinn fiel dagegen um 19,2 Prozent auf knapp 5 Milliarden Dollar, der verwässerte Gewinn je Aktie auf 1,58 Dollar. Vor einem Jahr war der Gewinn allerdings besonders hoch. Auffällig ist der freie Cashflow: minus 24,4 Milliarden Dollar in nur einem Quartal. Der Grund: Oracle investierte laut TradingView allein in diesen drei Monaten 30,8 Milliarden Dollar, vor allem in neue Rechenzentren.",
+  "e_ingresos": "Über acht Quartale zeigt sich das Tempo: Der Quartalsumsatz wuchs von gut 14 auf 22,1 Milliarden Dollar. Die Nettomarge lag diesmal bei rund 22 Prozent, berechnet. Der Grund für das Wachstum ist die Cloud: Laut Reuters schloss Oracle neue Verträge über 42 Milliarden Dollar, unter anderem mit Google und Meta.",
+  "e_balance": "Zur Bilanz am Quartalsende: Oracle hatte 34,7 Milliarden Dollar an liquiden Mitteln, aber 172,6 Milliarden Dollar Finanzschulden laut TradingView. Das Eigenkapital lag bei 81,7 Milliarden. Im Verhältnis zum Börsenwert von rund 344 Milliarden Dollar entsprechen die Schulden etwa der Hälfte, berechnet. Laut Benzinga bewertet S&P Global Oracle nur noch eine Stufe über dem spekulativen Bereich.",
+  "e_flujo": "Beim Cashflow der letzten zwölf Monate: Aus dem laufenden Geschäft flossen 51,3 Milliarden Dollar zu. Für Investitionen, vor allem Rechenzentren, gab Oracle aber 94,5 Milliarden aus. Daraus ergibt sich ein freier Cashflow von minus 43,2 Milliarden Dollar. Laut Benzinga erwartet Oracle, dass der freie Cashflow zwischen Dezember 2027 und Mai 2028 wieder positiv wird.",
+  "e_expectativas": "Im Vergleich zu den Erwartungen? Der Umsatz lag laut TradingView 3,6 Prozent über der Schätzung, der bereinigte Gewinn je Aktie mit 2,04 Dollar 8,1 Prozent darüber. Wichtiger für die Anleger war die Finanzierung: Laut Benzinga braucht Oracle für die nächste Ausbauphase 220 Milliarden Dollar. Kunden und Lieferanten tragen die Hälfte, und bis zum Geschäftsjahr 2030 plant Oracle keine neue Kapitalaufnahme. Kiplinger weist aber auf einen gesunkenen Auftragsbestand hin.",
+  "e_fin": "Fazit: Oracle wächst dank KI stark, verbrennt aber viel Geld für Rechenzentren und trägt hohe Schulden. Der Finanzierungsplan beruhigte den Markt: Die Aktie stieg am Dienstag um 9,86 Prozent auf 108,32 Dollar. Welches Unternehmen sollen wir als Nächstes analysieren? Schreiben Sie es in die Kommentare. Keine Anlageberatung."
+ },
+ "info": {
+  "titulo": "Oracle Aktie: Quartalszahlen – Umsatz +37,6 %, KI-Ausbau bis 2030 finanziert | Analyse",
+  "resumen": "Oracle Aktie: Quartalszahlen für das 2. Quartal des Geschäftsjahres 2027 (September bis November 2026). Umsatz 22,1 Mrd. Dollar (+37,6 %); Nettogewinn 4,96 Mrd. Dollar (−19,2 %); bereinigter Gewinn je Aktie 2,04 Dollar. Freier Cashflow −24,4 Mrd. Dollar. Laut Benzinga plant Oracle bis zum Geschäftsjahr 2030 keine neue Kapitalaufnahme. Aktie am 15. Dezember +9,86 %.",
+  "fuentes": "TradingView (Fundamentaldaten und Analystenschätzungen), Benzinga (15. Dezember 2026), Reuters über Yahoo Finance (15. Dezember 2026), Kiplinger (15. Dezember 2026)",
+  "hashtags": "#Oracle #ORCL #Quartalszahlen #Cloud #KI #Aktien",
+  "x": "Oracle | 2. Quartal GJ 2027: Umsatz 22,1 Mrd. $ (+37,6 %), freier Cashflow −24,4 Mrd. $. KI-Ausbau laut Benzinga bis GJ 2030 ohne neue Kapitalaufnahme finanziert.",
+  "tags": [
+   "Oracle Aktie",
+   "Oracle Quartalszahlen",
+   "Oracle Zahlen",
+   "ORCL Aktie",
+   "Oracle",
+   "ORCL",
+   "Cloud",
+   "KI",
+   "Rechenzentren"
+  ]
+ },
+ "miniatura": {
+  "cifra": "+37,6 %",
+  "gancho": "Umsatz 22,1 Mrd. $ · Ausbau bis 2030 finanziert",
+  "chips": [
+   [
+    "Freier Cashflow",
+    "−24,4 Mrd. $",
+    null
+   ],
+   [
+    "Aktie am 15.12.",
+    "+9,9 %",
+    null
+   ]
+  ]
+ }
+}
