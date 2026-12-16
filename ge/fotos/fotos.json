@@ -166,5 +166,13 @@
   "licencia": "CC BY-SA 3.0",
   "pagina": "https://commons.wikimedia.org/wiki/File:New_York_City_Pfizer_World_Headquarters_01.jpg",
   "y": 0.55
+ },
+ "RHM": {
+  "archivo": "img/rhm.jpg",
+  "titulo": "File:Rheinmetall Zentrale Düsseldorf.jpg",
+  "autor": "Dacse",
+  "licencia": "CC BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Rheinmetall_Zentrale_D%C3%BCsseldorf.jpg",
+  "y": 0.2
  }
 }
