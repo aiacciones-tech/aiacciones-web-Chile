@@ -1,0 +1,25 @@
+{
+ "slug": "bolsa-2026-12-16",
+ "videoId": "DBVH0Nn-LNg",
+ "que": "ambos",
+ "variantes": {
+  "A": {
+   "estilo": "fecha",
+   "titulo": "IBEX 35 hoy (16-dic-2026): -1,24%; quinta caída, en niveles de junio | Técnico y fundamental"
+  },
+  "B": {
+   "estilo": "gancho",
+   "titulo": "IBEX 35 hoy -1,24%: quinta caída seguida a la espera del BCE | Bolsa española (16-dic-2026)"
+  }
+ },
+ "orden": "AB",
+ "inicio": "2026-12-16",
+ "mostrada": "A",
+ "cambios": [
+  {
+   "variante": "A",
+   "utc": "2026-12-16T17:25:46+00:00"
+  }
+ ],
+ "dias": []
+}
