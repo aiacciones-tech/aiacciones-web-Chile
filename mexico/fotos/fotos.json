@@ -55,5 +55,14 @@
   "pagina": "https://commons.wikimedia.org/wiki/File:Plaza_Carso_Mexico.jpg",
   "y": 0.5,
   "nota": "Recorte: Torre Telcel (sede de América Móvil) en Plaza Carso"
+ },
+ "GFNORTE": {
+  "archivo": "img/gfnorte.jpg",
+  "titulo": "File:Banco Banorte, Villa Unión, Sinaloa, 29 de diciembre de 2022.jpg",
+  "autor": "El Nuevo Doge",
+  "licencia": "CC0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Banco_Banorte,_Villa_Uni%C3%B3n,_Sinaloa,_29_de_diciembre_de_2022.jpg",
+  "y": 0.5,
+  "nota": "Recorte: sucursal con el logo"
  }
 }
