@@ -1,0 +1,25 @@
+{
+ "slug": "guide-eg-07-pe-ratio",
+ "videoId": "bEZtQCC-b1s",
+ "que": "ambos",
+ "variantes": {
+  "A": {
+   "estilo": "guia",
+   "titulo": "ما هو مكرر الربحية؟ شرح بالأرقام مع أمثلة من أرامكو وجرير والمراعي"
+  },
+  "B": {
+   "estilo": "gancho",
+   "titulo": "لماذا مكرر أرامكو 14 ومكرر أكوا 70؟ مكرر الربحية ببساطة"
+  }
+ },
+ "orden": "BA",
+ "inicio": "2026-12-15",
+ "mostrada": "A",
+ "cambios": [
+  {
+   "variante": "A",
+   "utc": "2026-12-15T09:59:00+00:00"
+  }
+ ],
+ "dias": []
+}
