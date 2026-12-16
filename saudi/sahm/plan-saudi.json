@@ -246,7 +246,12 @@
    "nombre_completo": "الكهرباء السعودية",
    "latino": "Saudi Electricity",
    "busqueda": "سهم الكهرباء",
-   "hechos": []
+   "hechos": [
+    {
+     "fecha": "2026-12-16",
+     "youtube": "uvwsJZrHE0k"
+    }
+   ]
   },
   {
    "id": "bupa",
