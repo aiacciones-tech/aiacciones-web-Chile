@@ -174,5 +174,21 @@
   "licencia": "CC BY-SA 4.0",
   "pagina": "https://commons.wikimedia.org/wiki/File:Principal_Financial_Group_Corporate_One.jpg",
   "y": 0.45
+ },
+ "PFE": {
+  "archivo": "img/pfe.jpg",
+  "titulo": "File:Pfizer World Headquarters (51921996957).jpg",
+  "autor": "ajay_suresh",
+  "licencia": "CC BY 2.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Pfizer_World_Headquarters_(51921996957).jpg",
+  "y": 0.5
+ },
+ "NET": {
+  "archivo": "img/net.jpg",
+  "titulo": "File:Cloudflare office entrance area.jpg",
+  "autor": "HaeB",
+  "licencia": "CC BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Cloudflare_office_entrance_area.jpg",
+  "y": 0.5
  }
 }
