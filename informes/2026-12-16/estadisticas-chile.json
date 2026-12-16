@@ -1,7 +1,7 @@
 {
- "generado": "2026-12-16T04:48:14.574129+00:00",
+ "generado": "2026-12-16T19:58:55.743183+00:00",
  "dias": 28,
- "scope": "https://www.googleapis.com/auth/youtube.readonly https://www.googleapis.com/auth/yt-analytics.readonly",
+ "scope": "https://www.googleapis.com/auth/yt-analytics.readonly https://www.googleapis.com/auth/youtube.readonly",
  "canal": {
   "id": "UCDGmimmfYaYYP1jYBo6bA3g",
   "titulo": "Ai Acciones Chile",
@@ -10,7 +10,7 @@
   "pais": "CL",
   "keywords": "\"ACCIONES CHILENAS\" \"REPORTES TRIMESTRALES\" \"AI Acciones\" \"acciones chilenas\" \"bolsa de Santiago\" \"invertir en acciones Chile\" \"resultados trimestrales\" \"estados financieros\" IPSA dividendos AFP \"acciones de bancos\" \"Banco de Chile\" \"Santander Chile\" BCI Itaú SQM Copec CMPC CAP Andina Enel \"análisis técnico\" \"análisis fundamental\" \"valoración de empresas\" \"hechos esenciales\" CMF \"mercado bursátil\" inversión \"finanzas personales\" \"educación financiera\" \"inteligencia artificial\"",
   "suscriptores": 63,
-  "vistas": 7921,
+  "vistas": 7949,
   "num_videos": 188,
   "creado": "2026-09-25T11:12:21.162141Z",
   "playlists": []
@@ -21,7 +21,7 @@
    "titulo": "IPSA hoy (15-dic-2026): -1,46%, devuelve el salto del lunes; Banco Central sube la tasa a 4,75%",
    "fecha": "2026-12-15T21:57:23Z",
    "seg": 288,
-   "vistas": 2,
+   "vistas": 12,
    "megusta": 1,
    "comentarios": 1,
    "privacidad": "public",
@@ -38,9 +38,9 @@
    "titulo": "IPSA (15-dic): -1,46%, devuelve el salto del lunes #Shorts",
    "fecha": "2026-12-15T21:57:18Z",
    "seg": 37,
-   "vistas": 5,
+   "vistas": 17,
    "megusta": 0,
-   "comentarios": 0,
+   "comentarios": 1,
    "privacidad": "public",
    "ninos": false,
    "idioma": "es",
@@ -55,7 +55,7 @@
    "titulo": "IPSA hoy (14-dic-2026): +1,96%, máximo desde octubre tras la subasta de cierre | Bolsa de Santiago",
    "fecha": "2026-12-14T21:54:59Z",
    "seg": 288,
-   "vistas": 13,
+   "vistas": 16,
    "megusta": 3,
    "comentarios": 1,
    "privacidad": "public",
@@ -72,7 +72,7 @@
    "titulo": "IPSA (14-dic): +1,96% en la subasta de cierre #Shorts",
    "fecha": "2026-12-14T21:54:49Z",
    "seg": 34,
-   "vistas": 34,
+   "vistas": 36,
    "megusta": 2,
    "comentarios": 1,
    "privacidad": "public",
@@ -582,7 +582,7 @@
    "titulo": "CGE (CGE) resultados 3T 2026: EBITDA +33% | pérdida de $949 millones por el costo financiero",
    "fecha": "2026-11-28T02:39:35Z",
    "seg": 418,
-   "vistas": 11,
+   "vistas": 13,
    "megusta": 0,
    "comentarios": 0,
    "privacidad": "public",
@@ -922,7 +922,7 @@
    "titulo": "Vapores (VAPORES) resultados 3T 2026: utilidad US$291 MM, x6 a/a #Shorts",
    "fecha": "2026-11-21T02:33:04Z",
    "seg": 46,
-   "vistas": 81,
+   "vistas": 82,
    "megusta": 2,
    "comentarios": 0,
    "privacidad": "public",
@@ -1364,7 +1364,7 @@
    "titulo": "SMU (SMU) resultados 3T 2026: pérdida de $5.657 MM | ingresos +3,1% y EBITDA −1,8%",
    "fecha": "2026-11-10T02:36:35Z",
    "seg": 500,
-   "vistas": 66,
+   "vistas": 67,
    "megusta": 1,
    "comentarios": 0,
    "privacidad": "public",
@@ -1908,7 +1908,7 @@
    "titulo": "AFP Capital (AFPCAPITAL) resultados 3T 2026: utilidad -71% por el encaje #Shorts",
    "fecha": "2026-10-31T02:47:45Z",
    "seg": 50,
-   "vistas": 59,
+   "vistas": 60,
    "megusta": 1,
    "comentarios": 1,
    "privacidad": "public",
@@ -5212,8 +5212,8 @@
     ],
     [
      "YT_SEARCH",
-     1005,
-     804
+     1007,
+     806
     ],
     [
      "SUBSCRIBER",
@@ -5247,8 +5247,8 @@
     ],
     [
      "NO_LINK_OTHER",
-     18,
-     28
+     16,
+     27
     ],
     [
      "PLAYLIST",
@@ -5277,7 +5277,7 @@
     [
      "videoOnDemand",
      "YT_SEARCH",
-     585
+     587
     ],
     [
      "shorts",
@@ -5312,7 +5312,7 @@
     [
      "videoOnDemand",
      "NO_LINK_OTHER",
-     18
+     16
     ],
     [
      "shorts",
@@ -5498,7 +5498,7 @@
     ],
     [
      "vapores",
-     11
+     15
     ],
     [
      "aguas andinas",
@@ -5739,6 +5739,19 @@
    "cuenta": "aiacciones-españa",
    "desconectado": false,
    "posts": [
+    {
+     "texto": "IBEX 35 | Miércoles 16 de diciembre de 2026",
+     "fecha": "2026-12-16T17:23:37.112Z",
+     "enlace": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7539017401825284096",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "impressions": 0,
+      "reach": 0,
+      "shares": 0
+     }
+    },
     {
      "texto": "IBEX 35 | Martes 15 de diciembre de 2026",
      "fecha": "2026-12-15T17:23:26.151Z",
@@ -6326,6 +6339,21 @@
    "desconectado": false,
    "posts": [
     {
+     "texto": "IBEX 35 hoy: -1,24% y quinta caída seguida. Tres claves del miércoles 16 de dici",
+     "fecha": "2026-12-16T17:27:15.998Z",
+     "enlace": "https://tiktok.com/@aiaccionesespana/video/7719954480770551048",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 0,
+      "shares": 0,
+      "reach": 0,
+      "totalTimeWatched": 0,
+      "averageTimeWatched": 0
+     }
+    },
+    {
      "texto": "IBEX 35 hoy: -0,74% y cierre bajo la media de 200 sesiones. Tres claves del mart",
      "fecha": "2026-12-15T17:30:07.971Z",
      "enlace": "https://www.tiktok.com/@aiaccionesespana/video/7719582581930331399?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
@@ -6904,6 +6932,19 @@
    "desconectado": false,
    "posts": [
     {
+     "texto": "IBEX 35 (16-dic): -1,24%, hasta 18.643,8; quinta caída seguida y mínimo intradía",
+     "fecha": "2026-12-16T17:32:14.549Z",
+     "enlace": "https://x.com/2110008520913354752/status/2133253883258421650",
+     "metricas": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "reposts": 0,
+      "impressions": 0,
+      "clicks": 0
+     }
+    },
+    {
      "texto": "IBEX 35 (15-dic): -0,74%, hasta 18.878,3; cuarta caída y cierre bajo la media de",
      "fecha": "2026-12-15T17:29:58.087Z",
      "enlace": "https://x.com/2110008520913354752/status/2132890922920669240",
@@ -6912,7 +6953,7 @@
       "comments": 0,
       "engagementRate": 0,
       "reposts": 0,
-      "impressions": 10,
+      "impressions": 13,
       "clicks": 0
      }
     },
@@ -6925,7 +6966,7 @@
       "comments": 0,
       "engagementRate": 0,
       "reposts": 0,
-      "impressions": 0,
+      "impressions": 1,
       "clicks": 0
      }
     },
@@ -6938,7 +6979,7 @@
       "comments": 0,
       "engagementRate": 0,
       "reposts": 0,
-      "impressions": 0,
+      "impressions": 2,
       "clicks": 0
      }
     },

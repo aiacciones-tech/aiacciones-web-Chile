@@ -1,11 +1,11 @@
-# Estadísticas AIAcciones Chile (2026-12-16 04:48 UTC, últimos 28 días)
+# Estadísticas AIAcciones Chile (2026-12-16 19:58 UTC, últimos 28 días)
 
-Canal Ai Acciones Chile (@aiaccioneschile): **63 suscriptores**, 7921 vistas, 188 videos.
+Canal Ai Acciones Chile (@aiaccioneschile): **63 suscriptores**, 7949 vistas, 188 videos.
 
-Permisos del token: `https://www.googleapis.com/auth/youtube.readonly https://www.googleapis.com/auth/yt-analytics.readonly`
+Permisos del token: `https://www.googleapis.com/auth/yt-analytics.readonly https://www.googleapis.com/auth/youtube.readonly`
 
-- Shorts: 84 videos, 4442 vistas, media 52.9
-- Largos: 106 videos, 3467 vistas, media 32.7
+- Shorts: 84 videos, 4458 vistas, media 53.1
+- Largos: 106 videos, 3483 vistas, media 32.9
 
 ## Top 15 por vistas
 
@@ -71,14 +71,14 @@ Permisos del token: `https://www.googleapis.com/auth/youtube.readonly https://ww
 
 ['insightTrafficSourceType', 'views', 'estimatedMinutesWatched']
 ['SHORTS', 1528, 111]
-['YT_SEARCH', 1005, 804]
+['YT_SEARCH', 1007, 806]
 ['SUBSCRIBER', 793, 472]
 ['NOTIFICATION', 145, 237]
 ['YT_CHANNEL', 109, 140]
 ['EXT_URL', 86, 86]
 ['YT_OTHER_PAGE', 26, 30]
 ['RELATED_VIDEO', 19, 48]
-['NO_LINK_OTHER', 18, 28]
+['NO_LINK_OTHER', 16, 27]
 ['PLAYLIST', 2, 0]
 
 ## externos
@@ -99,7 +99,7 @@ Permisos del token: `https://www.googleapis.com/auth/youtube.readonly https://ww
 ['insightTrafficSourceDetail', 'views']
 ['ipsa', 37]
 ['cencosud', 15]
-['vapores', 11]
+['vapores', 15]
 ['aguas andinas', 7]
 ['sqm', 6]
 ['copec', 5]
@@ -144,9 +144,9 @@ Permisos del token: `https://www.googleapis.com/auth/youtube.readonly https://ww
 
 ## Buffer (posts enviados en el período)
 
-- linkedin · aiacciones-españa (aiacciones-españa): 38 posts, 38 con métricas · {'reactions': 0, 'comments': 2, 'impressions': 453, 'reach': 365, 'shares': 0, 'views': 135, 'totalTimeWatched': 24.640000000000004, 'viewers': 129}
-- tiktok · aiaccionesespana (aiaccionesespana): 38 posts, 38 con métricas · {'reactions': 55, 'comments': 0, 'views': 3821, 'shares': 1, 'reach': 3306, 'totalTimeWatched': 286.43, 'averageTimeWatched': 120.00000000000001}
-- twitter · AIAccionesES (AIAccionesES): 38 posts, 38 con métricas · {'reactions': 3, 'comments': 0, 'reposts': 0, 'impressions': 338, 'clicks': 6}
+- linkedin · aiacciones-españa (aiacciones-españa): 39 posts, 39 con métricas · {'reactions': 0, 'comments': 2, 'impressions': 453, 'reach': 365, 'shares': 0, 'views': 135, 'totalTimeWatched': 24.640000000000004, 'viewers': 129}
+- tiktok · aiaccionesespana (aiaccionesespana): 39 posts, 39 con métricas · {'reactions': 55, 'comments': 0, 'views': 3821, 'shares': 1, 'reach': 3306, 'totalTimeWatched': 286.43, 'averageTimeWatched': 120.00000000000001}
+- twitter · AIAccionesES (AIAccionesES): 39 posts, 39 con métricas · {'reactions': 3, 'comments': 0, 'reposts': 0, 'impressions': 344, 'clicks': 6}
 
 ## Errores
 
