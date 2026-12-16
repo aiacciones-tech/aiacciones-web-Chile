@@ -1,0 +1,75 @@
+{
+ "cabecera": "Aktie des Tages · 15. Dezember 2026",
+ "out": "short-2-bolsa-2026-12-15-GE.mp4",
+ "fuente": "Quellen: TradingView, Motley Fool\n(15. Dezember 2026).",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "kicker": "Aktie des Tages · Wall Street",
+   "fecha": "Di., 15. Dezember 2026",
+   "foto": "PFE",
+   "indices": [
+    [
+     "Pfizer",
+     "−4,90 %",
+     "26,59 $",
+     "neg"
+    ]
+   ],
+   "pregunta": "Schwacher Ausblick für 2027",
+   "voz": "Pfizer minus 4,9 Prozent, nach einem schwachen Ausblick."
+  },
+  {
+   "tipo": "cifra",
+   "n": 1,
+   "label": "Umsatz 2027",
+   "big": "58–61 Mrd. $",
+   "delta": "Prognose von Pfizer",
+   "color": "neg",
+   "nota": "Für 2026 erwartet: 62 bis 64 Mrd. $\n(Motley Fool).",
+   "voz": "Eins. Für 2027 erwartet Pfizer laut Motley Fool 58 bis 61 Milliarden Dollar Umsatz, nach 62 bis 64 Milliarden für 2026."
+  },
+  {
+   "tipo": "cifra",
+   "n": 2,
+   "label": "Der Grund",
+   "big": "5 Mrd. $",
+   "delta": "weniger Umsatz",
+   "color": "gold",
+   "nota": "Bei einigen Medikamenten endet\ndie Exklusivität (Motley Fool).",
+   "voz": "Zwei. Rund 5 Milliarden Dollar Umsatz fallen weg, weil bei einigen Medikamenten die Exklusivität endet."
+  },
+  {
+   "tipo": "kpis",
+   "n": 3,
+   "label": "Der Tag",
+   "items": [
+    [
+     "−4,90 %",
+     "Pfizer",
+     "neg"
+    ],
+    [
+     "×2,8",
+     "Volumen vs. 10-Tage-Schnitt",
+     "gold"
+    ],
+    [
+     "−1,41 %",
+     "Gesundheitssektor",
+     "neg"
+    ]
+   ],
+   "nota": "Quelle: TradingView; Volumen berechnet.\nDas sind Daten, keine Kauf- oder Verkaufssignale.",
+   "voz": "Drei. Das Volumen war fast dreimal so hoch wie üblich, der Gesundheitssektor verlor 1,4 Prozent."
+  },
+  {
+   "tipo": "fin",
+   "nombre": "Wall Street auf Deutsch",
+   "titular": "Jeden Morgen:\nDer Tagesbericht",
+   "cta": "Das ganze Video auf dem Kanal",
+   "pregunta": "Überrascht Sie der\nAusblick von Pfizer?",
+   "voz": "Überrascht Sie der Ausblick von Pfizer? Schreiben Sie es in die Kommentare. Das ganze Video finden Sie auf unserem Kanal. Keine Anlageberatung."
+  }
+ ]
+}
