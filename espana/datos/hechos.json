@@ -1,6 +1,54 @@
 {
- "actualizado": "2026-12-16T22:56Z",
+ "actualizado": "2026-12-17T17:19Z",
  "items": [
+  {
+   "id": "e4c80c6b-9abc-457a-9d28-a261c8324ff1",
+   "tipo": "OIR",
+   "fecha": "2026-12-17 16:03",
+   "entidad": "CORPORACION ACCIONA ENERGIAS RENOVABLES, S.A.",
+   "nif": "A85483311",
+   "categoria": "Otra información relevante",
+   "titulo": "Rectificado o complementado por la comunicación nº 44131 del 17/12/2026 (17:26)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7be4c80c6b-9abc-457a-9d28-a261c8324ff1%7d",
+   "ticker": "ANE",
+   "temas": []
+  },
+  {
+   "id": "bba86aa1-1293-4da8-b3bc-40b020298ec0",
+   "tipo": "OIR",
+   "fecha": "2026-12-17 16:03",
+   "entidad": "ACCIONA, S.A.",
+   "nif": "A08001851",
+   "categoria": "Otra información relevante",
+   "titulo": "Rectificado o complementado por la comunicación nº 44130 del 17/12/2026 (17:25)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7bbba86aa1-1293-4da8-b3bc-40b020298ec0%7d",
+   "ticker": "ANA",
+   "temas": []
+  },
+  {
+   "id": "17f2be3a-3703-4ee1-9aaa-32353b695fc7",
+   "tipo": "OIR",
+   "fecha": "2026-12-17 16:03",
+   "entidad": "CORPORACION ACCIONA ENERGIAS RENOVABLES, S.A.",
+   "nif": "A85483311",
+   "categoria": "Otra información relevante",
+   "titulo": "La Sociedad informa de la multiconferencia que se celebrará en el día de hoy.",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b17f2be3a-3703-4ee1-9aaa-32353b695fc7%7d",
+   "ticker": "ANE",
+   "temas": []
+  },
+  {
+   "id": "12c58392-c835-428c-a1b0-b16e053078e7",
+   "tipo": "OIR",
+   "fecha": "2026-12-17 16:03",
+   "entidad": "ACCIONA, S.A.",
+   "nif": "A08001851",
+   "categoria": "Otra información relevante",
+   "titulo": "La Sociedad informa de la multiconferencia que se celebrará en el día de hoy",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b12c58392-c835-428c-a1b0-b16e053078e7%7d",
+   "ticker": "ANA",
+   "temas": []
+  },
   {
    "id": "e1cd105e-8c08-4887-b2ac-b91458e3669f",
    "tipo": "OIR",
