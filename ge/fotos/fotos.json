@@ -174,5 +174,37 @@
   "licencia": "CC BY-SA 4.0",
   "pagina": "https://commons.wikimedia.org/wiki/File:Rheinmetall_Zentrale_D%C3%BCsseldorf.jpg",
   "y": 0.2
+ },
+ "JBL": {
+  "archivo": "img/jbl.jpg",
+  "titulo": "File:Jabil Bydgoszcz.jpg",
+  "autor": "Pit1233",
+  "licencia": "CC0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Jabil_Bydgoszcz.jpg",
+  "y": 0.5
+ },
+ "AMD": {
+  "archivo": "img/amd.jpg",
+  "titulo": "File:2485 Augustine Drive headquarters in Santa Clara, California.jpg",
+  "autor": "Coolcaesar",
+  "licencia": "CC BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:2485_Augustine_Drive_headquarters_in_Santa_Clara,_California.jpg",
+  "y": 0.5
+ },
+ "MU": {
+  "archivo": "img/mu.jpg",
+  "titulo": "File:Micron Fab in Taichung, Taiwan.jpeg",
+  "autor": "Thingreenline4546",
+  "licencia": "CC BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Micron_Fab_in_Taichung,_Taiwan.jpeg",
+  "y": 0.5
+ },
+ "WDC": {
+  "archivo": "img/wdc.jpg",
+  "titulo": "File:Western Digital Headquarters.jpg",
+  "autor": "Coolcaesar",
+  "licencia": "CC BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Western_Digital_Headquarters.jpg",
+  "y": 0.5
  }
 }
