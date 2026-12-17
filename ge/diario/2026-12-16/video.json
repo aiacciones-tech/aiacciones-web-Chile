@@ -1,0 +1,170 @@
+{
+ "fecha": "2026-12-16",
+ "titular": "Jabil +21 %, Chipwerte erholen sich",
+ "nombres": {
+  "JBL": "Jabil",
+  "MU": "Micron",
+  "WDC": "Western Digital",
+  "AMD": "AMD"
+ },
+ "ticker": [
+  "S&P 500 +1,17 %, Nasdaq 100 +2,04 %, Dow +0,43 %",
+  "Jabil +20,99 % nach Quartalszahlen",
+  "Micron +7,87 %: Liefervertrag mit Apple",
+  "AMD +9,30 %",
+  "US-Einzelhandelsumsatz November unverändert",
+  "VIX 23,76 (−6,4 %)"
+ ],
+ "voz": {
+  "s_gancho": "Jabil plus 21 Prozent, Micron mit einem Milliardenauftrag von Apple: Die Chipwerte holen kräftig auf. Was hinter der Erholung steckt, erfahren Sie in fünf Minuten.",
+  "s_title": "Willkommen zum Tagesbericht von Wall Street auf Deutsch, Sitzung vom Mittwoch, 16. Dezember. Das Fazit: Nach dem Ausverkauf vom Dienstag kauften Anleger wieder Chip- und Speicherwerte, angetrieben von starken Zahlen und Hoffnungen auf eine Annäherung zwischen den USA und China.",
+  "s_indices": "Der S&P 500 stieg um 1,17 Prozent auf 6.974,08 Punkte, der Nasdaq 100 um 2,04 Prozent. Der Dow Jones legte nur 0,43 Prozent zu. Im S&P 500 standen 299 Gewinner 198 Verlierern gegenüber. Auf Wochensicht liegt der S&P 500 aber noch 1,3 Prozent im Minus.",
+  "s_grandes": "Nvidia gewann 3,4 Prozent, Meta und Broadcom je 3,1 Prozent. Apple und Amazon gaben leicht nach. Im Dow trieben Goldman Sachs und Caterpillar mit zusammen rund 210 Punkten, berechnet. Salesforce, McDonald's und Disney bremsten.",
+  "s_news": "Was bewegte den Markt? Chinesische Staatsmedien meldeten, Donald Trump und Xi Jinping hätten beim G20-Gipfel vereinbart, im Chipsektor zusammenzuarbeiten, berichtet Yahoo Finance. Details nannte Peking nicht, das Weiße Haus äußerte sich nicht. Die US-Einzelhandelsumsätze stagnierten im November laut Vista Partners, gedrückt von niedrigeren Benzinpreisen.",
+  "s_sectores": "Technologie führte mit plus 2,99 Prozent klar, gefolgt von Finanzen mit plus 0,68 Prozent. Nur der zyklische Konsum schloss leicht im Minus. Gesundheit legte mit plus 0,26 Prozent am wenigsten zu.",
+  "s_macro": "Der VIX fiel um 6,4 Prozent auf 23,76. Die Rendite der 10-jährigen US-Staatsanleihe stieg um 6 Basispunkte auf 4,90 Prozent. WTI kletterte um 3,4 Prozent auf 78,73 Dollar, Gold fiel um 1,3 Prozent. Für Anleger im Euroraum: Der Euro legte 0,11 Prozent zu, deshalb gewann der S&P 500 in Euro gerechnet nur 1,06 Prozent, berechnet. Der DAX hatte gestern 1,27 Prozent verloren.",
+  "s_tech_spx": "Charttechnik: Der S&P 500 liegt 5,4 Prozent unter seiner 200-Tage-Linie und 3,1 Prozent unter der 20-Tage-Linie. Der RSI stieg auf 36. Im Tagesverlauf fiel der Index zunächst bis 6.886 Punkte, bevor die Erholung einsetzte.",
+  "s_esc_spx": "Positiv wäre ein Schluss über der 20-Tage-Linie bei rund 7.194 Punkten. Negativ würde ein Schluss unter dem gestrigen Tagestief bei 6.886 den Blick auf das 52-Wochen-Tief bei 6.317 lenken. Das sind Bedingungen, keine Prognosen.",
+  "s_tech_ndx": "Der Nasdaq 100 liegt 7,0 Prozent unter seiner 200-Tage-Linie, aber nur noch 1,1 Prozent unter der 20-Tage-Linie. Der RSI steht bei 44, deutlich über dem Wert des S&P 500.",
+  "s_esc_ndx": "Für den Nasdaq 100 wäre ein Schluss über der 20-Tage-Linie bei rund 26.554 Punkten positiv. Unter dem Tief vom 15. Dezember bei 25.726 würde sich das Bild eintrüben.",
+  "s_agenda": "New York öffnet heute um 15:30 Uhr unserer Zeit. Nach Börsenschluss legt Micron Zahlen vor. Außerdem spricht US-Handelsminister Howard Lutnick vor dem Kongress über Exportkontrollen. Am Freitag verfallen die Quartalsoptionen.",
+  "s_fin": "Unser Fazit: Ein starker Erholungstag für Chipwerte, doch der Dow und die Wochenbilanz bleiben schwach. Folgen Sie uns kostenlos auf Telegram, der Link steht in der Beschreibung. Keine Anlageberatung. Text, Stimme und Grafiken sind mit KI erstellt. Bis morgen früh."
+ },
+ "indices": {
+  "titulo": "S&P 500 +1,17 %, Nasdaq 100 +2,04 %, Dow +0,43 %"
+ },
+ "grandes": {
+  "titulo": "Nvidia +3,4 % · Goldman und Caterpillar tragen den Dow"
+ },
+ "noticias": {
+  "titulo": "Chipwerte erholen sich",
+  "fuente": "Quellen: Yahoo Finance, Vista Partners, Motley Fool, 24/7 Wall St. (16. Dezember 2026).",
+  "items": [
+   [
+    "China",
+    "Laut Staatsmedien: Trump und Xi wollen bei Chips zusammenarbeiten"
+   ],
+   [
+    "Jabil",
+    "Quartal über den Erwartungen, Prognose angehoben"
+   ],
+   [
+    "Micron",
+    "8,5 Mrd. $ Zusagen von Apple"
+   ],
+   [
+    "Konjunktur",
+    "Einzelhandelsumsatz im November unverändert"
+   ]
+  ]
+ },
+ "sectores": {
+  "titulo": "Technologie +3,0 % · nur Konsum im Minus",
+  "items": [
+   [
+    "Vorn",
+    "Technologie +2,99 %; Finanzen +0,68 %; Industrie +0,58 %",
+    "teal"
+   ],
+   [
+    "Hinten",
+    "Zyklischer Konsum −0,29 %; Gesundheit +0,26 %; Energie +0,40 %",
+    "neg"
+   ]
+  ]
+ },
+ "acciones": [
+  {
+   "ticker": "JBL",
+   "noticia": "Umsatz 12,55 Mrd. $ (+51 %), Prognose für das Geschäftsjahr auf 50,4 Mrd. $ angehoben (Motley Fool).",
+   "lectura": "KI-Umsatz laut Prognose rund 27,6 Mrd. $.",
+   "fuente": "Kurs und Volumen: TradingView. Meldung: Motley Fool, Unusual Whales (16. Dezember 2026). Euro berechnet.",
+   "voz": "Die erste Aktie: Jabil, ein Auftragsfertiger für Elektronik. Plus 20,99 Prozent auf 287,42 Dollar, umgerechnet rund 269 Euro. Der Umsatz stieg laut Motley Fool um 51 Prozent auf 12,55 Milliarden Dollar, und Jabil hob die Jahresprognose auf 50,4 Milliarden an."
+  },
+  {
+   "ticker": "MU",
+   "noticia": "Apple sagt laut 24/7 Wall St. Abnahmen von 8,5 Mrd. $ zu, Produktion ab 2028.",
+   "lectura": "Quartalszahlen heute nach Börsenschluss.",
+   "fuente": "Kurs und Volumen: TradingView. Meldung: 24/7 Wall St., Benzinga (16. Dezember 2026).",
+   "voz": "Micron stieg um 7,87 Prozent auf 801,79 Dollar. Laut 24/7 Wall St. sagte Apple zu, für 8,5 Milliarden Dollar Speicherchips aus einem Micron-Werk in Virginia abzunehmen, ab 2028. Heute nach Börsenschluss legt Micron Quartalszahlen vor."
+  },
+  {
+   "ticker": "AMD",
+   "noticia": "Kursgewinn mit der Chipbranche; Hoffnung auf Zusammenarbeit USA–China (Yahoo Finance).",
+   "lectura": "Seit Jahresbeginn rund +108 %.",
+   "fuente": "Kurs und Volumen: TradingView. Meldung: Yahoo Finance, SSBCrack (16. Dezember 2026).",
+   "voz": "AMD legte um 9,30 Prozent auf 454,45 Dollar zu. Eine eigene Meldung gab es nicht; die Aktie stieg laut Yahoo Finance mit der ganzen Chipbranche. Seit Jahresbeginn hat sich der Kurs mehr als verdoppelt."
+  },
+  {
+   "ticker": "WDC",
+   "noticia": "Keine eigene Meldung; Speicherwerte zogen mit Micron an (Yahoo Finance).",
+   "lectura": "Seagate +11,1 %, Sandisk +11,9 %.",
+   "fuente": "Kurs und Volumen: TradingView. Meldung: Yahoo Finance, 24/7 Wall St. (16. Dezember 2026).",
+   "voz": "Western Digital gewann 11,06 Prozent. Keine konkrete Meldung in der Presse: Laut Yahoo Finance zogen die Speicherwerte mit Micron an. Seagate stieg um 11,1 Prozent, Sandisk um 11,9 Prozent."
+  },
+  {
+   "ticker": "NVDA",
+   "noticia": "Erholung nach einem 52-Wochen-Tief knapp über 118 $ (Vista Partners).",
+   "lectura": "Seit Jahresbeginn rund −35 %.",
+   "fuente": "Kurs und Volumen: TradingView. Meldung: Vista Partners (16. Dezember 2026).",
+   "voz": "Nvidia stieg um 3,41 Prozent auf 123,28 Dollar, nachdem die Aktie laut Vista Partners zuvor ein 52-Wochen-Tief knapp über 118 Dollar erreicht hatte. Seit Jahresbeginn bleibt ein Minus von 35 Prozent. Unsere Giganten-Folge zu Nvidia finden Sie auf dem Kanal."
+  }
+ ],
+ "macro": {
+  "titulo": "VIX 23,76 · Öl +3,4 % · Rendite 4,90 %",
+  "items": {
+   "TVC:US10Y": "Rendite steigt",
+   "TVC:DXY": "Dollar fester",
+   "TVC:VIX": "Volatilität sinkt",
+   "TVC:USOIL": "Ölpreis steigt",
+   "TVC:GOLD": "Gold fällt"
+  },
+  "europa": "DAX −1,27 %, Euro Stoxx 50 −0,99 % am Mittwoch: Xetra öffnet heute um 9:00 Uhr."
+ },
+ "tecnico": {
+  "spx": {
+   "titulo": "5,4 % unter der 200-Tage-Linie, RSI 36",
+   "rsi_txt": "neutral",
+   "leyenda": "lower left"
+  },
+  "ndx": {
+   "titulo": "7,0 % unter der 200-Tage-Linie, RSI 44",
+   "rsi_txt": "neutral",
+   "leyenda": "lower left"
+  }
+ },
+ "agenda": {
+  "titulo": "Heute: Micron-Zahlen",
+  "fuente": "Quellen: Yahoo Finance, SSBCrack (16. Dezember 2026), Unusual Whales (14. Dezember 2026); NYSE-Handelskalender. Deutsche Zeit berechnet.",
+  "filas": [
+   [
+    "2026-12-17",
+    "Handelsbeginn New York",
+    "09:30",
+    "geplant"
+   ],
+   [
+    "2026-12-17",
+    "Lutnick: Anhörung zu Exportkontrollen",
+    "",
+    "laut Yahoo Finance"
+   ],
+   [
+    "2026-12-17",
+    "Micron: Quartalszahlen",
+    "16:30",
+    "geplant"
+   ],
+   [
+    "2026-12-18",
+    "Verfall der Quartalsoptionen",
+    "",
+    "laut Unusual Whales"
+   ]
+  ]
+ },
+ "fin": {
+  "titular": "Jabil +21 %, Chipwerte erholen sich",
+  "fuentes": "TradingView, Yahoo Finance, Motley Fool, 24/7 Wall St., Vista Partners, Benzinga"
+ }
+}
