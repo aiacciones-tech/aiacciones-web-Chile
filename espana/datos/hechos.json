@@ -1,6 +1,18 @@
 {
- "actualizado": "2026-12-17T17:19Z",
+ "actualizado": "2026-12-17T21:23Z",
  "items": [
+  {
+   "id": "8b2ee34e-0a40-43b8-89a8-d04a49b531f8",
+   "tipo": "OIR",
+   "fecha": "2026-12-17 20:27",
+   "entidad": "INDRA SISTEMAS, S.A.",
+   "nif": "A",
+   "categoria": "Programas de recompra de acciones, estabilización y autocartera",
+   "titulo": "Operaciones realizadas en el marco del Programa de Recompra de Acciones",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b8b2ee34e-0a40-43b8-89a8-d04a49b531f8%7d",
+   "ticker": "IDR",
+   "temas": []
+  },
   {
    "id": "e4c80c6b-9abc-457a-9d28-a261c8324ff1",
    "tipo": "OIR",
