@@ -214,5 +214,29 @@
   "licencia": "CC0",
   "pagina": "https://commons.wikimedia.org/wiki/File:Jabil_Bydgoszcz.jpg",
   "y": 0.5
+ },
+ "LEN": {
+  "archivo": "img/len.jpg",
+  "titulo": "File:Lennar headquarters.jpg",
+  "autor": "Coolcaesar at English Wikipedia",
+  "licencia": "CC BY-SA 3.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Lennar_headquarters.jpg",
+  "y": 0.5
+ },
+ "MRNA": {
+  "archivo": "img/mrna.jpg",
+  "titulo": "File:Moderna Headquarters, December 2020.jpg",
+  "autor": "Fletcher",
+  "licencia": "CC BY 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Moderna_Headquarters,_December_2020.jpg",
+  "y": 0.55
+ },
+ "HOOD": {
+  "archivo": "img/hood.jpg",
+  "titulo": "File:Robinhood Logo.png",
+  "autor": "Robinhood",
+  "licencia": "Public domain",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Robinhood_Logo.png",
+  "y": 0.5
  }
 }
