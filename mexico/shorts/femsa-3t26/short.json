@@ -1,0 +1,44 @@
+{
+  "empresa": "FEMSA",
+  "periodo": "3T26",
+  "foto": "FEMSA",
+  "out": "short.mp4",
+  "voz": "es-MX-JorgeNeural",
+  "rate": "+5%",
+  "fuente": "Fuente: reporte 3T26 de FEMSA (28-oct-2026),\nvía Plano Informativo, Expansión y Dow Jones. Cifras en pesos.",
+  "escenas": [
+    {"tipo": "titulo", "kicker": "Bolsa Mexicana · FEMSA",
+     "titulo": "Gana 81% más\ncon OXXO", "big": "+81%", "color": "verde", "big_label": "utilidad neta del 3T26 vs. 3T25",
+     "pregunta": "4 cifras para entenderlo",
+     "voz": "Soy Mateo, presentador con IA de AI Acciones México. FEMSA, la dueña de OXXO, ganó 81 por ciento más. Te lo explico en cuatro cifras."},
+    {"tipo": "cifra", "n": 1, "label": "Utilidad neta", "big": "$10,569 M", "delta": "+81% vs. 3T25", "color": "verde",
+     "barras": [["3T25", 5838], ["3T26", 10569]], "fmt": "{:,.0f}", "nota": "Millones de pesos.",
+     "voz": "Uno. Su utilidad neta pasó de 5 mil 838 a 10 mil 569 millones de pesos."},
+    {"tipo": "cifra", "n": 2, "label": "Ingresos del trimestre", "big": "$235,609 M", "delta": "+9.8% vs. 3T25", "color": "verde",
+     "nota": "Millones de pesos. Julio a septiembre de 2026.",
+     "voz": "Dos. Ingresó 235 mil 609 millones de pesos, 9.8 por ciento más."},
+    {"tipo": "cifra", "n": 3, "label": "EBITDA (flujo operativo)", "big": "$34,833 M", "delta": "+12.9% vs. 3T25", "color": "verde",
+     "nota": "Millones de pesos.",
+     "voz": "Tres. Su flujo operativo creció 12.9 por ciento."},
+    {"tipo": "kpis", "n": 4, "label": "Cuatro: OXXO México",
+     "items": [["+9.2%", "ventas en tiendas\niguales", "verde"], ["+5.5%", "ticket\npromedio", "verde"]],
+     "voz": "Cuatro. En OXXO México, las ventas en tiendas iguales subieron 9.2 por ciento, sobre todo porque cada cliente gastó más."},
+    {"tipo": "fin", "nombre": "FEMSA · 3T26", "titular": "OXXO vende más\ny la utilidad se dispara.", "cta": "Suscríbete: más acciones BMV",
+     "voz": "Son datos, no recomendación. AI Acciones México no tiene posiciones en las empresas analizadas. Suscríbete para ver más acciones de la Bolsa Mexicana."}
+  ],
+  "youtube": {
+    "privacy": "public",
+    "title": "FEMSA (OXXO) gana 81% más: 4 cifras del 3T26 #Shorts",
+    "description": "FEMSA, la dueña de OXXO, en el tercer trimestre de 2026, en 4 cifras:\n• Utilidad neta: 10,569 millones de pesos (+81%; 5,838 millones en el 3T25).\n• Ingresos: 235,609 millones de pesos (+9.8%).\n• EBITDA / flujo operativo: 34,833 millones de pesos (+12.9%).\n• OXXO México: ventas en tiendas iguales +9.2%, con ticket promedio +5.5% y tráfico +3.5%.\n\nFuente: reporte del 3T26 de FEMSA (28 de octubre de 2026), vía Plano Informativo, Expansión y Dow Jones.\n\nFoto: tienda OXXO en Loma Linda, Querétaro. «Tienda Oxxo, Loma Linda.jpg», Montse08, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Tienda_Oxxo,_Loma_Linda.jpg (recortada y oscurecida).\n\nHerramientas que usamos para seguir la Bolsa (enlace de afiliado: si te suscribes, el canal puede recibir una comisión sin costo extra para ti): https://aiacciones.es/mexico/?utm_source=youtube&utm_medium=descripcion&utm_campaign=herramientas\n\nPresenta Mateo, el presentador virtual de AI Acciones México: es una inteligencia artificial; su voz es sintética y el análisis se revisa con las fuentes oficiales.\n\nSon datos, no recomendación. AI Acciones México no tiene posiciones en las empresas analizadas. Invertir conlleva riesgo.\n\n#FEMSA #OXXO #BolsaMexicana #BMV #Shorts",
+    "tags": ["FEMSA", "OXXO", "FEMSAUBD", "resultados 3T26", "Bolsa Mexicana de Valores", "BMV", "acciones mexicanas", "AI Acciones México"]
+  },
+  "redes": {
+    "facebook": "FEMSA (OXXO) ganó 81% más en el 3T26 📈\n\n• Utilidad neta: $10,569 M (+81%)\n• Ingresos: $235,609 M (+9.8%)\n• EBITDA: $34,833 M (+12.9%)\n• OXXO México, tiendas iguales: +9.2%\n\nMás acciones de la Bolsa Mexicana en YouTube 👉 https://www.youtube.com/@aiaccionesmexico\n\nPresenta Mateo, presentador virtual con IA (voz sintética). Son datos, no recomendación.\nFoto: Montse08, CC BY-SA 4.0 (Wikimedia Commons).\n\n#FEMSA #OXXO #BolsaMexicana #BMV",
+    "instagram": "FEMSA (OXXO) ganó 81% más en el 3T26 📈\n\n• Utilidad neta: $10,569 M (+81%)\n• Ingresos: $235,609 M (+9.8%)\n• EBITDA: $34,833 M (+12.9%)\n• OXXO México, tiendas iguales: +9.2%\n\nMás acciones de la Bolsa Mexicana en YouTube: @aiaccionesmexico (enlace en el perfil)\n\nPresenta Mateo, presentador virtual con IA (voz sintética). Son datos, no recomendación.\nFoto: Montse08, CC BY-SA 4.0 (Wikimedia Commons).\n\n#FEMSA #OXXO #BolsaMexicana #BMV #Inversiones",
+    "threads": "FEMSA (OXXO) ganó 81% más en el 3T26 📈\n\n• Utilidad neta: $10,569 M (+81%)\n• Ingresos: $235,609 M (+9.8%)\n• EBITDA: $34,833 M (+12.9%)\n• OXXO México, tiendas iguales: +9.2%\n\nMás acciones de la BMV en YouTube: @aiaccionesmexico\n\nPresenta Mateo, presentador con IA (voz sintética). Son datos, no recomendación. Foto: Montse08, CC BY-SA 4.0."
+  },
+  "verificacion": {
+    "fuentes": ["https://planoinformativo.com/1178265/aumenta-129-flujo-operativo-de-femsa-en-tercer-trimestre", "https://expansion.mx/empresas/2026/10/28/oxxo-vende-impulsado-ieps-a-cigarros-y-refrescos", "https://www.morningstar.com/news/dow-jones/202610288500/mexicos-femsa-registers-higher-3q-net-profit", "https://finviz.com/news/410016/femsa-announces-third-quarter-2026-results"],
+    "fuera": ["Tiendas OXXO 24,759 (solo Expansión)", "Deuda neta 95,203 mdp (solo Expansión)"]
+  }
+}

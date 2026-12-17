@@ -64,5 +64,14 @@
   "pagina": "https://commons.wikimedia.org/wiki/File:Banco_Banorte,_Villa_Uni%C3%B3n,_Sinaloa,_29_de_diciembre_de_2022.jpg",
   "y": 0.5,
   "nota": "Recorte: sucursal con el logo"
+ },
+ "FEMSA": {
+  "archivo": "img/femsa.jpg",
+  "titulo": "File:Tienda Oxxo, Loma Linda.jpg",
+  "autor": "Montse08",
+  "licencia": "CC BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Tienda_Oxxo,_Loma_Linda.jpg",
+  "y": 0.5,
+  "nota": "Recorte: tienda OXXO en Querétaro"
  }
 }
