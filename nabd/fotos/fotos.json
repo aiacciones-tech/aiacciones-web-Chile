@@ -238,5 +238,29 @@
   "licencia": "Public domain",
   "pagina": "https://commons.wikimedia.org/wiki/File:Robinhood_Logo.png",
   "y": 0.5
+ },
+ "NKE": {
+  "archivo": "img/nke.jpg",
+  "titulo": "File:Nikeworldheadquarters.jpg",
+  "autor": "Coolcaesar",
+  "licencia": "CC BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Nikeworldheadquarters.jpg",
+  "y": 0.5
+ },
+ "CCL": {
+  "archivo": "img/ccl.jpg",
+  "titulo": "File:Mardi Gras Carnival Cruise Line ship at Little San Salvador Island.jpg",
+  "autor": "Yuet Man Lee",
+  "licencia": "CC BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Mardi_Gras_Carnival_Cruise_Line_ship_at_Little_San_Salvador_Island.jpg",
+  "y": 0.5
+ },
+ "DRI": {
+  "archivo": "img/dri.jpg",
+  "titulo": "File:An Olive Garden restaurant in California, Maryland.jpg",
+  "autor": "Harrison Keely",
+  "licencia": "CC BY 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:An_Olive_Garden_restaurant_in_California,_Maryland.jpg",
+  "y": 0.5
  }
 }
