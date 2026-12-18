@@ -49,6 +49,7 @@ jobs:
       BUFFER_CANAL: ${{ vars.BUFFER_CANAL }}
       BUFFER_CANAL_LINKEDIN: ${{ vars.BUFFER_CANAL_LINKEDIN }}
       BUFFER_CANAL_TIKTOK: ${{ vars.BUFFER_CANAL_TIKTOK }}
+      BUFFER_TIKTOK_CHILE: ${{ vars.BUFFER_TIKTOK_CHILE }}  # TikTok Chile en pausa desde 18-dic-2026; "activo" lo reactiva
       BUFFER_CANAL_INSTAGRAM: ${{ vars.BUFFER_CANAL_INSTAGRAM }}
       BUFFER_CANAL_LINKEDIN_ES: ${{ vars.BUFFER_CANAL_LINKEDIN_ES }}
       BUFFER_CANAL_EAU: ${{ vars.BUFFER_CANAL_EAU }}

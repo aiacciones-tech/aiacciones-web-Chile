@@ -44,6 +44,7 @@ Logo: `/mnt/project-files/marca/logo-aiacciones-chile.png`. Dependencias: `pip i
 
 ## Reglas
 Nada de comprar/vender, precio objetivo ni "cara/barata" (NCG 502). El análisis técnico se presenta como datos. Cada cifra con fuente; cálculos propios marcados "calculado".
-Enlace a aiacciones.cl en video, Short y posts; TikTok con youtube.com/@aiaccioneschile.
+Enlace a aiacciones.cl en video, Short y posts.
+TikTok Chile EN PAUSA desde el 18-dic-2026 (Daniel: la cuenta vieja tenía 0 vistas). El post-tiktok.txt se sigue generando y encolando, pero `scripts/buffer.py` no lo manda (lo marca "pausado"). Se reactiva con la variable del repo `BUFFER_TIKTOK_CHILE=activo` cuando la cuenta nueva @aiaccioneschile1 esté en Buffer.
 Línea de herramientas (con UTM) en la descripción del video y del Short (Daniel, 6-dic-2026; la pone gen_meta.py). En la narración del análisis técnico, una frase breve tipo «Este gráfico lo armamos con datos de TradingView» (ver herramientas-yt/mencion-herramientas.md; solo TradingView o Stock Analysis, nunca como recomendación).
 LinkedIn (Daniel, 8-nov-2026): se publica el Short como video (cola/bolsa-<fecha>-short/post-linkedin.txt), con resumen que aporte valor, aviso de que el video es de AIAcciones Chile y el enlace al canal de YouTube.
