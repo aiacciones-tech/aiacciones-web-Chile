@@ -1,0 +1,25 @@
+{
+ "slug": "guide-eg-08-ipo",
+ "videoId": "P9tPkQGmZ4M",
+ "que": "ambos",
+ "variantes": {
+  "A": {
+   "estilo": "guia",
+   "titulo": "كيف تكتتب في الاكتتابات السعودية؟ شرح التخصيص بأمثلة أرامكو وطيران ناس"
+  },
+  "B": {
+   "estilo": "gancho",
+   "titulo": "طلبت ألف سهم ووصلك عشرة؟ كيف يتم التخصيص في الاكتتابات السعودية"
+  }
+ },
+ "orden": "AB",
+ "inicio": "2026-12-18",
+ "mostrada": "A",
+ "cambios": [
+  {
+   "variante": "A",
+   "utc": "2026-12-18T09:55:10+00:00"
+  }
+ ],
+ "dias": []
+}
