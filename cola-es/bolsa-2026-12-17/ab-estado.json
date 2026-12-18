@@ -1,0 +1,29 @@
+{
+ "slug": "bolsa-2026-12-17",
+ "videoId": "n50dUWtVXgY",
+ "que": "ambos",
+ "variantes": {
+  "A": {
+   "estilo": "fecha",
+   "titulo": "IBEX 35 hoy (17-dic-2026): +1,04%; corta cinco caídas pese al BCE | Técnico y fundamental"
+  },
+  "B": {
+   "estilo": "gancho",
+   "titulo": "IBEX 35 hoy +1,04%: rebota tras cinco caídas y el BCE sube al 2,75% | Bolsa española (17-dic-2026)"
+  }
+ },
+ "orden": "BA",
+ "inicio": "2026-12-17",
+ "mostrada": "B",
+ "cambios": [
+  {
+   "variante": "A",
+   "utc": "2026-12-17T17:22:55+00:00"
+  },
+  {
+   "variante": "B",
+   "utc": "2026-12-18T14:57:30+00:00"
+  }
+ ],
+ "dias": []
+}
