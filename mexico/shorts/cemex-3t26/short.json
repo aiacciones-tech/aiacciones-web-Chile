@@ -1,0 +1,117 @@
+{
+  "empresa": "Cemex",
+  "periodo": "3T26",
+  "foto": "CEMEX",
+  "out": "short.mp4",
+  "voz": "es-MX-JorgeNeural",
+  "rate": "+5%",
+  "fuente": "Fuente: reporte 3T26 de Cemex (26-oct-2026),\nvía CemNet, PLAYERS of Life y Finviz. Cifras en dólares.",
+  "escenas": [
+    {
+      "tipo": "titulo",
+      "kicker": "Bolsa Mexicana · CEMEX",
+      "titulo": "Gana 55% más\ngracias a México",
+      "big": "+55%",
+      "color": "verde",
+      "big_label": "utilidad neta del 3T26 vs. 3T25",
+      "pregunta": "4 cifras para entenderlo",
+      "voz": "Soy Mateo, presentador con IA de AI Acciones México. Cemex ganó 55 por ciento más en el tercer trimestre. Te lo explico en cuatro cifras."
+    },
+    {
+      "tipo": "cifra",
+      "n": 1,
+      "label": "Utilidad neta",
+      "big": "US$407 M",
+      "delta": "+55% vs. 3T25",
+      "color": "verde",
+      "barras": [
+        [
+          "3T25",
+          264
+        ],
+        [
+          "3T26",
+          407
+        ]
+      ],
+      "fmt": "{:,.0f}",
+      "nota": "Millones de dólares.",
+      "voz": "Uno. Su utilidad neta subió de 264 a 407 millones de dólares."
+    },
+    {
+      "tipo": "cifra",
+      "n": 2,
+      "label": "Ventas del trimestre",
+      "big": "US$4,590 M",
+      "delta": "+8% vs. 3T25",
+      "color": "verde",
+      "nota": "Millones de dólares. Julio a septiembre de 2026.",
+      "voz": "Dos. Vendió 4 mil 590 millones de dólares, ocho por ciento más."
+    },
+    {
+      "tipo": "cifra",
+      "n": 3,
+      "label": "EBITDA operativo",
+      "big": "US$990 M",
+      "delta": "+12% · margen 21.6%",
+      "color": "verde",
+      "nota": "Margen de 20.8% en el 3T25.",
+      "voz": "Tres. Su flujo operativo total creció doce por ciento, y el margen subió a 21.6 por ciento."
+    },
+    {
+      "tipo": "kpis",
+      "n": 4,
+      "label": "Cuatro: México",
+      "items": [
+        [
+          "+30%",
+          "EBITDA en México\n(US$480 M)",
+          "verde"
+        ],
+        [
+          "+7%",
+          "volumen de cemento\nen México",
+          "verde"
+        ]
+      ],
+      "voz": "Cuatro. México empujó: su flujo operativo allá subió treinta por ciento, y vendió siete por ciento más cemento."
+    },
+    {
+      "tipo": "fin",
+      "nombre": "Cemex · 3T26",
+      "titular": "México impulsa\nla utilidad.",
+      "cta": "Suscríbete: más acciones BMV",
+      "voz": "Son datos, no recomendación. AI Acciones México no tiene posiciones en las empresas analizadas. Suscríbete para ver más acciones de la Bolsa Mexicana."
+    }
+  ],
+  "youtube": {
+    "privacy": "public",
+    "title": "Cemex gana 55% más gracias a México: 4 cifras del 3T26 #Shorts",
+    "description": "Cemex (CEMEXCPO) en el tercer trimestre de 2026, en 4 cifras:\n• Utilidad neta: US$407 millones (+55%; US$264 M en el 3T25).\n• Ventas netas: US$4,590 millones (+8%).\n• EBITDA operativo: US$990 millones (+12%), margen de 21.6% (20.8% en el 3T25).\n• México: EBITDA operativo de US$480 millones (+30%) y volumen de cemento +7%.\nAdemás, flujo libre de operación de US$723 millones (+34%).\n\nFuente: reporte del 3T26 de Cemex (26 de octubre de 2026), vía CemNet, PLAYERS of Life y Finviz.\n\nFoto: camión revolvedor de Cemex. «Cemex Cement Conveyor Truck.jpg», Dan Davison, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Cemex_Cement_Conveyor_Truck.jpg (recortada y oscurecida).\n\nHerramientas que usamos para seguir la Bolsa (enlace de afiliado: si te suscribes, el canal puede recibir una comisión sin costo extra para ti): https://aiacciones.es/mexico/?utm_source=youtube&utm_medium=descripcion&utm_campaign=herramientas\n\nPresenta Mateo, el presentador virtual de AI Acciones México: es una inteligencia artificial; su voz es sintética y el análisis se revisa con las fuentes oficiales.\n\nSon datos, no recomendación. AI Acciones México no tiene posiciones en las empresas analizadas. Invertir conlleva riesgo.\n\n#Cemex #BolsaMexicana #BMV #Cemento #Shorts",
+    "tags": [
+      "Cemex",
+      "CEMEXCPO",
+      "resultados 3T26",
+      "cemento",
+      "Bolsa Mexicana de Valores",
+      "BMV",
+      "acciones mexicanas",
+      "AI Acciones México"
+    ]
+  },
+  "redes": {
+    "facebook": "Cemex ganó 55% más en el 3T26 gracias a México 📈\n\n• Utilidad neta: US$407 M (+55%)\n• Ventas: US$4,590 M (+8%)\n• EBITDA: US$990 M (+12%), margen 21.6%\n• EBITDA en México: +30%\n\nMás acciones de la Bolsa Mexicana en YouTube 👉 https://www.youtube.com/@aiaccionesmexico\n\nPresenta Mateo, presentador virtual con IA (voz sintética). Son datos, no recomendación.\nFoto: Dan Davison, CC BY 2.0 (Wikimedia Commons).\n\n#Cemex #CEMEXCPO #BolsaMexicana #BMV",
+    "instagram": "Cemex ganó 55% más en el 3T26 gracias a México 📈\n\n• Utilidad neta: US$407 M (+55%)\n• Ventas: US$4,590 M (+8%)\n• EBITDA: US$990 M (+12%), margen 21.6%\n• EBITDA en México: +30%\n\nMás acciones de la Bolsa Mexicana en YouTube: @aiaccionesmexico (enlace en el perfil)\n\nPresenta Mateo, presentador virtual con IA (voz sintética). Son datos, no recomendación.\nFoto: Dan Davison, CC BY 2.0 (Wikimedia Commons).\n\n#Cemex #CEMEXCPO #BolsaMexicana #BMV #Inversiones",
+    "threads": "Cemex ganó 55% más en el 3T26 gracias a México 📈\n\n• Utilidad neta: US$407 M (+55%)\n• Ventas: US$4,590 M (+8%)\n• EBITDA: US$990 M (+12%), margen 21.6%\n• EBITDA en México: +30%\n\nMás acciones de la BMV en YouTube: @aiaccionesmexico\n\nPresenta Mateo, presentador con IA (voz sintética). Son datos, no recomendación. Foto: Dan Davison, CC BY 2.0."
+  },
+  "verificacion": {
+    "fuentes": [
+      "https://www.cemnet.com/News/story/182336/cemex-3q-net-profit-advances-55-as-sales-and-margins-improve",
+      "https://playersoflife.com/monterrey/cemex-aumenta-55-su-utilidad-y-mexico-impulsa-sus-resultados-en-el-tercer-trimestre-de-2026/",
+      "https://finviz.com/news/407832/cemex-reports-12-rise-in-q3-operating-ebitda-to-990-million-shares-gain-nearly-3"
+    ],
+    "fuera": [
+      "Ventas en México US$1,299 M +16% y precios +5% (solo PLAYERS of Life)"
+    ]
+  }
+}

@@ -3,5 +3,6 @@
  {"fecha": "2026-12-13", "id": "dividendos-2026-12-14", "emisora": "varias", "tema": "Dividendos de la semana (serie del domingo)"},
  {"fecha": "2026-12-15", "id": "amx-3t26", "emisora": "AMX", "tema": "3T26: utilidad +7%, pospago +3.1 M"},
  {"fecha": "2026-12-16", "id": "gfnorte-3t26", "emisora": "GFNORTE", "tema": "3T26: utilidad +20%, cartera +11%"},
- {"fecha": "2026-12-17", "id": "femsa-3t26", "emisora": "FEMSA", "tema": "3T26: utilidad +81%, OXXO tiendas iguales +9.2%"}
+ {"fecha": "2026-12-17", "id": "femsa-3t26", "emisora": "FEMSA", "tema": "3T26: utilidad +81%, OXXO tiendas iguales +9.2%"},
+ {"fecha": "2026-12-18", "id": "cemex-3t26", "emisora": "CEMEX", "tema": "3T26: utilidad +55%, EBITDA México +30%"}
 ]
