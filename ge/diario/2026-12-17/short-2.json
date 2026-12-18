@@ -1,0 +1,75 @@
+{
+ "cabecera": "Aktie des Tages · 17. Dezember 2026",
+ "out": "short-2-bolsa-2026-12-17-GE.mp4",
+ "fuente": "Quellen: TradingView, HNGN\n(17. Dezember 2026).",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "kicker": "Aktie des Tages · Wall Street",
+   "fecha": "Do., 17. Dezember 2026",
+   "foto": "MU",
+   "indices": [
+    [
+     "Micron",
+     "+7,24 %",
+     "859,81 $",
+     "teal"
+    ]
+   ],
+   "pregunta": "Rekordquartal gemeldet",
+   "voz": "Micron mit einem Rekordumsatz von 63,6 Milliarden Dollar."
+  },
+  {
+   "tipo": "cifra",
+   "n": 1,
+   "label": "Umsatz im Quartal",
+   "big": "63,6 Mrd. $",
+   "delta": "vor einem Jahr: 13,6 Mrd. $",
+   "color": "teal",
+   "nota": "Laut HNGN, über der eigenen\nPrognose von rund 61,5 Mrd. $.",
+   "voz": "Eins. Der Umsatz lag laut HNGN bei 63,6 Milliarden Dollar, vor einem Jahr waren es 13,6 Milliarden."
+  },
+  {
+   "tipo": "cifra",
+   "n": 2,
+   "label": "Prognose nächstes Quartal",
+   "big": "≈ 68 Mrd. $",
+   "delta": "± 1,5 Mrd. $",
+   "color": "gold",
+   "nota": "Bruttomarge rund 87 % (HNGN).",
+   "voz": "Zwei. Für das nächste Quartal erwartet Micron rund 68 Milliarden Dollar Umsatz."
+  },
+  {
+   "tipo": "kpis",
+   "n": 3,
+   "label": "Die Aktie",
+   "items": [
+    [
+     "+7,24 %",
+     "am Donnerstag",
+     "teal"
+    ],
+    [
+     "+191 %",
+     "seit Jahresbeginn",
+     "teal"
+    ],
+    [
+     "859,81 $",
+     "Schlusskurs",
+     "gold"
+    ]
+   ],
+   "nota": "Quelle: TradingView. Zahlen nach Börsenschluss.\nDas sind Daten, keine Kauf- oder Verkaufssignale.",
+   "voz": "Drei. Die Aktie stieg vor den Zahlen um 7,2 Prozent und liegt seit Jahresbeginn rund 191 Prozent im Plus."
+  },
+  {
+   "tipo": "fin",
+   "nombre": "Wall Street auf Deutsch",
+   "titular": "Jeden Morgen:\nDer Tagesbericht",
+   "cta": "Das ganze Video auf dem Kanal",
+   "pregunta": "Überraschen Sie die\nZahlen von Micron?",
+   "voz": "Überraschen Sie die Zahlen von Micron? Schreiben Sie es in die Kommentare. Das ganze Video finden Sie auf unserem Kanal. Keine Anlageberatung."
+  }
+ ]
+}
