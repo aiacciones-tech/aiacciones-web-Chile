@@ -1,6 +1,18 @@
 {
- "actualizado": "2026-12-17T21:23Z",
+ "actualizado": "2026-12-18T10:58Z",
  "items": [
+  {
+   "id": "35709de3-67ba-4ed9-8bc8-c563d70e2f34",
+   "tipo": "OIR",
+   "fecha": "2026-12-18 09:12",
+   "entidad": "CAIXABANK, S.A.",
+   "nif": "A08663619",
+   "categoria": "Programas de recompra de acciones, estabilización y autocartera",
+   "titulo": "La Sociedad remite información relativa a la ejecución de su Programa de recompra de acciones propias.",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b35709de3-67ba-4ed9-8bc8-c563d70e2f34%7d",
+   "ticker": "CABK",
+   "temas": []
+  },
   {
    "id": "8b2ee34e-0a40-43b8-89a8-d04a49b531f8",
    "tipo": "OIR",
