@@ -11,7 +11,7 @@ archivo). Si no hay una foto libre y clara de la empresa (sede, tienda, fábrica
 - `commons.py` + `.github/workflows/fotos-GE.yml` + `pedir.sh`: el contenedor de Claude no llega a Wikimedia; búsqueda y descarga en GitHub Actions.
 
 ## Biblioteca (13-dic-2026)
-18 de las 22 (+ TTWO y BMY del Tagesbericht del 15-dic, PFE del 16-dic; RHM del DAX del 16-dic; JBL, AMD, MU y WDC del 17-dic): AAPL, AMZN, AVGO, COST, GOOGL, JNJ, JPM, LLY, META, MSFT, NFLX, NVDA, ORCL, SPCX, TSLA, V, WMT, XOM.
+18 de las 22 (+ TTWO y BMY del Tagesbericht del 15-dic, PFE del 16-dic; RHM del DAX del 16-dic; JBL, AMD, MU y WDC del 17-dic; MRNA del 18-dic): AAPL, AMZN, AVGO, COST, GOOGL, JNJ, JPM, LLY, META, MSFT, NFLX, NVDA, ORCL, SPCX, TSLA, V, WMT, XOM.
 Sin foto libre clara (se buscó): BRK (Kiewit Plaza no es solo de Berkshire), MA, PLTR, ANT. Los ETF no llevan foto.
 
 ## Añadir una empresa
