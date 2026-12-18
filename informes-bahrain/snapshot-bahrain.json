@@ -1,15 +1,21 @@
 {
- "fecha": "2026-12-13",
+ "fecha": "2026-12-18",
  "youtube": {
-  "suscriptores": 7,
-  "vistas": 3901,
+  "suscriptores": 9,
+  "vistas": 4844,
   "videos": {
-   "bB-H7cgQalk": 3,
-   "d7AwMFTXpUY": 0,
-   "trIAYrpLOVQ": 54,
-   "HeX9eOLwYcU": 12,
+   "QNbs9eIU0cA": 767,
+   "lVH6L7NV_WQ": 7,
+   "_h09ZMdqRko": 59,
+   "4zcSqHZr13E": 1,
+   "W6fAINXgVEg": 0,
+   "GFw5GcxXVyg": 98,
+   "bB-H7cgQalk": 10,
+   "d7AwMFTXpUY": 2,
+   "trIAYrpLOVQ": 53,
+   "HeX9eOLwYcU": 13,
    "1o1C1qmi9gM": 1,
-   "sEn7BmRdso8": 0,
+   "sEn7BmRdso8": 1,
    "KgOov_47CXk": 49,
    "I-TfGbOUH6c": 0,
    "VOFPrmyTW8k": 133,
@@ -27,7 +33,7 @@
    "J7gH25lwlxk": 76,
    "ifemKyHIm4s": 2,
    "jZYP6XPIFb4": 4,
-   "j_ZMx3IHngc": 15,
+   "j_ZMx3IHngc": 16,
    "E7vpxWD71AU": 34,
    "XXTdUYVcm4Q": 4,
    "y-Iu9U8e-qE": 1,
@@ -75,26 +81,26 @@
  "telegram": 2,
  "buffer": {
   "Instagram": {
-   "posts": 15,
+   "posts": 6,
    "reactions": 0,
    "comments": 0,
-   "views": 17,
+   "views": 6,
    "shares": 0,
    "saves": 0,
-   "totalTimeWatched": 0.6200000000000001,
-   "averageTimeWatched": 21.189999999999998,
-   "reach": 16
+   "totalTimeWatched": 0.15000000000000002,
+   "averageTimeWatched": 4.5600000000000005,
+   "reach": 6
   },
   "X": {
-   "posts": 15,
+   "posts": 6,
    "reactions": 0,
    "comments": 0,
    "reposts": 0,
-   "impressions": 67,
+   "impressions": 80,
    "clicks": 0
   },
   "TikTok": {
-   "posts": 15,
+   "posts": 6,
    "reactions": 0,
    "comments": 0,
    "views": 0,
@@ -104,7 +110,7 @@
    "averageTimeWatched": 0
   },
   "LinkedIn": {
-   "posts": 15,
+   "posts": 6,
    "reactions": 0,
    "comments": 0,
    "impressions": 0,
@@ -112,12 +118,13 @@
    "shares": 0
   },
   "Threads": {
-   "posts": 15,
+   "posts": 6,
    "reactions": 0,
    "comments": 1,
-   "views": 59,
+   "views": 12,
    "quotes": 0,
-   "reposts": 0
+   "reposts": 0,
+   "shares": 0
   }
  }
 }

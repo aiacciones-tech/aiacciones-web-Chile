@@ -3,17 +3,77 @@
   "fuente": "api",
   "canal_id": "UCpf8gjf9VAoZ4_2gJAeze2Q",
   "nombre": "أسهم البحرين بالذكاء الاصطناعي | Bahrain AI Stocks",
-  "suscriptores": 7,
-  "vistas": 3901,
-  "num_videos": 66,
+  "suscriptores": 9,
+  "vistas": 4844,
+  "num_videos": 72,
   "videos": [
+   {
+    "id": "QNbs9eIU0cA",
+    "titulo": "بورصة البحرين 15 ديسمبر 2026: السلام يقود قبل العطلة #Shorts",
+    "fecha": "2026-12-15T11:24:58Z",
+    "short": true,
+    "privacidad": "public",
+    "vistas": 767,
+    "megusta": 6,
+    "comentarios": 0
+   },
+   {
+    "id": "lVH6L7NV_WQ",
+    "titulo": "بورصة البحرين اليوم (15 ديسمبر 2026): المؤشر العام +0.10% إلى 1,791.08 نقطة | تحليل فني موسّع",
+    "fecha": "2026-12-15T11:24:55Z",
+    "short": false,
+    "privacidad": "public",
+    "vistas": 7,
+    "megusta": 0,
+    "comentarios": 0
+   },
+   {
+    "id": "_h09ZMdqRko",
+    "titulo": "بورصة البحرين 14 ديسمبر 2026: 7 أسهم تتراجع مقابل سهم واحد #Shorts",
+    "fecha": "2026-12-14T11:27:46Z",
+    "short": true,
+    "privacidad": "public",
+    "vistas": 59,
+    "megusta": 1,
+    "comentarios": 0
+   },
+   {
+    "id": "4zcSqHZr13E",
+    "titulo": "بورصة البحرين اليوم (14 ديسمبر 2026): المؤشر العام -0.42% إلى 1,789.27 نقطة | تحليل فني موسّع",
+    "fecha": "2026-12-14T11:27:41Z",
+    "short": false,
+    "privacidad": "public",
+    "vistas": 1,
+    "megusta": 0,
+    "comentarios": 0
+   },
+   {
+    "id": "W6fAINXgVEg",
+    "titulo": "بورصة البحرين اليوم (13 ديسمبر 2026): المؤشر العام +0.34% إلى 1,796.77 نقطة | تحليل فني موسّع",
+    "fecha": "2026-12-13T11:24:57Z",
+    "short": false,
+    "privacidad": "public",
+    "vistas": 0,
+    "megusta": 0,
+    "comentarios": 0
+   },
+   {
+    "id": "GFw5GcxXVyg",
+    "titulo": "بورصة البحرين 13 ديسمبر 2026: القوة النسبية تتجاوز 30 #Shorts",
+    "fecha": "2026-12-13T11:24:56Z",
+    "short": true,
+    "privacidad": "public",
+    "vistas": 98,
+    "megusta": 0,
+    "comentarios": 0
+   },
    {
     "id": "bB-H7cgQalk",
     "titulo": "تقويم النتائج الأسبوعي: أوراكل ومايكرون و4 شركات أمريكية (14–17 ديسمبر) #Shorts",
     "fecha": "2026-12-12T17:04:55Z",
     "short": true,
     "privacidad": "public",
-    "vistas": 3,
+    "vistas": 10,
     "megusta": 0,
     "comentarios": 0
    },
@@ -23,7 +83,7 @@
     "fecha": "2026-12-12T14:30:02Z",
     "short": false,
     "privacidad": "public",
-    "vistas": 0,
+    "vistas": 2,
     "megusta": 0,
     "comentarios": 0
    },
@@ -33,7 +93,7 @@
     "fecha": "2026-12-12T14:29:56Z",
     "short": true,
     "privacidad": "public",
-    "vistas": 54,
+    "vistas": 53,
     "megusta": 0,
     "comentarios": 0
    },
@@ -43,7 +103,7 @@
     "fecha": "2026-12-12T07:11:40Z",
     "short": true,
     "privacidad": "public",
-    "vistas": 12,
+    "vistas": 13,
     "megusta": 0,
     "comentarios": 0
    },
@@ -63,7 +123,7 @@
     "fecha": "2026-12-10T11:21:07Z",
     "short": false,
     "privacidad": "public",
-    "vistas": 0,
+    "vistas": 1,
     "megusta": 0,
     "comentarios": 0
    },
@@ -243,7 +303,7 @@
     "fecha": "2026-12-01T11:25:22Z",
     "short": true,
     "privacidad": "public",
-    "vistas": 15,
+    "vistas": 16,
     "megusta": 0,
     "comentarios": 0
    },
@@ -264,7 +324,7 @@
     "short": false,
     "privacidad": "public",
     "vistas": 4,
-    "megusta": 1,
+    "megusta": 0,
     "comentarios": 0
    },
    {
@@ -669,117 +729,145 @@
    }
   ],
   "analytics": {
-   "views": 755,
-   "estimatedMinutesWatched": 54,
-   "averageViewDuration": 15,
-   "subscribersGained": 0,
+   "views": 1008,
+   "estimatedMinutesWatched": 75,
+   "averageViewDuration": 27,
+   "subscribersGained": 2,
    "subscribersLost": 0,
-   "likes": 1,
+   "likes": 8,
    "shares": 0,
    "comments": 0,
-   "desde": "2026-11-29",
-   "hasta": "2026-12-12",
+   "desde": "2026-12-11",
+   "hasta": "2026-12-17",
    "trafico": [
     [
      "SHORTS",
-     682
+     945
     ],
     [
      "YT_SEARCH",
-     48
-    ],
-    [
-     "YT_CHANNEL",
-     18
+     57
     ],
     [
      "EXT_URL",
-     6
+     4
     ],
     [
      "RELATED_VIDEO",
-     1
+     3
     ],
     [
      "NO_LINK_OTHER",
+     0
+    ],
+    [
+     "YT_OTHER_PAGE",
      0
     ]
    ],
    "top": [
     [
-     "3mB9fixL2js",
-     150,
-     8,
-     29.01,
+     "QNbs9eIU0cA",
+     764,
+     53,
+     73.49,
+     1
+    ],
+    [
+     "GFw5GcxXVyg",
+     98,
+     2,
+     15.72,
      0
     ],
     [
-     "VOFPrmyTW8k",
-     133,
-     8,
-     38,
-     0
-    ],
-    [
-     "lmmrGAojHsU",
-     81,
+     "_h09ZMdqRko",
+     56,
      4,
-     37.28,
+     32.7,
      0
     ],
     [
-     "J7gH25lwlxk",
-     76,
-     5,
-     34.81,
+     "trIAYrpLOVQ",
+     53,
+     4,
+     39.16,
      0
     ],
     [
-     "h_DiGhtZMbI",
-     67,
-     2,
-     15.160000000000002,
-     0
-    ],
-    [
-     "0_s3Q4-WMZI",
-     55,
-     3,
-     26.68,
-     0
-    ],
-    [
-     "KgOov_47CXk",
-     49,
-     2,
-     30.329999999999995,
-     0
-    ],
-    [
-     "E7vpxWD71AU",
-     34,
-     3,
-     44.61,
-     0
-    ],
-    [
-     "5c02YOfI84s",
-     25,
+     "HeX9eOLwYcU",
+     13,
      1,
-     22.01,
+     21.47,
      0
     ],
     [
-     "zdrSz7o9kuI",
-     19,
-     3,
-     55.27000000000001,
+     "bB-H7cgQalk",
+     10,
+     2,
+     48.73,
+     1
+    ],
+    [
+     "lVH6L7NV_WQ",
+     5,
+     5,
+     26.899999999999995,
+     0
+    ],
+    [
+     "jZYP6XPIFb4",
+     2,
+     0,
+     7.93,
+     0
+    ],
+    [
+     "1o1C1qmi9gM",
+     1,
+     0,
+     8.13,
+     0
+    ],
+    [
+     "3mB9fixL2js",
+     1,
+     0,
+     6.9,
      0
     ]
    ],
    "paises": [
     [
      "IQ",
+     228
+    ],
+    [
+     "DZ",
+     89
+    ],
+    [
+     "DE",
+     0
+    ],
+    [
+     "EG",
+     0
+    ],
+    [
+     "ID",
+     0
+    ],
+    [
+     "JO",
+     0
+    ],
+    [
+     "PS",
+     0
+    ],
+    [
+     "SA",
      0
     ]
    ]
@@ -797,6 +885,54 @@
      "bahrainaistocks"
     ],
     "posts": [
+     {
+      "texto": "بورصة البحرين، الثلاثاء 15 ديسمبر 2026: المؤشر العام +0.10% إلى 1,791.",
+      "fecha": "2026-12-15T11:23:46.552Z",
+      "enlace": "https://www.instagram.com/reel/Dg96WuYIjKd/",
+      "metricas": {
+       "reactions": 0,
+       "comments": 0,
+       "engagementRate": 0,
+       "views": 0,
+       "shares": 0,
+       "saves": 0,
+       "totalTimeWatched": 0,
+       "averageTimeWatched": 0,
+       "reach": 0
+      }
+     },
+     {
+      "texto": "بورصة البحرين، الاثنين 14 ديسمبر 2026: المؤشر العام -0.42% إلى 1,789.2",
+      "fecha": "2026-12-14T11:32:29.904Z",
+      "enlace": "https://www.instagram.com/reel/Dg7WkaQzDNU/",
+      "metricas": {
+       "reactions": 0,
+       "comments": 0,
+       "engagementRate": 0,
+       "views": 0,
+       "shares": 0,
+       "saves": 0,
+       "totalTimeWatched": 0,
+       "averageTimeWatched": 0,
+       "reach": 0
+      }
+     },
+     {
+      "texto": "بورصة البحرين، الأحد 13 ديسمبر 2026: المؤشر العام +0.34% إلى 1,796.77 ",
+      "fecha": "2026-12-13T11:25:16.912Z",
+      "enlace": "https://www.instagram.com/reel/Dg4w-4CzILM/",
+      "metricas": {
+       "reactions": 0,
+       "comments": 0,
+       "engagementRate": 0,
+       "views": 3,
+       "shares": 0,
+       "saves": 0,
+       "totalTimeWatched": 0.1,
+       "averageTimeWatched": 1.97,
+       "reach": 3
+      }
+     },
      {
       "texto": "📅 تقويم النتائج الأسبوعي: أوراكل ومايكرون و4 شركات أمريكية كبرى تعلن ن",
       "fecha": "2026-12-12T17:14:03.927Z",
@@ -821,12 +957,12 @@
        "reactions": 0,
        "comments": 0,
        "engagementRate": 0,
-       "views": 0,
+       "views": 1,
        "shares": 0,
        "saves": 0,
-       "totalTimeWatched": 0,
-       "averageTimeWatched": 0,
-       "reach": 0
+       "totalTimeWatched": 0.02,
+       "averageTimeWatched": 1,
+       "reach": 1
       }
      },
      {
@@ -837,216 +973,24 @@
        "reactions": 0,
        "comments": 0,
        "engagementRate": 0,
-       "views": 0,
-       "shares": 0,
-       "saves": 0,
-       "totalTimeWatched": 0,
-       "averageTimeWatched": 0,
-       "reach": 0
-      }
-     },
-     {
-      "texto": "بورصة البحرين، الخميس 10 ديسمبر 2026: المؤشر العام -0.03% إلى 1,790.63",
-      "fecha": "2026-12-10T11:21:59.985Z",
-      "enlace": "https://www.instagram.com/reel/DgxCLD5CkMo/",
-      "metricas": {
-       "reactions": 0,
-       "comments": 0,
-       "engagementRate": 0,
        "views": 1,
        "shares": 0,
        "saves": 0,
-       "totalTimeWatched": 0.02,
-       "averageTimeWatched": 1.04,
+       "totalTimeWatched": 0.01,
+       "averageTimeWatched": 0.69,
        "reach": 1
-      }
-     },
-     {
-      "texto": "بورصة البحرين، الأربعاء 9 ديسمبر 2026: المؤشر العام -0.07% إلى 1,791.2",
-      "fecha": "2026-12-09T11:25:02.684Z",
-      "enlace": "https://www.instagram.com/reel/Dgudutvt4me/",
-      "metricas": {
-       "reactions": 0,
-       "comments": 0,
-       "engagementRate": 0,
-       "views": 2,
-       "shares": 0,
-       "saves": 0,
-       "totalTimeWatched": 0.12,
-       "averageTimeWatched": 3.5,
-       "reach": 2
-      }
-     },
-     {
-      "texto": "بورصة البحرين، الثلاثاء 8 ديسمبر 2026: المؤشر العام +0.05% إلى 1,792.5",
-      "fecha": "2026-12-08T11:20:29.452Z",
-      "enlace": "https://www.instagram.com/reel/Dgr4aHrhND_/",
-      "metricas": {
-       "reactions": 0,
-       "comments": 0,
-       "engagementRate": 0,
-       "views": 2,
-       "shares": 0,
-       "saves": 0,
-       "totalTimeWatched": 0.07,
-       "averageTimeWatched": 2.03,
-       "reach": 2
-      }
-     },
-     {
-      "texto": "بورصة البحرين، الاثنين 7 ديسمبر 2026: المؤشر العام -0.16% إلى 1,791.72",
-      "fecha": "2026-12-07T11:23:48.267Z",
-      "enlace": "https://www.instagram.com/reel/DgpT_s4OIgm/",
-      "metricas": {
-       "reactions": 0,
-       "comments": 0,
-       "engagementRate": 0,
-       "views": 1,
-       "shares": 0,
-       "saves": 0,
-       "totalTimeWatched": 0.02,
-       "averageTimeWatched": 1.35,
-       "reach": 1
-      }
-     },
-     {
-      "texto": "بورصة البحرين، الأحد 6 ديسمبر 2026: المؤشر العام +0.11% إلى 1,794.64 ن",
-      "fecha": "2026-12-06T11:24:55.251Z",
-      "enlace": "https://www.instagram.com/reel/DgmvU3juLp4/",
-      "metricas": {
-       "reactions": 0,
-       "comments": 0,
-       "engagementRate": 0,
-       "views": 0,
-       "shares": 0,
-       "saves": 0,
-       "totalTimeWatched": 0,
-       "averageTimeWatched": 0,
-       "reach": 0
-      }
-     },
-     {
-      "texto": "📅 تقويم النتائج الأسبوعي: برودكوم و5 شركات أمريكية كبرى تعلن نتائجها ه",
-      "fecha": "2026-12-05T17:13:39.162Z",
-      "enlace": "https://www.instagram.com/reel/DgkycUQCcpE/",
-      "metricas": {
-       "reactions": 0,
-       "comments": 0,
-       "engagementRate": 0,
-       "views": 0,
-       "shares": 0,
-       "saves": 0,
-       "totalTimeWatched": 0,
-       "averageTimeWatched": 0,
-       "reach": 0
-      }
-     },
-     {
-      "texto": "المتوسط المتحرك في أقل من دقيقة، على الرسم البياني الحقيقي لسهم ألمنيو",
-      "fecha": "2026-12-05T14:23:31.761Z",
-      "enlace": "https://www.instagram.com/reel/Dgke-s7IysT/",
-      "metricas": {
-       "reactions": 0,
-       "comments": 0,
-       "engagementRate": 0,
-       "views": 3,
-       "shares": 0,
-       "saves": 0,
-       "totalTimeWatched": 0.03,
-       "averageTimeWatched": 0.83,
-       "reach": 2
-      }
-     },
-     {
-      "texto": "بورصة البحرين، الخميس 3 ديسمبر 2026: المؤشر العام -0.03% إلى 1,792.59 ",
-      "fecha": "2026-12-03T11:22:30.022Z",
-      "enlace": "https://www.instagram.com/reel/DgfAsxQzMTq/",
-      "metricas": {
-       "reactions": 0,
-       "comments": 0,
-       "engagementRate": 0,
-       "views": 0,
-       "shares": 0,
-       "saves": 0,
-       "totalTimeWatched": 0,
-       "averageTimeWatched": 0,
-       "reach": 0
-      }
-     },
-     {
-      "texto": "بورصة البحرين، الأربعاء 2 ديسمبر 2026: المؤشر العام +0.33% إلى 1,793.0",
-      "fecha": "2026-12-02T11:23:07.215Z",
-      "enlace": "https://www.instagram.com/reel/Dgcb8fDC95V/",
-      "metricas": {
-       "reactions": 0,
-       "comments": 0,
-       "engagementRate": 0,
-       "views": 1,
-       "shares": 0,
-       "saves": 0,
-       "totalTimeWatched": 0.03,
-       "averageTimeWatched": 1.79,
-       "reach": 1
-      }
-     },
-     {
-      "texto": "بورصة البحرين، الثلاثاء 1 ديسمبر 2026: المؤشر العام -0.69% إلى 1,787.2",
-      "fecha": "2026-12-01T11:26:05.818Z",
-      "enlace": "https://www.instagram.com/reel/DgZ3fOMh151/",
-      "metricas": {
-       "reactions": 0,
-       "comments": 0,
-       "engagementRate": 0,
-       "views": 1,
-       "shares": 0,
-       "saves": 0,
-       "totalTimeWatched": 0.04,
-       "averageTimeWatched": 2.25,
-       "reach": 1
-      }
-     },
-     {
-      "texto": "بورصة البحرين، الاثنين 30 نوفمبر 2026: المؤشر العام -0.04% إلى 1,799.7",
-      "fecha": "2026-11-30T11:26:12.837Z",
-      "enlace": "https://www.instagram.com/reel/DgXStLNhed2/",
-      "metricas": {
-       "reactions": 0,
-       "comments": 0,
-       "engagementRate": 0,
-       "views": 2,
-       "shares": 0,
-       "saves": 0,
-       "totalTimeWatched": 0.22,
-       "averageTimeWatched": 6.47,
-       "reach": 2
-      }
-     },
-     {
-      "texto": "بورصة البحرين، الأحد 29 نوفمبر 2026: المؤشر العام -0.38% إلى 1,800.49 ",
-      "fecha": "2026-11-29T11:27:41.403Z",
-      "enlace": "https://www.instagram.com/reel/DgUuFNtBZ7Z/",
-      "metricas": {
-       "reactions": 0,
-       "comments": 0,
-       "engagementRate": 0,
-       "views": 3,
-       "shares": 0,
-       "saves": 0,
-       "totalTimeWatched": 0.05,
-       "averageTimeWatched": 1.03,
-       "reach": 3
       }
      }
     ],
     "totales": {
      "reactions": 0,
      "comments": 0,
-     "views": 17,
+     "views": 6,
      "shares": 0,
      "saves": 0,
-     "totalTimeWatched": 0.6200000000000001,
-     "averageTimeWatched": 21.189999999999998,
-     "reach": 16
+     "totalTimeWatched": 0.15000000000000002,
+     "averageTimeWatched": 4.5600000000000005,
+     "reach": 6
     },
     "sin_metricas": 0,
     "desconectado": false
@@ -1057,6 +1001,45 @@
     ],
     "posts": [
      {
+      "texto": "بورصة البحرين 15 ديسمبر 2026:",
+      "fecha": "2026-12-15T11:36:32.251Z",
+      "enlace": "https://x.com/2119152074629746688/status/2132801979210441147",
+      "metricas": {
+       "reactions": 0,
+       "comments": 0,
+       "engagementRate": 0,
+       "reposts": 0,
+       "impressions": 17,
+       "clicks": 0
+      }
+     },
+     {
+      "texto": "بورصة البحرين 14 ديسمبر 2026:",
+      "fecha": "2026-12-14T11:35:22.231Z",
+      "enlace": "https://x.com/2119152074629746688/status/2132439297756184808",
+      "metricas": {
+       "reactions": 0,
+       "comments": 0,
+       "engagementRate": 0,
+       "reposts": 0,
+       "impressions": 46,
+       "clicks": 0
+      }
+     },
+     {
+      "texto": "بورصة البحرين 13 ديسمبر 2026:",
+      "fecha": "2026-12-13T11:30:47.991Z",
+      "enlace": "https://x.com/2119152074629746688/status/2132075759669805319",
+      "metricas": {
+       "reactions": 0,
+       "comments": 0,
+       "engagementRate": 0,
+       "reposts": 0,
+       "impressions": 10,
+       "clicks": 0
+      }
+     },
+     {
       "texto": "📅 تقويم النتائج الأسبوعي",
       "fecha": "2026-12-12T17:10:05.635Z",
       "enlace": "https://x.com/2119152074629746688/status/2131798757394014664",
@@ -1065,7 +1048,7 @@
        "comments": 0,
        "engagementRate": 0,
        "reposts": 0,
-       "impressions": 0,
+       "impressions": 2,
        "clicks": 0
       }
      },
@@ -1091,163 +1074,7 @@
        "comments": 0,
        "engagementRate": 0,
        "reposts": 0,
-       "impressions": 0,
-       "clicks": 0
-      }
-     },
-     {
-      "texto": "بورصة البحرين 10 ديسمبر 2026:",
-      "fecha": "2026-12-10T11:25:36.038Z",
-      "enlace": "https://x.com/2119152074629746688/status/2130987287504711962",
-      "metricas": {
-       "reactions": 0,
-       "comments": 0,
-       "engagementRate": 0,
-       "reposts": 0,
-       "impressions": 2,
-       "clicks": 0
-      }
-     },
-     {
-      "texto": "بورصة البحرين 9 ديسمبر 2026:",
-      "fecha": "2026-12-09T11:28:36.558Z",
-      "enlace": "https://x.com/2119152074629746688/status/2130625656945827950",
-      "metricas": {
-       "reactions": 0,
-       "comments": 0,
-       "engagementRate": 0,
-       "reposts": 0,
-       "impressions": 4,
-       "clicks": 0
-      }
-     },
-     {
-      "texto": "بورصة البحرين 8 ديسمبر 2026:",
-      "fecha": "2026-12-08T11:23:06.974Z",
-      "enlace": "https://x.com/2119152074629746688/status/2130261886620856700",
-      "metricas": {
-       "reactions": 0,
-       "comments": 0,
-       "engagementRate": 0,
-       "reposts": 0,
-       "impressions": 8,
-       "clicks": 0
-      }
-     },
-     {
-      "texto": "بورصة البحرين 7 ديسمبر 2026:",
-      "fecha": "2026-12-07T11:30:02.327Z",
-      "enlace": "https://x.com/2119152074629746688/status/2129901240800686119",
-      "metricas": {
-       "reactions": 0,
-       "comments": 0,
-       "engagementRate": 0,
-       "reposts": 0,
-       "impressions": 4,
-       "clicks": 0
-      }
-     },
-     {
-      "texto": "بورصة البحرين 6 ديسمبر 2026:",
-      "fecha": "2026-12-06T11:29:43.179Z",
-      "enlace": "https://x.com/2119152074629746688/status/2129538772593267002",
-      "metricas": {
-       "reactions": 0,
-       "comments": 0,
-       "engagementRate": 0,
-       "reposts": 0,
-       "impressions": 7,
-       "clicks": 0
-      }
-     },
-     {
-      "texto": "📅 تقويم النتائج الأسبوعي",
-      "fecha": "2026-12-05T17:14:22.173Z",
-      "enlace": "https://x.com/2119152074629746688/status/2129263118857417185",
-      "metricas": {
-       "reactions": 0,
-       "comments": 0,
-       "engagementRate": 0,
-       "reposts": 0,
-       "impressions": 7,
-       "clicks": 0
-      }
-     },
-     {
-      "texto": "التحليل الفني ببساطة | الحلقة 2: المتوسطات المتحركة",
-      "fecha": "2026-12-05T14:27:39.124Z",
-      "enlace": "https://x.com/2119152074629746688/status/2129221163016446190",
-      "metricas": {
-       "reactions": 0,
-       "comments": 0,
-       "engagementRate": 0,
-       "reposts": 0,
-       "impressions": 1,
-       "clicks": 0
-      }
-     },
-     {
-      "texto": "بورصة البحرين 3 ديسمبر 2026:",
-      "fecha": "2026-12-03T11:27:52.633Z",
-      "enlace": "https://x.com/2119152074629746688/status/2128451145467072802",
-      "metricas": {
-       "reactions": 0,
-       "comments": 0,
-       "engagementRate": 0,
-       "reposts": 0,
-       "impressions": 6,
-       "clicks": 0
-      }
-     },
-     {
-      "texto": "بورصة البحرين 2 ديسمبر 2026:",
-      "fecha": "2026-12-02T11:25:57.251Z",
-      "enlace": "https://x.com/2119152074629746688/status/2128088273692061699",
-      "metricas": {
-       "reactions": 0,
-       "comments": 0,
-       "engagementRate": 0,
-       "reposts": 0,
-       "impressions": 6,
-       "clicks": 0
-      }
-     },
-     {
-      "texto": "بورصة البحرين 1 ديسمبر 2026:",
-      "fecha": "2026-12-01T11:27:51.352Z",
-      "enlace": "https://x.com/2119152074629746688/status/2127726364040085548",
-      "metricas": {
-       "reactions": 0,
-       "comments": 0,
-       "engagementRate": 0,
-       "reposts": 0,
-       "impressions": 11,
-       "clicks": 0
-      }
-     },
-     {
-      "texto": "بورصة البحرين 30 نوفمبر 2026:",
-      "fecha": "2026-11-30T11:30:54.967Z",
-      "enlace": "https://x.com/2119152074629746688/status/2127364746647068950",
-      "metricas": {
-       "reactions": 0,
-       "comments": 0,
-       "engagementRate": 0,
-       "reposts": 0,
-       "impressions": 7,
-       "clicks": 0
-      }
-     },
-     {
-      "texto": "بورصة البحرين 29 نوفمبر 2026:",
-      "fecha": "2026-11-29T11:36:16.279Z",
-      "enlace": "https://x.com/2119152074629746688/status/2127003706449084511",
-      "metricas": {
-       "reactions": 0,
-       "comments": 0,
-       "engagementRate": 0,
-       "reposts": 0,
-       "impressions": 4,
+       "impressions": 5,
        "clicks": 0
       }
      }
@@ -1256,7 +1083,7 @@
      "reactions": 0,
      "comments": 0,
      "reposts": 0,
-     "impressions": 67,
+     "impressions": 80,
      "clicks": 0
     },
     "sin_metricas": 0,
@@ -1268,9 +1095,54 @@
     ],
     "posts": [
      {
+      "texto": "بورصة البحرين، الثلاثاء 15 ديسمبر 2026: المؤشر العام +0.10% إلى 1,791.",
+      "fecha": "2026-12-15T11:24:53.906Z",
+      "enlace": "https://www.tiktok.com/@bahrainaistocks/video/7719489797512793362?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "metricas": {
+       "reactions": 0,
+       "comments": 0,
+       "engagementRate": 0,
+       "views": 0,
+       "shares": 0,
+       "reach": 0,
+       "totalTimeWatched": 0,
+       "averageTimeWatched": 0
+      }
+     },
+     {
+      "texto": "بورصة البحرين، الاثنين 14 ديسمبر 2026: المؤشر العام -0.42% إلى 1,789.2",
+      "fecha": "2026-12-14T11:32:01.767Z",
+      "enlace": "https://www.tiktok.com/@bahrainaistocks/video/7719120827752385810?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "metricas": {
+       "reactions": 0,
+       "comments": 0,
+       "engagementRate": 0,
+       "views": 0,
+       "shares": 0,
+       "reach": 0,
+       "totalTimeWatched": 0,
+       "averageTimeWatched": 0
+      }
+     },
+     {
+      "texto": "بورصة البحرين، الأحد 13 ديسمبر 2026: المؤشر العام +0.34% إلى 1,796.77 ",
+      "fecha": "2026-12-13T11:26:25.814Z",
+      "enlace": "https://www.tiktok.com/@bahrainaistocks/video/7718748100344515860?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "metricas": {
+       "reactions": 0,
+       "comments": 0,
+       "engagementRate": 0,
+       "views": 0,
+       "shares": 0,
+       "reach": 0,
+       "totalTimeWatched": 0,
+       "averageTimeWatched": 0
+      }
+     },
+     {
       "texto": "📅 تقويم النتائج الأسبوعي: أوراكل ومايكرون و4 شركات أمريكية كبرى تعلن ن",
       "fecha": "2026-12-12T17:11:37.516Z",
-      "enlace": "https://tiktok.com/@bahrainaistocks/video/7718465937124494644",
+      "enlace": "https://www.tiktok.com/@bahrainaistocks/video/7718465937124494644?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "metricas": {
        "reactions": 0,
        "comments": 0,
@@ -1285,7 +1157,7 @@
      {
       "texto": "خط الاتجاه في أقل من دقيقة، على الرسم البياني الحقيقي لسهم بنك البحرين",
       "fecha": "2026-12-12T14:32:02.771Z",
-      "enlace": "https://tiktok.com/@bahrainaistocks/video/7718424774355078420",
+      "enlace": "https://www.tiktok.com/@bahrainaistocks/video/7718424774355078420?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "metricas": {
        "reactions": 0,
        "comments": 0,
@@ -1300,187 +1172,7 @@
      {
       "texto": "وول ستريت تهبط نحو 3% وبرنت -5.3%: كيف يصل الأثر إلى بورصة البحرين؟ وأ",
       "fecha": "2026-12-12T07:16:28.357Z",
-      "enlace": "https://tiktok.com/@bahrainaistocks/video/7718312603268943125",
-      "metricas": {
-       "reactions": 0,
-       "comments": 0,
-       "engagementRate": 0,
-       "views": 0,
-       "shares": 0,
-       "reach": 0,
-       "totalTimeWatched": 0,
-       "averageTimeWatched": 0
-      }
-     },
-     {
-      "texto": "بورصة البحرين، الخميس 10 ديسمبر 2026: المؤشر العام -0.03% إلى 1,790.63",
-      "fecha": "2026-12-10T11:23:05.897Z",
-      "enlace": "https://tiktok.com/@bahrainaistocks/video/7717633988021521672",
-      "metricas": {
-       "reactions": 0,
-       "comments": 0,
-       "engagementRate": 0,
-       "views": 0,
-       "shares": 0,
-       "reach": 0,
-       "totalTimeWatched": 0,
-       "averageTimeWatched": 0
-      }
-     },
-     {
-      "texto": "بورصة البحرين، الأربعاء 9 ديسمبر 2026: المؤشر العام -0.07% إلى 1,791.2",
-      "fecha": "2026-12-09T11:26:13.131Z",
-      "enlace": "https://www.tiktok.com/@bahrainaistocks/video/7717263684304669960?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-      "metricas": {
-       "reactions": 0,
-       "comments": 0,
-       "engagementRate": 0,
-       "views": 0,
-       "shares": 0,
-       "reach": 0,
-       "totalTimeWatched": 0,
-       "averageTimeWatched": 0
-      }
-     },
-     {
-      "texto": "بورصة البحرين، الثلاثاء 8 ديسمبر 2026: المؤشر العام +0.05% إلى 1,792.5",
-      "fecha": "2026-12-08T11:21:34.137Z",
-      "enlace": "https://www.tiktok.com/@bahrainaistocks/video/7716891397516709140?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-      "metricas": {
-       "reactions": 0,
-       "comments": 0,
-       "engagementRate": 0,
-       "views": 0,
-       "shares": 0,
-       "reach": 0,
-       "totalTimeWatched": 0,
-       "averageTimeWatched": 0
-      }
-     },
-     {
-      "texto": "بورصة البحرين، الاثنين 7 ديسمبر 2026: المؤشر العام -0.16% إلى 1,791.72",
-      "fecha": "2026-12-07T11:24:57.431Z",
-      "enlace": "https://www.tiktok.com/@bahrainaistocks/video/7716521168613887239?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-      "metricas": {
-       "reactions": 0,
-       "comments": 0,
-       "engagementRate": 0,
-       "views": 0,
-       "shares": 0,
-       "reach": 0,
-       "totalTimeWatched": 0,
-       "averageTimeWatched": 0
-      }
-     },
-     {
-      "texto": "بورصة البحرين، الأحد 6 ديسمبر 2026: المؤشر العام +0.11% إلى 1,794.64 ن",
-      "fecha": "2026-12-06T11:28:03.188Z",
-      "enlace": "https://www.tiktok.com/@bahrainaistocks/video/7716150441523940628?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-      "metricas": {
-       "reactions": 0,
-       "comments": 0,
-       "engagementRate": 0,
-       "views": 0,
-       "shares": 0,
-       "reach": 0,
-       "totalTimeWatched": 0,
-       "averageTimeWatched": 0
-      }
-     },
-     {
-      "texto": "📅 تقويم النتائج الأسبوعي: برودكوم و5 شركات أمريكية كبرى تعلن نتائجها ه",
-      "fecha": "2026-12-05T17:11:06.601Z",
-      "enlace": "https://www.tiktok.com/@bahrainaistocks/video/7715868248587128085?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-      "metricas": {
-       "reactions": 0,
-       "comments": 0,
-       "engagementRate": 0,
-       "views": 0,
-       "shares": 0,
-       "reach": 0,
-       "totalTimeWatched": 0,
-       "averageTimeWatched": 0
-      }
-     },
-     {
-      "texto": "المتوسط المتحرك في أقل من دقيقة، على الرسم البياني الحقيقي لسهم ألمنيو",
-      "fecha": "2026-12-05T14:24:40.043Z",
-      "enlace": "https://www.tiktok.com/@bahrainaistocks/video/7715825354409102644?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-      "metricas": {
-       "reactions": 0,
-       "comments": 0,
-       "engagementRate": 0,
-       "views": 0,
-       "shares": 0,
-       "reach": 0,
-       "totalTimeWatched": 0,
-       "averageTimeWatched": 0
-      }
-     },
-     {
-      "texto": "بورصة البحرين، الخميس 3 ديسمبر 2026: المؤشر العام -0.03% إلى 1,792.59 ",
-      "fecha": "2026-12-03T11:23:38.367Z",
-      "enlace": "https://www.tiktok.com/@bahrainaistocks/video/7715036520687701249?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-      "metricas": {
-       "reactions": 0,
-       "comments": 0,
-       "engagementRate": 0,
-       "views": 0,
-       "shares": 0,
-       "reach": 0,
-       "totalTimeWatched": 0,
-       "averageTimeWatched": 0
-      }
-     },
-     {
-      "texto": "بورصة البحرين، الأربعاء 2 ديسمبر 2026: المؤشر العام +0.33% إلى 1,793.0",
-      "fecha": "2026-12-02T11:23:14.543Z",
-      "enlace": "https://www.tiktok.com/@bahrainaistocks/video/7714665546704309505?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-      "metricas": {
-       "reactions": 0,
-       "comments": 0,
-       "engagementRate": 0,
-       "views": 0,
-       "shares": 0,
-       "reach": 0,
-       "totalTimeWatched": 0,
-       "averageTimeWatched": 0
-      }
-     },
-     {
-      "texto": "بورصة البحرين، الثلاثاء 1 ديسمبر 2026: المؤشر العام -0.69% إلى 1,787.2",
-      "fecha": "2026-12-01T11:27:13.176Z",
-      "enlace": "https://www.tiktok.com/@bahrainaistocks/video/7714295254022720788?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-      "metricas": {
-       "reactions": 0,
-       "comments": 0,
-       "engagementRate": 0,
-       "views": 0,
-       "shares": 0,
-       "reach": 0,
-       "totalTimeWatched": 0,
-       "averageTimeWatched": 0
-      }
-     },
-     {
-      "texto": "بورصة البحرين، الاثنين 30 نوفمبر 2026: المؤشر العام -0.04% إلى 1,799.7",
-      "fecha": "2026-11-30T11:27:20.226Z",
-      "enlace": "https://www.tiktok.com/@bahrainaistocks/video/7713924214776089874?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-      "metricas": {
-       "reactions": 0,
-       "comments": 0,
-       "engagementRate": 0,
-       "views": 0,
-       "shares": 0,
-       "reach": 0,
-       "totalTimeWatched": 0,
-       "averageTimeWatched": 0
-      }
-     },
-     {
-      "texto": "بورصة البحرين، الأحد 29 نوفمبر 2026: المؤشر العام -0.38% إلى 1,800.49 ",
-      "fecha": "2026-11-29T11:28:48.342Z",
-      "enlace": "https://www.tiktok.com/@bahrainaistocks/video/7713552669654273332?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "enlace": "https://www.tiktok.com/@bahrainaistocks/video/7718312603268943125?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "metricas": {
        "reactions": 0,
        "comments": 0,
@@ -1510,6 +1202,45 @@
      "bahrainaistocks"
     ],
     "posts": [
+     {
+      "texto": "بورصة البحرين | الثلاثاء 15 ديسمبر 2026",
+      "fecha": "2026-12-15T11:23:21.890Z",
+      "enlace": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7538564353067782144",
+      "metricas": {
+       "reactions": 0,
+       "comments": 0,
+       "engagementRate": 0,
+       "impressions": 0,
+       "reach": 0,
+       "shares": 0
+      }
+     },
+     {
+      "texto": "بورصة البحرين | الاثنين 14 ديسمبر 2026",
+      "fecha": "2026-12-14T11:31:16.237Z",
+      "enlace": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7538203954795442177",
+      "metricas": {
+       "reactions": 0,
+       "comments": 0,
+       "engagementRate": 0,
+       "impressions": 0,
+       "reach": 0,
+       "shares": 0
+      }
+     },
+     {
+      "texto": "بورصة البحرين | الأحد 13 ديسمبر 2026",
+      "fecha": "2026-12-13T11:24:54.830Z",
+      "enlace": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7537839966354284544",
+      "metricas": {
+       "reactions": 0,
+       "comments": 0,
+       "engagementRate": 0,
+       "impressions": 0,
+       "reach": 0,
+       "shares": 0
+      }
+     },
      {
       "texto": "📅 تقويم النتائج الأسبوعي (13 – 18 ديسمبر 2026)",
       "fecha": "2026-12-12T17:09:55.719Z",
@@ -1548,162 +1279,6 @@
        "reach": 0,
        "shares": 0
       }
-     },
-     {
-      "texto": "بورصة البحرين | الخميس 10 ديسمبر 2026",
-      "fecha": "2026-12-10T11:21:34.440Z",
-      "enlace": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7536751963104014336",
-      "metricas": {
-       "reactions": 0,
-       "comments": 0,
-       "engagementRate": 0,
-       "impressions": 0,
-       "reach": 0,
-       "shares": 0
-      }
-     },
-     {
-      "texto": "بورصة البحرين | الأربعاء 9 ديسمبر 2026",
-      "fecha": "2026-12-09T11:29:50.147Z",
-      "enlace": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7536391654598000641",
-      "metricas": {
-       "reactions": 0,
-       "comments": 0,
-       "engagementRate": 0,
-       "impressions": 0,
-       "reach": 0,
-       "shares": 0
-      }
-     },
-     {
-      "texto": "بورصة البحرين | الثلاثاء 8 ديسمبر 2026",
-      "fecha": "2026-12-08T11:20:02.794Z",
-      "enlace": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7536026802713055234",
-      "metricas": {
-       "reactions": 0,
-       "comments": 0,
-       "engagementRate": 0,
-       "impressions": 0,
-       "reach": 0,
-       "shares": 0
-      }
-     },
-     {
-      "texto": "بورصة البحرين | الاثنين 7 ديسمبر 2026",
-      "fecha": "2026-12-07T11:23:23.932Z",
-      "enlace": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7535665258498211840",
-      "metricas": {
-       "reactions": 0,
-       "comments": 0,
-       "engagementRate": 0,
-       "impressions": 0,
-       "reach": 0,
-       "shares": 0
-      }
-     },
-     {
-      "texto": "بورصة البحرين | الأحد 6 ديسمبر 2026",
-      "fecha": "2026-12-06T11:24:30.181Z",
-      "enlace": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7535303148488396800",
-      "metricas": {
-       "reactions": 0,
-       "comments": 0,
-       "engagementRate": 0,
-       "impressions": 0,
-       "reach": 0,
-       "shares": 0
-      }
-     },
-     {
-      "texto": "📅 تقويم النتائج الأسبوعي (6 – 11 ديسمبر 2026)",
-      "fecha": "2026-12-05T17:09:34.370Z",
-      "enlace": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7535027600490987521",
-      "metricas": {
-       "reactions": 0,
-       "comments": 0,
-       "engagementRate": 0,
-       "impressions": 0,
-       "reach": 0,
-       "shares": 0
-      }
-     },
-     {
-      "texto": "التحليل الفني ببساطة | الحلقة 2: المتوسطات المتحركة",
-      "fecha": "2026-12-05T14:23:08.439Z",
-      "enlace": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7534985715915329536",
-      "metricas": {
-       "reactions": 0,
-       "comments": 0,
-       "engagementRate": 0,
-       "impressions": 0,
-       "reach": 0,
-       "shares": 0
-      }
-     },
-     {
-      "texto": "بورصة البحرين | الخميس 3 ديسمبر 2026",
-      "fecha": "2026-12-03T11:22:06.325Z",
-      "enlace": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7534215381784252433",
-      "metricas": {
-       "reactions": 0,
-       "comments": 0,
-       "engagementRate": 0,
-       "impressions": 0,
-       "reach": 0,
-       "shares": 0
-      }
-     },
-     {
-      "texto": "بورصة البحرين | الأربعاء 2 ديسمبر 2026",
-      "fecha": "2026-12-02T11:22:43.247Z",
-      "enlace": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7533853147631460353",
-      "metricas": {
-       "reactions": 0,
-       "comments": 0,
-       "engagementRate": 0,
-       "impressions": 0,
-       "reach": 0,
-       "shares": 0
-      }
-     },
-     {
-      "texto": "بورصة البحرين | الثلاثاء 1 ديسمبر 2026",
-      "fecha": "2026-12-01T11:25:42.821Z",
-      "enlace": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7533491514132336640",
-      "metricas": {
-       "reactions": 0,
-       "comments": 0,
-       "engagementRate": 0,
-       "impressions": 0,
-       "reach": 0,
-       "shares": 0
-      }
-     },
-     {
-      "texto": "بورصة البحرين | الاثنين 30 نوفمبر 2026",
-      "fecha": "2026-11-30T11:25:48.709Z",
-      "enlace": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7533129150283579393",
-      "metricas": {
-       "reactions": 0,
-       "comments": 0,
-       "engagementRate": 0,
-       "impressions": 0,
-       "reach": 0,
-       "shares": 0
-      }
-     },
-     {
-      "texto": "بورصة البحرين | الأحد 29 نوفمبر 2026",
-      "fecha": "2026-11-29T11:27:16.541Z",
-      "enlace": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7532767130862153729",
-      "metricas": {
-       "reactions": 0,
-       "comments": 0,
-       "engagementRate": 0,
-       "impressions": 0,
-       "reach": 0,
-       "shares": 0
-      }
      }
     ],
     "totales": {
@@ -1722,6 +1297,48 @@
     ],
     "posts": [
      {
+      "texto": "بورصة البحرين 15 ديسمبر 2026:",
+      "fecha": "2026-12-15T11:36:32.467Z",
+      "enlace": "https://www.threads.com/@bahrainaistocks/post/Dg975KKETJ9",
+      "metricas": {
+       "reactions": 0,
+       "comments": 0,
+       "engagementRate": 0,
+       "views": 4,
+       "quotes": 0,
+       "reposts": 0,
+       "shares": 0
+      }
+     },
+     {
+      "texto": "بورصة البحرين 14 ديسمبر 2026:",
+      "fecha": "2026-12-14T11:35:21.633Z",
+      "enlace": "https://www.threads.com/@bahrainaistocks/post/Dg7W-CRFhnV",
+      "metricas": {
+       "reactions": 0,
+       "comments": 0,
+       "engagementRate": 0,
+       "views": 1,
+       "quotes": 0,
+       "reposts": 0,
+       "shares": 0
+      }
+     },
+     {
+      "texto": "بورصة البحرين 13 ديسمبر 2026:",
+      "fecha": "2026-12-13T11:30:50.989Z",
+      "enlace": "https://www.threads.com/@bahrainaistocks/post/Dg4xqFEloB1",
+      "metricas": {
+       "reactions": 0,
+       "comments": 0,
+       "engagementRate": 0,
+       "views": 4,
+       "quotes": 0,
+       "reposts": 0,
+       "shares": 0
+      }
+     },
+     {
       "texto": "📅 تقويم النتائج الأسبوعي (13 – 18 ديسمبر)",
       "fecha": "2026-12-12T17:09:58.409Z",
       "enlace": "https://www.threads.com/@bahrainaistocks/post/Dg2zq7wFklT",
@@ -1731,7 +1348,8 @@
        "engagementRate": 0,
        "views": 0,
        "quotes": 0,
-       "reposts": 0
+       "reposts": 0,
+       "shares": 0
       }
      },
      {
@@ -1742,9 +1360,10 @@
        "reactions": 0,
        "comments": 0,
        "engagementRate": 0,
-       "views": 0,
+       "views": 1,
        "quotes": 0,
-       "reposts": 0
+       "reposts": 0,
+       "shares": 0
       }
      },
      {
@@ -1754,175 +1373,21 @@
       "metricas": {
        "reactions": 0,
        "comments": 1,
-       "engagementRate": 0,
-       "views": 0,
-       "quotes": 0,
-       "reposts": 0
-      }
-     },
-     {
-      "texto": "بورصة البحرين 10 ديسمبر 2026:",
-      "fecha": "2026-12-10T11:25:35.114Z",
-      "enlace": "https://www.threads.com/@bahrainaistocks/post/DgxCq3WoE0A",
-      "metricas": {
-       "reactions": 0,
-       "comments": 0,
-       "engagementRate": 0,
-       "views": 0,
-       "quotes": 0,
-       "reposts": 0
-      }
-     },
-     {
-      "texto": "بورصة البحرين 9 ديسمبر 2026:",
-      "fecha": "2026-12-09T11:28:37.083Z",
-      "enlace": "https://www.threads.com/@bahrainaistocks/post/DgueOE3ERyD",
-      "metricas": {
-       "reactions": 0,
-       "comments": 0,
-       "engagementRate": 0,
-       "views": 0,
-       "quotes": 0,
-       "reposts": 0
-      }
-     },
-     {
-      "texto": "بورصة البحرين 8 ديسمبر 2026:",
-      "fecha": "2026-12-08T11:23:06.253Z",
-      "enlace": "https://www.threads.com/@bahrainaistocks/post/Dgr4y5eldht",
-      "metricas": {
-       "reactions": 0,
-       "comments": 0,
-       "engagementRate": 0,
-       "views": 1,
-       "quotes": 0,
-       "reposts": 0
-      }
-     },
-     {
-      "texto": "بورصة البحرين 7 ديسمبر 2026:",
-      "fecha": "2026-12-07T11:30:01.580Z",
-      "enlace": "https://www.threads.com/@bahrainaistocks/post/DgpUyrgFlYY",
-      "metricas": {
-       "reactions": 0,
-       "comments": 0,
-       "engagementRate": 0,
-       "views": 1,
-       "quotes": 0,
-       "reposts": 0
-      }
-     },
-     {
-      "texto": "بورصة البحرين 6 ديسمبر 2026:",
-      "fecha": "2026-12-06T11:29:42.888Z",
-      "enlace": "https://www.threads.com/@bahrainaistocks/post/Dgmv9keFXIj",
-      "metricas": {
-       "reactions": 0,
-       "comments": 0,
-       "engagementRate": 0,
-       "views": 1,
-       "quotes": 0,
-       "reposts": 0
-      }
-     },
-     {
-      "texto": "📅 تقويم النتائج الأسبوعي (6 – 11 ديسمبر)",
-      "fecha": "2026-12-05T17:14:22.757Z",
-      "enlace": "https://www.threads.com/@bahrainaistocks/post/Dgkym9HIGwR",
-      "metricas": {
-       "reactions": 0,
-       "comments": 0,
-       "engagementRate": 0,
+       "engagementRate": 50,
        "views": 2,
        "quotes": 0,
-       "reposts": 0
-      }
-     },
-     {
-      "texto": "التحليل الفني ببساطة | الحلقة 2: المتوسطات المتحركة",
-      "fecha": "2026-12-05T14:27:40.417Z",
-      "enlace": "https://www.threads.com/@bahrainaistocks/post/Dgkfh6RlnTR",
-      "metricas": {
-       "reactions": 0,
-       "comments": 0,
-       "engagementRate": 0,
-       "views": 0,
-       "quotes": 0,
-       "reposts": 0
-      }
-     },
-     {
-      "texto": "بورصة البحرين 3 ديسمبر 2026:",
-      "fecha": "2026-12-03T11:27:51.750Z",
-      "enlace": "https://www.threads.com/@bahrainaistocks/post/DgfBXh1m2tF",
-      "metricas": {
-       "reactions": 0,
-       "comments": 0,
-       "engagementRate": 0,
-       "views": 1,
-       "quotes": 0,
-       "reposts": 0
-      }
-     },
-     {
-      "texto": "بورصة البحرين 2 ديسمبر 2026:",
-      "fecha": "2026-12-02T11:25:56.556Z",
-      "enlace": "https://www.threads.com/@bahrainaistocks/post/DgccWfNFd9z",
-      "metricas": {
-       "reactions": 0,
-       "comments": 0,
-       "engagementRate": 0,
-       "views": 0,
-       "quotes": 0,
-       "reposts": 0
-      }
-     },
-     {
-      "texto": "بورصة البحرين 1 ديسمبر 2026:",
-      "fecha": "2026-12-01T11:27:51.729Z",
-      "enlace": "https://www.threads.com/@bahrainaistocks/post/DgZ3xfvG6fJ",
-      "metricas": {
-       "reactions": 0,
-       "comments": 0,
-       "engagementRate": 0,
-       "views": 2,
-       "quotes": 0,
-       "reposts": 0
-      }
-     },
-     {
-      "texto": "بورصة البحرين 30 نوفمبر 2026:",
-      "fecha": "2026-11-30T11:31:03.587Z",
-      "enlace": "https://www.threads.com/@bahrainaistocks/post/DgXTWCbGyB-",
-      "metricas": {
-       "reactions": 0,
-       "comments": 0,
-       "engagementRate": 0,
-       "views": 50,
-       "quotes": 0,
-       "reposts": 0
-      }
-     },
-     {
-      "texto": "بورصة البحرين 29 نوفمبر 2026:",
-      "fecha": "2026-11-29T11:36:16.750Z",
-      "enlace": "https://www.threads.com/@bahrainaistocks/post/DgUvJYwltiP",
-      "metricas": {
-       "reactions": 0,
-       "comments": 0,
-       "engagementRate": 0,
-       "views": 1,
-       "quotes": 0,
-       "reposts": 0
+       "reposts": 0,
+       "shares": 0
       }
      }
     ],
     "totales": {
      "reactions": 0,
      "comments": 1,
-     "views": 59,
+     "views": 12,
      "quotes": 0,
-     "reposts": 0
+     "reposts": 0,
+     "shares": 0
     },
     "sin_metricas": 0,
     "desconectado": false
