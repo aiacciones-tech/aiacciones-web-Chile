@@ -226,6 +226,11 @@ def subido_antes(carpeta):
 
 
 CANAL_CL = "youtube.com/@aiaccioneschile"  # canal de YouTube de Chile
+# TikTok Chile EN PAUSA (Daniel, 18-dic-2026): la cuenta vieja de TikTok tenía 0 vistas en todos los videos; se deja de
+# publicar ahí. Los post-tiktok.txt de cola/ se marcan como "pausado" en buffer-tiktok.json (no se mandan ni quedan
+# acumulados para la cuenta nueva). Para reactivar (cuenta nueva @aiaccioneschile1 ya conectada en Buffer): variable
+# del repo BUFFER_TIKTOK_CHILE=activo, o cambiar aquí a False. Solo afecta a Chile (cola/); los demás países siguen igual.
+TIKTOK_CHILE_PAUSADO = (os.environ.get("BUFFER_TIKTOK_CHILE") or "pausado").strip().lower() != "activo"
 CLAVES_ES = ("BUFFER_API_KEY_ES", "BUFFER_API_KEY_ES2")  # cuentas de Buffer solo de España
 CLAVES_EAU = ("BUFFER_API_KEY_EAU", "BUFFER_API_KEY_EAU2")  # cuentas de Buffer solo de EAU (@AIStocksUAE)
 CANAL_EAU = "https://www.youtube.com/@AIStocksUAE"
@@ -475,6 +480,11 @@ def programar(base):
     for slug, red in pendientes:
         r = REDES[red]
         carpeta = os.path.join(base, slug)
+        if pais == "chile" and red == "tiktok" and TIKTOK_CHILE_PAUSADO:
+            json.dump({"pausado": True, "fecha": datetime.now(timezone.utc).isoformat(timespec="seconds")},
+                      open(os.path.join(carpeta, r["registro"]), "w", encoding="utf-8"), indent=1)
+            print(f"{slug} (TikTok): TikTok Chile en pausa (BUFFER_TIKTOK_CHILE); no se manda.")
+            continue
         canal = elegir_canal(red, lista, pais)
         if canal is None:
             print(f"{slug}: {r['nombre']} no está conectado en Buffer; queda pendiente.")
