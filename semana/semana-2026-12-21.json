@@ -1,0 +1,240 @@
+{
+ "generado": "2026-12-19T15:52:50+00:00",
+ "lunes": "2026-12-21",
+ "viernes": "2026-12-25",
+ "fuentes": {
+  "DFM": "api2.dfm.ae (calendario de acciones corporativas de dfm.ae)",
+  "ADX": "https://www.adx.ae/en/investors/investors-information/dividend-distribution"
+ },
+ "errores": [],
+ "dfm": [
+  {
+   "bolsa": "DFM",
+   "ticker": "ALEC",
+   "limite": "2026-10-22",
+   "ex": "2026-10-23",
+   "registro": "2026-10-26",
+   "pago": "2026-10-29",
+   "texto": "ALEC - Last trading date to entitle (200% Cash Dividend | 0.02 fils per share)",
+   "enlace": "https://www.dfm.ae/other/news-details?id=3510fbc6-6601-47b7-9e2c-5e39fc634fdb",
+   "adjunto": "https://feeds.dfm.ae/documents/2026/Oct/14/3510fbc6-6601-47b7-9e2c-5e39fc634fdb/BOD Meeting Result Disclousre 14 October 2026.Pdf.pdf",
+   "detalle": "200% Cash Dividend | 0.02 fils per share",
+   "aed_por_accion": 0.02,
+   "pct_nominal": 200.0,
+   "confirmado": true
+  },
+  {
+   "bolsa": "DFM",
+   "ticker": "DEWA",
+   "limite": "2026-10-14",
+   "ex": "2026-10-15",
+   "registro": "2026-10-16",
+   "pago": "2026-10-28",
+   "texto": "DEWA - Last trading date to entitle (620% Cash Dividend | 6.2 fils per share)",
+   "enlace": "https://www.dfm.ae/other/news-details?id=efc53ba0-1381-4c0b-9317-6b13b8451bcd",
+   "adjunto": "https://feeds.dfm.ae/documents/2026/Oct/6/efc53ba0-1381-4c0b-9317-6b13b8451bcd/DEWA.DFM.Circular.Oct.6.2026.Vfinal.Pdf.pdf",
+   "detalle": "620% Cash Dividend | 6.2 fils per share",
+   "aed_por_accion": 6.2,
+   "pct_nominal": 620.0,
+   "confirmado": true
+  },
+  {
+   "bolsa": "DFM",
+   "ticker": "SALIK",
+   "limite": "2026-10-14",
+   "ex": "2026-10-15",
+   "registro": "2026-10-16",
+   "pago": "2026-10-30",
+   "texto": "SALIK - Last trading date to entitle (100% Cash Dividend | 9.387 fils per share)",
+   "enlace": "https://www.dfm.ae/other/news-details?id=c9b066be-9cce-41c6-89c1-194595d8b24e",
+   "adjunto": "https://feeds.dfm.ae/documents/2026/Oct/6/c9b066be-9cce-41c6-89c1-194595d8b24e/BOD SALIK  5 For 2026 Outcome.Pdf.pdf",
+   "detalle": "100% Cash Dividend | 9.387 fils per share",
+   "aed_por_accion": 9.387,
+   "pct_nominal": 100.0,
+   "confirmado": true
+  },
+  {
+   "bolsa": "DFM",
+   "ticker": "PARKIN",
+   "limite": "2026-10-13",
+   "ex": "2026-10-14",
+   "registro": "2026-10-15",
+   "pago": "2026-10-27",
+   "texto": "PARKIN - Last trading date to entitle (586% Cash Dividend | 11.713 fils per share)",
+   "enlace": "https://www.dfm.ae/other/news-details?id=f0c31df0-4b37-4ce4-8b47-23b18d249c51",
+   "adjunto": "https://feeds.dfm.ae/documents/2026/Oct/5/f0c31df0-4b37-4ce4-8b47-23b18d249c51/Dividend Bod Meeting Results  5 Oct 2026.Pdf.pdf",
+   "detalle": "586% Cash Dividend | 11.713 fils per share",
+   "aed_por_accion": 11.713,
+   "pct_nominal": 586.0,
+   "confirmado": true
+  },
+  {
+   "bolsa": "DFM",
+   "ticker": "DRC",
+   "limite": "2026-10-13",
+   "ex": "2026-10-14",
+   "registro": "2026-10-15",
+   "pago": "2026-10-23",
+   "texto": "DRC - Last trading date to entitle (100% Cash Dividend | 1.1 fils per share)",
+   "enlace": "https://www.dfm.ae/other/news-details?id=59bd0fd7-39c3-4cd1-a5ce-f890e30b2c6d",
+   "adjunto": "https://feeds.dfm.ae/documents/2026/Oct/5/59bd0fd7-39c3-4cd1-a5ce-f890e30b2c6d/LM LTR 026 2026 .Pdf.pdf",
+   "detalle": "100% Cash Dividend | 1.1 fils per share",
+   "aed_por_accion": 1.1,
+   "pct_nominal": 100.0,
+   "confirmado": true
+  },
+  {
+   "bolsa": "DFM",
+   "ticker": "EMPOWER",
+   "limite": null,
+   "ex": null,
+   "registro": "2026-10-01",
+   "pago": "2026-10-15",
+   "confirmado": true
+  },
+  {
+   "bolsa": "DFM",
+   "ticker": "TALABAT",
+   "limite": null,
+   "ex": null,
+   "registro": null,
+   "pago": "2026-10-16",
+   "confirmado": true
+  },
+  {
+   "bolsa": "DFM",
+   "ticker": "TAALEEM",
+   "limite": "2026-11-18",
+   "ex": "2026-11-19",
+   "registro": "2026-11-20",
+   "pago": "2026-12-08",
+   "texto": "TAALEEM - Last trading date to entitle (120% Cash Dividend | 0.12 fils per share)",
+   "enlace": "https://www.dfm.ae/other/news-details?id=694f590d-aa4c-4100-bd7c-80f7b6d32329",
+   "adjunto": "https://feeds.dfm.ae/documents/2026/Nov/10/694f590d-aa4c-4100-bd7c-80f7b6d32329/Results of the General Assembly Meeting-E_Signed.pdf",
+   "detalle": "120% Cash Dividend | 0.12 fils per share",
+   "aed_por_accion": 0.12,
+   "pct_nominal": 120.0,
+   "confirmado": true
+  },
+  {
+   "bolsa": "DFM",
+   "ticker": "EMAAR",
+   "limite": "2026-11-12",
+   "ex": "2026-11-13",
+   "registro": "2026-11-16",
+   "pago": "2026-11-27",
+   "texto": "EMAAR - Last trading date to entitle (50% Cash Dividend | 0.5 fils per share)",
+   "enlace": "https://www.dfm.ae/other/news-details?id=bd7523db-e2b6-48b4-82fa-f191cfb6cb9a",
+   "adjunto": "https://feeds.dfm.ae/documents/2026/Nov/4/bd7523db-e2b6-48b4-82fa-f191cfb6cb9a/EP General Assembly Results 4 Nov 26.Pdf.pdf",
+   "detalle": "50% Cash Dividend | 0.5 fils per share",
+   "aed_por_accion": 0.5,
+   "pct_nominal": 50.0,
+   "confirmado": true
+  }
+ ],
+ "adx": [
+  {
+   "bolsa": "ADX",
+   "ticker": "ADNOCLS",
+   "junta": "2026-11-11",
+   "aed_por_accion_redondeado": 0.04,
+   "limite": "2026-11-19",
+   "ex": "2026-11-20",
+   "registro": "2026-11-23",
+   "pago": "2026-12-09"
+  },
+  {
+   "bolsa": "ADX",
+   "ticker": "AGILITY",
+   "junta": "2026-11-09",
+   "aed_por_accion_redondeado": 0.03,
+   "limite": "2026-11-17",
+   "ex": "2026-11-18",
+   "registro": "2026-11-19",
+   "pago": "2026-12-08"
+  },
+  {
+   "bolsa": "ADX",
+   "ticker": "ADNOCGAS",
+   "junta": "2026-11-09",
+   "aed_por_accion_redondeado": 0.05,
+   "limite": "2026-11-17",
+   "ex": "2026-11-18",
+   "registro": "2026-11-19",
+   "pago": "2026-12-08"
+  },
+  {
+   "bolsa": "ADX",
+   "ticker": "ADNOCDIST",
+   "junta": "2026-11-06",
+   "aed_por_accion_redondeado": 0.05,
+   "limite": "2026-11-12",
+   "ex": "2026-11-13",
+   "registro": "2026-11-16",
+   "pago": "2026-12-01"
+  },
+  {
+   "bolsa": "ADX",
+   "ticker": "ADNOCDRILL",
+   "junta": "2026-10-26",
+   "aed_por_accion_redondeado": 0.08,
+   "limite": "2026-11-03",
+   "ex": "2026-11-04",
+   "registro": "2026-11-05",
+   "pago": "2026-11-25"
+  },
+  {
+   "bolsa": "ADX",
+   "ticker": "SUKUK",
+   "junta": "2026-10-09",
+   "aed_por_accion_redondeado": 0.04,
+   "limite": "2026-10-30",
+   "ex": "2026-11-02",
+   "registro": "2026-11-03",
+   "pago": "2026-11-11"
+  },
+  {
+   "bolsa": "ADX",
+   "ticker": "USTBILL",
+   "junta": "2026-10-09",
+   "aed_por_accion_redondeado": 0.08,
+   "limite": "2026-10-30",
+   "ex": "2026-11-02",
+   "registro": "2026-11-03",
+   "pago": "2026-11-11"
+  },
+  {
+   "bolsa": "ADX",
+   "ticker": "ALPHADATA",
+   "junta": "2026-10-08",
+   "aed_por_accion_redondeado": 0.07,
+   "limite": "2026-10-15",
+   "ex": "2026-10-16",
+   "registro": "2026-10-19",
+   "pago": "2026-10-31"
+  },
+  {
+   "bolsa": "ADX",
+   "ticker": "FERTIGLB",
+   "junta": "2026-09-29",
+   "aed_por_accion_redondeado": 0.07,
+   "limite": "2026-10-07",
+   "ex": "2026-10-08",
+   "registro": "2026-10-09",
+   "pago": "2026-10-29"
+  },
+  {
+   "bolsa": "ADX",
+   "ticker": "ADNHC",
+   "junta": "2026-09-28",
+   "aed_por_accion_redondeado": 0.03,
+   "limite": "2026-10-06",
+   "ex": "2026-10-07",
+   "registro": "2026-10-08",
+   "pago": "2026-10-27"
+  }
+ ],
+ "esta_semana": [],
+ "anunciados": [],
+ "semana_pasada": []
+}
