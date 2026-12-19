@@ -1,0 +1,25 @@
+{
+ "slug": "bolsa-2026-12-18",
+ "videoId": "rFlEYd2HVzk",
+ "que": "ambos",
+ "variantes": {
+  "A": {
+   "estilo": "fecha",
+   "titulo": "IBEX 35 hoy (18-dic-2026): +0,88%; recupera los 19.000 y la media de 200 | Técnico y fundamental"
+  },
+  "B": {
+   "estilo": "gancho",
+   "titulo": "IBEX 35 hoy +0,88%: vuelve a los 19.000 con Wall Street | Bolsa española (18-dic-2026)"
+  }
+ },
+ "orden": "AB",
+ "inicio": "2026-12-18",
+ "mostrada": "A",
+ "cambios": [
+  {
+   "variante": "A",
+   "utc": "2026-12-18T17:35:49+00:00"
+  }
+ ],
+ "dias": []
+}
