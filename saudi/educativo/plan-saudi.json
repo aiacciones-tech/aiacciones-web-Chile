@@ -59,9 +59,14 @@
    "folge": 5,
    "tema": "مؤشر القوة النسبية RSI",
    "es": "RSI",
-   "sugerida": "1180 البنك الأهلي السعودي",
    "fecha": "2026-12-19",
-   "estado": "pendiente"
+   "estado": "publicada",
+   "accion": "1180 البنك الأهلي السعودي",
+   "base": "ta-05-snb",
+   "publicada": "2026-12-19",
+   "youtube": "vPGCjKmTpVU",
+   "short": "uPAD72_aeDg",
+   "ultima_vela": "2026-12-17"
   },
   {
    "folge": 6,
