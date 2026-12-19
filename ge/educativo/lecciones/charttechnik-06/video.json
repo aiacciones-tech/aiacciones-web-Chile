@@ -1,0 +1,32 @@
+{
+ "base": "charttechnik-06",
+ "folge": 6,
+ "simbolo": "NASDAQ:TSLA",
+ "simbolos_extra": [
+  "NASDAQ:NVDA",
+  "NASDAQ:AMD",
+  "NASDAQ:AAPL",
+  "NASDAQ:MSFT",
+  "NASDAQ:AMZN",
+  "NASDAQ:META",
+  "NASDAQ:GOOGL",
+  "NASDAQ:NFLX",
+  "NASDAQ:AVGO",
+  "NASDAQ:WMT",
+  "NYSE:JPM",
+  "NASDAQ:COST",
+  "NYSE:ORCL",
+  "NYSE:LLY",
+  "NYSE:V",
+  "NYSE:XOM",
+  "NYSE:JNJ",
+  "NASDAQ:MU"
+ ],
+ "velas_n": 700,
+ "ticker": "TSLA",
+ "nombre": "Tesla",
+ "tema": "Der MACD",
+ "ultima_vela": "2026-12-18",
+ "voz": {},
+ "escenas": []
+}
