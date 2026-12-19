@@ -1,7 +1,7 @@
 {
- "generado": "2026-12-19T10:28:24.302814+00:00",
+ "generado": "2026-12-19T15:30:55.438666+00:00",
  "dias": 28,
- "scope": "https://www.googleapis.com/auth/yt-analytics.readonly https://www.googleapis.com/auth/youtube.readonly",
+ "scope": "https://www.googleapis.com/auth/youtube.readonly https://www.googleapis.com/auth/yt-analytics.readonly",
  "canal": {
   "id": "UCDGmimmfYaYYP1jYBo6bA3g",
   "titulo": "Ai Acciones Chile",
@@ -21,7 +21,7 @@
    "titulo": "IPSA (18-dic): -1,59%, otra vez negativo en el año #Shorts",
    "fecha": "2026-12-18T21:57:52Z",
    "seg": 39,
-   "vistas": 4,
+   "vistas": 6,
    "megusta": 0,
    "comentarios": 1,
    "privacidad": "public",
@@ -38,7 +38,7 @@
    "titulo": "IPSA hoy (18-dic-2026): -1,59%, vuelve a negativo en el año; semana de -2,2% | Bolsa de Santiago",
    "fecha": "2026-12-18T21:57:48Z",
    "seg": 315,
-   "vistas": 4,
+   "vistas": 5,
    "megusta": 1,
    "comentarios": 2,
    "privacidad": "public",
@@ -106,9 +106,9 @@
    "titulo": "IPSA hoy (16-dic-2026): -1,16% tras el alza de tasa del Banco Central | Bolsa de Santiago",
    "fecha": "2026-12-16T21:58:49Z",
    "seg": 288,
-   "vistas": 47,
+   "vistas": 52,
    "megusta": 3,
-   "comentarios": 1,
+   "comentarios": 2,
    "privacidad": "public",
    "ninos": false,
    "idioma": "es",
@@ -7582,12 +7582,12 @@
       "reactions": 0,
       "comments": 0,
       "engagementRate": 0,
-      "views": 0,
+      "views": 2,
       "shares": 0,
       "saves": 0,
-      "totalTimeWatched": 0,
-      "averageTimeWatched": 0,
-      "reach": 0
+      "totalTimeWatched": 0.14,
+      "averageTimeWatched": 8.35,
+      "reach": 1
      }
     },
     {

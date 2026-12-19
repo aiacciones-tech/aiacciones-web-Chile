@@ -1,11 +1,11 @@
-# Estadísticas AIAcciones Chile (2026-12-19 10:28 UTC, últimos 28 días)
+# Estadísticas AIAcciones Chile (2026-12-19 15:30 UTC, últimos 28 días)
 
 Canal Ai Acciones Chile (@aiaccioneschile): **64 suscriptores**, 8145 vistas, 193 videos.
 
-Permisos del token: `https://www.googleapis.com/auth/yt-analytics.readonly https://www.googleapis.com/auth/youtube.readonly`
+Permisos del token: `https://www.googleapis.com/auth/youtube.readonly https://www.googleapis.com/auth/yt-analytics.readonly`
 
-- Shorts: 88 videos, 4570 vistas, media 51.9
-- Largos: 108 videos, 3613 vistas, media 33.5
+- Shorts: 88 videos, 4572 vistas, media 52.0
+- Largos: 108 videos, 3619 vistas, media 33.5
 
 ## Top 15 por vistas
 
@@ -145,7 +145,7 @@ Permisos del token: `https://www.googleapis.com/auth/yt-analytics.readonly https
 ## Buffer (posts enviados en el período)
 
 - instagram · aiacciones.chile (aiacciones.chile): 1 posts, 1 con métricas · {'reactions': 1, 'comments': 0, 'views': 118, 'shares': 0, 'saves': 1, 'totalTimeWatched': 8.81, 'averageTimeWatched': 4.89, 'reach': 105}
-- instagram · aiacciones.espana (aiacciones.espana): 38 posts, 38 con métricas · {'reactions': 1, 'comments': 1, 'views': 547, 'shares': 1, 'saves': 1, 'totalTimeWatched': 56.74000000000001, 'averageTimeWatched': 203.44000000000005, 'reach': 483}
+- instagram · aiacciones.espana (aiacciones.espana): 38 posts, 38 con métricas · {'reactions': 1, 'comments': 1, 'views': 549, 'shares': 1, 'saves': 1, 'totalTimeWatched': 56.88000000000001, 'averageTimeWatched': 211.79000000000005, 'reach': 484}
 - linkedin · aiacciones-españa (aiacciones-españa): 38 posts, 38 con métricas · {'reactions': 0, 'comments': 2, 'impressions': 500, 'reach': 401, 'shares': 0, 'views': 154, 'totalTimeWatched': 28.319999999999997, 'viewers': 146}
 - tiktok · aiaccionesespana (aiaccionesespana): 38 posts, 38 con métricas · {'reactions': 52, 'comments': 0, 'views': 3885, 'shares': 0, 'reach': 3636, 'totalTimeWatched': 297.79, 'averageTimeWatched': 121.01000000000002}
 - twitter · AIAccionesES (AIAccionesES): 38 posts, 38 con métricas · {'reactions': 1, 'comments': 0, 'reposts': 0, 'impressions': 366, 'clicks': 6}
