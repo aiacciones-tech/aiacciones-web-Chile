@@ -1,0 +1,29 @@
+{
+ "base": "ta-04-vol",
+ "folge": 4,
+ "simbolo": "BAHRAIN:ALBH",
+ "velas_n": 800,
+ "simbolos_extra": [
+  "BAHRAIN:BISB",
+  "BAHRAIN:KHCB",
+  "BAHRAIN:INOVEST",
+  "BAHRAIN:SEEF",
+  "BAHRAIN:APMTB",
+  "BAHRAIN:NASS",
+  "BAHRAIN:ESTERAD",
+  "BAHRAIN:BMMI",
+  "BAHRAIN:TRAFCO",
+  "BAHRAIN:CPARK",
+  "BAHRAIN:BKIC",
+  "BAHRAIN:ZAINBH",
+  "BAHRAIN:DUTYF",
+  "BAHRAIN:BFM",
+  "BAHRAIN:ABC",
+  "BAHRAIN:ARIG",
+  "BAHRAIN:ITHMR",
+  "BAHRAIN:BARKA",
+  "BAHRAIN:BEYON",
+  "BAHRAIN:SALAM",
+  "BAHRAIN:BBK"
+ ]
+}
