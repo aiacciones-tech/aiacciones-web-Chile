@@ -19,7 +19,7 @@ Grupo México 3T26 (95.7 % de retención): una cifra grande de gancho y 3-4 cifr
   con la cifra en grande desde el arranque, 96 %. Desde ahora la primera escena es `"tipo": "gancho"` (no `titulo`):
   1. La cifra va en el segundo 0, en grande (`big`) y **dicha en voz como primeras palabras**: «Más 81 por ciento. Eso ganó la dueña de OXXO este trimestre.» Nada de saludo antes.
   2. Justo después, una pregunta o contraste (`pregunta`, también en voz): «¿De dónde salió tanto?», «¿Y por qué la acción no sube igual?».
-  3. Mateo se presenta DESPUÉS, hacia el segundo 3: «Soy Mateo, presentador con IA de AI Acciones México, y te lo explico en cuatro cifras.»
+  3. Mateo se presenta DESPUÉS, hacia el segundo 3: «Soy Mateo, presentador con IA de AI Acciones México, y te lo explico en cuatro cifras.» Toda la voz del gancho en ≤ 10 s (unas 30 palabras): walmex-3t26-diario tuvo 14.5 s y el Short quedó en 58.9 s, al borde del límite.
      El rótulo «MATEO · presentador virtual con IA · voz sintética» está en pantalla desde el primer fotograma (lo pone el render).
   4. Movimiento en el primer segundo: el render cuenta la cifra hasta su valor y hace zoom sobre la foto (necesita `"foto"`).
   - `titulo` en el gancho = frase MUY corta de 2 líneas (máx. ~20 caracteres por línea a fontsize 66; mira el preview) que explica la cifra («Eso ganó la dueña\nde OXXO en el 3T26»); `big_label` corto («utilidad neta vs. 3T25»).
