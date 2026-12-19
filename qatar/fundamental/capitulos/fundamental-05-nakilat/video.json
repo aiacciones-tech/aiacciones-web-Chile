@@ -1,0 +1,14 @@
+{
+ "base": "fundamental-05-nakilat",
+ "capitulo_n": 5,
+ "simbolo": "QSE:QGTS",
+ "simbolos_extra": ["QSE:QNBK"],
+ "documentos": [
+  {"id": "fs-25", "url": "https://s25.q4cdn.com/348445879/files/doc_financials/2025/q4/Nakilat-Consolidated-FS-31-12-2025-English.pdf"},
+  {"id": "fact-25", "url": "https://s25.q4cdn.com/348445879/files/doc_downloads/2026/Nakilat-Fact-sheet-En-2025.pdf"},
+  {"id": "pr-h126", "url": "https://www.nakilat.com/2026/07/21/nakilat-achieves-qar-857-million-net-profit-for-the-first-half-of-2026/"},
+  {"id": "og-9m26", "url": "https://www.oilandgasmiddleeast.com/news/nakilat-nine-month-profit-2026"},
+  {"id": "gt-fy25", "url": "https://www.gulf-times.com/article/718880/business/nakilat-net-profit-surges-to-reach-qr169bn-in-2025"}
+ ],
+ "escenas": []
+}
