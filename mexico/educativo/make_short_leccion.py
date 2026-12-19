@@ -43,7 +43,7 @@ def s_titulo(e, t):
     f.patches.append(plt.Rectangle((0, 0.64), 1.0, 0.13, transform=f.transFigure, color=ACC, alpha=a, figure=f))
     tema = e.get("tema", VJ["tema"])   # título corto opcional para el Short
     T(f, XL, 0.705, tema, BG, 80 if len(tema) <= 14 else 62, "bold", va="center", alpha=a)
-    T(f, XL, 0.60, "\n".join(partir(e.get("sub", "") if FIJO else f"Con el gráfico real de {VJ['nombre']}", 30)), FG, 42, "bold", alpha=ease((t - 0.15) / 0.5), va="top", linespacing=1.15)
+    T(f, XL, 0.60, "\n".join(partir(e.get("sub", "") if FIJO else (f"Con el gráfico real de {VJ['nombre']}" if VJ.get("tipo", "tecnico") == "tecnico" else f"Con los números reales de {VJ['nombre']}"), 30)), FG, 42, "bold", alpha=ease((t - 0.15) / 0.5), va="top", linespacing=1.15)
     if e.get("pregunta"): T(f, XL, 0.455, e["pregunta"], ACC2, 50, "bold", alpha=ease((t - 0.3) / 0.5))
     T(f, XL, 0.39, "Contenido educativo, no es recomendación", MUTED, 32, "bold", alpha=ease((t - 0.4) / 0.5))
     T(f, XL, 0.33, "Mateo · presentador con IA", ACC2, 34, "bold", alpha=ease((t - 0.45) / 0.5))
@@ -104,8 +104,9 @@ def s_fin(e, t):
     T(f, XL, 0.60, "Un capítulo nuevo cada domingo", MUTED, 36, "bold", alpha=a)
     if CTA: T(f, XL, 0.54, "Déjanos tu comentario y suscríbete", ACC2, 36, "bold", alpha=ease((t - 0.2) / 0.5))
     av = ("Contenido informativo, no es una recomendación de inversión. Cifras de las fuentes citadas en el vídeo completo. "
-          "Hecho con herramientas de inteligencia artificial.") if FIJO else ("Contenido educativo, no es una recomendación de inversión. "
-          "El análisis técnico describe el pasado y no predice el futuro. Voz sintética de Mateo, presentador con IA.")
+          "Hecho con herramientas de inteligencia artificial.") if FIJO else ("Contenido educativo, no es una recomendación de inversión. " +
+          ("El análisis técnico describe el pasado y no predice el futuro. " if VJ.get("tipo", "tecnico") == "tecnico" else
+          "Cifras de los reportes de la empresa, citadas en el vídeo completo. ") + "Voz sintética de Mateo, presentador con IA.")
     T(f, XL, 0.48, "\n".join(partir(av, 46)), MUTED, 26, alpha=a, linespacing=1.5, va="top")
     return with_logo(to_arr(f), LG, x=(W - 190) // 2, y=110)
 

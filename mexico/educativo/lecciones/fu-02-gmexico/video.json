@@ -1,3 +1,350 @@
-{"base": "fu-02-gmexico", "capitulo_n": 2, "tipo": "fundamental", "simbolo": "BMV:GMEXICO/B", "ticker": "GMEXICO B", "nombre": "Grupo México", "tema": "Cómo leer un reporte trimestral", "velas_n": 760,
- "documentos": ["https://gmexico.com/GMDocs/ReportesFinancieros/Esp/2026/RF_ES_2026_3T.pdf", "https://www.gmexico.com/GMDocs/ReportesFinancieros/ING/2026/RF_EN_2026_3Q.pdf"],
- "escenas": [], "short": []}
+{
+ "base": "fu-02-gmexico",
+ "capitulo_n": 2,
+ "tipo": "fundamental",
+ "simbolo": "BMV:GMEXICO/B",
+ "ticker": "GMEXICO B",
+ "nombre": "Grupo México",
+ "tema": "Cómo leer un reporte trimestral",
+ "velas_n": 760,
+ "ultima_vela": "2026-12-18",
+ "publicacion": "2026-12-20",
+ "publicar_utc": "2026-12-20T16:00:00Z",
+ "portada_txt": "Con los números reales de Grupo México, la mayor empresa de la Bolsa Mexicana",
+ "documentos": [
+  "https://gmexico.com/GMDocs/ReportesFinancieros/Esp/2026/RF_ES_2026_3T.pdf"
+ ],
+ "escenas": [
+  {
+   "id": "intro",
+   "tipo": "portada",
+   "capitulo": "Introducción",
+   "foto": "asarco-mission-tajo-3.jpg",
+   "sub": "Ventas, EBITDA y utilidad: por dónde empezar",
+   "voz": "Hola, soy Mateo, presentador con IA de AI Acciones México. Un reporte trimestral es la foto de cómo le fue a una empresa en tres meses, y se empieza a leer por tres cifras: ventas, EBITDA y utilidad. En el tercer trimestre de 2026, Grupo México facturó 6,333 millones de dólares, un 37.9 % más que un año antes, a pesar de que produjo menos cobre. ¿Cómo puede ser? Eso es justo lo que vamos a aprender hoy. Esto es «Bolsa explicada fácil»: la semana pasada vimos soportes y resistencias, y hoy toca análisis fundamental. Contenido educativo; no es una recomendación de inversión."
+  },
+  {
+   "id": "que_es",
+   "tipo": "puntos",
+   "capitulo": "Qué es un reporte trimestral",
+   "kicker": "El concepto",
+   "titulo": "Qué es un reporte trimestral y dónde se encuentra",
+   "puntos": [
+    [
+     "Qué es",
+     "El informe con los resultados de los últimos tres meses que publican las emisoras de la BMV."
+    ],
+    [
+     "Cuándo sale",
+     "Unas semanas después de cerrar el trimestre: el del 3T26 de Grupo México, el 20 de octubre."
+    ],
+    [
+     "Dónde",
+     "En la sección de inversionistas de la web de la empresa y en la de la Bolsa Mexicana."
+    ],
+    [
+     "En qué moneda",
+     "Grupo México reporta en dólares, porque el cobre se cotiza en dólares."
+    ]
+   ],
+   "fuente": "Grupo México, reporte de resultados del tercer trimestre de 2026 (20 de octubre de 2026).",
+   "voz": "Primero, qué es. Las empresas que cotizan en la Bolsa Mexicana publican cada tres meses un reporte con sus resultados. Sale unas semanas después de cerrar el trimestre: el del tercer trimestre de 2026 de Grupo México se publicó el 20 de octubre. Lo encuentras en la sección de inversionistas de la web de la empresa y en la de la Bolsa. Un detalle importante antes de leer: fíjate en la moneda. Grupo México reporta en dólares, porque el cobre se cotiza en dólares en todo el mundo. Si lees 6,333 millones pensando en pesos, te equivocas por mucho."
+  },
+  {
+   "id": "tres_cifras",
+   "tipo": "cifras",
+   "capitulo": "Las tres cifras clave",
+   "kicker": "Lo primero que se mira",
+   "titulo": "Tercer trimestre de 2026: las tres cifras clave",
+   "cifras": [
+    [
+     "6,333",
+     "Ventas, en millones de dólares: +37.9 % anual",
+     "acc"
+    ],
+    [
+     "3,770",
+     "EBITDA, en millones de dólares",
+     "acc2"
+    ],
+    [
+     "1,970",
+     "Utilidad neta, en millones de dólares: +62.9 % anual",
+     "pur"
+    ]
+   ],
+   "nota": "Variaciones frente al tercer trimestre de 2025",
+   "fuente": "Grupo México, reporte del 3T26 (20-oct-2026), recogido por Reuters/Kitco, Ve por Más e Industrial Info.",
+   "voz": "Lo primero que se mira son tres cifras. Una: las ventas, todo lo que la empresa facturó a sus clientes. Grupo México facturó 6,333 millones de dólares en el trimestre, un 37.9 % más que en el mismo trimestre del año anterior. Dos: el EBITDA, que es lo que gana el negocio antes de intereses, impuestos y del desgaste de máquinas e instalaciones. Fue de 3,770 millones. Y tres: la utilidad neta, lo que queda al final, después de todos los gastos. Fueron 1,970 millones de dólares, un 62.9 % más, según el comunicado de la empresa."
+  },
+  {
+   "id": "comparar",
+   "tipo": "puntos",
+   "capitulo": "Contra qué se compara",
+   "kicker": "Comparar bien",
+   "titulo": "Siempre contra el mismo trimestre del año anterior",
+   "puntos": [
+    [
+     "Anual",
+     "3T26 contra 3T25: compara temporadas iguales."
+    ],
+    [
+     "Acumulado",
+     "De enero a septiembre: ventas de 17,616 millones de dólares, un 35.3 % más."
+    ],
+    [
+     "Margen EBITDA",
+     "EBITDA entre ventas: unos 59.5 centavos de cada dólar de ventas (calculado)."
+    ],
+    [
+     "Margen neto",
+     "Utilidad neta entre ventas: un 31 % (calculado)."
+    ]
+   ],
+   "fuente": "Grupo México, reporte del 3T26; márgenes: calculado por AI Acciones México con las cifras del reporte.",
+   "voz": "¿Contra qué se comparan? Casi siempre, contra el mismo trimestre del año anterior: tercer trimestre de 2026 contra tercer trimestre de 2025. Así se comparan temporadas iguales. El reporte también trae el acumulado del año: de enero a septiembre, Grupo México facturó 17,616 millones de dólares, un 35.3 % más. Y hay un tercer truco: los márgenes. Si divides el EBITDA entre las ventas, obtienes el margen EBITDA: en este trimestre, unos 59.5 centavos de cada dólar de ventas. La utilidad neta equivale a un 31 % de las ventas. Son cálculos propios con las cifras del reporte."
+  },
+  {
+   "id": "divisiones",
+   "tipo": "barras",
+   "capitulo": "Por divisiones",
+   "kicker": "De dónde sale el dinero",
+   "titulo": "Crecimiento anual de las ventas por división, 3T26",
+   "barras": [
+    [
+     "Minería",
+     39.9
+    ],
+    [
+     "Transporte",
+     12.3
+    ],
+    [
+     "Infraestructura",
+     120.6
+    ]
+   ],
+   "formato": "+{:.1f} %",
+   "nota": "Minería es, con mucha diferencia, la división más grande. Transporte: 978 millones de dólares; infraestructura: 341 millones.",
+   "fuente": "Grupo México, reporte del 3T26 (vía Ve por Más y financialfilings.com).",
+   "voz": "Después, se mira de dónde sale el dinero. Grupo México tiene tres divisiones. La minera, la más grande con mucha diferencia, aumentó sus ventas un 39.9 %. Transporte, es decir, los trenes de Ferromex, ingresó 978 millones de dólares, un 12.3 % más. E infraestructura facturó 341 millones, más del doble que un año antes. La moraleja: cuando una división pesa tanto como la minería, el resultado del grupo depende sobre todo de ella."
+  },
+  {
+   "id": "precio_volumen",
+   "tipo": "cifras",
+   "capitulo": "Precio contra volumen",
+   "kicker": "La pregunta clave",
+   "titulo": "Produjo menos cobre… y facturó mucho más",
+   "cifras": [
+    [
+     "−1.9 %",
+     "Producción de cobre: 260,322 toneladas",
+     "neg"
+    ],
+    [
+     "+34.2 %",
+     "Precio del cobre frente al 3T25, según el reporte",
+     "acc"
+    ],
+    [
+     "+37.9 %",
+     "Ventas del grupo",
+     "acc2"
+    ]
+   ],
+   "nota": "El volumen depende de la empresa; el precio, en buena parte, del mercado mundial",
+   "fuente": "Grupo México, reporte del 3T26 (vía Reuters/Kitco e Industrial Info).",
+   "voz": "Y ahora, la respuesta a la pregunta del principio. Grupo México produjo 260,322 toneladas de cobre, un 1.9 % menos que un año antes. Sin embargo, sus ventas subieron casi un 38 %. La diferencia la puso el precio: según el reporte, el precio del cobre fue un 34.2 % más alto que un año antes. Esta es quizá la lección más útil para leer el reporte de una minera: separa siempre volumen y precio. El volumen depende de la empresa; el precio, en buena parte, del mercado mundial. Un trimestre muy bueno gracias al precio puede no repetirse si el precio cambia, aunque la empresa trabaje igual de bien."
+  },
+  {
+   "id": "despues",
+   "tipo": "puntos",
+   "capitulo": "Más allá de la utilidad",
+   "kicker": "Lo siguiente que se revisa",
+   "titulo": "Caja, inversión, costos y previsiones",
+   "puntos": [
+    [
+     "Caja",
+     "13,791 millones de dólares en efectivo e inversiones al cierre de septiembre."
+    ],
+    [
+     "Inversión",
+     "694 millones de dólares invertidos en el trimestre."
+    ],
+    [
+     "Costos",
+     "Costo en efectivo neto por libra de cobre: 0.50 dólares, un 36.1 % menos."
+    ],
+    [
+     "Previsión",
+     "Producción de cobre 2026 recortada a 1.026 millones de toneladas, desde 1.034."
+    ]
+   ],
+   "fuente": "Grupo México, reporte del 3T26 (vía Ve por Más, Industrial Info y Reuters/Kitco).",
+   "voz": "Con las tres cifras claras, el reporte sigue. Revisa la caja: Grupo México cerró septiembre con 13,791 millones de dólares en efectivo e inversiones. Revisa cuánto invierte: 694 millones en el trimestre. Revisa los costos: su costo en efectivo neto por libra de cobre bajó a 50 centavos de dólar, un 36.1 % menos; es un costo neto, es decir, descontando lo que obtiene por la plata y otros metales que salen de las mismas minas. Y lee las previsiones: la empresa recortó su estimación de producción de cobre para 2026, de 1.034 a 1.026 millones de toneladas. Las previsiones son de la empresa, no nuestras."
+  },
+  {
+   "id": "errores",
+   "tipo": "puntos",
+   "capitulo": "Errores comunes",
+   "kicker": "Para recordar",
+   "titulo": "Cuatro errores al leer un reporte",
+   "puntos": [
+    [
+     "Confundir la moneda",
+     "Dólares no son pesos."
+    ],
+    [
+     "Comparar mal",
+     "Contra el trimestre anterior se mezclan temporadas."
+    ],
+    [
+     "Ver solo la utilidad",
+     "Puede incluir ganancias extraordinarias, como la venta de un activo."
+    ],
+    [
+     "Olvidar el precio",
+     "En materias primas, el precio pesa tanto como el volumen."
+    ]
+   ],
+   "voz": "Cuatro errores frecuentes. Uno: confundir dólares con pesos. Dos: comparar con el trimestre inmediatamente anterior, que mezcla temporadas distintas. Tres: mirar solo la utilidad neta, que puede incluir ganancias extraordinarias, como la venta de un activo; por eso se mira también el EBITDA. Y cuatro: olvidar el precio de lo que produce la empresa. En una minera, el precio del metal mueve los resultados tanto o más que la producción."
+  },
+  {
+   "id": "lista",
+   "tipo": "puntos",
+   "capitulo": "Tu lista para el próximo reporte",
+   "kicker": "Paso a paso",
+   "titulo": "Cómo leer cualquier reporte en cuatro pasos",
+   "puntos": [
+    [
+     "Moneda y periodo",
+     "¿Dólares o pesos? ¿Trimestre o acumulado?"
+    ],
+    [
+     "Tres cifras y márgenes",
+     "Ventas, EBITDA y utilidad neta contra el año anterior, y cuánto queda de cada peso o dólar de ventas."
+    ],
+    [
+     "Divisiones",
+     "De dónde viene el crecimiento."
+    ],
+    [
+     "Caja y previsión",
+     "Efectivo, inversión y lo que la empresa espera."
+    ]
+   ],
+   "voz": "Te dejo la lista para el próximo reporte que leas, de cualquier empresa. Primero, la moneda y el periodo. Segundo, las tres cifras, ventas, EBITDA y utilidad neta, contra el mismo trimestre del año anterior, y con ellas los márgenes. Tercero, las divisiones, para saber de dónde viene el crecimiento. Y cuarto, la caja, la inversión y la previsión de la empresa. Grupo México publicará el reporte de su cuarto trimestre a principios de 2027: un buen momento para practicar."
+  },
+  {
+   "id": "fin",
+   "tipo": "fin",
+   "capitulo": "Resumen",
+   "foto": "ferromex-4036.jpg",
+   "claves": [
+    "Ventas, EBITDA y utilidad, contra el año anterior",
+    "Mira la moneda: Grupo México reporta en dólares",
+    "Separa volumen y precio",
+    "Después: márgenes, divisiones, caja y previsiones"
+   ],
+   "siguiente": "tendencias, directrices y volumen (análisis técnico)",
+   "voz": "En resumen: un reporte trimestral se empieza a leer por las ventas, el EBITDA y la utilidad neta, comparados con el mismo trimestre del año anterior y en la moneda correcta. Después vienen los márgenes, las divisiones, la caja y las previsiones. Y en una empresa como Grupo México, separa siempre el volumen del precio. Las cifras de hoy salen del reporte de la empresa y de la prensa financiera que lo recogió; las fuentes están en la descripción. El próximo domingo volvemos al gráfico: tendencias, directrices y volumen. Contenido educativo; no es una recomendación de inversión."
+  }
+ ],
+ "short": [
+  {
+   "id": "s_titulo",
+   "tipo": "titulo",
+   "foto": "asarco-mission-banda.jpg",
+   "tema": "Leer un reporte",
+   "pregunta": "¿Cómo se lee un reporte?",
+   "voz": "Soy Mateo, presentador con IA de AI Acciones México. Grupo México produjo menos cobre y aun así sus ventas subieron un 38 %. ¿Cómo se lee un reporte trimestral? Te lo explico en un minuto."
+  },
+  {
+   "id": "s_cifras",
+   "tipo": "cifras",
+   "titulo": "Las tres cifras clave del 3T26",
+   "cifras": [
+    [
+     "6,333",
+     "Ventas, millones de dólares",
+     "acc"
+    ],
+    [
+     "3,770",
+     "EBITDA, millones de dólares",
+     "acc2"
+    ],
+    [
+     "1,970",
+     "Utilidad neta, millones de dólares",
+     "pur"
+    ]
+   ],
+   "voz": "Primero, tres cifras: ventas, EBITDA y utilidad neta, siempre contra el mismo trimestre del año anterior. Y fíjate en la moneda: Grupo México reporta en dólares."
+  },
+  {
+   "id": "s_precio",
+   "tipo": "cifras",
+   "titulo": "Volumen contra precio",
+   "cifras": [
+    [
+     "−1.9 %",
+     "Cobre producido",
+     "neg"
+    ],
+    [
+     "+34.2 %",
+     "Precio del cobre",
+     "acc"
+    ]
+   ],
+   "voz": "Después, separa volumen y precio. Produjo un 1.9 % menos de cobre, pero el precio fue un 34.2 % más alto. Eso explica casi todo el trimestre."
+  },
+  {
+   "id": "s_fin",
+   "tipo": "fin",
+   "voz": "El capítulo completo, en nuestro canal. Contenido educativo, no es una recomendación."
+  }
+ ],
+ "info": {
+  "titulo": "Cómo leer un reporte trimestral: Grupo México facturó 38 % más con menos cobre | Bolsa explicada fácil 2",
+  "titulo_b": "¿Cómo se lee un reporte trimestral? Ventas, EBITDA y utilidad de Grupo México, explicados",
+  "titulo_short": "Grupo México produjo menos cobre y facturó 38 % más: así se lee un reporte #Shorts",
+  "resumen": "Capítulo 2 de «Bolsa explicada fácil», la serie semanal de AI Acciones México: cómo leer un reporte trimestral, paso a paso, con el del tercer trimestre de 2026 de Grupo México. Ventas, EBITDA y utilidad neta; contra qué se comparan; márgenes; divisiones; por qué hay que separar volumen y precio; caja, inversión, costos y previsiones. Presenta Mateo, presentador con IA.",
+  "fuentes": "Grupo México, reporte de resultados del tercer trimestre de 2026 (20-oct-2026), con cifras recogidas por Reuters/Kitco (21-oct-2026), Ve por Más (20-oct-2026), Industrial Info (27-oct-2026) y financialfilings.com; márgenes: calculado",
+  "hashtags": "#AnálisisFundamental #ReporteTrimestral #GrupoMéxico #BMV #Bolsa #AprenderBolsa",
+  "hashtags_short": "#AnálisisFundamental #GrupoMéxico #BMV #Shorts",
+  "tags": [
+   "reporte trimestral",
+   "cómo leer un reporte trimestral",
+   "EBITDA",
+   "utilidad neta",
+   "margen EBITDA",
+   "análisis fundamental",
+   "aprender bolsa",
+   "Grupo México",
+   "GMEXICO",
+   "BMV",
+   "cobre"
+  ],
+  "x": "Bolsa explicada fácil | Cap. 2: cómo leer un reporte trimestral\nGrupo México 3T26: ventas de 6,333 M de dólares (+37.9 %) con un 1.9 % menos de cobre producido. La clave: separar volumen y precio.",
+  "tiktok": "Cómo leer un reporte trimestral en 1 minuto, con Grupo México: tres cifras clave, la moneda y por qué facturó un 38 % más produciendo menos cobre.",
+  "linkedin": {
+   "datos": [
+    "Grupo México facturó 6,333 millones de dólares en el 3T26 (+37.9 % anual), con un EBITDA de 3,770 millones y una utilidad neta de 1,970 millones (+62.9 %).",
+    "Produjo 260,322 toneladas de cobre, un 1.9 % menos, pero el precio del cobre fue un 34.2 % más alto, según el reporte: el precio explica casi todo el crecimiento.",
+    "Margen EBITDA de alrededor del 59.5 % y margen neto cercano al 31 % (cálculos propios con las cifras del reporte).",
+    "Cerró septiembre con 13,791 millones de dólares en efectivo e inversiones y recortó su previsión de cobre 2026 a 1.026 millones de toneladas."
+   ],
+   "conclusion": "Un reporte trimestral se lee en orden: moneda y periodo, tres cifras contra el año anterior, márgenes, divisiones y, en materias primas, volumen frente a precio."
+  }
+ },
+ "miniatura": {
+  "etiqueta": "BOLSA EXPLICADA FÁCIL · CAP. 2",
+  "titulo": "Cómo leer un reporte",
+  "sub": "Grupo México, tercer trimestre de 2026",
+  "big": "+37.9 %",
+  "big_label": "ventas, con un 1.9 % menos de cobre",
+  "foto": "asarco-mission-camion.jpg"
+ }
+}

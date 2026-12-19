@@ -26,7 +26,7 @@ f"""• Datos: {I['fuentes']}. Los cálculos propios están marcados como calcul
 cta_desc = ""
 serie = (f"«{SERIE}»: cada domingo, un concepto de bolsa (un domingo análisis técnico, el siguiente análisis fundamental) explicado con {VJ['nombre']}, la mayor empresa de la Bolsa Mexicana por capitalización."
          + (f" Próximo capítulo: {fin['siguiente']}." if fin.get("siguiente") else ""))
-_FD = os.environ.get("FOTOS_DIR", os.path.join(HERE, "fotos")); _usadas = [e["foto"] for e in VJ["escenas"] + VJ.get("short", []) if e.get("foto")]
+_FD = os.environ.get("FOTOS_DIR", os.path.join(HERE, "fotos")); _usadas = [e["foto"] for e in VJ["escenas"] + VJ.get("short", []) + [VJ.get("miniatura", {})] if e.get("foto")]
 _fj = {x["archivo"]: x for x in json.load(open(os.path.join(_FD, "fotos.json")))} if _usadas else {}
 FOTOS = ("📷 Fotos (Wikimedia Commons): " + "; ".join(dict.fromkeys(f"{_fj[u]['autor'] or 'autor en Commons'}, {_fj[u]['licencia']} ({_fj[u]['pagina']})" for u in _usadas if u in _fj)) + "\n\n") if _usadas else ""
 desc = (f"{I['resumen']}\n\n" + "\n".join("• " + c for c in fin["claves"]) + f"\n\nCapítulos\n{cap}\n\n{serie}\n\n" +
@@ -85,25 +85,38 @@ assert len(th) <= 500, len(th); open(f"{D}/post-threads-{BASE}.txt", "w").write(
 th = VJ["miniatura"]; VEL = json.load(open(os.environ.get("VELAS", f"{D}/velas.json")))["series"][VJ["simbolo"]]["velas"]
 fv = lambda t: dt.datetime.fromtimestamp(t, dt.timezone.utc).date().isoformat()
 VEL = [v for v in VEL if fv(v["t"]) <= VJ["ultima_vela"]]; IND = indicadores(VEL); F = [fv(v["t"]) for v in VEL]
-g = next((e for e in VJ["escenas"] if e["id"] == th.get("grafico")), next(e for e in VJ["escenas"] if e["tipo"] == "grafico"))
-J = [j for j, d in enumerate(F) if g.get("desde", "0") <= d <= g.get("hasta", "9")]; V = [VEL[j] for j in J]
+g = next((e for e in VJ["escenas"] if e["id"] == th.get("grafico")), next((e for e in VJ["escenas"] if e["tipo"] == "grafico"), None))
 f = fig(1280, 720)
+if g is None:   # capítulos fundamentales: foto de la empresa oscurecida y la cifra clave en grande
+    f.patch.set_alpha(0)
 f.patches.append(plt.Rectangle((0, 0.84), 1.0, 0.16, transform=f.transFigure, color=ACC, figure=f))
 f.text(0.04, 0.92, th["etiqueta"], color=BG, fontsize=26, weight="bold", va="center")
 f.text(0.04, 0.715, th["titulo"], color=FG, fontsize=72 if len(th["titulo"]) <= 16 else 56, weight="bold", va="center")
-f.text(0.04, 0.585, th["sub"], color=NEG, fontsize=28, weight="bold", va="center")
-ax = f.add_axes([0.03, 0.03, 0.94, 0.48]); clean(ax); ax.set_xticks([]); ax.set_yticks([])
-o = np.array([v["o"] for v in V]); c = np.array([v["c"] for v in V]); h = np.array([v["h"] for v in V]); l = np.array([v["l"] for v in V]); xs = np.arange(len(V))
-cc = [ACC if a >= b else NEG for a, b in zip(c, o)]
-ax.vlines(xs, l, h, color=cc, lw=1.2, alpha=0.7); ax.bar(xs, np.maximum(abs(c - o), (h.max() - l.min()) * 0.004), bottom=np.minimum(o, c), color=cc, width=0.7, alpha=0.7)
-for ln in g.get("lineas", []): ax.plot(xs, IND[ln["ind"]][J], color=col(ln.get("color", "acc2")), lw=5)
-for z in g.get("zonas", []): ax.axhspan(z["de"], z["a"], color=col(z.get("color", "neg")), alpha=0.35, lw=0)
-pos = {d: k for k, d in enumerate(F[J[0]:J[-1] + 1])}
-for m in g.get("marcas", []):
-    if m.get("tipo") == "cruce" and m["fecha"] in pos and g.get("lineas"):
-        k = pos[m["fecha"]]; ax.plot([k], [IND[g["lineas"][0]["ind"]][J][k]], "o", ms=34, mfc="none", mec=FG, mew=5)
-ax.set_xlim(-1, len(V))
-p = f"{D}/miniatura-{BASE}.png"; f.savefig(p, dpi=100, facecolor=BG); plt.close(f)
+f.text(0.04, 0.585, th["sub"], color=NEG if g is not None else ACC2, fontsize=28, weight="bold", va="center")
+if g is None:
+    f.text(0.04, 0.30, th.get("big", ""), color=FG, fontsize=120, weight="bold", va="center")
+    f.text(0.04, 0.13, th.get("big_label", ""), color=MUTED, fontsize=30, weight="bold", va="center")
+else:
+    J = [j for j, d in enumerate(F) if g.get("desde", "0") <= d <= g.get("hasta", "9")]; V = [VEL[j] for j in J]
+    ax = f.add_axes([0.03, 0.03, 0.94, 0.48]); clean(ax); ax.set_xticks([]); ax.set_yticks([])
+    o = np.array([v["o"] for v in V]); c = np.array([v["c"] for v in V]); h = np.array([v["h"] for v in V]); l = np.array([v["l"] for v in V]); xs = np.arange(len(V))
+    cc = [ACC if a >= b else NEG for a, b in zip(c, o)]
+    ax.vlines(xs, l, h, color=cc, lw=1.2, alpha=0.7); ax.bar(xs, np.maximum(abs(c - o), (h.max() - l.min()) * 0.004), bottom=np.minimum(o, c), color=cc, width=0.7, alpha=0.7)
+    for ln in g.get("lineas", []): ax.plot(xs, IND[ln["ind"]][J], color=col(ln.get("color", "acc2")), lw=5)
+    for z in g.get("zonas", []): ax.axhspan(z["de"], z["a"], color=col(z.get("color", "neg")), alpha=0.35, lw=0)
+    pos = {d: k for k, d in enumerate(F[J[0]:J[-1] + 1])}
+    for m in g.get("marcas", []):
+        if m.get("tipo") == "cruce" and m["fecha"] in pos and g.get("lineas"):
+            k = pos[m["fecha"]]; ax.plot([k], [IND[g["lineas"][0]["ind"]][J][k]], "o", ms=34, mfc="none", mec=FG, mew=5)
+    ax.set_xlim(-1, len(V))
+if g is None:
+    f.canvas.draw(); _ov = np.asarray(f.canvas.buffer_rgba()).copy(); plt.close(f)
+    os.environ.setdefault("FOTOS_DIR", os.path.join(HERE, "fotos"))
+    _fondo = foto_arr(th["foto"], 1280, 720, 0.72).astype(np.uint8)
+    Image.fromarray(pegar(_fondo, _ov, 0, 0)).save(f"{D}/miniatura-{BASE}.png")
+    f = None
+p = f"{D}/miniatura-{BASE}.png"
+if f is not None: f.savefig(p, dpi=100, facecolor=BG); plt.close(f)
 im = Image.open(p).convert("RGBA"); lg = Image.open(LOGO).convert("RGBA").crop((110, 110, 690, 690)); w = 190
 lg = lg.resize((w, int(lg.height * w / lg.width)), Image.LANCZOS); im.alpha_composite(lg, (1280 - w - 30, 150)); im.convert("RGB").save(p)
 print("ok", BASE, "desc", len(desc.encode()), "li", len(li), "tg", len(tg), "x", largo_x(x), "titulo", len(I["titulo"]))

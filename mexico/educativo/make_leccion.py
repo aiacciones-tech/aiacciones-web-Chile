@@ -31,7 +31,7 @@ IND = indicadores(VELAS); FECHAS = [fecha_v(v["t"]).isoformat() for v in VELAS]
 FUENTE_DATOS = SER.get("fuente", "TradingView")
 # Afiliados (Daniel, 6-dic-2026): una sola invitación breve al final, y solo si las velas salen de verdad de TradingView.
 TV_VOZ = "Por cierto, los datos de estos gráficos salen de TradingView; el enlace está en la descripción."
-if FUENTE_DATOS == "TradingView" and "TradingView" not in ESC[-1]["voz"]:
+if VJ.get("tipo", "tecnico") == "tecnico" and FUENTE_DATOS == "TradingView" and "TradingView" not in ESC[-1]["voz"]:
     _v = ESC[-1]["voz"]; _i = _v.find("Contenido")
     ESC[-1]["voz"] = (_v[:_i] + TV_VOZ + " " + _v[_i:]) if _i > 0 else _v.rstrip() + " " + TV_VOZ
 FUENTE = (f"Datos: {FUENTE_DATOS} (velas diarias de {VJ['simbolo']}, hasta el cierre del {fecha_txt(ULT)}). "
