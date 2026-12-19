@@ -1,6 +1,6 @@
 # Informe semanal · AI Stocks UAE · 2026-12-19
 
-Semana del 2026-12-12 al 2026-12-19 (UTC). Comparado con el informe del 2026-12-14.
+Semana del 2026-12-12 al 2026-12-19 (UTC). Comparado con el informe del 2026-12-19.
 
 ## Resumen
 
@@ -17,7 +17,7 @@ Semana del 2026-12-12 al 2026-12-19 (UTC). Comparado con el informe del 2026-12-
 
 ## YouTube
 
-- Canal: 8 suscriptores (+0), 6.899 vistas en total (+310), 132 videos.
+- Canal: 8 suscriptores (+0), 6.899 vistas en total (+0), 132 videos.
 - Del 2026-12-12 al 2026-12-18 (YouTube Analytics): 300 vistas, 32 minutos vistos, 16 s de duración media, +1 / −0 suscriptores, 1 me gusta, 0 comentarios, 0 compartidos.
 - De dónde vienen las vistas: SHORTS 208, YT_SEARCH 86, RELATED_VIDEO 2, EXT_URL 2, SUBSCRIBER 1, YT_CHANNEL 1.
 
@@ -43,8 +43,8 @@ Semana del 2026-12-12 al 2026-12-19 (UTC). Comparado con el informe del 2026-12-
 | [الإمارات دبي الوطني: دخل قياسي 42.2 مليار درهم / نتائج 9 أشه](https://youtu.be/Ql4e0twYRDw) | 2026-10-28 | 16 | +0 | 0 | 0 |
 | [أسهم الإمارات اليوم (24 نوفمبر 2026): أبوظبي +1.02% ودبي +0.](https://youtu.be/ThnbrXVuFRc) | 2026-11-24 | 11 | +0 | 0 | 0 |
 | [بنك دبي الإسلامي: صافي ربح 5.6 مليار درهم وتمويلات +10% / نت](https://youtu.be/Liqma7Yfbas) | 2026-11-01 | 9 | +0 | 0 | 0 |
-| [أسهم الإمارات اليوم (15 ديسمبر 2026): دبي -0.88% بعد ثلاث قم](https://youtu.be/dkQi4R4F2cs) | 2026-12-15 | 8 | nuevo | 1 | 0 |
-| [أسهم الإمارات اليوم (10 ديسمبر 2026): دبي +0.91% إلى قمة جدي](https://youtu.be/Jy5Yxi6bDY4) | 2026-12-10 | 7 | +2 | 0 | 0 |
+| [أسهم الإمارات اليوم (15 ديسمبر 2026): دبي -0.88% بعد ثلاث قم](https://youtu.be/dkQi4R4F2cs) | 2026-12-15 | 8 | +0 | 1 | 0 |
+| [أسهم الإمارات اليوم (10 ديسمبر 2026): دبي +0.91% إلى قمة جدي](https://youtu.be/Jy5Yxi6bDY4) | 2026-12-10 | 7 | +0 | 0 | 0 |
 | [أسهم الإمارات اليوم (27 نوفمبر 2026): دبي +1.40% وأبوظبي +0.](https://youtu.be/B5YPDlXt_D4) | 2026-11-27 | 7 | +0 | 0 | 0 |
 | [أسهم الإمارات اليوم (17 نوفمبر 2026): أبوظبي +0.91% ودبي +0.](https://youtu.be/bd0YhlCWvYY) | 2026-11-17 | 7 | +0 | 0 | 0 |
 | [أسهم الإمارات اليوم (17 نوفمبر 2026): أبوظبي +0.91% ودبي +0.](https://youtu.be/bd0YhlCWvYY) | 2026-11-17 | 7 | +0 | 0 | 0 |
@@ -56,13 +56,13 @@ Semana del 2026-12-12 al 2026-12-19 (UTC). Comparado con el informe del 2026-12-
 | Video | Publicado | Vistas | Semana | Me gusta | Coment. |
 |---|---|---|---|---|---|
 | [إي آند: صافي ربح 17.2 مليار درهم في تسعة أشهر (+46%) #Shorts](https://youtu.be/fnobt2qZDUQ) | 2026-11-19 | 1.017 | +0 | 3 | 0 |
-| [إعمار: ربح قبل الضريبة 19.8 مليار درهم في تسعة أشهر (+18%) #](https://youtu.be/PMcskT4io4w) | 2026-11-09 | 364 | — | 3 | 0 |
+| [إعمار: ربح قبل الضريبة 19.8 مليار درهم في تسعة أشهر (+18%) #](https://youtu.be/PMcskT4io4w) | 2026-11-09 | 364 | +0 | 3 | 0 |
 | [طلبات: إيرادات 1.19 مليار دولار في الربع الثالث #Shorts](https://youtu.be/37I2u2B2O-M) | 2026-11-21 | 354 | +0 | 0 | 0 |
 | [بنك أبوظبي الأول: ربح قياسي 16.46 مليار درهم في 9 أشهر #Shor](https://youtu.be/FhE1fKbT-OA) | 2026-10-31 | 337 | +0 | 4 | 2 |
 | [بنك أبوظبي التجاري: ربح قياسي 10.3 مليار درهم في 9 أشهر #Sho](https://youtu.be/02aGIhy4hmI) | 2026-10-30 | 285 | +0 | 1 | 0 |
 | [بنك دبي الإسلامي: نتائج 9 أشهر 2026 #Shorts](https://youtu.be/GrSvsrbgJYs) | 2026-11-01 | 266 | +0 | 3 | 0 |
-| [مكرر إي آند: 10.8 أم 18.2؟ #Shorts](https://youtu.be/_ZgFARIWXs8) | 2026-12-05 | 260 | +1 | 0 | 0 |
-| [بورصة الإمارات 23 نوفمبر 2026: بنك دبي الإسلامي +11% #Shorts](https://youtu.be/zkKD-vvst10) | 2026-11-23 | 251 | +6 | 3 | 0 |
+| [مكرر إي آند: 10.8 أم 18.2؟ #Shorts](https://youtu.be/_ZgFARIWXs8) | 2026-12-05 | 260 | +0 | 0 | 0 |
+| [بورصة الإمارات 23 نوفمبر 2026: بنك دبي الإسلامي +11% #Shorts](https://youtu.be/zkKD-vvst10) | 2026-11-23 | 251 | +0 | 3 | 0 |
 | [بورصة الإمارات 24 نوفمبر 2026: البنوك تقود السوقين #Shorts](https://youtu.be/3VzslYi2dIc) | 2026-11-24 | 202 | +0 | 2 | 0 |
 | [العربية للطيران: إيرادات الربع الثالث 2.31 مليار درهم #Short](https://youtu.be/IpBayD_nGac) | 2026-11-21 | 197 | +0 | 0 | 0 |
 
