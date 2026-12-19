@@ -1,0 +1,17 @@
+{
+ "base": "fundamental-05-adnocgas",
+ "capitulo_n": 5,
+ "simbolo": "ADX:ADNOCGAS",
+ "simbolos_extra": ["ADX:ALDAR", "ADX:EAND"],
+ "documentos": [
+  {"id": "ir-2025", "url": "https://adnocgas.ae/-/media/gas/investor-relation/2026/adnoc-gas_integrated-report-2025_final_english.ashx"},
+  {"id": "mda-q3-26", "url": "https://www.adnocgas.ae/-/media/gas/investor-relation/2026/adnoc-gas-mda-q3-2026-english.ashx"},
+  {"id": "fs-h1-26", "url": "https://adnocgas.ae/-/media/gas/investor-relation/2026/adnoc-gas-financial-statements-june26-english.ashx"},
+  {"id": "prelim-fy25", "url": "https://adnocgas.ae/-/media/gas/investor-relation/2025/preliminary-unaudited-financial-results-q4-2025---english.ashx"}
+ ],
+ "ticker": "ADX: ADNOCGAS",
+ "nombre": "أدنوك للغاز",
+ "tema": "التدفق النقدي الحر",
+ "publicar": "2026-12-19",
+ "escenas": []
+}
