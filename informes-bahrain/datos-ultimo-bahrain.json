@@ -23,7 +23,7 @@
     "fecha": "2026-12-15T11:24:55Z",
     "short": false,
     "privacidad": "public",
-    "vistas": 7,
+    "vistas": 5,
     "megusta": 0,
     "comentarios": 0
    },
@@ -324,7 +324,7 @@
     "short": false,
     "privacidad": "public",
     "vistas": 4,
-    "megusta": 0,
+    "megusta": 1,
     "comentarios": 0
    },
    {
@@ -729,48 +729,44 @@
    }
   ],
   "analytics": {
-   "views": 1008,
-   "estimatedMinutesWatched": 75,
+   "views": 1010,
+   "estimatedMinutesWatched": 74,
    "averageViewDuration": 27,
    "subscribersGained": 2,
    "subscribersLost": 0,
-   "likes": 8,
+   "likes": 7,
    "shares": 0,
    "comments": 0,
-   "desde": "2026-12-11",
-   "hasta": "2026-12-17",
+   "desde": "2026-12-12",
+   "hasta": "2026-12-18",
    "trafico": [
     [
      "SHORTS",
-     945
+     941
     ],
     [
      "YT_SEARCH",
-     57
+     59
     ],
     [
      "EXT_URL",
-     4
-    ],
-    [
-     "RELATED_VIDEO",
      3
     ],
     [
-     "NO_LINK_OTHER",
-     0
+     "RELATED_VIDEO",
+     2
     ],
     [
-     "YT_OTHER_PAGE",
+     "NO_LINK_OTHER",
      0
     ]
    ],
    "top": [
     [
      "QNbs9eIU0cA",
-     764,
-     53,
-     73.49,
+     768,
+     54,
+     72.89,
      1
     ],
     [
@@ -782,7 +778,7 @@
     ],
     [
      "_h09ZMdqRko",
-     56,
+     59,
      4,
      32.7,
      0
@@ -796,9 +792,9 @@
     ],
     [
      "HeX9eOLwYcU",
-     13,
-     1,
-     21.47,
+     11,
+     0,
+     24.2,
      0
     ],
     [
@@ -823,17 +819,17 @@
      0
     ],
     [
-     "1o1C1qmi9gM",
+     "4zcSqHZr13E",
      1,
      0,
-     8.13,
+     0,
      0
     ],
     [
-     "3mB9fixL2js",
+     "d7AwMFTXpUY",
      1,
      0,
-     6.9,
+     0,
      0
     ]
    ],
@@ -964,33 +960,17 @@
        "averageTimeWatched": 1,
        "reach": 1
       }
-     },
-     {
-      "texto": "وول ستريت تهبط نحو 3% وبرنت -5.3%: كيف يصل الأثر إلى بورصة البحرين؟ وأ",
-      "fecha": "2026-12-12T07:15:19.674Z",
-      "enlace": "https://www.instagram.com/reel/Dg1vibbh1bH/",
-      "metricas": {
-       "reactions": 0,
-       "comments": 0,
-       "engagementRate": 0,
-       "views": 1,
-       "shares": 0,
-       "saves": 0,
-       "totalTimeWatched": 0.01,
-       "averageTimeWatched": 0.69,
-       "reach": 1
-      }
      }
     ],
     "totales": {
      "reactions": 0,
      "comments": 0,
-     "views": 6,
+     "views": 5,
      "shares": 0,
      "saves": 0,
-     "totalTimeWatched": 0.15000000000000002,
-     "averageTimeWatched": 4.5600000000000005,
-     "reach": 6
+     "totalTimeWatched": 0.14,
+     "averageTimeWatched": 3.87,
+     "reach": 5
     },
     "sin_metricas": 0,
     "desconectado": false
@@ -1035,7 +1015,7 @@
        "comments": 0,
        "engagementRate": 0,
        "reposts": 0,
-       "impressions": 10,
+       "impressions": 11,
        "clicks": 0
       }
      },
@@ -1064,26 +1044,13 @@
        "impressions": 0,
        "clicks": 0
       }
-     },
-     {
-      "texto": "وول ستريت تهبط نحو 3% (إس آند بي 500 -2.9%) وبرنت -5.3% إلى 85.38 دولا",
-      "fecha": "2026-12-12T07:11:58.622Z",
-      "enlace": "https://x.com/2119152074629746688/status/2131648236725088395",
-      "metricas": {
-       "reactions": 0,
-       "comments": 0,
-       "engagementRate": 0,
-       "reposts": 0,
-       "impressions": 5,
-       "clicks": 0
-      }
      }
     ],
     "totales": {
      "reactions": 0,
      "comments": 0,
      "reposts": 0,
-     "impressions": 80,
+     "impressions": 76,
      "clicks": 0
     },
     "sin_metricas": 0,
@@ -1158,21 +1125,6 @@
       "texto": "خط الاتجاه في أقل من دقيقة، على الرسم البياني الحقيقي لسهم بنك البحرين",
       "fecha": "2026-12-12T14:32:02.771Z",
       "enlace": "https://www.tiktok.com/@bahrainaistocks/video/7718424774355078420?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-      "metricas": {
-       "reactions": 0,
-       "comments": 0,
-       "engagementRate": 0,
-       "views": 0,
-       "shares": 0,
-       "reach": 0,
-       "totalTimeWatched": 0,
-       "averageTimeWatched": 0
-      }
-     },
-     {
-      "texto": "وول ستريت تهبط نحو 3% وبرنت -5.3%: كيف يصل الأثر إلى بورصة البحرين؟ وأ",
-      "fecha": "2026-12-12T07:16:28.357Z",
-      "enlace": "https://www.tiktok.com/@bahrainaistocks/video/7718312603268943125?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "metricas": {
        "reactions": 0,
        "comments": 0,
@@ -1258,19 +1210,6 @@
       "texto": "التحليل الفني ببساطة | الحلقة 3: خطوط الاتجاه والقنوات السعرية",
       "fecha": "2026-12-12T14:30:17.850Z",
       "enlace": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7537524232688173056",
-      "metricas": {
-       "reactions": 0,
-       "comments": 0,
-       "engagementRate": 0,
-       "impressions": 0,
-       "reach": 0,
-       "shares": 0
-      }
-     },
-     {
-      "texto": "هبوط وول ستريت وأثره على بورصة البحرين | 10-11 ديسمبر 2026",
-      "fecha": "2026-12-12T07:14:56.956Z",
-      "enlace": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7537414673701253120",
       "metricas": {
        "reactions": 0,
        "comments": 0,
@@ -1365,26 +1304,12 @@
        "reposts": 0,
        "shares": 0
       }
-     },
-     {
-      "texto": "وول ستريت تهبط نحو 3% (إس آند بي 500 -2.9%) وبرنت -5.3% إلى 85.38 دولا",
-      "fecha": "2026-12-12T07:11:57.436Z",
-      "enlace": "https://www.threads.com/@bahrainaistocks/post/Dg1vPCDFXyI",
-      "metricas": {
-       "reactions": 0,
-       "comments": 1,
-       "engagementRate": 50,
-       "views": 2,
-       "quotes": 0,
-       "reposts": 0,
-       "shares": 0
-      }
      }
     ],
     "totales": {
      "reactions": 0,
-     "comments": 1,
-     "views": 12,
+     "comments": 0,
+     "views": 10,
      "quotes": 0,
      "reposts": 0,
      "shares": 0
