@@ -3,6 +3,8 @@
 import json, os, re, sys
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(HERE, "..", "diario"))
 from comun import *
+sys.path.insert(0, os.path.join(HERE, "..", "fotos"))
+import fotos   # créditos de las fotos libres de las empresas (Daniel, 13-dic-2026)
 
 D = os.path.abspath(sys.argv[1]); VJ = json.load(open(f"{D}/video.json")); T_ = dict(json.load(open(f"{D}/times.json")))
 SERIE = "Charttechnik einfach erklärt"; BASE = VJ["base"]
@@ -18,8 +20,10 @@ AVISO = f"""Wichtiger Hinweis
 • Aktien sind mit Risiken bis zum Totalverlust verbunden.
 • Text, Stimme (synthetische Stimme) und Grafiken mit KI erstellt."""
 I = VJ["info"]; titulo = I["titulo"]
+_tf = [VJ.get("foto", VJ["ticker"])] + [e["foto"] if isinstance(e["foto"], str) else e.get("ticker", VJ["ticker"]) for e in VJ["escenas"] if e.get("foto")]
+FOTOS = fotos.creditos_desc([t for t in _tf if fotos.foto(t, 64, 36) is not None])   # solo las fotos que salen en el vídeo
 desc = (f"{I['resumen']}\n\n{tg_linea}\n\n" + "\n".join("• " + c for c in fin["claves"]) + f"\n\nKapitel\n{cap}\n\n"
-        f"Quellen: {I['fuentes']}\n\nSerie «{SERIE}»: In jeder Folge ein Begriff der technischen Analyse, erklärt am echten Chart einer bekannten US-Aktie."
+        f"Quellen: {I['fuentes']}" + (f"\n{FOTOS}" if FOTOS else "") + f"\n\nSerie «{SERIE}»: In jeder Folge ein Begriff der technischen Analyse, erklärt am echten Chart einer bekannten US-Aktie."
         + (f" Nächste Folge: {fin['siguiente']}." if fin.get("siguiente") else "") + f"\n\n{HERRAMIENTAS}\n\n{AVISO}\n\n"
         f"#CharttechnikEinfachErklärt #WallStreetAufDeutsch {I['hashtags']}\n\nKanal abonnieren: {CANAL}\n{tg_linea}")
 assert len(titulo) <= 100 and "<" not in desc and ">" not in desc and len(desc) < 5000, (len(titulo), len(desc))
@@ -100,6 +104,18 @@ if g.get("rsi"):   # lección del RSI: precio arriba y RSI 14 (berechnet) abajo 
     ar.axhspan(70, 100, color=NEG, alpha=0.15, lw=0); ar.axhspan(0, 30, color=TEAL, alpha=0.15, lw=0)
     ar.plot(xs, rr[a0:], color=BLUE, lw=4); ar.set_xlim(-1, len(V)); ar.set_ylim(0, 100)
     for yv in (30, 70): ar.axhline(yv, color=MUTED, lw=1.5, ls="--")
+if g.get("macd"):   # lección del MACD: precio arriba y MACD 12/26/9 (berechnet) abajo: líneas, histograma y nulllinie
+    ax.set_position([0.04, 0.22, 0.92, 0.29])
+    am = f.add_axes([0.04, 0.03, 0.92, 0.17]); clean(am); am.set_xticks([]); am.set_yticks([])
+    FA = [fv(v["t"]) for v in VEL]; a0 = FA.index(fv(V[0]["t"])); ca = np.array([v["c"] for v in VEL[:a0 + len(V)]], float)
+    def _ema(x, n):
+        o_ = np.empty(len(x)); o_[0] = x[0]
+        for j in range(1, len(x)): o_[j] = x[j] * 2 / (n + 1) + o_[j - 1] * (1 - 2 / (n + 1))
+        return o_
+    mm = _ema(ca, 12) - _ema(ca, 26); ss = _ema(mm, 9); hh = mm - ss; mm, ss, hh = mm[a0:], ss[a0:], hh[a0:]
+    lim = max(abs(mm).max(), abs(ss).max()) * 1.15
+    am.bar(xs, hh, color=[TEAL if v >= 0 else NEG for v in hh], width=0.7, alpha=0.6); am.axhline(0, color=MUTED, lw=1.5)
+    am.plot(xs, mm, color=BLUE, lw=4); am.plot(xs, ss, color="#F97316", lw=3.5); am.set_xlim(-1, len(V)); am.set_ylim(-lim, lim)
 if g.get("vol_grande"):   # lección de volumen: precio arriba, barras de volumen abajo y las destacadas en dorado
     ax.set_position([0.04, 0.20, 0.92, 0.31])
     av = f.add_axes([0.04, 0.03, 0.92, 0.16]); clean(av); av.set_xticks([]); av.set_yticks([])
