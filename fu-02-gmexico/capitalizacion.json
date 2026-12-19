@@ -1,0 +1,84 @@
+{
+ "generado": "2026-12-19T19:18:42+00:00",
+ "fuente": "TradingView (escáner)",
+ "emisoras": {
+  "BMV:GMEXICO/B": {
+   "name": "GMEXICO/B",
+   "description": "Grupo Mexico S.A.B. de C.V. Class B",
+   "close": 204.57,
+   "currency": "MXN",
+   "market_cap_basic": 80693260755.47105,
+   "total_shares_outstanding": 7865460000,
+   "price_earnings_ttm": 12.374407955624648,
+   "enterprise_value_ebitda_ttm": 6.372756089187244,
+   "dividends_yield_current": 2.63489025761353,
+   "Perf.YTD": 19.963038675289187,
+   "Perf.Y": 24.51612707076195
+  },
+  "BMV:AMX/B": {
+   "name": "AMX/B",
+   "description": "America Movil SAB de CV Class B",
+   "close": 24.82,
+   "currency": "MXN",
+   "market_cap_basic": 74311206909.31715,
+   "total_shares_outstanding": 59701000000,
+   "price_earnings_ttm": 16.35261562788246,
+   "enterprise_value_ebitda_ttm": 4.9749100490489475,
+   "dividends_yield_current": 2.17566478646253,
+   "Perf.YTD": 34.08968125337655,
+   "Perf.Y": 34.45287107258938
+  },
+  "BMV:WALMEX": {
+   "name": "WALMEX",
+   "description": "Wal-Mart de Mexico SAB de CV",
+   "close": 49.26,
+   "currency": "MXN",
+   "market_cap_basic": 43099201146.9283,
+   "total_shares_outstanding": 17446300000,
+   "price_earnings_ttm": 17.188917579733406,
+   "enterprise_value_ebitda_ttm": 8.156838472837624,
+   "dividends_yield_current": 2.90296386520503,
+   "Perf.YTD": -12.644085830821071,
+   "Perf.Y": -11.625403659849308
+  },
+  "BMV:GFNORTE/O": {
+   "name": "GFNORTE/O",
+   "description": "Grupo Financiero Banorte SAB de CV Class O",
+   "close": 200.78,
+   "currency": "MXN",
+   "market_cap_basic": 27938377578.66775,
+   "total_shares_outstanding": 2774660000,
+   "price_earnings_ttm": 8.913414071101325,
+   "enterprise_value_ebitda_ttm": null,
+   "dividends_yield_current": 8.68588355413886,
+   "Perf.YTD": 19.67574655778744,
+   "Perf.Y": 21.751258262082352
+  },
+  "BMV:FEMSA/UBD": {
+   "name": "FEMSA/UBD",
+   "description": "Fomento Economico Mexicano SAB de CV Units Cons. Of 1 ShsB And 4 ShsD",
+   "close": 247.16,
+   "currency": "MXN",
+   "market_cap_basic": 24978367198.69,
+   "total_shares_outstanding": 2015190000,
+   "price_earnings_ttm": 23.56148713060057,
+   "enterprise_value_ebitda_ttm": 5.32975500666849,
+   "dividends_yield_current": 1.90550655445865,
+   "Perf.YTD": 35.23007058051101,
+   "Perf.Y": 36.552486187845304
+  },
+  "BMV:AC": {
+   "name": "AC",
+   "description": "Arca Continental SAB de CV",
+   "close": 245.33,
+   "currency": "MXN",
+   "market_cap_basic": 20893365144.6813,
+   "total_shares_outstanding": 1698190000,
+   "price_earnings_ttm": null,
+   "enterprise_value_ebitda_ttm": 8.85158111579099,
+   "dividends_yield_current": 0,
+   "Perf.YTD": 25.18114093274825,
+   "Perf.Y": 28.815962194801802
+  }
+ }
+}
