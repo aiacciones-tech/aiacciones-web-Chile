@@ -1,0 +1,29 @@
+{
+ "slug": "lesson-ta-05-snb",
+ "videoId": "vPGCjKmTpVU",
+ "que": "ambos",
+ "variantes": {
+  "A": {
+   "estilo": "serie",
+   "titulo": "مؤشر القوة النسبية RSI ببساطة: شرح على سهم البنك الأهلي | التحليل الفني ببساطة، الحلقة 5"
+  },
+  "B": {
+   "estilo": "pregunta",
+   "titulo": "كيف تقرأ مؤشر RSI؟ التشبع الشرائي والبيعي على سهم البنك الأهلي"
+  }
+ },
+ "orden": "BA",
+ "inicio": "2026-12-18",
+ "mostrada": "B",
+ "cambios": [
+  {
+   "variante": "A",
+   "utc": "2026-12-19T07:53:33+00:00"
+  },
+  {
+   "variante": "B",
+   "utc": "2026-12-19T14:02:18+00:00"
+  }
+ ],
+ "dias": []
+}

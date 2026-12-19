@@ -41,18 +41,53 @@
   {
    "fecha": "2026-12-12",
    "variante": "A",
-   "vistas": null
+   "vistas": 2,
+   "impresiones": 64
   },
   {
    "fecha": "2026-12-14",
    "variante": "B",
-   "vistas": null
+   "vistas": 1,
+   "impresiones": 44
   },
   {
    "fecha": "2026-12-15",
    "variante": "A",
-   "vistas": null
+   "vistas": 0,
+   "impresiones": 2
+  },
+  {
+   "fecha": "2026-12-16",
+   "variante": "B",
+   "vistas": 0,
+   "impresiones": 2
   }
  ],
- "fin_alternancia": "2026-12-17"
+ "fin_alternancia": "2026-12-17",
+ "resultado": {
+  "A": {
+   "vistas": 2,
+   "dias": 2
+  },
+  "B": {
+   "vistas": 1,
+   "dias": 2
+  }
+ },
+ "analytics": {
+  "A": {
+   "vistas": 2,
+   "impresiones": 66,
+   "ctr": 0.0
+  },
+  "B": {
+   "vistas": 1,
+   "impresiones": 46,
+   "ctr": 0.0
+  }
+ },
+ "analytics_hecho": "2026-12-19T14:02:06+00:00",
+ "ganador": "A",
+ "metrica": "ctr",
+ "cerrado": "2026-12-19T14:02:06+00:00"
 }
