@@ -13,10 +13,18 @@ Grupo México 3T26 (95.7 % de retención): una cifra grande de gancho y 3-4 cifr
   El Financiero, Expansión, DPL News, Reuters, Investing México, La Jornada...). Lo que solo esté en una fuente queda fuera
   (apúntalo en `"verificacion"."fuera"`). Nunca se inventa ni se calcula una cifra que luego se presente como dato de la fuente.
 
-## Guion (`mexico/shorts/<id>/short.json`, copia de `mexico/shorts/amx-3t26/short.json`)
+## Guion (`mexico/shorts/<id>/short.json`, copia de `mexico/shorts/amx-3t26/short.json`, cambiando la 1.ª escena a `gancho`)
 - `id`: `<emisora>-<tema>` en minúsculas (p. ej. `amx-3t26`, `femsa-recompra-dic26`).
-- Escenas: `titulo` (gancho con `big` = la cifra clave y «N cifras para entenderlo»), 3-4 `cifra`/`kpis` con `n`, `fin`.
-- Voz del gancho empieza por «Soy Mateo, presentador con IA de AI Acciones México.» La del `fin`: «Son datos, no recomendación. AI Acciones México
+- **REGLA DEL GANCHO (Daniel, 19-dic-2026).** Los Shorts con saludo al inicio retenían ~12 % (la gente los pasaba en 5-7 s); el de Grupo México,
+  con la cifra en grande desde el arranque, 96 %. Desde ahora la primera escena es `"tipo": "gancho"` (no `titulo`):
+  1. La cifra va en el segundo 0, en grande (`big`) y **dicha en voz como primeras palabras**: «Más 81 por ciento. Eso ganó la dueña de OXXO este trimestre.» Nada de saludo antes.
+  2. Justo después, una pregunta o contraste (`pregunta`, también en voz): «¿De dónde salió tanto?», «¿Y por qué la acción no sube igual?».
+  3. Mateo se presenta DESPUÉS, hacia el segundo 3: «Soy Mateo, presentador con IA de AI Acciones México, y te lo explico en cuatro cifras.»
+     El rótulo «MATEO · presentador virtual con IA · voz sintética» está en pantalla desde el primer fotograma (lo pone el render).
+  4. Movimiento en el primer segundo: el render cuenta la cifra hasta su valor y hace zoom sobre la foto (necesita `"foto"`).
+  - `titulo` en el gancho = frase corta de 2 líneas que explica la cifra («Eso ganó la dueña\nde OXXO en el 3T26»); `big_label` corto («utilidad neta vs. 3T25»).
+- Escenas: `gancho`, 3-4 `cifra`/`kpis` con `n`, `fin`.
+- La voz del `fin`: «Son datos, no recomendación. AI Acciones México
   no tiene posiciones en las empresas analizadas. Suscríbete para ver más acciones de la Bolsa Mexicana.»
 - Total 45-55 s (el render falla si pasa de 59 s; amx-3t26 quedó en 59.0 s justo, apunta a ~50): cada locución de 1-2 frases cortas. Números con comas de miles y punto decimal.
 - `"foto"`: clave de `mexico/fotos/fotos.json` (regla de Daniel: foto libre de la empresa con crédito). Si falta, búscala con

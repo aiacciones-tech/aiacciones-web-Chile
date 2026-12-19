@@ -25,8 +25,9 @@ try:
 except ImportError:
     fotos_mx = None
 _FONDO = {}
-def fondo_foto(f):
-    """Pone de fondo la foto de la empresa (S["foto"]), oscurecida para que el texto se lea, y su crédito abajo."""
+def fondo_foto(f, zoom=1.0):
+    """Pone de fondo la foto de la empresa (S["foto"]), oscurecida para que el texto se lea, y su crédito abajo.
+    zoom > 1 recorta el centro y lo amplía (movimiento del gancho)."""
     k = S.get("foto")
     if not k or fotos_mx is None: return
     if k not in _FONDO:
@@ -38,7 +39,11 @@ def fondo_foto(f):
             bg = np.array([int(BG[i:i + 2], 16) for i in (1, 3, 5)], np.float32)
             _FONDO[k] = (im.astype(np.float32) * al + bg * (1 - al)).astype(np.uint8)
     if _FONDO[k] is None: return
-    f.figimage(_FONDO[k], 0, 0, zorder=-10, origin="upper")
+    im = _FONDO[k]
+    if zoom > 1.001:
+        cw, ch = int(W / zoom), int(H / zoom); x0, y0 = (W - cw) // 2, (H - ch) // 2
+        im = np.asarray(Image.fromarray(im[y0:y0 + ch, x0:x0 + cw]).resize((W, H), Image.BILINEAR))
+    f.figimage(im, 0, 0, zorder=-10, origin="upper")
     f.text(0.07, 0.234, fotos_mx.credito(k), color=MUTED, fontsize=19, alpha=0.9)
 # Zonas seguras de Shorts: arriba ~8%, abajo ~22% y franja derecha. El contenido va entre y=0.25 y y=0.90.
 
@@ -96,6 +101,28 @@ def s_titulo(e, t):
     mateo(f, a)
     return with_logo(to_arr(f), LGB, y=150)
 
+import re as _re
+def contar(txt, p):
+    """Cuenta hasta la cifra: «+81%» con p=0.5 -> «+40%», con los mismos decimales y comas."""
+    m = _re.search(r"\d[\d,]*(\.\d+)?", txt)
+    if not m or p >= 1: return txt
+    num = float(m.group(0).replace(",", "")); dec = len(m.group(1)) - 1 if m.group(1) else 0
+    v = num * p; fmt = f"{{:,.{dec}f}}" if "," in m.group(0) else f"{{:.{dec}f}}"
+    return txt[:m.start()] + fmt.format(v) + txt[m.end():]
+
+def s_gancho(e, t):
+    """Gancho (Daniel, 19-dic-2026): la cifra en grande desde el segundo 0, contando hasta su valor, con zoom sobre la foto;
+    debajo el contraste o pregunta. Mateo se presenta en voz hacia el segundo 3; el rótulo de IA está en pantalla desde el inicio."""
+    f = fig(); fondo_foto(f, zoom=1.0 + 0.12 * (1 - ease(t)))
+    f.text(0.07, 0.765, e["kicker"].upper(), color=VERDE, fontsize=32, weight="bold")
+    f.text(0.06, 0.585, contar(e["big"], 0.35 + 0.65 * ease(t / 0.7)), color=col(e["color"]), fontsize=e.get("big_fs", 215), weight="bold")
+    f.text(0.07, 0.545, e["big_label"], color=FG, fontsize=42, weight="bold")
+    b = ease((t - 0.25) / 0.5)
+    f.text(0.07, 0.40, e["titulo"], color=FG, fontsize=66, weight="bold", alpha=b, linespacing=1.05)
+    f.text(0.07, 0.31, e.get("pregunta", ""), color=ORO, fontsize=44, weight="bold", alpha=ease((t - 0.45) / 0.5), linespacing=1.15)
+    mateo(f, 1.0)
+    return with_logo(to_arr(f), LG, y=150)
+
 def s_cifra(e, t):
     f = fig(); top(f, e); a = ease(t / 0.4)
     f.text(0.07, 0.715, f"{e['n']}. {e['label']}", color=MUTED, fontsize=42, weight="bold", alpha=a)
@@ -129,7 +156,7 @@ def s_fin(e, t):
     mateo(f, a, y=0.262)
     return with_logo(to_arr(f), LGB, y=150)
 
-R = {"titulo": s_titulo, "cifra": s_cifra, "kpis": s_kpis, "fin": s_fin}
+R = {"gancho": s_gancho, "titulo": s_titulo, "cifra": s_cifra, "kpis": s_kpis, "fin": s_fin}
 def frame(e, t): return R[e["tipo"]](e, t)
 
 if __name__ == "__main__":
