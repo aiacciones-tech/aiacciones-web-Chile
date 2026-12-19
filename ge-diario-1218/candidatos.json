@@ -1,0 +1,78 @@
+{
+ "MRNA": [
+  {
+   "titulo": "File:Moderna Headquarters, December 2020.jpg",
+   "licencia": "CC BY 4.0",
+   "libre": true,
+   "autor": "Fletcher",
+   "ancho": 2717,
+   "alto": 2038,
+   "pagina": "https://commons.wikimedia.org/wiki/File:Moderna_Headquarters,_December_2020.jpg",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Moderna_Headquarters%2C_December_2020.jpg/500px-Moderna_Headquarters%2C_December_2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "Moderna office in Cambridge, Massachusetts",
+   "n": "MRNA-1"
+  },
+  {
+   "titulo": "File:Moderna Headquarters (54960816438).jpg",
+   "licencia": "CC BY 4.0",
+   "libre": true,
+   "autor": "ajay_suresh",
+   "ancho": 2710,
+   "alto": 1807,
+   "pagina": "https://commons.wikimedia.org/wiki/File:Moderna_Headquarters_(54960816438).jpg",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Moderna_Headquarters_%2854960816438%29.jpg/500px-Moderna_Headquarters_%2854960816438%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "Cambridge, MA",
+   "n": "MRNA-2"
+  },
+  {
+   "titulo": "File:Technology Square, Cambridge, Massachusetts.jpg",
+   "licencia": "CC BY-SA 4.0",
+   "libre": true,
+   "autor": "Beyond My Ken",
+   "ancho": 4608,
+   "alto": 3042,
+   "pagina": "https://commons.wikimedia.org/wiki/File:Technology_Square,_Cambridge,_Massachusetts.jpg",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Technology_Square%2C_Cambridge%2C_Massachusetts.jpg/500px-Technology_Square%2C_Cambridge%2C_Massachusetts.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "300 Technology Square (left), also known as MIT Building NE45, 200 Technology Square (center), which is the headquarters of pharmaceuticals developer Moderna, a",
+   "n": "MRNA-3"
+  }
+ ],
+ "LEN": [
+  {
+   "titulo": "File:Marine recruits compete in simulated bayonet battles on Parris Island 131108-M-LQ078-027.jpg",
+   "licencia": "Public domain",
+   "libre": true,
+   "autor": "Lance Cpl. Vaniah Temple",
+   "ancho": 5760,
+   "alto": 3840,
+   "pagina": "https://commons.wikimedia.org/wiki/File:Marine_recruits_compete_in_simulated_bayonet_battles_on_Parris_Island_131108-M-LQ078-027.jpg",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Marine_recruits_compete_in_simulated_bayonet_battles_on_Parris_Island_131108-M-LQ078-027.jpg/500px-Marine_recruits_compete_in_simulated_bayonet_battles_on_Parris_Island_131108-M-LQ078-027.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "Rct. Joseph Lennar, Platoon 2004, and Rct. Dakota Jackson, Platoon 2005, battle with pugil sticks Nov. 8, 2013, on Parris Island, S.C. Recruits fight with pugil",
+   "n": "LEN-1"
+  },
+  {
+   "titulo": "File:USMC-03449.jpg",
+   "licencia": "Public domain",
+   "libre": true,
+   "autor": "",
+   "ancho": 3504,
+   "alto": 2336,
+   "pagina": "https://commons.wikimedia.org/wiki/File:USMC-03449.jpg",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/USMC-03449.jpg/500px-USMC-03449.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "MARINE CORPS AIR STATION MIRAMAR, Calif. � Staff Sgt. Steve Hodges, multi-channel equipment chief of Marine Wing Communications Squadron 38, Marine Air Control ",
+   "n": "LEN-2"
+  },
+  {
+   "titulo": "File:USMC-03592.jpg",
+   "licencia": "Public domain",
+   "libre": true,
+   "autor": "",
+   "ancho": 3504,
+   "alto": 2336,
+   "pagina": "https://commons.wikimedia.org/wiki/File:USMC-03592.jpg",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/USMC-03592.jpg/500px-USMC-03592.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "MARINE CORPS AIR STATION MIRAMAR, Calif. � Staff Sgt. Steve Hodges, multi-channel equipment chief of Marine Wing Communications Squadron 38, Marine Air Control ",
+   "n": "LEN-3"
+  }
+ ]
+}
