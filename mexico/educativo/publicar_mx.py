@@ -150,6 +150,8 @@ def redes(D, out):
     open(f"{v}/telegram-enlace.txt", "w").write(R["url"] + "\n")
     ig = open(f"{D}/post-instagram-{B}.txt").read().strip() + "\n\nCapítulo completo en YouTube: @aiaccionesmexico\n"
     open(f"{s}/post-instagram.txt", "w").write(ig); open(f"{s}/post-facebook.txt", "w").write(ig)
+    if os.path.exists(f"{D}/post-linkedin-{B}.txt"):  # LinkedIn (página de empresa, otra cuenta de Buffer: BUFFER_MX_TOKEN2): Short nativo
+        open(f"{s}/post-linkedin.txt", "w").write(open(f"{D}/post-linkedin-{B}.txt").read().strip() + "\n")
     shutil.copy(f"{D}/short-{B}.mp4", f"{s}/video.mp4")
     print("carpetas de redes listas", R)
 

@@ -20,7 +20,7 @@ los workflows se lanzan con push a `claude/**`).
   copiadas a `fotos/` con `fotos.json`; crédito en pantalla y en la descripción (automático). Escena `foto` (pantalla completa con datos) y
   clave `foto` en portada, fin y título del Short.
 - LinkedIn: Short nativo con 3-4 datos + conclusión, «Vídeo elaborado por AI Acciones México» y enlace al canal al final (`post-linkedin-<base>.txt`).
-  A 12-dic-2026 LinkedIn NO está conectado en el Buffer de México: no se publica ahí hasta que Daniel lo conecte.
+  A 12-dic-2026 LinkedIn NO estaba conectado; desde el 14-dic-2026 sí (otra cuenta de Buffer, secreto BUFFER_MX_TOKEN2): el paso de redes publica el Short también en LinkedIn.
 
 ## Pasos (sábado: preparar; domingo: redes)
 1. Capítulo = el de `plan-mexico.json` con fecha de mañana. Si `redes-mexico:mexico/educativo/<base>/ids.json` ya existe, ya está subido: nada que hacer.

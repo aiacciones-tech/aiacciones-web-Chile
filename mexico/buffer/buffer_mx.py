@@ -7,10 +7,12 @@ Redes (cada una con su texto en la carpeta):
   Facebook  post-facebook.txt   con imagen.png (post) o video.mp4 (reel)
   Instagram post-instagram.txt  con video.mp4 (reel, p. ej. un Short) o imagen.png (post en el feed)
   Threads   post-threads.txt    (máximo 500 caracteres) con video.mp4 o imagen.png si hay, o solo texto
+  LinkedIn  post-linkedin.txt   (máximo 3000 caracteres, página de empresa) con video.mp4 o imagen.png si hay, o solo texto
 La imagen o el vídeo tienen que estar en el repo (Buffer los descarga de raw.githubusercontent.com, del commit
 BUFFER_COMMIT o, si no hay, GITHUB_SHA).
-La clave llega en BUFFER_MX_TOKEN. Opcionales BUFFER_CANAL_FACEBOOK_MX / _INSTAGRAM_MX / _THREADS_MX con el ID del
-canal si la cuenta tiene más de uno de esa red. Cada envío deja buffer-<red>.json con el ID: no se repite.
+La clave llega en BUFFER_MX_TOKEN. La página de LinkedIn está en otra cuenta de Buffer: su clave llega en BUFFER_MX_TOKEN2
+(se juntan los canales de las dos cuentas y cada post sale con la clave de la cuenta de su canal). Opcionales
+BUFFER_CANAL_FACEBOOK_MX / _INSTAGRAM_MX / _THREADS_MX / _LINKEDIN_MX con el ID del canal si hay más de uno de esa red. Cada envío deja buffer-<red>.json con el ID: no se repite.
 """
 import json, os, sys, urllib.error, urllib.request
 from datetime import datetime, timezone
@@ -18,19 +20,21 @@ from datetime import datetime, timezone
 API = "https://api.buffer.com"
 REDES = {"facebook": ("Facebook", "post-facebook.txt", "BUFFER_CANAL_FACEBOOK_MX"),
          "instagram": ("Instagram", "post-instagram.txt", "BUFFER_CANAL_INSTAGRAM_MX"),
-         "threads": ("Threads", "post-threads.txt", "BUFFER_CANAL_THREADS_MX")}
-LIMITE = {"threads": 500, "instagram": 2200}
+         "threads": ("Threads", "post-threads.txt", "BUFFER_CANAL_THREADS_MX"),
+         "linkedin": ("LinkedIn", "post-linkedin.txt", "BUFFER_CANAL_LINKEDIN_MX")}
+LIMITE = {"threads": 500, "instagram": 2200, "linkedin": 3000}
+CLAVES = ("BUFFER_MX_TOKEN", "BUFFER_MX_TOKEN2")
 
 
-def gql(consulta):
+def gql(consulta, clave="BUFFER_MX_TOKEN"):
     req = urllib.request.Request(API, json.dumps({"query": consulta}).encode(), {
-        "Content-Type": "application/json", "Authorization": f"Bearer {os.environ['BUFFER_MX_TOKEN']}"})
+        "Content-Type": "application/json", "Authorization": f"Bearer {os.environ[clave]}"})
     try:
         with urllib.request.urlopen(req, timeout=60) as r:
             datos = json.loads(r.read())
     except urllib.error.HTTPError as e:
         if e.code == 401:
-            sys.exit("Buffer rechazó la clave (401): el secreto existe pero no es una clave válida de la API de Buffer.")
+            sys.exit(f"Buffer rechazó la clave {clave} (401): el secreto existe pero no es una clave válida de la API de Buffer.")
         sys.exit(f"Error HTTP {e.code} de Buffer: {e.read().decode('utf-8', 'replace')[:800]}")
     if datos.get("errors"):
         sys.exit(f"Error de Buffer: {json.dumps(datos['errors'], ensure_ascii=False)[:800]}")
@@ -38,11 +42,17 @@ def gql(consulta):
 
 
 def canales():
-    orgs = gql("query { account { organizations { id name } } }")["account"]["organizations"]
-    todos = []
-    for org in orgs:
-        q = 'query { channels(input: {organizationId: %s}) { id name displayName service isQueuePaused } }'
-        todos += [dict(c, org=org["name"]) for c in gql(q % json.dumps(org["id"]))["channels"]]
+    todos, vistos = [], set()
+    for clave in CLAVES:
+        if not os.environ.get(clave):
+            continue
+        orgs = gql("query { account { organizations { id name } } }", clave)["account"]["organizations"]
+        for org in orgs:
+            q = 'query { channels(input: {organizationId: %s}) { id name displayName service isQueuePaused } }'
+            for c in gql(q % json.dumps(org["id"]), clave)["channels"]:
+                if c["id"] not in vistos:
+                    vistos.add(c["id"])
+                    todos.append(dict(c, org=org["name"], clave=clave))
     return todos
 
 
@@ -58,10 +68,10 @@ def canal(lista, red):
 
 def verificar():
     lista = canales()
-    print(f"Canales en la cuenta de Buffer de México ({len(lista)}):")
+    print(f"Canales en las cuentas de Buffer de México ({len(lista)}):")
     for c in lista:
         pausa = " (cola en pausa)" if c.get("isQueuePaused") else ""
-        print(f"- {c['service']}: {c.get('displayName') or c['name']} [{c['id']}] en {c['org']}{pausa}")
+        print(f"- {c['service']}: {c.get('displayName') or c['name']} [{c['id']}] en {c['org']} ({c['clave']}){pausa}")
     for red, (nombre, _, _) in REDES.items():
         c = canal(lista, red)
         print(f"{nombre}: " + (f"{c.get('displayName') or c['name']} [{c['id']}]" if c else "sin canal"))
@@ -95,7 +105,7 @@ def publicar(carpeta):
             continue
         video = os.path.exists(os.path.join(carpeta, "video.mp4"))
         imagen = os.path.exists(os.path.join(carpeta, "imagen.png"))
-        # Buffer exige el tipo en Facebook e Instagram (post, story o reel); Threads no lleva metadata
+        # Buffer exige el tipo en Facebook e Instagram (post, story o reel); Threads y LinkedIn no llevan metadata
         tipo = "reel" if video else "post"
         extra = ""
         if red == "facebook":
@@ -111,7 +121,7 @@ def publicar(carpeta):
             continue
         resp = gql("mutation { createPost(input: {text: %s, channelId: %s, schedulingType: automatic, mode: shareNow%s}) "
                    "{ ... on PostActionSuccess { post { id dueAt } } ... on MutationError { message } } }"
-                   % (json.dumps(texto, ensure_ascii=False), json.dumps(c["id"]), extra))["createPost"]
+                   % (json.dumps(texto, ensure_ascii=False), json.dumps(c["id"]), extra), c["clave"])["createPost"]
         if "post" not in resp:
             fallas.append(f"{nombre}: Buffer no aceptó el post: {resp.get('message')}")
             continue

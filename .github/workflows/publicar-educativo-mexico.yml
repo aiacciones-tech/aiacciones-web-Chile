@@ -28,6 +28,7 @@ jobs:
           YT_MX_STATS_REFRESH_TOKEN: ${{ secrets.YT_MX_STATS_REFRESH_TOKEN }}
           YT_MX_COMENTARIOS_REFRESH_TOKEN: ${{ secrets.YT_MX_COMENTARIOS_REFRESH_TOKEN }}
           BUFFER_MX_TOKEN: ${{ secrets.BUFFER_MX_TOKEN }}
+          BUFFER_MX_TOKEN2: ${{ secrets.BUFFER_MX_TOKEN2 }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_MX_BOT_TOKEN }}
           TELEGRAM_CHANNEL: ${{ vars.TELEGRAM_CHANNEL_MX || '@aiaccionesmexico' }}
         run: |
