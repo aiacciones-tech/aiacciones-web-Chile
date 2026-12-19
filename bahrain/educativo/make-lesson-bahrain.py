@@ -139,8 +139,8 @@ def _rango(e):
 
 def s_grafico(i, e, t):
     f = base(i, e["kicker"], e["titulo"]); V = _rango(e); n = len(V)
-    vol = e.get("volumen", True)
-    ax = f.add_axes([0.06, 0.325 if vol else 0.24, 0.80, 0.445 if vol else 0.53]); clean(ax)
+    vol = e.get("volumen", True); VC = e.get("vol")  # "vol": big volume panel of the volume lesson (see panel_volumen)
+    ax = f.add_axes([0.06, 0.48, 0.80, 0.29] if VC else [0.06, 0.325 if vol else 0.24, 0.80, 0.445 if vol else 0.53]); clean(ax)
     rev = n if not e.get("animar_velas") else max(2, int(n * ease(t * 1.15)))
     o = np.array([v["o"] for v in V]); hi = np.array([v["h"] for v in V]); lo = np.array([v["l"] for v in V]); c = np.array([v["c"] for v in V])
     up = c >= o; xs = np.arange(n); wd = 0.65 if n < 160 else 0.75
@@ -224,8 +224,13 @@ def s_grafico(i, e, t):
         d = fecha_v(v["t"])
         if d.month != prev: tk.append((j, ar(MESES[d.month - 1]) + (f"\n{d.year}" if d.month == 1 or not tk else ""))); prev = d.month
     step = 1 if len(tk) <= 9 else 2
-    ax.set_xticks([p[0] for p in tk[::step]], [p[1] for p in tk[::step]] if not vol else [])
-    if vol:
+    ax.set_xticks([p[0] for p in tk[::step]], [p[1] for p in tk[::step]] if not (vol or VC) else [])
+    if VC:
+        av = f.add_axes([0.06, 0.235, 0.80, 0.225]); clean(av)
+        panel_volumen(av, V, VC, rev, [TEAL if u else NEG for u in up], ar, GOLD, FG, BG, fs=17, wd=wd, x_lab=n + n * 0.245, alpha=za)
+        av.set_xlim(ax.get_xlim()); av.set_xticks([p[0] for p in tk[::step]], [p[1] for p in tk[::step]]); av.tick_params(labelsize=15)
+        T(f, 0.86, 0.462, "حجم التداول (عدد الأسهم)", MUTED, 16, "bold")
+    elif vol:
         av = f.add_axes([0.06, 0.235, 0.80, 0.08]); clean(av)
         vv = np.array([v["v"] or 0 for v in V]) / 1e6
         av.bar(xs[:rev], vv[:rev], color=[TEAL if u else NEG for u in up[:rev]], width=wd, alpha=0.55)
