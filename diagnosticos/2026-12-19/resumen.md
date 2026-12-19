@@ -1,4 +1,4 @@
-# Diagnóstico Wall Street auf Deutsch (2026-12-19 09:25 UTC, últimos 7 días)
+# Diagnóstico Wall Street auf Deutsch (2026-12-19 09:26 UTC, últimos 14 días)
 
 Canal Wall Street auf Deutsch (@wallstreetaufdeutsch): **6 suscriptores**, 5022 vistas, 108 videos.
 
@@ -8,8 +8,8 @@ Privacidad: {'public': 108} · para niños: {False: 108} · idioma: {'de': 108} 
 
 Playlists: [{'titulo': 'Dividenden der Woche | US-Aktien und Index-ETFs', 'videos': 1}, {'titulo': 'Quartalszahlen-Kalender der Woche | US-Aktien', 'videos': 4}, {'titulo': 'Quartalszahlen der Wall-Street-Giganten | Nvidia, Apple, Microsoft & Co.', 'videos': 5}, {'titulo': 'Charttechnik für Anfänger – einfach erklärt', 'videos': 5}, {'titulo': 'DAX am Abend | Der DAX nach Xetra-Schluss in 60 Sekunden', 'videos': 19}, {'titulo': 'Die Marken für heute | S&P 500 Charttechnik in 60 Sekunden', 'videos': 10}, {'titulo': 'Wall Street in 60 Sekunden | Shorts', 'videos': 23}, {'titulo': 'Aktie des Tages | US-Aktien in 60 Sekunden', 'videos': 14}, {'titulo': 'Wall Street über Nacht – der Tagesbericht zur US-Börse auf Deutsch', 'videos': 23}]
 
-- Shorts: 72 videos, 4978 vistas, media 69.1
-- Largos: 36 videos, 185 vistas, media 5.1
+- Shorts: 72 videos, 4976 vistas, media 69.1
+- Largos: 36 videos, 184 vistas, media 5.1
 
 ## Top 15 por vistas
 
@@ -38,7 +38,7 @@ Playlists: [{'titulo': 'Dividenden der Woche | US-Aktien und Index-ETFs', 'video
 - 2026-12-18T15:47 · 61 vistas · 34s · public · S&P 500: die Marken für heute (18. Dezember 2026) #Shorts
 - 2026-12-18T11:22 · 20 vistas · 39s · public · Micron Aktie: Rekordumsatz von 63,6 Mrd. $ #Shorts
 - 2026-12-18T04:37 · 5 vistas · 310s · public · Nvidia Aktie +11,8 %: Geld für KI-Chips – S&P 500 +3,2 % | Wall Street über Nacht (17.12.)
-- 2026-12-18T04:36 · 64 vistas · 32s · public · Nvidia Aktie +11,8 %: Was steckt hinter dem Sprung? #Shorts
+- 2026-12-18T04:36 · 62 vistas · 32s · public · Nvidia Aktie +11,8 %: Was steckt hinter dem Sprung? #Shorts
 - 2026-12-17T17:31 · 45 vistas · 55s · public · Infineon Aktie +6,1 %: KI-Erholung – DAX +1,4 % nach EZB-Zinserhöhung #Shorts
 - 2026-12-17T14:16 · 55 vistas · 34s · public · S&P 500: die Marken für heute (17. Dezember 2026) #Shorts
 - 2026-12-17T14:16 · 63 vistas · 38s · public · Micron Aktie +7,9 %: 8,5 Mrd. $ von Apple #Shorts
@@ -75,77 +75,91 @@ Playlists: [{'titulo': 'Dividenden der Woche | US-Aktien und Index-ETFs', 'video
 ## total
 
 ['views', 'estimatedMinutesWatched', 'averageViewDuration', 'averageViewPercentage', 'subscribersGained', 'subscribersLost', 'likes', 'shares', 'comments']
-[584, 94, 27, 42.7, 0, 0, 7, 1, 1]
+[2048, 234, 21, 41.04, 3, 0, 11, 1, 1]
 
 ## tipo
 
 ['creatorContentType', 'views', 'estimatedMinutesWatched', 'averageViewDuration', 'averageViewPercentage', 'subscribersGained']
-['shorts', 549, 64, 18, 41.91, 0]
-['videoOnDemand', 35, 30, 128, 44.22, 0]
+['shorts', 1983, 191, 17, 45.16, 3]
+['videoOnDemand', 65, 43, 92, 30.519999999999996, 0]
 
 ## trafico
 
 ['insightTrafficSourceType', 'views', 'estimatedMinutesWatched']
-['SHORTS', 444, 40]
-['YT_SEARCH', 112, 34]
-['YT_OTHER_PAGE', 17, 2]
+['SHORTS', 1715, 144]
+['YT_SEARCH', 270, 59]
+['YT_OTHER_PAGE', 47, 11]
+['EXT_URL', 5, 1]
 ['RELATED_VIDEO', 3, 15]
 ['YT_CHANNEL', 2, 1]
-['EXT_URL', 2, 0]
+['NO_LINK_OTHER', 1, 0]
 ['SUBSCRIBER', 1, 0]
-['NO_LINK_OTHER', 0, 0]
+['PLAYLIST', 1, 0]
 
 ## trafico_tipo
 
 ['creatorContentType', 'insightTrafficSourceType', 'views']
-['shorts', 'SHORTS', 444]
-['shorts', 'YT_SEARCH', 84]
-['videoOnDemand', 'YT_SEARCH', 28]
-['shorts', 'YT_OTHER_PAGE', 17]
+['shorts', 'SHORTS', 1715]
+['shorts', 'YT_SEARCH', 214]
+['videoOnDemand', 'YT_SEARCH', 56]
+['shorts', 'YT_OTHER_PAGE', 47]
 ['videoOnDemand', 'RELATED_VIDEO', 3]
-['videoOnDemand', 'EXT_URL', 2]
+['videoOnDemand', 'EXT_URL', 3]
+['shorts', 'EXT_URL', 2]
 ['shorts', 'YT_CHANNEL', 1]
+['shorts', 'PLAYLIST', 1]
+['videoOnDemand', 'NO_LINK_OTHER', 1]
 ['videoOnDemand', 'SUBSCRIBER', 1]
 ['videoOnDemand', 'YT_CHANNEL', 1]
 
 ## pais
 
 ['country', 'views', 'estimatedMinutesWatched', 'subscribersGained']
-['DE', 414, 46, 0]
+['DE', 1522, 133, 0]
 ['AT', 28, 2, 0]
 
 ## suscrito
 
 ['subscribedStatus', 'views', 'estimatedMinutesWatched']
-['UNSUBSCRIBED', 581, 94]
+['UNSUBSCRIBED', 2036, 233]
+['SUBSCRIBED', 9, 1]
 
 ## dispositivo
 
 ['deviceType', 'views']
-['MOBILE', 409]
-['DESKTOP', 88]
-['TABLET', 65]
-['TV', 16]
+['MOBILE', 1545]
+['DESKTOP', 264]
+['TABLET', 181]
+['TV', 52]
 
 ## busquedas
 
 ['insightTrafficSourceDetail', 'views']
-['broadcom aktie', 11]
-['oracle aktie', 10]
-['rheinmetall aktie', 10]
+['wallstreet online', 19]
+['broadcom aktie', 15]
+['nvidia aktie', 15]
+['oracle aktie', 14]
+['rheinmetall aktie', 13]
+['aktien dezember 2026', 9]
 ['alphabet aktie', 7]
 ['bayer aktie', 7]
+['infineon aktie', 7]
 ['bmw aktie', 4]
 ['take two aktie', 4]
+['aktien', 3]
+['broadcom aktie prognose', 3]
 ['heidelberg materials aktie', 3]
-['wallstreet online', 3]
+['micron aktie', 3]
+['micron technology aktie', 3]
+['sap aktie', 3]
+['börse live', 2]
+['microsoft aktie', 2]
 ['pfizer aktie', 2]
-['sap aktie', 2]
-['heidelberg materials', 1]
-['infineon aktie', 1]
-['microsoft aktie', 1]
-['rheinmetall', 1]
-['ttwo', 1]
+['wallstreet fuchs', 2]
+['adobe aktie', 1]
+['broadcom', 1]
+['dax analyse', 1]
+['deutz aktie', 1]
 
 ## demografia
 
