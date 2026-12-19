@@ -38,7 +38,7 @@ for v, d in info.items():
     if d["seg"] > 180: continue
     p = d["pub"][:10]; f = min((dt.date.fromisoformat(p) + dt.timedelta(days=3)).isoformat(), FIN)
     r = ana(startDate=p, endDate=f, metrics="views,averageViewPercentage", filters="video==" + v)
-    d["v4d"] = r.get("rows", [[None, None]])[0] if "rows" in r else r
+    d["v4d"] = (r["rows"][0] if r["rows"] else [0, 0]) if "rows" in r else r
     r = ana(startDate=p, endDate=f, metrics="views", dimensions="insightTrafficSourceType", filters="video==" + v)
     d["fuentes4d"] = {x[0]: x[1] for x in r.get("rows", [])}
 out["videos"] = info
