@@ -577,8 +577,100 @@ def programar(base):
         sys.exit("No se mandaron:\n" + "\n".join(fallas))
 
 
+def _campos_error():
+    """Subconsulta GraphQL del campo de error del tipo Post de Buffer (por introspección: el esquema no está fijo)."""
+    try:
+        campos = gql('query { __type(name: "Post") { fields { name type { name kind ofType { name kind } } } } }')["__type"]["fields"]
+    except SystemExit as e:
+        print(f"(No pude leer el esquema de Post: {e})")
+        return ""
+    partes = []
+    for f in campos:
+        if "error" not in f["name"].lower():
+            continue
+        t = f["type"].get("ofType") if f["type"]["kind"] == "NON_NULL" else f["type"]
+        if t and t.get("kind") == "OBJECT":
+            try:
+                sub = gql('query { __type(name: %s) { fields { name type { kind ofType { kind } } } } }' % json.dumps(t["name"]))["__type"]["fields"]
+            except SystemExit:
+                continue
+            simples = [s["name"] for s in sub if (s["type"]["kind"] in ("SCALAR", "ENUM")
+                       or (s["type"]["kind"] == "NON_NULL" and (s["type"].get("ofType") or {}).get("kind") in ("SCALAR", "ENUM")))]
+            if simples:
+                partes.append(f"{f['name']} {{ {' '.join(simples)} }}")
+        else:
+            partes.append(f["name"])
+    return " ".join(partes)
+
+
+def reintentar(base):
+    """Busca en Buffer los posts de <base> (cola-nabd, cola-ge...) que fallaron al publicarse (estado error), muestra el
+    motivo y los vuelve a mandar una vez: el registro (buffer-linkedin.json...) pasa a <registro>.fallido-<id>.json y
+    programar() manda de nuevo el post. Un post que ya era un reintento y vuelve a fallar no se repite (Nabd, 19-dic-2026)."""
+    global CLAVE
+    pais = {"cola-nabd": "nabd", "cola-ge": "ge", "cola-eau": "eau", "cola-qa": "qatar", "cola-sa": "saudi",
+            "cola-bahrain": "bahrain"}.get(os.path.basename(os.path.normpath(base)))
+    if pais not in PROPIOS:
+        sys.exit("reintentar solo vale para las colas con cuenta propia de Buffer (cola-nabd, cola-ge, ...).")
+    limite = datetime.now(timezone.utc) - timedelta(days=3)
+    registros = {}
+    for d in os.listdir(base):
+        for red, r in REDES.items():
+            p = os.path.join(base, d, r["registro"])
+            if not os.path.isfile(p):
+                continue
+            try:
+                reg = json.load(open(p, encoding="utf-8"))
+                fecha = datetime.fromisoformat(reg.get("fecha", ""))
+            except (ValueError, json.JSONDecodeError):
+                continue
+            if reg.get("id") and fecha >= limite:
+                registros[reg["id"]] = (d, red, p, reg)
+    if not registros:
+        print("No hay posts recientes que revisar.")
+        return
+    errores = {}
+    for clave in PROPIOS[pais][0]:
+        if not os.environ.get(clave):
+            continue
+        CLAVE = clave
+        extra = _campos_error()
+        try:
+            orgs = gql("query { account { organizations { id } } }")["account"]["organizations"]
+            for org in orgs:
+                q = ("query { posts(first: 50, input: {organizationId: %s, filter: {status: [error]}}) "
+                     "{ edges { node { id status channelId %s } } } }") % (json.dumps(org["id"]), extra)
+                for e in gql(q)["posts"]["edges"]:
+                    errores[e["node"]["id"]] = e["node"]
+        except SystemExit as e:
+            print(f"No pude consultar los posts con error en Buffer ({clave}): {e}")
+    reenviar = 0
+    for pid, (slug, red, p, reg) in sorted(registros.items(), key=lambda x: x[1][0]):
+        if pid not in errores:
+            continue
+        motivo = json.dumps({k: v for k, v in errores[pid].items() if k not in ("id", "status", "channelId")}, ensure_ascii=False)
+        print(f"FALLÓ {slug} ({REDES[red]['nombre']}): post {pid}. Motivo según Buffer: {motivo}")
+        if reg.get("reintento_de"):
+            print("  Ya era un reintento: no se vuelve a mandar (hay que mirar el motivo).")
+            continue
+        os.rename(p, p[:-5] + f".fallido-{pid}.json")
+        reenviar += 1
+    if not reenviar:
+        print("Nada que reintentar." if not errores else "Ningún post fallido que reintentar.")
+        return
+    programar(base)
+    for pid, (slug, red, p, reg) in registros.items():
+        if os.path.exists(p[:-5] + f".fallido-{pid}.json") and os.path.isfile(p):
+            nuevo = json.load(open(p, encoding="utf-8"))
+            if nuevo.get("id") != pid:
+                nuevo["reintento_de"] = pid
+                json.dump(nuevo, open(p, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+
+
 if __name__ == "__main__":
-    if sys.argv[1:] == ["verificar"]:
+    if sys.argv[1:2] == ["reintentar"] and len(sys.argv) == 3:
+        reintentar(sys.argv[2])
+    elif sys.argv[1:] == ["verificar"]:
         verificar()
     elif sys.argv[1:2] == ["verificar"] and len(sys.argv) == 3 and sys.argv[2] in PROPIOS:
         verificar_propio(sys.argv[2])
