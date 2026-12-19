@@ -22,7 +22,7 @@ Grupo México 3T26 (95.7 % de retención): una cifra grande de gancho y 3-4 cifr
   3. Mateo se presenta DESPUÉS, hacia el segundo 3: «Soy Mateo, presentador con IA de AI Acciones México, y te lo explico en cuatro cifras.»
      El rótulo «MATEO · presentador virtual con IA · voz sintética» está en pantalla desde el primer fotograma (lo pone el render).
   4. Movimiento en el primer segundo: el render cuenta la cifra hasta su valor y hace zoom sobre la foto (necesita `"foto"`).
-  - `titulo` en el gancho = frase corta de 2 líneas que explica la cifra («Eso ganó la dueña\nde OXXO en el 3T26»); `big_label` corto («utilidad neta vs. 3T25»).
+  - `titulo` en el gancho = frase MUY corta de 2 líneas (máx. ~20 caracteres por línea a fontsize 66; mira el preview) que explica la cifra («Eso ganó la dueña\nde OXXO en el 3T26»); `big_label` corto («utilidad neta vs. 3T25»).
 - Escenas: `gancho`, 3-4 `cifra`/`kpis` con `n`, `fin`.
 - La voz del `fin`: «Son datos, no recomendación. AI Acciones México
   no tiene posiciones en las empresas analizadas. Suscríbete para ver más acciones de la Bolsa Mexicana.»

@@ -1,0 +1,116 @@
+{
+  "empresa": "Walmex",
+  "periodo": "3T26",
+  "foto": "WALMEX",
+  "out": "short.mp4",
+  "voz": "es-MX-JorgeNeural",
+  "rate": "+5%",
+  "fuente": "Fuente: reporte 3T26 de Walmart de México (27-oct-2026),\nvía Expansión y Reuters. Cifras en pesos.",
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "kicker": "Bolsa Mexicana · WALMEX",
+      "big": "-6.1%",
+      "color": "rojo",
+      "big_label": "utilidad neta vs. 3T25",
+      "titulo": "Vende más…\ny gana menos",
+      "pregunta": "¿Cómo es posible?",
+      "voz": "Menos 6.1 por ciento. Eso cayó la utilidad de Walmart de México, aunque vendió más. ¿Cómo es posible? Soy Mateo, presentador con IA de AI Acciones México, y te lo explico en cuatro cifras."
+    },
+    {
+      "tipo": "cifra",
+      "n": 1,
+      "label": "Ingresos del trimestre",
+      "big": "$248,828 M",
+      "delta": "+3% vs. 3T25",
+      "color": "verde",
+      "nota": "Millones de pesos. Julio a septiembre de 2026.",
+      "voz": "Uno. Ingresó 248 mil 828 millones de pesos, tres por ciento más."
+    },
+    {
+      "tipo": "cifra",
+      "n": 2,
+      "label": "Utilidad neta",
+      "big": "$11,027 M",
+      "delta": "-6.1% vs. 3T25",
+      "color": "rojo",
+      "barras": [
+        [
+          "3T25",
+          11747
+        ],
+        [
+          "3T26",
+          11027
+        ]
+      ],
+      "fmt": "{:,.0f}",
+      "nota": "Millones de pesos.",
+      "voz": "Dos. Pero su utilidad neta bajó de 11 mil 747 a 11 mil 27 millones."
+    },
+    {
+      "tipo": "cifra",
+      "n": 3,
+      "label": "EBITDA (flujo operativo)",
+      "big": "$25,372 M",
+      "delta": "+0.4% · margen 10.2%",
+      "color": "oro",
+      "nota": "Margen de 10.5% en el 3T25.",
+      "voz": "Tres. Su flujo operativo casi no creció, y el margen bajó a 10.2 por ciento: los costos subieron más que las ventas."
+    },
+    {
+      "tipo": "kpis",
+      "n": 4,
+      "label": "Cuatro: México",
+      "items": [
+        [
+          "+1.7%",
+          "ventas en tiendas\niguales",
+          "oro"
+        ],
+        [
+          "+15%",
+          "ventas en línea\n(GMV)",
+          "verde"
+        ]
+      ],
+      "voz": "Cuatro. En México, las tiendas iguales vendieron apenas 1.7 por ciento más; lo que sí crece es la venta en línea, quince por ciento."
+    },
+    {
+      "tipo": "fin",
+      "nombre": "Walmex · 3T26",
+      "titular": "Vende más, pero los costos\nse comen la utilidad.",
+      "cta": "Suscríbete: más acciones BMV",
+      "voz": "Son datos, no recomendación. AI Acciones México no tiene posiciones en las empresas analizadas. Suscríbete para ver más acciones de la Bolsa Mexicana."
+    }
+  ],
+  "youtube": {
+    "privacy": "public",
+    "title": "Walmart de México vende más pero gana 6.1% menos: 4 cifras del 3T26 #Shorts",
+    "description": "Walmart de México (WALMEX) en el tercer trimestre de 2026, en 4 cifras:\n• Ingresos: 248,828 millones de pesos (+3%).\n• Utilidad neta: 11,027 millones de pesos (-6.1%; 11,747 millones en el 3T25).\n• EBITDA: 25,372 millones de pesos (+0.4%), margen de 10.2% (10.5% en el 3T25).\n• México: ventas en tiendas iguales +1.7%; ventas en línea (GMV) +15%.\n\nFuente: reporte del 3T26 de Walmart de México (27 de octubre de 2026), vía Expansión y Reuters.\n\nFoto: Bodega Aurrera en Aguascalientes. «Bodega Aurrera en Aguascalientes.JPG», Kalificado, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Bodega_Aurrera_en_Aguascalientes.JPG (recortada y oscurecida).\n\nHerramientas que usamos para seguir la Bolsa (enlace de afiliado: si te suscribes, el canal puede recibir una comisión sin costo extra para ti): https://aiacciones.es/mexico/?utm_source=youtube&utm_medium=descripcion&utm_campaign=herramientas\n\nPresenta Mateo, el presentador virtual de AI Acciones México: es una inteligencia artificial; su voz es sintética y el análisis se revisa con las fuentes oficiales.\n\nSon datos, no recomendación. AI Acciones México no tiene posiciones en las empresas analizadas. Invertir conlleva riesgo.\n\n#Walmex #WalmartMexico #BolsaMexicana #BMV #Shorts",
+    "tags": [
+      "Walmex",
+      "Walmart de México",
+      "WALMEX",
+      "resultados 3T26",
+      "Bodega Aurrera",
+      "Bolsa Mexicana de Valores",
+      "BMV",
+      "AI Acciones México"
+    ]
+  },
+  "redes": {
+    "facebook": "Walmart de México vende más… pero gana 6.1% menos 📉\n\n• Ingresos: $248,828 M (+3%)\n• Utilidad neta: $11,027 M (-6.1%)\n• EBITDA: $25,372 M (+0.4%), margen 10.2%\n• México: tiendas iguales +1.7%, ventas en línea +15%\n\nMás acciones de la Bolsa Mexicana en YouTube 👉 https://www.youtube.com/@aiaccionesmexico\n\nPresenta Mateo, presentador virtual con IA (voz sintética). Son datos, no recomendación.\nFoto: Kalificado, CC BY-SA 3.0 (Wikimedia Commons).\n\n#Walmex #WalmartMexico #BolsaMexicana #BMV",
+    "instagram": "Walmart de México vende más… pero gana 6.1% menos 📉\n\n• Ingresos: $248,828 M (+3%)\n• Utilidad neta: $11,027 M (-6.1%)\n• EBITDA: $25,372 M (+0.4%), margen 10.2%\n• México: tiendas iguales +1.7%, ventas en línea +15%\n\nMás acciones de la Bolsa Mexicana en YouTube: @aiaccionesmexico (enlace en el perfil)\n\nPresenta Mateo, presentador virtual con IA (voz sintética). Son datos, no recomendación.\nFoto: Kalificado, CC BY-SA 3.0 (Wikimedia Commons).\n\n#Walmex #WalmartMexico #BolsaMexicana #BMV #Inversiones",
+    "threads": "Walmart de México vende más… pero gana 6.1% menos 📉\n\n• Ingresos: $248,828 M (+3%)\n• Utilidad neta: $11,027 M (-6.1%)\n• EBITDA: $25,372 M (+0.4%)\n• México: tiendas iguales +1.7%, en línea +15%\n\nMás acciones de la BMV en YouTube: @aiaccionesmexico\n\nPresenta Mateo, presentador con IA (voz sintética). Son datos, no recomendación. Foto: Kalificado, CC BY-SA 3.0."
+  },
+  "verificacion": {
+    "fuentes": [
+      "https://expansion.mx/empresas/2026/10/27/walmart-reporte-trimestral-ganancias-2026",
+      "https://kfgo.com/2026/10/27/walmarts-margins-in-mexico-tighten-as-costs-outpace-sales-growth/"
+    ],
+    "fuera": [
+      "E-commerce ventas netas +16% (solo Expansión; se usa GMV +15%, en ambas)"
+    ]
+  }
+}
