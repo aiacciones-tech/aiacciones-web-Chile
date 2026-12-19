@@ -1,14 +1,13 @@
 {
- "base": "charttechnik-06",
+ "base": "charttechnik-06-meta",
  "folge": 6,
- "simbolo": "NASDAQ:TSLA",
+ "simbolo": "NASDAQ:META",
  "simbolos_extra": [
   "NASDAQ:NVDA",
   "NASDAQ:AMD",
   "NASDAQ:AAPL",
   "NASDAQ:MSFT",
   "NASDAQ:AMZN",
-  "NASDAQ:META",
   "NASDAQ:GOOGL",
   "NASDAQ:NFLX",
   "NASDAQ:AVGO",
@@ -20,13 +19,313 @@
   "NYSE:V",
   "NYSE:XOM",
   "NYSE:JNJ",
-  "NASDAQ:MU"
+  "NASDAQ:MU",
+  "NASDAQ:TSLA"
  ],
  "velas_n": 700,
- "ticker": "TSLA",
- "nombre": "Tesla",
+ "ticker": "META",
+ "nombre": "Meta",
  "tema": "Der MACD",
  "ultima_vela": "2026-12-18",
  "voz": {},
- "escenas": []
+ "escenas": [
+  {
+   "id": "einstieg",
+   "tipo": "portada",
+   "capitulo": "Einstieg",
+   "sub": "Was die beiden Linien zeigen und warum Kreuzungen keine Garantie sind",
+   "voz": "Willkommen bei Wall Street auf Deutsch und zur sechsten Folge von Charttechnik einfach erklärt. In der letzten Folge ging es um den RSI. Heute kommt der zweite Indikator der Serie, und einer der bekanntesten überhaupt: der MACD. Unser Hauptbeispiel ist Meta, für einen typischen Fehler schauen wir auf Tesla. Wie immer gilt: Das ist Bildung, keine Anlageberatung. Die Aktien dienen nur als Beispiel."
+  },
+  {
+   "id": "begriff",
+   "tipo": "puntos",
+   "capitulo": "Was ist der MACD?",
+   "kicker": "Die Begriffe",
+   "titulo": "Zwei Durchschnitte, ein Abstand",
+   "puntos": [
+    [
+     "MACD-Linie",
+     "Abstand zwischen dem 12-Tage- und dem 26-Tage-Durchschnitt (exponentiell)"
+    ],
+    [
+     "Signallinie",
+     "Durchschnitt der MACD-Linie über 9 Tage"
+    ],
+    [
+     "Histogramm",
+     "Die Balken: Abstand zwischen MACD-Linie und Signallinie"
+    ],
+    [
+     "Nulllinie",
+     "Über null liegt der kurze Durchschnitt über dem langen"
+    ]
+   ],
+   "voz": "MACD steht für Moving Average Convergence Divergence. Der Name klingt kompliziert, die Idee ist einfach. Man nimmt zwei gleitende Durchschnitte der Schlusskurse, einen über 12 Tage und einen über 26 Tage. Beide sind exponentiell, das heißt: Die jüngsten Tage zählen stärker. Der Abstand zwischen den beiden ist die MACD-Linie. Steigt der Kurs, entfernt sich der schnelle Durchschnitt nach oben, und die MACD-Linie steigt. Dazu kommt die Signallinie, ein Durchschnitt der MACD-Linie über 9 Tage. Die Balken, das Histogramm, zeigen den Abstand zwischen beiden Linien. Und die Nulllinie sagt: Liegt der MACD darüber, ist der kurze Durchschnitt höher als der lange."
+  },
+  {
+   "id": "kaufsignal",
+   "tipo": "grafico",
+   "macd": true,
+   "capitulo": "Kreuzungen",
+   "kicker": "Meta, Juli bis Oktober 2026",
+   "titulo": "Kaufsignal und Verkaufssignal",
+   "desde": "2026-07-15",
+   "hasta": "2026-10-09",
+   "ultimo": false,
+   "animar_velas": true,
+   "marcas": [
+    {
+     "fecha": "2026-08-26",
+     "tipo": "suelo",
+     "texto": ""
+    },
+    {
+     "fecha": "2026-09-24",
+     "tipo": "techo",
+     "texto": "777,59"
+    },
+    {
+     "fecha": "2026-10-02",
+     "tipo": "suelo",
+     "texto": ""
+    }
+   ],
+   "macd_marcas": [
+    {
+     "fecha": "2026-08-26",
+     "texto": "26. Aug",
+     "color": "teal"
+    },
+    {
+     "fecha": "2026-09-04",
+     "texto": "Nulllinie",
+     "color": "gold"
+    },
+    {
+     "fecha": "2026-10-02",
+     "texto": "2. Okt",
+     "color": "neg"
+    }
+   ],
+   "nota": "MACD berechnet",
+   "voz": "Die bekannteste Regel lautet so: Kreuzt die MACD-Linie die Signallinie von unten nach oben, gilt das als Kaufsignal. Kreuzt sie von oben nach unten, gilt das als Verkaufssignal. Bei Meta sehen Sie ein Lehrbuchbeispiel. Am 26. August 2026 kreuzte der MACD die Signallinie nach oben, bei einem Schlusskurs von 576,14 Dollar. Der MACD lag da noch unter null. Am 4. September stieg er auch über die Nulllinie. Am 24. September schloss Meta bei 777,59 Dollar. Am 2. Oktober kam die Kreuzung nach unten, bei 728,08 Dollar. Von Signal zu Signal sind das gut 26 Prozent, von uns berechnet. Beachten Sie aber: Das Hoch lag schon eine Woche früher. Der MACD besteht aus Durchschnitten, er reagiert also immer etwas verspätet."
+  },
+  {
+   "id": "danach",
+   "tipo": "grafico",
+   "macd": true,
+   "capitulo": "Ohne Trend",
+   "kicker": "Meta, September bis Dezember 2026",
+   "titulo": "Drei Signale in gut zwei Wochen",
+   "desde": "2026-09-15",
+   "hasta": "2026-12-04",
+   "ultimo": false,
+   "animar_velas": true,
+   "marcas": [
+    {
+     "fecha": "2026-10-13",
+     "tipo": "techo",
+     "texto": "762,50"
+    },
+    {
+     "fecha": "2026-11-20",
+     "tipo": "suelo",
+     "texto": "560,84"
+    }
+   ],
+   "macd_marcas": [
+    {
+     "fecha": "2026-10-02",
+     "texto": "",
+     "color": "neg"
+    },
+    {
+     "fecha": "2026-11-11",
+     "texto": "",
+     "color": "teal"
+    },
+    {
+     "fecha": "2026-11-20",
+     "texto": "",
+     "color": "neg"
+    },
+    {
+     "fecha": "2026-11-27",
+     "texto": "27. Nov",
+     "color": "teal"
+    }
+   ],
+   "nota": "MACD berechnet",
+   "voz": "Was geschah nach dem Verkaufssignal? Zunächst stieg Meta noch einmal, am 13. Oktober auf 762,50 Dollar. Auch das gehört dazu: Nicht jede Kreuzung beendet die Bewegung sofort. Danach fiel die Aktie, und am 23. Oktober rutschte der MACD unter die Nulllinie. Am 11. November kam die nächste Kreuzung nach oben, bei 628,77 Dollar. Gegenüber dem 2. Oktober sind das 13,6 Prozent weniger, berechnet. Doch dieses Kaufsignal hielt nicht. Nur sieben Handelstage später, am 20. November, kreuzte der MACD wieder nach unten, bei 560,84 Dollar. Und schon am 27. November folgte die nächste Kreuzung nach oben, bei 628,96 Dollar. Drei Signale in gut zwei Wochen: So sieht es aus, wenn ein klarer Trend fehlt."
+  },
+  {
+   "id": "tesla",
+   "tipo": "grafico",
+   "macd": true,
+   "simbolo": "NASDAQ:TSLA",
+   "nombre": "Tesla",
+   "ticker": "TSLA",
+   "foto": true,
+   "capitulo": "Fehlsignale",
+   "kicker": "Tesla, Februar und März 2026",
+   "titulo": "Zehn Kreuzungen, kein Trend",
+   "desde": "2026-01-20",
+   "hasta": "2026-04-02",
+   "ultimo": false,
+   "animar_velas": true,
+   "zonas": [
+    {
+     "de": 380.3,
+     "a": 428.27,
+     "texto": "Seitwärts",
+     "color": "muted"
+    }
+   ],
+   "macd_marcas": [
+    {
+     "fecha": "2026-02-11",
+     "texto": "",
+     "color": "teal"
+    },
+    {
+     "fecha": "2026-02-23",
+     "texto": "",
+     "color": "neg"
+    },
+    {
+     "fecha": "2026-02-25",
+     "texto": "",
+     "color": "teal"
+    },
+    {
+     "fecha": "2026-03-03",
+     "texto": "",
+     "color": "neg"
+    },
+    {
+     "fecha": "2026-03-05",
+     "texto": "",
+     "color": "teal"
+    },
+    {
+     "fecha": "2026-03-06",
+     "texto": "",
+     "color": "neg"
+    },
+    {
+     "fecha": "2026-03-10",
+     "texto": "",
+     "color": "teal"
+    },
+    {
+     "fecha": "2026-03-13",
+     "texto": "",
+     "color": "neg"
+    },
+    {
+     "fecha": "2026-03-16",
+     "texto": "",
+     "color": "teal"
+    },
+    {
+     "fecha": "2026-03-19",
+     "texto": "",
+     "color": "neg"
+    }
+   ],
+   "nota": "MACD berechnet",
+   "voz": "Noch deutlicher zeigt das Tesla. Zwischen dem 11. Februar und dem 19. März 2026 kreuzten sich MACD und Signallinie zehnmal. Die Schlusskurse lagen in dieser Zeit zwischen 380 und gut 428 Dollar. Die beiden Linien verliefen eng beieinander und fast waagerecht, also genügten kleine Kursbewegungen für eine neue Kreuzung. Wer jedem Signal gefolgt wäre, hätte bei allen fünf Paaren teurer gekauft als verkauft, so unsere Berechnung. Ein Beispiel: Kaufsignal am 25. Februar bei 417,40 Dollar, Verkaufssignal am 3. März bei 392,43 Dollar. Darum lautet die wichtigste Lektion dieser Folge: Der MACD ist ein Trendindikator. In einem klaren Trend können seine Signale helfen, ohne Trend erzeugen sie viele Fehlsignale."
+  },
+  {
+   "id": "heute",
+   "tipo": "grafico",
+   "macd": true,
+   "capitulo": "Meta heute",
+   "kicker": "Meta, September bis Dezember 2026",
+   "titulo": "MACD und Signallinie wieder über null",
+   "desde": "2026-09-01",
+   "hasta": "2026-12-18",
+   "ultimo": true,
+   "macd_marcas": [
+    {
+     "fecha": "2026-11-27",
+     "texto": "27. Nov",
+     "color": "teal"
+    },
+    {
+     "fecha": "2026-12-08",
+     "texto": "Nulllinie",
+     "color": "gold"
+    }
+   ],
+   "nota": "MACD berechnet",
+   "voz": "Und wo steht Meta heute? Nach dem Kaufsignal vom 27. November stieg der MACD am 8. Dezember über die Nulllinie, bei 660,62 Dollar. Am Freitag, dem 18. Dezember, schloss die Aktie bei 712,46 Dollar, berechnet gut 13 Prozent über dem Kurs vom 27. November. MACD-Linie und Signallinie liegen über null, und das Histogramm wurde in den letzten Tagen wieder größer. Das beschreibt den Schwung der vergangenen Wochen, es ist keine Prognose. Sollte der MACD wieder unter die Signallinie fallen, wäre das nach der Lehrbuchregel ein Verkaufssignal. Ob ein solches Signal dann hält, zeigt erst der weitere Verlauf, wie die Beispiele von heute zeigen."
+  },
+  {
+   "id": "regeln",
+   "tipo": "puntos",
+   "capitulo": "Regeln und Fehler",
+   "kicker": "Worauf Sie achten sollten",
+   "titulo": "Vier Regeln zum MACD",
+   "puntos": [
+    [
+     "Signale, keine Gewissheiten",
+     "Eine Kreuzung beschreibt den Schwung, nicht die Zukunft."
+    ],
+    [
+     "Immer etwas verspätet",
+     "Er besteht aus Durchschnitten und trifft nie den Wendepunkt."
+    ],
+    [
+     "Trend zuerst",
+     "Seitwärts erzeugt der MACD viele Fehlsignale."
+    ],
+    [
+     "Nie allein verwenden",
+     "Mit Trendlinien, Unterstützung und Volumen kombinieren."
+    ]
+   ],
+   "voz": "Zum Schluss vier Regeln. Erstens: Kreuzungen sind Signale, keine Gewissheiten. Sie beschreiben den Schwung, nicht die Zukunft. Zweitens: Der MACD kommt immer etwas verspätet, weil er aus Durchschnitten besteht. Er kann Trends zeigen, aber nie den genauen Wendepunkt. Drittens: Prüfen Sie zuerst, ob überhaupt ein Trend da ist, zum Beispiel mit Trendlinien oder der 200-Tage-Linie aus den früheren Folgen. Seitwärts erzeugt der MACD viele Fehlsignale. Und viertens: Verwenden Sie ihn nie allein, sondern zusammen mit Unterstützungen, Widerständen und dem Volumen."
+  },
+  {
+   "id": "fazit",
+   "tipo": "fin",
+   "capitulo": "Fazit",
+   "claves": [
+    "Der MACD ist der Abstand zwischen zwei Durchschnitten",
+    "Kreuzung mit der Signallinie: Kauf- oder Verkaufssignal",
+    "Er reagiert verspätet, weil er aus Durchschnitten besteht",
+    "Ohne Trend viele Fehlsignale"
+   ],
+   "siguiente": "Kerzenmuster",
+   "voz": "Das war Folge sechs von Charttechnik einfach erklärt. Wenn Ihnen die Folge geholfen hat, abonnieren Sie den Kanal, dann verpassen Sie die nächste nicht. In Folge sieben geht es um Kerzenmuster, also darum, was einzelne Kerzen wie Hammer oder Doji über einen Handelstag verraten. Die Kursdaten stammen von TradingView, die MACD-Werte haben wir selbst berechnet. Keine Anlageberatung. Bis zum nächsten Samstag."
+  }
+ ],
+ "info": {
+  "titulo": "MACD einfach erklärt: Meta Aktie im Chart | Charttechnik für Anfänger (Folge 6)",
+  "resumen": "In dieser Folge lernen Sie, wie der MACD funktioniert: was MACD-Linie, Signallinie, Histogramm und Nulllinie bedeuten und warum eine Kreuzung keine Garantie ist. Wir erklären es am echten Chart der Meta Aktie, vom Kaufsignal im August 2026 bis heute, und zeigen an Tesla, wie viele Fehlsignale der MACD in einer Seitwärtsphase erzeugt.",
+  "fuentes": "Kursdaten: TradingView (Tageskerzen NASDAQ:META und NASDAQ:TSLA, Stand Schlusskurs 18. Dezember 2026). MACD (12/26/9, exponentielle Durchschnitte) und Prozentangaben: eigene Berechnung; Zonen eingezeichnet.",
+  "hashtags": "#Charttechnik #MACD #Meta #META #Tesla #TechnischeAnalyse #Chartanalyse #Börsenwissen",
+  "x": "MACD einfach erklärt, Folge 6 von Charttechnik für Anfänger: Signallinie, Histogramm und Fehlsignale am echten Chart von Meta und Tesla.",
+  "tags": [
+   "MACD erklärt",
+   "MACD Indikator",
+   "MACD Signallinie",
+   "MACD Histogramm",
+   "Trendindikator",
+   "Chartanalyse",
+   "Charttechnik für Anfänger",
+   "technische Analyse lernen",
+   "Meta Aktie",
+   "META",
+   "Tesla Aktie",
+   "Börse lernen"
+  ]
+ },
+ "miniatura": {
+  "etiqueta": "Charttechnik für Anfänger · Folge 6",
+  "titulo": "Der MACD einfach erklärt",
+  "sub": "Am Chart der Meta Aktie",
+  "grafico": "kaufsignal"
+ }
 }
