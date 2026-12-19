@@ -1,0 +1,14 @@
+{
+ "base": "fundamental-05-amzn",
+ "capitulo_n": 5,
+ "simbolo": "NASDAQ:AMZN",
+ "simbolos_extra": ["NASDAQ:MSFT", "NASDAQ:AAPL", "NASDAQ:GOOGL", "NASDAQ:META"],
+ "documentos": [
+  {"id": "q3-2026-nota", "url": "https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Third-Quarter-Results/"}
+ ],
+ "ticker": "AMZN",
+ "nombre": "أمازون",
+ "tema": "التدفق النقدي الحر",
+ "publicar": "2026-12-19",
+ "escenas": []
+}
