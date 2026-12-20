@@ -1,0 +1,126 @@
+{
+ "base": "dividendos-2026-12-21",
+ "semana": [
+  "2026-12-21",
+  "2026-12-24"
+ ],
+ "titulo": "توزيعات الأسبوع: ميتا تصرف 0.525$ وإنفيديا 0.25$ قبل الكريسماس",
+ "fuentes": "المصادر: بيانات الشركات وملفات SEC، وجداول توزيع Invesco وiShares، وHargreaves Lansdown وdividendhistory وMarket Chameleon وDividend Vision.",
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "destacada": "ميتا وإنفيديا",
+   "linea1": "تصرفان توزيعاتهما هذا الأسبوع",
+   "foto": "META",
+   "lineas": [
+    "أوراكل تعلن توزيعها الجديد",
+    "ومواعيد صناديق المؤشرات"
+   ],
+   "voz": "توزيعات الأسبوع في وول ستريت: ميتا وإنفيديا تصرفان أرباحهما قبل عيد الميلاد."
+  },
+  {
+   "tipo": "pago",
+   "seccion": "semana",
+   "nombre": "ميتا",
+   "ticker": "META",
+   "foto": "META",
+   "monto": 0.525,
+   "tipo_div": "نقدي ربع سنوي",
+   "nota": "لأسهم الفئتين أ و ب",
+   "registro": "2026-12-14",
+   "pago": "2026-12-22",
+   "fuentes_dato": [
+    "Meta IR, nota del 3-dic-2026: 0,525 $, registro 14-dic, pago 22-dic",
+    "Briefs.co, 3-dic-2026: 0,525 $, registro 14-dic, pago 22-dic"
+   ],
+   "voz": "ميتا تصرف يوم الثلاثاء اثنين وخمسين سنتاً ونصف السنت للسهم، لمن كان يملك السهم في الرابع عشر من ديسمبر."
+  },
+  {
+   "tipo": "pago",
+   "seccion": "semana",
+   "nombre": "إنفيديا",
+   "ticker": "NVDA",
+   "foto": "NVDA",
+   "monto": 0.25,
+   "tipo_div": "نقدي ربع سنوي",
+   "nota": "أُعلن في 17 نوفمبر",
+   "registro": "2026-12-02",
+   "pago": "2026-12-23",
+   "fuentes_dato": [
+    "Hargreaves Lansdown: ex 2-dic-2026, pago 23-dic-2026, 0,25 $",
+    "dividendhistory.net: ex/registro 2-dic-2026, pago 23-dic-2026, 0,25 $, declarado 17-nov",
+    "Finbold, 29-nov-2026: 0,25 $, registro 2-dic, pago 23-dic"
+   ],
+   "voz": "وإنفيديا تصرف يوم الأربعاء خمسة وعشرين سنتاً للسهم، لمن كان يملكه في الثاني من ديسمبر."
+  },
+  {
+   "tipo": "pago",
+   "seccion": "nuevo",
+   "nombre": "أوراكل",
+   "ticker": "ORCL",
+   "foto": "ORCL",
+   "monto": 0.50,
+   "tipo_div": "نقدي ربع سنوي",
+   "nota": "أُعلن مع النتائج في 14 ديسمبر",
+   "registro": "2027-01-08",
+   "pago": "2027-01-25",
+   "fuentes_dato": [
+    "Oracle, nota de resultados 2T FY27 del 14-dic-2026: 0,50 $, registro 8-ene-2027, pago 25-ene-2027",
+    "Oracle 8-K SEC del 14-dic-2026 (Item 8.01): 0,50 $, registro 8-ene-2027, pago 25-ene-2027"
+   ],
+   "voz": "وأوراكل أعلنت توزيعاً جديداً بخمسين سنتاً للسهم، يُصرف في الخامس والعشرين من يناير."
+  },
+  {
+   "tipo": "lista",
+   "titulo": "صناديق المؤشرات هذا الأسبوع",
+   "subtitulo": "قيمة التوزيع تُعلن قرب الموعد",
+   "color": "#D4AF37",
+   "filas": [
+    {
+     "nombre": "صندوق ناسداك 100",
+     "ticker": "QQQ",
+     "ex": "2026-12-21",
+     "detalle": "تاريخ الاستحقاق: الاثنين 21 ديسمبر",
+     "fuentes_dato": [
+      "Dividend Vision (calendario de Invesco): ex 21-dic-2026",
+      "Market Chameleon: ex 21-dic-2026"
+     ]
+    }
+   ],
+   "voz": "ومن صناديق المؤشرات: تاريخ استحقاق صندوق ناسداك مئة يوم الاثنين."
+  },
+  {
+   "tipo": "lista",
+   "titulo": "صُرفت الأسبوع الماضي",
+   "color": "#22C55E",
+   "filas": [
+    {
+     "nombre": "ألفابت",
+     "ticker": "GOOGL",
+     "foto": "GOOGL",
+     "derecha": "$0.22",
+     "pago": "2026-12-14",
+     "fuentes_dato": [
+      "Hargreaves Lansdown",
+      "DivvyDiary"
+     ]
+    },
+    {
+     "nombre": "صندوق راسل 2000",
+     "ticker": "IWM",
+     "derecha": "$1.05",
+     "pago": "2026-12-18",
+     "fuentes_dato": [
+      "Dividend Vision: ex 15-dic, pago 18-dic-2026, 1,05418 $",
+      "Market Chameleon: ex 15-dic, pago 18-dic-2026, 1,0542 $"
+     ]
+    }
+   ],
+   "voz": "والأسبوع الماضي صرفت ألفابت توزيعها، وصندوق راسل ألفين دولاراً وخمسة سنتات للسهم."
+  },
+  {
+   "tipo": "cierre",
+   "voz": "تابع القناة لتوزيعات كل أسبوع. محتوى إعلامي، وليس توصية استثمارية."
+  }
+ ]
+}
