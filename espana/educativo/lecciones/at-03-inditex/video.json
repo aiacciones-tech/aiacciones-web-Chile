@@ -1,0 +1,309 @@
+{
+ "base": "at-03-inditex",
+ "capitulo_n": 3,
+ "simbolo": "BME:ITX",
+ "ticker": "ITX",
+ "nombre": "Inditex",
+ "tema": "El volumen",
+ "velas_n": 760,
+ "ultima_vela": "2026-12-18",
+ "publicacion": "2026-12-20",
+ "decimales": 2,
+ "escenas": [
+  {
+   "id": "intro",
+   "tipo": "portada",
+   "capitulo": "Introducción",
+   "sub": "Cuántas acciones cambian de manos: la participación detrás de cada movimiento",
+   "voz": "El volumen es el número de acciones que cambian de manos en una sesión, y sirve para medir cuánta participación hay detrás de un movimiento del precio. El viernes 18 de diciembre se negociaron 3,05 millones de acciones de Inditex, un 75 % más que la media de las 20 sesiones anteriores, en un día en que la acción subió un 1,58 %. Bienvenido al capítulo tres de «Análisis técnico, explicado fácil», la serie de AIAcciones España que cada domingo explica un concepto sobre el gráfico real de Inditex, la mayor empresa del IBEX 35. Hoy: qué es el volumen, cómo se compara con su media y qué puede confirmar y qué no. Es contenido educativo, no una recomendación de inversión."
+  },
+  {
+   "id": "que_es",
+   "tipo": "puntos",
+   "capitulo": "Qué es el volumen",
+   "kicker": "El concepto",
+   "titulo": "El volumen cuenta las acciones negociadas en cada sesión",
+   "puntos": [
+    [
+     "Se mide",
+     "En número de acciones (o en euros) negociadas en la sesión."
+    ],
+    [
+     "Dos partes",
+     "Cada acción que cambia de manos tiene a alguien que la entrega y a alguien que la recibe."
+    ],
+    [
+     "Se dibuja",
+     "Con barras bajo el precio, una por sesión; verdes si la vela sube y naranjas si baja."
+    ],
+    [
+     "Se compara",
+     "Con su media de 20 sesiones: así se ve si un día fue normal o excepcional."
+    ]
+   ],
+   "voz": "Empecemos por la definición. El volumen es el número de acciones que se negocian en una sesión. También se puede medir en euros, pero lo habitual es contarlo en acciones. Un detalle importante: cada acción que cambia de manos tiene a alguien que la entrega y a alguien que la recibe, así que el volumen no mide si entra o sale dinero, sino cuánta actividad hay. En el gráfico se dibuja con barras bajo el precio, una por sesión, en verde si la vela fue alcista y en naranja si fue bajista. Y como el volumen cambia mucho de un día a otro, se compara con su media, normalmente la de las últimas 20 sesiones."
+  },
+  {
+   "id": "como_leer",
+   "tipo": "puntos",
+   "kicker": "Cómo se lee",
+   "titulo": "Tres ideas para leer el volumen",
+   "puntos": [
+    [
+     "Volumen alto",
+     "Mucha participación: el movimiento de ese día tiene más respaldo."
+    ],
+    [
+     "Volumen bajo",
+     "Poca participación: los movimientos se consideran menos firmes."
+    ],
+    [
+     "Sin dirección",
+     "El volumen no dice hacia dónde va el precio: se lee siempre junto a él."
+    ]
+   ],
+   "colores": [
+    "#2FB7A3",
+    "#4C8DF0",
+    "#F2A541"
+   ],
+   "voz": "Para leerlo bastan tres ideas. La primera: un volumen muy por encima de su media indica mucha participación, y se considera que el movimiento de ese día tiene más respaldo, tanto si es una subida como si es una bajada. La segunda: con volumen bajo hay poca participación, y los movimientos se consideran menos firmes, porque pocos inversores han tomado parte en ellos. Y la tercera, la más importante: el volumen no tiene dirección. Un día de mucho volumen puede ser de subida, de bajada o casi sin cambios. Por eso se lee siempre junto al precio. Vamos a verlo con Inditex."
+  },
+  {
+   "tipo": "grafico",
+   "panel": "volumen",
+   "volumen_media": true,
+   "panel_alto": true,
+   "id": "ano_medio",
+   "capitulo": "Inditex: el volumen en año y medio",
+   "kicker": "Gráfico real",
+   "titulo": "Inditex: 1,97 millones de acciones al día de media en el último año",
+   "desde": "2025-06-02",
+   "nota": "Media de 20 sesiones, calculado",
+   "vol_marcas": [
+    {
+     "fecha": "2025-10-22",
+     "texto": "17,1 M"
+    },
+    {
+     "fecha": "2025-12-03",
+     "texto": "7,4 M"
+    }
+   ],
+   "voz": "Pasemos al gráfico real. Arriba, las velas diarias de Inditex desde junio de 2025. Abajo, el volumen de cada sesión, con su media de 20 sesiones en blanco. En el último año, Inditex negoció de media 1,97 millones de acciones al día. La mayoría de las barras se quedan cerca de su media, y de vez en cuando aparece una mucho más alta. En el último año, solo 12 sesiones superaron el doble de su media. Son esos días los que más información dan. Y un dato curioso: los días de subida y los de bajada tuvieron un volumen medio muy parecido, 2,04 y 1,92 millones. El volumen por sí solo no distingue unos de otros."
+  },
+  {
+   "tipo": "grafico",
+   "panel": "volumen",
+   "volumen_media": true,
+   "panel_alto": true,
+   "id": "caida",
+   "capitulo": "Volumen alto en una caída",
+   "kicker": "Volumen alto en una caída",
+   "titulo": "11 de diciembre de 2024: −6,5 % con más de tres veces el volumen medio",
+   "desde": "2024-11-01",
+   "hasta": "2025-01-17",
+   "ultimo": false,
+   "marcas": [
+    {
+     "fecha": "2024-12-11",
+     "tipo": "suelo",
+     "texto": "−6,54 %\n11 dic"
+    }
+   ],
+   "vol_marcas": [
+    {
+     "fecha": "2024-12-11",
+     "texto": "x3,5"
+    }
+   ],
+   "voz": "Veamos el volumen en un día concreto. El 11 de diciembre de 2024, Inditex presentó sus resultados de los nueve primeros meses y la acción cayó un 6,54 %, hasta 51,12 euros. Ese día se negociaron 7,23 millones de acciones, tres veces y media la media de las 20 sesiones anteriores. Al día siguiente, el volumen siguió alto, más del doble de lo normal, y el precio bajó otro 2,84 %. Es el caso típico: una caída con un volumen muy alto indica que mucha gente participó en ese movimiento. No fue un descenso de pocos títulos, sino uno con mucha actividad detrás."
+  },
+  {
+   "tipo": "grafico",
+   "panel": "volumen",
+   "volumen_media": true,
+   "panel_alto": true,
+   "id": "subida",
+   "kicker": "Volumen alto en una subida",
+   "titulo": "3 de diciembre de 2025: +8,9 % con 2,6 veces el volumen medio",
+   "desde": "2025-10-27",
+   "hasta": "2026-01-30",
+   "ultimo": false,
+   "marcas": [
+    {
+     "fecha": "2025-12-03",
+     "tipo": "techo",
+     "texto": "+8,86 %\n3 dic"
+    }
+   ],
+   "vol_marcas": [
+    {
+     "fecha": "2025-12-03",
+     "texto": "x2,6"
+    }
+   ],
+   "voz": "Ahora el caso contrario. El 3 de diciembre de 2025, también tras presentar sus resultados de nueve meses, Inditex subió un 8,86 %, de 49,07 a 53,42 euros. El volumen fue de 7,39 millones de acciones, 2,6 veces su media. Una subida con mucha participación. Fíjate en lo que pasó después: en las sesiones siguientes, el precio se mantuvo en ese nuevo nivel, y el volumen fue volviendo poco a poco a lo normal. Un salto con volumen alto seguido de calma es una imagen muy habitual tras una noticia importante."
+  },
+  {
+   "tipo": "grafico",
+   "panel": "volumen",
+   "volumen_media": true,
+   "panel_alto": true,
+   "id": "sin_direccion",
+   "capitulo": "El volumen no tiene dirección",
+   "kicker": "La limitación",
+   "titulo": "22 de octubre de 2025: el mayor volumen, con el precio casi plano",
+   "desde": "2025-09-01",
+   "hasta": "2025-11-28",
+   "ultimo": false,
+   "vol_marcas": [
+    {
+     "fecha": "2025-10-22",
+     "texto": "17,1 M (x6,9)"
+    },
+    {
+     "fecha": "2025-11-05",
+     "texto": "14,9 M"
+    }
+   ],
+   "voz": "Pero el volumen alto no siempre acompaña a un gran movimiento. El 22 de octubre de 2025 se negociaron 17,06 millones de acciones de Inditex, casi siete veces su media, el mayor volumen de todo este periodo. Y el precio apenas bajó un 0,84 %. El gráfico no dice por qué. Picos así pueden deberse a operaciones de grandes inversores, a cambios en la composición de los índices o a vencimientos de derivados. Por eso el volumen se interpreta siempre junto al precio, y con prudencia: un pico aislado sin movimiento no indica una dirección."
+  },
+  {
+   "id": "limites",
+   "tipo": "puntos",
+   "kicker": "Para recordar",
+   "titulo": "Lo que el volumen puede y no puede hacer",
+   "puntos": [
+    [
+     "Mide la participación",
+     "Cuántas acciones cambiaron de manos en cada sesión."
+    ],
+    [
+     "No tiene dirección",
+     "Un día de mucho volumen puede ser de subida, de bajada o plano."
+    ],
+    [
+     "Se compara",
+     "Con su media: un dato aislado de volumen dice poco."
+    ],
+    [
+     "Tiene calendario",
+     "Vencimientos y cambios de índices inflan el volumen sin noticia de la empresa."
+    ],
+    [
+     "Se combina",
+     "Con el precio, las medias o el RSI de los capítulos anteriores."
+    ]
+   ],
+   "voz": "Resumamos lo que el volumen puede y no puede hacer. Mide la participación: cuántas acciones cambiaron de manos. No tiene dirección: un día de mucho volumen puede ser de subida, de bajada o casi plano. Hay que compararlo con su media, porque un número aislado dice poco. Tiene su propio calendario, con días de vencimientos o de cambios en los índices que lo inflan sin noticias de la empresa. Y se combina con el precio y con las herramientas de los capítulos anteriores, como las medias móviles y el RSI."
+  },
+  {
+   "tipo": "grafico",
+   "panel": "volumen",
+   "volumen_media": true,
+   "panel_alto": true,
+   "id": "ahora",
+   "capitulo": "La situación actual",
+   "kicker": "Situación actual, como condiciones",
+   "titulo": "Inditex hoy: tres sesiones seguidas con volumen por encima de su media",
+   "desde": "2026-08-03",
+   "nota": "Datos, no señales",
+   "marcas": [
+    {
+     "fecha": "2026-11-16",
+     "tipo": "techo",
+     "texto": "Máximo 60,80\n16 nov"
+    }
+   ],
+   "vol_marcas": [
+    {
+     "fecha": "2026-09-18",
+     "texto": "x3,3"
+    },
+    {
+     "fecha": "2026-12-18",
+     "texto": "x1,75"
+    }
+   ],
+   "voz": "¿Y cómo está Inditex ahora? Esta semana, el volumen subió por encima de su media tres sesiones seguidas. El miércoles 16 de diciembre se negociaron 2,61 millones de acciones, con una bajada del 0,86 %. Y el viernes 18, 3,05 millones, con una subida del 1,58 %, hasta 59,16 euros. Ese viernes fue el tercero de diciembre, día de vencimiento trimestral de derivados, cuando el volumen suele subir en toda la bolsa. Pasó lo mismo el 18 de septiembre, con 3,3 veces el volumen medio. Lo planteamos como condiciones, no como previsión. Si el precio superara el máximo de 60,80 euros del 16 de noviembre con un volumen claramente por encima de su media, sería un movimiento con participación. Si lo hiciera con volumen bajo, la lectura sería más débil. Y una caída con volumen alto pesaría más que una con poco volumen."
+  },
+  {
+   "id": "fin",
+   "tipo": "fin",
+   "capitulo": "Resumen",
+   "claves": [
+    "Volumen: acciones negociadas en cada sesión",
+    "Se compara con su media de 20 sesiones",
+    "Volumen alto: más participación en el movimiento",
+    "No tiene dirección: se lee junto al precio"
+   ],
+   "siguiente": "los soportes y las resistencias",
+   "voz": "En resumen: el volumen es el número de acciones que cambian de manos en cada sesión. Se compara con su media de 20 sesiones, y un movimiento con mucho volumen tiene más participación detrás. Pero el volumen no tiene dirección, así que siempre se lee junto al precio. El próximo domingo, en el capítulo cuatro, explicamos los soportes y las resistencias, también sobre el gráfico de Inditex. Esto es contenido educativo: no es una recomendación de inversión."
+  }
+ ],
+ "short": [
+  {
+   "id": "s_titulo",
+   "tipo": "titulo",
+   "pregunta": "¿Qué dice el volumen?",
+   "voz": "El 3 de diciembre de 2025, Inditex subió casi un 9 % con 2,6 veces su volumen habitual. ¿Qué es el volumen y qué dice de un movimiento? Te lo explicamos en un minuto."
+  },
+  {
+   "id": "s_subida",
+   "tipo": "grafico",
+   "grafico": "subida",
+   "titulo": "+8,9 % con 2,6 veces su volumen",
+   "voz": "El volumen es el número de acciones que cambian de manos en una sesión. Se compara con su media de 20 sesiones: un movimiento con mucho volumen tiene más participación detrás. Pero no tiene dirección: se lee junto al precio."
+  },
+  {
+   "id": "s_ahora",
+   "tipo": "grafico",
+   "grafico": "ahora",
+   "titulo": "Hoy: 3,05 millones de acciones",
+   "voz": "El viernes 18 de diciembre, Inditex negoció 3,05 millones de acciones, un 75 % más que su media, y cerró en 59,16 euros. Son datos, no señales."
+  },
+  {
+   "id": "s_fin",
+   "tipo": "fin",
+   "voz": "El capítulo completo, en nuestro canal. Contenido educativo, no es una recomendación."
+  }
+ ],
+ "info": {
+  "titulo": "El volumen: Inditex subió un 8,9 % con 2,6 veces su volumen | Análisis técnico fácil, cap. 3",
+  "titulo_short": "¿Qué dice el volumen? Explicado con Inditex en 1 minuto #Shorts",
+  "resumen": "Capítulo 3 de «Análisis técnico, explicado fácil», la serie semanal de AIAcciones España: qué es el volumen, cómo se compara con su media de 20 sesiones, qué indica un volumen alto en una caída o en una subida y por qué el volumen no tiene dirección. Todo sobre el gráfico real de Inditex (ITX), la mayor empresa del IBEX 35, con velas diarias hasta el cierre del 18 de diciembre de 2026.",
+  "fuentes": "TradingView (velas y volumen diarios de Inditex, BME:ITX, hasta el cierre del 18 de diciembre de 2026); media de volumen de 20 sesiones: calculado. Fechas de resultados: Infobae/EFE (11-dic-2024, https://www.infobae.com/espana/agencias/2024/12/11/inditex-cae-un-65-en-bolsa-tras-presentar-resultados-su-mayor-descenso-desde-2022/) y FashionUnited (3-dic-2025, https://fashionunited.es/noticias/empresas/las-acciones-de-inditex-vuelan-en-bolsa-con-una-subida-de-mas-del-8-por-ciento/2025120347795)",
+  "hashtags": "#AnálisisTécnico #Volumen #Inditex #IBEX35 #Bolsa #AprenderBolsa",
+  "hashtags_short": "#AnálisisTécnico #Volumen #Inditex #IBEX35 #Shorts",
+  "tags": [
+   "volumen",
+   "volumen en bolsa",
+   "media de volumen",
+   "análisis técnico",
+   "aprender bolsa",
+   "Inditex",
+   "ITX",
+   "IBEX 35",
+   "bolsa española"
+  ],
+  "x": "Análisis técnico, explicado fácil | Cap. 3: el volumen\nInditex: −6,5 % el 11-dic-2024 con 3,5 veces su volumen medio; +8,9 % el 3-dic-2025 con 2,6 veces. El volumen no tiene dirección.",
+  "tiktok": "El volumen en 1 minuto, con el gráfico real de Inditex: qué es, cómo se compara con su media de 20 sesiones y por qué un día de mucho volumen no dice hacia dónde va el precio. Datos, no señales.",
+  "linkedin": {
+   "datos": [
+    "11-dic-2024: Inditex cayó un 6,54 % tras sus resultados de nueve meses, con 7,23 millones de acciones, 3,5 veces la media de las 20 sesiones anteriores.",
+    "3-dic-2025: subió un 8,86 % tras los mismos resultados del año siguiente, con 7,39 millones, 2,6 veces su media; después, el precio se mantuvo y el volumen volvió a lo normal.",
+    "22-oct-2025: 17,06 millones de acciones (casi 7 veces la media), el mayor volumen del periodo, con el precio casi sin cambios (−0,84 %).",
+    "Último año: 1,97 millones de acciones al día de media; los días de subida y de bajada tuvieron un volumen casi igual (2,04 y 1,92 millones)."
+   ],
+   "conclusion": "El volumen mide la participación detrás de un movimiento, pero no su dirección: siempre se lee junto al precio y comparado con su media."
+  },
+  "titulo_b": "¿Qué es el volumen en bolsa? Explicado con el gráfico real de Inditex"
+ },
+ "miniatura": {
+  "etiqueta": "ANÁLISIS TÉCNICO, EXPLICADO FÁCIL · CAP. 3",
+  "titulo": "El volumen",
+  "sub": "Qué confirma y qué no, con el gráfico real de Inditex",
+  "grafico": "ano_medio"
+ }
+}

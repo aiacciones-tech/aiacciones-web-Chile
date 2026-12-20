@@ -55,7 +55,8 @@ def s_grafico(e, t):
     T(f, XL, 0.815, "\n".join(partir(e["titulo"], 30)), FG, 44, "bold", alpha=a, linespacing=1.1, va="top")
     T(f, XL, 0.715, f"{VJ['nombre']} ({VJ['ticker']}) · velas diarias · {SER.get('fuente', 'TradingView')}", MUTED, 24)
     J = [j for j, d in enumerate(FECHAS) if g.get("desde", "0") <= d <= g.get("hasta", VJ["ultima_vela"])]; n = len(J); V = [VELAS[j] for j in J]
-    RSI_P = g.get("panel") == "rsi"   # panel del RSI bajo el precio (capítulo del RSI)
+    VOL_P = g.get("panel") == "volumen" and g.get("panel_alto")   # panel del volumen bajo el precio (capítulo del volumen)
+    RSI_P = g.get("panel") == "rsi" or VOL_P   # panel del RSI (o del volumen) bajo el precio
     ax = f.add_axes([0.08, 0.53, 0.80, 0.16] if RSI_P else [0.08, 0.38, 0.80, 0.31]); clean(ax)
     o = np.array([v["o"] for v in V]); hi = np.array([v["h"] for v in V]); lo = np.array([v["l"] for v in V]); c = np.array([v["c"] for v in V])
     up = c >= o; xs = np.arange(n); rev = max(2, int(n * ease(t * 1.3)))
@@ -85,7 +86,12 @@ def s_grafico(e, t):
         d = dt.date.fromisoformat(FECHAS[j])
         if d.month != prev: tk.append((k, MESES[d.month - 1] + (f"\n{d.year}" if d.month == 1 or not tk else ""))); prev = d.month
     step = max(1, len(tk) // 5); ax.set_xticks([p[0] for p in tk[::step]], [p[1] for p in tk[::step]] if not RSI_P else [])
-    if RSI_P:
+    if VOL_P:
+        vv = IND["vol"][J] / 1e6; av = f.add_axes([0.08, 0.37, 0.80, 0.14]); clean(av); av.set_xlim(ax.get_xlim()); av.set_ylim(0, vv.max() * 1.15)
+        av.bar(xs[:rev], vv[:rev], color=cc_[:rev], width=0.7, alpha=0.6); av.plot(xs[:rev], IND["vol_m20"][J][:rev] / 1e6, color=FG, lw=2.5)
+        av.set_yticks([]); av.set_xticks([p[0] for p in tk[::step]], [p[1] for p in tk[::step]]); av.tick_params(labelsize=22)
+        T(f, XL, 0.515, "Volumen y su media de 20 sesiones" + (f" · último: {num(vv[-1], 2)} M" if g.get("ultimo", True) else ""), ACC2, 24, "bold")
+    elif RSI_P:
         r = IND["rsi"][J]; av = f.add_axes([0.08, 0.37, 0.80, 0.14]); clean(av); av.set_xlim(ax.get_xlim()); av.set_ylim(0, 100)
         av.axhspan(70, 100, color=NEG, alpha=0.12, lw=0); av.axhspan(0, 30, color=ACC, alpha=0.12, lw=0)
         for lv in (30, 70): av.axhline(lv, color=MUTED, lw=1.2, ls="--")
