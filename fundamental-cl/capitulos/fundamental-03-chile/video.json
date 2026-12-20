@@ -1,0 +1,10 @@
+{
+ "base": "fundamental-03-chile",
+ "capitulo_n": 3,
+ "simbolo": "BCS:CHILE",
+ "simbolos_extra": ["BCS:BSANTANDER", "BCS:BCI", "BCS:ITAUCL"],
+ "documentos": [
+  {"id": "fmr-3q26", "url": "https://www.sec.gov/Archives/edgar/data/1161125/000121390026114044/ea030987901ex99-1.htm"}
+ ],
+ "escenas": []
+}
