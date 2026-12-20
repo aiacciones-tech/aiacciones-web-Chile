@@ -51,12 +51,6 @@ Suscríbete para los dividendos de cada semana: https://www.youtube.com/@aiaccio
 
 Contenido informativo, no es recomendación de inversión.
 
-## TikTok
-💰 Dividendos de esta semana en la bolsa chilena: Lipigas paga $170 el lunes y Quiñenco $60 el miércoles. Ya anunciados: SAAM, Concha y Toro y, en enero, Enel Generación y Enel Américas.
-Calendario completo: aiacciones.cl/calendario · Más en YouTube: youtube.com/@aiaccioneschile
-Contenido informativo, no es recomendación de inversión.
-#dividendos #acciones #IPSA #BolsaDeSantiago #inversiones #finanzaspersonales #chile
-
 ## Instagram Reels
 💰 Dividendos de la semana · 21 al 25 de diciembre
 
