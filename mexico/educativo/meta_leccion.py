@@ -58,7 +58,7 @@ x = f"{I['x']}\n\n▶️ {{youtube}}\n\nEducativo, no es recomendación."
 assert largo_x(x) <= 280, largo_x(x)
 open(f"{D}/post-x-{BASE}.txt", "w").write(x)
 MIN = max(1, round(T_["_total"] / 60))
-tg = (f"📚 {SERIE} | Capítulo {N}: {VJ['tema']} (con el gráfico de {VJ['nombre']})\n\n{I['resumen']}\n\n" + "\n".join("• " + c for c in fin["claves"]) +
+tg = (f"📚 {SERIE} | Capítulo {N}: {VJ['tema']} ({'con el gráfico' if VJ.get('tipo', 'tecnico') == 'tecnico' else 'con los números reales'} de {VJ['nombre']})\n\n{I['resumen']}\n\n" + "\n".join("• " + c for c in fin["claves"]) +
       ("\n\n💬 Déjanos tu comentario en el vídeo y 🔔 suscríbete al canal." if CTA else "") +
       f"\n\n▶️ Capítulo completo ({MIN} min): {{youtube}}\n\nContenido educativo, no es una recomendación de inversión. "
       f"AI Acciones México no tiene posiciones en {VJ['nombre']}. Presenta Mateo, presentador con IA.\n\n{I['hashtags']}")
