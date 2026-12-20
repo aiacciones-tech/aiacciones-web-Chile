@@ -31,13 +31,16 @@ cp $B/short-bolsa-$F-SA.mp4 $CS/video.mp4; cp $B/meta-short-$F-SA.json $CS/meta.
 git add cola-sa; git commit -qm "Cola Arabia Saudita: video diario de la bolsa $F (video y Short)"
 for i in 1 2 3 4; do git pull -q --rebase origin youtube-cola 2>/dev/null; git push -q origin HEAD:youtube-cola 2>/dev/null && break; sleep $((2**i)); done
 # Los posts van en un segundo push, cuando el video ya está en la rama (Buffer toma el video del Short desde GitHub).
-cp $B/post-x-$F-SA.txt $C/post-x.txt; cp $B/post-threads-$F-SA.txt $C/post-threads.txt; cp $B/post-facebook-$F-SA.txt $C/post-facebook.txt
+cp $B/post-x-$F-SA.txt $C/post-x.txt; cp $B/post-threads-$F-SA.txt $C/post-threads.txt
+# Facebook y TikTok están bloqueados y desconectados en Buffer (Daniel, 19-dic-2026): se marcan como omitidos para que buffer.py no los mande.
+echo '{"omitido": "Página de Facebook bloqueada y desconectada en Buffer (19-dic-2026)"}' > $C/buffer-facebook.json
 cp $B/post-telegram-$F-SA.txt $C/post-telegram.txt
 # LinkedIn (Daniel, 8-nov-2026): el Short como video nativo -> post-linkedin.txt en la carpeta -short (buffer.py lo sube con el video.mp4).
 # En cola-sa, Facebook usaría post-linkedin.txt como texto alterno; en la carpeta -short se marca como hecho para que no se duplique.
 cp $B/post-linkedin-$F-SA.txt $CS/post-linkedin.txt
 echo '{"omitido": "Facebook va en la carpeta del video largo (post-facebook.txt)"}' > $CS/buffer-facebook.json
-cp $B/post-tiktok-$F-SA.txt $CS/post-tiktok.txt; cp $B/post-instagram-$F-SA.txt $CS/post-instagram.txt
+echo '{"omitido": "Cuenta de TikTok bloqueada y desconectada en Buffer (19-dic-2026)"}' > $CS/buffer-tiktok.json
+cp $B/post-instagram-$F-SA.txt $CS/post-instagram.txt
 git add cola-sa; git diff --cached --quiet || git commit -qm "Cola Arabia Saudita: posts del video diario $F"
 for i in 1 2 3 4; do git pull -q --rebase origin youtube-cola 2>/dev/null; git push -q origin HEAD:youtube-cola 2>/dev/null && break; sleep $((2**i)); done
 for i in $(seq 80); do git pull -q origin youtube-cola 2>/dev/null; [ -f $C/resultado.json ] && [ -f $CS/resultado.json ] && break; sleep 15; done
