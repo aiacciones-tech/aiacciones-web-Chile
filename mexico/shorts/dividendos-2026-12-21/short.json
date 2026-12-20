@@ -1,0 +1,113 @@
+{
+ "plantilla": "dividendos",
+ "formato": "short",
+ "semana": "21 al 25 de diciembre de 2026",
+ "rango": "21-25 DIC",
+ "out": "short.mp4",
+ "voz": "es-MX-JorgeNeural",
+ "rate": "+5%",
+ "fuente": "Montos y fechas: avisos de las emisoras a la BMV, Investing.com\nMéxico, dividendosmx.com y prensa financiera (20-dic-2026).",
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "frase": "Esta semana paga",
+   "top": "ASUR",
+   "n_mas": 1,
+   "foto": "ASUR",
+   "voz": "Soy Mateo, presentador con IA de AI Acciones México. En la semana de Navidad paga dividendos ASUR… y una empresa más de la Bolsa Mexicana."
+  },
+  {
+   "tipo": "pago",
+   "dia": "miércoles 23",
+   "nombre": "ASUR",
+   "ticker": "ASUR B · IPC",
+   "foto": "ASUR",
+   "montos": [
+    {
+     "lab": "Extraordinario · 2.ª parte",
+     "v": "$10.00"
+    }
+   ],
+   "nota": "Operador del aeropuerto de Cancún",
+   "limite": "lun 21 dic",
+   "pago": "mié 23 dic",
+   "src": "Investing.com México (3-dic), El Cronista, dividendosmx.com",
+   "voz": "El miércoles paga ASUR, el operador del aeropuerto de Cancún: diez pesos por acción, la segunda mitad de su dividendo extraordinario. Hay que tener la acción al cierre del lunes veintiuno."
+  },
+  {
+   "tipo": "pago",
+   "dia": "miércoles 23",
+   "nombre": "Genomma Lab",
+   "ticker": "LAB B · IPC",
+   "montos": [
+    {
+     "lab": "Pago número 18",
+     "v": "$0.20"
+    }
+   ],
+   "nota": "200 millones de pesos en total",
+   "limite": "lun 21 dic",
+   "pago": "mié 23 dic",
+   "src": "aviso a la BMV (14-dic), TipRanks, Futu",
+   "voz": "El mismo día paga Genomma Lab: veinte centavos por acción, su pago de dividendos número dieciocho, con las mismas fechas."
+  },
+  {
+   "tipo": "lista",
+   "titulo": "Ya pagaron",
+   "sub": "Semana del 14 al 18 de diciembre",
+   "items": [
+    {
+     "nombre": "Cemex",
+     "det": "3.ª exhibición · pagó el mié 16 dic",
+     "monto": "US$0.003117",
+     "foto": "CEMEX"
+    },
+    {
+     "nombre": "Grupo Carso",
+     "det": "GCARSO A1 · pagó el vie 18 dic",
+     "monto": "$0.75",
+     "foto": "GCARSO"
+    },
+    {
+     "nombre": "Chedraui",
+     "det": "CHDRAUI B · pagó el vie 18 dic",
+     "monto": "$0.6497",
+     "foto": "CHDRAUI"
+    }
+   ],
+   "src": "aviso de Cemex a la BMV, Investing.com México, dividendosmx",
+   "voz": "La semana pasada pagaron Cemex, en dólares; Grupo Carso, setenta y cinco centavos, y Chedraui, casi sesenta y cinco centavos por acción."
+  },
+  {
+   "tipo": "fin",
+   "voz": "El viernes veinticinco la Bolsa cierra por Navidad. Son datos, no recomendación. Sigue el canal para ver los dividendos de cada semana."
+  }
+ ],
+ "youtube": {
+  "privacy": "public",
+  "title": "Dividendos de la semana en la Bolsa Mexicana: ASUR paga $10 por acción (21-25 dic) #Shorts",
+  "description": "Dividendos de la Bolsa Mexicana, semana del 21 al 25 de diciembre de 2026:\n\nEsta semana pagan\n• ASUR (ASUR B): $10.00 por acción, segunda exhibición de su dividendo extraordinario de $20.00. Excupón el martes 22 (hay que tener la acción al cierre del lunes 21); pago el miércoles 23.\n• Genomma Lab (LAB B): $0.20 por acción, su décimo octavo pago de dividendos (200 millones de pesos en total). Excupón el martes 22; pago el miércoles 23.\n\nYa pagaron (semana del 14 al 18 de diciembre)\n• Cemex (CEMEX CPO): 3.ª exhibición, US$0.003117 por CPO (estimado, pagado en pesos), el 16 de diciembre.\n• Grupo Carso (GCARSO A1): $0.75 por acción, el 18 de diciembre.\n• Chedraui (CHDRAUI B): $0.6497 por acción, el 18 de diciembre.\n\nEl viernes 25 de diciembre la Bolsa Mexicana no opera por Navidad.\n\nMontos brutos por acción. Solo incluimos datos que coinciden en al menos dos fuentes: avisos de las emisoras a la BMV, Investing.com México, El Cronista, TipRanks, Futu, dividendosmx.com e ingresopasivo.mx.\n\nFotos (Wikimedia Commons, licencias libres; Genomma Lab sin foto libre disponible):\n• ASUR: «Cancún International Airport 2024a.jpg», Antony-22, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Canc%C3%BAn_International_Airport_2024a.jpg\n• CEMEX: «Cemex Cement Conveyor Truck.jpg», Dan Davison, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Cemex_Cement_Conveyor_Truck.jpg\n• GCARSO: «Sanborns Plaza Río Tijuana, Paseo de los Héroes 10130, 22010 Tijuana, Baja California.jpg», Keizers, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Sanborns_Plaza_R%C3%ADo_Tijuana,_Paseo_de_los_H%C3%A9roes_10130,_22010_Tijuana,_Baja_California.jpg\n• CHDRAUI: «Super Chedraui Isla Mujeres.jpg», Larry D. Moore, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Super_Chedraui_Isla_Mujeres.jpg\n\n🔧 Herramientas que usamos para seguir el mercado (enlace de afiliado: si te registras, el canal puede recibir una comisión sin costo para ti): https://aiacciones.es/mexico/?utm_source=youtube&utm_medium=descripcion&utm_campaign=herramientas\n\nPresenta Mateo, el presentador virtual de AI Acciones México: es una inteligencia artificial; su voz es sintética y los datos se revisan con las fuentes.\n\nSon datos, no recomendación de inversión. AI Acciones México no tiene posiciones en las empresas mencionadas.\n\n#Dividendos #BolsaMexicana #BMV #ASUR #Shorts",
+  "tags": [
+   "dividendos",
+   "dividendos México",
+   "Bolsa Mexicana de Valores",
+   "BMV",
+   "ASUR",
+   "Genomma Lab",
+   "Cemex",
+   "acciones mexicanas",
+   "AI Acciones México"
+  ]
+ },
+ "redes": {
+  "facebook": "Dividendos de la Bolsa Mexicana, semana del 21 al 25 de diciembre 💰\n\n• ASUR: $10.00 por acción (2.ª parte de su extraordinario) · pago mié 23\n• Genomma Lab: $0.20 por acción · pago mié 23\n\nYa pagaron: Cemex (US$0.003117 por CPO), Grupo Carso ($0.75) y Chedraui ($0.6497).\nEl viernes 25 la Bolsa no opera por Navidad.\n\nPresenta Mateo, presentador virtual con IA. Son datos, no recomendación.\n\n#Dividendos #BolsaMexicana #BMV #ASUR #GenommaLab",
+  "instagram": "Dividendos de la Bolsa Mexicana, semana del 21 al 25 de diciembre 💰\n\n• ASUR: $10.00 por acción (2.ª parte de su extraordinario) · pago mié 23\n• Genomma Lab: $0.20 por acción · pago mié 23\n\nYa pagaron: Cemex (US$0.003117 por CPO), Grupo Carso ($0.75) y Chedraui ($0.6497).\nEl viernes 25 la Bolsa no opera por Navidad.\n\nPresenta Mateo, presentador virtual con IA. Son datos, no recomendación.\n\n#Dividendos #BolsaMexicana #BMV #ASUR #GenommaLab\n\nShort en YouTube: @aiaccionesmexico (enlace en el perfil)",
+  "threads": "Dividendos de la Bolsa Mexicana, semana del 21 al 25 de diciembre 💰\n\n• ASUR: $10.00 por acción, pago el mié 23\n• Genomma Lab: $0.20 por acción, pago el mié 23\n\nYa pagaron: Cemex, Grupo Carso y Chedraui.\n\nPresenta Mateo, presentador con IA. Son datos, no recomendación.",
+  "telegram": "Dividendos de la Bolsa Mexicana, semana del 21 al 25 de diciembre 💰\n\n• ASUR: $10.00 por acción (2.ª parte de su extraordinario) · pago mié 23\n• Genomma Lab: $0.20 por acción · pago mié 23\n\nYa pagaron: Cemex (US$0.003117 por CPO), Grupo Carso ($0.75) y Chedraui ($0.6497).\nEl viernes 25 la Bolsa no opera por Navidad.\n\n▶️ {youtube}\n\nPresenta Mateo, presentador virtual con IA. Son datos, no recomendación."
+ },
+ "verificacion": {
+  "ASUR": "$10.00, 2.ª exhibición del extraordinario de $20 (pago a partir del 23-dic): El Cronista 21-ago-2026; Investing.com México 3-dic (ex 22, pago 23); dividendosmx; ingresopasivo.",
+  "LAB": "$0.20, 18.º pago, pago 23-dic: aviso a la BMV 14-dic (eventemi_1611834); TipRanks; Futu/moomoo ex 22-dic. Sin foto libre en Wikimedia (búsqueda 20-dic).",
+  "fuera": "FMX del calendario = FIBRAeMX (FIBRA). Gruma ($1.44, 8-ene) y FEMSA ($0.99, 14-ene): solo dividendosmx. Cemex 4.ª exhibición (3-mar-27): sin monto por CPO."
+ }
+}

@@ -25,7 +25,7 @@ de la semana que empieza. Si esa semana no paga ninguna acción, **no se publica
 - Clave `"foto"` (clave de `mexico/fotos/fotos.json`) en el gancho, en cada `pago` y en cada fila de las listas.
 - Solo Wikimedia Commons con licencia libre (CC0, dominio público, CC BY, CC BY-SA) y con crédito: en pantalla (`fotos_mx.credito`) y en la
   descripción (`fotos_mx.creditos_descripcion`). Sin foto libre y clara de la empresa, la escena va sin foto.
-- Para añadir empresas: `bash fotos-cl/pedir.sh buscar mx-<id> <pedido.json> <scratch>/c` con `{"buscar": {"CLAVE": ["consulta", ...]}}`,
+- Para añadir empresas (usa el `fotos-cl/pedir.sh` de main: el resultado sale en la rama `fotos-cl-res-<id>`): `bash fotos-cl/pedir.sh buscar mx-<id> <pedido.json> <scratch>/c` con `{"buscar": {"CLAVE": ["consulta", ...]}}`,
   mira las miniaturas, y `bash fotos-cl/pedir.sh bajar mx-<id>b <pedido.json> <scratch>/b` con `{"bajar": {"CLAVE": "File:...jpg"}}`.
   Copia el jpg a `mexico/fotos/img/<clave>.jpg` y añade la entrada a `fotos.json` con los datos de `creditos.json` (`y` = encuadre vertical).
   (Se usa el workflow `fotos-chile.yml` solo como buscador de Wikimedia; no toca nada de Chile.)
