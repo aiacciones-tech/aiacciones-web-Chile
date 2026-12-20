@@ -1,0 +1,67 @@
+{
+ "base": "at-03-inditex",
+ "capitulo_n": 3,
+ "simbolo": "BME:ITX",
+ "ticker": "ITX",
+ "nombre": "Inditex",
+ "tema": "El volumen",
+ "velas_n": 760,
+ "ultima_vela": "2026-12-18",
+ "publicacion": "2026-12-20",
+ "decimales": 2,
+ "escenas": [
+  {
+   "id": "intro",
+   "tipo": "portada",
+   "capitulo": "Introducción",
+   "sub": "El volumen",
+   "voz": "El volumen."
+  }
+ ],
+ "short": [
+  {
+   "id": "s_fin",
+   "tipo": "fin",
+   "voz": "El volumen."
+  }
+ ],
+ "info": {
+  "titulo": "El RSI: en sobrecompra 6 veces y Inditex siguió subiendo un 14 % | Análisis técnico fácil, cap. 2",
+  "titulo_short": "¿Sobrecompra significa que va a caer? El RSI con Inditex en 1 minuto #Shorts",
+  "resumen": "Capítulo 2 de «Análisis técnico, explicado fácil», la serie semanal de AIAcciones España: qué es el RSI (índice de fuerza relativa), cómo se calcula, qué significan la sobrecompra (70) y la sobreventa (30), la línea de 50 y las divergencias, y por qué la sobrecompra no es una señal de caída. Todo sobre el gráfico real de Inditex (ITX), la mayor empresa del IBEX 35, con velas diarias hasta el cierre del 11 de diciembre de 2026.",
+  "fuentes": "TradingView (velas diarias de Inditex, BME:ITX, hasta el cierre del 11 de diciembre de 2026); RSI de 14 sesiones: calculado",
+  "hashtags": "#AnálisisTécnico #RSI #Inditex #IBEX35 #Bolsa #AprenderBolsa",
+  "hashtags_short": "#AnálisisTécnico #RSI #Inditex #IBEX35 #Shorts",
+  "tags": [
+   "RSI",
+   "índice de fuerza relativa",
+   "sobrecompra",
+   "sobreventa",
+   "divergencia RSI",
+   "análisis técnico",
+   "aprender bolsa",
+   "Inditex",
+   "ITX",
+   "IBEX 35",
+   "bolsa española"
+  ],
+  "x": "Análisis técnico, explicado fácil | Cap. 2: el RSI\nEn 2024 el RSI de Inditex pasó de 70 seis veces y el precio subió un 14 %. Sobrecompra no es señal de caída. Hoy: RSI 50,4.",
+  "tiktok": "El RSI en 1 minuto, con el gráfico real de Inditex: qué son la sobrecompra y la sobreventa, por qué en 2024 el RSI pasó de 70 seis veces mientras el precio subía un 14 % y dónde está hoy. Condiciones, no previsiones.",
+  "linkedin": {
+   "datos": [
+    "Entre el 20-ago y el 17-oct-2024, el RSI de Inditex superó 70 (sobrecompra) en seis ocasiones, y el precio pasó de 48,14 € a 54,96 € (+14 %).",
+    "Del 18-feb al 13-mar-2025, de la sobrecompra (RSI 74,2, 55,58 €) a la sobreventa (RSI 21,5, 44,61 €): casi un 20 % de caída en menos de un mes.",
+    "Divergencia alcista en abril de 2025: el precio marcó un mínimo más bajo (42,48 €) y el RSI uno más alto (24 frente a 21,5); aun así, el 4-ago llegó un nuevo mínimo de 40,80 €.",
+    "Al cierre del 11-dic-2026: 58,64 € y RSI de 50,4, en zona neutral; en el último año, casi el 96 % de las sesiones cerró con el RSI entre 30 y 70."
+   ],
+   "conclusion": "El RSI mide la fuerza de las subidas frente a las bajadas; no predice. La sobrecompra describe subidas fuertes, no su final, y por eso se lee junto a otras herramientas."
+  },
+  "titulo_b": "¿Qué es el RSI? Sobrecompra y sobreventa con el gráfico real de Inditex"
+ },
+ "miniatura": {
+  "etiqueta": "ANÁLISIS TÉCNICO, EXPLICADO FÁCIL · CAP. 2",
+  "titulo": "El RSI",
+  "sub": "Sobrecompra y sobreventa, con el gráfico real de Inditex",
+  "grafico": "tres_anos"
+ }
+}
