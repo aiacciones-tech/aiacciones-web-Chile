@@ -1,0 +1,431 @@
+1
+00:00:00,250 --> 00:00:05,091
+Bienvenido al capítulo tres de Análisis fundamental en simple, la serie de AIAcciones Chile.
+
+2
+00:00:05,265 --> 00:00:10,110
+Ya vimos cómo leer un estado de resultados, con SQM, y los márgenes, con CCU.
+
+3
+00:00:10,284 --> 00:00:13,957
+Hoy unimos la utilidad con el precio de la acción: la razón precio utilidad,
+
+4
+00:00:13,977 --> 00:00:15,641
+que en inglés se llama PER o P E.
+
+5
+00:00:15,815 --> 00:00:17,664
+Nuestro ejemplo es el Banco de Chile,
+
+6
+00:00:17,684 --> 00:00:20,659
+con su reporte del tercer trimestre de dos mil veintiséis y
+
+7
+00:00:20,679 --> 00:00:23,014
+el precio de la acción del dieciocho de diciembre.
+
+8
+00:00:23,188 --> 00:00:26,200
+El Banco de Chile es solo un ejemplo para explicar el concepto:
+
+9
+00:00:26,220 --> 00:00:29,344
+esto es contenido educativo y no una recomendación de inversión.
+
+10
+00:00:30,180 --> 00:00:31,853
+El P U compara dos cosas:
+
+11
+00:00:31,873 --> 00:00:33,913
+el precio de una acción y la utilidad que
+
+12
+00:00:33,933 --> 00:00:35,856
+le corresponde a esa acción en un año.
+
+13
+00:00:36,030 --> 00:00:40,157
+Se calcula dividiendo el precio por la utilidad por acción de los últimos doce meses,
+
+14
+00:00:40,178 --> 00:00:41,412
+y se lee en veces.
+
+15
+00:00:41,586 --> 00:00:43,992
+Un P U de quince veces significa que el precio
+
+16
+00:00:44,012 --> 00:00:46,234
+equivale a quince años de la utilidad actual,
+
+17
+00:00:46,254 --> 00:00:47,994
+si esa utilidad no cambiara.
+
+18
+00:00:48,168 --> 00:00:51,338
+Es la forma más común de poner en contexto el precio de una acción:
+
+19
+00:00:51,358 --> 00:00:54,673
+no dice si es alto o bajo por sí solo, pero permite comparar.
+
+20
+00:00:55,520 --> 00:00:57,518
+Paso uno: la utilidad por acción.
+
+21
+00:00:57,692 --> 00:01:00,115
+Se usan los últimos doce meses informados.
+
+22
+00:01:00,289 --> 00:01:03,557
+Para el Banco de Chile son el cuarto trimestre de dos mil veinticinco,
+
+23
+00:01:03,577 --> 00:01:07,245
+con doscientos sesenta y cinco mil quinientos treinta y siete millones de pesos,
+
+24
+00:01:07,265 --> 00:01:09,873
+más los primeros nueve meses de dos mil veintiséis,
+
+25
+00:01:09,893 --> 00:01:13,152
+con novecientos cuarenta y seis mil novecientos veintinueve millones.
+
+26
+00:01:13,326 --> 00:01:16,487
+En total, un billón doscientos doce mil millones de pesos.
+
+27
+00:01:16,661 --> 00:01:19,699
+El banco tiene ciento un mil diecisiete millones de acciones.
+
+28
+00:01:19,873 --> 00:01:23,963
+Al dividir, la utilidad por acción de doce meses es de doce pesos exactos.
+
+29
+00:01:24,820 --> 00:01:26,346
+Paso dos: el precio.
+
+30
+00:01:26,520 --> 00:01:29,780
+El viernes dieciocho de diciembre la acción del Banco de Chile cerró
+
+31
+00:01:29,800 --> 00:01:32,671
+en ciento ochenta y seis pesos con cuarenta y un centavos,
+
+32
+00:01:32,691 --> 00:01:33,822
+según TradingView.
+
+33
+00:01:33,996 --> 00:01:36,473
+Dividido por doce pesos de utilidad por acción,
+
+34
+00:01:36,493 --> 00:01:38,676
+el P U es de quince coma cinco veces.
+
+35
+00:01:38,850 --> 00:01:40,616
+TradingView muestra el mismo número.
+
+36
+00:01:40,790 --> 00:01:42,126
+Dicho de otra forma:
+
+37
+00:01:42,146 --> 00:01:46,275
+quien paga ciento ochenta y seis pesos por una acción está pagando unos quince años
+
+38
+00:01:46,295 --> 00:01:49,134
+y medio de la utilidad que el banco gana hoy por esa acción.
+
+39
+00:01:49,980 --> 00:01:52,743
+El P U también se puede calcular para toda la empresa.
+
+40
+00:01:52,917 --> 00:01:57,274
+Si multiplicas el precio por el número de acciones, obtienes la capitalización bursátil,
+
+41
+00:01:57,294 --> 00:02:01,319
+lo que vale en bolsa todo el banco: unos dieciocho coma ocho billones de pesos.
+
+42
+00:02:01,493 --> 00:02:04,986
+Dividido por la utilidad de doce meses, un coma dos un billones,
+
+43
+00:02:05,006 --> 00:02:07,160
+da otra vez quince coma cinco veces.
+
+44
+00:02:07,334 --> 00:02:10,396
+Y si lo das vuelta, uno dividido por quince coma cinco,
+
+45
+00:02:10,416 --> 00:02:13,835
+obtienes el rendimiento de la utilidad: seis coma cuatro por ciento.
+
+46
+00:02:14,009 --> 00:02:16,412
+Ojo: eso no es lo que recibe el accionista,
+
+47
+00:02:16,432 --> 00:02:18,858
+porque el dividendo es solo una parte de la utilidad.
+
+48
+00:02:19,720 --> 00:02:22,909
+¿Por qué doce meses y no el último trimestre multiplicado por cuatro?
+
+49
+00:02:23,083 --> 00:02:26,020
+Mira este gráfico, con datos del banco y de TradingView.
+
+50
+00:02:26,194 --> 00:02:28,524
+En el segundo trimestre de dos mil veintiséis,
+
+51
+00:02:28,544 --> 00:02:31,528
+la utilidad por acción fue de tres coma ocho siete pesos,
+
+52
+00:02:31,549 --> 00:02:34,563
+porque la inflación de esos meses subió los ingresos del banco.
+
+53
+00:02:34,737 --> 00:02:36,914
+En el tercero bajó a dos coma ocho cuatro.
+
+54
+00:02:37,088 --> 00:02:41,042
+Si multiplicas el segundo trimestre por cuatro, el P U daría doce veces;
+
+55
+00:02:41,062 --> 00:02:43,249
+con el tercero, dieciséis coma cuatro.
+
+56
+00:02:43,423 --> 00:02:45,909
+Dos respuestas muy distintas para la misma acción.
+
+57
+00:02:46,083 --> 00:02:48,943
+Sumar los últimos cuatro trimestres suaviza esos saltos.
+
+58
+00:02:49,780 --> 00:02:52,519
+Ahora, varios años, con datos de TradingView:
+
+59
+00:02:52,539 --> 00:02:56,452
+el precio de cierre de cada año dividido por la utilidad por acción de ese año.
+
+60
+00:02:56,626 --> 00:02:59,820
+En dos mil veintidós el P U fue de solo seis coma tres veces,
+
+61
+00:02:59,840 --> 00:03:02,533
+y en dos mil veinticinco, de catorce coma siete.
+
+62
+00:03:02,707 --> 00:03:03,411
+¿Qué pasó?
+
+63
+00:03:03,585 --> 00:03:06,078
+En dos mil veintidós la inflación en Chile fue muy
+
+64
+00:03:06,098 --> 00:03:08,195
+alta y la utilidad del banco se disparó:
+
+65
+00:03:08,215 --> 00:03:09,728
+catorce pesos por acción.
+
+66
+00:03:09,902 --> 00:03:14,177
+Pero el mercado no esperaba que esa utilidad se mantuviera, y no pagó mucho por ella.
+
+67
+00:03:14,351 --> 00:03:18,082
+Desde entonces, la utilidad por acción bajó a once coma ocho pesos,
+
+68
+00:03:18,102 --> 00:03:20,017
+mientras el precio casi se duplicó.
+
+69
+00:03:20,191 --> 00:03:21,489
+Por eso subió el P U.
+
+70
+00:03:22,350 --> 00:03:23,778
+Resumamos ese período.
+
+71
+00:03:23,952 --> 00:03:26,961
+Entre el cierre de dos mil veintidós y el de dos mil veinticinco,
+
+72
+00:03:26,981 --> 00:03:29,638
+el precio de la acción subió noventa y siete por ciento,
+
+73
+00:03:29,658 --> 00:03:32,133
+de ochenta y ocho a ciento setenta y tres pesos.
+
+74
+00:03:32,307 --> 00:03:35,665
+En el mismo tiempo, la utilidad por acción bajó quince por ciento.
+
+75
+00:03:35,839 --> 00:03:39,871
+El resultado: el P U pasó de seis coma tres a catorce coma siete veces.
+
+76
+00:03:40,045 --> 00:03:42,836
+La lección es que el P U sube o baja por dos motivos,
+
+77
+00:03:42,856 --> 00:03:46,207
+el precio o la utilidad, y conviene saber cuál de los dos se movió.
+
+78
+00:03:47,050 --> 00:03:50,150
+El P U sirve sobre todo para comparar empresas parecidas.
+
+79
+00:03:50,324 --> 00:03:52,469
+Santander Chile, otro gran banco,
+
+80
+00:03:52,489 --> 00:03:55,803
+tenía al dieciocho de diciembre un P U de doce coma ocho veces,
+
+81
+00:03:55,823 --> 00:03:58,983
+calculado con su utilidad de doce meses y su precio en TradingView.
+
+82
+00:03:59,157 --> 00:04:01,413
+El Banco de Chile, quince coma cinco.
+
+83
+00:04:01,587 --> 00:04:04,746
+¿Por qué el mercado paga más veces la utilidad de uno que la del otro?
+
+84
+00:04:04,920 --> 00:04:09,271
+Puede reflejar diferencias en rentabilidad, en riesgo o en lo que se espera hacia adelante.
+
+85
+00:04:09,445 --> 00:04:10,270
+Por ejemplo,
+
+86
+00:04:10,290 --> 00:04:14,865
+en el tercer trimestre la rentabilidad sobre el patrimonio informada fue de veintiuno coma cuatro
+
+87
+00:04:14,885 --> 00:04:18,046
+por ciento en el Banco de Chile y diecinueve coma uno en Santander.
+
+88
+00:04:18,220 --> 00:04:20,389
+El P U abre la pregunta; no la cierra.
+
+89
+00:04:21,250 --> 00:04:22,730
+Cuatro cuidados con el P U.
+
+90
+00:04:22,904 --> 00:04:26,739
+Primero, una utilidad extraordinaria, como la de dos mil veintidós,
+
+91
+00:04:26,759 --> 00:04:28,924
+hace ver un P U bajo que puede no durar.
+
+92
+00:04:29,098 --> 00:04:31,971
+Segundo, el P U de doce meses mira hacia atrás;
+
+93
+00:04:31,991 --> 00:04:36,473
+el llamado P U forward usa la utilidad que esperan los analistas, que puede no cumplirse.
+
+94
+00:04:36,647 --> 00:04:40,341
+Tercero, si una empresa tiene pérdida, el P U no tiene sentido.
+
+95
+00:04:40,515 --> 00:04:44,075
+Y cuarto, compara lo comparable: empresas de la misma industria,
+
+96
+00:04:44,095 --> 00:04:46,650
+con la utilidad de los controladores de doce meses.
+
+97
+00:04:47,520 --> 00:04:48,332
+En resumen:
+
+98
+00:04:48,352 --> 00:04:51,908
+el P U es el precio dividido por la utilidad por acción de doce meses.
+
+99
+00:04:52,082 --> 00:04:56,455
+Para el Banco de Chile, al dieciocho de diciembre, fue de quince coma cinco veces.
+
+100
+00:04:56,629 --> 00:04:59,434
+Entre dos mil veintidós y dos mil veinticinco subió de
+
+101
+00:04:59,454 --> 00:05:01,913
+seis coma tres a catorce coma siete veces,
+
+102
+00:05:01,933 --> 00:05:04,117
+porque el precio subió y la utilidad bajó.
+
+103
+00:05:04,291 --> 00:05:09,819
+Usa siempre doce meses, cuidado con las utilidades extraordinarias, y compara dentro de la misma industria.
+
+104
+00:05:09,993 --> 00:05:15,003
+El próximo domingo, veintisiete de diciembre, vemos la deuda, con el ejemplo de Enel Chile.
+
+105
+00:05:15,177 --> 00:05:18,209
+Este video es educativo y no una recomendación de inversión.
+
+106
+00:05:18,383 --> 00:05:20,846
+Más análisis en aiacciones punto ce ele.
+
+107
+00:05:21,019 --> 00:05:23,852
+Los precios y las series de varios años salen de TradingView;
+
+108
+00:05:23,872 --> 00:05:25,541
+tienes el enlace en la descripción.

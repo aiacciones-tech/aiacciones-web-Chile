@@ -1,0 +1,82 @@
+{
+ "out": "short-fundamental-03-chile-2026-12-20.mp4",
+ "empresa": "Análisis fundamental",
+ "trimestre": "Cap. 3 · CHILE",
+ "fuente": "Fuente: Banco de Chile (3T 2026) y TradingView. Cálculos propios.",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "kicker": "Análisis fundamental en simple",
+   "titulo": "El P/U",
+   "sub": "precio ÷ utilidad, con Banco de Chile",
+   "big": "15,5x",
+   "big_fs": 200,
+   "big_label": "¿qué significa?",
+   "color": "acc",
+   "pregunta": "¿Cuántos años de utilidad pagas?",
+   "voz": "Quince coma cinco veces. ¿Qué significa el P U del Banco de Chile? Veámoslo en treinta segundos."
+  },
+  {
+   "tipo": "cifra",
+   "n": 1,
+   "label": "Utilidad por acción, 12 meses",
+   "big": "$ 12,00",
+   "delta": "oct-2025 a sep-2026",
+   "color": "acc2",
+   "foto": "CHILE",
+   "voz": "En los últimos doce meses, el banco ganó doce pesos por cada acción."
+  },
+  {
+   "tipo": "kpis",
+   "n": 2,
+   "label": "El cálculo",
+   "items": [
+    [
+     "186,41",
+     "precio en $\n(18-dic, TradingView)",
+     "acc"
+    ],
+    [
+     "÷12,00",
+     "utilidad por\nacción en $",
+     "acc2"
+    ],
+    [
+     "15,5x",
+     "P/U",
+     "neg"
+    ]
+   ],
+   "nota": "Cálculo propio",
+   "voz": "La acción cerró en ciento ochenta y seis pesos. Dividido por doce, el P U es de quince coma cinco veces: unos quince años de la utilidad actual."
+  },
+  {
+   "tipo": "cifra",
+   "n": 3,
+   "label": "P/U al cierre del año",
+   "big": "6,3x → 14,7x",
+   "delta": "de 2022 a 2025",
+   "color": "neg",
+   "barras": [
+    [
+     "2022",
+     6.3
+    ],
+    [
+     "2025",
+     14.7
+    ]
+   ],
+   "fmt": "{:.1f}",
+   "nota": "El precio subió 97%; la utilidad por acción bajó 15%",
+   "voz": "En dos mil veintidós era de seis coma tres veces. Subió porque el precio casi se duplicó mientras la utilidad bajó."
+  },
+  {
+   "tipo": "fin",
+   "nombre": "Banco de Chile",
+   "titular": "P/U = precio ÷ utilidad.\nSe compara entre pares.",
+   "cta": "Capítulo completo en el canal",
+   "voz": "El capítulo completo está en nuestro canal. Contenido educativo, no es recomendación de inversión."
+  }
+ ]
+}

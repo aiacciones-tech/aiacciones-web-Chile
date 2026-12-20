@@ -86,5 +86,13 @@
   "licencia": "Public domain",
   "pagina": "https://commons.wikimedia.org/wiki/File:Coca_Cola_Zero_02.jpg",
   "y": 0.45
+ },
+ "CHILE": {
+  "archivo": "img/chile.jpg",
+  "titulo": "Sucursal del Banco de Chile, ex-Pulpería - panoramio",
+  "autor": "Seba Flores",
+  "licencia": "CC BY-SA 3.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Sucursal_del_Banco_de_Chile,_ex-Pulper%C3%ADa_-_panoramio.jpg",
+  "y": 0.55
  }
 }
