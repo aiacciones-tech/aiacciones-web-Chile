@@ -275,7 +275,7 @@ def nombre_ind(k):
 def s_grafico(i, e, t):
     f = base(i, e["kicker"], e["titulo"]); J = _rango(e); n = len(J); V = [VELAS[j] for j in J]
     panel = e.get("panel", "volumen")
-    PR = panel == "rsi"   # el capítulo del RSI necesita un panel más alto
+    PR = panel == "rsi" or bool(panel and e.get("panel_alto"))   # RSI y capítulo del volumen: panel más alto
     ax = f.add_axes([XL, 0.45 if PR else (0.36 if panel else 0.24), 0.79, 0.32 if PR else (0.41 if panel else 0.53)]); clean(ax)
     rev = n if not e.get("animar_velas") else max(2, int(n * ease(t * 1.15)))
     o = np.array([v["o"] for v in V]); hi = np.array([v["h"] for v in V]); lo = np.array([v["l"] for v in V]); c = np.array([v["c"] for v in V])
@@ -288,7 +288,7 @@ def s_grafico(i, e, t):
     pad = (ymax - ymin) * 0.08
     suelo = any(m.get("tipo", "suelo") == "suelo" for m in e.get("marcas", []))
     techo = any(m.get("tipo") == "techo" for m in e.get("marcas", []))
-    if panel == "rsi": ax.set_ylim(ymin - pad * (4.2 if suelo else 1.6), ymax + pad * (4.0 if techo else 1.8))
+    if PR: ax.set_ylim(ymin - pad * (4.2 if suelo else 1.6), ymax + pad * (4.0 if techo else 1.8))
     else: ax.set_ylim(ymin - pad * (2.6 if suelo else 1.6), ymax + pad * 1.8)
     ax.set_xlim(-1, n + (n * 0.22))
     cc = [ACC if u else NEG for u in up]
@@ -327,9 +327,9 @@ def s_grafico(i, e, t):
             ax.text(j, yv + (ymax - ymin) * (0.13 if m.get("arriba", True) else -0.13), m.get("texto", ""), color=NEG, fontsize=17, weight="bold",
                     ha="center", va="center", alpha=a, linespacing=1.1, bbox=dict(boxstyle="round,pad=0.25", fc=BG, ec="none", alpha=0.85 * a))
             continue
-        arriba = tipo == "techo"; yv = hi[j] if arriba else lo[j]; off = (ymax - ymin) * (0.07 if arriba else -0.07) * (1.5 if panel == "rsi" else 1)
+        arriba = tipo == "techo"; yv = hi[j] if arriba else lo[j]; off = (ymax - ymin) * (0.07 if arriba else -0.07) * (1.5 if PR else 1)
         ax.plot([j], [yv + off * 0.35], marker="v" if arriba else "^", color=NEG, ms=15, alpha=a)
-        if m.get("texto"): ax.text(j, yv + off * (2.0 if arriba else (2.7 if panel == "rsi" else 1.6)), m["texto"], color=NEG, fontsize=16, weight="bold", ha="center", va="center", alpha=a, linespacing=1.1)
+        if m.get("texto"): ax.text(j, yv + off * (2.0 if arriba else (2.7 if PR else 1.6)), m["texto"], color=NEG, fontsize=16, weight="bold", ha="center", va="center", alpha=a, linespacing=1.1)
     if e.get("tramo"):  # tramo sombreado entre dos fechas (p. ej. «mercado lateral»)
         d0, d1, txt = e["tramo"]; j0 = min((k for f_, k in idx.items() if f_ >= d0), default=0); j1 = max((k for f_, k in idx.items() if f_ <= d1), default=n - 1)
         ax.axvspan(j0, j1, color=PUR, alpha=0.12 * la, lw=0); ax.text((j0 + j1) / 2, ymax + pad * 1.2, txt, color=PUR, fontsize=17, weight="bold", ha="center", alpha=la)
@@ -350,6 +350,15 @@ def s_grafico(i, e, t):
             av.bar(xs[:rev], vv[:rev], color=cc[:rev], width=wd, alpha=0.55); av.set_yticks([]); av.set_ylim(0, vv.max() * 1.1)
             if e.get("volumen_media"): av.plot(xs[:rev], IND["vol_m20"][J][:rev] / 1e6, color=FG, lw=1.8)
             nombre = "Volumen (acciones)" + (" y su media de 20 sesiones" if e.get("volumen_media") else "")
+            if PR:   # escala en millones de acciones y sesiones señaladas («x3,5 su media»)
+                av.set_ylim(0, vv.max() * 1.3); st = next(s_ for s_ in (1, 2, 5, 10, 20) if vv.max() / s_ <= 4)
+                tks = list(np.arange(st, vv.max() * 1.0001, st)); av.set_yticks(tks); av.set_yticklabels([f"{num(y_, 0)} M" for y_ in tks]); av.tick_params(axis="y", labelsize=14)
+                for k, m in enumerate(e.get("vol_marcas", [])):
+                    j = idx.get(m["fecha"])
+                    if j is None: continue
+                    a = ease((t - 0.45 - k * 0.07) / 0.3)
+                    av.text(j, vv[j] + vv.max() * 0.05, m.get("texto", ""), color=FG, fontsize=15, weight="bold", ha="center", va="bottom", alpha=a,
+                            bbox=dict(boxstyle="round,pad=0.2", fc=BG, ec="none", alpha=0.8 * a))
         elif panel == "rsi":
             r = IND["rsi"][J]; av.plot(xs[:rev], r[:rev], color=PUR, lw=2); av.set_ylim(0, 100)
             for lv in (30, 70): av.axhline(lv, color=MUTED, lw=1, ls="--")

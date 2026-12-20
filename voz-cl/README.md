@@ -34,3 +34,9 @@ renderiza todo con Piper (sin `PYTHONPATH`/`VOZ_DIR`) y dilo en el mensaje del h
 - `pedir.sh`: sube `voz-cl/pedidos/<id>.json` a la rama `voz-cl-pedido-<id>` (desde main), espera a `voz-chile.yml` y copia los wav.
 - `voz-chile.yml`: sintetiza, guarda `<id>/` en la rama `voz-cl` (sin historial; borra carpetas de más de 10 días) y borra la rama del pedido.
 - `voz-muestras-cl.yml` + `../voz-muestras-cl/`: las muestras de voces de la elección.
+
+## Tope mensual (desde el 19-dic-2026)
+Azure Chile es ahora cuenta de pago. Daniel: "no te pases nunca del limite". `voz-chile.yml` lleva la cuenta de los caracteres del mes
+(SSML completo, algo más que lo que factura Azure) en `uso-mensual.json` de la rama `voz-cl`. Tope: 500.000 al mes (variable del repo
+`AZURE_LIMITE_CL` para cambiarlo). Si un pedido no cabe entero, no se sintetiza nada: `manifest.json` dice `"tope": true`, `faltan` lo
+muestra y el video sale entero con Piper. Dilo en el mensaje del hilo.

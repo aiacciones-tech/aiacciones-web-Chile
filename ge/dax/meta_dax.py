@@ -4,6 +4,8 @@ Lee de short.json, además de las escenas: "titulo_yt" (≤ 90 caracteres, sin #
 "claves" (3-4 viñetas cortas) y "fuente". Escribe meta-youtube-dax-<fecha>-GE.json y post-{tiktok,instagram}-dax-<fecha>-GE.txt.
 Llevan el aviso legal y el de IA (Reglamento de IA de la UE, art. 50) y una invitación al Tagesbericht de Wall Street de la mañana siguiente (desde el 25-nov-2026 sale por la mañana)."""
 import json, os, sys
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "fotos"))
+import fotos   # foto de la empresa (Daniel, 13-dic-2026): crédito con enlace en la descripción
 
 CANAL = "https://www.youtube.com/channel/UC23KiHTq_lULliZwAM3dEpA"
 AVISO = ("Keine Anlageberatung. Nur Information und Bildung. Keine Kauf- oder Verkaufsempfehlung. Keine Positionen in den genannten Aktien. "
@@ -24,8 +26,9 @@ def main():
     titulo = t + " #Shorts"
     fuente = S["fuente"].replace("\n", " ")
     claves = "\n".join("• " + c for c in S["claves"])
+    cred = fotos.creditos_desc([e["foto"] for e in S["escenas"] if e.get("foto")]); cred = f"{cred}\n\n" if cred else ""
     desc = (f"{S['resumen']}\n\n{claves}\n\n{fuente}\nMorgen früh vor Börsenstart: Der Tagesbericht zur Wall Street auf unserem Kanal.\n\n"
-            f"{HERRAMIENTAS}\n\n{AVISO}\n{KI}\n\nKanal abonnieren: {CANAL}\n#Shorts {HASH}")
+            f"{cred}{HERRAMIENTAS}\n\n{AVISO}\n{KI}\n\nKanal abonnieren: {CANAL}\n#Shorts {HASH}")
     assert len(desc) < 5000 and "<" not in desc and ">" not in desc
     tags = ["DAX", "DAX 40", "Börse", "Aktien", "Xetra", "Deutsche Aktien", "Börse Frankfurt", "Shorts"] + S.get("tags", [])
     json.dump({"title": titulo, "description": desc, "tags": tags[:15], "privacy": "public", "language": "de", "categoryId": "27"},

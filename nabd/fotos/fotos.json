@@ -150,5 +150,117 @@
   "licencia": "CC BY 4.0",
   "pagina": "https://commons.wikimedia.org/wiki/File:An_ExxonMobil_gas_station_in_Hiawassee,_Georgia.jpg",
   "y": 0.5
+ },
+ "BMY": {
+  "archivo": "img/bmy.jpg",
+  "titulo": "File:Bristolmyersprincetonfacility.jpg",
+  "autor": "Coolcaesar at English Wikipedia",
+  "licencia": "CC BY-SA 3.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Bristolmyersprincetonfacility.jpg",
+  "y": 0.5
+ },
+ "BA": {
+  "archivo": "img/ba.jpg",
+  "titulo": "File:777X Roll-Out (40407373023) (cropped).jpg",
+  "autor": "Dan Nevill from Seattle, WA, United States",
+  "licencia": "CC BY 2.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:777X_Roll-Out_(40407373023)_(cropped).jpg",
+  "y": 0.55
+ },
+ "PFG": {
+  "archivo": "img/pfg.jpg",
+  "titulo": "File:Principal Financial Group Corporate One.jpg",
+  "autor": "Farragutful",
+  "licencia": "CC BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Principal_Financial_Group_Corporate_One.jpg",
+  "y": 0.45
+ },
+ "PFE": {
+  "archivo": "img/pfe.jpg",
+  "titulo": "File:Pfizer World Headquarters (51921996957).jpg",
+  "autor": "ajay_suresh",
+  "licencia": "CC BY 2.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Pfizer_World_Headquarters_(51921996957).jpg",
+  "y": 0.5
+ },
+ "NET": {
+  "archivo": "img/net.jpg",
+  "titulo": "File:Cloudflare office entrance area.jpg",
+  "autor": "HaeB",
+  "licencia": "CC BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Cloudflare_office_entrance_area.jpg",
+  "y": 0.5
+ },
+ "MU": {
+  "archivo": "img/mu.jpg",
+  "titulo": "File:Micron Fab in Taichung, Taiwan.jpeg",
+  "autor": "Thingreenline4546",
+  "licencia": "CC BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Micron_Fab_in_Taichung,_Taiwan.jpeg",
+  "y": 0.45
+ },
+ "AMD": {
+  "archivo": "img/amd.jpg",
+  "titulo": "File:2485 Augustine Drive headquarters in Santa Clara, California.jpg",
+  "autor": "Coolcaesar",
+  "licencia": "CC BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:2485_Augustine_Drive_headquarters_in_Santa_Clara,_California.jpg",
+  "y": 0.55
+ },
+ "JBL": {
+  "archivo": "img/jbl.jpg",
+  "titulo": "File:Jabil Bydgoszcz.jpg",
+  "autor": "Pit1233",
+  "licencia": "CC0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Jabil_Bydgoszcz.jpg",
+  "y": 0.5
+ },
+ "LEN": {
+  "archivo": "img/len.jpg",
+  "titulo": "File:Lennar headquarters.jpg",
+  "autor": "Coolcaesar at English Wikipedia",
+  "licencia": "CC BY-SA 3.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Lennar_headquarters.jpg",
+  "y": 0.5
+ },
+ "MRNA": {
+  "archivo": "img/mrna.jpg",
+  "titulo": "File:Moderna Headquarters, December 2020.jpg",
+  "autor": "Fletcher",
+  "licencia": "CC BY 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Moderna_Headquarters,_December_2020.jpg",
+  "y": 0.55
+ },
+ "HOOD": {
+  "archivo": "img/hood.jpg",
+  "titulo": "File:Robinhood Logo.png",
+  "autor": "Robinhood",
+  "licencia": "Public domain",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Robinhood_Logo.png",
+  "y": 0.5
+ },
+ "NKE": {
+  "archivo": "img/nke.jpg",
+  "titulo": "File:Nikeworldheadquarters.jpg",
+  "autor": "Coolcaesar",
+  "licencia": "CC BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Nikeworldheadquarters.jpg",
+  "y": 0.5
+ },
+ "CCL": {
+  "archivo": "img/ccl.jpg",
+  "titulo": "File:Mardi Gras Carnival Cruise Line ship at Little San Salvador Island.jpg",
+  "autor": "Yuet Man Lee",
+  "licencia": "CC BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Mardi_Gras_Carnival_Cruise_Line_ship_at_Little_San_Salvador_Island.jpg",
+  "y": 0.5
+ },
+ "DRI": {
+  "archivo": "img/dri.jpg",
+  "titulo": "File:An Olive Garden restaurant in California, Maryland.jpg",
+  "autor": "Harrison Keely",
+  "licencia": "CC BY 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:An_Olive_Garden_restaurant_in_California,_Maryland.jpg",
+  "y": 0.5
  }
 }

@@ -1,0 +1,164 @@
+{
+ "fecha": "2026-12-15",
+ "titular": "Oracle +9,9 %, doch Dow −786 Punkte",
+ "nombres": {
+  "ORCL": "Oracle",
+  "PFE": "Pfizer",
+  "AXP": "American Express",
+  "V": "Visa"
+ },
+ "ticker": [
+  "S&P 500 −1,30 %, Nasdaq 100 −0,86 %, Dow −1,62 %",
+  "Oracle +9,86 % nach Quartalszahlen",
+  "Kern-Erzeugerpreise +0,4 % im November",
+  "Nvidia −3,56 % auf Jahrestief",
+  "Pfizer −4,90 %: Ausblick 2027",
+  "VIX 25,39 (+3,2 %)"
+ ],
+ "voz": {
+  "s_gancho": "Oracle plus 9,9 Prozent, doch der Dow Jones verliert 786 Punkte und rutscht für 2026 ins Minus. Was dahintersteckt, erfahren Sie in fünf Minuten.",
+  "s_title": "Willkommen zum Tagesbericht von Wall Street auf Deutsch, Sitzung vom Dienstag, 15. Dezember. Das Fazit: Höhere Erzeugerpreise schürten die Sorge vor weiteren Zinserhöhungen, und der S&P 500 schloss auf dem tiefsten Stand seit Mitte April.",
+  "s_indices": "Der S&P 500 fiel um 1,30 Prozent auf 6.893,46 Punkte, der Nasdaq 100 um 0,86 Prozent. Der Dow Jones verlor 1,62 Prozent und liegt laut Kiplinger seit Jahresbeginn im Minus. Im S&P 500 standen nur 77 Gewinner 421 Verlierern gegenüber.",
+  "s_grandes": "Nvidia fiel um 3,6 Prozent, Apple und Alphabet um je 1,5 Prozent. Broadcom und SpaceX legten zu. Im Dow belasteten Visa, Amgen, American Express und Home Depot mit zusammen rund 251 Punkten, berechnet.",
+  "s_news": "Was bewegte den Markt? Die US-Erzeugerpreise ohne Energie und Lebensmittel stiegen im November laut Kiplinger um 0,4 Prozent, stärker als erwartet. Das nährte die Sorge vor weiteren Zinserhöhungen. Dazu standen Banken erneut unter Druck: Laut Unusual Whales schlossen 25 der größten US-Aktien auf einem 52-Wochen-Tief, 13 davon aus dem Finanzsektor.",
+  "s_sectores": "Alle sechs Sektoren, die wir verfolgen, schlossen im Minus. Energie war mit minus 2,26 Prozent am schwächsten, belastet vom Ölpreis. Technologie hielt sich mit minus 0,78 Prozent am besten, gestützt von Oracle.",
+  "s_macro": "Der VIX stieg um 3,2 Prozent auf 25,39. Die Rendite der 10-jährigen US-Staatsanleihe blieb mit 4,84 Prozent fast unverändert. WTI fiel um 1,6 Prozent auf 76,08 Dollar, Gold stieg um 1,1 Prozent. Für Anleger im Euroraum: Der Euro blieb mit 1,0747 Dollar fast unverändert, deshalb verlor der S&P 500 in Euro gerechnet 1,34 Prozent, berechnet. Der DAX hatte gestern 0,85 Prozent verloren.",
+  "s_tech_spx": "Charttechnik: Der S&P 500 liegt 6,5 Prozent unter seiner 200-Tage-Linie und 4,4 Prozent unter der 20-Tage-Linie. Der RSI fiel auf 31, nahe der Marke von 30. Das Volumen lag 10 Prozent über dem Zehn-Tage-Schnitt.",
+  "s_esc_spx": "Positiv wäre ein Schluss über der 20-Tage-Linie bei rund 7.213 Punkten. Negativ würde ein Schluss unter dem Tief vom 20. November bei 6.883, nur knapp unter dem Schluss, den Blick auf das 52-Wochen-Tief bei 6.317 lenken. Das sind Bedingungen, keine Prognosen.",
+  "s_tech_ndx": "Der Nasdaq 100 liegt 8,8 Prozent unter seiner 200-Tage-Linie und 3,3 Prozent unter der 20-Tage-Linie. Der RSI steht bei 39. Das Volumen lag 3 Prozent unter dem Zehn-Tage-Schnitt.",
+  "s_esc_ndx": "Für den Nasdaq 100 wäre ein Schluss über der 20-Tage-Linie bei rund 26.592 Punkten positiv. Unter dem Tief vom 20. November bei 24.910 würde sich das Bild eintrüben.",
+  "s_agenda": "New York öffnet heute um 15:30 Uhr unserer Zeit. Am Donnerstag legt Micron nach Börsenschluss Zahlen vor. Am Freitag verfallen laut Unusual Whales die Quartalsoptionen, was die Schwankungen erhöhen kann.",
+  "s_fin": "Unser Fazit: Zinssorgen drücken den Markt, nur Oracle setzte ein starkes Zeichen. Folgen Sie uns kostenlos auf Telegram, der Link steht in der Beschreibung. Keine Anlageberatung. Text, Stimme und Grafiken sind mit KI erstellt. Bis morgen früh."
+ },
+ "indices": {
+  "titulo": "S&P 500 −1,30 %, Nasdaq 100 −0,86 %, Dow −1,62 %"
+ },
+ "grandes": {
+  "titulo": "Nvidia −3,6 % · Visa und American Express belasten den Dow"
+ },
+ "noticias": {
+  "titulo": "Erzeugerpreise schüren Zinssorgen",
+  "fuente": "Quellen: Kiplinger (BLS), Unusual Whales, Yahoo Finance (15. Dezember 2026).",
+  "items": [
+   [
+    "PPI",
+    "Kern-Erzeugerpreise +0,4 % im November, über den Erwartungen"
+   ],
+   [
+    "Fed",
+    "Sorge vor weiteren Zinserhöhungen"
+   ],
+   [
+    "Banken",
+    "13 Finanzwerte auf 52-Wochen-Tief"
+   ],
+   [
+    "Dow",
+    "−786 Punkte, seit Jahresbeginn im Minus"
+   ]
+  ]
+ },
+ "sectores": {
+  "titulo": "Alle Sektoren im Minus · Energie −2,3 %",
+  "items": [
+   [
+    "Vorn",
+    "Technologie −0,78 %; Gesundheit −1,41 %; Konsum −1,53 %",
+    "teal"
+   ],
+   [
+    "Hinten",
+    "Energie −2,26 %; Industrie −1,83 %; Finanzen −1,58 %",
+    "neg"
+   ]
+  ]
+ },
+ "acciones": [
+  {
+   "ticker": "ORCL",
+   "noticia": "Umsatzprognose über den Erwartungen; KI-Ausbau bis 2030 finanziert (Yahoo Finance, Reuters).",
+   "lectura": "Seit Jahresbeginn trotzdem rund −45 %.",
+   "fuente": "Kurs und Volumen: TradingView. Meldung: Yahoo Finance, Reuters (15. Dezember 2026). Euro berechnet.",
+   "voz": "Die erste Aktie: Oracle. Plus 9,86 Prozent auf 108,32 Dollar, umgerechnet rund 101 Euro. Nach den Quartalszahlen lag die Umsatzprognose laut Yahoo Finance über den Erwartungen, und der KI-Ausbau ist bis 2030 finanziert. Eine ausführliche Folge kommt in unserer Reihe «Die Wall-Street-Giganten»."
+  },
+  {
+   "ticker": "NVDA",
+   "noticia": "Laut Financial Times mehr Zeit zum Bezahlen für einige Großkunden; neues Jahrestief (Kiplinger).",
+   "lectura": "Seit Jahresbeginn rund −37 %.",
+   "fuente": "Kurs und Volumen: TradingView. Meldung: Kiplinger, Financial Times (15. Dezember 2026).",
+   "voz": "Nvidia fiel um 3,56 Prozent auf 119,22 Dollar, ein neues Jahrestief. Laut Kiplinger gibt Nvidia einigen Großkunden nach einem Bericht der Financial Times mehr Zeit, KI-Chips zu bezahlen. Unsere Giganten-Folge zu Nvidia finden Sie auf dem Kanal."
+  },
+  {
+   "ticker": "PFE",
+   "noticia": "Prognose 2027: Umsatz 58-61 Mrd. $, Gewinn je Aktie 2,70-2,90 $ (Motley Fool).",
+   "lectura": "Für 2026 erwartet: 62-64 Mrd. $ Umsatz.",
+   "fuente": "Kurs und Volumen: TradingView. Meldung: Motley Fool (15. Dezember 2026).",
+   "voz": "Pfizer verlor 4,90 Prozent, bei fast dreifachem Volumen. Laut Motley Fool erwartet der Konzern für 2027 nur 58 bis 61 Milliarden Dollar Umsatz, weniger als für 2026, auch weil bei einigen Medikamenten die Exklusivität endet."
+  },
+  {
+   "ticker": "AXP",
+   "noticia": "Keine eigene Meldung; erstes 52-Wochen-Tief seit über einem Jahr (Unusual Whales).",
+   "lectura": "Finanzwerte breit unter Druck.",
+   "fuente": "Kurs und Volumen: TradingView. Markt: Unusual Whales, Kiplinger (15. Dezember 2026).",
+   "voz": "American Express fiel um 3,51 Prozent auf 289,59 Dollar und schloss laut Unusual Whales erstmals seit über einem Jahr auf einem 52-Wochen-Tief. Eine eigene Meldung fanden wir nicht, Finanzwerte waren insgesamt schwach."
+  },
+  {
+   "ticker": "V",
+   "noticia": "Mit American Express Haupttreiber des Dow-Rückgangs (Kiplinger).",
+   "lectura": "Seit Jahresbeginn noch rund +19 %.",
+   "fuente": "Kurs und Volumen: TradingView. Meldung: Kiplinger (15. Dezember 2026). Dow-Beitrag berechnet.",
+   "voz": "Visa verlor 2,71 Prozent und war laut Kiplinger mit American Express ein Haupttreiber des Dow-Rückgangs. Visa kostete den Index rund 69 Punkte, berechnet. Seit Jahresbeginn liegt die Aktie aber noch 19 Prozent im Plus."
+  }
+ ],
+ "macro": {
+  "titulo": "VIX 25,39 · Öl −1,6 % · Gold +1,1 %",
+  "items": {
+   "TVC:US10Y": "Rendite kaum verändert",
+   "TVC:DXY": "Dollar etwas schwächer",
+   "TVC:VIX": "Volatilität steigt",
+   "TVC:USOIL": "Ölpreis fällt",
+   "TVC:GOLD": "Gold steigt"
+  },
+  "europa": "DAX −0,85 %, Euro Stoxx 50 −1,10 % am Dienstag: Xetra öffnet heute um 9:00 Uhr."
+ },
+ "tecnico": {
+  "spx": {
+   "titulo": "6,5 % unter der 200-Tage-Linie, RSI 31",
+   "rsi_txt": "neutral",
+   "leyenda": "lower left"
+  },
+  "ndx": {
+   "titulo": "8,8 % unter der 200-Tage-Linie, RSI 39",
+   "rsi_txt": "neutral",
+   "leyenda": "lower left"
+  }
+ },
+ "agenda": {
+  "titulo": "Donnerstag: Micron-Zahlen",
+  "fuente": "Quellen: Unusual Whales (14. Dezember 2026); Termine der Quartalszahlen: TradingView; NYSE-Handelskalender. Deutsche Zeit berechnet.",
+  "filas": [
+   [
+    "2026-12-16",
+    "Handelsbeginn New York",
+    "09:30",
+    "geplant"
+   ],
+   [
+    "2026-12-17",
+    "Micron: Quartalszahlen",
+    "16:30",
+    "geplant"
+   ],
+   [
+    "2026-12-18",
+    "Verfall der Quartalsoptionen",
+    "",
+    "laut Unusual Whales"
+   ]
+  ]
+ },
+ "fin": {
+  "titular": "Oracle +9,9 %, doch Dow −786 Punkte",
+  "fuentes": "TradingView, Kiplinger, Unusual Whales, Yahoo Finance, Motley Fool"
+ }
+}

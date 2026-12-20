@@ -24,14 +24,16 @@
    "base": "guia-03-horario-mercado",
    "tema": "أوقات تداول السوق الأمريكي بتوقيت السعودية والإمارات",
    "palabra_clave": "وقت افتتاح السوق الامريكي بتوقيت السعودية / ما قبل الافتتاح وما بعد الإغلاق",
-   "estado": "pendiente"
+   "estado": "programada",
+   "fecha": "2026-12-15"
   },
   {
    "numero": 4,
    "base": "guia-04-nasdaq-dow-sp",
    "tema": "ناسداك وداو جونز وإس آند بي 500: ما الفرق؟",
    "palabra_clave": "الفرق بين ناسداك وداو جونز / مؤشرات السوق الامريكي",
-   "estado": "pendiente"
+   "estado": "programada",
+   "fecha": "2026-12-18"
   },
   {
    "numero": 5,

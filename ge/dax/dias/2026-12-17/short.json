@@ -1,0 +1,33 @@
+{
+ "fecha": "2026-12-17",
+ "cabecera": "DAX am Abend · 17. Dezember 2026",
+ "out": "dax-2026-12-17-GE.mp4",
+ "fuente": "Quellen: TradingView (Xetra-Schlusskurse), dpa-AFX\nüber ariva.de und onvista (17. Dezember 2026).",
+ "titulo_yt": "Infineon Aktie +6,1 %: KI-Erholung – DAX +1,4 % nach EZB-Zinserhöhung",
+ "resumen": "Die Infineon Aktie führt den DAX am Donnerstag, 17. Dezember, mit +6,13 % an. Der DAX schließt 1,42 % höher bei 25.175,51 Punkten und wieder über der 200-Tage-Linie. Laut dpa-AFX treibt die Erholung der US-Technologiewerte; die EZB erhöht die Zinsen zum dritten Mal in diesem Jahr.",
+ "claves": ["EZB: dritte Zinserhöhung im laufenden Jahr gegen die hohe Inflation (dpa-AFX)",
+            "Infineon +6,13 %, Siemens Energy +5,65 %: KI-Werte erholen sich wie in den USA (dpa-AFX)",
+            "Deutsche Börse −1,86 %: US-Gericht ordnet im Clearstream-Streit um Iran-Gelder ein Treuhandkonto an (dpa-AFX)",
+            "DAX 0,4 % über der 200-Tage-Linie (berechnet)"],
+ "tags": ["Infineon Aktie", "Infineon", "Siemens Energy", "Deutsche Börse", "EZB"],
+ "escenas": [
+  {"tipo": "titulo", "kicker": "DAX · Handelstag vom", "fecha": "Do., 17. Dezember 2026",
+   "indices": [["DAX", "+1,42 %", "25.175,51", "teal"]], "foto": "IFX",
+   "pregunta": "Zurück über 25.000",
+   "voz": "DAX, Donnerstag, 17. Dezember. Zurück über 25.000 Punkte. Drei Punkte."},
+  {"tipo": "cifra", "n": 1, "label": "Das Wichtigste", "big": "+1,42 %", "delta": "DAX schließt bei 25.176 Punkten", "color": "teal",
+   "nota": "Tech-Erholung in den USA.\nEZB: dritte Zinserhöhung\nin diesem Jahr (dpa-AFX).",
+   "voz": "Eins. Der DAX steigt um 1,4 Prozent auf 25.176 Punkte. Laut dpa-AFX treibt die Erholung der US-Technologiewerte. Die EZB erhöht die Zinsen zum dritten Mal in diesem Jahr, gegen die hohe Inflation."},
+  {"tipo": "cifra", "n": 2, "label": "Gewinner und Verlierer", "big": "+6,13 %", "delta": "Infineon vorn", "color": "teal",
+   "barras": [["Infineon", 6.13], ["Siemens Energy", 5.65], ["Deutsche Börse", -1.86], ["Beiersdorf", -3.07]],
+   "nota": "KI-Werte erholen sich. Dt. Börse:\nClearstream-Streit um Iran-Gelder\n(dpa-AFX).",
+   "voz": "Zwei. Infineon gewinnt 6,1 Prozent, Siemens Energy 5,7 Prozent: KI-Werte erholen sich. Die Deutsche Börse verliert 1,9 Prozent, wegen des Clearstream-Rechtsstreits um Iran-Gelder."},
+  {"tipo": "kpis", "n": 3, "label": "Charttechnik DAX",
+   "items": [["44", "RSI 14", "blue"], ["+0,4 %", "über der 200-Tage-Linie (berechnet)", "teal"], ["−6,8 %", "unter dem Rekordhoch vom 12. November", "neg"]],
+   "nota": "Das sind Daten, keine Kauf- oder Verkaufssignale.",
+   "voz": "Drei. Der DAX liegt wieder 0,4 Prozent über seiner 200-Tage-Linie und 6,8 Prozent unter dem Rekordhoch."},
+  {"tipo": "fin", "nombre": "Wall Street auf Deutsch", "titular": "Morgen früh:\nWall Street", "cta": "Tagesbericht vor Börsenstart",
+   "pregunta": "Überrascht Sie die\nZinserhöhung der EZB?",
+   "voz": "Überrascht Sie die Zinserhöhung der EZB? Schreiben Sie es in die Kommentare. Den Tagesbericht gibt es morgen früh. Keine Anlageberatung."}
+ ]
+}

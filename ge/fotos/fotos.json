@@ -142,5 +142,101 @@
   "licencia": "CC BY 4.0",
   "pagina": "https://commons.wikimedia.org/wiki/File:An_ExxonMobil_gas_station_in_Hiawassee,_Georgia.jpg",
   "y": 0.5
+ },
+ "TTWO": {
+  "archivo": "img/ttwo.jpg",
+  "titulo": "File:20231022 Rockstar North.jpg",
+  "autor": "Discott",
+  "licencia": "CC0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:20231022_Rockstar_North.jpg",
+  "y": 0.55
+ },
+ "BMY": {
+  "archivo": "img/bmy.jpg",
+  "titulo": "File:Bristol-Myers Squibb building at 100 Nassau Park Boulevard 2010.jpg",
+  "autor": "Jonathan Schilling",
+  "licencia": "CC BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Bristol-Myers_Squibb_building_at_100_Nassau_Park_Boulevard_2010.jpg",
+  "y": 0.6
+ },
+ "PFE": {
+  "archivo": "img/pfe.jpg",
+  "titulo": "File:New York City Pfizer World Headquarters 01.jpg",
+  "autor": "Norbert Nagel, Mörfelden-Walldorf, Germany",
+  "licencia": "CC BY-SA 3.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:New_York_City_Pfizer_World_Headquarters_01.jpg",
+  "y": 0.55
+ },
+ "RHM": {
+  "archivo": "img/rhm.jpg",
+  "titulo": "File:Rheinmetall Zentrale Düsseldorf.jpg",
+  "autor": "Dacse",
+  "licencia": "CC BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Rheinmetall_Zentrale_D%C3%BCsseldorf.jpg",
+  "y": 0.2
+ },
+ "JBL": {
+  "archivo": "img/jbl.jpg",
+  "titulo": "File:Jabil Bydgoszcz.jpg",
+  "autor": "Pit1233",
+  "licencia": "CC0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Jabil_Bydgoszcz.jpg",
+  "y": 0.5
+ },
+ "AMD": {
+  "archivo": "img/amd.jpg",
+  "titulo": "File:2485 Augustine Drive headquarters in Santa Clara, California.jpg",
+  "autor": "Coolcaesar",
+  "licencia": "CC BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:2485_Augustine_Drive_headquarters_in_Santa_Clara,_California.jpg",
+  "y": 0.5
+ },
+ "MU": {
+  "archivo": "img/mu.jpg",
+  "titulo": "File:Micron Fab in Taichung, Taiwan.jpeg",
+  "autor": "Thingreenline4546",
+  "licencia": "CC BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Micron_Fab_in_Taichung,_Taiwan.jpeg",
+  "y": 0.5
+ },
+ "WDC": {
+  "archivo": "img/wdc.jpg",
+  "titulo": "File:Western Digital Headquarters.jpg",
+  "autor": "Coolcaesar",
+  "licencia": "CC BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Western_Digital_Headquarters.jpg",
+  "y": 0.5
+ },
+ "IFX": {
+  "archivo": "img/ifx.jpg",
+  "titulo": "File:Campeon Headquarters of Infineon Technologies AG.jpg",
+  "autor": "Mucber",
+  "licencia": "CC BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Campeon_Headquarters_of_Infineon_Technologies_AG.jpg",
+  "y": 0.45
+ },
+ "MRNA": {
+  "archivo": "img/mrna.jpg",
+  "titulo": "File:Moderna Headquarters, December 2020.jpg",
+  "autor": "Fletcher",
+  "licencia": "CC BY 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Moderna_Headquarters,_December_2020.jpg",
+  "y": 0.6
+ },
+ "MTX": {
+  "archivo": "img/mtx.jpg",
+  "titulo": "File:GP7000 MTU-Museum 20231112 03w.jpg",
+  "autor": "Zenwort",
+  "licencia": "CC BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:GP7000_MTU-Museum_20231112_03w.jpg",
+  "y": 0.45
+ },
+ "NKE": {
+  "archivo": "img/nke.jpg",
+  "titulo": "File:Nikeworldheadquarters.jpg",
+  "autor": "Coolcaesar",
+  "licencia": "CC BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Nikeworldheadquarters.jpg",
+  "y": 0.5
  }
 }

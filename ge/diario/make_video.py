@@ -10,6 +10,8 @@ from zoneinfo import ZoneInfo
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 from comun import *
 from comun import _de
+sys.path.insert(0, os.path.join(HERE, "..", "fotos"))
+import fotos   # foto de la empresa (Daniel, 13-dic-2026, permanente): ge/fotos/fotos.json por ticker; sin foto libre, la escena sale sin foto
 from tecnico import calc, accion, INDICE, INDICE_CORTO, MESES, DIAS, TZ, BERLIN, EUROPA, fecha_de, cargar_fx, en_euro, pct_en_euro
 DIR = os.path.abspath(sys.argv[1]); PREVIEW = len(sys.argv) > 2 and sys.argv[2] == "preview"
 W, H, FPS = 1920, 1080, 30
@@ -214,10 +216,16 @@ def s_accion(i, t):
     L2 = textwrap.wrap(J["lectura"], 62)[:max(2, 4 - len(L1))]   # noticia + lectura caben en 4 líneas
     T(f, 0.06, y - 0.03, "\n".join(L2), MUTED, 18, va="top", linespacing=1.3, alpha=c2)
     V = [v for v in (a.get("velas") or []) if fecha_vela_(v["t"]) <= FECHA][-60:]
+    grande = len(V) <= 10   # sin velas en los datos: la foto ocupa todo el hueco del gráfico
+    FOTO = fotos.foto(J.get("foto", J["ticker"]), int(0.42 * W), int((0.40 if grande else 0.18) * H))
+    if FOTO is not None:   # foto libre de la empresa arriba a la derecha (Wikimedia Commons), con autor y licencia debajo
+        yf = 0.345 if grande else 0.565
+        axf = f.add_axes([0.50, yf, 0.42, 0.40 if grande else 0.18]); axf.axis("off"); axf.imshow(FOTO, aspect="auto", alpha=e)
+        f.text(0.92, yf - 0.017, fotos.credito(J.get("foto", J["ticker"])), color=MUTED, fontsize=12, ha="right", alpha=e)
     if len(V) > 10:
         o, hi, lo, c, vol = (np.array([v[k] if v.get(k) is not None else np.nan for v in V], float) for k in "ohlcv")
         n = len(V); m = max(2, int(n * e)); span = np.nanmax(hi) - np.nanmin(lo)
-        ax = f.add_axes([0.50, 0.36, 0.42, 0.38]); clean(ax)
+        ax = f.add_axes([0.50, 0.30, 0.42, 0.21] if FOTO is not None else [0.50, 0.36, 0.42, 0.38]); clean(ax)
         for j in range(m):
             k = TEAL if c[j] >= o[j] else NEG
             ax.vlines(j, lo[j], hi[j], color=k, lw=1.3); ax.add_patch(plt.Rectangle((j - 0.35, min(o[j], c[j])), 0.7, max(abs(c[j] - o[j]), span * 0.003), color=k))
@@ -225,10 +233,10 @@ def s_accion(i, t):
         ax.yaxis.set_major_formatter(plt.FuncFormatter(lambda v, _: num(v, 0 if span > 20 else 2)))
         dd = [fecha_vela_(v["t"]) for v in V]; tk = [j for j in range(3, n) if dd[j].month != dd[j - 1].month]
         ax.set_xticks(tk, [MESES[dd[j].month - 1] for j in tk]); ax.tick_params(axis="x", labelsize=15)
-        ax2 = f.add_axes([0.50, 0.24, 0.42, 0.10]); clean(ax2); ax2.patch.set_alpha(0); ax2.set_zorder(-1)
+        ax2 = f.add_axes([0.50, 0.225, 0.42, 0.07] if FOTO is not None else [0.50, 0.24, 0.42, 0.10]); clean(ax2); ax2.patch.set_alpha(0); ax2.set_zorder(-1)
         ax2.bar(np.arange(m), np.nan_to_num(vol[:m]), color=[TEAL if c[j] >= o[j] else NEG for j in range(m)], alpha=0.75, width=0.7)
         ax2.set_xlim(-1, n); ax2.set_xticks([]); ax2.set_yticks([])
-        T(f, 0.50, 0.75, "Tageskerzen der letzten 3 Monate und Handelsvolumen", MUTED, 17)
+        T(f, 0.50, 0.525 if FOTO is not None else 0.75, "Tageskerzen der letzten 3 Monate und Handelsvolumen", MUTED, 17)
     return to_arr(f)
 
 

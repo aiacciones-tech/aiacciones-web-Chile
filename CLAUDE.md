@@ -1,5 +1,9 @@
 # Notas para sesiones de Claude
 
+- **AIAcciones Chile, TikTok EN PAUSA (Daniel, 18-dic-2026):** ya no se publica en la cuenta vieja de TikTok (0 vistas). Prevalece sobre el texto de
+  las tareas programadas de Chile (resultados nocturnos, diario IPSA, serie fundamental, calendario y dividendos): no escribas ni encoles post-tiktok.txt
+  (si se encola, `scripts/buffer.py` lo marca "pausado" y no lo manda), no esperes `buffer-tiktok.json` y no menciones TikTok en correos ni mensajes.
+  Se reactiva cuando Daniel conecte la cuenta nueva @aiaccioneschile1 a Buffer: variable del repo `BUFFER_TIKTOK_CHILE=activo` y quitar esta nota.
 - **Nabd Wall Street, vídeo diario:** desde el 10-nov-2026 el vídeo dura 8-10 minutos con voz Azure. Antes de empezar la tarea
   diaria, lee `nabd/diario/CLAUDE.md`: sus instrucciones sustituyen a las del texto de la tarea programada donde difieran
   (ya no valen "~230 palabras / máx. 180 s" ni `ejemplo-2026-11-06/` como plantilla; la plantilla es `nabd/diario/ejemplo-2026-11-09/`).
