@@ -1,0 +1,25 @@
+{
+ "slug": "curso-at-03-inditex",
+ "videoId": "hsv3tkiUXgQ",
+ "que": "titulo",
+ "variantes": {
+  "A": {
+   "estilo": "serie",
+   "titulo": "El volumen: Inditex subió un 8,9 % con 2,6 veces su volumen | Análisis técnico fácil, cap. 3"
+  },
+  "B": {
+   "estilo": "pregunta",
+   "titulo": "¿Qué es el volumen en bolsa? Explicado con el gráfico real de Inditex"
+  }
+ },
+ "orden": "BA",
+ "inicio": "2026-12-20",
+ "mostrada": "A",
+ "cambios": [
+  {
+   "variante": "A",
+   "utc": "2026-12-20T08:55:42+00:00"
+  }
+ ],
+ "dias": []
+}
