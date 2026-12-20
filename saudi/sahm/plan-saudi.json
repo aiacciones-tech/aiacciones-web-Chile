@@ -302,7 +302,12 @@
    "nombre_completo": "زين السعودية",
    "latino": "Zain KSA",
    "busqueda": "سهم زين",
-   "hechos": []
+   "hechos": [
+    {
+     "fecha": "2026-12-20",
+     "youtube": "7t6GXkL9GWU"
+    }
+   ]
   },
   {
    "id": "luberef",
