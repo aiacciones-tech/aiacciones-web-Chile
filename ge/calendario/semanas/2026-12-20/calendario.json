@@ -1,0 +1,94 @@
+{
+ "fecha": "2026-12-20",
+ "semana": [
+  "2026-12-21",
+  "2026-12-25"
+ ],
+ "modo": "proximos",
+ "out": "calendario-2026-12-20-GE.mp4",
+ "cabecera": "Wochenkalender der Quartalszahlen",
+ "rango": "21.–25. Dezember 2026",
+ "fuente": "Quellen: Earnings Whispers, TradingView,\nInvestor Relations der Unternehmen\n(Stand 20.12.2026).",
+ "verificacion": {
+  "sin_reportes": "Ninguna de las 22 reporta del 21 al 25-dic (TradingView, datos-serie20-nabd 20-dic 02:14 UTC). Ninguna de JPM, NFLX, JNJ ha publicado aún fecha en su web de inversores (20-dic).",
+  "JPM": "Sin fecha oficial (IR sin eventos a 20-dic); TradingView 14-ene, Earnings Whispers 12-ene (noviembre) → «Mitte Januar», antes de la apertura. Sin consenso (EW no cargó hoy).",
+  "NFLX": "Sin fecha oficial; TradingView 21-ene tras el cierre, EW 19-ene (copia de octubre) → «2. Januarhälfte», tras el cierre. Sin consenso (solo copia antigua).",
+  "JNJ": "TradingView 26-ene (11:20 UTC = antes de la apertura) y Earnings Whispers 26-ene «confirmed», 6:20 ET; IR de J&J aún sin evento → «voraussichtlich Di., 26. Januar». Consenso solo en una fuente (EW 2,53 $ / 26,39 mil M$): fuera.",
+  "MSFT": "Sin fecha oficial: TradingView 26-ene, Earnings Whispers 27-ene (expected), tras el cierre → «Ende Januar». Consenso solo en EW: fuera."
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "titulo": "Weihnachtswoche:\nkeine Zahlen",
+   "sub": "Keine unserer 22 Aktien berichtet.\nIm Januar startet die neue Saison:",
+   "lista": [
+    "JPMorgan",
+    "Netflix",
+    "Johnson & Johnson",
+    "Microsoft"
+   ],
+   "voz": "Weihnachtswoche an der Wall Street: Keine unserer 22 Aktien legt Zahlen vor. Im Januar beginnt die neue Berichtssaison, und das sind die ersten Termine."
+  },
+  {
+   "tipo": "empresa",
+   "n": 1,
+   "nombre": "JPMorgan",
+   "ticker": "JPM",
+   "dia": "Mitte Januar",
+   "momento": "vor US-Börsenbeginn",
+   "hora": "Termin noch nicht bestätigt",
+   "umsatz": "",
+   "eps": "",
+   "estado": "voraussichtlich",
+   "voz": "Mitte Januar eröffnet traditionell JPMorgan die Saison, vor Börsenbeginn. Den genauen Tag hat die Bank noch nicht genannt.",
+   "nota": "Traditionell der Auftakt der Berichtssaison.\nKonsens folgt, sobald der Termin feststeht."
+  },
+  {
+   "tipo": "empresa",
+   "n": 2,
+   "nombre": "Netflix",
+   "ticker": "NFLX",
+   "dia": "2. Januarhälfte",
+   "momento": "nach US-Börsenschluss",
+   "hora": "Termin noch nicht bestätigt",
+   "umsatz": "",
+   "eps": "",
+   "estado": "voraussichtlich",
+   "voz": "In der zweiten Januarhälfte folgt voraussichtlich Netflix, nach Börsenschluss.",
+   "nota": "Konsens folgt, sobald der Termin feststeht."
+  },
+  {
+   "tipo": "empresa",
+   "n": 3,
+   "nombre": "J&J",
+   "ticker": "JNJ",
+   "dia": "Di., 26. Januar",
+   "momento": "vor US-Börsenbeginn",
+   "hora": "ab etwa 12:20 Uhr deutscher Zeit",
+   "umsatz": "",
+   "eps": "",
+   "estado": "voraussichtlich",
+   "voz": "Voraussichtlich am Dienstag, 26. Januar, vor Börsenbeginn: Johnson und Johnson.",
+   "nota": "Johnson & Johnson.\nTermin laut Earnings Whispers bestätigt,\nvom Unternehmen noch nicht veröffentlicht."
+  },
+  {
+   "tipo": "empresa",
+   "n": 4,
+   "nombre": "Microsoft",
+   "ticker": "MSFT",
+   "dia": "Ende Januar",
+   "momento": "nach US-Börsenschluss",
+   "hora": "Termin noch nicht bestätigt",
+   "umsatz": "",
+   "eps": "",
+   "estado": "voraussichtlich",
+   "voz": "Und Ende Januar, nach Börsenschluss, berichtet Microsoft. Die Erwartungen der Analysten nennen wir, sobald die Termine feststehen.",
+   "nota": "Konsens folgt, sobald der Termin feststeht."
+  },
+  {
+   "tipo": "fin",
+   "titular": "Folge dem Kanal für die Analyse\njeder Zahlenvorlage.",
+   "voz": "Folge dem Kanal für die Analyse jeder Zahlenvorlage. Keine Anlageberatung. Nur zu Informationszwecken."
+  }
+ ]
+}
