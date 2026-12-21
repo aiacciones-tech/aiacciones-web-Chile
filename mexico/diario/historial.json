@@ -5,5 +5,6 @@
  {"fecha": "2026-12-16", "id": "gfnorte-3t26", "emisora": "GFNORTE", "tema": "3T26: utilidad +20%, cartera +11%"},
  {"fecha": "2026-12-17", "id": "femsa-3t26", "emisora": "FEMSA", "tema": "3T26: utilidad +81%, OXXO tiendas iguales +9.2%"},
  {"fecha": "2026-12-18", "id": "cemex-3t26", "emisora": "CEMEX", "tema": "3T26: utilidad +55%, EBITDA México +30%"},
- {"fecha": "2026-12-19", "id": "walmex-3t26-diario", "emisora": "WALMEX", "tema": "3T26: vende +3% pero utilidad -6.1% (primer gancho nuevo)"}
+ {"fecha": "2026-12-19", "id": "walmex-3t26-diario", "emisora": "WALMEX", "tema": "3T26: vende +3% pero utilidad -6.1% (primer gancho nuevo)"},
+ {"fecha": "2026-12-21", "id": "kof-3t26", "emisora": "KOF", "tema": "3T26: flujo +16.2% pero utilidad +5.5%"}
 ]

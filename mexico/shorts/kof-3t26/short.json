@@ -1,0 +1,102 @@
+{
+  "empresa": "Coca-Cola FEMSA",
+  "periodo": "3T26",
+  "foto": "KOF",
+  "out": "short.mp4",
+  "voz": "es-MX-JorgeNeural",
+  "rate": "+5%",
+  "fuente": "Fuente: reporte 3T26 de Coca-Cola FEMSA (26-oct-2026),\nvía Vanguardia/Reforma, El CEO y Expansión. Cifras en pesos.",
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "kicker": "Bolsa Mexicana · KOF",
+      "big": "+16.2%",
+      "big_fs": 180,
+      "color": "verde",
+      "big_label": "flujo operativo vs. 3T25",
+      "titulo": "Coca-Cola FEMSA\nopera mejor…",
+      "pregunta": "¿Por qué gana solo 5.5% más?",
+      "voz": "Más 16.2 por ciento. Así creció el flujo de Coca-Cola FEMSA. ¿Por qué su utilidad subió mucho menos? Soy Mateo, presentador con IA, y te lo explico."
+    },
+    {
+      "tipo": "cifra",
+      "n": 1,
+      "label": "Ingresos del trimestre",
+      "big": "$79,718 M",
+      "delta": "+10.9% vs. 3T25",
+      "color": "verde",
+      "nota": "Millones de pesos. Julio a septiembre de 2026.",
+      "voz": "Uno. Ingresó 79 mil 718 millones de pesos, casi once por ciento más."
+    },
+    {
+      "tipo": "cifra",
+      "n": 2,
+      "label": "Flujo operativo (EBITDA)",
+      "big": "+16.2%",
+      "delta": "crece más que las ventas",
+      "color": "verde",
+      "nota": "Variación anual del flujo de operación.",
+      "voz": "Dos. Su flujo operativo creció 16.2 por ciento, más rápido que las ventas."
+    },
+    {
+      "tipo": "cifra",
+      "n": 3,
+      "label": "Utilidad neta",
+      "big": "+5.5%",
+      "delta": "vs. 3T25",
+      "color": "oro",
+      "nota": "Participación controladora. Debajo de lo esperado.",
+      "voz": "Tres. Pero su utilidad neta solo subió 5.5 por ciento: abajo del flujo operativo."
+    },
+    {
+      "tipo": "cifra",
+      "n": 4,
+      "label": "México y Centroamérica",
+      "big": "$45,976 M",
+      "delta": "+8.3% en ingresos",
+      "color": "verde",
+      "nota": "Su mercado más grande.",
+      "voz": "Cuatro. México y Centroamérica, su mercado más grande, ingresó 8.3 por ciento más."
+    },
+    {
+      "tipo": "fin",
+      "nombre": "KOF · 3T26",
+      "titular": "Opera mejor, pero la\nutilidad crece menos.",
+      "cta": "Suscríbete: más acciones BMV",
+      "voz": "Son datos, no recomendación. AI Acciones México no tiene posiciones en las empresas analizadas. Suscríbete para ver más acciones de la Bolsa Mexicana."
+    }
+  ],
+  "youtube": {
+    "privacy": "public",
+    "title": "Coca-Cola FEMSA: flujo +16.2%, pero utilidad solo +5.5% | 3T26 #Shorts",
+    "description": "Coca-Cola FEMSA (KOF) en el tercer trimestre de 2026, en 4 cifras:\n• Ingresos: 79,718 millones de pesos (+10.9%).\n• Flujo operativo (EBITDA): +16.2% anual.\n• Utilidad neta de la participación controladora: +5.5%, debajo de lo esperado.\n• México y Centroamérica: ingresos de 45,976 millones de pesos (+8.3%).\n\nFuente: reporte del 3T26 de Coca-Cola FEMSA (26 de octubre de 2026), vía Vanguardia (Reforma), El CEO y Expansión.\n\nFoto: «Coca Cola-FEMSA CDMX -i---i- (29950751183).jpg», Gobierno CDMX, CC0, https://commons.wikimedia.org/wiki/File:Coca_Cola-FEMSA_CDMX_-i---i-_(29950751183).jpg (recortada y oscurecida).\n\nHerramientas que usamos para seguir la Bolsa (enlace de afiliado: si te suscribes, el canal puede recibir una comisión sin costo extra para ti): https://aiacciones.es/mexico/?utm_source=youtube&utm_medium=descripcion&utm_campaign=herramientas\n\nPresenta Mateo, el presentador virtual de AI Acciones México: es una inteligencia artificial; su voz es sintética y el análisis se revisa con las fuentes oficiales.\n\nSon datos, no recomendación. AI Acciones México no tiene posiciones en las empresas analizadas. Invertir conlleva riesgo.\n\n#CocaColaFEMSA #KOF #BolsaMexicana #BMV #Shorts",
+    "tags": [
+      "Coca-Cola FEMSA",
+      "KOF",
+      "KOFUBL",
+      "resultados 3T26",
+      "Bolsa Mexicana de Valores",
+      "BMV",
+      "acciones mexicanas",
+      "AI Acciones México"
+    ]
+  },
+  "redes": {
+    "facebook": "Coca-Cola FEMSA opera mejor… pero su utilidad crece menos 🥤\n\n• Ingresos: $79,718 M (+10.9%)\n• Flujo operativo: +16.2%\n• Utilidad neta: +5.5%\n• México y Centroamérica: $45,976 M (+8.3%)\n\nMás acciones de la Bolsa Mexicana en YouTube 👉 https://www.youtube.com/@aiaccionesmexico\n\nPresenta Mateo, presentador virtual con IA (voz sintética). Son datos, no recomendación.\nFoto: Gobierno CDMX, CC0 (Wikimedia Commons).\n\n#CocaColaFEMSA #KOF #BolsaMexicana #BMV",
+    "instagram": "Coca-Cola FEMSA opera mejor… pero su utilidad crece menos 🥤\n\n• Ingresos: $79,718 M (+10.9%)\n• Flujo operativo: +16.2%\n• Utilidad neta: +5.5%\n• México y Centroamérica: $45,976 M (+8.3%)\n\nMás acciones de la Bolsa Mexicana en YouTube: @aiaccionesmexico (enlace en el perfil)\n\nPresenta Mateo, presentador virtual con IA (voz sintética). Son datos, no recomendación.\nFoto: Gobierno CDMX, CC0 (Wikimedia Commons).\n\n#CocaColaFEMSA #KOF #BolsaMexicana #BMV #Inversiones",
+    "threads": "Coca-Cola FEMSA opera mejor… pero su utilidad crece menos 🥤\n\n• Ingresos: $79,718 M (+10.9%)\n• Flujo operativo: +16.2%\n• Utilidad neta: +5.5%\n• México y Centroamérica: +8.3%\n\nMás acciones de la BMV en YouTube: @aiaccionesmexico\n\nPresenta Mateo, presentador con IA (voz sintética). Son datos, no recomendación. Foto: Gobierno CDMX, CC0."
+  },
+  "verificacion": {
+    "fuentes": [
+      "https://vanguardia.com.mx/dinero/reporta-kof-alza-de-162-en-su-flujo-operativo-HM24393026",
+      "https://elceo.com/mercados/acciones-coca-cola-femsa-caen-bmv-aumentar-ventas-en-el-3t26/",
+      "https://expansion.mx/empresas/2026/10/27/coca-cola-femsa-ventas-mexico-ieps-tercer-trimestre-2026"
+    ],
+    "fuera": [
+      "Monto del flujo/EBITDA (16,794 vs 16,984: las fuentes difieren)",
+      "Monto de la utilidad neta (6,223 vs 6,233: las fuentes difieren)",
+      "Volumen +5.3% (solo Vanguardia)",
+      "Caída de la acción 6.4% (solo El CEO)"
+    ]
+  }
+}
