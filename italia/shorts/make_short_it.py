@@ -37,7 +37,7 @@ def fondo_foto(f, zoom=1.0):
         if im is None: _FONDO[k] = None
         else:
             y = np.linspace(0, 1, H)[:, None, None]  # 0 arriba
-            al = np.clip(0.62 - 0.9 * y, 0.16, 0.62) + np.clip((y - 0.80) * 0.8, 0, 0.12)  # más visible arriba
+            al = np.clip(0.50 - 0.8 * y, 0.16, 0.50) + np.clip((y - 0.80) * 0.8, 0, 0.12)  # más visible arriba
             bg = np.array([int(BG[i:i + 2], 16) for i in (1, 3, 5)], np.float32)
             _FONDO[k] = (im.astype(np.float32) * al + bg * (1 - al)).astype(np.uint8)
     if _FONDO[k] is None: return
@@ -121,7 +121,7 @@ def s_gancho(e, t):
     """Gancho (Daniel, 19-dic-2026): la cifra en grande desde el segundo 0, contando hasta su valor, con zoom sobre la foto;
     debajo el contraste o pregunta. Luca se presenta en voz hacia el segundo 3; el rótulo de IA está en pantalla desde el inicio."""
     f = fig(); fondo_foto(f, zoom=1.0 + 0.12 * (1 - ease(t)))
-    f.text(0.07, 0.765, e["kicker"].upper(), color=VERDE, fontsize=32, weight="bold")
+    f.text(0.07, 0.765, e["kicker"].upper(), color=FG, fontsize=32, weight="bold")
     f.text(0.06, 0.585, contar(e["big"], 0.35 + 0.65 * ease(t / 0.7)), color=col(e["color"]), fontsize=e.get("big_fs", 215), weight="bold")
     f.text(0.07, 0.545, e["big_label"], color=FG, fontsize=42, weight="bold")
     b = ease((t - 0.25) / 0.5)

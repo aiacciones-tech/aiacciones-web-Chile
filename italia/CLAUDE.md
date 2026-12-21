@@ -1,0 +1,56 @@
+# AI Azioni Italia (@aiazioniitalia): instrucciones vigentes
+
+Canal de YouTube de bolsa italiana (Borsa Italiana / FTSE MIB), réplica de AI Acciones México (`mexico/`). Con Daniel, en español;
+el contenido del canal (vídeos, títulos, descripciones, redes), en italiano natural de Italia.
+Este canal solo toca `italia/`, sus workflows `*-italia.yml` y sus secretos `*_IT_*`. Fusionar en `main` necesita el visto bueno
+explícito de Daniel en el hilo.
+
+Estado (21-dic-2026): fase 0, montaje. Nombre, handle, presentador y horario pendientes de confirmar por Daniel (propuesta: AI Azioni
+Italia, @aiazioniitalia, Luca con `it-IT-DiegoNeural` +5 %, L-V 18:30-19:30 Milán). Cuentas y secretos aún sin crear.
+
+## Piezas
+
+| Pieza | Qué hace |
+|---|---|
+| `marca/make_marca.py` | Logo (fondo transparente), foto de perfil, banner de YouTube y bienvenida. Paleta: verde #009246, bianco, rosso #CE2B37, azzurro #2E86DE (acento; México usa oro), fondo #0B101A. |
+| `shorts/<id>/short.json` | Guion del Short, mismo formato que México (`gancho`, `cifra`, `kpis`, `fin`, `youtube`, `redes`, `verificacion`). |
+| `shorts/voz_it.py` | Voz con edge-tts (`voz` y `rate` del JSON). |
+| `shorts/make_short_it.py` | Render 9:16 (copia del de México con gancho y foto). Cifras en formato italiano: `1.896`, `39,7%`. `preview` saca PNG en `aud/`. Falla si pasa de 59 s. |
+| `youtube/subir_short.py` | Subida con `YT_IT_*`, `containsSyntheticMedia`, idioma `it`; se niega si el token no es de un canal con «Itali» en el nombre. `verificar` solo comprueba el token. |
+| `buffer/buffer_it.py`, `buffer/textos_short.py` | Facebook (reel), Instagram (reel), Threads y LinkedIn vía Buffer (`BUFFER_IT_TOKEN`, `BUFFER_IT_TOKEN2`, variables `BUFFER_CANAL_*_IT`). |
+| `telegram/telegram_it.py` | Canal de Telegram (`TELEGRAM_IT_BOT_TOKEN`, variable opcional `TELEGRAM_CHANNEL_IT`, por defecto @aiazioniitalia). |
+| `fotos/fotos_it.py`, `fotos/fotos.json`, `fotos/img/` | Biblioteca de fotos libres de Wikimedia Commons por ticker (RACE, ISP…), con autor, licencia y página. |
+| `pedir.sh` + `voz/voz_pedido.py` | Desde el contenedor (que no llega ni a edge-tts ni a Wikimedia): pide voces o fotos a GitHub Actions y espera el resultado. |
+
+Workflows: `short-italia.yml` (voz → render → subida → Buffer → Telegram; `workflow_dispatch` con `id`, `subir`, `redes`),
+`buffer-italia.yml` (verificar/publicar una carpeta de `italia/buffer/`), `verifica-italia.yml` (comprueba YouTube, Buffer y Telegram
+sin publicar), y dos que se lanzan por push y por eso funcionan sin estar en `main`: `voz-italia.yml` (ramas `voz-it-pedido-*`) y
+`fotos-italia.yml` (ramas `fotos-it-pedido-*`, usa `fotos-cl/commons.py` en solo lectura). Los de `workflow_dispatch` solo se pueden
+lanzar cuando existen en `main`.
+
+## Voz
+
+edge-tts solo tiene hoy dos voces italianas: `it-IT-DiegoNeural` (masculina) e `it-IT-IsabellaNeural` (femenina). Giuseppe y Elsa
+devuelven el mismo audio que Diego e Isabella (comprobado el 21-dic-2026). Para ver la lista: `{"listar": "it-"}` en un pedido de voz.
+Mientras Daniel no confirme cómo lee Diego las cifras con punto y coma, la `voz` lleva los números en letras
+(«milleottocentonovantasei milioni», «trentanove virgola sette per cento»); en pantalla, formato italiano.
+
+## Flujo de un Short
+
+1. Guion en `italia/shorts/<id>/short.json` (plantilla: `ferrari-3t26`). Regla del gancho: la cifra en el segundo 0 y en voz como
+   primeras palabras, luego la pregunta, y Luca se presenta («Sono Luca, presentatore con IA di AI Azioni Italia»); voz del gancho ≤ 10 s;
+   total 45-55 s. Cierre: «Sono dati, non una raccomandazione. AI Azioni Italia non ha posizioni nelle società analizzate. Iscriviti…».
+2. Cada cifra en dos fuentes (Teleborsa, Il Sole 24 Ore, Milano Finanza, Forbes Italia, Reuters, comunicados); lo de una sola fuente va
+   a `verificacion.fuera`. Nada calculado presentado como dato.
+3. Foto: `bash italia/pedir.sh fotos-buscar <id> <pedido> <dir>`, mirar las miniaturas, `fotos-bajar`, copiar a `fotos/img/<ticker>.jpg`
+   y añadir la entrada a `fotos.json`. Sin foto libre clara, sin `"foto"`. Nunca logos.
+4. `python3 italia/shorts/make_short_it.py italia/shorts/<id>/short.json preview` y revisar los PNG.
+5. Para oírlo entero antes de publicar: `bash italia/pedir.sh voz <id> italia/shorts/<id>/short.json italia/shorts/<id>/voz` y render sin
+   `preview` (el mp4 queda local; `voz/`, `aud/` y `*.mp4` están en `.gitignore`).
+6. Publicar (cuando los workflows estén en `main`): `gh api -X POST repos/aiacciones-tech/aiacciones-web-chile/actions/workflows/short-italia.yml/dispatches -f ref=<rama> -f "inputs[id]=<id>" -f "inputs[subir]=si" -f "inputs[redes]=si"`.
+
+Descripción de YouTube: cifras, fuentes, crédito de la foto, enlace de afiliado
+`https://aiacciones.es/italia/?utm_source=youtube&utm_medium=descripcion&utm_campaign=herramientas` con «link di affiliazione»
+(solo cuando la landing exista), la frase de Luca (IA, voz sintética), «Contenuto a scopo informativo ed educativo. Non costituisce
+consulenza finanziaria né sollecitazione all'investimento» y «Sono dati, non una raccomandazione». Nunca «da comprare», «occasione»,
+«sottovalutata», precios objetivo propios ni recomendaciones (CONSOB / MiFID II / MAR).

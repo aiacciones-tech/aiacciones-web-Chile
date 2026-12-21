@@ -52,8 +52,11 @@ def fin(im, w, h):
 
 def logo():
     # El render de Shorts recorta (110,110)-(690,690): el símbolo cabe dentro con margen.
-    im = lienzo(800, 800); d = ImageDraw.Draw(im)
-    simbolo(d, 400 * SS, 400 * SS, 540 * SS)
+    # Fondo transparente fuera del cuadrado (para que no se vea un recuadro oscuro sobre la foto de los Shorts); dentro, el azul noche.
+    im = Image.new("RGBA", (800 * SS, 800 * SS), BG + (0,)); d = ImageDraw.Draw(im)
+    s = 540 * SS; c = 400 * SS
+    d.rounded_rectangle((c - s / 2, c - s / 2, c + s / 2, c + s / 2), radius=s * 0.2, fill=BG + (255,))
+    simbolo(d, c, c, s)
     fin(im, 800, 800).save(os.path.join(AQUI, "logo-aiazioni-italia.png"))
 
 

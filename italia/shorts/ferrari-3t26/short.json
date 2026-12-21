@@ -1,0 +1,117 @@
+{
+  "empresa": "Ferrari",
+  "periodo": "Q3 2026",
+  "foto": "RACE",
+  "out": "short.mp4",
+  "voz": "it-IT-DiegoNeural",
+  "rate": "+5%",
+  "fuente": "Fonte: risultati del 3° trimestre 2026 di Ferrari (3 nov 2026),\nvia Teleborsa, Forbes Italia e Calcio e Finanza. Cifre in euro.",
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "kicker": "Piazza Affari · FTSE MIB · RACE",
+      "big": "+13%",
+      "color": "verde",
+      "big_label": "utile netto vs. Q3 2025",
+      "titulo": "L'utile di Ferrari\ncorre più dei ricavi",
+      "pregunta": "Come ci riesce?",
+      "voz": "Più tredici per cento: tanto è cresciuto l'utile di Ferrari in un trimestre. Come ci riesce? Sono Luca, presentatore con IA di AI Azioni Italia."
+    },
+    {
+      "tipo": "cifra",
+      "n": 1,
+      "label": "Ricavi netti",
+      "big": "1.896 mln €",
+      "delta": "+7% vs. Q3 2025",
+      "color": "verde",
+      "nota": "Milioni di euro. Luglio-settembre 2026.",
+      "voz": "Uno. Ricavi per milleottocentonovantasei milioni di euro: più sette per cento."
+    },
+    {
+      "tipo": "cifra",
+      "n": 2,
+      "label": "Utile netto",
+      "big": "431 mln €",
+      "delta": "+13% vs. Q3 2025",
+      "color": "verde",
+      "nota": "Utile diluito per azione: 2,44 €.",
+      "voz": "Due. L'utile netto sale a quattrocentotrentuno milioni: cresce più dei ricavi."
+    },
+    {
+      "tipo": "kpis",
+      "n": 3,
+      "label": "Tre: margini e consegne",
+      "items": [
+        [
+          "39,7%",
+          "margine EBITDA\n(753 mln €, +12%)",
+          "azzurro"
+        ],
+        [
+          "3.368",
+          "auto consegnate\nnel trimestre",
+          "fg"
+        ]
+      ],
+      "voz": "Tre. Il margine operativo lordo è al trentanove virgola sette per cento, con tremilatrecentosessantotto auto consegnate."
+    },
+    {
+      "tipo": "cifra",
+      "n": 4,
+      "label": "Free cash flow industriale",
+      "big": "567 mln €",
+      "delta": "+43% vs. Q3 2025",
+      "color": "azzurro",
+      "nota": "Stime 2026 alzate: ricavi a circa 7,65 mld €.",
+      "voz": "Quattro. La cassa industriale sale del quarantatré per cento, a cinquecentosessantasette milioni. E Ferrari alza le stime sul 2026."
+    },
+    {
+      "tipo": "fin",
+      "nombre": "Ferrari · Q3 2026",
+      "titular": "Più margini, più utile\ne stime 2026 alzate.",
+      "cta": "Iscriviti: altre azioni del FTSE MIB",
+      "voz": "Sono dati, non una raccomandazione. AI Azioni Italia non ha posizioni nelle società analizzate. Iscriviti per altre azioni di Piazza Affari."
+    }
+  ],
+  "youtube": {
+    "privacy": "private",
+    "title": "Ferrari: utile +13% nel terzo trimestre 2026, in 4 cifre #Shorts",
+    "description": "Ferrari (RACE) nel terzo trimestre 2026, in 4 cifre:\n• Ricavi netti: 1.896 milioni di euro (+7%).\n• Utile netto: 431 milioni di euro (+13%); utile diluito per azione 2,44 euro.\n• EBITDA: 753 milioni di euro (+12%), margine del 39,7%. Consegne: 3.368 vetture.\n• Free cash flow industriale: 567 milioni di euro (+43%).\nGuidance 2026 alzata: ricavi a circa 7,65 miliardi di euro (da 7,6).\n\nFonti: comunicato sui risultati del terzo trimestre 2026 di Ferrari (3 novembre 2026), via Teleborsa, Forbes Italia e Calcio e Finanza.\n\nFoto: ingresso dello stabilimento Ferrari a Maranello. «フェラーリ本社前 (36309429124).jpg», nimame, CC BY 2.0, https://commons.wikimedia.org/wiki/File:%E3%83%95%E3%82%A7%E3%83%A9%E3%83%BC%E3%83%AA%E6%9C%AC%E7%A4%BE%E5%89%8D_(36309429124).jpg (ritagliata e scurita).\n\nStrumenti che usiamo per seguire la Borsa (link di affiliazione: se ti abboni, il canale può ricevere una commissione senza costi extra per te): https://aiacciones.es/italia/?utm_source=youtube&utm_medium=descripcion&utm_campaign=herramientas\n\nPresenta Luca, il presentatore virtuale di AI Azioni Italia: è un'intelligenza artificiale, la sua voce è sintetica e i dati sono verificati su almeno due fonti.\n\nContenuto a scopo informativo ed educativo. Non costituisce consulenza finanziaria né sollecitazione all'investimento. Sono dati, non una raccomandazione. AI Azioni Italia non ha posizioni nelle società analizzate. Investire comporta rischi.\n\n#Ferrari #PiazzaAffari #FTSEMIB #BorsaItaliana #Shorts",
+    "tags": [
+      "Ferrari",
+      "RACE",
+      "Ferrari trimestrale",
+      "risultati terzo trimestre 2026",
+      "Piazza Affari",
+      "FTSE MIB",
+      "Borsa Italiana",
+      "azioni italiane",
+      "AI Azioni Italia"
+    ]
+  },
+  "redes": {
+    "facebook": "Ferrari: utile netto +13% nel terzo trimestre 2026 🏎️\n\n• Ricavi: 1.896 mln € (+7%)\n• Utile netto: 431 mln € (+13%)\n• Margine EBITDA: 39,7%\n• Free cash flow industriale: 567 mln € (+43%)\n• Stime 2026 alzate: ricavi a circa 7,65 mld €\n\nAltre azioni di Piazza Affari su YouTube 👉 https://www.youtube.com/@aiazioniitalia\n\nPresenta Luca, presentatore virtuale con IA (voce sintetica). Sono dati, non una raccomandazione.\nFoto: nimame, CC BY 2.0 (Wikimedia Commons).\n\n#Ferrari #PiazzaAffari #FTSEMIB #BorsaItaliana",
+    "instagram": "Ferrari: utile netto +13% nel terzo trimestre 2026 🏎️\n\n• Ricavi: 1.896 mln € (+7%)\n• Utile netto: 431 mln € (+13%)\n• Margine EBITDA: 39,7%\n• Free cash flow industriale: 567 mln € (+43%)\n• Stime 2026 alzate: ricavi a circa 7,65 mld €\n\nAltre azioni di Piazza Affari su YouTube: @aiazioniitalia (link in bio)\n\nPresenta Luca, presentatore virtuale con IA (voce sintetica). Sono dati, non una raccomandazione.\nFoto: nimame, CC BY 2.0 (Wikimedia Commons).\n\n#Ferrari #PiazzaAffari #FTSEMIB #BorsaItaliana #Investimenti",
+    "threads": "Ferrari: utile netto +13% nel terzo trimestre 2026 🏎️\n\n• Ricavi: 1.896 mln € (+7%)\n• Utile netto: 431 mln € (+13%)\n• Margine EBITDA: 39,7%\n• Free cash flow industriale: 567 mln € (+43%)\n\nAltre azioni di Piazza Affari su YouTube: @aiazioniitalia\n\nPresenta Luca, presentatore con IA (voce sintetica). Sono dati, non una raccomandazione. Foto: nimame, CC BY 2.0."
+  },
+  "verificacion": {
+    "fuentes": [
+      "https://www.teleborsa.it/News/2026/11/03/ferrari-alza-la-guidance-2026-mix-e-personalizzazioni-trainano-la-crescita-75.html",
+      "https://forbes.it/2026/11/03/ferrari-accelera-terzo-trimestre-2026-alza-stime",
+      "https://www.calcioefinanza.it/2026/11/03/terzo-trimestre-ferrari-ricavi-utile-netto/",
+      "https://www.sicurauto.it/news/novita-del-mercato/ferrari-boom-nel-terzo-trimestre-2026-utile-13-exploit-della-luce/"
+    ],
+    "cifras": {
+      "ricavi 1.896 mln +7%": "Teleborsa, Forbes, Calcio e Finanza, Sicurauto",
+      "utile netto 431 mln +13%": "Forbes, Calcio e Finanza, Sicurauto (Teleborsa: 431 mln)",
+      "EBITDA 753 mln +12%, margine 39,7%": "Teleborsa, Forbes, Calcio e Finanza",
+      "consegne 3.368": "Forbes, Sicurauto",
+      "FCF industriale 567 mln +43%": "Forbes, Calcio e Finanza (Teleborsa: 567 mln)",
+      "guidance ricavi ~7,65 mld (da 7,6)": "Teleborsa, Calcio e Finanza",
+      "EPS diluito 2,44": "Teleborsa, Calcio e Finanza"
+    },
+    "fuera": [
+      "Consegne -33 unità vs Q3 2025 (solo Sicurauto)"
+    ]
+  }
+}
