@@ -20,14 +20,16 @@ def linea(e, corta=False):
 
 
 lista = "\n".join(linea(e) for e in E); lista_corta = "\n".join(linea(e, True) for e in E)
-gancho = f"هذا الأسبوع تعلن {G['estrella']} نتائجها، و{len(E) - 1} شركات أخرى."
+otras = G.get("otras") or ("وشركة أخرى" if len(E) == 2 else f"و{len(E) - 1} شركات أخرى")  # "otras" en el gancho manda (p. ej. «وكيه بي هوم»)
+gancho = (f"هذا الأسبوع تعلن {G['estrella']} {otras} نتائجهما." if len(E) == 2
+          else f"هذا الأسبوع تعلن {G['estrella']} نتائجها، {otras}.")
 nota_qse = "" if hay_qse else "بورصة قطر: اكتمل موسم نتائج الربع الثالث، ولا إفصاحات نتائج مقررة هذا الأسبوع."
 nabd = f"ولأسهم وول ستريت بالعربي تابع قناة نبض وول ستريت: {NABD}" if hay_eeuu else ""
 tags_t = " ".join(f"#{e['ticker']}" for e in E[:5])
 hashtags = f"#تقويم_النتائج #أسهم_قطر #بورصة_قطر {'#وول_ستريت ' if hay_eeuu else ''}{tags_t} #Shorts"
 
 meta = {
-    "title": f"تقويم النتائج الأسبوعي: {G['estrella']} و{len(E) - 1} شركات أخرى ({G['semana']}) #Shorts",
+    "title": f"تقويم النتائج الأسبوعي: {G['estrella']} {otras} ({G['semana']}) #Shorts",
     "description": "\n".join(x for x in [
         f"تقويم النتائج الأسبوعي ({G['semana']}): {gancho}", nota_qse, "", lista, "",
         "التقديرات متوسط توقعات المحللين وقد تتغير قبل الإعلان. التوقيت: بورصة قطر بتوقيت الدوحة، ووول ستريت بتوقيت نيويورك.",
