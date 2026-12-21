@@ -330,7 +330,12 @@
    "nombre_completo": "دار الأركان",
    "latino": "Dar Al Arkan",
    "busqueda": "سهم دار الأركان",
-   "hechos": []
+   "hechos": [
+    {
+     "fecha": "2026-12-21",
+     "youtube": "jif0V6tRdjg"
+    }
+   ]
   },
   {
    "id": "saudicement",
