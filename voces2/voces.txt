@@ -1,0 +1,2 @@
+it-IT-DiegoNeural	Male	Microsoft Diego Online (Natural) - Italian (Italy)
+it-IT-IsabellaNeural	Female	Microsoft Isabella Online (Natural) - Italian (Italy)
