@@ -1,0 +1,124 @@
+{
+ "RACE": [
+  {
+   "titulo": "File:フェラーリ本社前 (36309429124).jpg",
+   "licencia": "CC BY 2.0",
+   "libre": true,
+   "autor": "nimame",
+   "ancho": 4000,
+   "alto": 3000,
+   "pagina": "https://commons.wikimedia.org/wiki/File:%E3%83%95%E3%82%A7%E3%83%A9%E3%83%BC%E3%83%AA%E6%9C%AC%E7%A4%BE%E5%89%8D_(36309429124).jpg",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/%E3%83%95%E3%82%A7%E3%83%A9%E3%83%BC%E3%83%AA%E6%9C%AC%E7%A4%BE%E5%89%8D_%2836309429124%29.jpg/500px-%E3%83%95%E3%82%A7%E3%83%A9%E3%83%BC%E3%83%AA%E6%9C%AC%E7%A4%BE%E5%89%8D_%2836309429124%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "Maranello factory",
+   "n": "RACE-1"
+  },
+  {
+   "titulo": "File:Ferrari 575M Maranello (14058614143).jpg",
+   "licencia": "CC BY 2.0",
+   "libre": true,
+   "autor": "ilikewaffles11",
+   "ancho": 3264,
+   "alto": 2448,
+   "pagina": "https://commons.wikimedia.org/wiki/File:Ferrari_575M_Maranello_(14058614143).jpg",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Ferrari_575M_Maranello_%2814058614143%29.jpg/500px-Ferrari_575M_Maranello_%2814058614143%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "Ferrari 550 Maranello",
+   "n": "RACE-2"
+  },
+  {
+   "titulo": "File:Ferrari-Museum Maranello 8.JPG",
+   "licencia": "CC BY-SA 3.0",
+   "libre": true,
+   "autor": "Wistula",
+   "ancho": 5184,
+   "alto": 3456,
+   "pagina": "https://commons.wikimedia.org/wiki/File:Ferrari-Museum_Maranello_8.JPG",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Ferrari-Museum_Maranello_8.JPG/500px-Ferrari-Museum_Maranello_8.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "Ferrari-Museum Maranello",
+   "n": "RACE-3"
+  },
+  {
+   "titulo": "File:Ferrari 550 Maranello Ferrari wilmslow.jpg",
+   "licencia": "CC BY 4.0",
+   "libre": true,
+   "autor": "Calreyn88",
+   "ancho": 13608,
+   "alto": 10206,
+   "pagina": "https://commons.wikimedia.org/wiki/File:Ferrari_550_Maranello_Ferrari_wilmslow.jpg",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Ferrari_550_Maranello_Ferrari_wilmslow.jpg/500px-Ferrari_550_Maranello_Ferrari_wilmslow.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "Ferrari 550",
+   "n": "RACE-4"
+  },
+  {
+   "titulo": "File:Musée Ferrari Maranello 0010.JPG",
+   "licencia": "CC BY-SA 3.0",
+   "libre": true,
+   "autor": "Arnaud 25",
+   "ancho": 1600,
+   "alto": 1200,
+   "pagina": "https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_Ferrari_Maranello_0010.JPG",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Mus%C3%A9e_Ferrari_Maranello_0010.JPG/500px-Mus%C3%A9e_Ferrari_Maranello_0010.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "Galleria Ferrari",
+   "n": "RACE-5"
+  },
+  {
+   "titulo": "File:Musée Ferrari Maranello 0003.JPG",
+   "licencia": "CC BY-SA 3.0",
+   "libre": true,
+   "autor": "Arnaud 25",
+   "ancho": 1600,
+   "alto": 1200,
+   "pagina": "https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_Ferrari_Maranello_0003.JPG",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Mus%C3%A9e_Ferrari_Maranello_0003.JPG/500px-Mus%C3%A9e_Ferrari_Maranello_0003.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "Galleria Ferrari",
+   "n": "RACE-6"
+  },
+  {
+   "titulo": "File:Musée Ferrari Maranello 0005.JPG",
+   "licencia": "CC BY-SA 3.0",
+   "libre": true,
+   "autor": "Arnaud 25",
+   "ancho": 1600,
+   "alto": 1200,
+   "pagina": "https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_Ferrari_Maranello_0005.JPG",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Mus%C3%A9e_Ferrari_Maranello_0005.JPG/500px-Mus%C3%A9e_Ferrari_Maranello_0005.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "Galleria Ferrari",
+   "n": "RACE-7"
+  },
+  {
+   "titulo": "File:Musée Ferrari Maranello 0001.JPG",
+   "licencia": "CC BY-SA 3.0",
+   "libre": true,
+   "autor": "Arnaud 25",
+   "ancho": 1600,
+   "alto": 1200,
+   "pagina": "https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_Ferrari_Maranello_0001.JPG",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Mus%C3%A9e_Ferrari_Maranello_0001.JPG/500px-Mus%C3%A9e_Ferrari_Maranello_0001.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "Galleria Ferrari",
+   "n": "RACE-8"
+  },
+  {
+   "titulo": "File:Musée Ferrari Maranello 0011.JPG",
+   "licencia": "CC BY-SA 3.0",
+   "libre": true,
+   "autor": "Arnaud 25",
+   "ancho": 1600,
+   "alto": 1200,
+   "pagina": "https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_Ferrari_Maranello_0011.JPG",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Mus%C3%A9e_Ferrari_Maranello_0011.JPG/500px-Mus%C3%A9e_Ferrari_Maranello_0011.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "Galleria Ferrari",
+   "n": "RACE-9"
+  },
+  {
+   "titulo": "File:Musée Ferrari Maranello 0006.JPG",
+   "licencia": "CC BY-SA 3.0",
+   "libre": true,
+   "autor": "Arnaud 25",
+   "ancho": 1600,
+   "alto": 1200,
+   "pagina": "https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_Ferrari_Maranello_0006.JPG",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Mus%C3%A9e_Ferrari_Maranello_0006.JPG/500px-Mus%C3%A9e_Ferrari_Maranello_0006.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "Galleria Ferrari",
+   "n": "RACE-10"
+  }
+ ]
+}
