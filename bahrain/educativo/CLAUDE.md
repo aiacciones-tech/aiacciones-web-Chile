@@ -38,6 +38,11 @@ el script avisa si la última vela tiene más de 10 días: entonces usa otra acc
   animar_velas), `fin`. Para medias, RSI, MACD, Bollinger… añade una opción a `s_grafico` (líneas calculadas de las velas) y su equivalente en el Short.
   Medias móviles (desde la lección 2): `"medias": [50, 200]` o `[{"n": 50, "texto": …}]` en una escena `grafico` (vídeo, Short y miniatura);
   marca `{"tipo": "cruce", "texto": …, "arriba": false}` = círculo sobre la primera media. Pon `"velas_n": 800` para tener 200 sesiones previas.
+  Volumen (desde la lección 4): `"vol": {"tope": 420000, "ref": [{"valor", "texto", "texto_short"?}], "marcas": [{"fecha", "texto", "texto_short"?, "miniatura"?}]}`
+  en una escena `grafico` = panel grande de volumen (vídeo, Short y miniatura); `tope` corta las barras de las grandes operaciones aisladas (▲). En Baréin
+  esas barras de 1-2 millones sin movimiento de precio son frecuentes: compara con la mediana de las sesiones, no con la media.
+  Acciones con velas al día en Mubasher (19-dic-2026): ALBH, BBK, BEYON, SALAM (líquidas), APMTB, DUTYF, BKIC, BMMI, ABC, ZAINBH, SEEF. Paradas: NBB, GFH, BISB,
+  INOVEST, NASS, ESTERAD, TRAFCO, CPARK, BFM, ARIG, ITHMR. `simbolos_extra` admite candidatas: las que fallan solo avisan.
   `short`: 4 escenas (titulo, grafico, grafico, fin), < 59 s. `info`: titulo, titulo_short, resumen, fuentes, hashtags, hashtags_short, tags, x, tiktok, linkedin {datos, conclusion}.
 - `levels-bahrain.py <velas-bahrain.json> [ventana] [tolerancia %] [sesiones]`: pivotes y zonas candidatas, para escribir el guion.
 - `make-lesson-bahrain.py <carpeta> [preview]` y `make-lesson-short-bahrain.py <carpeta> [preview]` (con `AUD`, `VELAS`): voz Piper

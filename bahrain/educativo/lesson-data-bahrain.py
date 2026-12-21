@@ -43,7 +43,12 @@ if __name__ == "__main__":
         print("candles already frozen:", p); sys.exit()
     D = {"generado": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"), "series": {}}
     for s in [VJ["simbolo"]] + VJ.get("simbolos_extra", []):
-        S = velas(s.split(":")[-1], VJ.get("velas_n", 520)); S["simbolo"] = s; D["series"][s] = S
+        try:
+            S = velas(s.split(":")[-1], VJ.get("velas_n", 520))
+        except (SystemExit, Exception) as e:  # an extra series (stock candidates) may fail without losing the lesson's own
+            if s == VJ["simbolo"]: raise
+            print("WARNING: no candles for", s, e); continue
+        S["simbolo"] = s; D["series"][s] = S
         v = S["velas"]; ult = dt.datetime.fromtimestamp(v[-1]["t"], dt.timezone.utc).date()
         print(s, len(v), "candles", dt.datetime.fromtimestamp(v[0]["t"], dt.timezone.utc).date(), "->", ult, v[-1]["c"])
         if (dt.date.today() - ult).days > 10: print(f"WARNING: {s} last candle {ult}: Mubasher's file is stale, pick another stock")
