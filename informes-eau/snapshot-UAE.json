@@ -1,18 +1,21 @@
 {
- "fecha": "2026-12-19",
+ "fecha": "2026-12-21",
  "youtube": {
   "suscriptores": 8,
-  "vistas": 6899,
+  "vistas": 7016,
   "videos": {
-   "UoOnwVd7cUw": 17,
-   "sqvqF3Fan6U": 0,
-   "bCYlxg2wUAM": 11,
-   "VTSP9WssW1w": 25,
+   "a2b83Ek2WY0": 49,
+   "jUQVT6Wmbng": 0,
+   "OZF8y_GhOxE": 50,
+   "UoOnwVd7cUw": 18,
+   "sqvqF3Fan6U": 1,
+   "bCYlxg2wUAM": 16,
+   "VTSP9WssW1w": 27,
    "j9AutxBd0Xk": 36,
-   "pZ6-oX3VS80": 0,
+   "pZ6-oX3VS80": 2,
    "w9orXj4abXs": 42,
    "rO3lgxiDvfw": 3,
-   "MhRI3tzsiAA": 26,
+   "MhRI3tzsiAA": 27,
    "jkcGNqHt4fs": 23,
    "h0d4GOvgmoc": 15,
    "dkQi4R4F2cs": 8,
@@ -24,9 +27,9 @@
    "EDvrJutZe6A": 35,
    "UybMq2C-qQ8": 4,
    "qdTdQWacDCc": 29,
-   "5zu0zignvJ0": 59,
+   "5zu0zignvJ0": 60,
    "h_kmeP4wNzc": 68,
-   "Jy5Yxi6bDY4": 7,
+   "Jy5Yxi6bDY4": 9,
    "Cj9X9AYmqYw": 45,
    "_AJY8GaYnfo": 32,
    "0BhrZZAxKf0": 40,
@@ -51,7 +54,6 @@
    "PqcsTuCS4kY": 30,
    "ZPkPUvIw0xA": 10,
    "XsEtTgSW30E": 2,
-   "jln3OHIf60U": 34,
    "y15-L614pKg": 40,
    "B5YPDlXt_D4": 7,
    "TiYJposE3TE": 1,
@@ -104,6 +106,7 @@
    "tl2gSz3oZJ8": 4,
    "j5VrKQXVh98": 51,
    "bd0YhlCWvYY": 7,
+   "hcSEpJZ3GLk": 91,
    "2FgWTXvZjLc": 5,
    "fwTmRkaeB3w": 79,
    "xzYCpAI2iKo": 42,
@@ -128,7 +131,7 @@
    "JmoxEL7q2tw": 110,
    "aBSdtTOLHrw": 14,
    "FhE1fKbT-OA": 337,
-   "re881IYdDyg": 87,
+   "re881IYdDyg": 88,
    "i_Mot2vuZNg": 1,
    "zVICbxK7bLQ": 3,
    "02aGIhy4hmI": 285,
@@ -156,9 +159,9 @@
   },
   "YouTube": {
    "posts": 18,
-   "reactions": 1,
-   "comments": 1,
-   "views": 301
+   "reactions": 2,
+   "comments": 2,
+   "views": 313
   },
   "Threads": {
    "posts": 7,
@@ -179,13 +182,13 @@
   },
   "TikTok": {
    "posts": 12,
-   "reactions": 7,
+   "reactions": 8,
    "comments": 0,
-   "views": 821,
+   "views": 952,
    "shares": 0,
-   "reach": 666,
-   "totalTimeWatched": 57.190000000000005,
-   "averageTimeWatched": 26.630000000000003
+   "reach": 793,
+   "totalTimeWatched": 75.65,
+   "averageTimeWatched": 31.91
   }
  }
 }
