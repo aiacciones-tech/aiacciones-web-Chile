@@ -1,6 +1,54 @@
 {
- "actualizado": "2026-12-20T21:15Z",
+ "actualizado": "2026-12-21T12:42Z",
  "items": [
+  {
+   "id": "36cbe48e-1705-4808-852d-d26d21ea50cb",
+   "tipo": "OIR",
+   "fecha": "2026-12-21 10:58",
+   "entidad": "BANCO BILBAO VIZCAYA ARGENTARIA, S.A.",
+   "nif": "A48265169",
+   "categoria": "Programas de recompra de acciones, estabilización y autocartera",
+   "titulo": "La Sociedad comunica información relativa a la ejecución del programa de recompra de acciones.",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b36cbe48e-1705-4808-852d-d26d21ea50cb%7d",
+   "ticker": "BBVA",
+   "temas": []
+  },
+  {
+   "id": "77a56221-0d92-491a-b6e9-584966a9ffb0",
+   "tipo": "OIR",
+   "fecha": "2026-12-21 08:00",
+   "entidad": "BANCO DE SABADELL, S.A.",
+   "nif": "A08000143",
+   "categoria": "Sobre negocio y situación financiera",
+   "titulo": "Banco Sabadell informa sobre el requisito mínimo de fondos propios y pasivos elegibles (MREL).",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b77a56221-0d92-491a-b6e9-584966a9ffb0%7d",
+   "ticker": "SAB",
+   "temas": []
+  },
+  {
+   "id": "71d0d8d3-af80-42ba-b136-c76564890367",
+   "tipo": "OIR",
+   "fecha": "2026-12-21 07:11",
+   "entidad": "CAIXABANK, S.A.",
+   "nif": "A08663619",
+   "categoria": "Sobre negocio y situación financiera",
+   "titulo": "La Sociedad informa del requerimiento MREL.",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b71d0d8d3-af80-42ba-b136-c76564890367%7d",
+   "ticker": "CABK",
+   "temas": []
+  },
+  {
+   "id": "7dc2b060-6b94-45a7-b4aa-6fb89989108d",
+   "tipo": "OIR",
+   "fecha": "2026-12-21 06:57",
+   "entidad": "CAIXABANK, S.A.",
+   "nif": "A08663619",
+   "categoria": "Sobre negocio y situación financiera",
+   "titulo": "CaixaBank comunica que ha alcanzado un acuerdo para adquirir el negocio de financiación al consumo de BNP Paribas Personal Finance en Portugal.",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b7dc2b060-6b94-45a7-b4aa-6fb89989108d%7d",
+   "ticker": "CABK",
+   "temas": []
+  },
   {
    "id": "f82eab68-3096-4fea-82b6-f0b4df7e4df2",
    "tipo": "OIR",
