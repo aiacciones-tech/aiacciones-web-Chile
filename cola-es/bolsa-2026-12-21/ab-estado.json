@@ -1,0 +1,25 @@
+{
+ "slug": "bolsa-2026-12-21",
+ "videoId": "1rAlg8RaDPg",
+ "que": "ambos",
+ "variantes": {
+  "A": {
+   "estilo": "fecha",
+   "titulo": "IBEX 35 hoy (21-dic-2026): +0,71%; tercera subida y Logista se hunde un 9% | Técnico y fundamental"
+  },
+  "B": {
+   "estilo": "gancho",
+   "titulo": "IBEX 35 hoy +0,71%: Logista se hunde un 9% y Enagás un 7% | Bolsa española (21-dic-2026)"
+  }
+ },
+ "orden": "AB",
+ "inicio": "2026-12-21",
+ "mostrada": "A",
+ "cambios": [
+  {
+   "variante": "A",
+   "utc": "2026-12-21T17:24:25+00:00"
+  }
+ ],
+ "dias": []
+}
