@@ -99,7 +99,7 @@ def s_lista(e, t):
     f.text(0.07, 0.80, f"DIVIDENDOS DE LA SEMANA · {S['rango']}", color=ACC, fontsize=28, weight="bold", alpha=a)
     f.text(0.07, 0.72, e["titulo"], color=FG, fontsize=64, weight="bold", alpha=a)
     if e.get("sub"): f.text(0.07, 0.685, e["sub"], color=ACC2, fontsize=34, weight="bold", alpha=a)
-    y = 0.60
+    n = len(e["items"]); y = 0.60 if n <= 3 else 0.635; paso = 0.10 if n <= 3 else 0.088  # con 4 filas se aprietan para no pisar la fuente
     for i, it in enumerate(e["items"]):
         c = ease((t - 0.12 - i * 0.12) / 0.35)
         rect(f, 0.07, y - 0.062, 0.86, 0.085, CARD, a=c)
@@ -107,10 +107,10 @@ def s_lista(e, t):
         x = 0.10
         if px is not None:
             ax = f.add_axes([0.07, y - 0.062, 163 / W, 0.085]); ax.axis("off"); ax.set_zorder(2); ax.imshow(px, aspect="auto", alpha=c); x = 0.07 + 163 / W + 0.02
-        f.text(x, y - 0.012, it["nombre"], color=FG, fontsize=44, weight="bold", alpha=c)
+        f.text(x, y - 0.012, it["nombre"], color=FG, fontsize=44 if len(it["nombre"]) <= 12 else 38, weight="bold", alpha=c)
         f.text(x, y - 0.048, it["det"], color=MUTED, fontsize=28, alpha=c)
-        f.text(0.90, y - 0.024, it["monto"], color=ACC, fontsize=46 if len(it["monto"]) <= 8 else 36, weight="bold", alpha=c, ha="right")
-        y -= 0.10
+        f.text(0.90, y - 0.024, it["monto"], color=ACC, fontsize=46 if len(it["monto"]) <= 8 else 32, weight="bold", alpha=c, ha="right")
+        y -= paso
     f.text(0.07, 0.27, "Fuente: " + e["src"], color=MUTED, fontsize=23, alpha=a)
     cr = [fotos.credito(it["foto"]) for it in e["items"] if it.get("foto") and fotos.credito(it["foto"])]
     if cr: f.text(0.07, 0.245, "Fotos: Wikimedia Commons (autores y licencias en la descripción)", color=MUTED, fontsize=19, alpha=a)

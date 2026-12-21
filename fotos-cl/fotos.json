@@ -94,5 +94,21 @@
   "licencia": "CC BY-SA 3.0",
   "pagina": "https://commons.wikimedia.org/wiki/File:Sucursal_del_Banco_de_Chile,_ex-Pulper%C3%ADa_-_panoramio.jpg",
   "y": 0.55
+ },
+ "CONCHATORO": {
+  "archivo": "img/conchatoro.jpg",
+  "titulo": "File:Frente Casa Patronal Concha y Toro.jpg",
+  "autor": "Rjcastillo",
+  "licencia": "CC BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Frente_Casa_Patronal_Concha_y_Toro.jpg",
+  "y": 0.5
+ },
+ "ENELAM": {
+  "archivo": "img/enelam.jpg",
+  "titulo": "File:Enel-Americas-Edificio-Corporativo-Brasil.jpg",
+  "autor": "Ignaciomorgan",
+  "licencia": "CC BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Enel-Americas-Edificio-Corporativo-Brasil.jpg",
+  "y": 0.5
  }
 }
