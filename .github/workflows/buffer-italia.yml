@@ -1,0 +1,52 @@
+# Buffer de AI Azioni Italia (Facebook, Instagram, Threads y LinkedIn). modo=verificar solo prueba la clave y lista los canales;
+# modo=publicar manda <carpeta>/post-facebook.txt, post-instagram.txt, post-threads.txt y post-linkedin.txt (con imagen.png o video.mp4)
+# a cada red, una vez. Secretos: BUFFER_IT_TOKEN y, si LinkedIn está en otra cuenta de Buffer, BUFFER_IT_TOKEN2.
+name: Buffer (Italia)
+concurrency: buffer-italia
+on:
+  workflow_dispatch:
+    inputs:
+      modo:
+        description: "verificar (solo lectura) o publicar"
+        default: verificar
+      carpeta:
+        description: "Carpeta con post-facebook.txt (solo para publicar)"
+        default: italia/buffer/bienvenida
+permissions:
+  contents: write
+jobs:
+  buffer:
+    runs-on: ubuntu-latest
+    env:
+      BUFFER_IT_TOKEN: ${{ secrets.BUFFER_IT_TOKEN }}
+      BUFFER_IT_TOKEN2: ${{ secrets.BUFFER_IT_TOKEN2 }}
+      BUFFER_CANAL_FACEBOOK_IT: ${{ vars.BUFFER_CANAL_FACEBOOK_IT }}
+      BUFFER_CANAL_INSTAGRAM_IT: ${{ vars.BUFFER_CANAL_INSTAGRAM_IT }}
+      BUFFER_CANAL_THREADS_IT: ${{ vars.BUFFER_CANAL_THREADS_IT }}
+      BUFFER_CANAL_LINKEDIN_IT: ${{ vars.BUFFER_CANAL_LINKEDIN_IT }}
+    steps:
+      - name: Comprobar el secreto
+        run: '[ -n "$BUFFER_IT_TOKEN" ] || { echo "::error::Falta el secreto BUFFER_IT_TOKEN"; exit 1; }'
+      - uses: actions/checkout@v4
+      - name: Verificar clave y canales
+        run: python3 italia/buffer/buffer_it.py verificar
+      - name: Publicar
+        if: inputs.modo == 'publicar'
+        env:
+          CARPETA: ${{ inputs.carpeta }}
+        run: |
+          case "$CARPETA" in italia/buffer/*) ;; *) echo "carpeta no válida"; exit 1;; esac
+          case "$CARPETA" in *..*) echo "carpeta no válida"; exit 1;; esac
+          python3 italia/buffer/buffer_it.py publicar "$CARPETA"
+      - name: Guardar ID del post
+        if: always() && inputs.modo == 'publicar'
+        env:
+          CARPETA: ${{ inputs.carpeta }}
+        run: |
+          git config user.name "aiacciones-bot"
+          git config user.email "aiacciones-bot@users.noreply.github.com"
+          git add "$CARPETA"
+          git diff --cached --quiet && exit 0
+          git commit -m "ID de Buffer Italia $(date -u +%F)"
+          for i in 1 2 3; do git pull --rebase -q && git push && exit 0; sleep 5; done
+          exit 1

@@ -1,0 +1,108 @@
+# Short vertical de AI Azioni Italia presentado por Luca (presentador virtual con IA, voz it-IT de edge-tts).
+# Genera la voz (aquí, porque el contenedor de Claude no llega al servicio de voz), renderiza el vídeo y lo sube como PRIVADO
+# con containsSyntheticMedia. Entrada: italia/shorts/<id>/short.json. El mp4 queda también como artefacto del run.
+name: Short (Italia)
+concurrency: youtube-italia
+on:
+  workflow_dispatch:
+    inputs:
+      id:
+        description: "Carpeta italia/shorts/<id>"
+        required: true
+      subir:
+        description: "si = subir a YouTube (privado salvo que el JSON diga otra cosa); no = solo renderizar"
+        default: si
+      redes:
+        description: "si = publicar también como Reel en Facebook e Instagram, y en Threads, LinkedIn (Buffer de Italia) y Telegram; no = solo YouTube"
+        default: "no"
+permissions:
+  contents: write
+jobs:
+  short:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Dependencias
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq fonts-inter > /dev/null || true
+          pip install -q -U edge-tts matplotlib numpy pillow imageio-ffmpeg
+      - name: Voz de Luca y render
+        env:
+          ID: ${{ inputs.id }}
+        run: |
+          case "$ID" in *[!A-Za-z0-9_-]*|"") echo "id no válido"; exit 1;; esac
+          python3 italia/shorts/voz_it.py "italia/shorts/$ID/short.json"
+          python3 italia/shorts/make_short_it.py "italia/shorts/$ID/short.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: short-${{ inputs.id }}
+          path: italia/shorts/${{ inputs.id }}/short.mp4
+      - name: Subir a YouTube (privacidad de "youtube"."privacy", por defecto privado)
+        if: inputs.subir == 'si'
+        env:
+          ID: ${{ inputs.id }}
+          YT_IT_CLIENT_ID: ${{ secrets.YT_IT_CLIENT_ID }}
+          YT_IT_CLIENT_SECRET: ${{ secrets.YT_IT_CLIENT_SECRET }}
+          YT_IT_REFRESH_TOKEN: ${{ secrets.YT_IT_REFRESH_TOKEN }}
+        run: python3 italia/youtube/subir_short.py "italia/shorts/$ID/short.json"
+      - name: Reels en Facebook, Instagram, Threads y LinkedIn (Buffer)
+        # El mp4 y los textos van a la rama redes-italia (no a main) para que Buffer los descargue por raw.githubusercontent.com;
+        # buffer-<red>.json queda ahí con el ID de cada post, así que relanzar no repite.
+        if: inputs.redes == 'si'
+        env:
+          ID: ${{ inputs.id }}
+          BUFFER_IT_TOKEN: ${{ secrets.BUFFER_IT_TOKEN }}
+          BUFFER_CANAL_FACEBOOK_IT: ${{ vars.BUFFER_CANAL_FACEBOOK_IT }}
+          BUFFER_CANAL_INSTAGRAM_IT: ${{ vars.BUFFER_CANAL_INSTAGRAM_IT }}
+          BUFFER_CANAL_THREADS_IT: ${{ vars.BUFFER_CANAL_THREADS_IT }}
+          BUFFER_IT_TOKEN2: ${{ secrets.BUFFER_IT_TOKEN2 }}
+          BUFFER_CANAL_LINKEDIN_IT: ${{ vars.BUFFER_CANAL_LINKEDIN_IT }}
+        run: |
+          [ -n "$BUFFER_IT_TOKEN" ] || { echo "::error::Falta el secreto BUFFER_IT_TOKEN"; exit 1; }
+          git config --global user.name "aiacciones-bot"
+          git config --global user.email "aiacciones-bot@users.noreply.github.com"
+          if git fetch -q --depth=1 origin redes-italia; then
+            git worktree add -q -B redes-italia _redes FETCH_HEAD
+          else
+            git worktree add -q --orphan -b redes-italia _redes
+          fi
+          D="italia/shorts/$ID"
+          mkdir -p "_redes/$D"
+          cp "$D/short.mp4" "_redes/$D/video.mp4"
+          python3 italia/buffer/textos_short.py "$D/short.json" "_redes/$D"
+          cd _redes
+          git add "$D"
+          git diff --cached --quiet || { git commit -qm "Reel de Italia $ID"; git push -q origin redes-italia; }
+          BUFFER_COMMIT=$(git rev-parse HEAD) python3 ../italia/buffer/buffer_it.py publicar "$D" || FALLO=1
+          git add "$D"
+          if ! git diff --cached --quiet; then
+            git commit -qm "IDs de Buffer Italia $ID"
+            for i in 1 2 3; do git pull -q --rebase origin redes-italia && git push -q origin redes-italia && break; sleep 5; done
+          fi
+          [ -z "$FALLO" ]
+      - name: Telegram (canal t.me/aiazioniitalia)
+        # Anuncia el Short si quedó público en YouTube. telegram.json queda en la rama redes-italia, así que relanzar no repite.
+        if: inputs.redes == 'si' && inputs.subir == 'si' && !cancelled()
+        env:
+          ID: ${{ inputs.id }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_IT_BOT_TOKEN }}
+          TELEGRAM_CHANNEL: ${{ vars.TELEGRAM_CHANNEL_IT || '@aiazioniitalia' }}
+        run: |
+          [ -n "$TELEGRAM_BOT_TOKEN" ] || { echo "::error::Falta el secreto TELEGRAM_IT_BOT_TOKEN"; exit 1; }
+          git config --global user.name "aiacciones-bot"
+          git config --global user.email "aiacciones-bot@users.noreply.github.com"
+          if [ ! -d _redes ]; then
+            if git fetch -q --depth=1 origin redes-italia; then git worktree add -q -B redes-italia _redes FETCH_HEAD
+            else git worktree add -q --orphan -b redes-italia _redes; fi
+          fi
+          D="italia/shorts/$ID"
+          mkdir -p "_redes/$D"
+          python3 italia/telegram/telegram_it.py texto "$D/short.json" "_redes/$D"
+          python3 italia/telegram/telegram_it.py publicar "_redes/$D" || FALLO=1
+          cd _redes
+          git add "$D"
+          if ! git diff --cached --quiet; then
+            git commit -qm "Telegram Italia $ID"
+            for i in 1 2 3; do git pull -q --rebase origin redes-italia && git push -q origin redes-italia && break; sleep 5; done
+          fi
+          [ -z "$FALLO" ]

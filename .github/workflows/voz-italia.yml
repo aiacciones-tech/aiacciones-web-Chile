@@ -1,0 +1,39 @@
+# Locuciones de prueba de AI Azioni Italia (muestras de voz y voz de un guion para revisarlo antes de publicar).
+# Se lanza cuando italia/pedir.sh sube italia/voz/pedidos/<id>.json a la rama voz-it-pedido-<id> (por push: no hace falta que este
+# workflow esté en main). Deja <id>/*.mp3 en la rama voz-it-res-<id> y borra la rama del pedido.
+name: Voz de prueba (Italia)
+on:
+  push:
+    branches: ["voz-it-pedido-*"]
+    paths: ["italia/voz/pedidos/*.json"]
+permissions:
+  contents: write
+concurrency:
+  group: voz-italia-${{ github.ref_name }}
+  cancel-in-progress: false
+jobs:
+  voz:
+    runs-on: ubuntu-latest
+    env:
+      RAMA: ${{ github.ref_name }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Dependencias
+        run: pip install -q -U edge-tts
+      - name: Generar
+        run: |
+          mkdir -p /tmp/res && cd /tmp/res && git init -q -b res
+          git remote add origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
+          cd "$GITHUB_WORKSPACE"
+          id="${RAMA#voz-it-pedido-}"; p="italia/voz/pedidos/$id.json"
+          case "$id" in *[!a-z0-9-]*|"") echo "id no válido"; exit 1;; esac
+          python3 italia/voz/voz_pedido.py "$p" "/tmp/res/$id"
+          sha1sum "$p" | cut -c1-16 > "/tmp/res/$id/pedido.sha"
+      - name: Subir a la rama voz-it-res-<id>
+        run: |
+          cd /tmp/res && git add -A
+          git -c user.name="aiacciones-bot" -c user.email="aiacciones-bot@users.noreply.github.com" commit -qm "Voz Italia ($RAMA)"
+          for i in 1 2 3 4; do git push -qf origin "HEAD:voz-it-res-${RAMA#voz-it-pedido-}" && break; sleep $((i*5)); done
+      - name: Borrar la rama del pedido
+        if: always()
+        run: git push -q origin --delete "$RAMA" || true

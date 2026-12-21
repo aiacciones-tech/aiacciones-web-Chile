@@ -1,0 +1,39 @@
+# Fotos de empresas para los vídeos de AI Azioni Italia (regla heredada: cada vídeo de acciones lleva una foto libre de la empresa).
+# Se lanza cuando italia/pedir.sh sube italia/fotos/pedidos/<id>.json a la rama fotos-it-pedido-<id> (por push: no hace falta que este
+# workflow esté en main). Usa fotos-cl/commons.py (solo lectura; solo Wikimedia Commons con licencia libre). Deja <id>/ en la rama
+# fotos-it-res-<id> y borra la rama del pedido.
+name: Fotos de empresas (Italia)
+on:
+  push:
+    branches: ["fotos-it-pedido-*"]
+    paths: ["italia/fotos/pedidos/*.json"]
+permissions:
+  contents: write
+concurrency:
+  group: fotos-italia-${{ github.ref_name }}
+  cancel-in-progress: false
+jobs:
+  fotos:
+    runs-on: ubuntu-latest
+    env:
+      RAMA: ${{ github.ref_name }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Buscar o bajar
+        run: |
+          mkdir -p /tmp/res && cd /tmp/res && git init -q -b res
+          git remote add origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
+          cd "$GITHUB_WORKSPACE"
+          id="${RAMA#fotos-it-pedido-}"; p="italia/fotos/pedidos/$id.json"
+          case "$id" in *[!a-z0-9-]*|"") echo "id no válido"; exit 1;; esac
+          modo=$(python3 -c "import json,sys;print(json.load(open(sys.argv[1]))['modo'])" "$p")
+          mkdir -p "/tmp/res/$id"; python3 fotos-cl/commons.py "$modo" "$p" "/tmp/res/$id"
+          sha1sum "$p" | cut -c1-16 > "/tmp/res/$id/pedido.sha"
+      - name: Subir a la rama fotos-it-res-<id>
+        run: |
+          cd /tmp/res && git add -A
+          git -c user.name="aiacciones-bot" -c user.email="aiacciones-bot@users.noreply.github.com" commit -qm "Fotos Italia ($RAMA)"
+          for i in 1 2 3 4; do git push -qf origin "HEAD:fotos-it-res-${RAMA#fotos-it-pedido-}" && break; sleep $((i*5)); done
+      - name: Borrar la rama del pedido
+        if: always()
+        run: git push -q origin --delete "$RAMA" || true

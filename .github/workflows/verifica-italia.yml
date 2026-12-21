@@ -1,0 +1,33 @@
+# Comprueba de una vez las cuentas de AI Azioni Italia (no publica nada): token de YouTube (a qué canal apunta), canales de Buffer
+# y bot de Telegram. Cada paso informa aunque falle otro. Lánzalo tras crear los secretos YT_IT_*, BUFFER_IT_TOKEN y TELEGRAM_IT_BOT_TOKEN.
+name: Verificar cuentas (Italia)
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verificar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: YouTube (YT_IT_CLIENT_ID, YT_IT_CLIENT_SECRET, YT_IT_REFRESH_TOKEN)
+        continue-on-error: true
+        env:
+          YT_IT_CLIENT_ID: ${{ secrets.YT_IT_CLIENT_ID }}
+          YT_IT_CLIENT_SECRET: ${{ secrets.YT_IT_CLIENT_SECRET }}
+          YT_IT_REFRESH_TOKEN: ${{ secrets.YT_IT_REFRESH_TOKEN }}
+        run: python3 italia/youtube/subir_short.py verificar
+      - name: Buffer (BUFFER_IT_TOKEN y opcional BUFFER_IT_TOKEN2)
+        continue-on-error: true
+        env:
+          BUFFER_IT_TOKEN: ${{ secrets.BUFFER_IT_TOKEN }}
+          BUFFER_IT_TOKEN2: ${{ secrets.BUFFER_IT_TOKEN2 }}
+        run: |
+          [ -n "$BUFFER_IT_TOKEN" ] || { echo "::error::Falta el secreto BUFFER_IT_TOKEN"; exit 1; }
+          python3 italia/buffer/buffer_it.py verificar
+      - name: Telegram (TELEGRAM_IT_BOT_TOKEN)
+        continue-on-error: true
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_IT_BOT_TOKEN }}
+          TELEGRAM_CHANNEL: ${{ vars.TELEGRAM_CHANNEL_IT || '@aiazioniitalia' }}
+        run: python3 italia/telegram/telegram_it.py verificar
