@@ -142,13 +142,15 @@ def s_barras(i, e, t):
     f = base(i, e); C = e["categorias"]; S = e["series"]; n, m = len(C), len(S)
     ax = f.add_axes([0.08, 0.33, 0.84, 0.40]); clean(ax); wdt = 0.8 / m; a = ease(t * 1.2)
     top = max(max(v for v in s["valores"] if v is not None) for s in S)
+    bot = min(0, min(min(v for v in s["valores"] if v is not None) for s in S))  # valores negativos (p. ej. flujo de caja libre)
     for j, s in enumerate(S):
         x = np.arange(n) + (j - (m - 1) / 2) * wdt; vals = [v if v is not None else 0 for v in s["valores"]]
-        ax.bar(x, [v * a for v in vals], width=wdt * 0.9, color=col(s.get("color", "gold")))
+        ax.bar(x, [v * a for v in vals], width=wdt * 0.9, color=[col("neg") if v < 0 and bot < 0 else col(s.get("color", "gold")) for v in vals])
         if t > 0.5:
             for xx, v in zip(x, s["valores"]):
-                if v is not None: ax.text(xx, v * a + top * 0.02, U(v, e.get("d", 1)), color=FG, fontsize=20 if m > 1 else 24, weight="bold", ha="center")
-    ax.set_xticks(np.arange(n), C); ax.tick_params(colors=FG, labelsize=22); ax.set_yticks([]); ax.set_ylim(0, top * 1.18)
+                if v is not None: ax.text(xx, v * a + (top - bot) * (0.02 if v >= 0 else -0.02), U(v, e.get("d", 1)), color=FG, fontsize=20 if m > 1 else 24, weight="bold", ha="center", va="bottom" if v >= 0 else "top")
+    ax.set_xticks(np.arange(n), C); ax.tick_params(colors=FG, labelsize=22); ax.set_yticks([]); ax.set_ylim(bot * 1.25 if bot < 0 else 0, top * 1.18)
+    if bot < 0: ax.axhline(0, color=MUTED, lw=1.5)
     for j, s in enumerate(S):   # leyenda arriba a la derecha
         rect(f, XR - 0.015, 0.765 - j * 0.04, 0.012, 0.022, s.get("color", "gold")); T(f, XR - 0.025, 0.768 - j * 0.04, s["nombre"], FG, 20, "bold", va="bottom")
     T(f, 0.08, 0.765, e.get("unidad", "مليار ريال"), MUTED, 18, "bold", ha="left")

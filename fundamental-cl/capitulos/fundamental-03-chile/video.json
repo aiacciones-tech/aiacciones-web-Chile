@@ -1,0 +1,354 @@
+{
+ "base": "fundamental-03-chile",
+ "capitulo_n": 3,
+ "simbolo": "BCS:CHILE",
+ "simbolos_extra": [
+  "BCS:BSANTANDER",
+  "BCS:BCI",
+  "BCS:ITAUCL"
+ ],
+ "documentos": [
+  {
+   "id": "fmr-3q26",
+   "url": "https://www.sec.gov/Archives/edgar/data/1161125/000121390026114044/ea030987901ex99-1.htm"
+  }
+ ],
+ "escenas": [
+  {
+   "id": "intro",
+   "tipo": "portada",
+   "capitulo": "Introducción",
+   "sub": "Cuántos años de utilidad se pagan con el precio de una acción",
+   "voz": "Bienvenido al capítulo tres de Análisis fundamental en simple, la serie de AIAcciones Chile. Ya vimos cómo leer un estado de resultados, con SQM, y los márgenes, con CCU. Hoy unimos la utilidad con el precio de la acción: la razón precio utilidad, que en inglés se llama PER o P E. Nuestro ejemplo es el Banco de Chile, con su reporte del tercer trimestre de dos mil veintiséis y el precio de la acción del dieciocho de diciembre. El Banco de Chile es solo un ejemplo para explicar el concepto: esto es contenido educativo y no una recomendación de inversión."
+  },
+  {
+   "id": "que_es",
+   "tipo": "puntos",
+   "capitulo": "Qué es el P/U",
+   "kicker": "La razón precio/utilidad",
+   "titulo": "Cuánto se paga por cada peso de utilidad",
+   "puntos": [
+    [
+     "Precio",
+     "Lo que cuesta hoy una acción en la Bolsa de Santiago."
+    ],
+    [
+     "Utilidad por acción",
+     "La utilidad de los últimos 12 meses dividida por el número de acciones."
+    ],
+    [
+     "P/U = precio ÷ UPA",
+     "Cuántas veces la utilidad anual se paga en el precio."
+    ],
+    [
+     "Se lee en «veces»",
+     "Un P/U de 15 veces: 15 años de la utilidad actual, si no cambiara."
+    ]
+   ],
+   "fuente": "Definición general. También se escribe PER o P/E (price/earnings).",
+   "voz": "El P U compara dos cosas: el precio de una acción y la utilidad que le corresponde a esa acción en un año. Se calcula dividiendo el precio por la utilidad por acción de los últimos doce meses, y se lee en veces. Un P U de quince veces significa que el precio equivale a quince años de la utilidad actual, si esa utilidad no cambiara. Es la forma más común de poner en contexto el precio de una acción: no dice si es alto o bajo por sí solo, pero permite comparar."
+  },
+  {
+   "id": "upa",
+   "tipo": "formula",
+   "capitulo": "Utilidad por acción",
+   "kicker": "Paso 1",
+   "titulo": "La utilidad por acción de los últimos 12 meses",
+   "formula": "UPA = utilidad de 12 meses ÷ número de acciones",
+   "ejemplo": [
+    [
+     "Utilidad oct-2025 a sep-2026 = 265.537 + 946.929",
+     "$ 1.212.466 millones"
+    ],
+    [
+     "Acciones del Banco de Chile",
+     "101.017 millones"
+    ],
+    [
+     "Utilidad por acción (UPA) de 12 meses",
+     "$ 12,00"
+    ]
+   ],
+   "nota": "Los últimos 12 meses = el cuarto trimestre de 2025 más los primeros nueve meses de 2026. Se usan 12 meses para no depender de un solo trimestre.",
+   "fuente": "Fuente: Banco de Chile, Financial Management Review 3Q26 y estados financieros al 30-sep-2026 (Form 6-K, 30-oct-2026). Utilidad 2025: 1.192.262 millones; cuarto trimestre de 2025 = 2025 − nueve meses de 2025 (926.725), calculado. División: calculado.",
+   "voz": "Paso uno: la utilidad por acción. Se usan los últimos doce meses informados. Para el Banco de Chile son el cuarto trimestre de dos mil veinticinco, con doscientos sesenta y cinco mil quinientos treinta y siete millones de pesos, más los primeros nueve meses de dos mil veintiséis, con novecientos cuarenta y seis mil novecientos veintinueve millones. En total, un billón doscientos doce mil millones de pesos. El banco tiene ciento un mil diecisiete millones de acciones. Al dividir, la utilidad por acción de doce meses es de doce pesos exactos."
+  },
+  {
+   "id": "pu",
+   "tipo": "formula",
+   "capitulo": "El P/U",
+   "kicker": "Paso 2",
+   "titulo": "Precio ÷ utilidad por acción",
+   "formula": "P/U = precio ÷ utilidad por acción",
+   "ejemplo": [
+    [
+     "Precio de la acción, 18-dic-2026",
+     "$ 186,41"
+    ],
+    [
+     "Utilidad por acción de 12 meses",
+     "$ 12,00"
+    ],
+    [
+     "P/U = 186,41 ÷ 12,00",
+     "15,5 veces"
+    ]
+   ],
+   "nota": "TradingView muestra un P/U de 12 meses de 15,5 veces para BCS:CHILE: el mismo resultado.",
+   "fuente": "Fuente: Banco de Chile, Financial Management Review 3Q26 y estados financieros al 30-sep-2026 (Form 6-K, 30-oct-2026). Precio de la acción: TradingView (BCS:CHILE, cierre del 18-dic-2026). P/U: calculado; P/U de TradingView al 18-dic-2026.",
+   "voz": "Paso dos: el precio. El viernes dieciocho de diciembre la acción del Banco de Chile cerró en ciento ochenta y seis pesos con cuarenta y un centavos, según TradingView. Dividido por doce pesos de utilidad por acción, el P U es de quince coma cinco veces. TradingView muestra el mismo número. Dicho de otra forma: quien paga ciento ochenta y seis pesos por una acción está pagando unos quince años y medio de la utilidad que el banco gana hoy por esa acción."
+  },
+  {
+   "id": "dos_formas",
+   "tipo": "kpis",
+   "capitulo": "Dos formas de verlo",
+   "kicker": "Por acción o para toda la empresa",
+   "titulo": "El mismo P/U, calculado de dos maneras",
+   "items": [
+    {
+     "big": "18,8",
+     "label": "Capitalización bursátil",
+     "sub": "billones de pesos (acciones × precio)",
+     "color": "acc"
+    },
+    {
+     "big": "1,21",
+     "label": "Utilidad de 12 meses",
+     "sub": "billones de pesos",
+     "color": "acc2"
+    },
+    {
+     "big": "15,5x",
+     "label": "P/U",
+     "sub": "18,8 ÷ 1,21 = 186,41 ÷ 12,00",
+     "color": "acc"
+    },
+    {
+     "big": "6,4%",
+     "label": "Rendimiento de la utilidad",
+     "sub": "1 ÷ 15,5: el P/U al revés",
+     "color": "neg"
+    }
+   ],
+   "nota": "El rendimiento de la utilidad no es lo que recibe el accionista: el dividendo es solo una parte de la utilidad.",
+   "fuente": "Fuente: Banco de Chile, Financial Management Review 3Q26 y estados financieros al 30-sep-2026 (Form 6-K, 30-oct-2026). Precio de la acción: TradingView (BCS:CHILE, cierre del 18-dic-2026). Capitalización, P/U y rendimiento: calculado.",
+   "voz": "El P U también se puede calcular para toda la empresa. Si multiplicas el precio por el número de acciones, obtienes la capitalización bursátil, lo que vale en bolsa todo el banco: unos dieciocho coma ocho billones de pesos. Dividido por la utilidad de doce meses, un coma dos un billones, da otra vez quince coma cinco veces. Y si lo das vuelta, uno dividido por quince coma cinco, obtienes el rendimiento de la utilidad: seis coma cuatro por ciento. Ojo: eso no es lo que recibe el accionista, porque el dividendo es solo una parte de la utilidad."
+  },
+  {
+   "id": "trimestres",
+   "tipo": "barras",
+   "capitulo": "Por qué 12 meses",
+   "kicker": "No anualices un solo trimestre",
+   "titulo": "Utilidad por acción del Banco de Chile por trimestre",
+   "unidad": "$ por acción",
+   "d": 2,
+   "categorias": [
+    "3T 2025",
+    "4T 2025",
+    "1T 2026",
+    "2T 2026",
+    "3T 2026"
+   ],
+   "series": [
+    {
+     "nombre": "Utilidad por acción",
+     "valores": [
+      2.9,
+      2.63,
+      2.66,
+      3.87,
+      2.84
+     ],
+     "color": "acc"
+    }
+   ],
+   "nota": "2T 2026 × 4 = 15,48 → P/U 12,0x. 3T 2026 × 4 = 11,36 → P/U 16,4x (calculado).",
+   "fuente": "Fuente: Banco de Chile (3T 2025, 2T 2026 y 3T 2026, Financial Management Review) y TradingView (4T 2025 y 1T 2026, BCS:CHILE). P/U anualizados: calculado.",
+   "voz": "¿Por qué doce meses y no el último trimestre multiplicado por cuatro? Mira este gráfico, con datos del banco y de TradingView. En el segundo trimestre de dos mil veintiséis, la utilidad por acción fue de tres coma ocho siete pesos, porque la inflación de esos meses subió los ingresos del banco. En el tercero bajó a dos coma ocho cuatro. Si multiplicas el segundo trimestre por cuatro, el P U daría doce veces; con el tercero, dieciséis coma cuatro. Dos respuestas muy distintas para la misma acción. Sumar los últimos cuatro trimestres suaviza esos saltos."
+  },
+  {
+   "id": "historia",
+   "tipo": "barras",
+   "capitulo": "Varios años",
+   "kicker": "El P/U cambia con el precio y con la utilidad",
+   "titulo": "P/U del Banco de Chile al cierre de cada año",
+   "unidad": "veces la utilidad del año",
+   "d": 1,
+   "categorias": [
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025"
+   ],
+   "series": [
+    {
+     "nombre": "P/U al cierre del año",
+     "valores": [
+      8.5,
+      6.3,
+      8.4,
+      9.4,
+      14.7
+     ],
+     "color": "acc2"
+    }
+   ],
+   "nota": "Utilidad por acción: 7,84 (2021) · 13,95 (2022) · 12,31 · 11,95 · 11,80 (2025).",
+   "fuente": "Fuente: TradingView (BCS:CHILE, precio de cierre de la última semana de cada año y utilidad por acción anual). P/U: calculado.",
+   "voz": "Ahora, varios años, con datos de TradingView: el precio de cierre de cada año dividido por la utilidad por acción de ese año. En dos mil veintidós el P U fue de solo seis coma tres veces, y en dos mil veinticinco, de catorce coma siete. ¿Qué pasó? En dos mil veintidós la inflación en Chile fue muy alta y la utilidad del banco se disparó: catorce pesos por acción. Pero el mercado no esperaba que esa utilidad se mantuviera, y no pagó mucho por ella. Desde entonces, la utilidad por acción bajó a once coma ocho pesos, mientras el precio casi se duplicó. Por eso subió el P U."
+  },
+  {
+   "id": "precio_vs_upa",
+   "tipo": "kpis",
+   "capitulo": "Precio o utilidad",
+   "kicker": "Qué movió el P/U, 2022-2025",
+   "titulo": "El precio subió y la utilidad bajó",
+   "items": [
+    {
+     "big": "+97%",
+     "label": "Precio de la acción",
+     "sub": "$ 88,00 (dic-2022) → $ 173,15 (dic-2025)",
+     "color": "acc"
+    },
+    {
+     "big": "−15%",
+     "label": "Utilidad por acción",
+     "sub": "$ 13,95 (2022) → $ 11,80 (2025)",
+     "color": "neg"
+    },
+    {
+     "big": "6,3x → 14,7x",
+     "label": "P/U al cierre del año",
+     "sub": "calculado",
+     "color": "acc2"
+    }
+   ],
+   "nota": "Un P/U alto o bajo es una pregunta, no una respuesta: hay que ver qué utilidad espera el mercado.",
+   "fuente": "Fuente: TradingView (BCS:CHILE, precios de cierre y utilidad por acción anual). Variaciones y P/U: calculado.",
+   "voz": "Resumamos ese período. Entre el cierre de dos mil veintidós y el de dos mil veinticinco, el precio de la acción subió noventa y siete por ciento, de ochenta y ocho a ciento setenta y tres pesos. En el mismo tiempo, la utilidad por acción bajó quince por ciento. El resultado: el P U pasó de seis coma tres a catorce coma siete veces. La lección es que el P U sube o baja por dos motivos, el precio o la utilidad, y conviene saber cuál de los dos se movió."
+  },
+  {
+   "id": "santander",
+   "tipo": "barras",
+   "capitulo": "Frente a un par",
+   "kicker": "Comparar dentro de la misma industria",
+   "titulo": "P/U de 12 meses: Banco de Chile y Santander Chile",
+   "unidad": "veces",
+   "d": 1,
+   "categorias": [
+    "Banco de Chile",
+    "Santander Chile"
+   ],
+   "series": [
+    {
+     "nombre": "P/U de 12 meses (18-dic-2026)",
+     "valores": [
+      15.5,
+      12.8
+     ],
+     "color": "acc"
+    }
+   ],
+   "nota": "Rentabilidad sobre el patrimonio, 3T 2026: 21,4% (ROAC) y 19,1% (ROAE), según cada banco.",
+   "fuente": "Fuente: Banco de Chile y Banco Santander Chile, reportes del 3T 2026 (6-K); precios de TradingView al 18-dic-2026 (CHILE $ 186,41; BSANTANDER $ 77,70). Santander: utilidad 12M 1.148.200 millones, 188.446 millones de acciones, UPA $ 6,09 (calculado). P/U: calculado.",
+   "voz": "El P U sirve sobre todo para comparar empresas parecidas. Santander Chile, otro gran banco, tenía al dieciocho de diciembre un P U de doce coma ocho veces, calculado con su utilidad de doce meses y su precio en TradingView. El Banco de Chile, quince coma cinco. ¿Por qué el mercado paga más veces la utilidad de uno que la del otro? Puede reflejar diferencias en rentabilidad, en riesgo o en lo que se espera hacia adelante. Por ejemplo, en el tercer trimestre la rentabilidad sobre el patrimonio informada fue de veintiuno coma cuatro por ciento en el Banco de Chile y diecinueve coma uno en Santander. El P U abre la pregunta; no la cierra."
+  },
+  {
+   "id": "trampas",
+   "tipo": "puntos",
+   "capitulo": "Trampas del P/U",
+   "kicker": "Cuatro cuidados",
+   "titulo": "Antes de sacar conclusiones",
+   "puntos": [
+    [
+     "Utilidad extraordinaria",
+     "Una utilidad inflada (por ejemplo, por inflación alta) hace ver un P/U bajo."
+    ],
+    [
+     "Utilidad pasada o esperada",
+     "El P/U de 12 meses mira atrás; el P/U «forward» usa estimaciones."
+    ],
+    [
+     "Sin utilidad, sin P/U",
+     "Si la empresa tiene pérdida, el P/U no tiene sentido."
+    ],
+    [
+     "Compara lo comparable",
+     "Misma industria y misma utilidad: la de los controladores, de 12 meses."
+    ]
+   ],
+   "fuente": "Definiciones generales. Ejemplos: Banco de Chile, TradingView.",
+   "voz": "Cuatro cuidados con el P U. Primero, una utilidad extraordinaria, como la de dos mil veintidós, hace ver un P U bajo que puede no durar. Segundo, el P U de doce meses mira hacia atrás; el llamado P U forward usa la utilidad que esperan los analistas, que puede no cumplirse. Tercero, si una empresa tiene pérdida, el P U no tiene sentido. Y cuarto, compara lo comparable: empresas de la misma industria, con la utilidad de los controladores de doce meses."
+  },
+  {
+   "id": "fin",
+   "tipo": "fin",
+   "capitulo": "En resumen",
+   "claves": [
+    "P/U = precio ÷ utilidad por acción de 12 meses (o capitalización ÷ utilidad).",
+    "Banco de Chile, 18-dic-2026: $ 186,41 ÷ $ 12,00 = 15,5 veces (calculado).",
+    "De 2022 a 2025 el P/U pasó de 6,3x a 14,7x: el precio subió y la utilidad bajó.",
+    "Usa 12 meses, cuida la utilidad extraordinaria y compara en la misma industria."
+   ],
+   "siguiente": "Deuda: deuda neta y deuda/EBITDA, con Enel Chile (27 de diciembre)",
+   "voz": "En resumen: el P U es el precio dividido por la utilidad por acción de doce meses. Para el Banco de Chile, al dieciocho de diciembre, fue de quince coma cinco veces. Entre dos mil veintidós y dos mil veinticinco subió de seis coma tres a catorce coma siete veces, porque el precio subió y la utilidad bajó. Usa siempre doce meses, cuidado con las utilidades extraordinarias, y compara dentro de la misma industria. El próximo domingo, veintisiete de diciembre, vemos la deuda, con el ejemplo de Enel Chile. Este video es educativo y no una recomendación de inversión. Más análisis en aiacciones punto ce ele. Los precios y las series de varios años salen de TradingView; tienes el enlace en la descripción."
+  }
+ ],
+ "ticker": "CHILE",
+ "nombre": "Banco de Chile",
+ "tema": "Precio/utilidad (P/U)",
+ "publicar": "2026-12-20",
+ "foto": "CHILE",
+ "fuente_general": "Fuente: Banco de Chile, Financial Management Review 3Q26 y estados financieros al 30-sep-2026 (Form 6-K, 30-oct-2026). Precio de la acción: TradingView (BCS:CHILE, cierre del 18-dic-2026). Cálculos: calculado.",
+ "info": {
+  "titulo": "Qué es el P/U (PER) y cómo se calcula, con Banco de Chile | Análisis fundamental 3",
+  "titulo_short": "¿15 años de utilidad? El P/U del Banco de Chile en simple #Shorts",
+  "resumen": "Capítulo 3 de «Análisis fundamental en simple»: qué es la razón precio/utilidad (P/U, PER o P/E), cómo se calcula con la utilidad de 12 meses y cómo se interpreta, con las cifras reales del Banco de Chile (reporte del 3T 2026 y precio del 18-dic-2026).",
+  "fuentes": "Banco de Chile (Financial Management Review 3Q26 y estados financieros al 30-sep-2026, 6-K del 30-oct-2026), Banco Santander Chile (reporte 3T 2026, 6-K) y TradingView (precios y series de utilidad)",
+  "x": "📚 Análisis fundamental en simple, cap. 3: la razón precio/utilidad.\nBanco de Chile: $186,41 ÷ UPA 12M $12,00 = P/U 15,5x. En 2022 era 6,3x: subió el precio y bajó la utilidad.",
+  "linkedin": {
+   "datos": [
+    "Utilidad de 12 meses del Banco de Chile (oct-2025 a sep-2026): $1.212.466 millones; por acción, $12,00 (calculado).",
+    "Con el precio del 18-dic-2026 ($186,41, TradingView), el P/U es de 15,5 veces.",
+    "Al cierre de 2022 era de 6,3 veces: desde entonces el precio subió 97% y la utilidad por acción bajó 15% (calculado con TradingView).",
+    "Anualizar un solo trimestre engaña: con el 2T 2026 el P/U daría 12,0x; con el 3T 2026, 16,4x."
+   ],
+   "conclusion": "el P/U pone el precio en contexto, pero no es una respuesta por sí solo: hay que mirar qué utilidad lo sostiene y compararlo dentro de la misma industria."
+  },
+  "hashtags": "#AnálisisFundamental #BancoDeChile #IPSA #AccionesChilenas #EducaciónFinanciera #BolsaDeSantiago",
+  "hashtags_short": "#Shorts #AnálisisFundamental #BancoDeChile #IPSA #EducaciónFinanciera",
+  "tags": [
+   "P/U",
+   "PER",
+   "precio utilidad",
+   "utilidad por acción",
+   "Banco de Chile",
+   "bancos",
+   "educación financiera"
+  ]
+ },
+ "miniatura": {
+  "etiqueta": "ANÁLISIS FUNDAMENTAL · CAP. 3",
+  "titulo": "¿Qué es el P/U (PER)?",
+  "sub": "Precio ÷ utilidad, con las cifras reales del Banco de Chile",
+  "cifras": [
+   [
+    "$186,41",
+    "Precio 18-dic",
+    "acc"
+   ],
+   [
+    "$12,00",
+    "Utilidad por acción 12M",
+    "acc2"
+   ],
+   [
+    "15,5x",
+    "P/U",
+    "neg"
+   ]
+  ],
+  "pie": "Contenido educativo · aiacciones.cl"
+ }
+}

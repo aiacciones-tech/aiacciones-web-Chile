@@ -1,0 +1,122 @@
+{
+ "semana": "21 al 25 de diciembre de 2026",
+ "rango": "21-25 DIC",
+ "out": "dividendos-semana-2026-12-21.mp4",
+ "fuente": "Montos y fechas: hechos esenciales a la CMF, Bolsa de Santiago\n(vía trii.cl), Dividendera y Diario Estrategia (20-dic-2026).",
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "frase": "Esta semana paga",
+   "top": "Quiñenco",
+   "n_mas": 1,
+   "foto": "QUINENCO",
+   "voz": "Esta semana de Navidad paga dividendos Quiñenco… y una empresa más de la bolsa chilena."
+  },
+  {
+   "tipo": "pago",
+   "dia": "lunes 21",
+   "nombre": "Lipigas",
+   "ticker": "LIPIGAS",
+   "foto": "LIPIGAS",
+   "montos": [
+    {
+     "lab": "Provisorio",
+     "v": "$170"
+    }
+   ],
+   "nota": "Distribuidora de gas licuado",
+   "limite": "15 dic",
+   "pago": "21 dic",
+   "src": "Bolsa de Santiago (vía trii.cl), Dividendera",
+   "voz": "El lunes abre Lipigas, la distribuidora de gas licuado, con ciento setenta pesos por acción de dividendo provisorio. La fecha límite fue el quince."
+  },
+  {
+   "tipo": "pago",
+   "dia": "miércoles 23",
+   "nombre": "Quiñenco",
+   "ticker": "QUINENCO · IPSA",
+   "foto": "QUINENCO",
+   "montos": [
+    {
+     "lab": "Provisorio",
+     "v": "$60"
+    }
+   ],
+   "nota": "Holding del grupo Luksic",
+   "limite": "17 dic",
+   "pago": "23 dic",
+   "src": "hecho esencial CMF (3-dic), Dividendera",
+   "voz": "Y el miércoles, antes de Navidad, Quiñenco, el holding del grupo Luksic: sesenta pesos por acción. La fecha límite fue el jueves diecisiete."
+  },
+  {
+   "tipo": "lista",
+   "titulo": "Ya anunciados",
+   "sub": "Pagos de las próximas semanas",
+   "items": [
+    {
+     "nombre": "SAAM",
+     "det": "Provisorio · límite 21 dic · pago 28 dic",
+     "monto": "US$0,0041",
+     "foto": "SMSAAM"
+    },
+    {
+     "nombre": "Concha y Toro",
+     "det": "Provisorio · pago 29 dic",
+     "monto": "$5",
+     "foto": "CONCHATORO"
+    },
+    {
+     "nombre": "Enel Generación",
+     "det": "Provisorio · límite 9 ene · pago 15 ene",
+     "monto": "US$0,0069",
+     "foto": "ENELGXCH"
+    },
+    {
+     "nombre": "Enel Américas",
+     "det": "Provisorio · límite 16 ene · pago 22 ene",
+     "monto": "US$0,0014",
+     "foto": "ENELAM"
+    }
+   ],
+   "src": "Diario Estrategia, Bolsa de Santiago, Dividendera",
+   "voz": "Ya anunciados: SAAM, en dólares, el veintiocho; y Concha y Toro, cinco pesos el veintinueve. En enero pagan Enel Generación y Enel Américas, también fijados en dólares."
+  },
+  {
+   "tipo": "lista",
+   "titulo": "Ya pagaron",
+   "sub": "Semana del 14 de diciembre",
+   "items": [
+    {
+     "nombre": "Naturgy Chile",
+     "det": "Provisorio + eventual · 16 dic",
+     "monto": "$82",
+     "foto": "NTGCLGAS"
+    },
+    {
+     "nombre": "Andina serie B",
+     "det": "Provisorio · 17 dic",
+     "monto": "$56,10",
+     "foto": "ANDINA-B"
+    },
+    {
+     "nombre": "IAM",
+     "det": "Provisorio · 16 dic",
+     "monto": "$22,55",
+     "foto": "IAM"
+    },
+    {
+     "nombre": "Sigdo Koppers",
+     "det": "Provisorio, en pesos · 14 dic",
+     "monto": "US$0,0066",
+     "foto": "SK"
+    }
+   ],
+   "src": "hechos esenciales CMF, Bolsa de Santiago",
+   "voz": "Y la semana pasada pagaron Naturgy Chile, ochenta y dos pesos; Andina, cincuenta y seis con diez la serie B; IAM, veintidós con cincuenta y cinco; y Sigdo Koppers."
+  },
+  {
+   "tipo": "fin",
+   "voz": "Sigue el canal para los dividendos de cada semana."
+  }
+ ]
+}

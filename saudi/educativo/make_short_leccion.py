@@ -6,6 +6,7 @@
 import os, sys, json, datetime as dt, numpy as np
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 from comun_leccion import *
+sys.path.insert(0, os.path.join(HERE, "..", "fotos")); import fotos
 import campana
 from tecnico import MESES
 
@@ -42,7 +43,10 @@ def s_titulo(e, t):
     T(f, XR, 0.57, f"مثال: سهم {VJ['nombre']} ({VJ['ticker']})", FG, 44, "bold", alpha=ease((t - 0.15) / 0.5))
     if e.get("pregunta"): T(f, XR, 0.47, e["pregunta"], BLUE, 44, "bold", alpha=ease((t - 0.3) / 0.5))
     T(f, XR, 0.38, "محتوى تعليمي وليس توصية استثمارية", MUTED, 30, "bold", alpha=ease((t - 0.4) / 0.5))
-    return with_logo(to_arr(f), LG, x=80, y=170)
+    arr = with_logo(to_arr(f), LG, x=80, y=170)
+    # Foto libre de la empresa (regla de Daniel 13-dic-2026, saudi/fotos/): bajo los subtítulos; sin foto, el diseño de siempre
+    if fotos.hay(VJ["ticker"]): fotos.poner(arr, VJ["ticker"], int(0.10 * W), int(0.80 * H), int(0.80 * W), int(0.16 * H), alpha=ease((t - 0.2) / 0.4))
+    return arr
 
 
 def s_grafico(e, t):
@@ -53,7 +57,8 @@ def s_grafico(e, t):
     d0 = g.get("desde", "0"); d1 = g.get("hasta", VJ["ultima_vela"])
     V = [v for v in VELAS if d0 <= fecha_v(v["t"]).isoformat() <= d1]; n = len(V)
     vol_s = g.get("vol_grande")  # lección de volumen: barras de volumen bajo las velas
-    ax = f.add_axes([0.10, 0.475, 0.78, 0.225] if vol_s else [0.10, 0.38, 0.78, 0.32]); clean(ax)
+    rs_s = g.get("rsi")  # lección de RSI: panel del RSI bajo las velas
+    ax = f.add_axes([0.10, 0.475, 0.78, 0.225] if (vol_s or rs_s) else [0.10, 0.38, 0.78, 0.32]); clean(ax)
     o = np.array([v["o"] for v in V]); hi = np.array([v["h"] for v in V]); lo = np.array([v["l"] for v in V]); c = np.array([v["c"] for v in V])
     up = c >= o; xs = np.arange(n); rev = max(2, int(n * ease(t * 1.3)))
     ymin, ymax = lo.min(), hi.max()
@@ -98,7 +103,14 @@ def s_grafico(e, t):
     for j, v in enumerate(V):
         d = fecha_v(v["t"])
         if d.month != prev: tk.append((j, ar(MESES[d.month - 1]))); prev = d.month
-    step = max(1, len(tk) // 4); ax.set_xticks([p[0] for p in tk[::step]], [p[1] for p in tk[::step]] if not vol_s else [])
+    step = max(1, len(tk) // 4); ax.set_xticks([p[0] for p in tk[::step]], [p[1] for p in tk[::step]] if not (vol_s or rs_s) else [])
+    if rs_s:
+        rp = f.add_axes([0.10, 0.38, 0.78, 0.085]); clean(rp); R = rsi_rango(VELAS, V, rs_s)
+        rp.set_xlim(ax.get_xlim()); rp.set_ylim(0, 100); rp.axhspan(70, 100, color=NEG, alpha=0.12, lw=0); rp.axhspan(0, 30, color=TEAL, alpha=0.12, lw=0)
+        for y_, c_ in ((70, NEG), (30, TEAL)): rp.axhline(y_, color=c_, lw=1.5, ls="--")
+        rp.plot(xs[:rev], R[:rev], color="#C792EA", lw=3); rp.set_yticks([30, 70]); rp.tick_params(labelsize=20)
+        rp.set_xticks([p[0] for p in tk[::step]], [p[1] for p in tk[::step]]); rp.tick_params(axis="x", labelsize=22)
+        rp.text(0.0, 0.97, "RSI", transform=rp.transAxes, color="#C792EA", fontsize=22, weight="bold", ha="left", va="top")
     if vol_s:
         av = f.add_axes([0.10, 0.38, 0.78, 0.085]); clean(av)
         vv = np.array([v["v"] or 0 for v in V]) / 1e6; tope = g.get("vol_tope") or vv.max() * 1.1

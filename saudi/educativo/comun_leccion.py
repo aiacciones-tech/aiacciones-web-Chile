@@ -133,3 +133,19 @@ def lineas_rango(velas, V, lineas):
         y[(fechas < L.get("desde", L["p1"][0])) | (fechas > L.get("hasta", "9999"))] = np.nan
         out.append({"m": m, "y": y, "texto": L.get("texto", ""), "color": col(L.get("color", "gold")), "ls": L.get("ls", "-")})
     return out
+
+
+def rsi(cierres, n=14):
+    """RSI de Wilder de n sesiones sobre los cierres (NaN las primeras n). Cálculo propio, «محسوب»."""
+    c = np.asarray(cierres, dtype=float); d = np.diff(c); g = np.where(d > 0, d, 0.0); l = np.where(d < 0, -d, 0.0); o = np.full(len(c), np.nan)
+    if len(c) <= n: return o
+    ag, al = g[:n].mean(), l[:n].mean(); o[n] = 100 - 100 / (1 + ag / al) if al else 100.0
+    for i in range(n, len(d)):
+        ag = (ag * (n - 1) + g[i]) / n; al = (al * (n - 1) + l[i]) / n; o[i + 1] = 100 - 100 / (1 + ag / al) if al else 100.0
+    return o
+
+
+def rsi_rango(velas, V, n=14):
+    """RSI calculado con todas las velas y recortado a las velas V (subconjunto contiguo)."""
+    i0 = next(k for k, v in enumerate(velas) if v["t"] == V[0]["t"])
+    return rsi([v["c"] for v in velas], n)[i0:i0 + len(V)]

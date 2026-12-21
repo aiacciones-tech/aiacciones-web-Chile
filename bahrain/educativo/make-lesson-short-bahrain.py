@@ -56,7 +56,8 @@ def s_grafico(e, t):
     T(f, XR, 0.722, f"{VJ['nombre']} ({VJ['ticker']}) · شموع يومية · {VEL['series'][VJ['simbolo']].get('fuente', 'Mubasher')}", MUTED, 22)
     d0 = g.get("desde", "0"); d1 = g.get("hasta", VJ["ultima_vela"])
     V = [v for v in VELAS if d0 <= fecha_v(v["t"]).isoformat() <= d1]; n = len(V)
-    ax = f.add_axes([0.10, 0.38, 0.78, 0.32]); clean(ax)
+    VC = g.get("vol")  # volume lesson: price on top, big volume panel below
+    ax = f.add_axes([0.10, 0.52, 0.78, 0.18] if VC else [0.10, 0.38, 0.78, 0.32]); clean(ax)
     o = np.array([v["o"] for v in V]); hi = np.array([v["h"] for v in V]); lo = np.array([v["l"] for v in V]); c = np.array([v["c"] for v in V])
     up = c >= o; xs = np.arange(n); rev = max(2, int(n * ease(t * 1.3)))
     ymin, ymax = lo.min(), hi.max()
@@ -102,6 +103,13 @@ def s_grafico(e, t):
         d = fecha_v(v["t"])
         if d.month != prev: tk.append((j, ar(MESES[d.month - 1]))); prev = d.month
     step = max(1, len(tk) // 4); ax.set_xticks([p[0] for p in tk[::step]], [p[1] for p in tk[::step]])
+    if VC:
+        ax.set_xticks([]); av = f.add_axes([0.10, 0.355, 0.78, 0.15]); clean(av)
+        VS = {"tope": VC.get("tope"), "ref": [dict(r, texto=r.get("texto_short", r["texto"])) for r in VC.get("ref", [])],  # shorter texts on the Short
+              "marcas": [dict(m, texto=m.get("texto_short", m.get("texto"))) for m in VC.get("marcas", [])]}
+        panel_volumen(av, V, VS, rev, cc_, ar, GOLD, FG, BG, fs=22, wd=0.7, alpha=ease((t - 0.3) / 0.35))
+        av.set_xticks([p[0] for p in tk[::step]], [p[1] for p in tk[::step]]); av.tick_params(labelsize=22)
+        T(f, 0.88, 0.512, "حجم التداول", MUTED, 22, "bold")
     return with_logo(to_arr(f), LG, x=80, y=150)
 
 

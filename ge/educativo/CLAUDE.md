@@ -35,6 +35,12 @@ Plan de temas (orden propuesto): 1 Unterstützung und Widerstand (NVDA) · 2 Gle
   y `vol_marcas` [{fecha, texto}] (barra dorada con su texto, p. ej. «4,6-fach»). La miniatura dibuja el volumen si la escena lleva `vol_grande`.
 - Escena `grafico`, RSI (Folge 5): `rsi: true` cambia el panel de volumen por el RSI 14 de Wilder (berechnet, con zonas 70/30); `rsi_marcas` [{fecha, texto}]
   y `rsi_lineas` [{de, a, color}] (línea entre dos valores del RSI, para divergencias; en el precio, una `lineas` con los cierres).
+- Escena `grafico`, MACD (Folge 6): `macd: true` cambia el panel de volumen por el MACD 12/26/9 (EMA desde la primera vela de velas.json, berechnet):
+  MACD-Linie azul, Signallinie naranja, histograma y Nulllinie; `macd_marcas` [{fecha, texto, color teal|neg|gold}] marcan cruces (punto y línea vertical
+  también en el precio; texto vacío = solo el punto). La miniatura dibuja el MACD si la escena de `miniatura.grafico` lleva `macd`.
+- Foto de la empresa (Daniel, 13-dic-2026, permanente; biblioteca `ge/fotos/`): la portada lleva la foto de `foto` o `ticker` con su crédito;
+  en una escena `grafico`, `foto: true` (o un ticker) pone una foto pequeña abajo a la derecha del precio (requiere `ultimo: false`).
+  `meta_leccion.py` añade los créditos con enlace a la descripción. Sin foto libre en la biblioteca, sale sin foto.
 - Voz: `ge/diario/voz_frases.py` ya no parte la frase en «am 6. Oktober» (día con punto + mes); no hace falta escribir las fechas con letras.
 - `make_leccion.py <carpeta> [preview]` (con `AUD`, `VELAS`, `VOZ_DIR`): 4-9 min, control de calidad, escribe mp4, times.json y guion.
 - `meta_leccion.py <carpeta>`: meta de YouTube (language de), posts de Telegram, X, LinkedIn, TikTok e Instagram (Reel), miniatura (gráfico de la escena `miniatura.grafico`).

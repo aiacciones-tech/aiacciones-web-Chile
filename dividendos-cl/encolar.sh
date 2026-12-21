@@ -6,13 +6,13 @@
 set -e
 : "${DESDE:?falta DESDE (HHMM, hora de Chile)}" "${HASTA:?falta HASTA (HHMM, hora de Chile)}"
 B=$(cd "$1" && pwd); L=$(basename "$B"); S=${SCRATCH:-/tmp/cl-scratch}; mkdir -p $S
-for f in dividendos-semana-$L.mp4 meta-short.json post-tiktok.txt post-instagram.txt post-threads.txt post-telegram.txt; do [ -f "$B/$f" ] || { echo "falta $f"; exit 1; }; done
+for f in dividendos-semana-$L.mp4 meta-short.json post-instagram.txt post-threads.txt post-telegram.txt; do [ -f "$B/$f" ] || { echo "falta $f"; exit 1; }; done
 python3 - "$B" <<'PY'
 import json,sys,os
 b=sys.argv[1]; m=json.load(open(f"{b}/meta-short.json"))
 assert len(m["title"])<=100 and m["privacy"]=="public" and "<" not in m["description"] and ">" not in m["description"] and len(m["description"].encode())<5000
 assert m["description"].rstrip().endswith("Contenido informativo, no es recomendación de inversión."), "aviso al final de la descripción"
-assert len(open(f"{b}/post-threads.txt").read())<=500 and len(open(f"{b}/post-instagram.txt").read())<=2200 and len(open(f"{b}/post-tiktok.txt").read())<=2200
+assert len(open(f"{b}/post-threads.txt").read())<=500 and len(open(f"{b}/post-instagram.txt").read())<=2200 and (not os.path.exists(f"{b}/post-tiktok.txt") or len(open(f"{b}/post-tiktok.txt").read())<=2200)
 PY
 while :; do
   H=$(TZ=America/Santiago date +%H%M)
@@ -34,7 +34,9 @@ C=cola/dividendos-$L-short
 [ -f $C/resultado.json ] && { echo "ya subido: $C"; exit 1; }
 mkdir -p $C
 cp $B/dividendos-semana-$L.mp4 $C/video.mp4; cp $B/meta-short.json $C/meta.json
-for f in post-tiktok.txt post-instagram.txt post-threads.txt post-telegram.txt; do cp $B/$f $C/$f; done
+for f in post-instagram.txt post-threads.txt post-telegram.txt; do cp $B/$f $C/$f; done
+# TikTok en pausa (Daniel, 18-dic-2026): post-tiktok.txt solo se encola si existe y TIKTOK=1
+[ "${TIKTOK:-0}" = 1 ] && [ -f $B/post-tiktok.txt ] && cp $B/post-tiktok.txt $C/
 git add $C; git commit -qm "Cola Chile: dividendos de la semana $L (Short y posts)"
 for i in 1 2 3 4; do git pull -q --rebase origin youtube-cola 2>/dev/null; git push -q origin youtube-cola 2>/dev/null && break; sleep $((2**i)); done
 for i in $(seq 80); do git pull -q origin youtube-cola 2>/dev/null; [ -f $C/resultado.json ] && break; sleep 15; done

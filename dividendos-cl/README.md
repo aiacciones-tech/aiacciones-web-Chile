@@ -21,11 +21,11 @@ Pedido por Daniel el 13-dic-2026. Short vertical 9:16 de 45-60 s, voz Azure `es-
 
 ## Pasos
 1. Copia `semanas/2026-12-14/` a `semanas/<lunes>/` y cambia `short.json`, `textos.md` y los archivos de publicación
-   (`meta-short.json`, `post-tiktok.txt`, `post-instagram.txt`, `post-threads.txt` con `{youtube}` y máx. 500, `post-telegram.txt`).
+   (`meta-short.json`, `post-instagram.txt`, `post-threads.txt` con `{youtube}` y máx. 500, `post-telegram.txt`).
 2. `AUD=<scratch> python3 dividendos-cl/make_dividendos.py <dir>/short.json preview` y revisa los PNG.
 3. `bash voz-cl/pedir.sh dividendos-<lunes> <scratch>/voz <dir>/short.json`
 4. `PYTHONPATH=<repo>/voz-cl/shim VOZ_DIR=<scratch>/voz AUD=<scratch> python3 dividendos-cl/make_dividendos.py <dir>/short.json`
    (falla si pasa de 60 s; bajo 45 s alarga el cierre). `python3 voz-cl/voz_cl.py resumen <scratch>/voz` debe decir 0 con Piper.
 5. Copia el mp4 y `textos.md` a `/mnt/project-files/dividendos-semana/<lunes>/`.
 6. Publicación: `SCRATCH=<scratch> bash dividendos-cl/encolar.sh dividendos-cl/semanas/<lunes>` (YouTube público y, tras la subida,
-   TikTok, Instagram y Threads por Buffer y Telegram). Franja: `DESDE=1202 HASTA=1400` (hora de Chile). Antes de las 12:02 espera; desde las 14:00 no publica y se avisa a Daniel.
+   Instagram y Threads por Buffer y Telegram; TikTok en pausa desde el 18-dic-2026). Franja: `DESDE=1202 HASTA=1400` (hora de Chile). Antes de las 12:02 espera; desde las 14:00 no publica y se avisa a Daniel.

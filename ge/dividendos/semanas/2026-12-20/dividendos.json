@@ -1,0 +1,91 @@
+{
+ "fecha": "2026-12-20",
+ "semana": ["2026-12-21", "2026-12-25"],
+ "out": "dividenden-2026-12-20-GE.mp4",
+ "cabecera": "Dividenden der Woche",
+ "rango": "21.–25. Dezember 2026",
+ "kurs": "1 € = 1,066 $, 18.12.2026",
+ "fuente": "Quellen: Mitteilungen der Unternehmen (IR, SEC),\niShares, State Street, Dividend Vision,\nMarket Chameleon (Stand 20.12.2026).",
+ "verificacion": {
+  "semana": "De las 22 acciones y SPY, QQQ, DIA, IWM, del 21 al 25-dic pagan META (mar 22) y NVDA (mié 23). QQQ: ex lun 21-dic, pago 11-ene. AVGO paga 31-dic; WMT 4-ene; ORCL anunció 0,50 $ (25-ene). COST pagó el extraordinario de 30 $ el 4-dic (fuera). Revisado 20-dic 09:30 UTC.",
+  "META": {"fuentes": ["Nota de Meta (IR) 3-dic-2026: 0,525 $, registro 14-dic, pago 22-dic-2026", "briefs.co: 0,525 $, registro 14-dic, pago 22-dic-2026"]},
+  "NVDA": {"fuentes": ["Nota de NVIDIA T3 FY2027 (IR): 0,25 $, registro 2-dic, pago 23-dic-2026", "Benzinga (copia de la nota): 0,25 $, registro 2-dic, pago 23-dic-2026"]},
+  "ORCL": {"fuentes": ["Oracle IR, resultados T2 FY27 (14-dic-2026): 0,50 $, registro 8-ene-2027, pago 25-ene-2027", "finviz (misma nota): 0,50 $, registro 8-ene, pago 25-ene-2027"]},
+  "AVGO": {"fuentes": ["SEC 8-K Broadcom 9-dic-2026: 0,72 $, registro 21-dic, pago 31-dic-2026", "fourweekmba.com: 0,72 $ (+11 %), pago 31-dic, registro 21-dic"]},
+  "SPY": {"fuentes": ["dividendvision.com: ex 18-dic-2026, pago 29-ene-2027, 2,33653 $", "marketchameleon.com: 2,3365 $, ex 18-dic-2026, pago 29-ene-2027"]},
+  "QQQ": {"fuentes": ["dividendvision.com (calendario de Invesco): ex 21-dic-2026, pago 11-ene-2027, importe sin declarar", "marketchameleon.com: ex 21-dic-2026, importe solo estimado"]},
+  "GOOGL": {"fuentes": ["SEC 8-K ex. 99.1 Alphabet Q3 2026: 0,22 $, pago 14-dic-2026", "pluang.com: 0,22 $, pago 14-dic"]},
+  "IWM": {"fuentes": ["iShares (ficha de IWM): 1,054176 $, ex y registro 15-dic, pago 18-dic-2026", "dividendvision.com: 1,05418 $, ex 15-dic, pago 18-dic-2026"]}
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "titulo": "Meta & Nvidia\nvor Weihnachten",
+   "lista": ["Meta · Dienstag", "Nvidia · Mittwoch", "Oracle kündigt an"],
+   "foto": "META",
+   "voz": "Dividenden der Woche: Meta und Nvidia zahlen noch vor Weihnachten, und Oracle kündigt die nächste Dividende an."
+  },
+  {
+   "tipo": "pago",
+   "nombre": "Meta",
+   "ticker": "META",
+   "clase": "Klasse A und B",
+   "foto": "META",
+   "betrag": "0,525 $",
+   "eur": "≈ 0,49 €",
+   "art": "je Aktie · Quartalsdividende",
+   "zahltag": "Zahltag: Di., 22. Dezember",
+   "stichtag": "Stichtag war der 14. Dezember",
+   "dia_corto": "Di., 22.12.",
+   "voz": "Dienstag, 22. Dezember: Meta zahlt 52,5 Cent je Aktie, die Quartalsdividende. Stichtag war der 14. Dezember."
+  },
+  {
+   "tipo": "pago",
+   "nombre": "Nvidia",
+   "ticker": "NVDA",
+   "foto": "NVDA",
+   "betrag": "0,25 $",
+   "eur": "≈ 0,23 €",
+   "art": "je Aktie · Quartalsdividende",
+   "zahltag": "Zahltag: Mi., 23. Dezember",
+   "stichtag": "Stichtag war der 2. Dezember",
+   "dia_corto": "Mi., 23.12.",
+   "voz": "Mittwoch, 23. Dezember: Nvidia zahlt 25 Cent je Aktie. Stichtag war schon der 2. Dezember."
+  },
+  {
+   "tipo": "lista",
+   "titulo": "Neu angekündigt",
+   "sub": "Mit den Quartalszahlen am 14. Dezember",
+   "filas": [
+    {"nombre": "Oracle", "ticker": "ORCL", "foto": "ORCL", "betrag": "0,50 $", "detalle": "≈ 0,47 € · Zahltag 25. Januar 2027"}
+   ],
+   "voz": "Neu angekündigt: Oracle zahlt 50 Cent, am 25. Januar."
+  },
+  {
+   "tipo": "lista",
+   "titulo": "Demnächst fällig",
+   "sub": "Bereits festgelegt",
+   "filas": [
+    {"nombre": "Broadcom", "ticker": "AVGO", "foto": "AVGO", "betrag": "0,72 $", "detalle": "≈ 0,68 € · Zahltag 31. Dezember"},
+    {"nombre": "SPDR S&P 500 ETF", "ticker": "SPY", "betrag": "2,34 $", "detalle": "≈ 2,19 € · Zahltag 29. Januar"},
+    {"nombre": "Invesco QQQ", "ticker": "QQQ", "betrag": "Ex-Tag 21.12.", "detalle": "Zahltag 11. Januar · Betrag folgt"}
+   ],
+   "voz": "Bald fällig: Broadcom zu Silvester, der S&P-500-ETF SPY Ende Januar, und beim Nasdaq-ETF QQQ ist Montag Ex-Tag."
+  },
+  {
+   "tipo": "lista",
+   "titulo": "Letzte Woche gezahlt",
+   "sub": "14.–18. Dezember",
+   "filas": [
+    {"nombre": "Alphabet", "ticker": "GOOGL", "foto": "GOOGL", "betrag": "0,22 $", "detalle": "≈ 0,21 € · 14. Dezember"},
+    {"nombre": "iShares Russell 2000", "ticker": "IWM", "betrag": "1,05 $", "detalle": "≈ 0,99 € · 18. Dezember"}
+   ],
+   "voz": "Letzte Woche gezahlt: Alphabet 22 Cent und der Russell-2000-ETF IWM 1,05 Dollar."
+  },
+  {
+   "tipo": "fin",
+   "titular": "Folge dem Kanal für die\nDividenden jeder Woche.",
+   "voz": "Folge dem Kanal für die Dividenden jeder Woche. Keine Anlageberatung. Nur zu Informationszwecken."
+  }
+ ]
+}
