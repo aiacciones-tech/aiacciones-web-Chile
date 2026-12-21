@@ -1,0 +1,423 @@
+{
+ "generado": "2026-12-21T20:04:33.288112+00:00",
+ "dias": 28,
+ "propiedad": "556231987",
+ "periodo": [
+  {
+   "startDate": "2026-11-23",
+   "endDate": "2026-12-20",
+   "name": "actual"
+  },
+  {
+   "startDate": "2026-10-26",
+   "endDate": "2026-11-22",
+   "name": "previo"
+  }
+ ],
+ "analytics": {
+  "total": {
+   "cols": [
+    "dateRange",
+    "activeUsers",
+    "newUsers",
+    "sessions",
+    "screenPageViews",
+    "engagementRate",
+    "averageSessionDuration"
+   ],
+   "filas": [
+    [
+     "actual",
+     19,
+     14,
+     28,
+     57,
+     0.7143,
+     113.151
+    ],
+    [
+     "previo",
+     13,
+     11,
+     32,
+     82,
+     0.5,
+     188.1415
+    ]
+   ]
+  },
+  "dia": {
+   "cols": [
+    "date",
+    "activeUsers",
+    "sessions",
+    "screenPageViews"
+   ],
+   "filas": [
+    [
+     "20261123",
+     4,
+     4,
+     4
+    ],
+    [
+     "20261128",
+     2,
+     2,
+     4
+    ],
+    [
+     "20261129",
+     2,
+     3,
+     3
+    ],
+    [
+     "20261202",
+     2,
+     6,
+     16
+    ],
+    [
+     "20261216",
+     2,
+     2,
+     2
+    ],
+    [
+     "20261125",
+     1,
+     1,
+     1
+    ],
+    [
+     "20261130",
+     1,
+     2,
+     7
+    ],
+    [
+     "20261201",
+     1,
+     2,
+     4
+    ],
+    [
+     "20261203",
+     1,
+     1,
+     5
+    ],
+    [
+     "20261209",
+     1,
+     1,
+     2
+    ],
+    [
+     "20261211",
+     1,
+     1,
+     3
+    ],
+    [
+     "20261214",
+     1,
+     1,
+     4
+    ],
+    [
+     "20261217",
+     1,
+     1,
+     1
+    ],
+    [
+     "20261206",
+     0,
+     1,
+     1
+    ]
+   ]
+  },
+  "paginas": {
+   "cols": [
+    "pagePath",
+    "screenPageViews",
+    "activeUsers"
+   ],
+   "filas": [
+    [
+     "/acciones/index.html",
+     7,
+     5
+    ],
+    [
+     "/resultados/index.html",
+     6,
+     4
+    ],
+    [
+     "/calendario/",
+     5,
+     2
+    ],
+    [
+     "/rankings/index.html",
+     4,
+     4
+    ],
+    [
+     "/valoraciones/index.html",
+     4,
+     4
+    ],
+    [
+     "/acciones/cmpc/index.html",
+     3,
+     2
+    ],
+    [
+     "/comparadores/index.html",
+     3,
+     3
+    ],
+    [
+     "/index.html",
+     3,
+     4
+    ],
+    [
+     "/acciones/ltm/index.html",
+     2,
+     2
+    ],
+    [
+     "/acciones/ripley/",
+     2,
+     1
+    ],
+    [
+     "/calendario/index.html",
+     2,
+     2
+    ],
+    [
+     "/",
+     1,
+     1
+    ],
+    [
+     "/acciones/",
+     1,
+     1
+    ],
+    [
+     "/acciones/conchatoro/",
+     1,
+     1
+    ],
+    [
+     "/acciones/conchatoro/index.html",
+     1,
+     1
+    ],
+    [
+     "/acciones/habitat/index.html",
+     1,
+     1
+    ],
+    [
+     "/acciones/provida/",
+     1,
+     1
+    ],
+    [
+     "/acciones/provida/index.html",
+     1,
+     1
+    ],
+    [
+     "/acciones/sk/",
+     1,
+     1
+    ],
+    [
+     "/acciones/vapores/index.html",
+     1,
+     1
+    ],
+    [
+     "/analisis-tecnico/combinar-indicadores/index.html",
+     1,
+     1
+    ],
+    [
+     "/analisis-tecnico/index.html",
+     1,
+     1
+    ],
+    [
+     "/comparadores/energia/",
+     1,
+     1
+    ],
+    [
+     "/comparadores/retail/",
+     1,
+     1
+    ],
+    [
+     "/educacion/index.html",
+     1,
+     1
+    ],
+    [
+     "/nosotros/index.html",
+     1,
+     2
+    ],
+    [
+     "/valoraciones/",
+     1,
+     1
+    ],
+    [
+     "/acciones/quinenco/",
+     0,
+     1
+    ]
+   ]
+  },
+  "fuentes": {
+   "cols": [
+    "sessionSourceMedium",
+    "sessions",
+    "activeUsers",
+    "engagementRate"
+   ],
+   "filas": [
+    [
+     "(direct) / (none)",
+     12,
+     7,
+     0.6667
+    ],
+    [
+     "bing / organic",
+     4,
+     4,
+     1
+    ],
+    [
+     "chatgpt.com / ai-assistant",
+     4,
+     2,
+     0.5
+    ],
+    [
+     "google / organic",
+     3,
+     3,
+     0.6667
+    ],
+    [
+     "vertexaisearch.cloud.google / referral",
+     3,
+     1,
+     0.6667
+    ],
+    [
+     "es.search.yahoo.com / referral",
+     1,
+     1,
+     1
+    ],
+    [
+     "perplexity / (not set)",
+     1,
+     1,
+     1
+    ]
+   ]
+  },
+  "canales": {
+   "cols": [
+    "sessionDefaultChannelGroup",
+    "sessions",
+    "activeUsers"
+   ],
+   "filas": [
+    [
+     "Direct",
+     12,
+     7
+    ],
+    [
+     "Organic Search",
+     8,
+     8
+    ],
+    [
+     "AI Assistant",
+     4,
+     2
+    ],
+    [
+     "Referral",
+     3,
+     1
+    ],
+    [
+     "Unassigned",
+     1,
+     1
+    ]
+   ]
+  },
+  "paises": {
+   "cols": [
+    "country",
+    "activeUsers",
+    "sessions"
+   ],
+   "filas": [
+    [
+     "Chile",
+     16,
+     23
+    ],
+    [
+     "Spain",
+     2,
+     2
+    ],
+    [
+     "Israel",
+     1,
+     3
+    ]
+   ]
+  },
+  "dispositivos": {
+   "cols": [
+    "deviceCategory",
+    "activeUsers",
+    "sessions"
+   ],
+   "filas": [
+    [
+     "desktop",
+     11,
+     15
+    ],
+    [
+     "mobile",
+     8,
+     13
+    ]
+   ]
+  }
+ },
+ "errores": {}
+}
