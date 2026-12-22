@@ -68,7 +68,10 @@ def base(i, kicker, title):
     return f
 
 
-def fuente(f, s): T(f, XL, 0.115, wrap(s, 170), MUTED, 14, style="italic", linespacing=1.35)
+CURSO = bool(VJ.get("curso")); NOTA = FG if CURSO else NEG   # curso: la fuente va por encima de los subtítulos
+
+
+def fuente(f, s): T(f, XL, 0.175 if CURSO else 0.115, wrap(s, 170), MUTED, 14, style="italic", linespacing=1.35)
 
 
 # ---------- escenas ----------
@@ -92,7 +95,7 @@ def s_cifras(i, e, t):
         rect(f, x, 0.36, w - 0.02, 0.36, PANEL, b)
         T(f, x + 0.02, 0.58, v, c, (64 if len(v) <= 8 else 48) if len(C) < 4 else (50 if len(v) <= 7 else 40), "bold", alpha=b)
         T(f, x + 0.02, 0.50, wrap(lab, int(w * 120)), FG, 22, alpha=b, va="top", linespacing=1.3)
-    if e.get("nota"): T(f, XL, 0.28, wrap(e["nota"], 120), NEG, 22, "bold", alpha=ease((t - 0.4) / 0.4), va="top")
+    if e.get("nota"): T(f, XL, 0.28, wrap(e["nota"], 120), NOTA, 22, "bold", alpha=ease((t - 0.4) / 0.4), va="top")
     if e.get("fuente"): fuente(f, e["fuente"])
     return to_arr(f)
 
@@ -101,15 +104,15 @@ def s_tabla(i, e, t):
     """Tabla: "columnas" (cabecera) y "filas" (listas de textos). "destacar": índice de fila; "anchos": fracciones."""
     f = base(i, e["kicker"], e["titulo"]); cols = e["columnas"]; F = e["filas"][:9]
     an = e.get("anchos") or [1 / len(cols)] * len(cols); xs = [XL + 0.88 * sum(an[:k]) for k in range(len(cols))]
-    hh = min(0.065, 0.56 / (len(F) + 1)); y = 0.74 - hh
+    grande = CURSO and len(F) <= 3; ft = 30 if grande else 21; hh = 0.11 if grande else min(0.065, 0.56 / (len(F) + 1)); y = 0.74 - hh
     rect(f, XL, y, 0.88, hh - 0.006, ACC)
-    for x, c in zip(xs, cols): T(f, x + 0.008, y + hh / 2 - 0.003, c, BG, 21, "bold", va="center")
+    for x, c in zip(xs, cols): T(f, x + 0.008, y + hh / 2 - 0.003, c, BG, min(ft, 26), "bold", va="center")
     for r, fila in enumerate(F):
         b = ease((t - r * 0.06) / 0.35); y -= hh
         rect(f, XL, y, 0.88, hh - 0.006, ACC2 if e.get("destacar") == r else PANEL, 0.35 * b if e.get("destacar") == r else b)
         for k, (x, v) in enumerate(zip(xs, fila)):
-            T(f, x + 0.008, y + hh / 2 - 0.003, str(v), FG if k == 0 else MUTED, 21, "bold" if k == 0 else "normal", va="center", alpha=b)
-    if e.get("nota"): T(f, XL, y - 0.05, wrap(e["nota"], 150), NEG, 19, "bold", alpha=ease((t - 0.4) / 0.4), va="top")
+            T(f, x + 0.008, y + hh / 2 - 0.003, str(v), FG if k == 0 else MUTED, ft, "bold" if k == 0 else "normal", va="center", alpha=b)
+    if e.get("nota"): T(f, XL, y - 0.05, wrap(e["nota"], 150), NOTA, 24 if CURSO else 19, "bold", alpha=ease((t - 0.4) / 0.4), va="top")
     if e.get("fuente"): fuente(f, e["fuente"])
     return to_arr(f)
 
@@ -117,7 +120,7 @@ def s_tabla(i, e, t):
 def s_barras(i, e, t):
     """Barras horizontales: "barras" [[etiqueta, valor]], "formato" (p. ej. "{:.1f} %"), "destacar" (etiqueta)."""
     f = base(i, e["kicker"], e["titulo"]); B = e["barras"][:10]
-    ax = f.add_axes([XL + 0.2, 0.2, 0.62, 0.53]); clean(ax); ax.set_xticks([])
+    ax = f.add_axes([XL + 0.2, 0.31 if CURSO else 0.2, 0.62, 0.42 if CURSO else 0.53]); clean(ax); ax.set_xticks([])
     vals = [v for _, v in B]; ys = np.arange(len(B))[::-1]; a = ease(t / 0.6); m = max(abs(v) for v in vals) or 1
     colores = [col(e.get("color_destacado", "neg")) if lab == e.get("destacar") else col(e.get("color", "acc")) for lab, _ in B]
     ax.barh(ys, [v * a for v in vals], color=colores, height=0.62)
@@ -126,7 +129,7 @@ def s_barras(i, e, t):
     fmt = e.get("formato", "{:.1f}")
     if t >= 0.5:
         for y_, v in zip(ys, vals): ax.text(max(v * a, 0) + m * 0.02, y_, fmt.format(v), va="center", color=FG, fontsize=20, weight="bold")
-    if e.get("nota"): T(f, XL, 0.16, wrap(e["nota"], 150), NEG, 19, "bold", alpha=ease((t - 0.4) / 0.4))
+    if e.get("nota"): T(f, XL, 0.24 if CURSO else 0.16, wrap(e["nota"], 150), NOTA, 22 if CURSO else 19, "bold", alpha=ease((t - 0.4) / 0.4))
     if e.get("fuente"): fuente(f, e["fuente"])
     return to_arr(f)
 
@@ -163,6 +166,7 @@ def s_ranking(i, e, t):
 def sobre_foto(f, e, osc=0.80, y_cred=0.115):
     """Si la escena lleva "foto", el fondo es esa foto muy oscurecida (con su crédito); si no, el fondo liso de siempre."""
     if not e.get("foto"): return to_arr(f)
+    if CURSO and y_cred < 0.5: y_cred = 0.175
     T(f, 0.97 if y_cred < 0.5 else XL, y_cred, credito(e["foto"]), MUTED, 13, ha="right" if y_cred < 0.5 else "left", style="italic")
     f.patch.set_alpha(0); f.canvas.draw(); ov = np.asarray(f.canvas.buffer_rgba()).copy(); plt.close(f)
     return pegar(foto_arr(e["foto"], W, H, osc, e.get("enfoque", 0.5)).astype(np.uint8), ov, 0, 0)
@@ -185,7 +189,7 @@ def s_portada(i, e, t):
 
 
 def s_puntos(i, e, t):
-    f = base(i, e["kicker"], e["titulo"]); P = e["puntos"][:5]; hh = min(0.12, 0.6 / len(P))
+    f = base(i, e["kicker"], e["titulo"]); P = e["puntos"][:5]; hh = min(0.12, (0.5 if CURSO else 0.6) / len(P))
     for k, (tit, txt) in enumerate(P):
         b = ease((t - k * 0.1) / 0.4); y = 0.68 - (k + 1) * hh; ym = y + (hh - 0.014) / 2
         rect(f, XL, y, 0.88, hh - 0.014, PANEL, b); rect(f, XL, y, 0.005, hh - 0.014, e.get("colores", [ACC] * 5)[k], b)
@@ -391,7 +395,7 @@ def s_foto(i, e, t):
     T(f, XL, 0.70, wrap(e["titulo"], 34), FG, 50, "bold", alpha=b, va="top", linespacing=1.1)
     for k, d in enumerate(e.get("datos", [])[:4]):
         T(f, XL, 0.47 - k * 0.075, "▪ " + d, FG, 27, "bold", alpha=ease((t - 0.2 - k * 0.1) / 0.4))
-    T(f, 0.97, 0.115, credito(e["foto"]), FG, 13, ha="right", alpha=0.85, style="italic")
+    T(f, 0.97, 0.955 if CURSO else 0.115, credito(e["foto"]), FG, 13, ha="right", alpha=0.85, style="italic")
     f.canvas.draw(); ov = np.asarray(f.canvas.buffer_rgba()).copy(); plt.close(f)
     return pegar(arr, ov, 0, 0)
 

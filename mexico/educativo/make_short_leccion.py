@@ -106,7 +106,7 @@ def s_fin(e, t):
     av = ("Contenido informativo, no es una recomendación de inversión. Cifras de las fuentes citadas en el vídeo completo. "
           "Hecho con herramientas de inteligencia artificial.") if FIJO else ("Contenido educativo, no es una recomendación de inversión. " +
           ("El análisis técnico describe el pasado y no predice el futuro. " if VJ.get("tipo", "tecnico") == "tecnico" else
-          "Cifras de los reportes de la empresa, citadas en el vídeo completo. ") + "Voz sintética de Mateo, presentador con IA.")
+          "Cifras de los reportes de la empresa, citadas en el video completo. ") + "Voz sintética de Mateo, presentador con IA.")
     T(f, XL, 0.48, "\n".join(partir(av, 46)), MUTED, 26, alpha=a, linespacing=1.5, va="top")
     return with_logo(to_arr(f), LG, x=(W - 190) // 2, y=110)
 

@@ -171,9 +171,8 @@ def render(frames, durs, clips, sr, W, H, FPS, out, silent, wav, loud=-16, ANIM=
         nxt = frames[j + 1](0).astype(np.float32) if j + 1 < len(frames) else np.zeros((H, W, 3), np.float32) + bgc
         for k in range(total):
             if k < ANIM: last = fn(k / (ANIM - 1))
-            fr = last.astype(np.float32)
-            if k >= total - XF: al = (total - k) / (XF + 1); fr = fr * al + nxt * (1 - al)
-            fr = fr.astype(np.uint8)
+            fr = last
+            if k >= total - XF: al = (total - k) / (XF + 1); fr = (last.astype(np.float32) * al + nxt * (1 - al)).astype(np.uint8)
             if overlay: fr = overlay(fr, j, k / FPS, t0 + k / FPS)
             proc.stdin.write(fr.tobytes())
         n = int(round(total / FPS * sr)); seg = np.zeros(n, np.float32); st = int(lead * sr); seg[st:st + len(a)] = a[:n - st]
