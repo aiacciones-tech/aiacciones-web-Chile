@@ -104,7 +104,8 @@ def publicar(carpeta):
         lista = lista if lista is not None else canales()
         c = canal(lista, red)
         if not c:
-            fallas.append(f"{nombre}: no hay canal en la cuenta de Buffer de Italia")
+            # Aún no conectada (Daniel la irá sumando): se salta sin fallar; cuando exista el canal, relanzar la publica.
+            print(f"{nombre}: aún no hay canal en la cuenta de Buffer de Italia, se salta.")
             continue
         texto = open(os.path.join(carpeta, archivo), encoding="utf-8").read().strip()
         if red in LIMITE and len(texto) > LIMITE[red]:

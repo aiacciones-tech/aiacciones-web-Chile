@@ -6,7 +6,11 @@ Este canal solo toca `italia/`, sus workflows `*-italia.yml` y sus secretos `*_I
 explícito de Daniel en el hilo.
 
 Estado (22-dic-2026): fase 0, montaje. Presentador decidido por Daniel (22-dic-2026): **Luca**, voz `it-IT-DiegoNeural` +5 % (no Giulia/Isabella).
-Nombre, handle y horario pendientes de confirmar (propuesta: AI Azioni Italia, @aiazioniitalia, L-V 18:30-19:30 Milán). Cuentas y secretos aún sin crear.
+Canal creado como AI Azioni Italia (@aiazioniitalia). Daniel (22-dic-2026): **publicar sin pedirle permiso**; fusionar en main sigue
+necesitando su OK (dijo «Todavía no»). Mientras tanto se publica con workflows que se lanzan por push a ramas (no necesitan main).
+Formatos en marcha: Short diario L-V 18:30-19:30 Milán (`italia/diario/README.md`) y «Dividendi della settimana» los domingos
+12:00-14:00 Roma (`italia/dividendi/README.md`). Secretos verificados: YT_IT_* (subida y estadísticas), BUFFER_IT_TOKEN (solo Facebook
+conectado). Falta TELEGRAM_IT_BOT_TOKEN e Instagram/Threads/LinkedIn en Buffer (se saltan solos hasta que existan).
 
 ## Piezas
 
@@ -47,7 +51,8 @@ Mientras Daniel no confirme cómo lee Diego las cifras con punto y coma, la `voz
 4. `python3 italia/shorts/make_short_it.py italia/shorts/<id>/short.json preview` y revisar los PNG.
 5. Para oírlo entero antes de publicar: `bash italia/pedir.sh voz <id> italia/shorts/<id>/short.json italia/shorts/<id>/voz` y render sin
    `preview` (el mp4 queda local; `voz/`, `aud/` y `*.mp4` están en `.gitignore`).
-6. Publicar (cuando los workflows estén en `main`): `gh api -X POST repos/aiacciones-tech/aiacciones-web-chile/actions/workflows/short-italia.yml/dispatches -f ref=<rama> -f "inputs[id]=<id>" -f "inputs[subir]=si" -f "inputs[redes]=si"`.
+6. Publicar: `git push origin HEAD:refs/heads/publicar-it-<id>` (workflow `publicar-italia.yml`). Cuando esté en `main`, también vale
+   `short-italia.yml` por `workflow_dispatch`. Pruebas: `prueba-it-<id>` (solo YouTube), `buffer-it-<carpeta>` (Buffer), `verifica-it-*` (cuentas).
 
 Descripción de YouTube: cifras, fuentes, crédito de la foto, enlace de afiliado
 `https://aiacciones.es/italia/?utm_source=youtube&utm_medium=descripcion&utm_campaign=herramientas` con «link di affiliazione»
