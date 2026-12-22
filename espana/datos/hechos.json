@@ -1,6 +1,42 @@
 {
- "actualizado": "2026-12-22T02:51Z",
+ "actualizado": "2026-12-22T12:27Z",
  "items": [
+  {
+   "id": "824294d4-4e2f-4900-a4e3-bf61765beb7b",
+   "tipo": "OIR",
+   "fecha": "2026-12-22 12:34",
+   "entidad": "INTERNATIONAL CONSOLIDATED AIRLINES GROUP, S.A.",
+   "nif": "A85845535",
+   "categoria": "Programas de recompra de acciones, estabilización y autocartera",
+   "titulo": "La Sociedad remite información sobre las operaciones efectuadas al amparo de su programa de recompra de acciones",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b824294d4-4e2f-4900-a4e3-bf61765beb7b%7d",
+   "ticker": "IAG",
+   "temas": []
+  },
+  {
+   "id": "6e7877c1-50ed-4de4-869d-2c52c905aebb",
+   "tipo": "OIR",
+   "fecha": "2026-12-22 12:05",
+   "entidad": "MAPFRE, S.A.",
+   "nif": "A08055741",
+   "categoria": "Sobre Gobierno corporativo",
+   "titulo": "Nombramiento de vicepresidentes del Consejo de Administración",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b6e7877c1-50ed-4de4-869d-2c52c905aebb%7d",
+   "ticker": "MAP",
+   "temas": []
+  },
+  {
+   "id": "d0432d8f-519b-4d8c-a887-451cb41440c5",
+   "tipo": "OIR",
+   "fecha": "2026-12-22 09:25",
+   "entidad": "MERLIN PROPERTIES, SOCIMI, S.A.",
+   "nif": "A86977790",
+   "categoria": "Programas de recompra de acciones, estabilización y autocartera",
+   "titulo": "MERLIN - Programa de recompra de acciones para el vigente sistema de retribución",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7bd0432d8f-519b-4d8c-a887-451cb41440c5%7d",
+   "ticker": "MRL",
+   "temas": []
+  },
   {
    "id": "bb27a1ae-c9ad-47e7-a2f1-ab65cf91f45b",
    "tipo": "OIR",
