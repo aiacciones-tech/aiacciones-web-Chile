@@ -1,0 +1,29 @@
+# Capturas del gráfico de TradingView (widget oficial, atribución visible) para «Bolsa explicada fácil» de AI Acciones México.
+# Se lanza al subir mexico/educativo/capturas/<nombre>.json a una rama claude/**; deja los PNG en capturas/<nombre>/ de la rama voz-mexico-educativo.
+name: Capturas de TradingView (México educativo)
+on:
+  push:
+    branches: ["claude/**"]
+    paths: ["mexico/educativo/capturas/*.json"]
+permissions:
+  contents: write
+concurrency: voz-mexico-educativo
+jobs:
+  capturas:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - name: Capturas
+        run: |
+          pip install -q playwright && python3 -m playwright install --with-deps chromium > /dev/null
+          R="https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
+          git clone -q --depth 1 -b voz-mexico-educativo "$R" /tmp/out
+          for j in $(git diff --name-only HEAD~1 HEAD -- 'mexico/educativo/capturas/*.json'); do
+            n=$(basename "$j" .json); case "$n" in *[!A-Za-z0-9_-]*) echo "nombre no válido"; exit 1;; esac
+            python3 mexico/educativo/captura_tv.py "$j" /tmp/out/capturas/$n
+          done
+          cd /tmp/out && git add -A
+          git -c user.name="aiacciones-bot" -c user.email="aiacciones-bot@users.noreply.github.com" commit -qm "Capturas de TradingView (México educativo)" || exit 0
+          for i in 1 2 3; do git push -q origin HEAD:voz-mexico-educativo && break; sleep 5; git pull -q --rebase origin voz-mexico-educativo; done

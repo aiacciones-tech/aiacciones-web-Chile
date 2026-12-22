@@ -1,0 +1,4 @@
+{"capturas": [
+ {"nombre": "gmexico-diario-2a", "simbolo": "BMV:GMEXICO/B", "intervalo": "D", "rango": "24M"},
+ {"nombre": "gmexico-semanal-5a", "simbolo": "BMV:GMEXICO/B", "intervalo": "W", "rango": "60M", "estudios": ["MASimple@tv-basicstudies"]}
+]}
