@@ -23,8 +23,17 @@ with sync_playwright() as p:
              "allow_symbol_change": "0", "save_image": "0", "withdateranges": "1", "range": c.get("rango", "24M"),
              "studies": json.dumps(c.get("estudios", []))}
         url = "https://s.tradingview.com/widgetembed/?" + urllib.parse.urlencode(q)
-        pg.goto(url, wait_until="networkidle", timeout=90000)
+        if c.get("pagina") == "chart":  # página de gráfico completa (la BMV no está disponible en el widget)
+            url = "https://www.tradingview.com/chart/?" + urllib.parse.urlencode({"symbol": c["simbolo"], "interval": c.get("intervalo", "D")})
+        elif c.get("pagina") == "ficha":
+            url = c["url"]
+        pg.goto(url, wait_until="domcontentloaded", timeout=90000)
         time.sleep(c.get("espera", 8))
+        for sel in ("button[aria-label='Close']", "button[class*='close']", "[data-name='close']", "text=Accept all", "text=Aceptar"):
+            try:
+                for el in pg.locator(sel).all()[:3]: el.click(timeout=1500)
+            except Exception: pass
+        pg.keyboard.press("Escape"); time.sleep(2)
         f = os.path.join(out, f"{c['nombre']}.png")
         pg.screenshot(path=f)
         info.append({"nombre": c["nombre"], "url": url, "fecha_utc": datetime.now(timezone.utc).isoformat(timespec="seconds")})
