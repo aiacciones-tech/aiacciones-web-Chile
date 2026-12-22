@@ -1,0 +1,20 @@
+{
+ "fuente": "TradingView (captura del gráfico, con su atribución visible)",
+ "capturas": [
+  {
+   "nombre": "chart-diario",
+   "url": "https://www.tradingview.com/chart/?symbol=BMV%3AGMEXICO%2FB&interval=D",
+   "fecha_utc": "2026-12-22T16:53:32+00:00"
+  },
+  {
+   "nombre": "ficha",
+   "url": "https://www.tradingview.com/symbols/BMV-GMEXICO_B/",
+   "fecha_utc": "2026-12-22T16:53:46+00:00"
+  },
+  {
+   "nombre": "widget-sin-bolsa",
+   "url": "https://s.tradingview.com/widgetembed/?symbol=GMEXICOB&interval=D&theme=dark&style=1&locale=es&timezone=America%2FMexico_City&hide_side_toolbar=1&hide_top_toolbar=0&allow_symbol_change=0&save_image=0&withdateranges=1&range=24M&studies=%5B%5D",
+   "fecha_utc": "2026-12-22T16:53:57+00:00"
+  }
+ ]
+}
