@@ -7,6 +7,7 @@ from comun_leccion import *
 from voz_leccion import cta
 
 D = os.path.abspath(sys.argv[1]); VJ = json.load(open(f"{D}/video.json")); T_ = dict(json.load(open(f"{D}/times.json")))
+CITADAS = "las empresas citadas" if VJ.get("curso") else VJ["nombre"]; tema_min = VJ["tema"] if VJ.get("curso") else VJ["tema"].lower()
 BASE = VJ["base"]; I = VJ["info"]; N = VJ["capitulo_n"]; slug = f"curso-{BASE}"
 CTA = cta(VJ)
 mmss = lambda s: f"{int(s) // 60}:{int(s) % 60:02d}"
@@ -32,7 +33,7 @@ _fj = {x["archivo"]: x for x in json.load(open(os.path.join(_FD, "fotos.json")))
 FOTOS = ("📷 Fotos (Wikimedia Commons): " + "; ".join(dict.fromkeys(f"{_fj[u]['autor'] or 'autor en Commons'}, {_fj[u]['licencia']} ({_fj[u]['pagina']})" for u in _usadas if u in _fj)) + "\n\n") if _usadas else ""
 desc = (f"{I['resumen']}\n\n" + "\n".join("• " + c for c in fin["claves"]) + f"\n\nCapítulos\n{cap}\n\n{serie}\n\n" +
         f"🛠️ Herramientas que usamos (enlace de afiliado): {AF}\n\n{FOTOS}{AVISO}\n\n{I['hashtags']}\n\nSuscríbete: {CANAL}")
-comentario = (f"📌 {unidad(VJ)} {N} de «{SERIE}»: {VJ['tema'].lower()}, con {VJ['nombre']}.\n"
+comentario = (f"📌 {unidad(VJ)} {N} de «{SERIE}»: {tema_min}, con {VJ['nombre']}.\n"
               f"🛠️ Herramientas que usamos (enlace de afiliado): {AF}\n"
               "Contenido educativo, no es una recomendación de inversión. ¿Qué concepto quieres que expliquemos en otro video?")
 open(f"{D}/comentario-fijado-{BASE}.txt", "w").write(comentario)
@@ -41,8 +42,8 @@ tags = list(dict.fromkeys(I.get("tags", []) + [SERIE, "AI Acciones México", "an
 json.dump({"title": I["titulo"], "description": desc, "tags": tags, "privacy": "public", "language": "es", "categoryId": "27", "containsSyntheticMedia": True},
           open(f"{D}/meta-youtube-{BASE}.json", "w"), ensure_ascii=False, indent=1)
 sd = (f"{I['tiktok']}\n" + ("💬 Déjanos tu comentario y 🔔 suscríbete al canal.\n" if CTA else "") +
-      f"{unidad(VJ)} {'completa' if VJ.get('curso') else 'completo'} ({VJ['tema'].lower()}): {{video:{slug}}}\n"
-      f"Contenido educativo, no es una recomendación de inversión. AI Acciones México no tiene posiciones en {VJ['nombre']}. "
+      f"{unidad(VJ)} {'completa' if VJ.get('curso') else 'completo'} ({tema_min}): {{video:{slug}}}\n"
+      f"Contenido educativo, no es una recomendación de inversión. AI Acciones México no tiene posiciones en {CITADAS}. "
       f"Presenta Mateo, presentador con IA (voz sintética).\n🛠️ Herramientas (enlace de afiliado): {AF}\n{FOTOS.strip()}\nSuscríbete: {CANAL}\n{I['hashtags_short']}")
 assert len(I["titulo_short"]) <= 100 and len(sd) < 5000
 json.dump({"title": I["titulo_short"], "description": sd, "tags": tags[:8] + ["Shorts"], "privacy": "public", "language": "es", "categoryId": "27", "containsSyntheticMedia": True},
@@ -62,7 +63,7 @@ MIN = max(1, round(T_["_total"] / 60))
 tg = (f"📚 {SERIE} | {unidad(VJ)} {N}: {VJ['tema']} ({'con el gráfico' if VJ.get('tipo', 'tecnico') == 'tecnico' else 'con los números reales'} de {VJ['nombre']})\n\n{I['resumen']}\n\n" + "\n".join("• " + c for c in fin["claves"]) +
       ("\n\n💬 Déjanos tu comentario en el vídeo y 🔔 suscríbete al canal." if CTA else "") +
       f"\n\n▶️ Video completo ({MIN} min): {{youtube}}\n\nContenido educativo, no es una recomendación de inversión. "
-      f"AI Acciones México no tiene posiciones en {VJ['nombre']}. Presenta Mateo, presentador con IA.\n\n{I['hashtags']}")
+      f"AI Acciones México no tiene posiciones en {CITADAS}. Presenta Mateo, presentador con IA.\n\n{I['hashtags']}")
 assert len(tg) <= 2000, len(tg)
 open(f"{D}/post-telegram-{BASE}.txt", "w").write(tg)
 # LinkedIn (regla permanente de Daniel, 8-nov-2026): el Short como vídeo nativo (encolar.sh lo pone en la carpeta -short),
@@ -70,7 +71,7 @@ open(f"{D}/post-telegram-{BASE}.txt", "w").write(tg)
 L = I["linkedin"]; assert 3 <= len(L["datos"]) <= 4
 li = (f"{SERIE} | {unidad(VJ)} {N}: {VJ['tema']}\n\n" + "\n".join("• " + d for d in L["datos"]) + f"\n\n{L['conclusion']}\n\n" +
       ("💬 ¿Qué concepto quieres que expliquemos? Déjanos tu comentario y suscríbete.\n\n" if CTA else "") +
-      f"Contenido educativo, no es una recomendación de inversión. AI Acciones México no tiene posiciones en {VJ['nombre']}.\n\n"
+      f"Contenido educativo, no es una recomendación de inversión. AI Acciones México no tiene posiciones en {CITADAS}.\n\n"
       "Vídeo elaborado por AI Acciones México.\n" + CANAL)
 assert "{youtube}" not in li and len(li) <= 2950 and li.endswith(CANAL), len(li)
 open(f"{D}/post-linkedin-{BASE}.txt", "w").write(li)
