@@ -11,7 +11,7 @@ from voz_leccion import cta, CTA_VOZ
 
 DIR = os.path.abspath(sys.argv[1]) if len(sys.argv) > 1 else ""; PREVIEW = len(sys.argv) > 2 and sys.argv[2] == "preview"
 AUD = os.environ.get("AUD", "aud"); os.makedirs(AUD, exist_ok=True)
-VJ = json.load(open(f"{DIR}/video.json")); VEL = json.load(open(os.environ.get("VELAS", f"{DIR}/velas.json")))
+VJ = json.load(open(f"{DIR}/video.json")); VEL = cargar_velas(VJ, DIR)
 W, H = 1920, 1080
 MIN_S, MAX_S = 300, 450   # ~6 minutos (5 a 7,5)
 # Vídeos fijos para búsquedas habituales (Daniel, 24-nov-2026; espana/fijos/): "formato": "fijo" en video.json.
@@ -26,16 +26,19 @@ if CTA: ESC[-1]["voz"] = ESC[-1]["voz"] + " " + CTA_VOZ   # llamada a comentar (
 fecha_v = lambda t: dt.datetime.fromtimestamp(t, dt.timezone.utc).date()
 SER = VEL["series"][VJ["simbolo"]]
 # solo sesiones cerradas hasta "ultima_vela" (la vela del día en curso puede ser intradía)
-VELAS = [v for v in SER["velas"] if not VJ.get("ultima_vela") or fecha_v(v["t"]).isoformat() <= VJ["ultima_vela"]]; ULT = fecha_v(VELAS[-1]["t"])
-IND = indicadores(VELAS); FECHAS = [fecha_v(v["t"]).isoformat() for v in VELAS]
+VELAS = [v for v in SER["velas"] if not VJ.get("ultima_vela") or fecha_v(v["t"]).isoformat() <= VJ["ultima_vela"]]; ULT = fecha_v(VELAS[-1]["t"]) if VELAS else dt.date.fromisoformat(VJ["ultima_vela"])
+IND = indicadores(VELAS) if VELAS else {}; FECHAS = [fecha_v(v["t"]).isoformat() for v in VELAS]
 FUENTE_DATOS = SER.get("fuente", "TradingView")
 # Afiliados (Daniel, 6-dic-2026): una sola invitación breve al final, y solo si las velas salen de verdad de TradingView.
-TV_VOZ = "Por cierto, los datos de estos gráficos salen de TradingView; el enlace está en la descripción."
-if VJ.get("tipo", "tecnico") == "tecnico" and FUENTE_DATOS == "TradingView" and "TradingView" not in ESC[-1]["voz"]:
+CAPTURAS = not VELAS
+TV_VOZ = ("Por cierto, los gráficos de hoy son capturas de TradingView; el enlace está en la descripción." if CAPTURAS else
+          "Por cierto, los datos de estos gráficos salen de TradingView; el enlace está en la descripción.")
+if VJ.get("tipo", "tecnico") == "tecnico" and FUENTE_DATOS.startswith("TradingView") and "TradingView" not in ESC[-1]["voz"]:
     _v = ESC[-1]["voz"]; _i = _v.find("Contenido")
     ESC[-1]["voz"] = (_v[:_i] + TV_VOZ + " " + _v[_i:]) if _i > 0 else _v.rstrip() + " " + TV_VOZ
-FUENTE = (f"Datos: {FUENTE_DATOS} (velas diarias de {VJ['simbolo']}, hasta el cierre del {fecha_txt(ULT)}). "
-          "Medias, indicadores y zonas: calculado por AI Acciones México.")
+FUENTE = (f"Gráficos: capturas de TradingView ({VJ['simbolo']}, al cierre del {fecha_txt(ULT)}). Líneas y rótulos: AI Acciones México." if CAPTURAS else
+          f"Datos: {FUENTE_DATOS} (velas diarias de {VJ['simbolo']}, hasta el cierre del {fecha_txt(ULT)}). "
+          "Medias, indicadores y zonas: calculado por AI Acciones México."))
 DEC = VJ.get("decimales", 2)
 LG = load_logo(100); LGB = load_logo(180)
 CAP = [e.get("capitulo") for e in ESC if e.get("capitulo")]
@@ -368,7 +371,7 @@ def s_fin(i, e, t):
     aviso = ("AVISO: contenido educativo e informativo. No es una recomendación de inversión, ni una invitación a comprar o vender valores, "
              f"ni asesoría personalizada. {VJ['nombre']} es solo un ejemplo. " +
              ("El análisis técnico describe el comportamiento pasado del precio y no predice el futuro; las zonas dibujadas no son precios objetivo. "
-              f"Datos: {FUENTE_DATOS}; medias, indicadores y zonas: calculado. " if tecnico else
+              (f"Gráficos: capturas de TradingView; líneas y rótulos: AI Acciones México. " if CAPTURAS else f"Datos: {FUENTE_DATOS}; medias, indicadores y zonas: calculado. ") if tecnico else
               "Las cifras proceden de los reportes de la empresa y de las fuentes citadas en pantalla; los cálculos propios están marcados como calculado. ") +
              "AI Acciones México no tiene posiciones en el valor citado. Invertir conlleva riesgo de pérdida, incluso de todo el capital. "
              "Las rentabilidades pasadas no garantizan las futuras. Guion, gráficos y locución (voz sintética de Mateo, presentador con IA) "
@@ -396,8 +399,20 @@ def s_foto(i, e, t):
     return pegar(arr, ov, 0, 0)
 
 
+def s_captura(i, e, t):
+    """Captura del gráfico de TradingView (su logo queda visible) con líneas y rótulos propios ("trazos", "rotulos" en píxeles)."""
+    f = base(i, e["kicker"], e["titulo"]); img = captura_img(e); h, w = img.shape[:2]
+    alto = 0.60; ancho = alto * H / W * w / h
+    if ancho > 0.86: ancho = 0.86; alto = ancho * W / H * h / w
+    ax = f.add_axes([XL, 0.17 + (0.60 - alto) / 2, ancho, alto]); ax.imshow(img, interpolation="lanczos"); ax.set_xlim(0, w); ax.set_ylim(h, 0); ax.axis("off")
+    dibujar_trazos(ax, e, t)
+    if e.get("nota"): T(f, XL, 0.145, e["nota"], NEG, 20, "bold")
+    fuente(f, e.get("fuente", FUENTE))
+    return to_arr(f)
+
+
 TIPOS = {"foto": s_foto, "portada": s_portada, "puntos": s_puntos, "esquema": s_esquema, "grafico": s_grafico, "fin": s_fin,
-         "cifras": s_cifras, "tabla": s_tabla, "barras": s_barras, "ranking": s_ranking}
+         "cifras": s_cifras, "tabla": s_tabla, "barras": s_barras, "ranking": s_ranking, "captura": s_captura}
 BIG = {"portada", "fin", "foto"}
 SUB = {}
 
@@ -438,6 +453,7 @@ def control():
     for k in ("base", "simbolo", "tema", "escenas", "info", "miniatura", "short", "ultima_vela") + (() if FIJO else ("capitulo_n", "ticker", "nombre")):
         if not VJ.get(k): err.append(f"falta {k} en video.json")
     for k, e in enumerate(ESC):
+        if e.get("tipo") == "captura" and not os.path.exists(os.path.join(os.environ.get("CAPTURAS_DIR", ""), e.get("captura", "-"))): err.append(f"escena {k}: falta la captura {e.get('captura')} (CAPTURAS_DIR)")
         if e.get("tipo") == "foto" and not os.path.exists(os.path.join(os.environ.get("FOTOS_DIR", ""), e.get("foto", "-"))): err.append(f"escena {k}: falta la foto {e.get('foto')} (FOTOS_DIR)")
         if e.get("tipo") not in TIPOS: err.append(f"escena {k}: tipo desconocido {e.get('tipo')}")
         if not e.get("voz"): err.append(f"escena {k} ({e.get('id')}): sin locución")
@@ -450,7 +466,7 @@ def control():
             for l in e.get("lineas", []):
                 try: IND[l["ind"]]
                 except KeyError: err.append(f"escena {k}: indicador desconocido {l['ind']}")
-    if VJ.get("ultima_vela") and VJ["ultima_vela"] != ULT.isoformat(): err.append(f"velas.json acaba el {ULT}, video.json espera {VJ['ultima_vela']}")
+    if VELAS and VJ.get("ultima_vela") and VJ["ultima_vela"] != ULT.isoformat(): err.append(f"velas.json acaba el {ULT}, video.json espera {VJ['ultima_vela']}")
     for e in ESC + VJ.get("short", []):
         v = re.sub(NEGADAS, "", e.get("voz", "").lower())
         for p in PROHIBIDAS:

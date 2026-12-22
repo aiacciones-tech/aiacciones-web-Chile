@@ -1,6 +1,6 @@
 # Serie educativa semanal «Bolsa explicada fácil» de AI Acciones México (mexico/educativo/): datos y voz de cada capítulo.
 # Se lanza sola al subir mexico/educativo/lecciones/<carpeta>/video.json a una rama claude/**:
-#  1) velas diarias de TradingView del "simbolo" (solo la primera vez, se congelan) y capitalización de las mayores emisoras de la BMV;
+#  1) (hasta el 22-dic-2026: velas y capitalización de TradingView; ya no, ver capturas-tv-mexico.yml);
 #  2) voz de Mateo (es-MX-JorgeNeural, edge-tts) frase a frase, si ya hay locución;
 #  3) lista de canales de la cuenta de Buffer de México (para saber si LinkedIn está conectado).
 # Deja velas.json, capitalizacion.json, buffer-canales.txt y un mp3 por frase en <carpeta>/ de la rama voz-mexico-educativo.
@@ -43,7 +43,8 @@ jobs:
           git clone -q --depth 1 -b voz-mexico-educativo "$R" /tmp/out 2>/dev/null || { mkdir -p /tmp/out && cd /tmp/out && git init -q -b voz-mexico-educativo && git remote add origin "$R" && cd -; }
           for c in ${C//,/ }; do
             echo "== $c"; D=mexico/educativo/lecciones/$c
-            python3 mexico/educativo/datos_leccion.py $D/video.json /tmp/out/$c
+            # Sin velas ni capitalización descargadas de TradingView desde el 22-dic-2026 (sus condiciones no permiten extraer datos
+            # con programas): los gráficos son capturas (capturas-tv-mexico.yml). datos_leccion.py queda solo para lecciones antiguas.
             python3 mexico/educativo/voz_edge_leccion.py $D /tmp/out/$c
             python3 mexico/educativo/fotos_commons.py $D/video.json /tmp/out/$c || true
             python3 mexico/educativo/documentos.py $D/video.json /tmp/out/$c || true

@@ -1,7 +1,7 @@
 """Piezas comunes de la serie educativa «Bolsa explicada fácil» de AI Acciones México (mexico/educativo/), port de espana/educativo/:
 marca B Tricolor, indicadores calculados de las velas, voz de Mateo frase a frase (mp3 de es-MX-JorgeNeural en VOZ_DIR; si falta
 alguno, se detiene: nunca otra voz), subtítulos (tira_texto, pegar, partir) y render() con overlay."""
-import os, sys, subprocess, wave, numpy as np, matplotlib
+import os, sys, json, subprocess, wave, numpy as np, matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from PIL import Image
@@ -202,3 +202,32 @@ def credito(f_):
     for x in _j.load(open(os.path.join(d, "fotos.json"))):
         if x.get("archivo") == f_: return f"Foto: {x['autor'] or 'autor en Wikimedia Commons'} · {x['licencia']} · Wikimedia Commons"
     return "Foto: Wikimedia Commons"
+
+
+# Capturas de TradingView (decisión de Daniel, 22-dic-2026): sus condiciones permiten publicar capturas con atribución visible,
+# pero no descargar datos con programas. captura_tv.py las hace en Actions; aquí se leen de CAPTURAS_DIR.
+def cargar_velas(VJ, DIR):
+    p = os.environ.get("VELAS", f"{DIR}/velas.json")
+    if os.path.exists(p): return json.load(open(p))
+    return {"series": {VJ["simbolo"]: {"velas": [], "fuente": "TradingView (capturas)"}}}
+
+
+def captura_img(e):
+    from PIL import Image as _I
+    im = _I.open(os.path.join(os.environ.get("CAPTURAS_DIR", ""), e["captura"])).convert("RGB")
+    if e.get("recorte"): im = im.crop(tuple(e["recorte"]))
+    return np.asarray(im)
+
+
+def dibujar_trazos(ax, e, t):
+    """Líneas y rótulos propios sobre la captura, en píxeles de la imagen (ya recortada). Se dibujan poco a poco."""
+    for k, l in enumerate(e.get("trazos", [])):
+        b = ease((t - 0.15 - 0.12 * k) / 0.45)
+        if b <= 0: continue
+        x2 = l["x1"] + (l["x2"] - l["x1"]) * b; y2 = l["y1"] + (l["y2"] - l["y1"]) * b
+        ax.plot([l["x1"], x2], [l["y1"], y2], color=col(l.get("color", "acc2")), lw=l.get("grosor", 5), solid_capstyle="round", ls=l.get("estilo", "-"))
+    for k, r in enumerate(e.get("rotulos", [])):
+        b = ease((t - 0.3 - 0.1 * k) / 0.4)
+        if b <= 0: continue
+        ax.text(r["x"], r["y"], r["texto"], color=col(r.get("color", "fg")), fontsize=r.get("fs", 22), weight="bold", alpha=b,
+                ha=r.get("ha", "left"), va="center", bbox=dict(boxstyle="round,pad=0.35", fc=BG, ec=col(r.get("color", "fg")), alpha=0.92 * b))

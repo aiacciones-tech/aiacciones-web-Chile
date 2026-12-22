@@ -34,6 +34,10 @@ with sync_playwright() as p:
                 for el in pg.locator(sel).all()[:3]: el.click(timeout=1500)
             except Exception: pass
         pg.keyboard.press("Escape"); time.sleep(2)
+        if c.get("rango_boton"):   # botones de rango de la barra inferior del gráfico: 1D 5D 1M 3M 6M YTD 1Y 5Y All
+            try: pg.get_by_text(c["rango_boton"], exact=True).last.click(timeout=5000); time.sleep(5)
+            except Exception as ex: print("sin botón de rango", c["rango_boton"], ex)
+        pg.mouse.move(5, 1075); time.sleep(1)   # fuera del gráfico: sin cruz ni tooltip
         f = os.path.join(out, f"{c['nombre']}.png")
         pg.screenshot(path=f)
         info.append({"nombre": c["nombre"], "url": url, "fecha_utc": datetime.now(timezone.utc).isoformat(timespec="seconds")})

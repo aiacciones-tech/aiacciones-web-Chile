@@ -1,5 +1,0 @@
-{"capturas": [
- {"nombre": "chart-diario", "pagina": "chart", "simbolo": "BMV:GMEXICO/B", "intervalo": "D", "espera": 15},
- {"nombre": "ficha", "pagina": "ficha", "url": "https://www.tradingview.com/symbols/BMV-GMEXICO_B/", "simbolo": "BMV:GMEXICO/B", "espera": 12},
- {"nombre": "widget-sin-bolsa", "simbolo": "GMEXICOB", "intervalo": "D", "rango": "24M"}
-]}

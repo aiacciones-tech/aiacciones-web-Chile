@@ -82,9 +82,9 @@ th = f"{SERIE} | Cap. {N}: {VJ['tema']}\n{I['tiktok']}\n▶️ {{youtube}}\nEduc
 assert len(th) <= 500, len(th); open(f"{D}/post-threads-{BASE}.txt", "w").write(th)
 
 # Miniatura 1280x720: serie y capítulo en la banda, tema en grande, gráfico real con las líneas de la escena elegida
-th = VJ["miniatura"]; VEL = json.load(open(os.environ.get("VELAS", f"{D}/velas.json")))["series"][VJ["simbolo"]]["velas"]
+th = VJ["miniatura"]; VEL = cargar_velas(VJ, D)["series"][VJ["simbolo"]]["velas"]
 fv = lambda t: dt.datetime.fromtimestamp(t, dt.timezone.utc).date().isoformat()
-VEL = [v for v in VEL if fv(v["t"]) <= VJ["ultima_vela"]]; IND = indicadores(VEL); F = [fv(v["t"]) for v in VEL]
+VEL = [v for v in VEL if fv(v["t"]) <= VJ["ultima_vela"]]; IND = indicadores(VEL) if VEL else {}; F = [fv(v["t"]) for v in VEL]
 g = next((e for e in VJ["escenas"] if e["id"] == th.get("grafico")), next((e for e in VJ["escenas"] if e["tipo"] == "grafico"), None))
 f = fig(1280, 720)
 if g is None:   # capítulos fundamentales: foto de la empresa oscurecida y la cifra clave en grande
@@ -112,7 +112,12 @@ else:
 if g is None:
     f.canvas.draw(); _ov = np.asarray(f.canvas.buffer_rgba()).copy(); plt.close(f)
     os.environ.setdefault("FOTOS_DIR", os.path.join(HERE, "fotos"))
-    _fondo = foto_arr(th["foto"], 1280, 720, 0.72).astype(np.uint8)
+    if th.get("captura"):   # capítulos técnicos con capturas de TradingView: la captura, oscurecida, de fondo
+        _c = Image.fromarray(captura_img(th)); _r = max(1280 / _c.width, 720 / _c.height)
+        _c = _c.resize((int(_c.width * _r) + 1, int(_c.height * _r) + 1), Image.LANCZOS).crop((0, 0, 1280, 720))
+        _fondo = (np.asarray(_c).astype(np.float32) * (1 - th.get("oscurecer", 0.62))).astype(np.uint8).copy()
+    else:
+        _fondo = foto_arr(th["foto"], 1280, 720, 0.72).astype(np.uint8)
     Image.fromarray(pegar(_fondo, _ov, 0, 0)).save(f"{D}/miniatura-{BASE}.png")
     f = None
 p = f"{D}/miniatura-{BASE}.png"

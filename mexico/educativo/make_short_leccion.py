@@ -10,7 +10,7 @@ from voz_leccion import cta, CTA_VOZ_CORTA
 
 DIR = os.path.abspath(sys.argv[1]); PREVIEW = len(sys.argv) > 2 and sys.argv[2] == "preview"
 AUD = os.environ.get("AUD", "aud"); os.makedirs(AUD, exist_ok=True)
-VJ = json.load(open(f"{DIR}/video.json")); VEL = json.load(open(os.environ.get("VELAS", f"{DIR}/velas.json")))
+VJ = json.load(open(f"{DIR}/video.json")); VEL = cargar_velas(VJ, DIR)
 W, H, FPS, MAXDUR = 1080, 1920, 30, 59.0
 FIJO = VJ.get("formato") == "fijo"   # vídeos fijos (espana/fijos/): otra cabecera y escenas cifras/puntos
 ETIQ = VJ.get("etiqueta", "Guías de la Bolsa Mexicana") if FIJO else SERIE
@@ -21,7 +21,7 @@ LARGAS = {e["id"]: e for e in VJ["escenas"]}
 fecha_v = lambda t: dt.datetime.fromtimestamp(t, dt.timezone.utc).date()
 SER = VEL["series"][VJ["simbolo"]]
 VELAS = [v for v in SER["velas"] if not VJ.get("ultima_vela") or fecha_v(v["t"]).isoformat() <= VJ["ultima_vela"]]
-FECHAS = [fecha_v(v["t"]).isoformat() for v in VELAS]; IND = indicadores(VELAS)
+FECHAS = [fecha_v(v["t"]).isoformat() for v in VELAS]; IND = indicadores(VELAS) if VELAS else {}
 DEC = VJ.get("decimales", 2); XL = 0.08
 LG = load_logo(190)
 
@@ -148,7 +148,18 @@ def s_ranking(e, t):
     return with_logo(to_arr(f), load_logo(180), x=(W - 180) // 2, y=40)
 
 
-TIPOS = {"titulo": s_titulo, "grafico": s_grafico, "fin": s_fin, "cifras": s_cifras, "puntos": s_puntos, "ranking": s_ranking}
+def s_captura(e, t):
+    """Captura de TradingView (recortada a lo que importa, "recorte" en píxeles) con trazos y rótulos propios."""
+    f = fig(W, H); top(f, _n(e)); a = ease(t / 0.4)
+    T(f, XL, 0.815, "\n".join(partir(e["titulo"], 30)), FG, 44, "bold", alpha=a, linespacing=1.1, va="top")
+    img = captura_img(e); h, w = img.shape[:2]; ancho = 0.92; alto = min(ancho * W / H * h / w, 0.46)
+    ax = f.add_axes([0.04, 0.70 - alto, ancho, alto]); ax.imshow(img, interpolation="lanczos"); ax.set_xlim(0, w); ax.set_ylim(h, 0); ax.axis("off")
+    dibujar_trazos(ax, e, t)
+    T(f, 0.04, 0.70 - alto - 0.022, "Gráfico: captura de TradingView · líneas: AI Acciones México", MUTED, 20, style="italic")
+    return with_logo(to_arr(f), load_logo(180), x=(W - 180) // 2, y=40)
+
+
+TIPOS = {"titulo": s_titulo, "grafico": s_grafico, "fin": s_fin, "cifras": s_cifras, "puntos": s_puntos, "ranking": s_ranking, "captura": s_captura}
 SUB = {}
 
 
