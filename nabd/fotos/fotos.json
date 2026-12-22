@@ -278,5 +278,29 @@
   "licencia": "CC BY-SA 4.0",
   "pagina": "https://commons.wikimedia.org/wiki/File:Comanche_Peak_Nuclear_Power_Plant_August_2017_(cropped).jpg",
   "y": 0.55
+ },
+ "CDNS": {
+  "archivo": "img/cdns.jpg",
+  "titulo": "File:Cadence Logo at night.jpg",
+  "autor": "Unknown author",
+  "licencia": "Public domain",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Cadence_Logo_at_night.jpg",
+  "y": 0.5
+ },
+ "MRVL": {
+  "archivo": "img/mrvl.jpg",
+  "titulo": "File:Marvell Technology office in Santa Clara.jpg",
+  "autor": "Jason Zhang",
+  "licencia": "CC BY 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Marvell_Technology_office_in_Santa_Clara.jpg",
+  "y": 0.5
+ },
+ "GILD": {
+  "archivo": "img/gild.jpg",
+  "titulo": "File:Gilead Sciences headquarters (Foster City, CA) - 2.jpg",
+  "autor": "Suiren2022",
+  "licencia": "CC BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Gilead_Sciences_headquarters_(Foster_City,_CA)_-_2.jpg",
+  "y": 0.5
  }
 }
