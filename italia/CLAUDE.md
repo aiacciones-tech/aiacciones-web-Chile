@@ -67,5 +67,5 @@ que es su gancho: el cierre invita a ver el largo y la descripción lleva `{larg
 empresas de Piazza Affari. En la voz, «P/E» se escribe «P E» («P/E» y «pi e» suenan a «piedi»). El render deja `capitulos.txt` para la descripción.
 Publicar sin estar en `main`: push a `corso-it-<id>` (`corso-italia.yml`): largo, Short y lista de reproducción; no repite títulos ya subidos.
 Si falla la lista o la miniatura: push a `corso-repaso-it-<id>` (no sube vídeos). Las miniaturas propias necesitan el canal verificado.
-Facebook y demás redes (Daniel, 22-dic-2026: también el curso): con el largo ya publicado, cambiar `{largo}` por su enlace en `short.json`, incluido
+Facebook y LinkedIn (Daniel, 22-dic-2026: también el curso; LinkedIn usa el texto de `redes.facebook` si no hay `redes.linkedin`): con el largo ya publicado, cambiar `{largo}` por su enlace en `short.json`, incluido
 `redes.facebook`, y push a `publicar-it-<id>`: no vuelve a subir el Short a YouTube y publica el Reel.
