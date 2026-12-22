@@ -12,6 +12,8 @@ permissions:
 jobs:
   publicar:
     runs-on: ubuntu-latest
+    # Entorno «italia»: el repo llegó al límite de 100 secretos; los nuevos de Italia (TELEGRAM_IT_BOT_TOKEN...) van ahí.
+    environment: italia
     env:
       YT_IT_CLIENT_ID: ${{ secrets.YT_IT_CLIENT_ID }}
       YT_IT_CLIENT_SECRET: ${{ secrets.YT_IT_CLIENT_SECRET }}

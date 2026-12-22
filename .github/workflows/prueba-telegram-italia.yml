@@ -9,6 +9,8 @@ permissions:
 jobs:
   telegram:
     runs-on: ubuntu-latest
+    # Entorno «italia»: el repo llegó al límite de 100 secretos; los nuevos de Italia (TELEGRAM_IT_BOT_TOKEN...) van ahí.
+    environment: italia
     env:
       TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_IT_BOT_TOKEN }}
       TELEGRAM_CHANNEL: ${{ vars.TELEGRAM_CHANNEL_IT || '@aiazioniitalia' }}
