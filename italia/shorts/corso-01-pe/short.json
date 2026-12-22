@@ -1,0 +1,126 @@
+{
+  "empresa": "Ferrari",
+  "periodo": "Lezione 1 · P/E",
+  "foto": "RACE",
+  "out": "short.mp4",
+  "voz": "it-IT-DiegoNeural",
+  "rate": "+5%",
+  "fuente": "Fonti: Teleborsa e Zonebourse (prezzo del 21 dic 2026);\nrisultati 2025 di Ferrari. P/E: nostro calcolo.",
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "kicker": "Analisi fondamentale · Lezione 1",
+      "big": "≈42",
+      "color": "verde",
+      "big_label": "il P/E di Ferrari (nostro calcolo)",
+      "titulo": "Cos'è il P/E?",
+      "pregunta": "Cosa significa?",
+      "voz": "Quarantadue: è il P E di Ferrari. Ma cosa significa? Sono Luca, presentatore con IA di AI Azioni Italia."
+    },
+    {
+      "tipo": "kpis",
+      "n": 1,
+      "label": "Uno: prezzo ÷ utile per azione",
+      "items": [
+        [
+          "377 €",
+          "prezzo, chiusura\ndel 21 dic 2026",
+          "fg"
+        ],
+        [
+          "8,96 €",
+          "utile diluito per\nazione 2025",
+          "azzurro"
+        ]
+      ],
+      "nota": "377 ÷ 8,96 ≈ 42. Nostro calcolo.",
+      "voz": "Uno. È il prezzo di un'azione diviso l'utile per azione. Trecentosettantasette euro, diviso otto virgola novantasei: circa quarantadue."
+    },
+    {
+      "tipo": "cifra",
+      "n": 2,
+      "label": "Cosa vuol dire",
+      "big": "≈42 €",
+      "delta": "per 1 € di utile annuo",
+      "color": "verde",
+      "nota": "Prezzo del 21 dic 2026, utile del 2025.",
+      "voz": "Due. In pratica, il mercato paga circa quarantadue euro per ogni euro di utile annuo."
+    },
+    {
+      "tipo": "kpis",
+      "n": 3,
+      "label": "Tre: alto o basso?",
+      "items": [
+        [
+          "Alto",
+          "spesso, più\ncrescita attesa",
+          "azzurro"
+        ],
+        [
+          "Basso",
+          "meno crescita\no più rischi",
+          "fg"
+        ]
+      ],
+      "voz": "Tre. Se è alto, spesso ci si aspetta più crescita. Se è basso, meno crescita o più rischi."
+    },
+    {
+      "tipo": "kpis",
+      "n": 4,
+      "label": "Quattro: quando usarlo",
+      "items": [
+        [
+          "Sì",
+          "con aziende dello\nstesso settore",
+          "verde"
+        ],
+        [
+          "No",
+          "se l'azienda\nè in perdita",
+          "rojo"
+        ]
+      ],
+      "nota": "Da solo dice poco.",
+      "voz": "Quattro. Da solo dice poco: va confrontato con aziende dello stesso settore. E in perdita, non serve."
+    },
+    {
+      "tipo": "fin",
+      "nombre": "Ferrari ≈42,\nMoncler ≈15,5",
+      "titular": "Perché?",
+      "cta": "Guarda il video completo",
+      "voz": "E perché Moncler è a quindici e mezzo? Te lo spiego nel video completo. Sono dati, non una raccomandazione. AI Azioni Italia non ha posizioni nelle società analizzate."
+    }
+  ],
+  "youtube": {
+    "privacy": "public",
+    "playlist": "Corso di analisi fondamentale",
+    "title": "Cos'è il P/E? L'esempio di Ferrari in un minuto #Shorts",
+    "description": "▶ Video completo, con Ferrari, Moncler e Intesa a confronto: {largo}\n\nLezione 1: cos'è il P/E? Con l'esempio di Ferrari (RACE):\n• Prezzo: 377 euro (chiusura del 21 dicembre 2026 a Piazza Affari).\n• Utile diluito per azione 2025: 8,96 euro.\n• P/E: circa 42 (nostro calcolo: 377 ÷ 8,96).\nUn P/E alto spesso indica attese di maggiore crescita; uno basso, meno crescita o più rischi. Va confrontato con aziende dello stesso settore e non serve se l'azienda è in perdita.\n\nFonti: prezzo da Teleborsa e Zonebourse; utile per azione dal comunicato sui risultati 2025 di Ferrari (10 febbraio 2026) e da QuiFinanza; P/E di Moncler (35,80 € ÷ 2,31 €, nostro calcolo) da Teleborsa, Zonebourse, StockAnalysis e TickerStat; definizione dal glossario di Borsa Italiana.\n\nFoto: ingresso dello stabilimento Ferrari a Maranello. «フェラーリ本社前 (36309429124).jpg», nimame, CC BY 2.0, https://commons.wikimedia.org/wiki/File:%E3%83%95%E3%82%A7%E3%83%A9%E3%83%BC%E3%83%AA%E6%9C%AC%E7%A4%BE%E5%89%8D_(36309429124).jpg (ritagliata e scurita).\n\nPresenta Luca, il presentatore virtuale di AI Azioni Italia: è un'intelligenza artificiale, la sua voce è sintetica e i dati sono verificati su almeno due fonti.\n\nContenuto a scopo informativo ed educativo. Non costituisce consulenza finanziaria né sollecitazione all'investimento. Sono dati, non una raccomandazione. AI Azioni Italia non ha posizioni nelle società analizzate. Investire comporta rischi.\n\n#PE #AnalisiFondamentale #Ferrari #PiazzaAffari #Shorts",
+    "tags": [
+      "P/E",
+      "price earnings",
+      "rapporto prezzo utili",
+      "analisi fondamentale",
+      "corso di borsa",
+      "Ferrari",
+      "Piazza Affari",
+      "AI Azioni Italia"
+    ]
+  },
+  "verificacion": {
+    "fuentes": [
+      "https://www.teleborsa.it/azioni/ferrari-race-nl0011585146-TkwwMDExNTg1MTQ2",
+      "https://www.zonebourse.com/cours/action/FERRARI-N-V-25531423/cotations/",
+      "https://cdn.ferrari.com/cms/network/media/pdf/2026_02_10%20-%20Ferrari%20FY%202025%20Risultati%20Comunicato%20Stampa.pdf",
+      "https://quifinanza.it/economia/finanza/ferrari-risultati-2025/957187/",
+      "https://www.borsaitaliana.it/borsa/glossario/price-earnings.html"
+    ],
+    "cifras": {
+      "prezzo 377 € (21 dic 2026)": "Teleborsa, Zonebourse",
+      "EPS diluito 2025 8,96 €": "comunicato Ferrari, QuiFinanza",
+      "P/E ≈42": "calcolo proprio 377/8,96 = 42,08; Evaluation.it pubblica 41,9",
+      "P/E privo di significato in perdita": "Saxo, TIKR"
+    },
+    "fuera": []
+  }
+}

@@ -1,0 +1,59 @@
+# Publica una lección del curso de AI Azioni Italia en YouTube: primero el vídeo largo (italia/videos/<id>) y después el Short que lleva
+# a él (italia/shorts/<id>, con {largo} en la descripción). Se lanza por push a una rama corso-it-<id>, sin necesidad de estar en main.
+# No sube nada que ya esté en el canal con el mismo título, y no publica el Short si el largo no ha quedado público.
+name: Lección del curso (Italia)
+concurrency: youtube-italia
+on:
+  push:
+    branches: ["corso-it-*"]
+permissions:
+  contents: read
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      YT_IT_CLIENT_ID: ${{ secrets.YT_IT_CLIENT_ID }}
+      YT_IT_CLIENT_SECRET: ${{ secrets.YT_IT_CLIENT_SECRET }}
+      YT_IT_REFRESH_TOKEN: ${{ secrets.YT_IT_REFRESH_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Comprobar id y duplicados
+        run: |
+          ID="${GITHUB_REF_NAME#corso-it-}"
+          case "$ID" in *[!a-z0-9-]*|"") echo "id no válido"; exit 1;; esac
+          V="italia/videos/$ID/video.json"; S="italia/shorts/$ID/short.json"
+          [ -f "$V" ] && [ -f "$S" ] || { echo "Falta $V o $S"; exit 1; }
+          echo "V=$V" >> "$GITHUB_ENV"; echo "S=$S" >> "$GITHUB_ENV"
+          for J in "$V" "$S"; do
+            T=$(python3 -c "import json,sys,re;print(re.sub(r'\s*#Shorts','',json.load(open(sys.argv[1]))['youtube']['title']).strip())" "$J")
+            python3 italia/youtube/ya_subido.py "$T"
+          done
+      - name: Dependencias
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq fonts-inter > /dev/null || true
+          pip install -q -U edge-tts matplotlib numpy pillow imageio-ffmpeg
+      - name: Voz y render de los dos vídeos
+        run: |
+          python3 italia/shorts/voz_it.py "$V" && python3 italia/shorts/voz_it.py "$S"
+          python3 italia/videos/make_video_it.py "$V"
+          python3 italia/shorts/make_short_it.py "$S"
+      - name: Subir el vídeo largo
+        run: |
+          python3 italia/youtube/subir_short.py "$V"
+          python3 - <<'PY'
+          import json, os, sys
+          y = json.load(open(os.path.join(os.path.dirname(os.environ["V"]), "youtube.json")))
+          if y["privacy"] != "public": sys.exit(f"El largo ha quedado {y['privacy']}: no se publica el Short.")
+          s = json.load(open(os.environ["S"])); s["youtube"]["description"] = s["youtube"]["description"].replace("{largo}", y["url"])
+          json.dump(s, open(os.environ["S"], "w"), ensure_ascii=False, indent=2)
+          PY
+      - name: Subir el Short
+        run: python3 italia/youtube/subir_short.py "$S"
+      - name: Listas de reproducción
+        continue-on-error: true
+        run: |
+          for J in "$V" "$S"; do
+            L=$(python3 -c "import json,sys;print(json.load(open(sys.argv[1]))['youtube'].get('playlist',''))" "$J")
+            [ -z "$L" ] || python3 italia/youtube/lista.py "$(dirname "$J")" "$L"
+          done

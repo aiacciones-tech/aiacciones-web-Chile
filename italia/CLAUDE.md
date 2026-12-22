@@ -54,3 +54,10 @@ Descripción de YouTube: cifras, fuentes, crédito de la foto, enlace de afiliad
 (solo cuando la landing exista), la frase de Luca (IA, voz sintética), «Contenuto a scopo informativo ed educativo. Non costituisce
 consulenza finanziaria né sollecitazione all'investimento» y «Sono dati, non una raccomandazione». Nunca «da comprare», «occasione»,
 «sottovalutata», precios objetivo propios ni recomendaciones (CONSOB / MiFID II / MAR).
+
+## Curso (lecciones con vídeo largo y Short)
+
+Cada lección tiene un vídeo largo (`videos/<id>/video.json`, render `videos/make_video_it.py`, 5-8 min) y un Short (`shorts/<id>/short.json`)
+que es su gancho: el cierre invita a ver el largo y la descripción lleva `{largo}`, que el workflow cambia por su enlace. Todos los ejemplos, con
+empresas de Piazza Affari. En la voz, «P/E» se escribe «P E» («P/E» y «pi e» suenan a «piedi»). El render deja `capitulos.txt` para la descripción.
+Publicar sin estar en `main`: push a `corso-it-<id>` (`corso-italia.yml`): largo, Short y lista de reproducción; no repite títulos ya subidos.

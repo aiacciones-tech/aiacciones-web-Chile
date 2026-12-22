@@ -1,0 +1,330 @@
+{
+  "formato": "video",
+  "out": "video.mp4",
+  "voz": "it-IT-DiegoNeural",
+  "rate": "+5%",
+  "tema": "Lezione 1 · P/E",
+  "fuente": "Fonti: Teleborsa, Zonebourse, Evaluation.it (prezzi del 21 dic 2026); risultati 2025 di Ferrari; bilancio 2025 di Intesa Sanpaolo;\nStockAnalysis e TickerStat (Moncler); Borsa Italiana, Money.it, IG, Saxo e TIKR (definizioni). P/E: nostro calcolo.",
+  "escenas": [
+    {
+      "tipo": "portada",
+      "capitulo": "Perché 42 e 15,5?",
+      "kicker": "Corso di analisi fondamentale · Lezione 1",
+      "titulo": "Cos'è il P/E?",
+      "titulo_fs": 96,
+      "big": "≈42  vs  ≈15,5",
+      "big_fs": 110,
+      "color": "verde",
+      "big_label": "Ferrari e Moncler: euro pagati per ogni euro di utile (nostro calcolo)",
+      "fuente_corta": "Prezzi: Teleborsa e Zonebourse/Evaluation.it, 21 dic 2026",
+      "voz": "Per ogni euro di utile, il mercato paga circa quarantadue euro per Ferrari e circa quindici e mezzo per Moncler. Perché questa differenza? Per capirlo serve un solo numero: il P E. Sono Luca, presentatore con IA di AI Azioni Italia, e questa è la prima lezione del corso di analisi fondamentale."
+    },
+    {
+      "tipo": "puntos",
+      "capitulo": "Cosa vedremo",
+      "label": "In questa lezione",
+      "items": [
+        [
+          "Cos'è il P/E e come si calcola",
+          "verde"
+        ],
+        [
+          "Tre esempi di Piazza Affari: Ferrari, Moncler e Intesa Sanpaolo",
+          "verde"
+        ],
+        [
+          "Cosa indica un P/E alto e cosa uno basso",
+          "azzurro"
+        ],
+        [
+          "Quattro errori da evitare",
+          "rojo"
+        ]
+      ],
+      "voz": "In pochi minuti vedremo quattro cose. Cos'è il P E e come si calcola. Tre esempi veri di Piazza Affari: Ferrari, Moncler e Intesa Sanpaolo. Che cosa può indicare un valore alto e che cosa uno basso. E, alla fine, quattro errori da evitare."
+    },
+    {
+      "tipo": "cifra",
+      "capitulo": "La formula",
+      "label": "La formula",
+      "big": "P/E = prezzo ÷ utile per azione",
+      "big_fs": 74,
+      "delta": "In inglese: price/earnings. In italiano: rapporto prezzo/utili",
+      "color": "azzurro",
+      "nota": "Utile per azione = utile netto della società ÷ numero di azioni.",
+      "fuente_corta": "Fonte: glossario di Borsa Italiana",
+      "voz": "Partiamo dalla formula. P E viene dall'inglese price earnings: in italiano, rapporto prezzo utili. Si prende il prezzo di un'azione e si divide per l'utile per azione. E l'utile per azione che cos'è? È l'utile netto della società, cioè quello che resta dopo costi, interessi e tasse, diviso per il numero di azioni. In pratica, è la fetta di utile che corrisponde a una singola azione."
+    },
+    {
+      "tipo": "kpis",
+      "capitulo": "Un esempio semplice: il bar",
+      "label": "Un esempio inventato: il bar sotto casa",
+      "items": [
+        [
+          "100.000 €",
+          "il prezzo\ndel bar",
+          "fg"
+        ],
+        [
+          "10.000 €",
+          "l'utile di\nogni anno",
+          "azzurro"
+        ],
+        [
+          "P/E = 10",
+          "100.000 ÷ 10.000",
+          "verde"
+        ]
+      ],
+      "big_fs": 66,
+      "nota": "Esempio inventato, solo per capire il calcolo.",
+      "voz": "Facciamo un esempio inventato. Immagina di comprare il bar sotto casa. Costa centomila euro e ogni anno lascia diecimila euro di utile. Centomila diviso diecimila fa dieci: il P E del bar è dieci. Vuol dire che stai pagando dieci volte l'utile di un anno. E se l'utile restasse sempre uguale, servirebbero dieci anni di utili per arrivare al prezzo pagato."
+    },
+    {
+      "tipo": "kpis",
+      "capitulo": "Il P/E di Ferrari",
+      "label": "Il caso Ferrari",
+      "items": [
+        [
+          "377 €",
+          "prezzo, chiusura\ndel 21 dic 2026",
+          "fg"
+        ],
+        [
+          "8,96 €",
+          "utile diluito per\nazione del 2025",
+          "azzurro"
+        ],
+        [
+          "≈42",
+          "il P/E: 377 ÷ 8,96\n(nostro calcolo)",
+          "verde"
+        ]
+      ],
+      "fuente_corta": "Fonti: Teleborsa, Zonebourse, risultati 2025 di Ferrari",
+      "voz": "Ora un caso vero: Ferrari. Il ventuno dicembre duemilaventisei l'azione ha chiuso a trecentosettantasette euro. Nel duemilaventicinque l'utile diluito per azione è stato di otto euro e novantasei centesimi. Diluito significa che il calcolo tiene conto anche delle azioni che potrebbero essere emesse in futuro. Trecentosettantasette diviso otto virgola novantasei fa circa quarantadue. Quindi, a quel prezzo, il mercato paga circa quarantadue euro per ogni euro di utile del duemilaventicinque."
+    },
+    {
+      "tipo": "cifra",
+      "capitulo": "Ferrari, Moncler e Intesa a confronto",
+      "label": "Tre società di Piazza Affari",
+      "big": "Stesso calcolo, tre risultati",
+      "big_fs": 70,
+      "delta": "",
+      "nota": "P/E sul prezzo del 21 dic 2026 e sull'utile per azione 2025. Nostro calcolo:\nIntesa 5,661 ÷ 0,53 · Moncler 35,80 ÷ 2,31 · Ferrari 377 ÷ 8,96",
+      "barras": [
+        [
+          "Intesa Sanpaolo",
+          10.7
+        ],
+        [
+          "Moncler",
+          15.5
+        ],
+        [
+          "Ferrari",
+          42.1
+        ]
+      ],
+      "fmt": "{:.1f}",
+      "color": "verde",
+      "ejes": [
+        0.2,
+        0.14,
+        0.6,
+        0.22
+      ],
+      "fuente_corta": "Prezzi: Teleborsa e Zonebourse/Evaluation.it, 21 dic 2026",
+      "voz": "Facciamo lo stesso calcolo con altre due società di Piazza Affari. Moncler ha chiuso a trentacinque euro e ottanta, con un utile per azione di due euro e trentuno: il P E è circa quindici e mezzo. Intesa Sanpaolo ha chiuso a cinque euro e sessantasei, con un utile per azione di cinquantatré centesimi: circa dieci virgola sette. Stesso giorno, stessa formula, tre numeri molto diversi. Attenzione, però: fanno mestieri diversi. Una vende auto sportive, una abbigliamento di lusso, e l'altra è una banca. Metterle vicine serve a capire il calcolo, non a decidere quale sia migliore."
+    },
+    {
+      "tipo": "kpis",
+      "capitulo": "Perché sono così diversi",
+      "label": "Utile per azione: 2025 rispetto al 2024",
+      "items": [
+        [
+          "+6%",
+          "Ferrari\nda 8,46 € a 8,96 €",
+          "verde"
+        ],
+        [
+          "-2%",
+          "Moncler\nda 2,36 € a 2,31 €",
+          "rojo"
+        ]
+      ],
+      "nota": "Il P/E riflette le attese sul futuro, non solo l'ultimo anno.",
+      "fuente_corta": "Fonti: comunicato Ferrari, StockAnalysis, TickerStat",
+      "voz": "Allora, perché Ferrari è a quarantadue e Moncler a quindici e mezzo? Un indizio è la direzione degli utili. Nel duemilaventicinque l'utile per azione di Ferrari è salito del sei per cento. Quello di Moncler è sceso di circa il due per cento. Ma è solo un indizio, non tutta la spiegazione. Il prezzo di oggi contiene soprattutto le attese: quanto il mercato pensa che una società crescerà, e quanto si fida che quegli utili arrivino davvero. Il P E ti dice quanto si paga. Il perché devi cercarlo tu, nei conti."
+    },
+    {
+      "tipo": "kpis",
+      "capitulo": "P/E alto o basso",
+      "label": "Cosa può indicare",
+      "items": [
+        [
+          "Alto",
+          "il mercato si aspetta più\ncrescita. Se delude, il\nprezzo può soffrire di più",
+          "azzurro"
+        ],
+        [
+          "Basso",
+          "attese più deboli, o dubbi\nsui conti e sui rischi",
+          "fg"
+        ]
+      ],
+      "nota": "Non esiste un numero giusto valido per tutte le aziende.",
+      "fuente_corta": "Fonti: Borsa Italiana, Money.it, Saxo",
+      "voz": "Che cosa può indicare un P E alto? Di solito, che il mercato si aspetta più crescita. Ma c'è l'altro lato della medaglia: se poi la crescita delude, il prezzo può soffrire di più. E un P E basso? Può indicare attese più deboli, oppure dubbi sui conti e sui rischi della società. Per questo alto non vuol dire automaticamente caro, e basso non vuol dire automaticamente conveniente. E non esiste un numero giusto che valga per tutte le aziende."
+    },
+    {
+      "tipo": "kpis",
+      "capitulo": "Quale utile si usa?",
+      "label": "Quale utile? Il caso Ferrari",
+      "items": [
+        [
+          "≈42",
+          "con l'utile già realizzato\nnel 2025: 8,96 €",
+          "verde"
+        ],
+        [
+          "≈38",
+          "con l'obiettivo 2026 della\nsocietà: almeno 9,85 €\n(utile rettificato)",
+          "azzurro"
+        ]
+      ],
+      "nota": "Prezzo: 377 €. Nostro calcolo. L'obiettivo della società è una previsione e può non realizzarsi.",
+      "fuente_corta": "Fonti: risultati Ferrari, ClubAlfa, OraFinanza",
+      "voz": "C'è un dettaglio che confonde molti. Siti diversi danno P E diversi per la stessa azione. Spesso è perché usano utili diversi. Con l'utile già realizzato nel duemilaventicinque, Ferrari è a circa quarantadue: questo si chiama P E trailing. Ma la società prevede, per il duemilaventisei, un utile rettificato di almeno nove euro e ottantacinque per azione. Con quel numero, il P E scende a circa trentotto: questo si chiama P E forward. Il primo guarda a utili già realizzati. Il secondo si basa su una previsione, che può anche non realizzarsi. Quindi, prima di confrontare due P E, controlla che usino lo stesso tipo di utile."
+    },
+    {
+      "tipo": "puntos",
+      "capitulo": "Quattro errori da evitare",
+      "label": "Quattro errori da evitare",
+      "items": [
+        [
+          "Confrontare aziende di settori diversi",
+          "rojo"
+        ],
+        [
+          "Usarlo con un'azienda in perdita: non ha significato",
+          "rojo"
+        ],
+        [
+          "Ignorare gli utili straordinari, che capitano una volta sola",
+          "rojo"
+        ],
+        [
+          "Guardare solo il P/E, senza debito, margini e cassa",
+          "rojo"
+        ]
+      ],
+      "fuente_corta": "Fonti: IG, Saxo, TIKR, Borsa Italiana",
+      "voz": "Vediamo i quattro errori più comuni. Primo: confrontare aziende di settori diversi. Una banca e una casa di moda guadagnano in modi diversi, quindi il confronto dice poco. Secondo: usarlo con un'azienda in perdita. Se l'utile è negativo, il P E perde significato. Terzo: ignorare gli utili straordinari. Se una società vende un palazzo, l'utile di quell'anno sale, e il P E sembra più basso di quanto sia davvero. Quarto: guardare solo il P E. Non ti dice quanto debito ha l'azienda, quanto sono solidi i margini, né quanta cassa genera."
+    },
+    {
+      "tipo": "puntos",
+      "capitulo": "Come leggerlo in tre passi",
+      "label": "Come leggerlo in tre passi",
+      "items": [
+        [
+          "1. Quale utile usa? Già realizzato o previsto",
+          "verde"
+        ],
+        [
+          "2. Com'è rispetto ad aziende simili, dello stesso settore?",
+          "verde"
+        ],
+        [
+          "3. Com'è rispetto alla storia della stessa azienda?",
+          "verde"
+        ]
+      ],
+      "fuente_corta": "Fonti: IG, Money.it, Saxo",
+      "voz": "Come si legge, allora? In tre passi. Uno: controlla quale utile usa, quello già realizzato o quello previsto. Due: confrontalo con aziende simili, dello stesso settore. Tre: confrontalo con la storia della stessa azienda. Se oggi è molto più alto o molto più basso del solito, la domanda utile è: che cosa è cambiato?"
+    },
+    {
+      "tipo": "puntos",
+      "capitulo": "Prova tu",
+      "label": "Prova tu (esempio inventato)",
+      "items": [
+        [
+          "Prezzo di un'azione: 20 €",
+          "fg"
+        ],
+        [
+          "Utile per azione: 1,25 €",
+          "fg"
+        ],
+        [
+          "Qual è il P/E?",
+          "azzurro"
+        ],
+        [
+          "20 ÷ 1,25 = 16",
+          "verde"
+        ]
+      ],
+      "fs": 48,
+      "voz": "Adesso prova tu, con un esempio inventato. Un'azione costa venti euro. L'utile per azione è di un euro e venticinque. Qual è il P E? Se vuoi, metti in pausa il video. Ecco la risposta: venti diviso uno virgola venticinque fa sedici. Il mercato paga sedici euro per ogni euro di utile."
+    },
+    {
+      "tipo": "fin",
+      "capitulo": "In sintesi",
+      "nombre": "Cos'è il P/E?",
+      "titular": "Quanto si paga per ogni euro di utile.\nProssima lezione: ricavi e utile.",
+      "cta": "Iscriviti per seguire il corso",
+      "voz": "In sintesi: il P E dice quanto si paga per ogni euro di utile. È un punto di partenza, non una risposta. Nella prossima lezione vedremo la differenza tra ricavi e utile. Sono dati, non una raccomandazione. AI Azioni Italia non ha posizioni nelle società analizzate. Iscriviti per seguire tutto il corso."
+    }
+  ],
+  "miniatura": {
+    "kicker": "Cos'è il P/E? · Lezione 1",
+    "titulo": "Ferrari 42\nMoncler 15,5",
+    "titulo_fs": 70,
+    "big": "Perché?",
+    "big_fs": 110,
+    "color": "verde"
+  },
+  "youtube": {
+    "privacy": "public",
+    "playlist": "Corso di analisi fondamentale",
+    "title": "Cos'è il P/E? Ferrari, Moncler e Intesa a confronto | Analisi fondamentale, lezione 1",
+    "description": "Per ogni euro di utile, il mercato paga circa 42 euro per Ferrari e circa 15,5 per Moncler. In questa prima lezione del corso di analisi fondamentale vediamo cos'è il P/E (rapporto prezzo/utili), come si calcola e quali errori evitare.\n\nDati usati (prezzi di chiusura del 21 dicembre 2026, utile per azione 2025):\n• Ferrari: 377 € ÷ 8,96 € = circa 42\n• Moncler: 35,80 € ÷ 2,31 € = circa 15,5\n• Intesa Sanpaolo: 5,661 € ÷ 0,53 € = circa 10,7\nI P/E sono nostri calcoli.\n\nCapitoli:\n0:00 Perché 42 e 15,5?\n0:20 Cosa vedremo\n0:39 La formula\n1:06 Un esempio semplice: il bar\n1:31 Il P/E di Ferrari\n2:04 Ferrari, Moncler e Intesa a confronto\n2:44 Perché sono così diversi\n3:20 P/E alto o basso\n3:51 Quale utile si usa?\n4:35 Quattro errori da evitare\n5:15 Come leggerlo in tre passi\n5:39 Prova tu\n6:02 In sintesi\n\nFonti: prezzi da Teleborsa, Zonebourse ed Evaluation.it; utile per azione dal comunicato sui risultati 2025 di Ferrari, dal bilancio 2025 di Intesa Sanpaolo, da StockAnalysis e TickerStat; obiettivo 2026 di Ferrari da ClubAlfa e OraFinanza; definizioni da Borsa Italiana, Money.it, IG, Saxo e TIKR.\n\nPresenta Luca, il presentatore virtuale di AI Azioni Italia: è un'intelligenza artificiale, la sua voce è sintetica e i dati sono verificati su almeno due fonti.\n\nContenuto a scopo informativo ed educativo. Non costituisce consulenza finanziaria né sollecitazione all'investimento. Sono dati, non una raccomandazione. AI Azioni Italia non ha posizioni nelle società analizzate. Investire comporta rischi.\n\n#AnalisiFondamentale #PE #PiazzaAffari #Ferrari #Moncler",
+    "tags": [
+      "P/E",
+      "price earnings",
+      "rapporto prezzo utili",
+      "analisi fondamentale",
+      "corso di borsa",
+      "Ferrari",
+      "Moncler",
+      "Intesa Sanpaolo",
+      "Piazza Affari",
+      "AI Azioni Italia"
+    ]
+  },
+  "verificacion": {
+    "cifras": {
+      "Ferrari 377 €": "Teleborsa, Zonebourse",
+      "Moncler 35,80 €": "Teleborsa, Zonebourse, Evaluation.it",
+      "Intesa 5,661 €": "Teleborsa, Evaluation.it (5,66)",
+      "EPS 2025 Ferrari 8,96 (2024: 8,46)": "comunicato Ferrari, QuiFinanza",
+      "EPS 2025 Moncler 2,31 (2024: 2,36)": "StockAnalysis, TickerStat",
+      "EPS 2025 Intesa 0,53": "bilancio Intesa Sanpaolo, StockAnalysis",
+      "Guidance EPS 2026 Ferrari almeno 9,85": "ClubAlfa, OraFinanza",
+      "P/E pubblicati (Evaluation.it)": "Ferrari 41,9; Moncler 15,7; Intesa 10,6"
+    },
+    "fuentes": [
+      "https://www.teleborsa.it/azioni/moncler-monc-it0004965148-SVQwMDA0OTY1MTQ4",
+      "https://www.zonebourse.com/cours/action/MONCLER-S-P-A-15098901/cotations/",
+      "https://www.teleborsa.it/azioni/intesa-sanpaolo-isp-it0000072618-SVQwMDAwMDcyNjE4",
+      "https://www.evaluation.it/societa/intesa-sanpaolo",
+      "https://stockanalysis.com/quote/bit/MONC/financials/",
+      "https://tickerstat.com/MONC-MIL/eps",
+      "https://stockanalysis.com/quote/bit/ISP/financials/",
+      "https://group.intesasanpaolo.com/content/dam/portalgroup/repository-documenti/investor-relations/bilanci-relazioni-it/2025/Bilanci_2025.pdf",
+      "https://www.clubalfa.it/609004-ferrari-utili-in-crescita-del-13-e-cassa-a-43-migliorano-le-stime-2026",
+      "https://www.orafinanza.it/it/ferrari-alza-per-la-seconda-volta-la-guidance-2026-ebitda-ad-almeno-3-miliardi"
+    ]
+  }
+}

@@ -1,3 +1,8 @@
 shorts/*/aud/
 shorts/*/voz/
 shorts/*/*.mp4
+videos/*/aud/
+videos/*/voz/
+videos/*/*.mp4
+videos/*/miniatura.png
+videos/*/capitulos.txt
