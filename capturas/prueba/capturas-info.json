@@ -1,0 +1,15 @@
+{
+ "fuente": "TradingView (captura del gráfico, con su atribución visible)",
+ "capturas": [
+  {
+   "nombre": "gmexico-diario-2a",
+   "url": "https://s.tradingview.com/widgetembed/?symbol=BMV%3AGMEXICO%2FB&interval=D&theme=dark&style=1&locale=es&timezone=America%2FMexico_City&hide_side_toolbar=1&hide_top_toolbar=0&allow_symbol_change=0&save_image=0&withdateranges=1&range=24M&studies=%5B%5D",
+   "fecha_utc": "2026-12-22T16:46:29+00:00"
+  },
+  {
+   "nombre": "gmexico-semanal-5a",
+   "url": "https://s.tradingview.com/widgetembed/?symbol=BMV%3AGMEXICO%2FB&interval=W&theme=dark&style=1&locale=es&timezone=America%2FMexico_City&hide_side_toolbar=1&hide_top_toolbar=0&allow_symbol_change=0&save_image=0&withdateranges=1&range=60M&studies=%5B%22MASimple%40tv-basicstudies%22%5D",
+   "fecha_utc": "2026-12-22T16:46:38+00:00"
+  }
+ ]
+}
