@@ -1,6 +1,66 @@
 {
- "actualizado": "2026-12-21T12:42Z",
+ "actualizado": "2026-12-22T02:51Z",
  "items": [
+  {
+   "id": "bb27a1ae-c9ad-47e7-a2f1-ab65cf91f45b",
+   "tipo": "OIR",
+   "fecha": "2026-12-21 18:57",
+   "entidad": "BANCO BILBAO VIZCAYA ARGENTARIA, S.A.",
+   "nif": "A48265169",
+   "categoria": "Sobre suspensiones, levantamientos y exclusiones de negociación",
+   "titulo": "Rectificado o complementado por la comunicación nº 44180 del 21/12/2026 (19:05)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7bbb27a1ae-c9ad-47e7-a2f1-ab65cf91f45b%7d",
+   "ticker": "BBVA",
+   "temas": []
+  },
+  {
+   "id": "6d42df65-8897-467c-8eba-e09bd5080290",
+   "tipo": "OIR",
+   "fecha": "2026-12-21 18:57",
+   "entidad": "BANCO BILBAO VIZCAYA ARGENTARIA, S.A.",
+   "nif": "A48265169",
+   "categoria": "Sobre suspensiones, levantamientos y exclusiones de negociación",
+   "titulo": "La Sociedad comunica información sobre su intención de solicitar la exclusión de cotización y negociación de sus acciones en la Bolsa de Londres.",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b6d42df65-8897-467c-8eba-e09bd5080290%7d",
+   "ticker": "BBVA",
+   "temas": []
+  },
+  {
+   "id": "dde3ac42-c86e-4613-9d4a-215878cb7892",
+   "tipo": "OIR",
+   "fecha": "2026-12-21 18:37",
+   "entidad": "AENA, S.M.E., S.A.",
+   "nif": "A86212420",
+   "categoria": "Comunicación de operaciones vinculadas",
+   "titulo": "Comunicación de Operación vinculada aprobada por el Consejo de Administración",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7bdde3ac42-c86e-4613-9d4a-215878cb7892%7d",
+   "ticker": "AENA",
+   "temas": []
+  },
+  {
+   "id": "e980b930-c084-4f3c-aa6b-7735f844caf7",
+   "tipo": "OIR",
+   "fecha": "2026-12-21 18:06",
+   "entidad": "CELLNEX TELECOM, S.A.",
+   "nif": "A64907306",
+   "categoria": "Programas de recompra de acciones, estabilización y autocartera",
+   "titulo": "La Sociedad remite información relativa a la ejecución de su programa de recompra de acciones propias",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7be980b930-c084-4f3c-aa6b-7735f844caf7%7d",
+   "ticker": "CLNX",
+   "temas": []
+  },
+  {
+   "id": "8400eb23-8ea3-4d1c-99c4-892d4fc32d0e",
+   "tipo": "OIR",
+   "fecha": "2026-12-21 17:50",
+   "entidad": "REPSOL, S.A.",
+   "nif": "A78374725",
+   "categoria": "Programas de recompra de acciones, estabilización y autocartera",
+   "titulo": "Finalización del Programa de Recompra de acciones de Repsol, S.A. y ejecución de una reducción de capital mediante la amortización de 32.846.678 acciones propias",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b8400eb23-8ea3-4d1c-99c4-892d4fc32d0e%7d",
+   "ticker": "REP",
+   "temas": []
+  },
   {
    "id": "36cbe48e-1705-4808-852d-d26d21ea50cb",
    "tipo": "OIR",
