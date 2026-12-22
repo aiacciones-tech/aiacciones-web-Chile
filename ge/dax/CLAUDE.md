@@ -15,7 +15,12 @@ y deja `datos/dax-<fecha>.json` en la rama `datos-dax-ge`. El Short se publica *
 Desde el 25-nov-2026 el Tagesbericht de Wall Street sale **por la mañana** (hacia las 07:00 de Berlín, con la sesión de la noche anterior),
 y los Shorts extra del diario a las 12:15 y 15:05: el DAX de la tarde no choca con ninguno. Si la última vela no es de hoy (festivo alemán), no se publica nada.
 
-## Contenido (45-58 s, `short.json` con el `make_short.py` del diario)
+## Contenido (35-40 s desde el 22-dic-2026, `short.json` con el `make_short.py` del diario)
+
+> **Duración 35-40 s (22-dic-2026, tras el reporte «RESULTADO DAX»):** con 51 s de media solo se veía el 42 % de cada Short (21 s),
+> frente al 58 % de los Shorts de EE. UU. de ~33 s. Mismas 5 escenas, una idea por escena y sin leer lo que ya se ve en pantalla.
+> Guía de palabras de voz: `titulo` 8-10, `cifra` 1 15-20, `cifra` 2 14-18, `kpis` 10-12, `fin` 14-16 (pregunta + «Schreiben Sie es in die Kommentare.»
+> + «Morgen früh: Tagesbericht. Keine Anlageberatung.»). Si sale de más de 42 s, recorta antes de subir la voz.
 1. `titulo`: kicker «DAX · Handelstag vom», fecha corta, DAX y otro índice (MDAX o Euro Stoxx 50) con % y cierre, y un gancho de 2-4 palabras.
    Voz: «DAX, Dienstag, 24. November. [gancho]. Drei Punkte.»
    **Foto (regla de Daniel del 13-dic-2026):** `"foto": "<TICKER>"` con la empresa protagonista de la escena 2 si está en `ge/fotos/fotos.json`
@@ -31,9 +36,9 @@ y los Shorts extra del diario a las 12:15 y 15:05: el DAX de la tarde no choca c
    gibt es morgen früh auf unserem Kanal. Keine Anlageberatung.» (Viernes: «am Samstagmorgen».)
    **Desde el 6-dic-2026:** además `"pregunta"` en `fin` (≤ 2 líneas de ~32 caracteres) y la voz de `fin` empieza por esa pregunta y
    «Schreiben Sie es in die Kommentare.», p. ej. «Überrascht Sie das Rheinmetall-Plus?». Nunca preguntas de compra/venta ni de previsión
-   (reglas en `ge/diario/CLAUDE.md`, «Shorts extra»). Recorta otra frase para seguir en 59 s. Títulos con «<Empresa> Aktie» cuando el gancho
+   (reglas en `ge/diario/CLAUDE.md`, «Shorts extra»). Recorta otra frase para seguir en 35-40 s. Títulos con «<Empresa> Aktie» cuando el gancho
    sea una acción («Rheinmetall Aktie +4,6 %: Bundeswehr-Auftrag – DAX +0,4 %»).
-Unas 95-115 palabras de voz en total (Azure ≈ 128 palabras/min más pausas). `make_short.py` corta si pasa de 59 s.
+Unas 60-72 palabras de voz en total (Azure ≈ 128 palabras/min más pausas: 96 palabras dieron 49-52 s). `make_short.py` corta si pasa de 59 s.
 Campos extra de `short.json` para `meta_dax.py`: `fecha` (ISO), `titulo_yt` (≤ 90 caracteres, p. ej. «DAX schließt 0,9 % tiefer: Rheinmetall vorn, SAP schwach»),
 `resumen`, `claves` (3-4), `tags` (empresas citadas) y `fuente`.
 
