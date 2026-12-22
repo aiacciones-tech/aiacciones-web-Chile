@@ -1,0 +1,74 @@
+{
+ "cabecera": "Aktie des Tages · 21. Dezember 2026",
+ "out": "short-2-bolsa-2026-12-21-GE.mp4",
+ "fuente": "Quellen: TradingView, GuruFocus,\naktiencheck (21. Dezember 2026).",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "kicker": "Aktie des Tages · Wall Street",
+   "fecha": "Mo., 21. Dezember 2026",
+   "indices": [
+    [
+     "Vistra",
+     "+6,46 %",
+     "148,90 $",
+     "teal"
+    ]
+   ],
+   "pregunta": "Atomstrom für Amazon",
+   "voz": "Vistra plus 6,5 Prozent dank Amazon."
+  },
+  {
+   "tipo": "cifra",
+   "n": 1,
+   "label": "Atomstrom für Amazon",
+   "big": "1.872 MW",
+   "delta": "Vertrag über 20 Jahre",
+   "color": "gold",
+   "nota": "Pflichtmitteilung von Vistra,\nlaut GuruFocus.",
+   "voz": "Eins. Vistra liefert Amazon 20 Jahre lang Atomstrom mit 1.872 Megawatt."
+  },
+  {
+   "tipo": "cifra",
+   "n": 2,
+   "label": "Neue Mini-Reaktoren",
+   "big": "bis 960 MW",
+   "delta": "Studie in Pennsylvania",
+   "color": "blue",
+   "nota": "Zwölf kleine Reaktoren, finanziert von Amazon;\nKosten und Zeitplan offen (aktiencheck).",
+   "voz": "Zwei. Dazu prüfen beide zwölf kleine Reaktoren in Pennsylvania, Kosten und Zeitplan sind offen."
+  },
+  {
+   "tipo": "kpis",
+   "n": 3,
+   "label": "Die Aktie",
+   "items": [
+    [
+     "+6,46 %",
+     "am Montag",
+     "teal"
+    ],
+    [
+     "148,90 $",
+     "Schlusskurs",
+     "gold"
+    ],
+    [
+     "×1,6",
+     "Volumen vs. 10-Tage-Schnitt",
+     "gold"
+    ]
+   ],
+   "nota": "Quelle: TradingView; Volumen berechnet.\nDas sind Daten, keine Kauf- oder Verkaufssignale.",
+   "voz": "Drei. Das Volumen war 1,6-mal so hoch wie üblich."
+  },
+  {
+   "tipo": "fin",
+   "nombre": "Wall Street auf Deutsch",
+   "titular": "Jeden Morgen:\nDer Tagesbericht",
+   "cta": "Das ganze Video auf dem Kanal",
+   "pregunta": "Atomkraft für KI-Rechen-\nzentren: gute Idee?",
+   "voz": "Atomkraft für KI-Rechenzentren: gute Idee? Schreiben Sie es in die Kommentare. Das ganze Video finden Sie auf unserem Kanal. Keine Anlageberatung."
+  }
+ ]
+}

@@ -1,0 +1,75 @@
+{
+ "cabecera": "Wall Street über Nacht · 21. Dezember 2026",
+ "out": "short-bolsa-2026-12-21-GE.mp4",
+ "fuente": "Quellen: TradingView, aktiencheck,\nUnusual Whales, Motley Fool (21. Dezember 2026).",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "kicker": "Wall Street · Montag",
+   "fecha": "Mo., 21. Dezember 2026",
+   "indices": [
+    [
+     "General Motors",
+     "+7,44 %",
+     "91,43 $",
+     "teal"
+    ]
+   ],
+   "pregunta": "Neu im Nasdaq 100",
+   "foto": "GM",
+   "voz": "General Motors plus 7,4 Prozent an einem Tag."
+  },
+  {
+   "tipo": "cifra",
+   "n": 1,
+   "label": "Seit Montag",
+   "big": "Nasdaq 100",
+   "delta": "neues Mitglied",
+   "color": "gold",
+   "nota": "Laut aktiencheck und Unusual Whales;\nIndexfonds müssen die Aktie kaufen.",
+   "voz": "Eins. GM gehört seit Montag zum Nasdaq 100, laut aktiencheck und Unusual Whales."
+  },
+  {
+   "tipo": "cifra",
+   "n": 2,
+   "label": "Gewinnprognose 2027",
+   "big": "+20 %",
+   "delta": "Autobauer, laut Goldman Sachs",
+   "color": "teal",
+   "nota": "Studie über 23 Hersteller (laut aktiencheck).",
+   "voz": "Zwei. Goldman Sachs erwartet für 2027 rund 20 Prozent mehr Betriebsgewinn bei den Autobauern."
+  },
+  {
+   "tipo": "kpis",
+   "n": 3,
+   "label": "Die Branche",
+   "items": [
+    [
+     "+7,44 %",
+     "General Motors",
+     "teal"
+    ],
+    [
+     "+5,40 %",
+     "Ford",
+     "teal"
+    ],
+    [
+     "+7,67 %",
+     "Stellantis",
+     "teal"
+    ]
+   ],
+   "nota": "Quellen: TradingView; Stellantis: Motley Fool.",
+   "voz": "Drei. Auch Ford und Stellantis legten deutlich zu."
+  },
+  {
+   "tipo": "fin",
+   "nombre": "Wall Street auf Deutsch",
+   "titular": "Jeden Morgen:\nDer Tagesbericht",
+   "cta": "Das ganze Video auf dem Kanal",
+   "pregunta": "Welche Automarke\nfahren Sie?",
+   "voz": "Welche Automarke fahren Sie? Schreiben Sie es in die Kommentare. Das ganze Video finden Sie auf unserem Kanal. Keine Anlageberatung."
+  }
+ ]
+}
