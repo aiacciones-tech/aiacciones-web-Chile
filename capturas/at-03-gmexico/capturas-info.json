@@ -1,0 +1,25 @@
+{
+ "fuente": "TradingView (captura del gráfico, con su atribución visible)",
+ "capturas": [
+  {
+   "nombre": "diario-1a",
+   "url": "https://www.tradingview.com/chart/?symbol=BMV%3AGMEXICO%2FB&interval=D",
+   "fecha_utc": "2026-12-22T17:07:47+00:00"
+  },
+  {
+   "nombre": "semanal-5a",
+   "url": "https://www.tradingview.com/chart/?symbol=BMV%3AGMEXICO%2FB&interval=W",
+   "fecha_utc": "2026-12-22T17:08:11+00:00"
+  },
+  {
+   "nombre": "mensual-todo",
+   "url": "https://www.tradingview.com/chart/?symbol=BMV%3AGMEXICO%2FB&interval=M",
+   "fecha_utc": "2026-12-22T17:08:34+00:00"
+  },
+  {
+   "nombre": "diario-6m",
+   "url": "https://www.tradingview.com/chart/?symbol=BMV%3AGMEXICO%2FB&interval=D",
+   "fecha_utc": "2026-12-22T17:08:58+00:00"
+  }
+ ]
+}
