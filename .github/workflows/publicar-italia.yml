@@ -1,0 +1,87 @@
+# Publicación de un Short de AI Azioni Italia, lanzada por push a una rama publicar-it-<id> (funciona sin que el workflow esté en main).
+# voz de Luca → render (make_short_it.py o, con "plantilla": "dividendi", make_dividendi_it.py) → YouTube con la privacidad del JSON
+# (si ya hay un vídeo con el mismo título no se sube otro: se le pone esa privacidad) → Buffer (Facebook, Instagram, Threads, LinkedIn:
+# las redes aún sin conectar se saltan) → Telegram (si existe el secreto). Registros en la rama redes-italia: relanzar no repite.
+name: Publicar Short (Italia)
+concurrency: youtube-italia
+on:
+  push:
+    branches: ["publicar-it-*"]
+permissions:
+  contents: write
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    env:
+      YT_IT_CLIENT_ID: ${{ secrets.YT_IT_CLIENT_ID }}
+      YT_IT_CLIENT_SECRET: ${{ secrets.YT_IT_CLIENT_SECRET }}
+      YT_IT_REFRESH_TOKEN: ${{ secrets.YT_IT_REFRESH_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Id y duplicados
+        id: c
+        run: |
+          ID="${GITHUB_REF_NAME#publicar-it-}"
+          case "$ID" in *[!a-z0-9-]*|"") echo "id no válido"; exit 1;; esac
+          D="italia/shorts/$ID"; [ -f "$D/short.json" ] || { echo "No existe $D/short.json"; exit 1; }
+          echo "id=$ID" >> "$GITHUB_OUTPUT"; echo "d=$D" >> "$GITHUB_OUTPUT"
+          T=$(python3 -c "import json,sys,re;print(re.sub(r'\s*#Shorts','',json.load(open(sys.argv[1]))['youtube']['title']).strip())" "$D/short.json")
+          set +e; python3 italia/youtube/ya_subido.py "$T" "$D/short.json"; r=$?; set -e
+          if [ $r = 3 ]; then echo "dup=si" >> "$GITHUB_OUTPUT"; elif [ $r != 0 ]; then exit $r; fi
+      - name: Dependencias
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq fonts-inter > /dev/null || true
+          pip install -q -U edge-tts matplotlib numpy pillow imageio-ffmpeg
+      - name: Voz de Luca y render
+        env:
+          D: ${{ steps.c.outputs.d }}
+        run: |
+          python3 italia/shorts/voz_it.py "$D/short.json"
+          if [ "$(python3 -c "import json,sys;print(json.load(open(sys.argv[1])).get('plantilla',''))" "$D/short.json")" = dividendi ]; then
+            python3 italia/shorts/make_dividendi_it.py "$D/short.json"
+          else
+            python3 italia/shorts/make_short_it.py "$D/short.json"
+          fi
+      - name: YouTube
+        env:
+          D: ${{ steps.c.outputs.d }}
+          DUP: ${{ steps.c.outputs.dup }}
+        run: |
+          if [ "$DUP" = si ]; then python3 italia/youtube/hacer_publico.py "$D/short.json"
+          else python3 italia/youtube/subir_short.py "$D/short.json"; fi
+          cat "$D/youtube.json"
+      - name: Redes (Buffer) y Telegram
+        env:
+          ID: ${{ steps.c.outputs.id }}
+          D: ${{ steps.c.outputs.d }}
+          BUFFER_IT_TOKEN: ${{ secrets.BUFFER_IT_TOKEN }}
+          BUFFER_IT_TOKEN2: ${{ secrets.BUFFER_IT_TOKEN2 }}
+          BUFFER_CANAL_FACEBOOK_IT: ${{ vars.BUFFER_CANAL_FACEBOOK_IT }}
+          BUFFER_CANAL_INSTAGRAM_IT: ${{ vars.BUFFER_CANAL_INSTAGRAM_IT }}
+          BUFFER_CANAL_THREADS_IT: ${{ vars.BUFFER_CANAL_THREADS_IT }}
+          BUFFER_CANAL_LINKEDIN_IT: ${{ vars.BUFFER_CANAL_LINKEDIN_IT }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_IT_BOT_TOKEN }}
+          TELEGRAM_CHANNEL: ${{ vars.TELEGRAM_CHANNEL_IT || '@aiazioniitalia' }}
+        run: |
+          if [ "$(python3 -c "import json,sys;print(json.load(open(sys.argv[1]))['privacy'])" "$D/youtube.json")" != public ]; then
+            echo "El vídeo no es público: no se anuncia en redes."; exit 0; fi
+          git config --global user.name "aiacciones-bot"; git config --global user.email "aiacciones-bot@users.noreply.github.com"
+          if git fetch -q --depth=1 origin redes-italia; then git worktree add -q -B redes-italia _redes FETCH_HEAD
+          else git worktree add -q --orphan -b redes-italia _redes; fi
+          mkdir -p "_redes/$D"
+          cp "$D/short.mp4" "_redes/$D/video.mp4"; cp "$D/youtube.json" "_redes/$D/"
+          python3 italia/buffer/textos_short.py "$D/short.json" "_redes/$D"
+          (cd _redes && git add "$D" && { git diff --cached --quiet || { git commit -qm "Reel de Italia $ID"; git push -q origin redes-italia; }; })
+          if [ -n "$BUFFER_IT_TOKEN" ]; then
+            (cd _redes && BUFFER_COMMIT=$(git rev-parse HEAD) python3 ../italia/buffer/buffer_it.py publicar "$D") || FALLO=1
+          else echo "Sin BUFFER_IT_TOKEN: no se publica en redes."; fi
+          if [ -n "$TELEGRAM_BOT_TOKEN" ]; then
+            python3 italia/telegram/telegram_it.py texto "$D/short.json" "_redes/$D"
+            python3 italia/telegram/telegram_it.py publicar "_redes/$D" || FALLO=1
+          else echo "Sin TELEGRAM_IT_BOT_TOKEN: no se publica en Telegram."; fi
+          cd _redes; git add "$D"
+          if ! git diff --cached --quiet; then
+            git commit -qm "Registros de redes Italia $ID"
+            for i in 1 2 3; do git pull -q --rebase origin redes-italia && git push -q origin redes-italia && break; sleep 5; done
+          fi
+          [ -z "$FALLO" ]
