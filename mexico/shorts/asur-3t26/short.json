@@ -1,0 +1,44 @@
+{
+  "empresa": "ASUR",
+  "periodo": "3T26",
+  "foto": "ASUR",
+  "out": "short.mp4",
+  "voz": "es-MX-JorgeNeural",
+  "rate": "+5%",
+  "fuente": "Fuente: reporte 3T26 de ASUR (22-oct-2026),\nvía Stock Analysis (PR Newswire) y The Rio Times. Cifras en pesos.",
+  "escenas": [
+    {"tipo": "gancho", "kicker": "Bolsa Mexicana · ASUR",
+     "big": "-4.6%", "color": "rojo", "big_label": "pasajeros en México vs. 3T25",
+     "titulo": "Menos pasajeros\nen sus aeropuertos…", "pregunta": "¿Y aun así gana más?",
+     "voz": "Menos 4.6 por ciento. Tantos pasajeros perdió ASUR en México. ¿Y aun así gana más? Soy Mateo, presentador con IA, y te lo explico."},
+    {"tipo": "cifra", "n": 1, "label": "Pasajeros totales", "big": "-1.2%", "delta": "México -4.6%: 9.08 M", "color": "rojo",
+     "nota": "Todos sus aeropuertos, en México y otros países.",
+     "voz": "Uno. Sus pasajeros totales bajaron 1.2 por ciento, arrastrados por México."},
+    {"tipo": "cifra", "n": 2, "label": "Ingresos totales", "big": "$10,420 M", "delta": "+18.9% vs. 3T25", "color": "verde",
+     "nota": "Millones de pesos. Incluye ingresos por construcción.",
+     "voz": "Dos. Aun así, sus ingresos totales subieron 18.9 por ciento, a 10 mil 420 millones de pesos."},
+    {"tipo": "cifra", "n": 3, "label": "EBITDA", "big": "$4,719 M", "delta": "+1.7% · margen ajustado 60.3%", "color": "oro",
+     "nota": "Margen ajustado de 66.7% en el 3T25.",
+     "voz": "Tres. Su flujo operativo creció apenas 1.7 por ciento, y el margen ajustado bajó a 60.3 por ciento."},
+    {"tipo": "cifra", "n": 4, "label": "Utilidad neta mayoritaria", "big": "$2,159 M", "delta": "+2.1% vs. 3T25", "color": "verde",
+     "nota": "Millones de pesos.",
+     "voz": "Cuatro. Su utilidad neta fue de 2 mil 159 millones, 2.1 por ciento más."},
+    {"tipo": "fin", "nombre": "ASUR · 3T26", "titular": "Menos pasajeros,\nutilidad casi plana.", "cta": "Suscríbete: más acciones BMV",
+     "voz": "Son datos, no recomendación. AI Acciones México no tiene posiciones en las empresas analizadas. Suscríbete para ver más acciones de la Bolsa Mexicana."}
+  ],
+  "youtube": {
+    "privacy": "public",
+    "title": "ASUR pierde 4.6% de pasajeros en México… y aun así gana más | 3T26 #Shorts",
+    "description": "Grupo Aeroportuario del Sureste (ASUR) en el tercer trimestre de 2026, en 4 cifras:\n• Pasajeros totales: -1.2% (México: 9.08 millones, -4.6%).\n• Ingresos totales: 10,420 millones de pesos (+18.9%; incluyen ingresos por construcción).\n• EBITDA: 4,719 millones de pesos (+1.7%); margen ajustado de 60.3% (66.7% en el 3T25).\n• Utilidad neta mayoritaria: 2,159 millones de pesos (+2.1%).\n\nFuente: reporte del 3T26 de ASUR (22 de octubre de 2026), vía Stock Analysis (PR Newswire) y The Rio Times.\n\nFoto: Aeropuerto Internacional de Cancún. «Cancún International Airport 2024a.jpg», Antony-22, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Canc%C3%BAn_International_Airport_2024a.jpg (recortada y oscurecida).\n\nHerramientas que usamos para seguir la Bolsa (enlace de afiliado: si te suscribes, el canal puede recibir una comisión sin costo extra para ti): https://aiacciones.es/mexico/?utm_source=youtube&utm_medium=descripcion&utm_campaign=herramientas\n\nPresenta Mateo, el presentador virtual de AI Acciones México: es una inteligencia artificial; su voz es sintética y el análisis se revisa con las fuentes oficiales.\n\nSon datos, no recomendación. AI Acciones México no tiene posiciones en las empresas analizadas. Invertir conlleva riesgo.\n\n#ASUR #Aeropuertos #Cancun #BolsaMexicana #BMV #Shorts",
+    "tags": ["ASUR", "ASURB", "Grupo Aeroportuario del Sureste", "aeropuerto de Cancún", "resultados 3T26", "Bolsa Mexicana de Valores", "BMV", "AI Acciones México"]
+  },
+  "redes": {
+    "facebook": "ASUR perdió 4.6% de pasajeros en México… y aun así ganó más ✈️\n\n• Pasajeros totales: -1.2%\n• Ingresos: $10,420 M (+18.9%)\n• EBITDA: $4,719 M (+1.7%)\n• Utilidad neta: $2,159 M (+2.1%)\n\nMás acciones de la Bolsa Mexicana en YouTube 👉 https://www.youtube.com/@aiaccionesmexico\n\nPresenta Mateo, presentador virtual con IA (voz sintética). Son datos, no recomendación.\nFoto: Antony-22, CC BY-SA 4.0 (Wikimedia Commons).\n\n#ASUR #Cancun #BolsaMexicana #BMV",
+    "instagram": "ASUR perdió 4.6% de pasajeros en México… y aun así ganó más ✈️\n\n• Pasajeros totales: -1.2%\n• Ingresos: $10,420 M (+18.9%)\n• EBITDA: $4,719 M (+1.7%)\n• Utilidad neta: $2,159 M (+2.1%)\n\nMás acciones de la Bolsa Mexicana en YouTube: @aiaccionesmexico (enlace en el perfil)\n\nPresenta Mateo, presentador virtual con IA (voz sintética). Son datos, no recomendación.\nFoto: Antony-22, CC BY-SA 4.0 (Wikimedia Commons).\n\n#ASUR #Cancun #Aeropuertos #BolsaMexicana #BMV",
+    "threads": "ASUR perdió 4.6% de pasajeros en México… y aun así ganó más ✈️\n\n• Pasajeros totales: -1.2%\n• Ingresos: $10,420 M (+18.9%)\n• EBITDA: $4,719 M (+1.7%)\n• Utilidad neta: $2,159 M (+2.1%)\n\nMás acciones de la BMV en YouTube: @aiaccionesmexico\n\nPresenta Mateo, presentador con IA (voz sintética). Son datos, no recomendación. Foto: Antony-22, CC BY-SA 4.0."
+  },
+  "verificacion": {
+    "fuentes": ["https://stockanalysis.com/news/pr/261793-asur-announces-3q26-results/", "https://www.riotimesonline.com/asur-q3-results-cancun-traffic-2026/"],
+    "fuera": ["Cancún -8.8% (solo Rio Times)", "Tráfico internacional México -11.8% y Colombia +5.2% (solo el comunicado)"]
+  }
+}
