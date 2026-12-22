@@ -72,3 +72,6 @@ Publicar sin estar en `main`: push a `corso-it-<id>` (`corso-italia.yml`): largo
 Si falla la lista o la miniatura: push a `corso-repaso-it-<id>` (no sube vídeos). Las miniaturas propias necesitan el canal verificado.
 Facebook y LinkedIn (Daniel, 22-dic-2026: también el curso; LinkedIn usa el texto de `redes.facebook` si no hay `redes.linkedin`): con el largo ya publicado, cambiar `{largo}` por su enlace en `short.json`, incluido
 `redes.facebook`, y push a `publicar-it-<id>`: no vuelve a subir el Short a YouTube y publica el Reel.
+Telegram (Daniel, 22-dic-2026): desde la lección 2 sale con ese mismo push a `publicar-it-<id>`, que declara `environment: italia` (ahí está el secreto).
+Cada lección lleva `redes.telegram` propio, con `{largo}` (se cambia a mano igual que en `redes.facebook`) y `{youtube}` (Short, lo pone el script): sin él
+usaría el texto de Instagram («link in bio»). `corso-` y `corso-repaso-italia.yml` solo tocan YouTube y no necesitan el entorno. La lección 1 no se manda.
