@@ -33,3 +33,9 @@ los workflows se lanzan con push a `claude/**`).
    la lista «Bolsa explicada fácil» (PLDcNIivt5_mQ). `reemplazar` borra la versión programada (si sigue privada) y sube la nueva; `lista` repara la lista.
 5. Domingo 10:06: `publicar.txt` = `redes` → comentario, Facebook (enlace), Threads, Telegram y Reel del Short en Facebook e Instagram. Registros en `redes-mexico`.
    Marca el capítulo como publicado en `plan-mexico.json`. Si es el 10, avisa a Daniel: «Publicado el último capítulo de la serie» con los enlaces.
+
+## Cambio del 22-dic-2026 (decisión de Daniel)
+Desde el 3-ene-2027 «Bolsa explicada fácil» pasa a ser un curso de 20 lecciones que produce otro hilo. Aquí solo queda el **capítulo 3
+(27-dic-2026), solo sobre tendencia y directrices** (el volumen va en otra lección del curso; cuenta como lección 12). En su cierre no se anuncia
+el capítulo 4. Los capítulos 4-10 de `plan-mexico.json` están en estado `sustituido`: **no se preparan ni se publican**. Tras las redes del
+27-dic se borran las tareas programadas del sábado y del domingo de esta serie.

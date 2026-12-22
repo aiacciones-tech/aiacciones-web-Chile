@@ -16,7 +16,8 @@
    "short": "lDnmntN37FE",
    "ultima_vela": "2026-12-11",
    "publicada": "2026-12-13",
-   "telegram": "https://t.me/aiaccionesmexico/11"
+   "telegram": "https://t.me/aiaccionesmexico/11",
+   "leccion_curso": 9
   },
   {
    "n": 2,
@@ -29,16 +30,18 @@
    "publicada": "2026-12-20",
    "youtube": "qgHifk_ZhRc",
    "short": "JEqwWk04hVA",
-   "telegram": "https://t.me/aiaccionesmexico/18"
+   "telegram": "https://t.me/aiaccionesmexico/18",
+   "leccion_curso": 13
   },
   {
    "n": 3,
    "fecha": "2026-12-27",
    "tipo": "tecnico",
-   "tema": "Tendencias, directrices y volumen",
-   "contenido": "Máximos y mínimos crecientes, directriz alcista 2025-2026, canales, cuándo se rompen y qué confirma el volumen",
+   "tema": "Tendencias y directrices",
+   "contenido": "Solo tendencia y directrices (el volumen va en otra lección del curso). Cuenta como lección 12 del curso. En el cierre NO anunciar el capítulo 4: decir que el próximo domingo sigue la serie.",
    "base": "at-03-gmexico",
-   "estado": "pendiente"
+   "estado": "pendiente",
+   "leccion_curso": 12
   },
   {
    "n": 4,
@@ -47,7 +50,8 @@
    "tema": "Ingresos y márgenes",
    "contenido": "Margen bruto, EBITDA y neto; cuánto queda de cada dólar vendido y la sensibilidad al precio del cobre",
    "base": "fu-04-gmexico",
-   "estado": "pendiente"
+   "estado": "sustituido",
+   "nota": "Sustituido por el curso de 20 lecciones (decisión de Daniel, 22-dic-2026); lo produce otro hilo."
   },
   {
    "n": 5,
@@ -56,7 +60,8 @@
    "tema": "Medias móviles",
    "contenido": "Medias de 50 y 200 sesiones, cruce dorado y de la muerte, distancia del precio a la media, fallos en lateral",
    "base": "at-05-gmexico",
-   "estado": "pendiente"
+   "estado": "sustituido",
+   "nota": "Sustituido por el curso de 20 lecciones (decisión de Daniel, 22-dic-2026); lo produce otro hilo."
   },
   {
    "n": 6,
@@ -65,7 +70,8 @@
    "tema": "Deuda y apalancamiento",
    "contenido": "Deuda total, caja, deuda neta, deuda neta/EBITDA y cobertura de intereses",
    "base": "fu-06-gmexico",
-   "estado": "pendiente"
+   "estado": "sustituido",
+   "nota": "Sustituido por el curso de 20 lecciones (decisión de Daniel, 22-dic-2026); lo produce otro hilo."
   },
   {
    "n": 7,
@@ -74,7 +80,8 @@
    "tema": "El RSI",
    "contenido": "RSI de 14 sesiones: 70 y 30, por qué sobrecompra no es señal, divergencias",
    "base": "at-07-gmexico",
-   "estado": "pendiente"
+   "estado": "sustituido",
+   "nota": "Sustituido por el curso de 20 lecciones (decisión de Daniel, 22-dic-2026); lo produce otro hilo."
   },
   {
    "n": 8,
@@ -83,7 +90,8 @@
    "tema": "Múltiplos: P/U y EV/EBITDA",
    "contenido": "Qué mide cada múltiplo, utilidad por acción, valor de empresa, comparación con su propia historia y con el sector (datos de Stock Analysis)",
    "base": "fu-08-gmexico",
-   "estado": "pendiente"
+   "estado": "sustituido",
+   "nota": "Sustituido por el curso de 20 lecciones (decisión de Daniel, 22-dic-2026); lo produce otro hilo."
   },
   {
    "n": 9,
@@ -92,7 +100,8 @@
    "tema": "MACD y estocástico",
    "contenido": "MACD (12, 26, 9) e histograma; estocástico (14, 3, 3); osciladores de impulso y sus trampas",
    "base": "at-09-gmexico",
-   "estado": "pendiente"
+   "estado": "sustituido",
+   "nota": "Sustituido por el curso de 20 lecciones (decisión de Daniel, 22-dic-2026); lo produce otro hilo."
   },
   {
    "n": 10,
@@ -101,9 +110,11 @@
    "tema": "Dividendos y flujo de caja",
    "contenido": "Rentabilidad por dividendo, payout, flujo de caja libre (de dónde sale el dividendo) y repaso de la serie",
    "base": "fu-10-gmexico",
-   "estado": "pendiente",
-   "ultimo": true
+   "estado": "sustituido",
+   "ultimo": true,
+   "nota": "Sustituido por el curso de 20 lecciones (decisión de Daniel, 22-dic-2026); lo produce otro hilo."
   }
  ],
- "lista": "https://www.youtube.com/playlist?list=PLDcNIivt5_mQ"
+ "lista": "https://www.youtube.com/playlist?list=PLDcNIivt5_mQ",
+ "nota_curso": "22-dic-2026: Daniel integró en «Bolsa explicada fácil» un curso de 20 lecciones desde el 3-ene-2027 (otro hilo lo produce). Esta serie solo prepara el capítulo 3 (27-dic); los capítulos 4-10 no se preparan."
 }
