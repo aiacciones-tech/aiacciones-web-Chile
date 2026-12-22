@@ -20,7 +20,7 @@ jobs:
           pip install -q playwright && python3 -m playwright install --with-deps chromium > /dev/null
           R="https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
           git clone -q --depth 1 -b voz-mexico-educativo "$R" /tmp/out
-          for j in $(git diff --name-only HEAD~1 HEAD -- 'mexico/educativo/capturas/*.json'); do
+          for j in $(git diff --name-only --diff-filter=AM HEAD~1 HEAD -- 'mexico/educativo/capturas/*.json'); do
             n=$(basename "$j" .json); case "$n" in *[!A-Za-z0-9_-]*) echo "nombre no válido"; exit 1;; esac
             python3 mexico/educativo/captura_tv.py "$j" /tmp/out/capturas/$n
           done

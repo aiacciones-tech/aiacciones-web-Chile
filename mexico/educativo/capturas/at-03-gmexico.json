@@ -1,6 +1,37 @@
-{"capturas": [
- {"nombre": "diario-1a", "pagina": "chart", "simbolo": "BMV:GMEXICO/B", "intervalo": "D", "rango_boton": "1Y", "espera": 15},
- {"nombre": "semanal-5a", "pagina": "chart", "simbolo": "BMV:GMEXICO/B", "intervalo": "W", "rango_boton": "5Y", "espera": 15},
- {"nombre": "mensual-todo", "pagina": "chart", "simbolo": "BMV:GMEXICO/B", "intervalo": "M", "rango_boton": "All", "espera": 15},
- {"nombre": "diario-6m", "pagina": "chart", "simbolo": "BMV:GMEXICO/B", "intervalo": "D", "rango_boton": "6M", "espera": 15}
-]}
+{
+ "capturas": [
+  {
+   "nombre": "diario-1a",
+   "pagina": "chart",
+   "simbolo": "BMV:GMEXICO/B",
+   "intervalo": "D",
+   "rango_boton": "1Y",
+   "espera": 15
+  },
+  {
+   "nombre": "semanal-5a",
+   "pagina": "chart",
+   "simbolo": "BMV:GMEXICO/B",
+   "intervalo": "W",
+   "rango_boton": "5Y",
+   "espera": 15
+  },
+  {
+   "nombre": "mensual-todo",
+   "pagina": "chart",
+   "simbolo": "BMV:GMEXICO/B",
+   "intervalo": "M",
+   "rango_boton": "All",
+   "espera": 15
+  },
+  {
+   "nombre": "diario-6m",
+   "pagina": "chart",
+   "simbolo": "BMV:GMEXICO/B",
+   "intervalo": "D",
+   "rango_boton": "6M",
+   "espera": 15
+  }
+ ],
+ "nota": "capítulo 3: tendencia y directrices"
+}
