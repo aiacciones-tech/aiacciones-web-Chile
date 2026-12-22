@@ -5,8 +5,8 @@ el contenido del canal (vídeos, títulos, descripciones, redes), en italiano na
 Este canal solo toca `italia/`, sus workflows `*-italia.yml` y sus secretos `*_IT_*`. Fusionar en `main` necesita el visto bueno
 explícito de Daniel en el hilo.
 
-Estado (21-dic-2026): fase 0, montaje. Nombre, handle, presentador y horario pendientes de confirmar por Daniel (propuesta: AI Azioni
-Italia, @aiazioniitalia, Luca con `it-IT-DiegoNeural` +5 %, L-V 18:30-19:30 Milán). Cuentas y secretos aún sin crear.
+Estado (22-dic-2026): fase 0, montaje. Presentador decidido por Daniel (22-dic-2026): **Luca**, voz `it-IT-DiegoNeural` +5 % (no Giulia/Isabella).
+Nombre, handle y horario pendientes de confirmar (propuesta: AI Azioni Italia, @aiazioniitalia, L-V 18:30-19:30 Milán). Cuentas y secretos aún sin crear.
 
 ## Piezas
 
