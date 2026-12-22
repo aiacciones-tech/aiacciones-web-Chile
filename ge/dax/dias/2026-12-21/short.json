@@ -1,0 +1,33 @@
+{
+ "fecha": "2026-12-21",
+ "cabecera": "DAX am Abend · 21. Dezember 2026",
+ "out": "dax-2026-12-21-GE.mp4",
+ "fuente": "Quellen: TradingView (Xetra-Schlusskurse), dpa-AFX\nüber ariva.de (21. Dezember 2026).",
+ "titulo_yt": "MTU Aktie +7,0 %: Erholung nach Melrose-Schock – DAX +1,3 % Weihnachtsrally",
+ "resumen": "Die MTU Aktie erholt sich am Montag, 21. Dezember, um 6,95 % und führt den DAX an, nach dem Minus vom Freitag wegen eines möglichen Einstiegs in den Übernahmekampf um Melrose. Der DAX schließt 1,26 % höher bei 25.786,97 Punkten; laut dpa-AFX läuft die Weihnachtsrally.",
+ "claves": ["MTU +6,95 %: Erholung nach dem Kursrutsch vom Freitag (dpa-AFX)",
+            "Daimler Truck +5,29 %: Neuregelung von Abgasvorschriften in den USA positiv gewertet (dpa-AFX)",
+            "Autowerte und Industriegüter gesucht, geringe Umsätze vor dem Jahresende (dpa-AFX)",
+            "DAX 2,8 % über der 200-Tage-Linie, 4,5 % unter dem Rekordhoch (berechnet)"],
+ "tags": ["MTU Aktie", "MTU Aero Engines", "Daimler Truck", "Weihnachtsrally", "Melrose"],
+ "escenas": [
+  {"tipo": "titulo", "kicker": "DAX · Handelstag vom", "fecha": "Mo., 21. Dezember 2026",
+   "indices": [["DAX", "+1,26 %", "25.786,97", "teal"]], "foto": "MTX",
+   "pregunta": "Weihnachtsrally",
+   "voz": "DAX, Montag, 21. Dezember. Die Weihnachtsrally läuft. Drei Punkte."},
+  {"tipo": "cifra", "n": 1, "label": "Das Wichtigste", "big": "+1,26 %", "delta": "DAX schließt bei 25.787 Punkten", "color": "teal",
+   "nota": "Autos und Industriegüter gesucht,\ngeringe Umsätze (dpa-AFX).",
+   "voz": "Eins. Der DAX steigt um 1,3 Prozent auf 25.787 Punkte. Laut dpa-AFX sind vor allem Autowerte und Industriegüter gesucht. Die Umsätze sind vor dem Jahresende gering."},
+  {"tipo": "cifra", "n": 2, "label": "Gewinner und Verlierer", "big": "+6,95 %", "delta": "MTU Aero Engines vorn", "color": "teal",
+   "barras": [["MTU", 6.95], ["Daimler Truck", 5.29], ["Brenntag", -1.43], ["Vonovia", -1.94]],
+   "nota": "MTU: Erholung nach Freitag.\nDaimler Truck: US-Abgasregeln\n(dpa-AFX).",
+   "voz": "Zwei. MTU erholt sich um 7 Prozent, nach dem Minus vom Freitag wegen Melrose. Daimler Truck gewinnt 5,3 Prozent: Neue Abgasregeln in den USA werden positiv gewertet."},
+  {"tipo": "kpis", "n": 3, "label": "Charttechnik DAX",
+   "items": [["54", "RSI 14", "blue"], ["+2,8 %", "über der 200-Tage-Linie (berechnet)", "teal"], ["−4,5 %", "unter dem Rekordhoch vom 12. November", "neg"]],
+   "nota": "Das sind Daten, keine Kauf- oder Verkaufssignale.",
+   "voz": "Drei. Der DAX liegt 2,8 Prozent über seiner 200-Tage-Linie und 4,5 Prozent unter dem Rekordhoch."},
+  {"tipo": "fin", "nombre": "Wall Street auf Deutsch", "titular": "Morgen früh:\nWall Street", "cta": "Tagesbericht vor Börsenstart",
+   "pregunta": "Haben Sie MTU\nim Depot?",
+   "voz": "Haben Sie MTU im Depot? Schreiben Sie es in die Kommentare. Den Tagesbericht gibt es morgen früh. Keine Anlageberatung."}
+ ]
+}

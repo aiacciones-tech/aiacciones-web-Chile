@@ -7,7 +7,7 @@ NOMBRES = {"ACS": "ACS", "ACX": "Acerinox", "AENA": "Aena", "AMS": "Amadeus", "A
            "ENG": "Enagás", "FDR": "Fluidra", "FER": "Ferrovial", "GRF": "Grifols", "IAG": "IAG", "IBE": "Iberdrola",
            "IDR": "Indra", "ITX": "Inditex", "LOG": "Logista", "MAP": "Mapfre", "MRL": "Merlin", "MTS": "ArcelorMittal",
            "NTGY": "Naturgy", "PUIG": "Puig", "RED": "Redeia", "REP": "Repsol", "ROVI": "Rovi", "SAB": "Sabadell",
-           "SAN": "Santander", "SCYR": "Sacyr", "SLR": "Solaria", "TEF": "Telefónica", "UNI": "Unicaja"}
+           "SAN": "Santander", "SCYR": "Sacyr", "SLR": "Solaria", "TEF": "Telefónica", "TRE": "Técnicas Reunidas", "UNI": "Unicaja"}
 MESES = ["ene", "feb", "mar", "abr", "may", "jun", "jul", "ago", "sep", "oct", "nov", "dic"]
 
 

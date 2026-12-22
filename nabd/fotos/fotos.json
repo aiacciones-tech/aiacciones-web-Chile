@@ -262,5 +262,21 @@
   "licencia": "CC BY 4.0",
   "pagina": "https://commons.wikimedia.org/wiki/File:An_Olive_Garden_restaurant_in_California,_Maryland.jpg",
   "y": 0.5
+ },
+ "GM": {
+  "archivo": "img/gm.jpg",
+  "titulo": "File:Renaissance Center, Detroit, Michigan from S 2014-12-07.jpg",
+  "autor": "Crisco 1492",
+  "licencia": "Public domain",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Renaissance_Center,_Detroit,_Michigan_from_S_2014-12-07.jpg",
+  "y": 0.45
+ },
+ "VST": {
+  "archivo": "img/vst.jpg",
+  "titulo": "File:Comanche Peak Nuclear Power Plant August 2017 (cropped).jpg",
+  "autor": "Michael Barera",
+  "licencia": "CC BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Comanche_Peak_Nuclear_Power_Plant_August_2017_(cropped).jpg",
+  "y": 0.55
  }
 }

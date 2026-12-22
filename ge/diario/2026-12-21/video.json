@@ -1,0 +1,171 @@
+{
+ "fecha": "2026-12-21",
+ "titular": "General Motors +7,4 %, S&P 500 vierter Gewinntag",
+ "nombres": {
+  "GM": "General Motors",
+  "VST": "Vistra",
+  "ANT": "Anthropic",
+  "GOOGL": "Alphabet",
+  "HAS": "Hasbro"
+ },
+ "ticker": [
+  "S&P 500 +0,66 %, Nasdaq 100 +0,26 %, Dow +0,45 %",
+  "General Motors +7,44 %: neu im Nasdaq 100",
+  "Vistra +6,46 %: Atomstrom für Amazon",
+  "Anthropic −4,24 % nach Rekordwoche",
+  "US-Rendite 10 Jahre wieder über 5 %",
+  "Hasbro −6,50 % nach Abstufung"
+ ],
+ "voz": {
+  "s_gancho": "General Motors plus 7,4 Prozent, Vistra plus 6,5 Prozent dank Atomstrom für Amazon, und Anthropic fällt. Was hinter dem vierten Gewinntag steckt, in fünf Minuten.",
+  "s_title": "Willkommen zum Tagesbericht von Wall Street auf Deutsch, Sitzung vom Montag, 21. Dezember. Das Fazit: Der S&P 500 stieg den vierten Tag in Folge, angeführt von Autowerten und großen Technologiekonzernen, doch die Anleiherenditen kletterten wieder über 5 Prozent.",
+  "s_indices": "Der S&P 500 gewann 0,66 Prozent auf 7.349,16 Punkte. Der Nasdaq 100 legte 0,26 Prozent zu, der Dow Jones 0,45 Prozent und der Russell 2000 0,32 Prozent. Im S&P 500 standen 301 Gewinnern 196 Verlierer gegenüber.",
+  "s_grandes": "Alphabet stieg um 2,7 Prozent, Broadcom um 2,2 Prozent, Amazon um 2 Prozent. Im Dow trugen Caterpillar, Alphabet und Microsoft zusammen rund 146 Punkte bei, berechnet. Amgen und Home Depot bremsten.",
+  "s_news": "Was bewegte den Markt? Eine einzelne Meldung gab es nicht. Laut Eurasia Business News blieben die Gewinne begrenzt, weil die Sorgen um die KI-Entwicklung anhalten. Der Konjunkturindex des Conference Board fiel im November um 0,5 Prozent, erwartet war nur ein Minus von 0,1 Prozent, berichtete Zacks auf Yahoo Finance. Basiskonsumgüter verloren laut Unusual Whales 2,1 Prozent, darunter Target und Clorox mit mehr als 4 Prozent.",
+  "s_sectores": "Bei unseren sechs Sektoren führte Energie mit plus 0,83 Prozent, vor der Industrie mit plus 0,46 Prozent. Am Ende lag der zyklische Konsum mit minus 0,11 Prozent, Gesundheit trat auf der Stelle.",
+  "s_macro": "Die Rendite der 10-jährigen US-Staatsanleihe stieg um 3 Basispunkte auf 5,02 Prozent. Laut Eurasia Business News lag sie damit erstmals seit dem 8. Dezember wieder über 5 Prozent. WTI stieg auf 81,82 Dollar, Gold fiel um 1,1 Prozent, der VIX auf 16,99. Für Anleger im Euroraum: Der Euro gab leicht nach, deshalb gewann der S&P 500 in Euro gerechnet 0,75 Prozent, berechnet. Der DAX hatte 1,26 Prozent zugelegt.",
+  "s_tech_spx": "Charttechnik: Der S&P 500 liegt 1,8 Prozent über seiner 20-Tage-Linie, aber noch 0,45 Prozent unter der 200-Tage-Linie bei 7.382 Punkten. Der RSI steht bei 54, im neutralen Bereich.",
+  "s_esc_spx": "Positiv wäre ein Schluss über dem Montagshoch bei 7.367 Punkten, die nächste Marke wäre die 50-Tage-Linie bei 7.430. Unter der 20-Tage-Linie bei 7.216 käme das Tief vom 16. Dezember in den Blick. Das sind Bedingungen, keine Prognosen.",
+  "s_tech_ndx": "Der Nasdaq 100 liegt 4,2 Prozent über seiner 20-Tage-Linie und knapp über der 50-Tage-Linie, aber 1,3 Prozent unter der 200-Tage-Linie. Der RSI steht bei 56.",
+  "s_esc_ndx": "Für den Nasdaq 100 wäre ein Schluss über dem Montagshoch bei 28.039 Punkten positiv. Unter der 50-Tage-Linie bei 27.810 würde sich das Bild eintrüben.",
+  "s_agenda": "New York öffnet heute um 15:30 Uhr unserer Zeit. Um 16:00 Uhr deutscher Zeit kommt das Verbrauchervertrauen des Conference Board, vorher legt Paychex Zahlen vor. Am Mittwoch folgen das Wachstum im dritten Quartal und die PCE-Inflation, am Donnerstag schließt die Börse früher.",
+  "s_fin": "Unser Fazit: Die Erholung geht weiter, doch steigende Renditen und die Sorge um die KI bremsen. Folgen Sie uns kostenlos auf Telegram, der Link steht in der Beschreibung. Keine Anlageberatung. Text, Stimme und Grafiken sind mit KI erstellt. Bis morgen."
+ },
+ "indices": {
+  "titulo": "S&P 500 +0,66 %, Nasdaq 100 +0,26 %, Dow +0,45 %"
+ },
+ "grandes": {
+  "titulo": "Alphabet +2,7 %, Broadcom +2,2 % · Caterpillar trägt den Dow"
+ },
+ "noticias": {
+  "titulo": "Vierter Gewinntag mit Bremsspuren",
+  "fuente": "Quellen: Eurasia Business News, Yahoo Finance (Zacks), Unusual Whales (21. Dezember 2026).",
+  "items": [
+   [
+    "Markt",
+    "Gewinne begrenzt durch KI-Sorgen (Eurasia Business News)"
+   ],
+   [
+    "Konjunktur",
+    "Frühindikatoren November −0,5 % (erwartet −0,1 %)"
+   ],
+   [
+    "Zinsen",
+    "US-Rendite 10 Jahre wieder über 5 %"
+   ],
+   [
+    "Konsum",
+    "Basiskonsumgüter −2,1 %: Target, Clorox"
+   ]
+  ]
+ },
+ "sectores": {
+  "titulo": "Energie +0,8 % vorn · Konsum leicht im Minus",
+  "items": [
+   [
+    "Vorn",
+    "Energie +0,83 %; Industrie +0,46 %; Technologie +0,19 %",
+    "teal"
+   ],
+   [
+    "Hinten",
+    "Zyklischer Konsum −0,11 %; Gesundheit +0,01 %; Finanzen +0,07 %",
+    "neg"
+   ]
+  ]
+ },
+ "acciones": [
+  {
+   "ticker": "GM",
+   "noticia": "Seit Montag im Nasdaq 100 (aktiencheck, Unusual Whales); Goldman Sachs erwartet 2027 +20 % Betriebsgewinn der Autobauer.",
+   "lectura": "Ford +5,4 %, Stellantis +7,7 % (Motley Fool).",
+   "fuente": "Kurs und Volumen: TradingView. Meldung: aktiencheck, Unusual Whales, Motley Fool (21. Dezember 2026). Euro berechnet.",
+   "voz": "Die erste Aktie: General Motors. Plus 7,44 Prozent auf 91,43 Dollar, umgerechnet rund 86 Euro. Laut aktiencheck und Unusual Whales gehört GM seit Montag zum Nasdaq 100, Indexfonds müssen also kaufen. Auch Ford und Stellantis stiegen kräftig."
+  },
+  {
+   "ticker": "VST",
+   "noticia": "20-Jahres-Vertrag: 1.872 Megawatt Atomstrom für Amazon (Pflichtmitteilung, laut GuruFocus).",
+   "lectura": "Volumen 1,6-mal so hoch wie üblich.",
+   "fuente": "Kurs und Volumen: TradingView. Meldung: GuruFocus, aktiencheck (21. Dezember 2026).",
+   "voz": "Vistra gewann 6,46 Prozent. Laut GuruFocus liefert der Stromkonzern Amazon 20 Jahre lang Atomstrom mit 1.872 Megawatt. Dazu prüfen beide kleine Reaktoren in Pennsylvania."
+  },
+  {
+   "ticker": "ANT",
+   "noticia": "Am Vormittag fast −10 % nach +13 % am Freitag (Eurasia Business News).",
+   "lectura": "Börsenwert wieder unter 2 Billionen $.",
+   "fuente": "Kurs und Volumen: TradingView. Meldung: Eurasia Business News (21. Dezember 2026).",
+   "voz": "Anthropic fiel nach der Rekordwoche um 4,24 Prozent auf 148,50 Dollar. Laut Eurasia Business News lag die Aktie am Vormittag sogar fast 10 Prozent im Minus. Der Börsenwert liegt wieder knapp unter 2 Billionen Dollar."
+  },
+  {
+   "ticker": "GOOGL",
+   "noticia": "Studie: Gemini-Modell gleichauf mit Claude Opus, zu rund einem Drittel der Kosten (Unusual Whales).",
+   "lectura": "Stärkster der acht Nasdaq-Riesen.",
+   "fuente": "Kurs und Volumen: TradingView. Meldung: Unusual Whales mit Verweis auf Investing.com (21. Dezember 2026).",
+   "voz": "Alphabet stieg um 2,72 Prozent. Laut Unusual Whales kam eine Studie zu dem Ergebnis, dass Googles neues Gemini-Modell mit Claude Opus von Anthropic mithält, zu etwa einem Drittel der Kosten."
+  },
+  {
+   "ticker": "HAS",
+   "noticia": "Seaport Global stuft auf Neutral ab, Risiken für die Gewinnschätzungen (aktiencheck).",
+   "lectura": "Dritter Verlusttag in Folge (TokenPost).",
+   "fuente": "Kurs und Volumen: TradingView. Meldung: aktiencheck, TokenPost (21. Dezember 2026).",
+   "voz": "Der Spielzeugkonzern Hasbro verlor 6,50 Prozent. Laut aktiencheck stufte die Bank Seaport Global die Aktie auf Neutral ab, wegen Risiken für die Gewinnschätzungen."
+  }
+ ],
+ "macro": {
+  "titulo": "Rendite 5,02 % · Öl 81,82 $ · Gold −1,1 %",
+  "items": {
+   "TVC:US10Y": "wieder über 5 %",
+   "TVC:DXY": "Dollar leichter",
+   "TVC:VIX": "Volatilität fällt",
+   "TVC:USOIL": "Ölpreis steigt",
+   "TVC:GOLD": "Gold fällt"
+  },
+  "europa": "DAX +1,26 %, Euro Stoxx 50 +0,65 % am Montag: Xetra öffnet heute um 9:00 Uhr."
+ },
+ "tecnico": {
+  "spx": {
+   "titulo": "0,45 % unter der 200-Tage-Linie, RSI 54",
+   "rsi_txt": "neutral",
+   "leyenda": "lower left"
+  },
+  "ndx": {
+   "titulo": "4,2 % über der 20-Tage-Linie, RSI 56",
+   "rsi_txt": "neutral",
+   "leyenda": "lower left"
+  }
+ },
+ "agenda": {
+  "titulo": "Heute: Verbrauchervertrauen",
+  "fuente": "Quellen: aktiencheck (21. Dezember 2026); NYSE-Handelskalender. Deutsche Zeit berechnet.",
+  "filas": [
+   [
+    "2026-12-22",
+    "Handelsbeginn New York",
+    "09:30",
+    "geplant"
+   ],
+   [
+    "2026-12-22",
+    "Verbrauchervertrauen (Conference Board)",
+    "10:00",
+    "Dezember"
+   ],
+   [
+    "2026-12-23",
+    "BIP 3. Quartal und PCE-Preisindex",
+    "08:30",
+    "geplant"
+   ],
+   [
+    "2026-12-24",
+    "Verkürzter Handel (Heiligabend)",
+    "13:00",
+    "Schluss"
+   ]
+  ]
+ },
+ "fin": {
+  "titular": "General Motors +7,4 %, S&P 500 vierter Gewinntag",
+  "fuentes": "TradingView, Eurasia Business News, Yahoo Finance, Unusual Whales, aktiencheck, GuruFocus, Motley Fool, TokenPost"
+ }
+}

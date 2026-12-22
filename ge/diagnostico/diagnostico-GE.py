@@ -122,6 +122,9 @@ def main():
     a["suscrito"] = ana(cab, "suscrito", ini, fin, "views,estimatedMinutesWatched", dimensions="subscribedStatus")
     a["impresiones"] = ana(cab, "impresiones", ini, fin, "videoThumbnailImpressions,videoThumbnailImpressionsClickRate,views",
                            dimensions="video", sort="-videoThumbnailImpressions", maxResults="200")
+    # Origen del tráfico de cada Short del periodo (para comparar formatos, p. ej. «DAX am Abend» frente a los Shorts de EE. UU.)
+    a["trafico_short"] = {v["id"]: ana(cab, "trafico_short_" + v["id"], ini, fin, "views", dimensions="insightTrafficSourceType",
+                                       filters=f"video=={v['id']}") for v in vids if v["seg"] <= 60 and v["fecha"][:10] >= ini}
     # Retención de un par de videos largos recientes (curva de audiencia)
     largos = [v for v in sorted(vids, key=lambda v: v["fecha"], reverse=True) if v["seg"] > 180][:3]
     a["retencion"] = {}
