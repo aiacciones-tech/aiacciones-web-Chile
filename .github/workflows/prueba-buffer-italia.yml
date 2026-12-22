@@ -1,0 +1,37 @@
+# Publicación de prueba en Buffer de AI Azioni Italia, lanzada por push a una rama buffer-it-<carpeta> (para probar antes de que
+# buffer-italia.yml esté en main). Verifica la clave y los canales y publica italia/buffer/<carpeta>/ una sola vez; deja buffer-<red>.json
+# en esa misma rama, así relanzar no repite. Solo publica en canales cuyo nombre contiene «Itali».
+name: Buffer de prueba (Italia)
+concurrency: buffer-italia
+on:
+  push:
+    branches: ["buffer-it-*"]
+permissions:
+  contents: write
+jobs:
+  buffer:
+    runs-on: ubuntu-latest
+    env:
+      BUFFER_IT_TOKEN: ${{ secrets.BUFFER_IT_TOKEN }}
+      BUFFER_IT_TOKEN2: ${{ secrets.BUFFER_IT_TOKEN2 }}
+      BUFFER_CANAL_FACEBOOK_IT: ${{ vars.BUFFER_CANAL_FACEBOOK_IT }}
+      BUFFER_CANAL_INSTAGRAM_IT: ${{ vars.BUFFER_CANAL_INSTAGRAM_IT }}
+      BUFFER_CANAL_THREADS_IT: ${{ vars.BUFFER_CANAL_THREADS_IT }}
+      BUFFER_CANAL_LINKEDIN_IT: ${{ vars.BUFFER_CANAL_LINKEDIN_IT }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verificar clave y canales
+        run: |
+          [ -n "$BUFFER_IT_TOKEN" ] || { echo "::error::Falta el secreto BUFFER_IT_TOKEN"; exit 1; }
+          python3 italia/buffer/buffer_it.py verificar
+      - name: Publicar y guardar el ID
+        run: |
+          C="${GITHUB_REF_NAME#buffer-it-}"
+          case "$C" in *[!a-z0-9-]*|"") echo "carpeta no válida"; exit 1;; esac
+          D="italia/buffer/$C"; [ -d "$D" ] || { echo "No existe $D"; exit 1; }
+          python3 italia/buffer/buffer_it.py publicar "$D" || FALLO=1
+          cat "$D"/buffer-*.json 2>/dev/null || true
+          git config user.name "aiacciones-bot"; git config user.email "aiacciones-bot@users.noreply.github.com"
+          git add "$D"
+          git diff --cached --quiet || { git commit -qm "ID de Buffer Italia $C [skip ci]"; git push -q origin "HEAD:$GITHUB_REF_NAME"; }
+          [ -z "$FALLO" ]

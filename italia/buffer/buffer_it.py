@@ -63,7 +63,11 @@ def canal(lista, red):
         elegidos = [c for c in elegidos if c["id"] == os.environ[variable]]
     if len(elegidos) > 1:
         sys.exit(f"Hay más de un canal de {nombre}: define la variable {variable} con el ID.")
-    return elegidos[0] if elegidos else None
+    c = elegidos[0] if elegidos else None
+    # Seguridad: nunca publicar en una página de otro canal (México, Chile...) aunque la clave sea de otra cuenta por error.
+    if c and "itali" not in f"{c.get('name', '')} {c.get('displayName') or ''}".lower():
+        sys.exit(f"El canal de {nombre} de Buffer es «{c.get('displayName') or c['name']}», no parece de AI Azioni Italia: no se publica.")
+    return c
 
 
 def verificar():
@@ -73,8 +77,11 @@ def verificar():
         pausa = " (cola en pausa)" if c.get("isQueuePaused") else ""
         print(f"- {c['service']}: {c.get('displayName') or c['name']} [{c['id']}] en {c['org']} ({c['clave']}){pausa}")
     for red, (nombre, _, _) in REDES.items():
-        c = canal(lista, red)
-        print(f"{nombre}: " + (f"{c.get('displayName') or c['name']} [{c['id']}]" if c else "sin canal"))
+        try:
+            c = canal(lista, red)
+            print(f"{nombre}: " + (f"{c.get('displayName') or c['name']} [{c['id']}]" if c else "sin canal"))
+        except SystemExit as e:
+            print(f"{nombre}: {e}")
     if not lista:
         sys.exit(1)
 
