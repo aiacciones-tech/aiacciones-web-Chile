@@ -71,6 +71,8 @@ def verificar():
     print(f"Bot: @{bot['username']} ({bot['first_name']})")
     chat = llamar("getChat", {"chat_id": canal()})
     print(f"Canal: {chat.get('title')} (@{chat.get('username', '-')}, id {chat['id']})")
+    if "itali" not in (chat.get("title") or "").lower():
+        sys.exit("El canal no parece el de AI Azioni Italia: revisa TELEGRAM_CHANNEL_IT.")
     try:
         yo = llamar("getChatMember", {"chat_id": chat["id"], "user_id": bot["id"]})
     except SystemExit as e:

@@ -11,6 +11,8 @@ permissions:
 jobs:
   verificar:
     runs-on: ubuntu-latest
+    # Entorno «italia»: el repo llegó al límite de 100 secretos; los nuevos de Italia (TELEGRAM_IT_BOT_TOKEN...) van ahí.
+    environment: italia
     steps:
       - uses: actions/checkout@v4
       - name: YouTube (YT_IT_CLIENT_ID, YT_IT_CLIENT_SECRET, YT_IT_REFRESH_TOKEN)

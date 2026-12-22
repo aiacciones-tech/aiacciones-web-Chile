@@ -1,0 +1,28 @@
+# Mensaje de prueba en el canal de Telegram de AI Azioni Italia, lanzado por push a una rama telegram-it-<carpeta> (antes de que haya
+# workflows en main). Verifica el bot y el canal (debe llamarse «…Itali…») y publica italia/telegram/<carpeta>/ una vez.
+name: Telegram de prueba (Italia)
+on:
+  push:
+    branches: ["telegram-it-*"]
+permissions:
+  contents: write
+jobs:
+  telegram:
+    runs-on: ubuntu-latest
+    # Entorno «italia»: el repo llegó al límite de 100 secretos; los nuevos de Italia (TELEGRAM_IT_BOT_TOKEN...) van ahí.
+    environment: italia
+    env:
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_IT_BOT_TOKEN }}
+      TELEGRAM_CHANNEL: ${{ vars.TELEGRAM_CHANNEL_IT || '@aiazioniitalia' }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verificar bot y canal
+        run: python3 italia/telegram/telegram_it.py verificar
+      - name: Publicar y guardar el ID
+        run: |
+          C="${GITHUB_REF_NAME#telegram-it-}"
+          case "$C" in *[!a-z0-9-]*|"") echo "carpeta no válida"; exit 1;; esac
+          D="italia/telegram/$C"; [ -d "$D" ] || { echo "No existe $D"; exit 1; }
+          python3 italia/telegram/telegram_it.py publicar "$D"
+          git config user.name "aiacciones-bot"; git config user.email "aiacciones-bot@users.noreply.github.com"
+          git add "$D"; git diff --cached --quiet || { git commit -qm "Telegram Italia $C [skip ci]"; git push -q origin "HEAD:$GITHUB_REF_NAME"; }
