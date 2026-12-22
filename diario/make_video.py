@@ -109,7 +109,7 @@ def s_fact(t):
 
 def s_movers(t):
     V_=VJ["valores"]; MOT=V_.get("motivos",{})
-    f=base_fig(3,"Acciones del IPSA",f"{R['bajan']} bajan y {R['suben']} suben" if R['bajan']>=R['suben'] else f"{R['suben']} suben y {R['bajan']} bajan",V_["fuente"])
+    f=base_fig(3,"Acciones del IPSA",(lambda su,ba: f"{ba} y {su}" if R['bajan']>=R['suben'] else f"{su} y {ba}")(f"{R['suben']} sube" if R['suben']==1 else f"{R['suben']} suben", f"{R['bajan']} baja" if R['bajan']==1 else f"{R['bajan']} bajan"),V_["fuente"])
     for col_x,lst,cc,title in [(0.06,R["mejores"],ACC,"MÁS SUBEN"),(0.52,R["peores"],NEG,"MÁS BAJAN")]:
         f.text(col_x,0.72,title,color=cc,fontsize=24,weight="bold"); mx=max(abs(x[2]) for x in R["mejores"]+R["peores"])
         for i,(nom,tk,ch) in enumerate(lst):
@@ -253,6 +253,8 @@ def s_fin(t):
     f.text(0.06,0.47,Fn["titular"],color=ACC,fontsize=32,alpha=a)
     f.text(0.06,0.39,"Cada día de bolsa, este resumen · YouTube: @aiaccioneschile · aiacciones.cl",color=MUTED,fontsize=28,alpha=a)
     if campana.activa(R["fecha"]): f.text(0.06,0.30,campana.PANTALLA_VIDEO,color=ACC2,fontsize=30,weight="bold",alpha=ease((t-0.2)/0.5))
+    # Herramienta de afiliado (Daniel, 6/7-dic-2026): solo texto discreto; la locución lo dice en una frase al final (fin.voz).
+    else: f.text(0.06,0.31,"Datos y gráficos: TradingView · enlace de afiliado en la descripción",color=ACC2,fontsize=24,alpha=ease((t-0.2)/0.5))
     f.text(0.06,0.07,"Fuentes: "+Fn["fuentes"]+". Indicadores técnicos: calculados.\nContenido informativo: no es una recomendación de inversión ni asesoría personalizada. AIAcciones Chile no tiene posiciones en las acciones citadas.\nInvertir en bolsa conlleva riesgo de pérdida; las rentabilidades pasadas no garantizan las futuras. Aviso completo en la descripción.",color=MUTED,fontsize=17,linespacing=1.5)
     return with_logo(to_arr(f),LGB,x=110,y=110)
 

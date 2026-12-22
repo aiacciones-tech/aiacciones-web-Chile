@@ -59,9 +59,13 @@ def textos_de(fuentes):
     return out
 
 
+def ssml_de(texto):
+    return (f"<speak version='1.0' xml:lang='es-CL'><voice name='{VOZ}'><prosody rate='{RATE}'>"
+            f"{html.escape(texto)}</prosody></voice></speak>")
+
+
 def sintetiza(texto, key, region):
-    ssml = (f"<speak version='1.0' xml:lang='es-CL'><voice name='{VOZ}'><prosody rate='{RATE}'>"
-            f"{html.escape(texto)}</prosody></voice></speak>").encode()
+    ssml = ssml_de(texto).encode()
     req = urllib.request.Request(f"https://{region}.tts.speech.microsoft.com/cognitiveservices/v1", data=ssml, headers={
         "Ocp-Apim-Subscription-Key": key, "Content-Type": "application/ssml+xml",
         "X-Microsoft-OutputFormat": "riff-24khz-16bit-mono-pcm", "User-Agent": "aiacciones-chile"})
@@ -82,19 +86,35 @@ def main():
     elif cmd == "sintetizar":
         P = json.load(open(a[0], encoding="utf-8")); out = a[1]; os.makedirs(out, exist_ok=True)
         key, region = os.environ["AZURE_SPEECH_KEY"], os.environ["AZURE_SPEECH_REGION"].strip()
+        # Tope mensual (Daniel, 19-dic-2026: cuenta de pago, "no te pases nunca del limite"). Se cuentan los caracteres del SSML completo
+        # (más que lo que factura Azure) en USO_MES (uso-mensual.json de la rama voz-cl). Si el pedido entero no cabe, no se sintetiza nada
+        # y el video sale entero con Piper (nunca voces mezcladas).
+        limite = int(os.environ.get("AZURE_LIMITE_CL") or 500000)
+        uso_p = os.environ.get("USO_MES") or os.path.join(os.path.dirname(out.rstrip("/")), "uso-mensual.json")
+        uso = json.load(open(uso_p)) if os.path.exists(uso_p) else {}
+        mes = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m")
+        nuevos = [t for t in P["textos"] if not os.path.exists(os.path.join(out, clave(t) + ".wav"))]
+        costo = sum(len(ssml_de(t)) for t in nuevos)
+        tope = uso.get(mes, 0) + costo > limite
+        if tope:
+            print(f"TOPE: el mes {mes} lleva {uso.get(mes, 0)} caracteres y este pedido suma {costo}; límite {limite}. Sin Azure: el video sale con Piper.")
+            nuevos = []
         n = c = fallos = 0
-        for t in P["textos"]:
+        for t in nuevos:
             p = os.path.join(out, clave(t) + ".wav")
-            if os.path.exists(p): continue
             try:
                 open(p, "wb").write(sintetiza(t, key, region)); n += 1; c += len(t)
+                uso[mes] = uso.get(mes, 0) + len(ssml_de(t))
             except Exception as e:
                 fallos += 1; print("FALLA", type(e).__name__, getattr(e, "code", ""), t[:40])
+                if getattr(e, "code", 0) not in (401, 403): uso[mes] = uso.get(mes, 0) + len(ssml_de(t))  # por si Azure lo cobró
+        json.dump(uso, open(uso_p, "w"))
         json.dump({"id": P["id"], "voz": VOZ, "rate": RATE, "creado": P.get("creado"), "textos": len(P["textos"]), "nuevos": n,
-                   "caracteres_pedidos": c, "fallos": fallos}, open(os.path.join(out, "manifest.json"), "w"))
-        print(P["id"], "textos", len(P["textos"]), "nuevos", n, "caracteres", c, "fallos", fallos)
+                   "caracteres_pedidos": c, "fallos": fallos + (len(P["textos"]) if tope else 0), "tope": tope,
+                   "uso_mes": uso.get(mes, 0), "limite": limite}, open(os.path.join(out, "manifest.json"), "w"))
+        print(P["id"], "textos", len(P["textos"]), "nuevos", n, "caracteres", c, "fallos", fallos, "uso del mes", uso.get(mes, 0), "de", limite)
     elif cmd == "faltan":
-        F = [t for t in textos_de(a[1:]) if not os.path.exists(os.path.join(a[0], clave(t) + ".wav"))]
+        F = [t for t in textos_de(a[1:]) if not os.path.exists(os.path.join(a[0], clave(t) + ".wav")) or os.path.getsize(os.path.join(a[0], clave(t) + ".wav")) == 0]
         for t in F: print("falta:", t[:70])
         print(len(F), "locuciones sin voz de Azure")
     elif cmd == "resumen":

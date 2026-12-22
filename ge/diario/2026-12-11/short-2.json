@@ -1,0 +1,50 @@
+{
+ "cabecera": "Aktie des Tages · 11. Dezember 2026",
+ "out": "short-2-bolsa-2026-12-11-GE.mp4",
+ "fuente": "Quellen: TradingView, Motley Fool\nund AP (11. Dezember 2026).",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "kicker": "Aktie des Tages · Wall Street",
+   "fecha": "Fr., 11. Dezember 2026",
+   "indices": [
+    [
+     "United Airlines",
+     "+10,81 %",
+     "113,19 $",
+     "teal"
+    ]
+   ],
+   "pregunta": "Öl billiger, Aktie höher",
+   "voz": "United Airlines plus 10,8 Prozent, weil Öl billiger wird."
+  },
+  {
+   "tipo": "cifra",
+   "n": 1,
+   "label": "Der Ölpreis",
+   "big": "−6 %",
+   "delta": "Brent auf 84,77 $ (laut AP)",
+   "color": "neg",
+   "nota": "Tiefster Stand seit vier Monaten (AP).\nTreibstoff ist ein großer Kostenblock.",
+   "voz": "Eins. Die Sorte Brent fiel laut AP um 6 Prozent, auf den tiefsten Stand seit vier Monaten."
+  },
+  {
+   "tipo": "cifra",
+   "n": 2,
+   "label": "Die Branche",
+   "big": "+9,3 %",
+   "delta": "American Airlines (laut Motley Fool)",
+   "color": "teal",
+   "nota": "Delta +6,8 %. Laut AP bester Tag für United\nseit zwei Sommern. Keine Kaufsignale.",
+   "voz": "Zwei. Auch American Airlines stieg laut Motley Fool um 9,3 Prozent, Delta um 6,8 Prozent."
+  },
+  {
+   "tipo": "fin",
+   "nombre": "Wall Street auf Deutsch",
+   "titular": "Jeden Morgen:\nDer Tagesbericht",
+   "cta": "Das ganze Video auf dem Kanal",
+   "pregunta": "Wann sind Sie\nzuletzt geflogen?",
+   "voz": "Wann sind Sie zuletzt geflogen? Schreiben Sie es in die Kommentare. Den ganzen Tagesbericht finden Sie auf unserem Kanal. Keine Anlageberatung."
+  }
+ ]
+}

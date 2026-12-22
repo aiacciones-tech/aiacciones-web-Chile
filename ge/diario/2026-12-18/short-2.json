@@ -1,0 +1,75 @@
+{
+ "cabecera": "Aktie des Tages · 18. Dezember 2026",
+ "out": "short-2-bolsa-2026-12-18-GE.mp4",
+ "fuente": "Quellen: TradingView, Reuters,\nOptions Oracle (18. Dezember 2026).",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "kicker": "Aktie des Tages · Wall Street",
+   "fecha": "Fr., 18. Dezember 2026",
+   "indices": [
+    [
+     "Nike",
+     "−6,65 %",
+     "31,75 $",
+     "neg"
+    ]
+   ],
+   "pregunta": "China bricht ein",
+   "foto": "NKE",
+   "voz": "Nike minus 6,7 Prozent nach den Quartalszahlen."
+  },
+  {
+   "tipo": "cifra",
+   "n": 1,
+   "label": "Umsatz im Quartal",
+   "big": "11,02 Mrd. $",
+   "delta": "−11 % zum Vorjahr",
+   "color": "neg",
+   "nota": "Unter den Erwartungen (Reuters).",
+   "voz": "Eins. Der Umsatz fiel um 11 Prozent auf 11 Milliarden Dollar, unter den Erwartungen."
+  },
+  {
+   "tipo": "cifra",
+   "n": 2,
+   "label": "Großchina",
+   "big": "−29 %",
+   "delta": "auf 1,01 Mrd. $",
+   "color": "neg",
+   "nota": "Laut Options Oracle.",
+   "voz": "Zwei. In China brach der Umsatz um 29 Prozent ein."
+  },
+  {
+   "tipo": "kpis",
+   "n": 3,
+   "label": "Die Aktie",
+   "items": [
+    [
+     "−6,65 %",
+     "am Freitag",
+     "neg"
+    ],
+    [
+     "−50 %",
+     "seit Jahresbeginn",
+     "neg"
+    ],
+    [
+     "×2,5",
+     "Volumen vs. 10-Tage-Schnitt",
+     "gold"
+    ]
+   ],
+   "nota": "Quelle: TradingView; Volumen berechnet.\nDas sind Daten, keine Kauf- oder Verkaufssignale.",
+   "voz": "Drei. Seit Jahresbeginn hat sich der Kurs halbiert."
+  },
+  {
+   "tipo": "fin",
+   "nombre": "Wall Street auf Deutsch",
+   "titular": "Jeden Morgen:\nDer Tagesbericht",
+   "cta": "Das ganze Video auf dem Kanal",
+   "pregunta": "Tragen Sie noch\nNike-Schuhe?",
+   "voz": "Tragen Sie noch Nike-Schuhe? Schreiben Sie es in die Kommentare. Das ganze Video finden Sie auf unserem Kanal. Keine Anlageberatung."
+  }
+ ]
+}

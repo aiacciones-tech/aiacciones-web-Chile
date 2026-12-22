@@ -1,0 +1,50 @@
+{
+ "cabecera": "Aktie des Tages · 9. Dezember 2026",
+ "out": "short-2-bolsa-2026-12-09-GE.mp4",
+ "fuente": "Quellen: TradingView, Unternehmen\nüber Yahoo Finance (9. Dezember 2026).",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "kicker": "Aktie des Tages · Wall Street",
+   "fecha": "Mi., 9. Dezember 2026",
+   "indices": [
+    [
+     "Broadcom",
+     "+1,39 %",
+     "316,37 $",
+     "teal"
+    ]
+   ],
+   "pregunta": "Umsatz fast verdoppelt",
+   "voz": "Broadcom: Umsatz plus 97 Prozent in einem Quartal."
+  },
+  {
+   "tipo": "cifra",
+   "n": 1,
+   "label": "Umsatz im Quartal",
+   "big": "35,4 Mrd. $",
+   "delta": "+97 % (laut Yahoo Finance)",
+   "color": "teal",
+   "nota": "Erwartet waren laut Yahoo Finance\n34,9 Mrd. Dollar.",
+   "voz": "Eins. Laut Yahoo Finance stieg der Umsatz auf 35,4 Milliarden Dollar, mehr als erwartet."
+  },
+  {
+   "tipo": "cifra",
+   "n": 2,
+   "label": "KI-Chips",
+   "big": "22,3 Mrd. $",
+   "delta": "+245 % (laut Yahoo Finance)",
+   "color": "gold",
+   "nota": "Prognose fürs nächste Quartal: rund\n38,7 Mrd. $ Umsatz. Keine Kaufsignale.",
+   "voz": "Zwei. Allein KI-Chips brachten 22,3 Milliarden Dollar, und die Prognose liegt bei rund 38,7 Milliarden."
+  },
+  {
+   "tipo": "fin",
+   "nombre": "Wall Street auf Deutsch",
+   "titular": "Jeden Morgen:\nDer Tagesbericht",
+   "cta": "Das ganze Video auf dem Kanal",
+   "pregunta": "Nutzen Sie KI\nim Alltag?",
+   "voz": "Nutzen Sie KI im Alltag? Schreiben Sie es in die Kommentare. Den ganzen Tagesbericht finden Sie auf unserem Kanal. Keine Anlageberatung."
+  }
+ ]
+}

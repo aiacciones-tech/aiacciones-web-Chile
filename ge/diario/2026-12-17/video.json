@@ -1,0 +1,164 @@
+{
+ "fecha": "2026-12-17",
+ "titular": "Nvidia +11,8 %, Dow +1.057 Punkte",
+ "nombres": {
+  "MU": "Micron",
+  "AMD": "AMD",
+  "MRNA": "Moderna",
+  "LEN": "Lennar"
+ },
+ "ticker": [
+  "S&P 500 +3,19 %, Nasdaq 100 +4,39 %, Dow +2,21 %",
+  "Nvidia +11,75 %",
+  "Micron: Rekordumsatz von 63,6 Mrd. $",
+  "EZB erhöht Einlagensatz auf 2,75 %",
+  "Moderna +9,61 %, Lennar −5,49 %",
+  "VIX 20,37 (−14,3 %)"
+ ],
+ "voz": {
+  "s_gancho": "Nvidia plus 11,8 Prozent, der Dow Jones mehr als 1.000 Punkte im Plus. Warum die Wall Street ihren zweitbesten Tag des Jahres erlebte, erfahren Sie in fünf Minuten.",
+  "s_title": "Willkommen zum Tagesbericht von Wall Street auf Deutsch, Sitzung vom Donnerstag, 17. Dezember. Das Fazit: Berichte über neues Geld für KI-Chips und eine Anhörung zu Exportkontrollen ohne neue Hürden für Nvidia lösten eine breite Rally aus.",
+  "s_indices": "Der S&P 500 stieg um 3,19 Prozent auf 7.196,60 Punkte, laut AP der zweitbeste Tag des Jahres. Der Nasdaq 100 gewann 4,39 Prozent, der Dow Jones 2,21 Prozent oder 1.057 Punkte. Im S&P 500 standen 410 Gewinner nur 86 Verlierern gegenüber.",
+  "s_grandes": "Unter den Schwergewichten führte Nvidia, gefolgt von Broadcom mit plus 7,9 Prozent und Alphabet mit plus 5,2 Prozent. Im Dow trugen Caterpillar, Goldman Sachs und Microsoft zusammen rund 377 Punkte bei, berechnet.",
+  "s_news": "Was bewegte den Markt? Laut HNGN und Yahoo Finance verhandelt Anthropic mit Banken über rund 17 Milliarden Dollar Kredit, um Nvidia-Chips zu kaufen. Handelsminister Howard Lutnick sagte vor dem Senat, Nvidia-Chef Jensen Huang habe die nationale Sicherheit nicht gefährdet. Dazu fielen die Erstanträge auf Arbeitslosenhilfe laut AP mit 181.000 niedriger aus als erwartet.",
+  "s_sectores": "Alle sechs Sektoren stiegen. Technologie führte mit plus 5,71 Prozent, gefolgt von Energie mit plus 2,62 Prozent. Gesundheit legte mit plus 0,83 Prozent am wenigsten zu.",
+  "s_macro": "Der VIX fiel um 14,3 Prozent auf 20,37. Die Rendite der 10-jährigen US-Staatsanleihe stieg um 9 Basispunkte auf 4,99 Prozent. WTI kletterte um 2,4 Prozent auf 80,65 Dollar. Für Anleger im Euroraum: Die EZB erhöhte laut AP den Einlagensatz auf 2,75 Prozent. Der Euro blieb fast unverändert, deshalb gewann der S&P 500 auch in Euro 3,17 Prozent, berechnet.",
+  "s_tech_spx": "Charttechnik: Der S&P 500 schloss knapp über seiner 20-Tage-Linie, liegt aber noch 2,5 Prozent unter der 200-Tage-Linie. Der RSI stieg auf 48. Auf Wochensicht steht nun ein Plus von 1,9 Prozent.",
+  "s_esc_spx": "Positiv wäre ein Schluss über der 200-Tage-Linie bei rund 7.377 Punkten. Negativ würde ein Schluss unter der 20-Tage-Linie bei 7.188 den Blick auf das Tief vom Mittwoch bei 6.886 lenken. Das sind Bedingungen, keine Prognosen.",
+  "s_tech_ndx": "Der Nasdaq 100 liegt jetzt 3,2 Prozent über seiner 20-Tage-Linie und nur noch 2,9 Prozent unter der 200-Tage-Linie. Der RSI steht bei 53, im neutralen Bereich.",
+  "s_esc_ndx": "Für den Nasdaq 100 wäre ein Schluss über der 50-Tage-Linie bei rund 27.927 Punkten positiv. Unter der 20-Tage-Linie bei 26.569 würde sich das Bild eintrüben.",
+  "s_agenda": "New York öffnet heute um 15:30 Uhr unserer Zeit. Heute verfallen an der US-Börse die Quartalsoptionen, was die Schwankungen erhöhen kann. Die nächste Sitzung danach ist am Montag.",
+  "s_fin": "Unser Fazit: Die Chipwerte holten in zwei Tagen viel auf, doch steigende Zinsen in den USA und Europa bleiben ein Thema. Folgen Sie uns kostenlos auf Telegram, der Link steht in der Beschreibung. Keine Anlageberatung. Text, Stimme und Grafiken sind mit KI erstellt. Bis morgen."
+ },
+ "indices": {
+  "titulo": "S&P 500 +3,19 %, Nasdaq 100 +4,39 %, Dow +2,21 %"
+ },
+ "grandes": {
+  "titulo": "Nvidia +11,8 % · Caterpillar, Goldman und Microsoft tragen den Dow"
+ },
+ "noticias": {
+  "titulo": "Neues Geld für KI-Chips",
+  "fuente": "Quellen: HNGN, Yahoo Finance, AP über BNN Bloomberg, Motley Fool (17. Dezember 2026).",
+  "items": [
+   [
+    "Anthropic",
+    "Gespräche über rund 17 Mrd. $ Kredit für Nvidia-Chips"
+   ],
+   [
+    "Lutnick",
+    "Huang hat die nationale Sicherheit nicht gefährdet"
+   ],
+   [
+    "Arbeitsmarkt",
+    "Erstanträge 181.000, weniger als erwartet"
+   ],
+   [
+    "EZB",
+    "Einlagensatz +0,25 Punkte auf 2,75 %"
+   ]
+  ]
+ },
+ "sectores": {
+  "titulo": "Alle Sektoren im Plus · Technologie +5,7 %",
+  "items": [
+   [
+    "Vorn",
+    "Technologie +5,71 %; Energie +2,62 %; Industrie +2,20 %",
+    "teal"
+   ],
+   [
+    "Hinten",
+    "Gesundheit +0,83 %; zyklischer Konsum +1,79 %; Finanzen +2,03 %",
+    "neg"
+   ]
+  ]
+ },
+ "acciones": [
+  {
+   "ticker": "NVDA",
+   "noticia": "Anthropic verhandelt laut HNGN über rund 17 Mrd. $ Kredit für Nvidia-Chips; Lutnick entlastet Huang.",
+   "lectura": "Seit Jahresbeginn noch rund −27 %.",
+   "fuente": "Kurs und Volumen: TradingView. Meldung: HNGN, Yahoo Finance, Motley Fool (17. Dezember 2026). Euro berechnet.",
+   "voz": "Die erste Aktie: Nvidia. Plus 11,75 Prozent auf 137,77 Dollar, umgerechnet rund 128 Euro. Laut HNGN verhandelt Anthropic über rund 17 Milliarden Dollar Kredit für Nvidia-Chips. Unsere Giganten-Folge zu Nvidia finden Sie auf dem Kanal."
+  },
+  {
+   "ticker": "MU",
+   "noticia": "Nach Börsenschluss: Umsatz 63,61 Mrd. $ (Rekord), Prognose rund 68 Mrd. $ für das nächste Quartal (HNGN).",
+   "lectura": "Seit Jahresbeginn rund +191 %.",
+   "fuente": "Kurs und Volumen: TradingView. Quartalszahlen: HNGN (17. Dezember 2026).",
+   "voz": "Micron stieg um 7,24 Prozent auf 859,81 Dollar. Nach Börsenschluss meldete der Speicherhersteller laut HNGN einen Rekordumsatz von 63,6 Milliarden Dollar und erwartet für das nächste Quartal rund 68 Milliarden."
+  },
+  {
+   "ticker": "AMD",
+   "noticia": "Keine eigene Meldung; Chipwerte breit gefragt, Halbleiterindex +8,65 % (HNGN).",
+   "lectura": "Seit Jahresbeginn rund +132 %.",
+   "fuente": "Kurs und Volumen: TradingView. Markt: HNGN, Motley Fool (17. Dezember 2026).",
+   "voz": "AMD legte um 11,6 Prozent auf 507,18 Dollar zu. Eine eigene Meldung gab es nicht: Laut HNGN stieg der Halbleiterindex der Börse Philadelphia um 8,65 Prozent."
+  },
+  {
+   "ticker": "MRNA",
+   "noticia": "Ermutigende Studientrends bei einem Impfstoff gegen Blasenkrebs mit Merck (AP).",
+   "lectura": "Detaildaten noch nicht veröffentlicht (HNGN).",
+   "fuente": "Kurs und Volumen: TradingView. Meldung: AP über BNN Bloomberg, HNGN (17. Dezember 2026).",
+   "voz": "Moderna gewann 9,61 Prozent, bei viermal so hohem Volumen wie üblich. Laut AP zeigte ein mit Merck entwickelter Impfstoff gegen Blasenkrebs ermutigende Trends. Detaildaten wurden laut HNGN aber noch nicht veröffentlicht."
+  },
+  {
+   "ticker": "LEN",
+   "noticia": "Gewinn deutlich unter den Erwartungen; weniger Häuser zu niedrigeren Preisen übergeben (AP).",
+   "lectura": "Seit Jahresbeginn rund −36 %.",
+   "fuente": "Kurs und Volumen: TradingView. Meldung: AP über BNN Bloomberg (17. Dezember 2026).",
+   "voz": "Gegen den Trend fiel der Hausbauer Lennar um 5,49 Prozent. Laut AP lag der Gewinn deutlich unter den Erwartungen, und Lennar übergab weniger Häuser zu niedrigeren Preisen als vor einem Jahr."
+  }
+ ],
+ "macro": {
+  "titulo": "VIX 20,37 · Rendite 4,99 % · EZB 2,75 %",
+  "items": {
+   "TVC:US10Y": "Rendite steigt",
+   "TVC:DXY": "Dollar schwächer",
+   "TVC:VIX": "Volatilität fällt",
+   "TVC:USOIL": "Ölpreis steigt",
+   "TVC:GOLD": "Gold steigt"
+  },
+  "europa": "DAX +1,42 %, Euro Stoxx 50 +1,72 % am Donnerstag; EZB-Einlagensatz 2,75 % (AP): Xetra öffnet heute um 9:00 Uhr."
+ },
+ "tecnico": {
+  "spx": {
+   "titulo": "Knapp über der 20-Tage-Linie, RSI 48",
+   "rsi_txt": "neutral",
+   "leyenda": "lower left"
+  },
+  "ndx": {
+   "titulo": "3,2 % über der 20-Tage-Linie, RSI 53",
+   "rsi_txt": "neutral",
+   "leyenda": "lower left"
+  }
+ },
+ "agenda": {
+  "titulo": "Heute: Verfall der Quartalsoptionen",
+  "fuente": "Quellen: Unusual Whales (14. Dezember 2026); NYSE-Handelskalender. Deutsche Zeit berechnet.",
+  "filas": [
+   [
+    "2026-12-18",
+    "Handelsbeginn New York",
+    "09:30",
+    "geplant"
+   ],
+   [
+    "2026-12-18",
+    "Verfall der Quartalsoptionen",
+    "",
+    "laut Unusual Whales"
+   ],
+   [
+    "2026-12-21",
+    "Nächste Sitzung: Montag",
+    "09:30",
+    "geplant"
+   ]
+  ]
+ },
+ "fin": {
+  "titular": "Nvidia +11,8 %, Dow +1.057 Punkte",
+  "fuentes": "TradingView, HNGN, Yahoo Finance, AP, Motley Fool"
+ }
+}

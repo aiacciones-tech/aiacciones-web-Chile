@@ -48,28 +48,40 @@
    "base": "eg-05-main-vs-nomu",
    "tema": "الفرق بين السوق الرئيسية ونمو (السوق الموازية)",
    "palabra_clave": "الفرق بين السوق الموازي والرئيسي",
-   "estado": "pendiente"
+   "estado": "publicada",
+   "publicada": "2026-12-08",
+   "youtube": "Djm5LdYXqs0",
+   "short": "bqJEh2L6SRU"
   },
   {
    "numero": 6,
    "base": "eg-06-tasi-index",
    "tema": "ما هو مؤشر تاسي وكيف يُحسب؟",
    "palabra_clave": "مؤشر تاسي / مؤشر السوق السعودي",
-   "estado": "pendiente"
+   "estado": "publicada",
+   "publicada": "2026-12-11",
+   "youtube": "cLhl0MGHtFA",
+   "short": "8utMyv0cdSQ"
   },
   {
    "numero": 7,
    "base": "eg-07-pe-ratio",
    "tema": "مكرر الربحية بأمثلة من شركات سعودية",
    "palabra_clave": "مكرر الربحية / مكرر ربحية السهم",
-   "estado": "pendiente"
+   "estado": "publicada",
+   "fecha": "2026-12-15",
+   "youtube": "bEZtQCC-b1s",
+   "short": "_Tx1Si0FuvE"
   },
   {
    "numero": 8,
    "base": "eg-08-ipo",
    "tema": "كيف تكتتب في الاكتتابات السعودية وكيف يتم التخصيص؟",
    "palabra_clave": "الاكتتاب / الاكتتابات الجديده / الاكتتاب في الاسهم",
-   "estado": "pendiente"
+   "estado": "publicada",
+   "fecha": "2026-12-18",
+   "youtube": "P9tPkQGmZ4M",
+   "short": "JJZ0yVVsKNs"
   },
   {
    "numero": 9,

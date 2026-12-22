@@ -1,0 +1,75 @@
+{
+ "cabecera": "Wall Street über Nacht · 17. Dezember 2026",
+ "out": "short-bolsa-2026-12-17-GE.mp4",
+ "fuente": "Quellen: TradingView, HNGN,\nYahoo Finance (17. Dezember 2026).",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "kicker": "Wall Street · Donnerstag",
+   "fecha": "Do., 17. Dezember 2026",
+   "foto": "NVDA",
+   "indices": [
+    [
+     "Nvidia",
+     "+11,75 %",
+     "137,77 $",
+     "teal"
+    ]
+   ],
+   "pregunta": "Neues Geld für KI-Chips",
+   "voz": "Nvidia plus 11,8 Prozent an einem Tag."
+  },
+  {
+   "tipo": "cifra",
+   "n": 1,
+   "label": "Der Grund",
+   "big": "17 Mrd. $",
+   "delta": "Kredit für Nvidia-Chips",
+   "color": "gold",
+   "nota": "Anthropic verhandelt laut HNGN\nmit Banken.",
+   "voz": "Eins. Laut HNGN verhandelt Anthropic über rund 17 Milliarden Dollar Kredit, um Nvidia-Chips zu kaufen."
+  },
+  {
+   "tipo": "cifra",
+   "n": 2,
+   "label": "Exportkontrollen",
+   "big": "Entlastung",
+   "delta": "Anhörung von Lutnick",
+   "color": "teal",
+   "nota": "Huang habe die nationale Sicherheit\nnicht gefährdet (HNGN).",
+   "voz": "Zwei. Handelsminister Lutnick sagte, Jensen Huang habe die nationale Sicherheit nicht gefährdet."
+  },
+  {
+   "tipo": "kpis",
+   "n": 3,
+   "label": "Der Tag",
+   "items": [
+    [
+     "+11,75 %",
+     "Nvidia",
+     "teal"
+    ],
+    [
+     "+3,19 %",
+     "S&P 500",
+     "teal"
+    ],
+    [
+     "−27 %",
+     "Nvidia seit Jahresbeginn",
+     "neg"
+    ]
+   ],
+   "nota": "Quelle: TradingView.\nDas sind Daten, keine Kauf- oder Verkaufssignale.",
+   "voz": "Drei. Seit Jahresbeginn liegt Nvidia trotzdem noch rund 27 Prozent im Minus."
+  },
+  {
+   "tipo": "fin",
+   "nombre": "Wall Street auf Deutsch",
+   "titular": "Jeden Morgen:\nDer Tagesbericht",
+   "cta": "Das ganze Video auf dem Kanal",
+   "pregunta": "Haben Sie Nvidia\nim Depot?",
+   "voz": "Haben Sie Nvidia im Depot? Schreiben Sie es in die Kommentare. Das ganze Video finden Sie auf unserem Kanal. Keine Anlageberatung."
+  }
+ ]
+}

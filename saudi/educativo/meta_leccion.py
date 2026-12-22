@@ -4,6 +4,7 @@
 import json, os, re, sys, datetime as dt
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 from comun_leccion import *
+sys.path.insert(0, os.path.join(HERE, "..", "fotos")); import fotos
 import campana
 
 D = os.path.abspath(sys.argv[1]); VJ = json.load(open(f"{D}/video.json")); T_ = dict(json.load(open(f"{D}/times.json")))
@@ -24,15 +25,18 @@ AVISO = f"""إخلاء مسؤولية مهم
 serie_txt = f"سلسلة «{SERIE}»: كل سبت حلقة جديدة تشرح مفهومًا واحدًا من التحليل الفني على الرسم البياني الحقيقي لسهم مدرج في السوق السعودية." + \
             (f" الحلقة القادمة: {fin['siguiente']}." if fin.get("siguiente") else "")
 desc = (f"{I['resumen']}\n\n{cta_desc}" + "\n".join("• " + c for c in fin["claves"]) + f"\n\nالفصول\n{cap}\n\n{serie_txt}\n\nالمصادر: {I['fuentes']}.\n\n{AVISO}\n\n"
-        f"#التحليل_الفني_ببساطة {I['hashtags']}\n\nاشترك في القناة: {CANAL}")
+        f"#التحليل_الفني_ببساطة {I['hashtags']}\n\n{AFILIADO}\n\nاشترك في القناة: {CANAL}")
+if fotos.hay(VJ["ticker"]): desc += "\n\nالصورة: " + "\n".join(fotos.creditos([VJ["ticker"]]))  # crédito de la foto libre (saudi/fotos/)
 assert len(I["titulo"]) <= 100 and "<" not in desc and ">" not in desc and len(desc) < 5000, (len(I["titulo"]), len(desc))
+assert HERRAMIENTAS in desc, "falta el enlace de afiliado (regla de Daniel 11-dic-2026)"
 tags = [SERIE, "Saudi Arabia AI Stocks", VJ["nombre"], VJ["ticker"], VJ["tema"], "التحليل الفني", "أسهم السعودية", "تداول"] + I.get("tags", [])
 json.dump({"title": I["titulo"], "description": desc, "tags": list(dict.fromkeys(tags)), "privacy": "public", "language": "ar", "categoryId": "27"},
           open(f"{D}/meta-youtube-{BASE}-saudi.json", "w"), ensure_ascii=False, indent=1)
 sd = (f"{I['tiktok']}\nالحلقة الكاملة ({VJ['tema']}): {{video:{slug}}}\n{cta_post}"
       f"محتوى تعليمي وليس توصية استثمارية. التحليل الفني يصف الماضي ولا يتنبأ بالمستقبل. لا نملك مراكز في السهم المذكور. صُنع بأدوات الذكاء الاصطناعي.\n"
-      f"اشترك في القناة: {CANAL}\n{I['hashtags_short']}")
+      f"{AFILIADO}\nاشترك في القناة: {CANAL}\n{I['hashtags_short']}")
 assert len(I["titulo_short"]) <= 100 and len(sd) < 5000
+assert HERRAMIENTAS in sd, "falta el enlace de afiliado (regla de Daniel 11-dic-2026)"
 json.dump({"title": I["titulo_short"], "description": sd, "tags": list(dict.fromkeys(tags))[:8] + ["Shorts"], "privacy": "public", "language": "ar", "categoryId": "27"},
           open(f"{D}/meta-short-{BASE}-saudi.json", "w"), ensure_ascii=False, indent=1)
 sys.path.insert(0, os.path.join(HERE, "..", "..", "scripts"))
@@ -94,6 +98,14 @@ for z in g.get("zonas", []):
     ax.text(len(V) * 0.995, z["de"] if abajo else z["a"], ar(z["texto"]), color=col(z.get("color", "gold")), fontsize=26, weight="bold", ha="right", va="top" if abajo else "bottom")
 for m in MED: ax.plot(xs, m["y"], color=m["color"], lw=3.5, ls=m.get("ls", "-"))
 ax.set_xlim(-1, len(V)); ax.set_ylim(ylo, yhi)
+if g.get("rsi"):  # lección de RSI: línea del RSI en el tercio inferior, con las bandas 70/30
+    RR = rsi_rango(VEL, V, g["rsi"]); b0 = ylo - (yhi - ylo) * 0.6; sc = (yhi - ylo) * 0.5 / 100
+    ax.set_ylim(b0, yhi); ax.axhspan(b0 + 70 * sc, b0 + 100 * sc, color=NEG, alpha=0.15, lw=0); ax.axhspan(b0, b0 + 30 * sc, color=TEAL, alpha=0.15, lw=0)
+    ax.plot(xs, b0 + RR * sc, color="#C792EA", lw=3.5)
+if g.get("vol_grande"):  # lección de volumen: barras de volumen en el tercio inferior
+    VV = np.array([v["v"] or 0 for v in V], float); tp = g.get("vol_tope", VV.max() / 1e6 * 1.1) * 1e6
+    ax.set_ylim(ylo - (yhi - ylo) * 0.55, yhi)
+    ax.bar(xs, np.minimum(VV, tp) / tp * (yhi - ylo) * 0.45, bottom=ylo - (yhi - ylo) * 0.55, color=cc, width=0.7, alpha=0.8)
 p = f"{D}/thumbnail-{BASE}-saudi.png"; f.savefig(p, dpi=100, facecolor=BG); plt.close(f)
 im = Image.open(p).convert("RGBA"); lg = Image.open(LOGO).convert("RGBA").resize((170, 170), Image.LANCZOS); im.alpha_composite(lg, (20, 150)); im.convert("RGB").save(p)
 
@@ -108,6 +120,12 @@ for z in g.get("zonas", []):
     ax.axhspan(z["de"], z["a"], color=col(z.get("color", "gold")), alpha=0.35, lw=0)
 for m in MED: ax.plot(xs, m["y"], color=m["color"], lw=3.5, ls=m.get("ls", "-"))
 ax.set_xlim(-1, len(V)); ax.set_ylim(ylo, yhi)
+if g.get("rsi"):
+    ax.set_ylim(b0, yhi); ax.axhspan(b0 + 70 * sc, b0 + 100 * sc, color=NEG, alpha=0.15, lw=0); ax.axhspan(b0, b0 + 30 * sc, color=TEAL, alpha=0.15, lw=0)
+    ax.plot(xs, b0 + RR * sc, color="#C792EA", lw=3.5)
+if g.get("vol_grande"):
+    ax.set_ylim(ylo - (yhi - ylo) * 0.55, yhi)
+    ax.bar(xs, np.minimum(VV, tp) / tp * (yhi - ylo) * 0.45, bottom=ylo - (yhi - ylo) * 0.55, color=cc, width=0.7, alpha=0.8)
 f.text(0.96, 0.81, ar(pregunta, 22), color=GOLD, fontsize=64 if len(pregunta) <= 22 else 50, weight="bold", va="center", ha="right", linespacing=1.0)
 f.text(0.155, 0.90, ar(f"{SERIE} · {VJ['folge']}"), color=MUTED, fontsize=24, weight="bold", va="center", ha="left")
 pb = f"{D}/thumbnail-b-{BASE}-saudi.png"; f.savefig(pb, dpi=100, facecolor=BG); plt.close(f)

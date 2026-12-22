@@ -19,15 +19,19 @@ AVISO = f"""AVISO IMPORTANTE
 • Conflictos de interés: AIAcciones Chile y sus autores no tienen posiciones en las acciones citadas y no reciben pago de las empresas.
 • Riesgos: invertir en acciones implica riesgo de pérdida, incluso de todo el capital. Las rentabilidades pasadas no garantizan rentabilidades futuras. Los datos pueden contener errores; verifícalos en las fuentes originales.
 • Producción: guion, gráficos y locución (voz sintética) generados con herramientas de inteligencia artificial y revisados con las fuentes citadas."""
+HERR = "🛠️ Herramientas que usamos (con enlaces de afiliado): https://aiacciones.cl/herramientas/?utm_source=youtube&utm_medium=descripcion&utm_campaign=herramientas"  # Daniel, 6-dic-2026
 serie_txt = f"Serie «{SERIE}»: un capítulo cada domingo, un concepto de análisis fundamental explicado con las cifras reales de una empresa del IPSA."
-desc = (f"{I['resumen']}{CTA}\n\n" + "\n".join("• " + c for c in fin["claves"]) + f"\n\nCapítulos\n{cap}\n\nFuentes: {I['fuentes']}.\n\n{serie_txt}"
-        + (f" Próximo capítulo: {fin['siguiente']}." if fin.get("siguiente") else "") + f"\n\nMás análisis de acciones chilenas: {WEB}\nCanal: {CANAL}\n\n{AVISO}\n\n{I['hashtags']}")
+TG = "📲 Únete a nuestro canal de Telegram: https://t.me/aiaccioneschile\n"  # Daniel, 9-dic-2026: primera línea de toda descripción de Chile
+_fe = __import__("json").load(open(os.path.join(HERE, "..", "fotos-cl", "fotos.json"))).get(VJ.get("foto", ""), {})
+FOTO = f"\n📷 Foto: {_fe['titulo']}, de {_fe['autor']} ({_fe['licencia']}), Wikimedia Commons: {_fe['pagina']}" if _fe else ""  # Daniel, 13-dic-2026
+desc = (f"{TG}{I['resumen']}{CTA}\n\n" + "\n".join("• " + c for c in fin["claves"]) + f"\n\nCapítulos\n{cap}\n\nFuentes: {I['fuentes']}.\n\n{serie_txt}"
+        + (f" Próximo capítulo: {fin['siguiente']}." if fin.get("siguiente") else "") + f"\n\nMás análisis de acciones chilenas: {WEB}\n{HERR}{FOTO}\nCanal: {CANAL}\n\n{AVISO}\n\n{I['hashtags']}")
 assert len(I["titulo"]) <= 100 and "<" not in desc and ">" not in desc and len(desc.encode()) < 5000, (len(I["titulo"]), len(desc.encode()))
 tags = list(dict.fromkeys([SERIE, "análisis fundamental", "acciones chilenas", "IPSA", "Bolsa de Santiago", "AIAcciones Chile", VJ["nombre"], VJ["ticker"], VJ["tema"]] + I.get("tags", [])))
 json.dump({"title": I["titulo"], "description": desc, "tags": tags, "privacy": "public", "language": "es", "categoryId": "27"},
           open(f"{D}/meta-youtube-{BASE}.json", "w"), ensure_ascii=False, indent=1)
-sd = (f"{I['resumen']}{CTA}\nCapítulo completo ({dur} minutos): {{video:{BASE}}}\nFuentes: {I['fuentes']}. Contenido educativo: no es una recomendación de inversión. "
-      f"Sin posiciones en las acciones citadas. Invertir conlleva riesgo de pérdida. Hecho con inteligencia artificial.\n{WEB}\n{CANAL}\n{I['hashtags_short']}")
+sd = (f"{TG}{I['resumen']}{CTA}\nCapítulo completo ({dur} minutos): {{video:{BASE}}}\nFuentes: {I['fuentes']}. Contenido educativo: no es una recomendación de inversión. "
+      f"Sin posiciones en las acciones citadas. Invertir conlleva riesgo de pérdida. Hecho con inteligencia artificial.\n{WEB}\n{HERR}{FOTO}\n{CANAL}\n{I['hashtags_short']}")
 assert len(I["titulo_short"]) <= 100 and len(sd.encode()) < 5000
 json.dump({"title": I["titulo_short"], "description": sd, "tags": tags[:8] + ["Shorts"], "privacy": "public", "language": "es", "categoryId": "27"},
           open(f"{D}/meta-short-{BASE}.json", "w"), ensure_ascii=False, indent=1)

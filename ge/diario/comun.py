@@ -18,6 +18,12 @@ VOICE = os.environ.get("VOICE", "/mnt/project-files/ge-pipeline/voice/de_DE-thor
 CANAL = "https://www.youtube.com/channel/UC23KiHTq_lULliZwAM3dEpA"
 CANAL_ID = "UC23KiHTq_lULliZwAM3dEpA"
 TELEGRAM = "https://t.me/WallStreetAufDeutsch"   # canal de Telegram; el vídeo largo invita a unirse
+# Landing de herramientas (afiliados TradingView y Stock Analysis), Daniel 11-dic-2026: va en la descripción de cada vídeo nuevo con el aviso
+# de enlace de afiliado. Ver ge/landing/README.md. Copias de este texto en ge/dax/meta_dax.py y ge/calendario/meta_calendario.py (no importan comun).
+HERRAMIENTAS_URL = "https://aiacciones.es/wallstreet/?utm_source=youtube&utm_medium=descripcion&utm_campaign=herramientas"
+HERRAMIENTAS = (f"🛠️ Unsere Tools für Charts und Kursdaten (TradingView, Stock Analysis)*: {HERRAMIENTAS_URL}\n"
+                "*Affiliate-Link (Werbung): Schließen Sie darüber ein kostenpflichtiges Abo ab, erhalten wir eventuell eine Provision. "
+                "Für Sie entstehen keine Mehrkosten.")
 PROGRAMA = "Der Tagesbericht"   # nombre del programa dentro de la marca (no usar «Wall Street Daily», que es una marca existente)
 MARCA = "Wall Street auf Deutsch"; MARCA_EN = "Wall Street auf Deutsch"
 # Colores de la marca (los mismos del kit de ge/marca/): noche #0B1A2E, azul marino #13294B, dorado #D4AF37 (claro #F1D78A), marfil #F5EBDD, sube #22C55E, baja #E5484D

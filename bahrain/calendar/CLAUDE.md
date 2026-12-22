@@ -15,6 +15,10 @@ Reply to Daniel in Spanish; everything the viewer sees or hears is in Arabic. Th
 - **US companies → recommend @NabdWallStreet** (Daniel, 22-nov-2026): in the closing voice line, the outro slide and every text
   (YouTube description, X, Threads, TikTok/Instagram, Telegram, LinkedIn). `enqueue-calendar-bahrain.sh` checks it.
 - US holidays that week (market closed / half day): one short clause.
+- **Tools page (affiliate links), Daniel 11-dic-2026, permanent:** the YouTube description carries
+  `https://aiacciones.es/bahrain/?utm_source=youtube&utm_medium=descripcion&utm_campaign=herramientas` with the affiliate-link notice, before the
+  📺 channel line. `enqueue-calendar-bahrain.sh` adds it if missing. Name TradingView in the Short only if a figure came from it, never as a recommendation.
+  The landing itself lives in `bahrain/landing/` (read its README first).
 
 ## Verify the data (never invent)
 - Dates: the company's own notice (IR page, PR Newswire/GlobeNewswire/Business Wire). Calendar sites (TheStreet "est.", Digrin,

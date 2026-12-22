@@ -1,0 +1,21 @@
+{
+ "out": "short-fundamental-02-ccu-2026-12-13.mp4",
+ "empresa": "Análisis fundamental",
+ "trimestre": "Cap. 2 · CCU",
+ "fuente": "Fuente: CCU, resultados 3T 2026. Cálculos propios.",
+ "escenas": [
+  {"tipo": "titulo", "kicker": "Análisis fundamental en simple", "titulo": "Márgenes", "sub": "cuánto queda de cada peso, con CCU",
+   "big": "$100", "big_fs": 200, "big_label": "facturados por CCU...", "color": "acc", "pregunta": "¿Cuánto llega al final?",
+   "voz": "Si CCU factura cien pesos, ¿cuánto les llega al final a sus accionistas? Veámoslo con sus márgenes."},
+  {"tipo": "cifra", "n": 1, "label": "Margen bruto 3T 2026", "big": "43,3%", "delta": "+0,8 pts vs. 3T 2025", "color": "acc", "foto": "CCU",
+   "voz": "Margen bruto: después de pagar lo que cuesta fabricar y envasar, quedan cuarenta y tres coma tres pesos de cada cien."},
+  {"tipo": "kpis", "n": 2, "label": "De cada $100 se restan", "items": [["−56,7", "costo de ventas", "neg"], ["−38,2", "marketing, distribución\ny administración", "neg"], ["−2,9", "financiero,\nimpuestos y otros", "neg"]],
+   "nota": "Pesos de cada 100 facturados · 3T 2026 (calculado)",
+   "voz": "Pero marketing, distribución y administración se llevan treinta y ocho coma dos pesos más, y los gastos financieros e impuestos, casi tres."},
+  {"tipo": "cifra", "n": 3, "label": "Margen neto 3T 2026", "big": "2,1%", "delta": "≈ 2 de cada 100 pesos", "color": "acc2",
+   "barras": [["3T25", 2.4], ["3T26", 2.1]], "fmt": "{:.1f}", "nota": "Utilidad de los controladores ÷ ingresos (calculado)",
+   "voz": "Al final, a los accionistas les llegaron dos coma uno pesos de cada cien: ese es el margen neto."},
+  {"tipo": "fin", "nombre": "Capítulo 2 · CCU", "titular": "Bruto: lo que deja el producto.\nNeto: lo que llega al final.", "cta": "Capítulo completo en el canal",
+   "voz": "El capítulo completo está en nuestro canal. Contenido educativo, no es recomendación de inversión."}
+ ]
+}

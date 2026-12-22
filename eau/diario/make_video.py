@@ -12,8 +12,11 @@ AUD = os.environ.get("AUD", "aud")
 M = json.load(open(f"{DIR}/mercado.json")); VJ = json.load(open(f"{DIR}/video.json"))
 R, A = calc(M, VJ.get("nombres")); FECHA = dt.date.fromisoformat(R["fecha"]); FECHA_TXT = fecha_ar(FECHA)
 OUT = f"{DIR}/video-bolsa-{R['fecha']}-UAE.mp4"
-CTA = cta_activa(R["fecha"])
-if CTA: VJ["voz"]["s_fin"] = VJ["voz"]["s_fin"].rstrip() + " " + CTA_VOZ
+CTA = cta(R["fecha"])
+if CTA: VJ["voz"]["s_fin"] = VJ["voz"]["s_fin"].rstrip() + " " + CTA[0]
+# Conclusión primero (desde el 7-dic-2026): obligatoria en las sesiones nuevas.
+assert VJ.get("conclusion") or R["fecha"] < SUB_DESDE, "video.json: falta \"conclusion\" (la primera frase del video)"
+if VJ.get("conclusion"): VJ["voz"]["s_title"] = f'{VJ["conclusion"].rstrip()} {AVANCE} {VJ["voz"]["s_title"]}'
 SECS = ["الأخبار", "التحليل الأساسي", "الأسهم", "التحليل الفني", "الأجندة"]; NS = len(SECS)
 LG = load_logo(130); LGS = load_logo(95); LGB = load_logo(230)
 NB = 126  # unas 6 meses de sesiones
@@ -64,14 +67,21 @@ def s_title(t):
 
 def s_news(t):
     N_ = VJ["noticias"]; f = base_fig(1, "أخبار اليوم", N_["titulo"], N_["fuente"]); pal = [GOLD, TEAL, BLUE, NEG, FG]
+    fx = N_.get("foto") if FOTOS.foto(N_.get("foto"), NFW, NFH) is not None else None
     for i, (tag, txt) in enumerate(N_["items"]):
         b = ease((t - i * 0.15) / 0.4)
         if b <= 0: continue
         y = 0.66 - i * 0.14; cc = pal[i % 5]
         f.patches.append(plt.Rectangle((0.945, y - 0.035), 0.006, 0.09, transform=f.transFigure, color=cc, alpha=b, figure=f))
         T(f, 0.93, y + 0.02, tag, cc, 28, "bold", alpha=b)
-        T(f, 0.93, y - 0.03, txt, FG, 25 if len(txt) <= 95 else 22, alpha=b)
-    return to_arr(f)
+        T(f, 0.93, y - 0.03, txt, FG, (25 if len(txt) <= 95 else 22) if not fx else (23 if len(txt) <= 80 else 20), alpha=b)
+    if fx: T(f, 0.04, 0.215, FOTOS.credito(fx), MUTED, 12, ha="left")
+    arr = to_arr(f)
+    return con_foto(arr, fx, NFX, NFY, NFW, NFH, ease(t / 0.4)) if fx else arr
+
+
+# Foto de la empresa de la noticia principal (Daniel, 13-dic-2026): video.json → noticias.foto = "<TICKER>" (eau/fotos/), a la izquierda.
+NFX, NFW = round(0.035 * W), round(0.175 * W); NFY, NFH = round((1 - 0.72) * H), round(0.48 * H)
 
 
 def s_fact(t):
@@ -231,7 +241,7 @@ def s_fin(t):
     T(f, 0.94, 0.80, "أسهم الإمارات · " + FECHA_TXT, FG, 50, "bold", alpha=a)
     T(f, 0.94, 0.715, "\n".join(textwrap.wrap(Fn["titular"], 52)), GOLD, 32, "bold", alpha=a, linespacing=1.05, va="top")
     T(f, 0.94, 0.535, "ملخص يومي بعد إغلاق كل جلسة في سوقي أبوظبي ودبي", BLUE, 27, alpha=a)
-    if CTA: T(f, 0.94, 0.405, CTA_TXT, FG, 28, "bold", alpha=ease((t - 0.3) / 0.5))
+    if CTA: T(f, 0.94, 0.405, CTA[1], FG, 28, "bold", alpha=ease((t - 0.3) / 0.5))
     f.text(0.94, 0.475, CANAL.replace("https://www.", ""), color=BLUE, fontsize=27, ha="right", weight="bold", alpha=a)
     aviso = ("إخلاء مسؤولية: هذا المحتوى تعليمي وإعلامي فقط، ولا يُعد توصية استثمارية أو دعوة لشراء أو بيع أي ورقة مالية أو استشارة مالية شخصية، "
              "ولا يراعي وضعك أو أهدافك أو مدى تحملك للمخاطر. استشر جهة مرخصة من هيئة الأوراق المالية والسلع قبل أي قرار استثماري. "

@@ -4,7 +4,7 @@
 # barras (serie por años), kpis, formula, fin. Toda cifra de pantalla viene escrita en video.json desde datos.json (TradingView) o los informes oficiales.
 # Uso: AUD=<scratch> [VOZ_DIR=<wav por frase>] python3 make_capitulo.py <carpeta del capítulo> [preview]
 #   Escribe <base>-UAE.mp4, subtitulos-<base>-UAE.srt, times.json y guion-<base>-UAE.md.
-import os, sys, json, textwrap, numpy as np
+import os, re, sys, json, textwrap, numpy as np
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 from comun_fund import *
 
@@ -17,6 +17,7 @@ BASE = VJ.get("base", ""); OUT = f"{DIR}/{BASE}-UAE.mp4"
 ESC = VJ.get("escenas", [])
 XR = 0.94   # margen derecho (texto árabe alineado a la derecha)
 LG = load_logo(130); LGB = load_logo(230)
+FOTO = foto_empresa(VJ["simbolo"], 691, 400) if VJ else None; CRED_FOTO = credito_foto(VJ["simbolo"]) if FOTO is not None else ""
 CAP = [e.get("capitulo") for e in ESC if e.get("capitulo")]
 CAP_IDX = [sum(1 for x in ESC[:i + 1] if x.get("capitulo")) for i in range(len(ESC))]
 ORD = ["", "الأولى", "الثانية", "الثالثة", "الرابعة", "الخامسة", "السادسة", "السابعة", "الثامنة", "التاسعة", "العاشرة", "الحادية عشرة", "الثانية عشرة"]
@@ -63,7 +64,15 @@ def s_portada(i, e, t):
     T(f, XR, 0.665, VJ["tema"], BG, 70 if len(VJ["tema"]) <= 28 else 54, "bold", va="center", alpha=a)
     T(f, XR, 0.50, f"بالأرقام الحقيقية لشركة {VJ['nombre']}", FG, 42, "bold", alpha=ease((t - 0.15) / 0.5))
     T(f, XR, 0.44, f"({VJ['ticker']})", MUTED, 28, "bold", alpha=ease((t - 0.2) / 0.5))
-    if e.get("sub"): T(f, XR, 0.36, e["sub"], MUTED, 28, alpha=ease((t - 0.25) / 0.5))
+    ph = FOTO is not None  # foto de la empresa a la izquierda, con su crédito (Daniel, 13-dic-2026)
+    if ph:
+        ax = f.add_axes([0.05, 0.215, 0.36, 0.37]); ax.imshow(FOTO, alpha=ease((t - 0.1) / 0.5)); ax.axis("off")
+        T(f, 0.05, 0.19, CRED_FOTO, MUTED, 14, ha="left", alpha=ease((t - 0.1) / 0.5))
+    if e.get("gancho"):  # la conclusión con la cifra clave, en pantalla desde el primer segundo (Daniel, 6-dic-2026)
+        gx = 0.44 if ph else 0.06
+        rect(f, gx, 0.315, XR - gx, 0.085, NAVY, ease((t - 0.2) / 0.5)); rect(f, XR - 0.004, 0.315, 0.004, 0.085, GOLD, ease((t - 0.2) / 0.5))
+        T(f, XR - 0.02, 0.357, e["gancho"], GOLD, 34, "bold", va="center", alpha=ease((t - 0.2) / 0.5))
+    elif e.get("sub"): T(f, XR, 0.36, e["sub"], MUTED, 28, alpha=ease((t - 0.25) / 0.5))
     T(f, XR, 0.25, "محتوى تعليمي، وليس توصية استثمارية", BLUE, 28, "bold", alpha=ease((t - 0.35) / 0.5))
     return with_logo(to_arr(f), LGB, x=60, y=40)
 
@@ -184,6 +193,10 @@ def s_formula(i, e, t):
     return to_arr(f)
 
 
+# TradingView solo se nombra si alguna cifra salió de ahí (Daniel, 11-dic-2026): lo decide la fuente de las escenas.
+TV_AVISO = " ومن TradingView" if any("TradingView" in (e.get("fuente") or "") for e in ESC) or "TradingView" in VJ.get("fuente_general", "") else ""
+
+
 def s_fin(i, e, t):
     f = fig(W, H); a = ease(t / 0.5)
     T(f, XR, 0.86, f"الحلقة {VJ['capitulo_n']}: {VJ['tema']}", FG, 42, "bold", alpha=a)
@@ -192,10 +205,9 @@ def s_fin(i, e, t):
         T(f, XR, 0.73 - k * 0.062, "• " + c, FG, 25, alpha=ease((t - 0.1 - k * 0.1) / 0.4))
     b = ease((t - 0.3) / 0.5)
     if e.get("siguiente"): T(f, XR, 0.46, "الحلقة القادمة: " + e["siguiente"], GOLD, 26, "bold", alpha=b)
-    if VJ.get("_cta"): T(f, XR, 0.41, CTA_TXT, BLUE, 24, "bold", alpha=b)
-    else: T(f, XR, 0.41, "اشترك في القناة · youtube.com/@AIStocksUAE", BLUE, 24, "bold", alpha=b)
+    T(f, XR, 0.41, CTA_TXT if VJ.get("_cta") else SUB_TXT, BLUE, 24, "bold", alpha=b)
     aviso = (f"إخلاء مسؤولية: محتوى تعليمي وإعلامي فقط، وليس توصية استثمارية ولا دعوة لشراء أو بيع أي سهم. {VJ['nombre']} مجرد مثال للشرح. "
-             "الأرقام من القوائم المالية الرسمية للشركة ومن TradingView، والحسابات الخاصة موضحة بعبارة «محسوب». لا نصدر أسعارًا مستهدفة. "
+             "الأرقام من القوائم المالية الرسمية للشركة" + TV_AVISO + "، والحسابات الخاصة موضحة بعبارة «محسوب». لا نصدر أسعارًا مستهدفة. "
              "لا نملك مراكز في الأسهم المذكورة. الاستثمار في الأسهم ينطوي على مخاطر. النص والرسوم والصوت (صوت اصطناعي) من إعداد أدوات الذكاء الاصطناعي.")
     T(f, XR, 0.33, wrap(aviso, 120), MUTED, 16, linespacing=1.6, alpha=a, va="top")
     return with_logo(to_arr(f), LGB, x=60, y=70)
@@ -244,13 +256,21 @@ def control():
         for mal in ("اشتر", "بِع ", "سعر مستهدف", "رخيص", "فرصة شراء", "ننصح"):
             if mal in e.get("voz", ""): err.append(f"escena {k}: palabra de recomendación «{mal}» en la locución")
     if not any(e.get("tipo") == "fin" for e in ESC): err.append("falta la escena fin")
+    if VJ["capitulo_n"] >= 4:  # desde el capítulo 4 (Daniel, 6-dic-2026): la conclusión en los primeros segundos
+        p0 = ESC[0]
+        if p0.get("tipo") != "portada" or not p0.get("gancho"): err.append("la portada necesita «gancho»: la conclusión con la cifra clave")
+        elif p0["voz"].lstrip().startswith(("مرحب", "أهلا", "أهلًا")): err.append("la portada empieza por la conclusión, no por el saludo")
+        else:
+            f0 = re.split(r"(?<=[.!?؟])\s+", p0["voz"].strip())[0]
+            if len(f0.split()) > 22 or not re.search(r"\d|واحد|اثن|ثلاث|أربع|خمس|ست|سبع|ثمان|تسع|عشر|مئة|ألف|مليار|مليون", f0):
+                err.append("la primera frase de la portada debe ser la conclusión con su cifra (≤22 palabras, ~8 s)")
     if err: sys.exit("CONTROL DE CALIDAD:\n- " + "\n- ".join(err))
 
 
 if __name__ == "__main__":
     control()
     VJ["_cta"] = cta_activa(VJ["publicar"])
-    if VJ["_cta"]: ESC[-1]["voz"] = ESC[-1]["voz"].rstrip() + " " + CTA_VOZ
+    ESC[-1]["voz"] = ESC[-1]["voz"].rstrip() + " " + (CTA_VOZ if VJ["_cta"] else SUB_VOZ)
     if PREVIEW:
         ov = overlay([[(0, 99, frases(e["voz"])[0])] for e in ESC], [0] * len(ESC))
         for j, e in enumerate(ESC): Image.fromarray(ov(frame(j, 1.0), j, 1.0)).save(os.path.join(AUD, f"prev_{j:02d}_{e.get('id', e['tipo'])}.png"))

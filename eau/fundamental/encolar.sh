@@ -3,6 +3,7 @@
 # de la rama youtube-cola. Después: youtube-eau.yml sube a YouTube (@AIStocksUAE), buffer.yml publica en X (carpeta del vídeo; Facebook deshabilitado desde el 27-nov-2026, se marca omitido)
 # y en LinkedIn (Short como vídeo nativo), TikTok e Instagram (carpeta del Short), y telegram-eau.yml en Telegram. Igual que eau/diario/encolar.sh.
 set -e
+HERE=$(cd "$(dirname "$0")" && pwd)
 B=$(cd "$1" && pwd); BASE=$(python3 -c "import json;print(json.load(open('$B/video.json'))['base'])"); S=${SCRATCH:-/tmp/eau-scratch}; mkdir -p $S
 for f in $BASE-UAE.mp4 short-$BASE-UAE.mp4 meta-youtube-$BASE-UAE.json meta-short-$BASE-UAE.json miniatura-$BASE-UAE.png post-x-$BASE-UAE.txt \
          post-telegram-$BASE-UAE.txt post-linkedin-$BASE-UAE.txt post-tiktok-$BASE-UAE.txt post-instagram-$BASE-UAE.txt; do
@@ -42,3 +43,5 @@ for i in 1 2 3 4; do git pull -q --rebase origin youtube-cola 2>/dev/null; git p
 for i in $(seq 80); do git pull -q origin youtube-cola 2>/dev/null; [ -f $C/resultado.json ] && [ -f $CS/resultado.json ] && break; sleep 15; done
 V=$(python3 -c "import json;print(json.load(open('$C/resultado.json'))['videoId'])"); SH=$(python3 -c "import json;print(json.load(open('$CS/resultado.json'))['videoId'])")
 echo "fundamental EAU $BASE: YouTube $V, Short $SH" | tee -a $B/ids.txt
+# Segundo Short del capítulo (si existe): en espera hasta el martes siguiente, 18:00 EAU (encolar_b.sh, liberar-EAU.yml)
+if [ -s $B/short-b-$BASE-UAE.mp4 ]; then bash $HERE/encolar_b.sh "$B"; fi

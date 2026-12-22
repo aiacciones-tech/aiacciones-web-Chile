@@ -6,6 +6,8 @@ del DAX, sin tocar el Tagesbericht. Daniel recibe un reporte por correo el **22-
 Valen todas las reglas de `ge/diario/CLAUDE.md` (Keine Anlageberatung, transparencia IA, nunca inventar, archivos `-GE`, secretos `_GE`;
 solo se toca `ge/`, `*-GE.yml` y `cola-ge/`).
 
+> **Enlace de herramientas (afiliado), Daniel 11-dic-2026, permanente:** la descripción de cada vídeo nuevo lleva el enlace a `https://aiacciones.es/wallstreet/?utm_source=youtube&utm_medium=descripcion&utm_campaign=herramientas` con el aviso «*Affiliate-Link (Werbung)». Lo ponen solos los generadores de metadatos (`HERRAMIENTAS` en `ge/diario/comun.py`); no lo quites. En la locución o en pantalla, TradingView solo se nombra si el dato salió de ahí, como fuente y nunca en tono de recomendación. Ver `ge/landing/README.md`.
+
 ## Cuándo
 Cada día de sesión de **Xetra** (lunes a viernes salvo festivos de la Bolsa de Fráncfort: 24, 25, 26 y 31 de diciembre, 1 de enero,
 Viernes Santo, Lunes de Pascua, 1 de mayo). Cierre 17:30 de Berlín. `datos-dax-GE.yml` corre a las 17:05 UTC (18:05 Berlín en invierno)
@@ -16,6 +18,9 @@ y los Shorts extra del diario a las 12:15 y 15:05: el DAX de la tarde no choca c
 ## Contenido (45-58 s, `short.json` con el `make_short.py` del diario)
 1. `titulo`: kicker «DAX · Handelstag vom», fecha corta, DAX y otro índice (MDAX o Euro Stoxx 50) con % y cierre, y un gancho de 2-4 palabras.
    Voz: «DAX, Dienstag, 24. November. [gancho]. Drei Punkte.»
+   **Foto (regla de Daniel del 13-dic-2026):** `"foto": "<TICKER>"` con la empresa protagonista de la escena 2 si está en `ge/fotos/fotos.json`
+   (si no, añádela con `ge/fotos/pedir.sh`, ver `ge/fotos/README.md`); con foto, solo el DAX en `indices` (el segundo índice se solapa).
+   `meta_dax.py` pone el crédito con enlace en la descripción. Sin foto libre, sin foto.
 2. `cifra` 1 «Das Wichtigste»: el porqué del día en el DAX (dato macro, noticia de empresa, Wall Street, aranceles…) con fuente.
    Solo lo publicado hoy (Handelsblatt, Börse Online, finanzen.net, boerse.de, Reuters Deutschland, dpa-AFX vía finanzen.net/onvista,
    notas de empresa). Sin motivo publicado: «Keine konkrete Meldung in der Presse».
@@ -33,8 +38,9 @@ Campos extra de `short.json` para `meta_dax.py`: `fecha` (ISO), `titulo_yt` (≤
 `resumen`, `claves` (3-4), `tags` (empresas citadas) y `fuente`.
 
 ## Pasos de cada día (la tarea programada arranca a las 17:20 UTC)
-1. Datos: `git fetch origin +datos-dax-ge:datos-dax-ge` (con +) o clon de la rama; `datos/dax-<hoy>.json`. Si no está a las 17:40 UTC, empuja un cambio
-   inocuo de `ge/dax/datos_dax.py` (p. ej. la fecha de la cabecera) a una rama `claude/ge-dax-<fecha>`: el push dispara `datos-dax-GE.yml`.
+1. Datos: lanza `gh api -X POST repos/aiacciones-tech/aiacciones-web-chile/actions/workflows/datos-dax-GE.yml/dispatches -f ref=main`
+   (sin cron desde el 10-dic-2026: GitHub lo retrasaba horas) y espera 1-2 min a `datos/dax-<hoy>.json` en la rama `datos-dax-ge`
+   (`git fetch --depth 1 origin +datos-dax-ge:refs/remotes/origin/datos-dax-ge`, con el +; la ruta va sin `ge/dax/`).
    Comprueba que `generado` es posterior a las 16:45 UTC (en verano, 15:45): si no, son datos de media sesión.
 2. `python3 ge/dax/dax.py <dax.json>`: cierres, amplitud, ganadoras/perdedoras, volumen inusual, contexto (MDAX, TecDAX, Euro Stoxx 50, EUR/USD, Bund).
    Si `origen_acciones` es «lista», la composición sale de la lista DAX40 de `datos_dax.py`: revísala tras cada revisión trimestral del índice

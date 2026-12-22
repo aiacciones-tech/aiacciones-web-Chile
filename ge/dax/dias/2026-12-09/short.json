@@ -1,0 +1,33 @@
+{
+ "fecha": "2026-12-09",
+ "cabecera": "DAX am Abend · 9. Dezember 2026",
+ "out": "dax-2026-12-09-GE.mp4",
+ "fuente": "Quellen: TradingView (Xetra-Schlusskurse), dpa-AFX\nüber ariva.de (9. Dezember 2026).",
+ "titulo_yt": "MTU Aktie +4,3 % – DAX +0,8 % nah an 26.000 vor dem Fed-Zinsentscheid",
+ "resumen": "Der DAX schließt am Mittwoch, 9. Dezember, 0,84 % höher bei 25.975,26 Punkten und steigt zeitweise über 26.000. Laut dpa-AFX warten Anleger auf den Zinsentscheid der US-Notenbank und die Zahlen von Broadcom am Abend.",
+ "claves": ["MTU Aero Engines +4,29 %, Airbus +2,52 %, Rheinmetall +2,41 %",
+            "Symrise −1,83 %, Beiersdorf −1,25 %",
+            "MDAX +1,63 %, Euro Stoxx 50 +0,59 %",
+            "DAX 3,8 % über der 200-Tage-Linie, 3,8 % unter dem Rekordhoch (berechnet)"],
+ "tags": ["MTU Aero Engines", "Airbus", "Rheinmetall", "Symrise", "Fed"],
+ "escenas": [
+  {"tipo": "titulo", "kicker": "DAX · Handelstag vom", "fecha": "Mi., 9. Dezember 2026",
+   "indices": [["DAX", "+0,84 %", "25.975,26", "teal"], ["MDAX", "+1,63 %", "30.622,29", "teal"]],
+   "pregunta": "Nah an 26.000 Punkten",
+   "voz": "DAX, Mittwoch, 9. Dezember. Nah an 26.000 Punkten. Drei Punkte."},
+  {"tipo": "cifra", "n": 1, "label": "Das Wichtigste", "big": "+0,84 %", "delta": "DAX schließt bei 25.975 Punkten", "color": "teal",
+   "nota": "Zeitweise über 26.000 Punkten.\nHeute Abend: Fed-Zinsentscheid\nund Broadcom-Zahlen (dpa-AFX).",
+   "voz": "Eins. Der DAX steigt um 0,8 Prozent auf 25.975 Punkte, zeitweise sogar über 26.000. Heute Abend folgen der Zinsentscheid der US-Notenbank und die Zahlen von Broadcom."},
+  {"tipo": "cifra", "n": 2, "label": "Gewinner und Verlierer", "big": "+4,29 %", "delta": "MTU vorn", "color": "teal",
+   "barras": [["MTU", 4.29], ["Airbus", 2.52], ["Beiersdorf", -1.25], ["Symrise", -1.83]],
+   "nota": "Luftfahrt- und Rüstungswerte vorn.\nMDAX steigt um 1,6 %.",
+   "voz": "Zwei. MTU steigt um 4,3 Prozent, Airbus um 2,5 und Rheinmetall um 2,4 Prozent. Symrise verliert 1,8 Prozent, Beiersdorf 1,3 Prozent."},
+  {"tipo": "kpis", "n": 3, "label": "Charttechnik DAX",
+   "items": [["55", "RSI 14", "blue"], ["+3,8 %", "über der 200-Tage-Linie (berechnet)", "teal"], ["−3,8 %", "unter dem Rekordhoch vom 12. November", "neg"]],
+   "nota": "Das sind Daten, keine Kauf- oder Verkaufssignale.",
+   "voz": "Drei. Der DAX liegt 3,8 Prozent über seiner 200-Tage-Linie und ebenso 3,8 Prozent unter dem Rekordhoch."},
+  {"tipo": "fin", "nombre": "Wall Street auf Deutsch", "titular": "Morgen früh:\nFed und Wall Street", "cta": "Tagesbericht vor Börsenstart",
+   "pregunta": "Überrascht Sie\ndas MTU-Plus?",
+   "voz": "Überrascht Sie das MTU-Plus? Schreiben Sie es in die Kommentare. Den Fed-Entscheid gibt es morgen früh im Tagesbericht. Keine Anlageberatung."}
+ ]
+}

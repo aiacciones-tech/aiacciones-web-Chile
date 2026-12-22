@@ -4,9 +4,9 @@
 # Uso: python3 meta_sahm.py <carpeta de la acción>   (después de make_sahm.py: usa el fotograma del gancho como portada)
 import json, os, re, sys, datetime as dt
 HERE = os.path.dirname(os.path.abspath(__file__))
-sys.path[:0] = [HERE, os.path.join(HERE, "..", "educativo"), os.path.join(HERE, "..", "diario")]
+sys.path[:0] = [HERE, os.path.join(HERE, "..", "educativo"), os.path.join(HERE, "..", "diario"), os.path.join(HERE, "..", "fotos")]
 from comun_leccion import *
-import campana
+import campana, fotos
 
 D = os.path.abspath(sys.argv[1]); SJ = json.load(open(f"{D}/short.json")); BASE = SJ["base"]; I = SJ["info"]
 CTA = campana.activa(dt.date.fromisoformat(SJ["publicar"]))
@@ -18,9 +18,12 @@ AVISO = ("محتوى تعليمي وإعلامي فقط ولا يُعد توصي
 assert I["titulo"].startswith(SJ["busqueda"]) or I["titulo"].startswith("تحليل " + SJ["busqueda"]), "el título empieza por la búsqueda"
 lineas = "\n".join("• " + l for l in I["lineas"])
 fuente = next((e.get("fuente", "") for e in SJ["escenas"] if e["tipo"] == "cifras"), "")
+_cf = fotos.creditos([SJ["simbolo"].split(":")[1]])  # crédito de la foto libre de la empresa (regla de Daniel 13-dic-2026)
+fotos_linea = ("الصورة (Wikimedia Commons، رخصة حرة): " + _cf[0] + "\n\n") if _cf else ""
 desc = (f"{I['resumen']}\n\n{lineas}\n\n{cta_post}{fuente}\nالأسعار حتى إغلاق {SJ['ultima_vela']} (TradingView).\n\n{AVISO}\n\n"
-        f"اشترك في القناة: {CANAL}\n{I['hashtags']}")
+        f"{fotos_linea}{AFILIADO}\n\nاشترك في القناة: {CANAL}\n{I['hashtags']}")
 assert len(I["titulo"]) <= 100 and "<" not in desc and ">" not in desc and len(desc) < 5000, (len(I["titulo"]), len(desc))
+assert HERRAMIENTAS in desc, "falta el enlace de afiliado (regla de Daniel 11-dic-2026)"
 tags = I.get("tags", []) + ["Saudi Arabia AI Stocks", "تداول", "أسهم السعودية", "Shorts"]
 tags = list(dict.fromkeys(tags))
 while len(",".join(tags)) > 480: tags.pop()

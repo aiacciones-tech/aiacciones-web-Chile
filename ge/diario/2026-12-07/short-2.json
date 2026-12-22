@@ -1,0 +1,50 @@
+{
+ "cabecera": "Aktie des Tages · 7. Dezember 2026",
+ "out": "short-2-bolsa-2026-12-07-GE.mp4",
+ "fuente": "Quellen: TradingView\nund Motley Fool (7. Dezember 2026).",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "kicker": "Aktie des Tages · Wall Street",
+   "fecha": "Mo., 7. Dezember 2026",
+   "indices": [
+    [
+     "Nvidia",
+     "−5,72 %",
+     "130,87 $",
+     "neg"
+    ]
+   ],
+   "pregunta": "Bericht verschoben",
+   "voz": "Nvidia minus 5,7 Prozent: Der Quartalsbericht kommt zu spät."
+  },
+  {
+   "tipo": "cifra",
+   "n": 1,
+   "label": "Was ist passiert?",
+   "big": "10-Q",
+   "delta": "Quartalsbericht an die SEC verschoben",
+   "color": "gold",
+   "nota": "Laut Motley Fool: wesentliche Schwächen\nin der internen Finanzkontrolle.",
+   "voz": "Eins. Laut Motley Fool verschob Nvidia seinen Bericht an die SEC und meldete Schwächen in der internen Kontrolle."
+  },
+  {
+   "tipo": "cifra",
+   "n": 2,
+   "label": "Frühere Zahlen",
+   "big": "Keine",
+   "delta": "Korrektur früherer Zahlen (laut Nvidia)",
+   "color": "teal",
+   "nota": "Motley Fool (7. Dezember 2026).\nDas sind Daten, keine Kauf- oder Verkaufssignale.",
+   "voz": "Zwei. Frühere Abschlüsse müssen laut dem Konzern voraussichtlich nicht korrigiert werden."
+  },
+  {
+   "tipo": "fin",
+   "nombre": "Wall Street auf Deutsch",
+   "titular": "Jeden Morgen:\nDer Tagesbericht",
+   "cta": "Das ganze Video auf dem Kanal",
+   "pregunta": "Überrascht Sie\ndie Nachricht?",
+   "voz": "Überrascht Sie die Nachricht? Schreiben Sie es in die Kommentare. Den ganzen Tagesbericht finden Sie auf unserem Kanal. Keine Anlageberatung."
+  }
+ ]
+}

@@ -1,0 +1,59 @@
+# Anuncia en el canal de Telegram en inglés UAE Stocks & Dividends (t.me/UAEDividends, código uaeen) cada vídeo y Short
+# de cola-uaeen/ (rama youtube-cola) en cuanto es público en YouTube, con uaeen/telegram/telegram-UAEEN.py:
+# vídeo largo = miniatura + resumen + enlace; Short = vídeo nativo + enlaces al Short y al vídeo completo. Todo en inglés.
+# No toca nada del canal árabe @AIStocksUAE (cola-eau/, telegram-eau.yml, secretos _EAU).
+# Secretos (Settings > Secrets and variables > Actions): TELEGRAM_BOT_TOKEN_UAEEN (token de @BotFather) y
+# TELEGRAM_CHANNEL_UAEEN (@UAEDividends; también vale como variable). El bot tiene que ser administrador del canal.
+# Se lanza solo al terminar "Subir videos a YouTube (UAE Stocks & Dividends)". "Run workflow": modo=verificar (bot y canal),
+# ver (muestra los posts pendientes sin publicar) o publicar. El código se toma de main; la cola, de youtube-cola.
+name: Publicar en Telegram (UAE Stocks & Dividends)
+concurrency: telegram-uaeen
+on:
+  workflow_run:
+    workflows: ["Subir videos a YouTube (UAE Stocks & Dividends)"]
+    types: [completed]
+  workflow_dispatch:
+    inputs:
+      modo:
+        description: "verificar (bot y canal), ver (muestra lo pendiente sin publicar) o publicar"
+        default: verificar
+permissions:
+  contents: write
+jobs:
+  telegram:
+    runs-on: ubuntu-latest
+    env:
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN_UAEEN }}
+      TELEGRAM_CHANNEL: ${{ secrets.TELEGRAM_CHANNEL_UAEEN || vars.TELEGRAM_CHANNEL_UAEEN || '@UAEDividends' }}
+      MODO: ${{ github.event_name == 'workflow_run' && 'publicar' || inputs.modo }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Verificar bot y canal
+        if: env.MODO == 'verificar' || env.MODO == 'publicar'
+        run: python3 uaeen/telegram/telegram-UAEEN.py verificar
+      - name: Traer la cola (rama youtube-cola)
+        if: env.MODO == 'ver' || env.MODO == 'publicar'
+        uses: actions/checkout@v4
+        with:
+          ref: youtube-cola
+          path: cola
+      - name: Ver lo pendiente
+        if: env.MODO == 'ver'
+        run: python3 uaeen/telegram/telegram-UAEEN.py ver cola/cola-uaeen
+      - name: Publicar pendientes
+        if: env.MODO == 'publicar'
+        run: python3 uaeen/telegram/telegram-UAEEN.py publicar cola/cola-uaeen
+      - name: Guardar lo publicado
+        if: always() && env.MODO == 'publicar'
+        run: |
+          cd cola
+          [ -d cola-uaeen ] || exit 0
+          git config user.name "aiacciones-bot"
+          git config user.email "aiacciones-bot@users.noreply.github.com"
+          git add cola-uaeen
+          git diff --cached --quiet && exit 0
+          git commit -m "Telegram UAEEN $(date -u +%F)"
+          for i in 1 2 3; do git pull --rebase -q && git push && exit 0; sleep 5; done
+          exit 1

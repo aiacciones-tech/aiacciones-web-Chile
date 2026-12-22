@@ -7,6 +7,8 @@ import json, sys, os, re
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 from comun import *
 import campana
+sys.path.insert(0, os.path.join(HERE, "..", "fotos"))
+import fotos   # créditos de las fotos de empresas (Wikimedia Commons) en las descripciones (Daniel, 13-dic-2026)
 D = sys.argv[1]; I = json.load(open(f"{D}/info.json")); T = dict(json.load(open(f"{D}/times.json")))
 slug = f"bolsa-{I['fecha']}"; F = I["fecha"]
 # Campaña de comentarios y suscripción (campana.py): se añade sola hasta campana.HASTA y luego desaparece.
@@ -34,14 +36,23 @@ cap = "\n".join(f"{mmss(T[k]) if i else '0:00'} {t}" for i, (k, t) in enumerate(
 MIN = max(1, round(T.get("_total", 180) / 60))
 tg_linea = f"📢 Kostenlos unserem Telegram-Kanal folgen: {TELEGRAM}"
 imp_linea = f"\nImpressum: {imp}" if imp else ""
+def _ticks_foto(js):
+    try: J = json.load(open(f"{D}/{js}"))
+    except Exception: return []
+    if "acciones" in J: return [a.get("foto", a["ticker"]) for a in J["acciones"]]
+    return [e["foto"] for e in J.get("escenas", []) if e.get("foto")]
+FOTOS = fotos.creditos_desc(_ticks_foto("video.json")); FOTOS_N = f"\n\n{FOTOS}" if FOTOS else ""
 desc = (f"{I['resumen']}\n\n{tg_linea}\n\n{cta_desc}" + "\n\n".join("• " + c for c in I["claves"]) +
-        f"\n\nKapitel\n{cap}\n\nQuellen: {I['fuentes']}. Keine Positionen in den genannten Aktien.\n\n{AVISO}\n\n{I['hashtags']}\n\nKanal abonnieren: {CANAL}\n{tg_linea}{imp_linea}")
+        f"\n\nKapitel\n{cap}\n\nQuellen: {I['fuentes']}. Keine Positionen in den genannten Aktien.{FOTOS_N}\n\n{HERRAMIENTAS}\n\n{AVISO}\n\n{I['hashtags']}\n\nKanal abonnieren: {CANAL}\n{tg_linea}{imp_linea}")
+if len(desc.encode()) > 4900 and desc.endswith(f"\n{tg_linea}{imp_linea}"):   # YouTube corta en 5000 bytes: sobra la 2.ª línea de Telegram antes que el enlace de herramientas
+    desc = desc[: -len(f"\n{tg_linea}{imp_linea}")] + imp_linea
 assert len(I["titulo"]) <= 100 and "<" not in desc and ">" not in desc and len(desc) < 5000, (len(I["titulo"]), len(desc))
 json.dump({"title": I["titulo"], "description": desc, "tags": I["tags"], "privacy": "public", "language": "de", "categoryId": "27"}, open(f"{D}/meta-youtube-{F}-GE.json", "w"), ensure_ascii=False, indent=1)
 sd = (f"{I['resumen']}\nDas ganze Video (Nachrichten, Fundamentales und Charttechnik): {{video:{slug}}}\n"
       f"Quellen: {I['fuentes']}. Erstellt von Wall Street auf Deutsch am {I['elaborado']} (deutsche Zeit). Keine Anlageberatung, nur Information und Bildung. "
       f"Charttechnik sind Daten, keine Kauf- oder Verkaufssignale. Keine Positionen in den genannten Aktien. Risiko bis zum Totalverlust. Text, Stimme und Grafiken mit KI erstellt.\n"
-      f"{cta_post}Kanal abonnieren: {CANAL}{imp_linea}\n#Shorts #WallStreet #Börse #Aktien #Nasdaq")
+      + (fotos.creditos_desc(_ticks_foto("short.json")) + "\n" if _ticks_foto("short.json") else "") +
+      f"{HERRAMIENTAS}\n{cta_post}Kanal abonnieren: {CANAL}{imp_linea}\n#Shorts #WallStreet #Börse #Aktien #Nasdaq")
 assert len(I["titulo_short"]) <= 100 and len(sd) < 5000
 json.dump({"title": I["titulo_short"], "description": sd, "tags": I["tags"][:6] + ["Shorts"], "privacy": "public", "language": "de", "categoryId": "27"}, open(f"{D}/meta-short-{F}-GE.json", "w"), ensure_ascii=False, indent=1)
 canal_linea = f"Unser YouTube-Kanal: {CANAL}"
@@ -88,7 +99,8 @@ for X in I.get("shorts_extra", []):
     sx = (f"{X['resumen']}\nDas ganze Video zur Sitzung (Nachrichten, Fundamentales und Charttechnik): {{video:{slug}}}\n"
           f"Quellen: {I['fuentes']}. Erstellt von Wall Street auf Deutsch am {I['elaborado']} (deutsche Zeit). Keine Anlageberatung, nur Information und Bildung. "
           f"Charttechnik sind Daten, keine Kauf- oder Verkaufssignale. Keine Positionen in den genannten Aktien. Risiko bis zum Totalverlust. Text, Stimme und Grafiken mit KI erstellt.\n"
-          f"{cta_post}Kanal abonnieren: {CANAL}{imp_linea}\n{X.get('hashtags', '#Shorts #WallStreet #Börse #Aktien')}")
+          + (fotos.creditos_desc(_ticks_foto(f"short-{n}.json")) + "\n" if _ticks_foto(f"short-{n}.json") else "") +
+          f"{HERRAMIENTAS}\n{cta_post}Kanal abonnieren: {CANAL}{imp_linea}\n{X.get('hashtags', '#Shorts #WallStreet #Börse #Aktien')}")
     assert len(sx) < 5000 and "<" not in sx and ">" not in sx
     json.dump({"title": X["titulo"], "description": sx, "tags": (X.get("tags") or I["tags"])[:8] + ["Shorts"], "privacy": "public", "language": "de", "categoryId": "27"},
               open(f"{D}/meta-short{n}-{F}-GE.json", "w"), ensure_ascii=False, indent=1)

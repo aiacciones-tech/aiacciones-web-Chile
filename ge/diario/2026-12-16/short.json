@@ -1,0 +1,75 @@
+{
+ "cabecera": "Wall Street über Nacht · 16. Dezember 2026",
+ "out": "short-bolsa-2026-12-16-GE.mp4",
+ "fuente": "Quellen: TradingView, Motley Fool,\nUnusual Whales (16. Dezember 2026).",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "kicker": "Wall Street · Mittwoch",
+   "fecha": "Mi., 16. Dezember 2026",
+   "foto": "JBL",
+   "indices": [
+    [
+     "Jabil",
+     "+20,99 %",
+     "287,42 $",
+     "teal"
+    ]
+   ],
+   "pregunta": "KI treibt die Prognose",
+   "voz": "Jabil plus 21 Prozent an einem Tag."
+  },
+  {
+   "tipo": "cifra",
+   "n": 1,
+   "label": "Umsatz im Quartal",
+   "big": "12,55 Mrd. $",
+   "delta": "+51 % zum Vorjahr",
+   "color": "teal",
+   "nota": "Laut Motley Fool, über den Erwartungen.",
+   "voz": "Eins. Der Umsatz stieg laut Motley Fool um 51 Prozent auf 12,55 Milliarden Dollar."
+  },
+  {
+   "tipo": "cifra",
+   "n": 2,
+   "label": "KI-Umsatz (Prognose)",
+   "big": "27,6 Mrd. $",
+   "delta": "+92 % im Geschäftsjahr",
+   "color": "gold",
+   "nota": "Jahresprognose angehoben auf\n50,4 Mrd. $ Umsatz (Motley Fool).",
+   "voz": "Zwei. Mit KI will Jabil in diesem Geschäftsjahr rund 27,6 Milliarden Dollar umsetzen, 92 Prozent mehr."
+  },
+  {
+   "tipo": "kpis",
+   "n": 3,
+   "label": "Der Tag",
+   "items": [
+    [
+     "+20,99 %",
+     "Jabil",
+     "teal"
+    ],
+    [
+     "×3,0",
+     "Volumen vs. 10-Tage-Schnitt",
+     "gold"
+    ],
+    [
+     "+1,17 %",
+     "S&P 500",
+     "teal"
+    ]
+   ],
+   "nota": "Quelle: TradingView; Volumen berechnet.\nDas sind Daten, keine Kauf- oder Verkaufssignale.",
+   "voz": "Drei. Das Volumen war rund dreimal so hoch wie üblich."
+  },
+  {
+   "tipo": "fin",
+   "nombre": "Wall Street auf Deutsch",
+   "titular": "Jeden Morgen:\nDer Tagesbericht",
+   "cta": "Das ganze Video auf dem Kanal",
+   "pregunta": "Kannten Sie Jabil\nschon vorher?",
+   "voz": "Kannten Sie Jabil schon vorher? Schreiben Sie es in die Kommentare. Das ganze Video finden Sie auf unserem Kanal. Keine Anlageberatung."
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "fecha": "2026-12-11",
+ "cabecera": "DAX am Abend · 11. Dezember 2026",
+ "out": "dax-2026-12-11-GE.mp4",
+ "fuente": "Quellen: TradingView (Xetra-Schlusskurse), dpa-AFX\nüber ariva.de (11. Dezember 2026).",
+ "titulo_yt": "BMW Aktie +2,8 % gegen den Trend – DAX −1,1 %, Woche −2,3 %",
+ "resumen": "Der DAX schließt am Freitag, 11. Dezember, 1,13 % tiefer bei 25.315,60 Punkten; die Woche endet mit rund 2,3 % Minus. Laut dpa-AFX dominieren KI-Sorgen; Autowerte erholen sich, die Deutsche Börse fällt nach einer gestrichenen Kaufempfehlung.",
+ "claves": ["BMW +2,83 %: Autowerte erholen sich, Anleger nutzen die gesunkenen Bewertungen (dpa-AFX)",
+            "Deutsche Börse −2,77 % nach einer gestrichenen Kaufempfehlung (dpa-AFX)",
+            "MDAX +0,03 %, Euro Stoxx 50 −0,74 %",
+            "DAX 1,1 % über der 200-Tage-Linie, 6,2 % unter dem Rekordhoch (berechnet)"],
+ "tags": ["BMW", "Deutsche Börse", "MTU Aero Engines", "Autoaktien", "KI-Sorgen"],
+ "escenas": [
+  {"tipo": "titulo", "kicker": "DAX · Handelstag vom", "fecha": "Fr., 11. Dezember 2026",
+   "indices": [["DAX", "−1,13 %", "25.315,60", "neg"], ["MDAX", "+0,03 %", "30.329,56", "teal"]],
+   "pregunta": "Schwache Woche",
+   "voz": "DAX, Freitag, 11. Dezember. Eine schwache Woche. Drei Punkte."},
+  {"tipo": "cifra", "n": 1, "label": "Das Wichtigste", "big": "−2,3 %", "delta": "DAX auf Wochensicht", "color": "neg",
+   "nota": "KI-Sorgen dominieren den Markt\n(dpa-AFX).",
+   "voz": "Eins. Der DAX verliert 1,1 Prozent auf 25.316 Punkte. Auf Wochensicht sind es rund 2,3 Prozent Minus. Laut dpa-AFX dominieren die KI-Sorgen."},
+  {"tipo": "cifra", "n": 2, "label": "Gewinner und Verlierer", "big": "+2,83 %", "delta": "BMW vorn", "color": "teal",
+   "barras": [["BMW", 2.83], ["MTU", 2.04], ["DHL Group", -2.65], ["Deutsche Börse", -2.77]],
+   "nota": "Autowerte erholen sich.\nDeutsche Börse: Kaufempfehlung\ngestrichen (dpa-AFX).",
+   "voz": "Zwei. Autowerte erholen sich: BMW plus 2,8 Prozent. Die Deutsche Börse verliert 2,8 Prozent, nachdem eine Kaufempfehlung gestrichen wurde."},
+  {"tipo": "kpis", "n": 3, "label": "Charttechnik DAX",
+   "items": [["44", "RSI 14", "blue"], ["+1,1 %", "über der 200-Tage-Linie (berechnet)", "teal"], ["−6,2 %", "unter dem Rekordhoch vom 12. November", "neg"]],
+   "nota": "Das sind Daten, keine Kauf- oder Verkaufssignale.",
+   "voz": "Drei. Der DAX liegt nur noch 1,1 Prozent über seiner 200-Tage-Linie und 6,2 Prozent unter dem Rekordhoch."},
+  {"tipo": "fin", "nombre": "Wall Street auf Deutsch", "titular": "Samstag früh:\nWall Street", "cta": "Tagesbericht am Samstag",
+   "pregunta": "Haben Sie BMW\nim Depot?",
+   "voz": "Haben Sie BMW im Depot? Schreiben Sie es in die Kommentare. Den Tagesbericht gibt es am Samstagmorgen. Keine Anlageberatung."}
+ ]
+}

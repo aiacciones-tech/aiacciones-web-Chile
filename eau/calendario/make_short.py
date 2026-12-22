@@ -10,6 +10,13 @@ sys.path.insert(0, os.path.join(HERE, "..", "diario")); sys.path.insert(0, HERE)
 from comun import *
 import comun
 from voz_textos import clave
+# Foto de la empresa (Daniel, 13-dic-2026: cada vídeo de acciones lleva una foto de la empresa, solo licencia libre y con crédito).
+# Biblioteca común del canal en eau/fotos/ (fotos.py: foto(ticker, w, h) -> array RGB o None; credito(ticker) -> crédito en latín o "").
+# Clave = campo "foto" de la escena (ticker sin mercado). Sin biblioteca o sin foto, la escena sale igual, sin foto.
+try:
+    sys.path.insert(0, os.path.join(HERE, "..", "fotos")); import fotos as _fotos
+except Exception:
+    _fotos = None
 W, H, FPS = 1080, 1920, 30
 AUD = os.environ.get("AUD", "aud"); MINDUR, MAXDUR = 45.0, 60.0
 LG = load_logo(150); LGB = load_logo(240)
@@ -29,6 +36,21 @@ def caja(f, x0, y0, w, h, c, a=1.0):
     f.patches.append(plt.Rectangle((x0, y0), w, h, transform=f.transFigure, color=col(c), alpha=a, figure=f))
 
 
+def banda(f, t, a, y0, y1):
+    """Foto a todo lo ancho entre y0 e y1, fundida con el fondo para que el texto se lea. Devuelve el crédito o ""."""
+    px = _fotos.foto(t, W, int(round((y1 - y0) * H))) if (_fotos and t) else None
+    if px is None: return ""
+    ax = f.add_axes([0, y0, 1, y1 - y0]); ax.axis("off"); ax.imshow(px, aspect="auto", alpha=a)
+    g = np.zeros((px.shape[0], 1, 4)); g[:, :, :3] = [int(BG[i:i + 2], 16) / 255 for i in (1, 3, 5)]
+    n = px.shape[0]; g[:, 0, 3] = np.concatenate([np.linspace(0.8, 0.55, n // 2), np.linspace(0.55, 1.0, n - n // 2)])
+    ax.imshow(g, aspect="auto", extent=(0, px.shape[1], n, 0))
+    return _fotos.credito(t)
+
+
+def pie(f, c, a, y):
+    if c: L(f, 0.12, y, c, MUTED, 17, "normal", ha="left", alpha=a)
+
+
 def top(f, e):
     T(f, XR, 0.855, S["cabecera"], GOLD, 30, "bold")
     tot = sum(1 for x in S["escenas"] if "n" in x)
@@ -38,14 +60,18 @@ def top(f, e):
 
 def s_gancho(e, t):
     f = fig(W, H); a = ease(t / 0.4)
+    pie(f, banda(f, e.get("foto"), ease((t - 0.15) / 0.4), 0.505, 0.665), ease((t - 0.15) / 0.4), 0.512)
     T(f, XR, 0.80, e["kicker"], GOLD, 40, "bold", alpha=a)
     caja(f, 0, 0.67, 1.0, 0.105, GOLD, a)
     T(f, XR, 0.722, e["semana"], BG, 70, "bold", va="center", alpha=a)
     b = ease((t - 0.15) / 0.4)
     T(f, XR, 0.59, e["estrella"], FG, 92, "bold", alpha=b)
     L(f, XR, 0.545, e["ticker"], BLUE, 44, alpha=b)
-    T(f, XR, 0.46, e["mas"], TEAL, 54, "bold", alpha=ease((t - 0.3) / 0.4), va="top", linespacing=1.3)
-    if e.get("nota"): T(f, XR, 0.31, e["nota"], MUTED, 34, alpha=ease((t - 0.45) / 0.4), va="top", linespacing=1.4)
+    yb = 0.46
+    if e.get("cifra"):  # conclusión con la cifra clave en los primeros segundos (Daniel, 6-dic-2026)
+        T(f, XR, 0.475, e["cifra"], GOLD, 50, "bold", alpha=ease((t - 0.2) / 0.4)); yb = 0.41
+    T(f, XR, yb, e["mas"], TEAL, 54, "bold", alpha=ease((t - 0.3) / 0.4), va="top", linespacing=1.3)
+    if e.get("nota"): T(f, XR, yb - 0.15, e["nota"], MUTED, 34, alpha=ease((t - 0.45) / 0.4), va="top", linespacing=1.4)
     return with_logo(to_arr(f), LG, x=90, y=150)
 
 
@@ -62,7 +88,8 @@ def s_local(e, t):
 
 
 def s_empresa(e, t):
-    f = fig(W, H); top(f, e); a = ease(t / 0.35)
+    f = fig(W, H); a = ease(t / 0.35)
+    cr = banda(f, e.get("foto"), ease((t - 0.12) / 0.4), 0.50, 0.705); top(f, e)
     # día y momento del reporte
     caja(f, 0.08, 0.745, 0.84, 0.065, e.get("color_dia", "blue"), 0.22 * a)
     T(f, XR - 0.02, 0.777, e["dia"], FG, 40, "bold", va="center", alpha=a)
@@ -71,6 +98,7 @@ def s_empresa(e, t):
     T(f, XR, 0.58, e["nombre"], FG, 84 if len(e["nombre"]) < 14 else 66, "bold", alpha=b)
     L(f, XR, 0.535, e["ticker"], BLUE, 42, alpha=b)
     if e.get("sector"): T(f, 0.12, 0.54, e["sector"], GOLD, 32, "bold", ha="left", alpha=b)
+    pie(f, cr, b, 0.507)
     for i, (lab, big, sub) in enumerate(e["kpis"]):
         c = ease((t - 0.25 - i * 0.15) / 0.4); y = 0.43 - i * 0.115
         caja(f, 0.08, y - 0.045, 0.84, 0.1, DIM, 0.55 * c)
@@ -121,6 +149,9 @@ def voz(texto, wav):
 VOCES = []
 if __name__ == "__main__":
     S = json.load(open(sys.argv[1])); E = S["escenas"]
+    # conclusión primero y suscripción con motivo concreto (Daniel, 6-dic-2026; ver README)
+    if not E[0].get("cifra"): sys.exit("falta 'cifra' en el gancho: la conclusión con la cifra clave va en los primeros segundos")
+    if "اشترك" not in E[-1]["voz"] or "اشترك" not in E[-1]["cta"]: sys.exit("el cierre debe pedir la suscripción con un motivo (اشترك ليصلك ...)")
     S["out"] = os.path.join(os.path.dirname(os.path.abspath(sys.argv[1])), S["out"]); os.makedirs(AUD, exist_ok=True)
     if len(sys.argv) > 2 and sys.argv[2] == "preview":
         for i, e in enumerate(E): Image.fromarray(frame(e, 1.0)).save(os.path.join(AUD, f"cal_prev_{i}.png"))

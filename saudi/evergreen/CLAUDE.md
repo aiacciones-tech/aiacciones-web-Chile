@@ -38,3 +38,8 @@ como vídeo nativo con 3-4 datos + conclusión y «فيديو من إعداد ق
    `/mnt/project-files/saudi-evergreen/<base>/`.
 6. Marca la guía `publicada` (IDs) en `plan-saudi.json`, añade la entrada a `saudi/crecimiento/mejoras-saudi.json`
    (`{"tipo": "evergreen", "video": "<id>", "desde": "<fecha>", "nota": "<palabra_clave>"}`, lo lee el informe semanal) y abre o actualiza el PR.
+
+## Enlace de afiliado y TradingView (regla permanente de Daniel, 11-dic-2026)
+- La descripción de **cada vídeo nuevo** (vídeo largo y Short) lleva la línea de la landing de herramientas con su aviso de afiliado: `AFILIADO` de `saudi/diario/comun.py` (enlace `HERRAMIENTAS` = `https://aiacciones.es/saudi/?utm_source=youtube&utm_medium=descripcion&utm_campaign=herramientas`). El generador de metadatos la pone solo y un `assert` impide encolar sin ella. No quitarla ni cambiar la UTM. No se tocan los vídeos ya publicados.
+- Menciona TradingView en el vídeo (voz, pantalla o texto) **solo si el dato salió de TradingView**, como fuente («المصدر: TradingView»), y **nunca en tono de recomendación** (nada de «أفضل منصة», «ننصحك», «اشترك في TradingView», descuentos ni llamadas a la acción hacia la herramienta). Las llamadas a la acción del vídeo siguen siendo solo comentar y suscribirse al canal.
+- La landing está en `saudi/landing/` (lee su README antes de tocarla). Este pipeline no la modifica; tampoco las landings de otros canales ni `espana/`.

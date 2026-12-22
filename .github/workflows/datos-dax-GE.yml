@@ -1,11 +1,10 @@
 # Datos de Xetra (DAX y sus 40 acciones) para el Short diario «DAX am Abend» de Wall Street auf Deutsch (ge/dax/, prueba desde el 24-nov-2026).
-# Lunes a viernes a las 17:05 UTC: 18:05 en Berlín en invierno y 19:05 en verano, después del cierre de Xetra (17:30) y de los 15 min de retraso de TradingView.
-# Guarda ge/dax/datos/dax-<fecha>.json en la rama datos-dax-ge (no en main). En la ejecución programada no guarda nada si Xetra no abrió hoy.
+# Lo lanza la tarea diaria del Short (L-V 17:20 UTC) con workflow_dispatch. Desde el 10-dic-2026 no tiene cron: el de las 17:05 UTC
+# no corrió ni una vez a su hora (GitHub lo retrasaba de 7 a 21 horas, hasta el día siguiente, cuando ya no había sesión que guardar).
+# Guarda ge/dax/datos/dax-<fecha>.json en la rama datos-dax-ge (no en main). (SOLO_DIA_DE_SESION solo valía para el cron.)
 # Un push a una rama claude/** que cambie el script (prueba) también guarda, igual que datos-diario-Nabd.yml.
 name: Datos del Short DAX (Wall Street auf Deutsch)
 on:
-  schedule:
-    - cron: "5 17 * * 1-5"
   workflow_dispatch:
   push:
     branches: ["claude/**"]

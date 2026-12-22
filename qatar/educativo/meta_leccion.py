@@ -4,6 +4,7 @@
 import json, os, re, sys, datetime as dt
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 from comun_leccion import *
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "fotos")); import fotos  # créditos de las fotos (Daniel, 13-dic-2026)
 import campana
 
 D = os.path.abspath(sys.argv[1]); VJ = json.load(open(f"{D}/video.json")); T_ = dict(json.load(open(f"{D}/times.json")))
@@ -25,6 +26,7 @@ serie_txt = f"سلسلة «{SERIE}»: كل {DIA} حلقة جديدة تشرح م
             (f" الحلقة القادمة: {fin['siguiente']}." if fin.get("siguiente") else "")
 desc = (f"{I['resumen']}\n\n{cta_desc}" + "\n".join("• " + c for c in fin["claves"]) + f"\n\nالفصول\n{cap}\n\n{serie_txt}\n\nالمصادر: {I['fuentes']}.\n\n{AVISO}\n\n"
         f"#التحليل_الفني_ببساطة {I['hashtags']}\n\nاشترك في القناة: {CANAL}")
+desc = fotos.con_creditos(con_herramientas(desc), fotos.tickers_de(VJ["escenas"]))  # landing de herramientas con aviso de afiliado (Daniel, 11-dic-2026)
 assert len(I["titulo"]) <= 100 and "<" not in desc and ">" not in desc and len(desc) < 5000, (len(I["titulo"]), len(desc))
 tags = [SERIE, "Qatar AI Stocks", VJ["nombre"], VJ["ticker"], VJ["tema"], "التحليل الفني", "بورصة قطر", "أسهم قطر"] + I.get("tags", [])
 json.dump({"title": I["titulo"], "description": desc, "tags": list(dict.fromkeys(tags)), "privacy": "public", "language": "ar", "categoryId": "27"},
@@ -32,6 +34,7 @@ json.dump({"title": I["titulo"], "description": desc, "tags": list(dict.fromkeys
 sd = (f"{I['tiktok']}\nالحلقة الكاملة ({VJ['tema']}): {{video:{slug}}}\n{cta_post}"
       f"محتوى تعليمي وليس توصية استثمارية. التحليل الفني يصف الماضي ولا يتنبأ بالمستقبل. لا نملك مراكز في السهم المذكور. صُنع بأدوات الذكاء الاصطناعي.\n"
       f"اشترك في القناة: {CANAL}\n{I['hashtags_short']}")
+sd = fotos.con_creditos(con_herramientas(sd), fotos.tickers_de(VJ.get("short") or []))
 assert len(I["titulo_short"]) <= 100 and len(sd) < 5000
 json.dump({"title": I["titulo_short"], "description": sd, "tags": list(dict.fromkeys(tags))[:8] + ["Shorts"], "privacy": "public", "language": "ar", "categoryId": "27"},
           open(f"{D}/meta-short-{BASE}-qatar.json", "w"), ensure_ascii=False, indent=1)

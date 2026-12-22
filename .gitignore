@@ -1,2 +1,9 @@
 __pycache__/
 *.pyc
+
+# Landings de los canales: las arma su workflow landing-*.yml
+*/landing/web/
+
+# Nabd dividendos: el vídeo y la portada no se suben al repo
+nabd/dividendos/semanas/*/*.mp4
+nabd/dividendos/semanas/*/*.png

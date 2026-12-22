@@ -1,0 +1,169 @@
+{
+ "fecha": "2026-12-08",
+ "titular": "Microsoft +4,0 %: Erholung vor der Fed",
+ "nombres": {
+  "CMCSA": "Comcast",
+  "CHTR": "Charter Communications",
+  "AZO": "AutoZone"
+ },
+ "ticker": [
+  "S&P 500 +0,48 %, Nasdaq 100 +0,90 %",
+  "Microsoft +3,99 %: Vorschlag zur KI-Sicherheit",
+  "Charter +11,48 %, Comcast +8,55 %",
+  "AutoZone −6,74 % trotz Zahlen über den Erwartungen",
+  "VIX −6 % auf 21,84",
+  "Heute: Fed-Zinsentscheid um 20 Uhr"
+ ],
+ "voz": {
+  "s_gancho": "Microsoft plus 4 Prozent, Kabelkonzerne bis zu 11 Prozent im Plus: Die Wall Street erholt sich vor der Fed. Was dahintersteckt, in fünf Minuten.",
+  "s_title": "Willkommen zum Tagesbericht von Wall Street auf Deutsch, Sitzung vom Dienstag, 8. Dezember. Das Fazit: Software- und Kabelwerte beendeten eine Serie von zwei Verlusttagen, doch mehr Aktien fielen als stiegen.",
+  "s_indices": "Der S&P 500 gewann 0,48 Prozent auf 7.257,08 Punkte. Der Nasdaq 100 stieg um 0,90 Prozent, der Dow Jones um 0,63 Prozent. Der Russell 2000 verlor dagegen 0,32 Prozent. Im S&P 500 fielen 276 Werte, 220 stiegen, berechnet.",
+  "s_grandes": "Microsoft trug den Markt. Apple, Amazon und Meta stiegen um 1,3 bis 1,6 Prozent. Nvidia und Alphabet gaben leicht nach. Im Dow Jones lieferten Microsoft und IBM je rund 108 Punkte, berechnet.",
+  "s_news": "Was bewegte den Markt? Erstens: Microsoft. Laut Yahoo Finance forderte Präsident Brad Smith gesetzliche Grenzen für die riskantesten KI-Fähigkeiten, etwa KI, die Verschlüsselung knacken könnte. Zweitens: Kabelwerte. Laut Unusual Whales kündigte AT&T-Chef John Stankey schwächere Breitband-Zuwächse an; davon profitierten Charter und Comcast. Drittens: Laut Yahoo Finance stieg das US-Handelsdefizit im Oktober auf 120,3 Milliarden Dollar. Und die Fed: Laut Yahoo Finance erwartet der Markt heute ganz überwiegend eine Zinserhöhung um einen Viertelpunkt.",
+  "s_sectores": "Technologie lag mit plus 1,48 Prozent vorn, Energie und Finanzen stiegen leicht. Am schwächsten waren Gesundheit, zyklischer Konsum und Industrie, jeweils knapp im Minus.",
+  "s_macro": "Die Rendite der 10-jährigen US-Staatsanleihe stieg leicht auf 5,02 Prozent. Der VIX fiel um 6 Prozent auf 21,84 Punkte. Der US-Ölpreis WTI legte 1,3 Prozent auf 82,27 Dollar zu. Für Anleger im Euroraum: Der Euro blieb fast unverändert bei 1,0874 Dollar, der S&P 500 stieg in Euro gerechnet um 0,45 Prozent, berechnet. Der DAX gab gestern 0,16 Prozent nach. Xetra öffnet heute um 9 Uhr.",
+  "s_tech_spx": "Charttechnik: Der S&P 500 liegt weiter 1,5 Prozent unter seiner 200-Tage-Linie bei rund 7.371 Punkten und 1,1 Prozent unter der 20-Tage-Linie. Der RSI liegt bei 44. Das Volumen lag 8 Prozent unter dem Zehn-Tage-Schnitt.",
+  "s_esc_spx": "Positiv wäre ein Schluss über der 20-Tage-Linie bei rund 7.336 Punkten; danach käme die 200-Tage-Linie. Negativ würde ein Schluss unter dem Tief vom Montag bei 7.201 den Blick auf das Tief vom 20. November bei rund 6.883 lenken. Das sind Bedingungen, keine Prognosen.",
+  "s_tech_ndx": "Der Nasdaq 100 liegt 5,3 Prozent unter seiner 200-Tage-Linie und 1,2 Prozent unter der 20-Tage-Linie. Der RSI liegt bei 44. Das Volumen war 22 Prozent niedriger als im Zehn-Tage-Schnitt.",
+  "s_esc_ndx": "Für den Nasdaq 100 wäre ein Schluss über der 20-Tage-Linie bei rund 27.028 Punkten positiv. Unter dem Tief vom Montag bei 26.343 rückt das Tief vom 20. November bei 24.910 in den Blick.",
+  "s_agenda": "Heute entscheidet die Fed um 14 Uhr New Yorker Zeit, 20 Uhr bei uns, über den Leitzins. New York öffnet um 15:30 Uhr unserer Zeit. Broadcom legt heute Zahlen vor, am Donnerstag folgen die Verbraucherpreise und Costco.",
+  "s_fin": "Unser Fazit: Eine Erholung, getragen von wenigen großen Werten, vor dem Fed-Entscheid am Abend. Folgen Sie uns kostenlos auf Telegram, der Link steht in der Beschreibung. Keine Anlageberatung. Text, Stimme und Grafiken sind mit KI erstellt. Bis morgen früh."
+ },
+ "indices": {
+  "titulo": "S&P 500 +0,48 %, Nasdaq 100 +0,90 %, Dow +0,63 %"
+ },
+ "grandes": {
+  "titulo": "Microsoft +4,0 % · Microsoft und IBM bringen je 108 Punkte"
+ },
+ "noticias": {
+  "titulo": "Microsoft, Kabelwerte und die Fed",
+  "fuente": "Quellen: Yahoo Finance, Unusual Whales (8. Dezember 2026).",
+  "items": [
+   [
+    "Microsoft",
+    "Brad Smith fordert Grenzen für riskante KI"
+   ],
+   [
+    "Kabel",
+    "AT&T: schwächere Breitband-Zuwächse"
+   ],
+   [
+    "Handel",
+    "US-Defizit Oktober: 120,3 Mrd. $"
+   ],
+   [
+    "Fed",
+    "Markt erwartet heute +0,25 Punkte"
+   ]
+  ]
+ },
+ "sectores": {
+  "titulo": "Technologie +1,5 % vorn · Gesundheit −0,1 %",
+  "items": [
+   [
+    "Vorn",
+    "Technologie +1,48 %; Energie +0,27 %; Finanzen +0,21 %",
+    "teal"
+   ],
+   [
+    "Hinten",
+    "Gesundheit −0,13 %; Konsum −0,12 %; Industrie −0,08 %",
+    "neg"
+   ]
+  ]
+ },
+ "acciones": [
+  {
+   "ticker": "MSFT",
+   "noticia": "Brad Smith fordert gesetzliche Grenzen für die riskantesten KI-Fähigkeiten (Yahoo Finance).",
+   "lectura": "Größter Beitrag zum Dow: rund 108 Punkte.",
+   "fuente": "Kurs und Volumen: TradingView. Meldung: Yahoo Finance, Motley Fool (8. Dezember 2026). Dow-Beitrag berechnet.",
+   "voz": "Die erste Aktie: Microsoft. Plus 3,99 Prozent auf 476,88 Dollar, umgerechnet rund 439 Euro. Laut Motley Fool schlug der Konzern dem Kongress einen Rahmen für KI-Sicherheit vor. Laut Yahoo Finance soll der Staat gefährliche KI-Modelle prüfen und stoppen können."
+  },
+  {
+   "ticker": "CHTR",
+   "noticia": "AT&T erwartet schwächere Breitband-Zuwächse; Charter nannte am Vortag 2 Mrd. $ Kostensenkungen (Unusual Whales).",
+   "lectura": "Bester Wert im S&P 500.",
+   "fuente": "Kurs und Volumen: TradingView. Meldung: Unusual Whales (8. Dezember 2026).",
+   "voz": "Charter Communications stieg um 11,48 Prozent, der beste Wert im S&P 500. Laut Unusual Whales sprach AT&T von schwächeren Zuwächsen im Breitband. Charter hatte am Vortag Kostensenkungen von 2 Milliarden Dollar vorgestellt."
+  },
+  {
+   "ticker": "CMCSA",
+   "noticia": "Wolfe Research stuft auf Outperform hoch; Abspaltung von NBCUniversal laut Comcast im Plan (Motley Fool).",
+   "lectura": "Volumen deutlich über dem Schnitt.",
+   "fuente": "Kurs und Volumen: TradingView. Meldung: Motley Fool (8. Dezember 2026).",
+   "voz": "Comcast stieg um 8,55 Prozent auf 27,31 Dollar. Laut Motley Fool stufte Wolfe Research die Aktie hoch, auch wegen der geplanten Abspaltung von NBCUniversal Mitte 2027."
+  },
+  {
+   "ticker": "IBM",
+   "noticia": "Laut Motley Fool Optimismus bei Hybrid-Cloud und KI für Unternehmen.",
+   "lectura": "Rund 108 Punkte für den Dow (berechnet).",
+   "fuente": "Kurs und Volumen: TradingView. Einordnung: Motley Fool (8. Dezember 2026). Dow-Beitrag berechnet.",
+   "voz": "IBM gewann 6,76 Prozent auf 286,19 Dollar. Laut Motley Fool setzten Anleger auf das Geschäft mit Hybrid-Cloud und KI für Unternehmen."
+  },
+  {
+   "ticker": "AZO",
+   "noticia": "Zahlen über den Erwartungen; Anleger bewerten das Wachstum neu (Motley Fool).",
+   "lectura": "Schwächster Wert im S&P 500.",
+   "fuente": "Kurs und Volumen: TradingView. Meldung: Motley Fool (8. Dezember 2026).",
+   "voz": "AutoZone fiel um 6,74 Prozent, der schwächste Wert im S&P 500. Laut Motley Fool lagen die Quartalszahlen über den Erwartungen, doch Anleger bewerteten die Wachstumsaussichten neu."
+  }
+ ],
+ "macro": {
+  "titulo": "VIX 21,84 · Rendite 5,02 % · Öl +1,3 %",
+  "items": {
+   "TVC:US10Y": "Rendite leicht höher",
+   "TVC:DXY": "Dollar stabil",
+   "TVC:VIX": "Volatilität sinkt",
+   "TVC:USOIL": "Ölpreis steigt",
+   "TVC:GOLD": "Gold leicht tiefer"
+  },
+  "europa": "DAX −0,16 %, Euro Stoxx 50 −0,23 %: Xetra öffnet heute um 9:00 Uhr."
+ },
+ "tecnico": {
+  "spx": {
+   "titulo": "1,5 % unter der 200-Tage-Linie, RSI 44",
+   "rsi_txt": "neutral",
+   "leyenda": "lower left"
+  },
+  "ndx": {
+   "titulo": "5,3 % unter der 200-Tage-Linie, RSI 44",
+   "rsi_txt": "neutral",
+   "leyenda": "lower left"
+  }
+ },
+ "agenda": {
+  "titulo": "Heute: Fed-Entscheid · Broadcom-Zahlen",
+  "fuente": "Quellen: Yahoo Finance, Unusual Whales (8. Dezember 2026); Termine der Quartalszahlen: TradingView; NYSE-Handelskalender. Deutsche Zeit berechnet.",
+  "filas": [
+   [
+    "2026-12-09",
+    "Fed-Zinsentscheid",
+    "14:00",
+    "geplant"
+   ],
+   [
+    "2026-12-09",
+    "Broadcom: Quartalszahlen",
+    "",
+    "geplant"
+   ],
+   [
+    "2026-12-10",
+    "Verbraucherpreise November",
+    "08:30",
+    "geplant"
+   ],
+   [
+    "2026-12-10",
+    "Costco: Quartalszahlen",
+    "",
+    "geplant"
+   ]
+  ]
+ },
+ "fin": {
+  "titular": "Microsoft +4,0 %: Erholung vor der Fed",
+  "fuentes": "TradingView, Yahoo Finance, Motley Fool, Unusual Whales"
+ }
+}

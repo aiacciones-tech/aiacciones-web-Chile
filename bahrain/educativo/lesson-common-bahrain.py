@@ -138,3 +138,56 @@ def render(frames, durs, clips, sr, W, H, FPS, out, silent, wav, loud=-16, ANIM=
     subprocess.run([ff, "-y", "-i", silent, "-i", wav, "-af", AF, "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-shortest", "-movflags", "+faststart", out],
                    check=True, stderr=subprocess.DEVNULL)
     return times, t0
+
+
+def lineas_rango(velas, V, lineas):
+    """Trend and channel lines of a scene, on the candles V (a contiguous slice of velas).
+    Each line: {p1: [date, price], p2: [date, price] | paralela: <index of another line>, texto, color, desde?, hasta?, ls?}.
+    The slope is per session (candle), not per calendar day; the line is drawn from «desde» (default p1) to «hasta» (default the end)."""
+    import datetime as dt
+    fv = lambda t: dt.datetime.fromtimestamp(t, dt.timezone.utc).date().isoformat()
+    gi = {fv(v["t"]): k for k, v in enumerate(velas)}; i0 = gi[fv(V[0]["t"])]; g = np.arange(i0, i0 + len(V))
+    fechas = np.array([fv(v["t"]) for v in V]); out = []
+    for L in lineas:
+        g1, y1 = gi[L["p1"][0]], float(L["p1"][1])
+        if "paralela" in L: m = out[L["paralela"]]["m"]
+        else: m = (float(L["p2"][1]) - y1) / (gi[L["p2"][0]] - g1)
+        y = y1 + m * (g - g1)
+        y[(fechas < L.get("desde", L["p1"][0])) | (fechas > L.get("hasta", "9999"))] = np.nan
+        out.append({"m": m, "y": y, "texto": L.get("texto", ""), "color": col(L.get("color", "gold")), "ls": L.get("ls", "-")})
+    return out
+
+
+def fmt_vol(x):
+    """Shares traded, in Arabic words for the screen: 382 ألف / 2.23 مليون."""
+    if x >= 1e6: return (f"{x / 1e6:.2f}".rstrip("0").rstrip(".")) + " مليون"
+    return f"{round(x / 1e3):,}" + " ألف"
+
+
+def panel_volumen(av, V, cfg, rev, cols, ar, gold, fg, bg, fs=16, wd=0.7, x_lab=None, alpha=1.0):
+    """Volume panel of a volume lesson (lesson 4…) in the axes av, for the candles V (bars coloured like the candles).
+    cfg = {"tope": shares at which bars are cut, so a single very large deal does not flatten the other bars (cut bars get a ▲),
+           "ref": [{"valor": shares, "texto": …}] dashed reference lines (e.g. a typical session = median of the previous sessions),
+           "marcas": [{"fecha": "YYYY-MM-DD", "texto": …}] circles on bars with their text}."""
+    import datetime as _dt
+    vv = np.array([v["v"] or 0 for v in V], float); n = len(V); xs = np.arange(n)
+    top = float(cfg.get("tope") or vv.max()); h = top * 1.32
+    av.bar(xs[:rev], np.minimum(vv, top)[:rev], color=cols[:rev], width=wd, alpha=0.85)
+    cut = [j for j in range(rev) if vv[j] > top]
+    if cut: av.plot(cut, [top * 1.06] * len(cut), "^", color=fg, ms=fs * 0.55, alpha=alpha)
+    xl = n * 0.99 if x_lab is None else x_lab
+    for r in cfg.get("ref", []):
+        av.axhline(r["valor"], color=gold, lw=1.8, ls="--", alpha=0.9 * alpha)
+        av.text(xl, r["valor"] + top * 0.04, ar(r["texto"]), color=gold, fontsize=fs, weight="bold", ha="right", va="bottom", alpha=alpha,
+                bbox=dict(boxstyle="round,pad=0.15", fc=bg, ec="none", alpha=0.75 * alpha))
+    idx = {_dt.datetime.fromtimestamp(v["t"], _dt.timezone.utc).date().isoformat(): j for j, v in enumerate(V)}
+    for m in cfg.get("marcas", []):
+        j = idx.get(m["fecha"])
+        if j is None or j >= rev: continue
+        y = min(vv[j], top); av.plot([j], [y], marker="o", ms=fs * 1.1, mfc="none", mec=fg, mew=2.6, alpha=alpha)
+        if m.get("texto"):
+            ha = "left" if j < n * 0.5 else "right"; dx = n * 0.025 * (1 if ha == "left" else -1)
+            av.text(j + dx, min(y + top * 0.12, top * 1.22), ar(m["texto"]), color=fg, fontsize=fs, weight="bold", ha=ha, va="center", alpha=alpha,
+                    bbox=dict(boxstyle="round,pad=0.2", fc=bg, ec="none", alpha=0.8 * alpha))
+    av.set_ylim(0, h); av.set_xlim(-1, n + 1); av.set_yticks([])
+    return av

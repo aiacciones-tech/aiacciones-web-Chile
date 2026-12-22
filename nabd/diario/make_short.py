@@ -7,6 +7,7 @@ import os, sys, json, numpy as np
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 from comun import *
 import campana
+sys.path.insert(0, os.path.join(HERE, "..", "fotos")); import fotos  # noqa: E402  (foto libre de la empresa, Daniel 13-dic-2026)
 W, H, FPS = 1080, 1920, 30
 AUD = os.environ.get("AUD", "aud"); MAXDUR = 59.0
 CTA = campana.activa()
@@ -81,7 +82,12 @@ def s_fin(e, t):
 
 
 RX = {"titulo": s_titulo, "cifra": s_cifra, "kpis": s_kpis, "fin": s_fin}
-def frame(e, t): return RX[e["tipo"]](e, t)
+def frame(e, t):
+    """"foto": "<TICKER>" en el JSON del Short (p. ej. «سهم اليوم» o «لماذا تحرك السهم؟»): la foto libre de la empresa va de fondo
+    oscurecido en las escenas (no en el cierre), con su crédito abajo. Sin foto en nabd/fotos/, el Short sale igual."""
+    arr = RX[e["tipo"]](e, t)
+    if S.get("foto") and e["tipo"] != "fin": fotos.fondo(arr, S["foto"], BG, op=0.33 * ease(t / 0.5), credito_y=int(H * 0.775))
+    return arr
 
 
 if __name__ == "__main__":
@@ -94,7 +100,9 @@ if __name__ == "__main__":
     LEAD, TAIL = 0.10, 0.35
     durs = [LEAD + len(a) / sr + TAIL for a, _ in clips]; durs[-1] += 1.0
     print("duración prevista", round(sum(durs), 1), [round(d, 1) for d in durs])
-    if sum(durs) > MAXDUR: sys.exit(f"Short demasiado largo: {sum(durs):.1f} s (máx {MAXDUR}). Acorta la voz.")
+    # Desde el 12-dic-2026 los Shorts del diario llevan "max_s": 38 (objetivo ~30 s; Daniel). Sin el campo, 59 s como antes.
+    MAX_S = min(float(S.get("max_s", MAXDUR)), MAXDUR)
+    if sum(durs) > MAX_S: sys.exit(f"Short demasiado largo: {sum(durs):.1f} s (máx {MAX_S:g}). Acorta la voz.")
     times, t0 = render([lambda t, e=e: frame(e, t) for e in E], durs, ([a for a, _ in clips], [LEAD] * len(E)), sr, W, H, FPS, S["out"],
                        os.path.join(AUD, "short-silent.mp4"), os.path.join(AUD, "short-full.wav"), loud=-14, ANIM=24, XF=6)
     print("listo", S["out"], round(t0, 1), "s")

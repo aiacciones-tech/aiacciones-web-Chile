@@ -5,9 +5,9 @@
 # Uso: AUD=<scratch> VELAS=<velas.json> [VOZ_DIR=<wav de Azure>] python3 make_sahm.py <carpeta de la acción> [preview]
 import os, sys, json, textwrap, datetime as dt
 HERE = os.path.dirname(os.path.abspath(__file__))
-sys.path[:0] = [HERE, os.path.join(HERE, "..", "educativo"), os.path.join(HERE, "..", "diario")]
+sys.path[:0] = [HERE, os.path.join(HERE, "..", "educativo"), os.path.join(HERE, "..", "diario"), os.path.join(HERE, "..", "fotos")]
 from comun_leccion import *
-import campana
+import campana, fotos
 
 DIR = os.path.abspath(sys.argv[1]); PREVIEW = len(sys.argv) > 2 and sys.argv[2] == "preview"
 AUD = os.environ.get("AUD", "aud"); os.makedirs(AUD, exist_ok=True)
@@ -105,17 +105,20 @@ def s_grafico(e, t):
 
 
 def s_cifras(e, t):
-    f = fig(W, H); top(f); a = ease(t / 0.4)
+    # Foto libre de la empresa (regla de Daniel 13-dic-2026, saudi/fotos/): banda encima de las cajas, con crédito; sin foto, diseño de siempre
+    f = fig(W, H); top(f); a = ease(t / 0.4); hayf = fotos.hay(TICKER)
     L(f, XR, 0.84, e["titulo"], FG, 46, 28, a)
-    cj = e["cajas"][:4]; bw, bh, gx, gy = 0.37, 0.13, 0.04, 0.03
+    cj = e["cajas"][:4]; bw, bh, gx, gy = (0.37, 0.11, 0.04, 0.025) if hayf else (0.37, 0.13, 0.04, 0.03)
     for i, cx in enumerate(cj):
         b = ease((t - 0.15 - i * 0.1) / 0.35); r, cl = divmod(i, 2)
-        x0 = 0.90 - (cl + 1) * bw - cl * gx; y0 = 0.60 - r * (bh + gy)
+        x0 = 0.90 - (cl + 1) * bw - cl * gx; y0 = (0.545 if hayf else 0.60) - r * (bh + gy)
         caja(f, x0, y0, bw, bh, alpha=b)
         T(f, x0 + bw / 2, y0 + bh * 0.72, cx[0], MUTED, 28, "bold", ha="center", va="center", alpha=b)
         T(f, x0 + bw / 2, y0 + bh * 0.33, cx[1], col(cx[2]) if len(cx) > 2 else GOLD, 46 if len(cx[1]) <= 10 else 36, "bold", ha="center", va="center", alpha=b)
-    if e.get("fuente"): L(f, XR, 0.405, e["fuente"], MUTED, 22, 62, a, 1.5)
-    return with_logo(to_arr(f), LG, x=80, y=150)
+    if e.get("fuente"): L(f, XR, 0.385 if hayf else 0.405, e["fuente"], MUTED, 22, 62, a, 1.5)
+    arr = to_arr(f)
+    if hayf: fotos.poner(arr, TICKER, int(0.10 * W), int((1 - 0.785) * H), int(0.80 * W), int(0.122 * H), alpha=ease((t - 0.1) / 0.4))
+    return with_logo(arr, LG, x=80, y=150)
 
 
 def s_fin(e, t):

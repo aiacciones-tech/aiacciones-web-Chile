@@ -56,3 +56,6 @@ Dependencias: `pip install piper-tts "matplotlib>=3.11" imageio-ffmpeg pillow nu
 ## Reglas
 Nada de comprar/vender, precio objetivo ni «barata/cara». El análisis técnico se presenta como datos. Cada cifra con fuente; cálculos propios marcados «محسوب».
 Todos los posts y descripciones llevan el enlace https://www.youtube.com/@BahrainAIStocks. Daniel aprobó la muestra y la publicación automática el 7-nov-2026: datos a las 13:40 de Manama y rutina diaria que hace y publica el vídeo y el Short (domingo a jueves).
+Herramientas (afiliados), Daniel 11-dic-2026, permanente: la descripción del vídeo y del Short lleva la línea `HERRAMIENTAS_DESC` de `common-bahrain.py`
+(enlace https://aiacciones.es/bahrain/?utm_source=youtube&utm_medium=descripcion&utm_campaign=herramientas + aviso de enlace de afiliado); `make-meta-bahrain.py` la añade sola.
+En el vídeo, TradingView solo se nombra como fuente de un dato que salió de ahí, nunca en tono de recomendación. La landing está en `bahrain/landing/` (no se toca desde aquí).

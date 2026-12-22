@@ -3,6 +3,9 @@
 # Uso: python3 gen_meta_calendario.py <carpeta de la semana>
 # Reglas de Daniel: todo enlaza al canal de YouTube; si hay empresas de EE. UU., se recomienda @NabdWallStreet; aviso en árabe.
 import os, sys, json
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "diario"))
+from herramientas_qatar import con_herramientas  # enlace de afiliado en la descripción (Daniel, 11-dic-2026)
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "fotos")); import fotos  # créditos de las fotos (Daniel, 13-dic-2026)
 D = os.path.abspath(sys.argv[1]); S = json.load(open(os.path.join(D, "calendario.json"))); F = S["semana"]
 CANAL = "https://www.youtube.com/@QatarAIStocks"; NABD = "https://www.youtube.com/@NabdWallStreet"
 AVISO = "محتوى معلوماتي، وليس توصية استثمارية."
@@ -17,14 +20,16 @@ def linea(e, corta=False):
 
 
 lista = "\n".join(linea(e) for e in E); lista_corta = "\n".join(linea(e, True) for e in E)
-gancho = f"هذا الأسبوع تعلن {G['estrella']} نتائجها، و{len(E) - 1} شركات أخرى."
+otras = G.get("otras") or ("وشركة أخرى" if len(E) == 2 else f"و{len(E) - 1} شركات أخرى")  # "otras" en el gancho manda (p. ej. «وكيه بي هوم»)
+gancho = (f"هذا الأسبوع تعلن {G['estrella']} {otras} نتائجهما." if len(E) == 2
+          else f"هذا الأسبوع تعلن {G['estrella']} نتائجها، {otras}.")
 nota_qse = "" if hay_qse else "بورصة قطر: اكتمل موسم نتائج الربع الثالث، ولا إفصاحات نتائج مقررة هذا الأسبوع."
 nabd = f"ولأسهم وول ستريت بالعربي تابع قناة نبض وول ستريت: {NABD}" if hay_eeuu else ""
 tags_t = " ".join(f"#{e['ticker']}" for e in E[:5])
 hashtags = f"#تقويم_النتائج #أسهم_قطر #بورصة_قطر {'#وول_ستريت ' if hay_eeuu else ''}{tags_t} #Shorts"
 
 meta = {
-    "title": f"تقويم النتائج الأسبوعي: {G['estrella']} و{len(E) - 1} شركات أخرى ({G['semana']}) #Shorts",
+    "title": f"تقويم النتائج الأسبوعي: {G['estrella']} {otras} ({G['semana']}) #Shorts",
     "description": "\n".join(x for x in [
         f"تقويم النتائج الأسبوعي ({G['semana']}): {gancho}", nota_qse, "", lista, "",
         "التقديرات متوسط توقعات المحللين وقد تتغير قبل الإعلان. التوقيت: بورصة قطر بتوقيت الدوحة، ووول ستريت بتوقيت نيويورك.",
@@ -34,7 +39,7 @@ meta = {
     "tags": ["تقويم النتائج الأسبوعي", "نتائج الشركات", "أسهم قطر", "بورصة قطر", "Qatar AI Stocks", "وول ستريت"] + [e["nombre"] for e in E] + ["Shorts"],
     "privacy": "public", "language": "ar", "categoryId": "25",
 }
-meta["description"] = meta["description"].replace("\n\n\n", "\n\n")
+meta["description"] = fotos.con_creditos(con_herramientas(meta["description"].replace("\n\n\n", "\n\n")), fotos.tickers_de(S["escenas"]))
 assert len(meta["title"]) <= 100, len(meta["title"])
 
 x = f"📅 تقويم النتائج الأسبوعي ({G['semana']})\n{gancho}\n" + "\n".join(f"• {e['ticker']}" + f" {e['dia'].split(' · ')[0].split(' ')[0]}" for e in E) + \

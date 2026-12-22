@@ -7,6 +7,7 @@
 import os, sys, json, datetime as dt, numpy as np
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 from comun_leccion import *
+sys.path.insert(0, os.path.join(HERE, "..", "fotos")); import fotos
 import campana
 from tecnico import MESES
 
@@ -67,7 +68,10 @@ def s_portada(i, e, t):
     T(f, XR, 0.52, f"شرح على الرسم البياني الحقيقي لسهم {VJ['nombre']} ({VJ['ticker']})", FG, 40, "bold", alpha=ease((t - 0.15) / 0.5))
     if e.get("sub"): T(f, XR, 0.44, e["sub"], MUTED, 28, alpha=ease((t - 0.25) / 0.5))
     T(f, XR, 0.30, "محتوى تعليمي وليس توصية استثمارية", BLUE, 28, "bold", alpha=ease((t - 0.35) / 0.5))
-    return with_logo(to_arr(f), LGB, x=80, y=40)
+    arr = with_logo(to_arr(f), LGB, x=80, y=40)
+    # Foto libre de la empresa (regla de Daniel 13-dic-2026, saudi/fotos/): a la izquierda, bajo la banda; sin foto, la portada de siempre
+    if fotos.hay(VJ["ticker"]): fotos.poner(arr, VJ["ticker"], 80, int(0.59 * H), int(0.27 * W), int(0.28 * H), alpha=ease((t - 0.2) / 0.5))
+    return arr
 
 
 def s_puntos(i, e, t):
@@ -139,7 +143,10 @@ def _rango(e):
 def s_grafico(i, e, t):
     f = base(i, e["kicker"], e["titulo"]); V = _rango(e); n = len(V)
     vol = e.get("volumen", True)
-    ax = f.add_axes([0.06, 0.325 if vol else 0.24, 0.80, 0.445 if vol else 0.53]); clean(ax)
+    vg = vol and e.get("vol_grande")  # lección de volumen: panel de volumen más alto
+    RS = e.get("rsi")  # lección de RSI: panel del RSI (n sesiones) bajo las velas, en lugar del volumen
+    if RS: vol = vg = False
+    ax = f.add_axes([0.06, 0.45, 0.80, 0.32] if (vg or RS) else [0.06, 0.325 if vol else 0.24, 0.80, 0.445 if vol else 0.53]); clean(ax)
     rev = n if not e.get("animar_velas") else max(2, int(n * ease(t * 1.15)))
     o = np.array([v["o"] for v in V]); hi = np.array([v["h"] for v in V]); lo = np.array([v["l"] for v in V]); c = np.array([v["c"] for v in V])
     up = c >= o; xs = np.arange(n); wd = 0.65 if n < 160 else 0.75
@@ -219,12 +226,63 @@ def s_grafico(i, e, t):
     step = 1 if len(tk) <= 9 else 2
     ax.set_xticks([p[0] for p in tk[::step]], [p[1] for p in tk[::step]] if not vol else [])
     if vol:
-        av = f.add_axes([0.06, 0.235, 0.80, 0.08]); clean(av)
+        av = f.add_axes([0.06, 0.235, 0.80, 0.195] if vg else [0.06, 0.235, 0.80, 0.08]); clean(av)
         vv = np.array([v["v"] or 0 for v in V]) / 1e6
-        av.bar(xs[:rev], vv[:rev], color=[TEAL if u else NEG for u in up[:rev]], width=wd, alpha=0.55)
-        av.set_xlim(ax.get_xlim()); av.set_yticks([]); av.set_ylim(0, vv.max() * 1.1)
-        av.set_xticks([p[0] for p in tk[::step]], [p[1] for p in tk[::step]]); av.tick_params(labelsize=15)
-        T(f, 0.86, 0.318, "حجم التداول", MUTED, 15)
+        tope = e.get("vol_tope") or vv.max() * 1.1  # millones de acciones; las barras más altas se cortan y llevan su cifra
+        av.bar(xs[:rev], np.minimum(vv, tope * 0.97)[:rev], color=[TEAL if u else NEG for u in up[:rev]], width=wd, alpha=0.75 if vg else 0.55)
+        av.set_xlim(ax.get_xlim()); av.set_ylim(0, tope)
+        if vg:
+            av.yaxis.tick_left(); av.tick_params(labelsize=14); av.set_yticks(av.get_yticks()[1:-1])
+            av.set_yticklabels([f"{y:g}M" for y in av.get_yticks()]); av.grid(axis="y", color=DIM, lw=0.5, alpha=0.5)
+            for j in np.where(vv[:rev] > tope * 0.97)[0]:
+                av.text(j, tope * 0.98, f"{vv[j]:.1f}M", color=FG, fontsize=13, weight="bold", ha="center", va="top", bbox=dict(boxstyle="round,pad=0.15", fc=BG, ec="none", alpha=0.8))
+        else: av.set_yticks([])
+        vm = e.get("vol_media")  # media móvil del volumen (n sesiones), calculada de todas las velas
+        if vm:
+            i0 = next(k for k, v in enumerate(VELAS) if v["t"] == V[0]["t"])
+            ym = sma([v["v"] or 0 for v in VELAS], vm)[i0:i0 + n] / 1e6; b_ = ease((t - 0.3) / 0.4)
+            av.plot(xs[:rev], ym[:rev], color=GOLD, lw=2.6, alpha=b_)
+            if not np.isnan(ym[rev - 1]):
+                av.text(n + n * 0.245, ym[rev - 1], ar(f"متوسط الحجم {vm} جلسة") + f"\n{ym[rev - 1] * 1000:,.0f} " + ar("ألف سهم"), color=GOLD, fontsize=15, weight="bold",
+                        ha="right", va="center", alpha=b_, linespacing=1.1, bbox=dict(boxstyle="round,pad=0.2", fc=BG, ec="none", alpha=0.85 * b_))
+        for k, m in enumerate(e.get("vol_marcas", [])):  # [{fecha, texto}]: cifra sobre una barra de volumen
+            j = {fecha_v(v["t"]).isoformat(): q for q, v in enumerate(V)}.get(m["fecha"])
+            if j is None or j >= rev: continue
+            b_ = ease((t - 0.5 - k * 0.08) / 0.3)
+            av.text(j, min(vv[j], tope * 0.97) + tope * 0.04, ar(m["texto"]), color=GOLD, fontsize=15, weight="bold", ha="center", va="bottom", alpha=b_,
+                    bbox=dict(boxstyle="round,pad=0.15", fc=BG, ec="none", alpha=0.8 * b_))
+        av.set_xticks([p[0] for p in tk[::step]], [p[1] for p in tk[::step]]); av.tick_params(axis="x", labelsize=15)
+        T(f, 0.86, 0.425 if vg else 0.318, "حجم التداول (عدد الأسهم)" if vg else "حجم التداول", MUTED, 17 if vg else 15, "bold" if vg else "normal")
+    if RS:
+        ax.set_xticks([p[0] for p in tk[::step]], [])
+        rp = f.add_axes([0.06, 0.235, 0.80, 0.195]); clean(rp); R = rsi_rango(VELAS, V, RS); ra = ease((t - 0.2) / 0.4)
+        rp.set_xlim(ax.get_xlim()); rp.set_ylim(0, 100)
+        rp.axhspan(70, 100, color=NEG, alpha=0.10, lw=0); rp.axhspan(0, 30, color=TEAL, alpha=0.10, lw=0)
+        for y_, c_ in ((70, NEG), (30, TEAL)): rp.axhline(y_, color=c_, lw=1.3, ls="--", alpha=0.9)
+        rp.axhline(50, color=DIM, lw=0.9)
+        rp.plot(xs[:rev], R[:rev], color="#C792EA", lw=2.6, alpha=ra)
+        rp.yaxis.tick_left(); rp.set_yticks([30, 50, 70]); rp.tick_params(labelsize=14)
+        rp.text(n + n * 0.245, 85, ar("تشبع شرائي") + "\n70+", color=NEG, fontsize=14, weight="bold", ha="right", va="center", linespacing=1.1)
+        rp.text(n + n * 0.245, 15, ar("تشبع بيعي") + "\n30-", color=TEAL, fontsize=14, weight="bold", ha="right", va="center", linespacing=1.1)
+        if not np.isnan(R[rev - 1]):
+            rp.text(n + n * 0.245, 50, f"RSI {RS}\n{R[rev - 1]:.1f}", color="#C792EA", fontsize=15, weight="bold", ha="right", va="center", alpha=ra, linespacing=1.1,
+                    bbox=dict(boxstyle="round,pad=0.2", fc=BG, ec="none", alpha=0.85 * ra))
+        ix_ = {fecha_v(v["t"]).isoformat(): q for q, v in enumerate(V)}
+        for k, m in enumerate(e.get("rsi_marcas", [])):  # [{fecha, texto, arriba?}]: círculo sobre el RSI con su valor
+            j = ix_.get(m["fecha"])
+            if j is None or j >= rev or np.isnan(R[j]): continue
+            b_ = ease((t - 0.5 - k * 0.08) / 0.3); up_ = m.get("arriba", R[j] >= 50)
+            rp.plot([j], [R[j]], marker="o", ms=13, mfc="none", mec=FG, mew=2.4, alpha=b_)
+            rp.text(j, R[j] + (13 if up_ else -13), m.get("texto", f"{R[j]:.1f}"), color=FG, fontsize=14, weight="bold", ha="center", va="center", alpha=b_,
+                    bbox=dict(boxstyle="round,pad=0.15", fc=BG, ec="none", alpha=0.8 * b_))
+        if e.get("divergencia"):  # [[fecha1, fecha2]]: línea entre dos máximos del precio y la misma entre los dos valores del RSI
+            for d1, d2 in e["divergencia"]:
+                j1, j2 = ix_.get(d1), ix_.get(d2)
+                if j1 is None or j2 is None or j2 >= rev: continue
+                b_ = ease((t - 0.55) / 0.3)
+                ax.plot([j1, j2], [hi[j1], hi[j2]], color=GOLD, lw=3, alpha=b_); rp.plot([j1, j2], [R[j1], R[j2]], color=GOLD, lw=3, alpha=b_)
+        rp.set_xticks([p[0] for p in tk[::step]], [p[1] for p in tk[::step]]); rp.tick_params(axis="x", labelsize=15)
+        T(f, 0.06, 0.425, f"مؤشر القوة النسبية RSI ({RS} جلسة)", MUTED, 17, "bold", ha="left")
     T(f, XR, 0.785, f"{VJ['nombre']} ({VJ['ticker']}) · شموع يومية · بالريال السعودي", MUTED, 19, "bold")
     if e.get("nota"):
         b = ease((t - 0.5) / 0.4); T(f, 0.06, 0.785, e["nota"], GOLD, 21, "bold", ha="left", alpha=b)

@@ -51,8 +51,8 @@ DIVIDENDOS = [
      "fuente": "IAG, otra información relevante en la CNMV (5-nov-2026)",
      "url": None},
     {"ticker": "REP", "importe": "0,56 €", "tipo": "En efectivo: 0,53 € de reservas + 0,03 € a cuenta de 2026",
-     "ex": None, "pago": None, "pago_txt": "enero de 2027",
-     "fuente": "Repsol, nota de prensa de resultados del 3T 2026 (CNMV, 29-oct-2026)",
+     "ex": "2027-01-12", "pago": "2027-01-14",
+     "fuente": "Repsol, nota de prensa de resultados del 3T 2026 (CNMV, 29-oct-2026) e «Información sobre la retribución al accionista en enero de 2027» (CNMV, 16-dic-2026); Capital y Estrategias de Inversión",
      "url": "https://www.repsol.com/content/dam/repsol-corporate/es/accionistas-e-inversores/cnmv/2026/oir29102026-nota-prensa-resultados-3t-2026.pdf"},
     {"ticker": "NTGY", "importe": "0,60 €", "tipo": "Segundo a cuenta 2026, en efectivo (total 2026: 1,80 €)",
      "ex": "2026-11-03", "ex_calc": True, "pago": "2026-11-05",
@@ -82,9 +82,14 @@ DIVIDENDOS = [
      "ex": "2026-11-05", "pago": "2026-12-10",
      "fuente": "Ferrovial, resultados de 9M 2026 (calendario) y comunicación de la ratio y acciones a entregar (CNMV, 3-dic-2026); Europa Press vía PressDigital (3-nov-2026)",
      "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7bec5b8225-5deb-4c60-a299-3d48b24b0cc2%7d"},
+    {"ticker": "AMS", "importe": "0,57 €", "tipo": "A cuenta 2026 (bruto; pay-out del 50% del beneficio)",
+     "ex": "2027-01-13", "pago": "2027-01-15",
+     "fuente": "Amadeus, «Política de dividendos y dividendo a cuenta resultados 2026» (CNMV, 14-dic-2026); Finect y Estrategias de Inversión",
+     "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b9e6941a4-c178-4e41-9348-821a966c3321%7d"},
 ]
 
 # Dividendos que la empresa ha anunciado sin importe o sin fecha todavía (texto de su última comunicación).
 POR_ANUNCIAR = [
     ("ENG", "Dividendo de 1 € por acción con cargo a 2026; falta el calendario del pago a cuenta.", "Enagás, resultados de 9M 2026"),
+    ("ACS", "Segundo dividendo flexible (scrip) de la junta de 2026, de unos 0,52 € por acción; faltan el importe definitivo y el calendario.", "ACS, otra información relevante en la CNMV (16-dic-2026)"),
 ]

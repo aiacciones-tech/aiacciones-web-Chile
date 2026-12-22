@@ -1,0 +1,75 @@
+{
+ "cabecera": "Aktie des Tages · 16. Dezember 2026",
+ "out": "short-2-bolsa-2026-12-16-GE.mp4",
+ "fuente": "Quellen: TradingView, 24/7 Wall St.,\nBenzinga (16. Dezember 2026).",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "kicker": "Aktie des Tages · Wall Street",
+   "fecha": "Mi., 16. Dezember 2026",
+   "foto": "MU",
+   "indices": [
+    [
+     "Micron",
+     "+7,87 %",
+     "801,79 $",
+     "teal"
+    ]
+   ],
+   "pregunta": "Milliardenauftrag von Apple",
+   "voz": "Micron plus 7,9 Prozent, mit einem Auftrag von Apple."
+  },
+  {
+   "tipo": "cifra",
+   "n": 1,
+   "label": "Zusagen von Apple",
+   "big": "8,5 Mrd. $",
+   "delta": "Speicherchips aus Virginia",
+   "color": "gold",
+   "nota": "Produktion ab 2028\n(24/7 Wall St.).",
+   "voz": "Eins. Apple sagte laut 24/7 Wall St. zu, für 8,5 Milliarden Dollar Speicherchips abzunehmen, ab 2028."
+  },
+  {
+   "tipo": "cifra",
+   "n": 2,
+   "label": "Seit Jahresbeginn",
+   "big": "+172 %",
+   "delta": "Micron-Aktie",
+   "color": "teal",
+   "nota": "Quelle: TradingView.",
+   "voz": "Zwei. Seit Jahresbeginn liegt die Aktie rund 172 Prozent im Plus."
+  },
+  {
+   "tipo": "kpis",
+   "n": 3,
+   "label": "Heute",
+   "items": [
+    [
+     "Zahlen",
+     "nach US-Börsenschluss",
+     "gold"
+    ],
+    [
+     "+11,1 %",
+     "Seagate",
+     "teal"
+    ],
+    [
+     "+11,9 %",
+     "Sandisk",
+     "teal"
+    ]
+   ],
+   "nota": "Quelle: TradingView, Yahoo Finance.\nDas sind Daten, keine Kauf- oder Verkaufssignale.",
+   "voz": "Drei. Heute nach Börsenschluss legt Micron Quartalszahlen vor. Auch andere Speicherwerte zogen kräftig an."
+  },
+  {
+   "tipo": "fin",
+   "nombre": "Wall Street auf Deutsch",
+   "titular": "Jeden Morgen:\nDer Tagesbericht",
+   "cta": "Das ganze Video auf dem Kanal",
+   "pregunta": "Was erwarten Sie von\nden Micron-Zahlen?",
+   "voz": "Was erwarten Sie von den Micron-Zahlen? Schreiben Sie es in die Kommentare. Das ganze Video finden Sie auf unserem Kanal. Keine Anlageberatung."
+  }
+ ]
+}

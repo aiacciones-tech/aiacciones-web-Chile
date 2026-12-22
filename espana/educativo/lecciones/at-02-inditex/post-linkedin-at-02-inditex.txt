@@ -1,0 +1,13 @@
+Análisis técnico, explicado fácil | Capítulo 2: El RSI
+
+• Entre el 20-ago y el 17-oct-2024, el RSI de Inditex superó 70 (sobrecompra) en seis ocasiones, y el precio pasó de 48,14 € a 54,96 € (+14 %).
+• Del 18-feb al 13-mar-2025, de la sobrecompra (RSI 74,2, 55,58 €) a la sobreventa (RSI 21,5, 44,61 €): casi un 20 % de caída en menos de un mes.
+• Divergencia alcista en abril de 2025: el precio marcó un mínimo más bajo (42,48 €) y el RSI uno más alto (24 frente a 21,5); aun así, el 4-ago llegó un nuevo mínimo de 40,80 €.
+• Al cierre del 11-dic-2026: 58,64 € y RSI de 50,4, en zona neutral; en el último año, casi el 96 % de las sesiones cerró con el RSI entre 30 y 70.
+
+El RSI mide la fuerza de las subidas frente a las bajadas; no predice. La sobrecompra describe subidas fuertes, no su final, y por eso se lee junto a otras herramientas.
+
+Contenido educativo, no es una recomendación de inversión. AIAcciones España no tiene posiciones en Inditex.
+
+Vídeo elaborado por AIAcciones España (@AIAccionesEspaña).
+https://www.youtube.com/@AIAccionesEspa%C3%B1a

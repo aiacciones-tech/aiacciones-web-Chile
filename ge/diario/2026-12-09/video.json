@@ -1,0 +1,163 @@
+{
+ "fecha": "2026-12-09",
+ "titular": "Micron +11,1 %: Fed erhöht, Markt hält",
+ "nombres": {
+  "MU": "Micron",
+  "SNPS": "Synopsys",
+  "ADBE": "Adobe"
+ },
+ "ticker": [
+  "Fed erhöht Leitzins auf 4,00 bis 4,25 %",
+  "Micron +11,11 %: Rückkauf-Sperre ausgelaufen",
+  "Broadcom nach Zahlen nachbörslich höher",
+  "Adobe −5,66 %, Microsoft −3,98 %",
+  "Bitcoin +5,6 % auf 49.918 $",
+  "Heute: US-Verbraucherpreise um 14:30 Uhr"
+ ],
+ "voz": {
+  "s_gancho": "Die Fed erhöht die Zinsen, und Micron springt um 11 Prozent. Warum der Markt am Ende trotzdem hielt, erfahren Sie in fünf Minuten.",
+  "s_title": "Willkommen zum Tagesbericht von Wall Street auf Deutsch, Sitzung vom Mittwoch, 9. Dezember. Das Fazit: Die Zinserhöhung drückte die Kurse zunächst, doch fallende Anleiherenditen holten den Markt bis zum Schluss zurück.",
+  "s_indices": "Der S&P 500 schloss praktisch unverändert bei 7.258,07 Punkten, nach einem Tagesminus von zeitweise 1,4 Prozent. Der Nasdaq 100 gewann 0,60 Prozent, der Russell 2000 0,68 Prozent. Der Dow Jones blieb unverändert.",
+  "s_grandes": "Nvidia stieg um 2,3 Prozent, Broadcom um 1,4 Prozent. Microsoft fiel dagegen um 4 Prozent und kostete den Dow rund 113 Punkte, berechnet. Caterpillar brachte 68 Punkte.",
+  "s_news": "Was bewegte den Markt? Erstens die Fed: Laut Chip Dispatch hob sie den Leitzins einstimmig um einen Viertelpunkt auf 4,00 bis 4,25 Prozent. Die Prognosen deuten demnach auf zwei weitere Erhöhungen 2027. Zweitens Bitcoin: plus 5,6 Prozent auf knapp 49.918 Dollar. Drittens: Laut Yahoo Finance fielen die Hausverkäufe im November auf den tiefsten Stand seit Juli 2010.",
+  "s_sectores": "Industrie lag mit plus 1,1 Prozent vorn, vor Technologie mit plus 0,8 Prozent. Am schwächsten waren Gesundheit mit minus 0,7 Prozent und zyklischer Konsum, belastet von Tesla mit minus 4,3 Prozent.",
+  "s_macro": "Die Rendite der 10-jährigen US-Staatsanleihe fiel um 6 Basispunkte auf 4,96 Prozent. Der VIX sank um 5 Prozent auf 20,72. Gold stieg um 2,1 Prozent auf 3.836 Dollar. Für Anleger im Euroraum: Der Euro blieb bei 1,0861 Dollar, der S&P 500 legte in Euro 0,03 Prozent zu, berechnet. Der DAX gewann gestern 0,84 Prozent. Xetra öffnet heute um 9 Uhr.",
+  "s_tech_spx": "Charttechnik: Der S&P 500 liegt 1,6 Prozent unter seiner 200-Tage-Linie bei rund 7.373 Punkten und knapp 0,9 Prozent unter der 20-Tage-Linie. Der RSI steht bei 44. Das Tagestief bei 7.157 ist nun eine erste Unterstützung.",
+  "s_esc_spx": "Positiv wäre ein Schluss über der 20-Tage-Linie bei rund 7.322 Punkten; danach käme die 200-Tage-Linie. Negativ würde ein Schluss unter 7.157 den Blick auf das Tief vom 20. November bei rund 6.883 lenken. Das sind Bedingungen, keine Prognosen.",
+  "s_tech_ndx": "Der Nasdaq 100 liegt 4,7 Prozent unter seiner 200-Tage-Linie und 0,5 Prozent unter der 20-Tage-Linie. Der RSI steht bei 46. Das Volumen lag knapp 10 Prozent unter dem Zehn-Tage-Schnitt.",
+  "s_esc_ndx": "Für den Nasdaq 100 wäre ein Schluss über der 20-Tage-Linie bei rund 26.983 Punkten positiv. Unter dem Tief vom Montag bei 26.343 rückt das Tief vom 20. November bei 24.910 in den Blick.",
+  "s_agenda": "Heute um 8:30 Uhr New Yorker Zeit, 14:30 Uhr bei uns, kommen die US-Verbraucherpreise für November, direkt nach der Fed. New York öffnet um 15:30 Uhr unserer Zeit. Nach Börsenschluss legt Costco Zahlen vor, am Montag Oracle.",
+  "s_fin": "Unser Fazit: Die Fed erhöht, doch der Markt hielt dank fallender Renditen. Folgen Sie uns kostenlos auf Telegram, der Link steht in der Beschreibung. Keine Anlageberatung. Text, Stimme und Grafiken sind mit KI erstellt. Bis morgen früh."
+ },
+ "indices": {
+  "titulo": "S&P 500 +0,01 %, Nasdaq 100 +0,60 %, Dow −0,01 %"
+ },
+ "grandes": {
+  "titulo": "Nvidia +2,3 % · Microsoft kostet den Dow 113 Punkte"
+ },
+ "noticias": {
+  "titulo": "Fed erhöht, Bitcoin steigt",
+  "fuente": "Quellen: Chip Dispatch (mit CNBC), Yahoo Finance (9. Dezember 2026); Bitcoin: Bitstamp über TradingView.",
+  "items": [
+   [
+    "Fed",
+    "+0,25 Punkte auf 4,00–4,25 %, einstimmig"
+   ],
+   [
+    "2027",
+    "Projektionen: zwei weitere Erhöhungen"
+   ],
+   [
+    "Bitcoin",
+    "+5,6 % auf 49.918 $"
+   ],
+   [
+    "Immobilien",
+    "Hausverkäufe: tiefster Stand seit 2010"
+   ]
+  ]
+ },
+ "sectores": {
+  "titulo": "Industrie +1,1 % vorn · Gesundheit −0,7 %",
+  "items": [
+   [
+    "Vorn",
+    "Industrie +1,09 %; Technologie +0,83 %; Energie +0,26 %",
+    "teal"
+   ],
+   [
+    "Hinten",
+    "Gesundheit −0,70 %; Konsum −0,41 %; Finanzen −0,30 %",
+    "neg"
+   ]
+  ]
+ },
+ "acciones": [
+  {
+   "ticker": "MU",
+   "noticia": "Zweijährige Sperre für Aktienrückkäufe aus der CHIPS-Förderung ausgelaufen (Yahoo Finance).",
+   "lectura": "Bester Wert im S&P 500.",
+   "fuente": "Kurs und Volumen: TradingView. Meldung: Yahoo Finance, Chip Dispatch (9. Dezember 2026). Euro berechnet.",
+   "voz": "Die erste Aktie: Micron. Plus 11,11 Prozent auf 739,08 Dollar, umgerechnet rund 681 Euro. Laut Yahoo Finance lief eine zweijährige Sperre für Aktienrückkäufe aus, die an Fördergeld aus dem CHIPS Act geknüpft war. Ein Rückkauf ist laut Chip Dispatch nicht angekündigt."
+  },
+  {
+   "ticker": "AVGO",
+   "noticia": "Umsatz 35,4 Mrd. $ (+97 %), KI-Chips 22,3 Mrd. $; Prognose ~38,7 Mrd. $ (Yahoo Finance).",
+   "lectura": "Zahlen nach Börsenschluss.",
+   "fuente": "Kurs und Volumen: TradingView. Zahlen: Unternehmen über Yahoo Finance (9. Dezember 2026).",
+   "voz": "Broadcom stieg um 1,39 Prozent und legte nach Börsenschluss Zahlen vor. Laut Yahoo Finance wuchs der Umsatz um 97 Prozent auf 35,4 Milliarden Dollar. Nachbörslich stieg die Aktie. Die Zahlen besprechen wir in unserer Reihe «Die Wall-Street-Giganten»."
+  },
+  {
+   "ticker": "ADBE",
+   "noticia": "Fiel vor den Zahlen; nachbörslich laut Chip Dispatch weitere −7,4 %. Umsatz 6,87 Mrd. $ (+11 %).",
+   "lectura": "Software unter Druck.",
+   "fuente": "Kurs und Volumen: TradingView. Meldung: Chip Dispatch (9. Dezember 2026).",
+   "voz": "Adobe fiel um 5,66 Prozent auf 208,10 Dollar, noch vor den Zahlen. Laut Chip Dispatch wuchs der Umsatz um 11 Prozent, doch das Wachstum der wiederkehrenden Erlöse verlangsamte sich. Nachbörslich ging es weiter abwärts."
+  },
+  {
+   "ticker": "SNPS",
+   "noticia": "Gewinn und Umsatz über den Erwartungen, Prognose angehoben (CNBC über Chip Dispatch).",
+   "lectura": "Volumen doppelt so hoch wie im Schnitt.",
+   "fuente": "Kurs und Volumen: TradingView. Meldung: CNBC über Chip Dispatch (9. Dezember 2026).",
+   "voz": "Synopsys, Software für Chipdesign, stieg um 8,94 Prozent auf 457,33 Dollar. Laut CNBC übertraf der Konzern die Erwartungen bei Gewinn und Umsatz und hob die Prognose an."
+  },
+  {
+   "ticker": "MSFT",
+   "noticia": "Keine konkrete Meldung in der Presse; Softwarewerte insgesamt schwach.",
+   "lectura": "Rund −113 Punkte für den Dow (berechnet).",
+   "fuente": "Kurs und Volumen: TradingView. Dow-Beitrag berechnet.",
+   "voz": "Microsoft fiel um 3,98 Prozent auf 457,89 Dollar und gab das Plus vom Dienstag fast ganz ab. Eine konkrete Meldung fanden wir nicht. Auch Salesforce und Okta verloren deutlich."
+  }
+ ],
+ "macro": {
+  "titulo": "Rendite 4,96 % · VIX 20,72 · Gold +2,1 %",
+  "items": {
+   "TVC:US10Y": "Rendite fällt",
+   "TVC:DXY": "Dollar etwas schwächer",
+   "TVC:VIX": "Volatilität sinkt",
+   "TVC:USOIL": "Ölpreis stabil",
+   "TVC:GOLD": "Gold steigt"
+  },
+  "europa": "DAX +0,84 %, Euro Stoxx 50 +0,59 %: Xetra öffnet heute um 9:00 Uhr."
+ },
+ "tecnico": {
+  "spx": {
+   "titulo": "1,6 % unter der 200-Tage-Linie, RSI 44",
+   "rsi_txt": "neutral",
+   "leyenda": "lower left"
+  },
+  "ndx": {
+   "titulo": "4,7 % unter der 200-Tage-Linie, RSI 46",
+   "rsi_txt": "neutral",
+   "leyenda": "lower left"
+  }
+ },
+ "agenda": {
+  "titulo": "Heute: Verbraucherpreise · Costco",
+  "fuente": "Quellen: Chip Dispatch (9. Dezember 2026); Termine der Quartalszahlen: TradingView; NYSE-Handelskalender. Deutsche Zeit berechnet.",
+  "filas": [
+   [
+    "2026-12-10",
+    "Verbraucherpreise November",
+    "08:30",
+    "geplant"
+   ],
+   [
+    "2026-12-10",
+    "Costco: Quartalszahlen",
+    "",
+    "geplant"
+   ],
+   [
+    "2026-12-14",
+    "Oracle: Quartalszahlen",
+    "",
+    "geplant"
+   ]
+  ]
+ },
+ "fin": {
+  "titular": "Micron +11,1 %: Fed erhöht, Markt hält",
+  "fuentes": "TradingView, Yahoo Finance, Chip Dispatch, CNBC"
+ }
+}

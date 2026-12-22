@@ -11,6 +11,20 @@ SERIE = "التحليل الأساسي ببساطة"          # nombre de la ser
 SERIE_ES = "Análisis fundamental, fácil"
 MARCA = "AI Stocks UAE"
 NAVY = "#0D2236"
+# Suscripción con un motivo concreto (Daniel, 6-dic-2026, recomendaciones de YouTube Analytics): en la voz y la pantalla del cierre,
+# en las descripciones y en los Shorts. Permanente (sustituye al CTA temporal de comentarios, que terminó el 22-nov-2026).
+SUB_VOZ = "إذا أردت أن تقرأ أرقام الشركات بنفسك، اشترك في القناة: كل سبت مفهوم مالي جديد بأرقام شركة إماراتية حقيقية."
+SUB_TXT = "اشترك ليصلك كل سبت مفهوم مالي جديد بأرقام شركة إماراتية · youtube.com/@AIStocksUAE"
+SUB_DESC = "🔔 اشترك في القناة ليصلك كل سبت مفهوم مالي جديد مشروحًا بأرقام شركة إماراتية حقيقية: " + CANAL
+SUB_SHORT = "اشترك: كل سبت مفهوم مالي جديد"
+# La serie tiene su propia suscripción (SUB_*): no hereda la campaña del diario (comun.cta/cta_activa, que desde el 7-dic-2026
+# devuelve la llamada del diario y ya no define CTA_VOZ/CTA_TXT/CTA_DESC). La campaña de comentarios de la serie terminó el 22-nov-2026.
+cta_activa = lambda fecha: False
+# Página de herramientas del canal (Daniel, 11-dic-2026; eau/landing/): en la descripción de cada vídeo nuevo, con el aviso de afiliado.
+# Nunca en tono de recomendación. En el vídeo solo se nombra TradingView si el dato salió de ahí.
+HERR_URL = "https://aiacciones.es/uae/?utm_source=youtube&utm_medium=descripcion&utm_campaign=herramientas"
+HERR_DESC = ("🛠️ الأدوات التي نستخدمها لمتابعة الأسهم الإماراتية (مثل TradingView): " + HERR_URL
+             + "\nإعلان: رابط تسويق بالعمولة. إذا اشتركت في خطة مدفوعة من خلاله، قد نحصل على عمولة دون أي تكلفة إضافية عليك، ولا تغيّر العمولة تحليلاتنا.")
 MAX_PALABRAS = 13
 VOZ_ID = os.environ.get("VOZ_ID", "piper-ar_JO-kareem-medium")
 _PIPER = None
@@ -118,3 +132,35 @@ def srt(marcas_por_escena, inicios, leads, path):
         for a, b, s in M:
             n += 1; L.append(f"{n}\n{ts(t0 + ld + a)} --> {ts(t0 + ld + b + 0.2)}\n{s}\n")
     open(path, "w").write("\n".join(L))
+
+# Foto de la empresa (Daniel, 13-dic-2026: cada vídeo de acciones lleva una foto de la empresa de la que habla). Biblioteca común del canal en
+# eau/fotos/ (fotos.json + img/ + fotos.py, la mantiene el hilo del diario): solo Wikimedia Commons con licencia libre y crédito del autor.
+# Sin foto libre (o sin biblioteca), la escena va sin foto. Claves = ticker sin mercado («ADX:ALDAR» → «ALDAR»).
+import json
+_FD = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "fotos")
+def _flib():
+    try: return json.load(open(os.path.join(_FD, "fotos.json"), encoding="utf-8"))
+    except Exception: return {}
+def _tk(simbolo): return str(simbolo).split(":")[-1].strip().upper()
+def foto_empresa(simbolo, w, h):
+    """Recorte RGB w×h de la foto libre de la empresa, o None."""
+    e = _flib().get(_tk(simbolo))
+    if not e: return None
+    try:
+        from PIL import Image
+        import numpy as _np
+        im = Image.open(os.path.join(_FD, e["archivo"])).convert("RGB"); s = max(w / im.width, h / im.height)
+        im = im.resize((max(w, round(im.width * s)), max(h, round(im.height * s))), Image.LANCZOS)
+        y0 = round((im.height - h) * e.get("y", 0.5)); x0 = (im.width - w) // 2
+        return _np.asarray(im.crop((x0, y0, x0 + w, y0 + h)))
+    except Exception as ex:
+        print("foto sin cargar:", simbolo, ex); return None
+def credito_foto(simbolo):
+    """Crédito corto en pantalla (en latín, para que el nombre del autor no se desordene dentro del árabe)."""
+    e = _flib().get(_tk(simbolo))
+    return f"Photo: {(e.get('autor') or 'Wikimedia Commons')[:40]}, {e['licencia']}, Wikimedia Commons" if e else ""
+def credito_foto_desc(simbolo):
+    """Línea de crédito para la descripción de YouTube, con el enlace a la ficha de Commons."""
+    e = _flib().get(_tk(simbolo))
+    if not e: return ""
+    return f"📷 الصورة: {e.get('autor') or 'Wikimedia Commons'}، {e['licencia']}، عبر Wikimedia Commons" + (f": {e['pagina']}" if e.get("pagina") else "")

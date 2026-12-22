@@ -1,0 +1,32 @@
+# Bahrain Bourse dividends table for the weekly Short «توزيعات الأرباح هذا الأسبوع» of @BahrainAIStocks (bahrain/dividends/).
+# Sundays 06:30 UTC (09:30 Manama), before the 12:00-14:00 Manama publishing window, and by hand. Saves
+# dividends-<date>-bahrain.json on branch datos-dividendos-bahrain (not main). The page draws its table with JavaScript, so it is read
+# with a headless browser (bahrain/dividends/dividends-data-bahrain.js).
+name: Dividends data (Bahrain)
+on:
+  schedule:
+    - cron: "30 6 * * 0"
+  workflow_dispatch:
+  push:
+    branches: ["claude/**"]
+    paths: ["bahrain/dividends/dividends-data-bahrain.js", ".github/workflows/dividends-data-bahrain.yml"]
+permissions:
+  contents: write
+concurrency: dividends-data-bahrain
+jobs:
+  data:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Read the table
+        run: |
+          cd /tmp && npm i -s playwright@1 >/dev/null && npx playwright install --with-deps chromium >/dev/null
+          D=$(TZ=Asia/Bahrain date +%F)
+          NODE_PATH=/tmp/node_modules node "$GITHUB_WORKSPACE/bahrain/dividends/dividends-data-bahrain.js" "/tmp/dividends-$D-bahrain.json" 3
+      - name: Save to branch datos-dividendos-bahrain
+        run: |
+          git config user.name "aiacciones-bot"; git config user.email "aiacciones-bot@users.noreply.github.com"
+          if git fetch -q origin datos-dividendos-bahrain; then git checkout -q -B datos-dividendos-bahrain origin/datos-dividendos-bahrain; else git checkout -q --orphan datos-dividendos-bahrain && git rm -rfq . ; fi
+          cp /tmp/dividends-*-bahrain.json . && git add dividends-*-bahrain.json
+          git commit -qm "Dividendos Baréin $(TZ=Asia/Bahrain date +%F)" || exit 0
+          for i in 1 2 3; do git push -q origin datos-dividendos-bahrain && break; sleep 5; git pull -q --rebase origin datos-dividendos-bahrain; done

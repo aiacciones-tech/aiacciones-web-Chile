@@ -188,6 +188,7 @@ def s_cierre():
       MUTED, 18, linespacing=1.5)
     p = guardar(f, "08-preguntas")
     GUION.append(("Preguntas y cierre", ["Responder preguntas del chat sin recomendar valores concretos (nada de comprar/vender, precio objetivo, cara/barata).",
+                                          "Herramientas: las que usamos (TradingView y Stock Analysis) están en aiacciones.es/herramientas, enlace en la descripción; son enlaces de afiliado.",
                                           "Despedida: vídeo diario 18:05, curso los domingos, próximo directo el viernes que viene a las 17:45."]))
     return p
 
@@ -208,4 +209,7 @@ with open(f"{OUT}/guion-{HOY.isoformat()}.md", "w") as g:
     D = dict(GUION)
     for k, t in enumerate(orden, 1):
         g.write(f"\n## {k}. {t}\n" + "".join(f"- {x}\n" for x in D.get(t, [])))
+    # Enlace en la descripción del directo (regla de Daniel, 6-dic-2026): Daniel la pega al programar la emisión
+    g.write("\n## Para la descripción del directo\n🛠️ Herramientas que usamos (con enlaces de afiliado): https://aiacciones.es/herramientas/\n"
+            "Contenido informativo: no es una recomendación de inversión. Invertir conlleva riesgo de pérdida.\n")
 print("ok", HOY, "IBEX", num(CIERRE, 1), pct(SEM_P), "diapositivas", len(S), OUT)

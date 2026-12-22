@@ -3,9 +3,16 @@ uso: python3 meta_calendario.py <carpeta de la semana>
 Escribe meta-youtube-calendario-<fecha>-GE.json y post-{tiktok,instagram,threads,telegram}-calendario-<fecha>-GE.txt.
 Todos llevan «Keine Anlageberatung. Nur zu Informationszwecken.» y el aviso de IA (Reglamento de IA de la UE, art. 50)."""
 import json, os, sys
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "fotos"))
+import fotos   # crédito de las fotos de Wikimedia (Daniel, 13-dic-2026)
 
 CANAL = "https://www.youtube.com/channel/UC23KiHTq_lULliZwAM3dEpA"
 AVISO = "Keine Anlageberatung. Nur zu Informationszwecken."
+# Landing de herramientas (afiliados), Daniel 11-dic-2026; mismo texto que HERRAMIENTAS en ge/diario/comun.py. Ver ge/landing/README.md.
+HERRAMIENTAS = ("🛠️ Unsere Tools für Charts und Kursdaten (TradingView, Stock Analysis)*: "
+                "https://aiacciones.es/wallstreet/?utm_source=youtube&utm_medium=descripcion&utm_campaign=herramientas\n"
+                "*Affiliate-Link (Werbung): Schließen Sie darüber ein kostenpflichtiges Abo ab, erhalten wir eventuell eine Provision. "
+                "Für Sie entstehen keine Mehrkosten.")
 KI = "Text, Stimme und Grafiken mit KI erstellt."
 
 
@@ -13,9 +20,10 @@ def main():
     d = os.path.abspath(sys.argv[1]); S = json.load(open(os.path.join(d, "calendario.json"))); F = S["fecha"]
     emp = [e for e in S["escenas"] if e["tipo"] == "empresa"]
     prox = S["modo"] == "proximos"
-    nombres = ", ".join(e["nombre"] for e in emp)
+    semana = [e for e in emp if not e.get("ausblick")]   # «ausblick»: avance de la semana siguiente, fuera del título
+    nombres = ", ".join(e["nombre"] for e in (semana or emp))
     def linea(e, corto=False):
-        s = f"{e['dia']}: {e['nombre']} ({e['ticker']}), {e['momento']}"
+        s = ("Ausblick: " if e.get("ausblick") else "") + f"{e['dia']}: {e['nombre']} ({e['ticker']}), {e['momento']}"
         if e.get("estado") == "voraussichtlich": s += " (voraussichtlich)"
         if not corto and (e.get("umsatz") or e.get("eps")):
             k = [x for x in (e.get("umsatz") and f"Umsatz {e['umsatz']}", e.get("eps") and f"Gewinn je Aktie {e['eps']}") if x]
@@ -34,7 +42,8 @@ def main():
     lineas = "\n".join("• " + linea(e) for e in emp)
     desc = (f"{intro}\n{lineas}\n\nKonsens = Durchschnitt der Analystenschätzungen. Termine können sich ändern. "
             f"US-Börsenschluss: 16 Uhr New York = 22 Uhr deutscher Zeit.\n{fuentes}\n"
-            f"{AVISO} Keine Kauf- oder Verkaufsempfehlung. {KI}\nKanal abonnieren: {CANAL}\n#Shorts {hashtags}")
+            + (fotos.creditos_desc([e.get("foto", e["ticker"]) for e in emp]) + "\n" if fotos.creditos_desc([e.get("foto", e["ticker"]) for e in emp]) else "")
+            + f"{AVISO} Keine Kauf- oder Verkaufsempfehlung. {KI}\n{HERRAMIENTAS}\nKanal abonnieren: {CANAL}\n#Shorts {hashtags}")
     json.dump({"title": titulo, "description": desc[:5000], "tags": tags, "privacy": "public", "language": "de", "categoryId": "27"},
               open(os.path.join(d, f"meta-youtube-calendario-{F}-GE.json"), "w"), ensure_ascii=False, indent=1)
     social = f"📅 {intro}\n{lineas}\n\nFolge dem Kanal für die Analyse jeder Zahlenvorlage.\n🤖 {KI}\n{AVISO}\n{hashtags}"

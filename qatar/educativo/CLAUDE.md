@@ -49,3 +49,9 @@ Plan de 10 temas en `plan-qatar.json` (marca cada lección publicada). Instrucci
    mira TODOS los PNG. Render de los dos; `meta_leccion.py`.
 5. Copia mp4, Short, miniatura, srt, guion, metadatos y posts a `/mnt/project-files/qatar-ai-stocks/educativo/<base>/`; `SCRATCH=<scratch> bash encolar.sh <carpeta>`.
 6. Actualiza `plan-qatar.json` (estado `publicada`, fecha, IDs) y abre o actualiza el PR de la rama para que quede en main. Mensaje corto en el hilo.
+
+- **Enlace de herramientas (afiliado) en la descripción (Daniel, 11-dic-2026):** toda descripción de YouTube (vídeo largo y Short) lleva la línea `HERR` de `qatar/diario/herramientas_qatar.py` (https://aiacciones.es/qatar/ con UTM y aviso de afiliado en árabe), antes del enlace final al canal; los generadores la ponen con `con_herramientas()`. En la locución y en pantalla, TradingView solo se nombra si el dato salió de ahí (como fuente) y nunca en tono de recomendación.
+
+- **Foto de la empresa (Daniel, 13-dic-2026, permanente):** toda escena que hable de una empresa concreta lleva `"foto": "<TICKER>"` (biblioteca `qatar/fotos/fotos.json`, solo Wikimedia Commons con licencia libre y crédito; el renderizador la pone con `fotos.aplicar` y el generador de textos añade los créditos a la descripción). Si la empresa no tiene foto libre, búscala con `qatar/fotos/pedir.sh` (ver `qatar/fotos/README.md`); si no hay ninguna clara, la escena va sin foto.
+
+- **Técnico:** `"foto"` con el ticker de la lección en la portada de `video.json` y en el `titulo` de `short`.

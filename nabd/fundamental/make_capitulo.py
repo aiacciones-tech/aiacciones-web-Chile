@@ -7,6 +7,7 @@
 import os, re, sys, json, textwrap, numpy as np
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 from comun_fund import *
+sys.path.insert(0, os.path.join(HERE, "..", "fotos")); import fotos  # noqa: E402  (foto libre de la empresa, nabd/fotos/)
 
 DIR = os.path.abspath(sys.argv[1]) if len(sys.argv) > 1 else ""; PREVIEW = len(sys.argv) > 2 and sys.argv[2] == "preview"
 AUD = os.environ.get("AUD", "aud"); os.makedirs(AUD, exist_ok=True)
@@ -19,6 +20,8 @@ ESC = VJ.get("escenas", [])
 # en vez de «الحلقة N», no necesita empresa (nombre/ticker/simbolo) y dura 5-8 minutos. Sin "serie", todo queda como en la serie fundamental.
 GUIA = bool(VJ.get("serie"))
 if GUIA: SERIE = VJ["serie"]; MIN_S, MAX_S = 300, 480
+# Vídeo exprés (nabd/expres/, 11-dic-2026): "duracion": [mín, máx] en segundos cambia los límites (p. ej. [150, 240] para máx. 4 minutos).
+if VJ.get("duracion"): MIN_S, MAX_S = VJ["duracion"]
 EP = VJ.get("etiqueta") or f"الحلقة {VJ.get('capitulo_n', '')}"
 NOMBRE = VJ.get("nombre", "")
 XR = 0.94   # margen derecho (texto árabe alineado a la derecha)
@@ -71,7 +74,10 @@ def s_portada(i, e, t):
     if VJ.get("ticker"): T(f, XR, 0.44, f"({VJ['ticker']})", MUTED, 28, "bold", alpha=ease((t - 0.2) / 0.5))
     if e.get("sub"): T(f, XR, 0.36, e["sub"], MUTED, 28, alpha=ease((t - 0.25) / 0.5))
     T(f, XR, 0.25, "محتوى تعليمي، وليس توصية استثمارية", BLUE, 28, "bold", alpha=ease((t - 0.35) / 0.5))
-    return with_logo(to_arr(f), LGB, x=60, y=40)
+    arr = to_arr(f)
+    tk = e.get("foto") or VJ.get("foto") or VJ.get("ticker")  # foto libre de la empresa (Daniel, 13-dic-2026; nabd/fotos/README.md)
+    if tk: fotos.poner_foto(arr, tk, 110, 470, 600, 300, alpha=ease((t - 0.2) / 0.5), fs=16)
+    return with_logo(arr, LGB, x=60, y=40)
 
 
 def s_puntos(i, e, t):
@@ -109,7 +115,7 @@ def s_cuenta(i, e, t):
         vv = r.get("v", [])
         if var and len(vv) == 2 and all(isinstance(x, (int, float)) for x in vv) and vv[1] and not r.get("sin_var"):
             ch = (vv[0] / vv[1] - 1) * 100
-            f.text(xv, y, f"{ch:+.0f}%", color=MUTED if tp == "resta" else (TEAL if ch >= 0 else NEG), fontsize=23, weight="bold", ha="center", va="center", alpha=b)
+            f.text(xv, y, f"{ch:+.0f}%", color=MUTED if tp == "resta" or e.get("var_neutra") else (TEAL if ch >= 0 else NEG), fontsize=23, weight="bold", ha="center", va="center", alpha=b)
     if e.get("nota"): T(f, XR, 0.255, e["nota"], GOLD, 21, "bold", alpha=ease((t - 0.6) / 0.4))
     fuente(f, e)
     return to_arr(f)
@@ -190,6 +196,27 @@ def s_formula(i, e, t):
     return to_arr(f)
 
 
+def s_flechas(i, e, t):
+    """Esquema de contagio: origen (caja a la derecha: origen [título, cifra]) y flechas hacia ≤3 canales [título, texto] a la izquierda."""
+    from matplotlib.patches import FancyArrowPatch
+    f = base(i, e); C = e["canales"][:3]; o = e["origen"]; a = ease(t / 0.4)
+    rect(f, 0.72, 0.36, 0.22, 0.32, NAVY, a); rect(f, 0.72, 0.675, 0.22, 0.006, NEG, a)
+    T(f, 0.83, 0.58, o[0], FG, 32, "bold", ha="center", va="center", alpha=a)
+    f.text(0.83, 0.47, o[1], color=col(NEG), fontsize=56, weight="bold", ha="center", va="center", alpha=a)
+    ys = [0.665, 0.51, 0.355][:len(C)]; hh = 0.13
+    for k, ((tit, txt), y) in enumerate(zip(C, ys)):
+        b = ease((t - 0.2 - k * 0.15) / 0.4)
+        if b > 0:
+            f.patches.append(FancyArrowPatch((0.715, 0.52), (0.585, y), transform=f.transFigure, figure=f, arrowstyle="-|>", mutation_scale=34,
+                                             lw=4, color=col(GOLD), alpha=b, connectionstyle="arc3,rad=0"))
+        rect(f, 0.06, y - hh / 2, 0.52, hh, NAVY, b); rect(f, 0.576, y - hh / 2, 0.004, hh, GOLD, b)
+        T(f, 0.56, y + 0.028, f"{k + 1}. {tit}", GOLD, 27, "bold", va="center", alpha=b)
+        T(f, 0.56, y - 0.03, wrap(txt, 58), FG, 20, va="center", alpha=b, linespacing=1.15)
+    if e.get("nota"): T(f, XR, 0.255, e["nota"], GOLD, 21, "bold", alpha=ease((t - 0.6) / 0.4))
+    fuente(f, e)
+    return to_arr(f)
+
+
 def s_fin(i, e, t):
     f = fig(W, H); a = ease(t / 0.5)
     T(f, XR, 0.86, f"{EP}: {VJ['tema']}", FG, 42, "bold", alpha=a)
@@ -197,7 +224,8 @@ def s_fin(i, e, t):
     for k, c in enumerate(e["claves"][:4]):
         T(f, XR, 0.73 - k * 0.062, "• " + c, FG, 25, alpha=ease((t - 0.1 - k * 0.1) / 0.4))
     b = ease((t - 0.3) / 0.5)
-    if e.get("siguiente"): T(f, XR, 0.46, ("الفيديو القادم: " if GUIA else "الحلقة القادمة: ") + e["siguiente"], GOLD, 26, "bold", alpha=b)
+    if e.get("pregunta"): T(f, XR, 0.46, e["pregunta"], GOLD, 28, "bold", alpha=b)
+    elif e.get("siguiente"): T(f, XR, 0.46, ("الفيديو القادم: " if GUIA else "الحلقة القادمة: ") + e["siguiente"], GOLD, 26, "bold", alpha=b)
     T(f, XR, 0.41, f"اشترك في قناة {MARCA} · {VJ.get('cadencia', 'حلقة جديدة كل سبت')}", BLUE, 24, "bold", alpha=b)
     aviso = (f"إخلاء مسؤولية: محتوى تعليمي وإعلامي فقط، وليس توصية استثمارية ولا دعوة لشراء أو بيع أي سهم. " + (f"{NOMBRE} مجرد مثال للشرح. " if NOMBRE else "") +
              ("الأرقام من المصادر الرسمية المذكورة وهي صحيحة في تاريخ نشر الفيديو، " if GUIA else "الأرقام من القوائم المالية الرسمية للشركة ومن TradingView، ") + "والحسابات الخاصة موضحة بعبارة «محسوب». لا نصدر أسعارًا مستهدفة. "
@@ -207,7 +235,7 @@ def s_fin(i, e, t):
 
 
 TIPOS = {"portada": s_portada, "puntos": s_puntos, "cuenta": s_cuenta, "cascada": s_cascada, "barras": s_barras, "kpis": s_kpis,
-         "formula": s_formula, "fin": s_fin}
+         "formula": s_formula, "flechas": s_flechas, "fin": s_fin}
 BIG = {"portada", "fin"}
 SUB = {}
 

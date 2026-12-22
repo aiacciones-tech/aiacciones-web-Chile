@@ -18,7 +18,7 @@ on:
   workflow_dispatch:
     inputs:
       modo:
-        description: "verificar (solo la clave), programar (desde la rama youtube-cola) o lanzamiento (post de estreno, una vez)"
+        description: "verificar (solo la clave), programar (desde la rama youtube-cola), reintentar (vuelve a mandar los posts que Buffer marcó como fallidos) o lanzamiento (post de estreno, una vez)"
         default: verificar
 permissions:
   contents: write
@@ -30,7 +30,7 @@ jobs:
       BUFFER_API_KEY_NABD_IG: ${{ secrets.BUFFER_API_KEY_NABD_IG }}
       BUFFER_MODO: ${{ vars.BUFFER_MODO_NABD }}
       BUFFER_CANAL_LINKEDIN_NABD: ${{ vars.BUFFER_CANAL_LINKEDIN_NABD }}
-      COLA_RAMA: ${{ (github.event_name == 'workflow_run' || (github.event_name == 'push' && github.ref_name == 'youtube-cola') || (github.event_name == 'workflow_dispatch' && inputs.modo == 'programar')) && 'si' || 'no' }}
+      COLA_RAMA: ${{ (github.event_name == 'workflow_run' || (github.event_name == 'push' && github.ref_name == 'youtube-cola') || (github.event_name == 'workflow_dispatch' && (inputs.modo == 'programar' || inputs.modo == 'reintentar'))) && 'si' || 'no' }}
     steps:
       - name: Comprobar secreto
         id: s
@@ -74,6 +74,13 @@ jobs:
         if: steps.s.outputs.ok == 'si' && env.COLA_RAMA == 'si'
         run: |
           if [ -d cola-nabd ]; then python3 _src/scripts/buffer.py programar cola-nabd; else echo "No hay cola-nabd/."; fi
+      - name: Reintentar posts que fallaron en Buffer
+        # Buffer acepta el post pero a veces falla al publicarlo (p. ej. LinkedIn, 19-dic-2026): se muestra el motivo
+        # y se manda otra vez, una sola vez por post (sin pasos a mano)
+        if: always() && steps.s.outputs.ok == 'si' && env.COLA_RAMA == 'si'
+        continue-on-error: true
+        run: |
+          if [ -d cola-nabd ]; then python3 _src/scripts/buffer.py reintentar cola-nabd; fi
       - name: Guardar IDs de Buffer
         if: always() && steps.s.outputs.ok == 'si' && env.COLA_RAMA == 'si'
         run: |

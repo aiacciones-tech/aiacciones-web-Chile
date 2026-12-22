@@ -5,7 +5,7 @@
 set -e
 B=$(cd "$1" && pwd); BASE=$(python3 -c "import json;print(json.load(open('$B/video.json'))['base'])")
 SH=$(python3 -c "import json;print(json.load(open('$B/short.json'))['out'])"); S=${SCRATCH:-/tmp/cl-scratch}; mkdir -p $S
-for f in $BASE.mp4 $SH meta-youtube-$BASE.json meta-short-$BASE.json miniatura-$BASE.png post-x-$BASE.txt post-telegram-$BASE.txt post-linkedin-$BASE.txt post-tiktok-$BASE.txt; do
+for f in $BASE.mp4 $SH meta-youtube-$BASE.json meta-short-$BASE.json miniatura-$BASE.png post-x-$BASE.txt post-telegram-$BASE.txt post-linkedin-$BASE.txt; do
   test -s "$B/$f" || { echo "falta $B/$f"; exit 1; }
 done
 grep -q "aiacciones.cl" $B/meta-youtube-$BASE.json || { echo "falta el enlace a la web"; exit 1; }
@@ -34,7 +34,9 @@ git add cola; git commit -qm "Cola Chile: serie fundamental, $BASE (video y Shor
 for i in 1 2 3 4; do git pull -q --rebase origin youtube-cola 2>/dev/null; git push -q origin HEAD:youtube-cola 2>/dev/null && break; sleep $((2**i)); done
 # Los posts van en un segundo push, con el video ya en la rama (Buffer toma el video del Short desde GitHub).
 cp $B/post-x-$BASE.txt $C/post-x.txt; cp $B/post-telegram-$BASE.txt $C/post-telegram.txt
-cp $B/post-linkedin-$BASE.txt $CS/post-linkedin.txt; cp $B/post-tiktok-$BASE.txt $CS/post-tiktok.txt   # LinkedIn: el Short como video
+cp $B/post-linkedin-$BASE.txt $CS/post-linkedin.txt   # LinkedIn: el Short como video
+# TikTok EN PAUSA (Daniel, 18-dic-2026, ver CLAUDE.md raíz): se encola solo si BUFFER_TIKTOK_CHILE=activo en el entorno
+[ "${BUFFER_TIKTOK_CHILE:-}" = activo ] && [ -s $B/post-tiktok-$BASE.txt ] && cp $B/post-tiktok-$BASE.txt $CS/post-tiktok.txt || true
 git add cola; git diff --cached --quiet || git commit -qm "Cola Chile: posts de la serie fundamental, $BASE"
 for i in 1 2 3 4; do git pull -q --rebase origin youtube-cola 2>/dev/null; git push -q origin HEAD:youtube-cola 2>/dev/null && break; sleep $((2**i)); done
 for i in $(seq 80); do git pull -q origin youtube-cola 2>/dev/null; [ -f $C/resultado.json ] && [ -f $CS/resultado.json ] && break; sleep 15; done

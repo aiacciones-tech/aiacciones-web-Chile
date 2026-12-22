@@ -29,6 +29,11 @@ SER = VEL["series"][VJ["simbolo"]]
 VELAS = [v for v in SER["velas"] if not VJ.get("ultima_vela") or fecha_v(v["t"]).isoformat() <= VJ["ultima_vela"]]; ULT = fecha_v(VELAS[-1]["t"])
 IND = indicadores(VELAS); FECHAS = [fecha_v(v["t"]).isoformat() for v in VELAS]
 FUENTE_DATOS = SER.get("fuente", "TradingView")
+# Afiliados (Daniel, 6-dic-2026): una sola invitación breve al final, y solo si las velas salen de verdad de TradingView.
+TV_VOZ = "Las velas de este gráfico vienen de TradingView; tienes el enlace en la descripción."
+if FUENTE_DATOS == "TradingView" and "TradingView" not in ESC[-1]["voz"]:
+    _v = ESC[-1]["voz"]; _i = _v.find("Contenido")
+    ESC[-1]["voz"] = (_v[:_i] + TV_VOZ + " " + _v[_i:]) if _i > 0 else _v.rstrip() + " " + TV_VOZ
 FUENTE = (f"Datos: {FUENTE_DATOS} (velas diarias de {VJ['simbolo']}, hasta el cierre del {fecha_txt(ULT)}). "
           "Medias, indicadores y zonas: calculado por AIAcciones España.")
 DEC = VJ.get("decimales", 2)
@@ -195,6 +200,7 @@ def _zigzag(modo):
 
 def s_esquema(i, e, t):
     f = base(i, e["kicker"], e["titulo"]); modo = e.get("modo", "sr")
+    if modo == "rsi": return _esquema_rsi(f, e, t)
     ax = f.add_axes([XL, 0.25, 0.55, 0.52]); clean(ax); ax.set_xticks([]); ax.set_yticks([])
     x, y = _zigzag(modo); n = max(2, int(len(x) * min(1, ease(t * 1.2)))); ax.set_xlim(-1, 58)
     ax.set_ylim(0, 100) if modo == "cambio_rol_baja" else ax.set_ylim(15, 100)
@@ -232,6 +238,29 @@ def s_esquema(i, e, t):
     return to_arr(f)
 
 
+def _esquema_rsi(f, e, t):
+    """Esquema del RSI: precio ilustrativo arriba y su RSI (0-100) abajo, con las zonas de 70 y 30 y la línea de 50."""
+    P = [(0, 30), (12, 72), (17, 64), (24, 82), (33, 44), (38, 52), (46, 26), (50, 34), (56, 50)]
+    x = np.arange(0, 57, 0.5); y = np.interp(x, [p[0] for p in P], [p[1] for p in P]) + np.random.default_rng(7).normal(0, 1.6, len(x))
+    r = rsi(np.r_[np.full(15, y[0]) + np.random.default_rng(3).normal(0, 0.6, 15), y], 14)[15:]
+    n = max(2, int(len(x) * min(1, ease(t * 1.2)))); za = ease((t - 0.3) / 0.4)
+    ax = f.add_axes([XL, 0.47, 0.55, 0.30]); clean(ax); ax.set_xticks([]); ax.set_yticks([]); ax.set_xlim(-1, 58); ax.set_ylim(15, 95)
+    ax.plot(x[:n], y[:n], color=FG, lw=3); ax.text(1, 88, "Precio", color=FG, fontsize=22, weight="bold")
+    av = f.add_axes([XL, 0.25, 0.55, 0.20]); clean(av); av.set_xticks([]); av.set_xlim(-1, 58); av.set_ylim(0, 100)
+    av.axhspan(70, 100, color=NEG, alpha=0.16 * za, lw=0); av.axhspan(0, 30, color=ACC, alpha=0.16 * za, lw=0)
+    for lv, ls in ((30, "--"), (50, ":"), (70, "--")): av.axhline(lv, color=MUTED, lw=1.2, ls=ls)
+    av.plot(x[:n], r[:n], color=PUR, lw=3.2); av.set_yticks([30, 50, 70]); av.tick_params(labelsize=15)
+    av.text(57, 84, "Sobrecompra (70 o más)", color=NEG, fontsize=18, weight="bold", ha="right", va="center", alpha=za)
+    av.text(57, 14, "Sobreventa (30 o menos)", color=ACC, fontsize=18, weight="bold", ha="right", va="center", alpha=za)
+    av.text(1, 88, "RSI", color=PUR, fontsize=20, weight="bold")
+    T(f, XL, 0.215, "Esquema ilustrativo: no son datos reales de cotización", MUTED, 17, "bold")
+    for k, s in enumerate(e.get("notas", [])[:4]):
+        b = ease((t - 0.2 - k * 0.12) / 0.4); yy = 0.70 - k * 0.135
+        rect(f, 0.64, yy - 0.05, 0.30, 0.115, PANEL, b); rect(f, 0.64, yy - 0.05, 0.004, 0.115, ACC, b)
+        T(f, 0.655, yy + 0.008, wrap(s, 30), FG, 21, "bold", va="center", alpha=b, linespacing=1.15)
+    return to_arr(f)
+
+
 def _rango(e):
     d0 = e.get("desde", "0000"); d1 = e.get("hasta", ULT.isoformat())
     return [j for j, f in enumerate(FECHAS) if d0 <= f <= d1]
@@ -246,7 +275,8 @@ def nombre_ind(k):
 def s_grafico(i, e, t):
     f = base(i, e["kicker"], e["titulo"]); J = _rango(e); n = len(J); V = [VELAS[j] for j in J]
     panel = e.get("panel", "volumen")
-    ax = f.add_axes([XL, 0.36 if panel else 0.24, 0.79, 0.41 if panel else 0.53]); clean(ax)
+    PR = panel == "rsi" or bool(panel and e.get("panel_alto"))   # RSI y capítulo del volumen: panel más alto
+    ax = f.add_axes([XL, 0.45 if PR else (0.36 if panel else 0.24), 0.79, 0.32 if PR else (0.41 if panel else 0.53)]); clean(ax)
     rev = n if not e.get("animar_velas") else max(2, int(n * ease(t * 1.15)))
     o = np.array([v["o"] for v in V]); hi = np.array([v["h"] for v in V]); lo = np.array([v["l"] for v in V]); c = np.array([v["c"] for v in V])
     up = c >= o; xs = np.arange(n); wd = 0.65 if n < 160 else 0.75
@@ -257,7 +287,10 @@ def s_grafico(i, e, t):
     for z in e.get("zonas", []): ymin = min(ymin, z["de"]); ymax = max(ymax, z["a"])
     pad = (ymax - ymin) * 0.08
     suelo = any(m.get("tipo", "suelo") == "suelo" for m in e.get("marcas", []))
-    ax.set_ylim(ymin - pad * (2.6 if suelo else 1.6), ymax + pad * 1.8); ax.set_xlim(-1, n + (n * 0.22))
+    techo = any(m.get("tipo") == "techo" for m in e.get("marcas", []))
+    if PR: ax.set_ylim(ymin - pad * (4.2 if suelo else 1.6), ymax + pad * (4.0 if techo else 1.8))
+    else: ax.set_ylim(ymin - pad * (2.6 if suelo else 1.6), ymax + pad * 1.8)
+    ax.set_xlim(-1, n + (n * 0.22))
     cc = [ACC if u else NEG for u in up]
     if e.get("linea_precio"):
         ax.plot(xs[:rev], c[:rev], color=FG, lw=1.8, alpha=0.85)
@@ -294,9 +327,9 @@ def s_grafico(i, e, t):
             ax.text(j, yv + (ymax - ymin) * (0.13 if m.get("arriba", True) else -0.13), m.get("texto", ""), color=NEG, fontsize=17, weight="bold",
                     ha="center", va="center", alpha=a, linespacing=1.1, bbox=dict(boxstyle="round,pad=0.25", fc=BG, ec="none", alpha=0.85 * a))
             continue
-        arriba = tipo == "techo"; yv = hi[j] if arriba else lo[j]; off = (ymax - ymin) * (0.07 if arriba else -0.07)
+        arriba = tipo == "techo"; yv = hi[j] if arriba else lo[j]; off = (ymax - ymin) * (0.07 if arriba else -0.07) * (1.5 if PR else 1)
         ax.plot([j], [yv + off * 0.35], marker="v" if arriba else "^", color=NEG, ms=15, alpha=a)
-        if m.get("texto"): ax.text(j, yv + off * (2.0 if arriba else 1.6), m["texto"], color=NEG, fontsize=16, weight="bold", ha="center", va="center", alpha=a, linespacing=1.1)
+        if m.get("texto"): ax.text(j, yv + off * (2.0 if arriba else (2.7 if PR else 1.6)), m["texto"], color=NEG, fontsize=16, weight="bold", ha="center", va="center", alpha=a, linespacing=1.1)
     if e.get("tramo"):  # tramo sombreado entre dos fechas (p. ej. «mercado lateral»)
         d0, d1, txt = e["tramo"]; j0 = min((k for f_, k in idx.items() if f_ >= d0), default=0); j1 = max((k for f_, k in idx.items() if f_ <= d1), default=n - 1)
         ax.axvspan(j0, j1, color=PUR, alpha=0.12 * la, lw=0); ax.text((j0 + j1) / 2, ymax + pad * 1.2, txt, color=PUR, fontsize=17, weight="bold", ha="center", alpha=la)
@@ -311,16 +344,42 @@ def s_grafico(i, e, t):
     step = 1 if len(tk) <= 13 else 2
     ax.set_xticks([p[0] for p in tk[::step]], [p[1] for p in tk[::step]] if not panel else [])
     if panel:
-        av = f.add_axes([XL, 0.225, 0.79, 0.12]); clean(av); av.set_xlim(ax.get_xlim())
+        av = f.add_axes([XL, 0.225, 0.79, 0.19 if PR else 0.12]); clean(av); av.set_xlim(ax.get_xlim())
         if panel == "volumen":
             vv = IND["vol"][J] / 1e6
             av.bar(xs[:rev], vv[:rev], color=cc[:rev], width=wd, alpha=0.55); av.set_yticks([]); av.set_ylim(0, vv.max() * 1.1)
             if e.get("volumen_media"): av.plot(xs[:rev], IND["vol_m20"][J][:rev] / 1e6, color=FG, lw=1.8)
             nombre = "Volumen (acciones)" + (" y su media de 20 sesiones" if e.get("volumen_media") else "")
+            if PR:   # escala en millones de acciones y sesiones señaladas («x3,5 su media»)
+                av.set_ylim(0, vv.max() * 1.3); st = next(s_ for s_ in (1, 2, 5, 10, 20) if vv.max() / s_ <= 4)
+                tks = list(np.arange(st, vv.max() * 1.0001, st)); av.set_yticks(tks); av.set_yticklabels([f"{num(y_, 0)} M" for y_ in tks]); av.tick_params(axis="y", labelsize=14)
+                for k, m in enumerate(e.get("vol_marcas", [])):
+                    j = idx.get(m["fecha"])
+                    if j is None: continue
+                    a = ease((t - 0.45 - k * 0.07) / 0.3)
+                    av.text(j, vv[j] + vv.max() * 0.05, m.get("texto", ""), color=FG, fontsize=15, weight="bold", ha="center", va="bottom", alpha=a,
+                            bbox=dict(boxstyle="round,pad=0.2", fc=BG, ec="none", alpha=0.8 * a))
         elif panel == "rsi":
             r = IND["rsi"][J]; av.plot(xs[:rev], r[:rev], color=PUR, lw=2); av.set_ylim(0, 100)
             for lv in (30, 70): av.axhline(lv, color=MUTED, lw=1, ls="--")
             av.axhspan(70, 100, color=NEG, alpha=0.08); av.axhspan(0, 30, color=ACC, alpha=0.08); av.set_yticks([30, 70]); nombre = "RSI de 14 sesiones"
+            av.axhline(50, color=DIM, lw=0.8, ls=":")
+            for k, m in enumerate(e.get("rsi_marcas", [])):   # valores del RSI señalados en el panel
+                j = idx.get(m["fecha"])
+                if j is None: continue
+                a = ease((t - 0.45 - k * 0.07) / 0.3); yv = r[j]; abajo = yv < 50
+                av.plot([j], [yv], "o", ms=14, mfc="none", mec=FG, mew=2.5, alpha=a)
+                av.text(j, max(8, yv - 17) if abajo else min(93, yv + 15), m.get("texto", num(yv, 0)), color=FG, fontsize=15, weight="bold", ha="center", va="center", alpha=a)
+            if e.get("ultimo", True) and rev == n:
+                av.text(n + 1.5, r[-1], f"RSI: {num(r[-1], 1)}", color=PUR, fontsize=16, weight="bold", va="center",
+                        bbox=dict(boxstyle="round,pad=0.25", fc=BG, ec="none", alpha=0.9))
+            dv = e.get("divergencia")   # dos mínimos (o máximos) del precio frente a los del RSI
+            if dv:
+                j0, j1 = idx.get(dv["fechas"][0]), idx.get(dv["fechas"][1]); a = ease((t - 0.55) / 0.3)
+                if j0 is not None and j1 is not None:
+                    pc = col(dv.get("color", "acc2")); arr = (lo if dv.get("tipo", "alcista") == "alcista" else hi)
+                    ax.plot([j0, j1], [arr[j0], arr[j1]], color=pc, lw=3.5, alpha=a); av.plot([j0, j1], [r[j0], r[j1]], color=pc, lw=3.5, alpha=a)
+                    if dv.get("texto"): av.text((j0 + j1) / 2, 92, dv["texto"], color=pc, fontsize=16, weight="bold", ha="center", va="top", alpha=a)
         elif panel == "macd":
             av.bar(xs[:rev], IND["hist"][J][:rev], color=[ACC if h_ >= 0 else NEG for h_ in IND["hist"][J][:rev]], width=wd, alpha=0.6)
             av.plot(xs[:rev], IND["macd"][J][:rev], color=ACC2, lw=2); av.plot(xs[:rev], IND["senal"][J][:rev], color=NEG, lw=2); av.axhline(0, color=DIM, lw=1)
@@ -330,7 +389,7 @@ def s_grafico(i, e, t):
             for lv in (20, 80): av.axhline(lv, color=MUTED, lw=1, ls="--")
             av.set_ylim(0, 100); av.set_yticks([20, 80]); nombre = "Estocástico (14, 3, 3): %K y %D"
         av.set_xticks([p[0] for p in tk[::step]], [p[1] for p in tk[::step]]); av.tick_params(labelsize=15)
-        T(f, XL, 0.347, nombre, MUTED, 15)
+        T(f, XL, 0.42 if PR else 0.347, nombre, MUTED, 15)
     T(f, XL, 0.785, (f"{VJ['nombre']} · velas diarias · {VJ['unidad']}" if VJ.get('unidad') else f"{VJ['nombre']} ({VJ['ticker']}) · velas diarias · euros por acción"), MUTED, 19, "bold")
     if e.get("nota"):
         b = ease((t - 0.5) / 0.4); T(f, 0.94, 0.785, e["nota"], NEG, 21, "bold", ha="right", alpha=b)

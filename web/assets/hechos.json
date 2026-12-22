@@ -1,6 +1,76 @@
 {
- "actualizado": "2026-12-05T03:03Z",
+ "actualizado": "2026-12-19T00:53Z",
  "items": [
+  {
+   "num": "2026120784317",
+   "id": "bci",
+   "ent": "BANCO DE CREDITO E INVERSIONES",
+   "fecha": "2026-12-18 10:24",
+   "materias": [
+    "Otros"
+   ],
+   "url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=bf87a3e4eabdfb2838d2677da9863bdaVFdwQmVVNXFSWGxOUkdNMFRrUk5lRTUzUFQwPQ==&secuencia=-1&t=1797641581"
+  },
+  {
+   "num": "2026120779310",
+   "id": "mallplaza",
+   "ent": "PLAZA S.A.",
+   "fecha": "2026-12-16 16:51",
+   "materias": [
+    "Otros"
+   ],
+   "url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=4f6d4d8cfe870647ffff64c9c25ee6caVFdwQmVVNXFSWGxOUkdNelQxUk5lRTFCUFQwPQ==&secuencia=-1&t=1797641581"
+  },
+  {
+   "num": "2026120776364",
+   "id": "itau",
+   "ent": "BANCO ITAÚ CHILE",
+   "fecha": "2026-12-15 18:12",
+   "materias": [
+    "Colocaciones relacionadas"
+   ],
+   "url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=62cc031f44ee862583dfc9ef3f9c6c6bVFdwQmVVNXFSWGxOUkdNelRtcE5NazVCUFQwPQ==&secuencia=-1&t=1797641581"
+  },
+  {
+   "num": "2026120776299",
+   "id": "falabella",
+   "ent": "FALABELLA S.A.",
+   "fecha": "2026-12-15 17:46",
+   "materias": [
+    "Otros"
+   ],
+   "url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=a3065c00da5af298f77d6a4f52298020VFdwQmVVNXFSWGxOUkdNelRtcEpOVTlSUFQwPQ==&secuencia=-1&t=1797641581"
+  },
+  {
+   "num": "2026120775332",
+   "id": "bci",
+   "ent": "BANCO DE CREDITO E INVERSIONES",
+   "fecha": "2026-12-15 15:20",
+   "materias": [
+    "Otros"
+   ],
+   "url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=b640c173db8303b538475b290de0d206VFdwQmVVNXFSWGxOUkdNelRsUk5lazFuUFQwPQ==&secuencia=-1&t=1797641581"
+  },
+  {
+   "num": "2026120767445",
+   "id": "itau",
+   "ent": "BANCO ITAÚ CHILE",
+   "fecha": "2026-12-11 19:50",
+   "materias": [
+    "Colocaciones relacionadas"
+   ],
+   "url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=9f932e370a3591717c0935f700f28f36VFdwQmVVNXFSWGxOUkdNeVRucFJNRTVSUFQwPQ==&secuencia=-1&t=1797641581"
+  },
+  {
+   "num": "2026120767444",
+   "id": "itau",
+   "ent": "BANCO ITAÚ CHILE",
+   "fecha": "2026-12-11 19:49",
+   "materias": [
+    "Colocaciones relacionadas"
+   ],
+   "url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=63ff491f37ec3bcf81297e9a7484ecc6VFdwQmVVNXFSWGxOUkdNeVRucFJNRTVCUFQwPQ==&secuencia=-1&t=1797641581"
+  },
   {
    "num": "2026120755655",
    "id": "quinenco",
@@ -9,7 +79,7 @@
    "materias": [
     "Reparto de utilidades (pago de dividendos)"
    ],
-   "url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=96077bc55e271ea9d02b8ad84ca09112VFdwQmVVNXFSWGxOUkdNeFRsUlpNVTVSUFQwPQ==&secuencia=-1&t=1796439781"
+   "url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=96077bc55e271ea9d02b8ad84ca09112VFdwQmVVNXFSWGxOUkdNeFRsUlpNVTVSUFQwPQ==&secuencia=-1&t=1796896621"
   },
   {
    "num": "2026120755651",
@@ -19,7 +89,7 @@
    "materias": [
     "Otros"
    ],
-   "url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=e95cde38548ef4ff7cab2a895cf9c8a8VFdwQmVVNXFSWGxOUkdNeFRsUlpNVTFSUFQwPQ==&secuencia=-1&t=1796439781"
+   "url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=e95cde38548ef4ff7cab2a895cf9c8a8VFdwQmVVNXFSWGxOUkdNeFRsUlpNVTFSUFQwPQ==&secuencia=-1&t=1796896621"
   },
   {
    "num": "2026120752514",
@@ -29,7 +99,7 @@
    "materias": [
     "Otros"
    ],
-   "url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=2e359df453d75f4310025de6aba3e0beVFdwQmVVNXFSWGxOUkdNeFRXcFZlRTVCUFQwPQ==&secuencia=-1&t=1796439781"
+   "url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=2e359df453d75f4310025de6aba3e0beVFdwQmVVNXFSWGxOUkdNeFRXcFZlRTVCUFQwPQ==&secuencia=-1&t=1796714161"
   },
   {
    "num": "2026120752171",
@@ -39,7 +109,7 @@
    "materias": [
     "Reparto de utilidades (pago de dividendos)"
    ],
-   "url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=687578ebb4d8487188267a55b3e65dbdVFdwQmVVNXFSWGxOUkdNeFRXcEZNMDFSUFQwPQ==&secuencia=-1&t=1796439781"
+   "url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=687578ebb4d8487188267a55b3e65dbdVFdwQmVVNXFSWGxOUkdNeFRXcEZNMDFSUFQwPQ==&secuencia=-1&t=1796714161"
   },
   {
    "num": "2026120750937",
@@ -49,7 +119,7 @@
    "materias": [
     "Otros"
    ],
-   "url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=b8f537492e8b1d417c288c17c6a110e4VFdwQmVVNXFSWGxOUkdNeFRVUnJlazUzUFQwPQ==&secuencia=-1&t=1796439781"
+   "url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=b8f537492e8b1d417c288c17c6a110e4VFdwQmVVNXFSWGxOUkdNeFRVUnJlazUzUFQwPQ==&secuencia=-1&t=1796714161"
   },
   {
    "num": "2026110749815",

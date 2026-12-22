@@ -35,6 +35,9 @@ jobs:
       TELEGRAM_TEXTO_YOUTUBE: "Suscríbete al canal:"
       TELEGRAM_WEB: https://aiacciones.cl
       TELEGRAM_DESDE: ${{ vars.TELEGRAM_DESDE_CL || '2026-11-06' }}
+      # Videos largos sin post-telegram.txt ni post-linkedin.txt (resultados: LinkedIn usa el Short): post armado con el título
+      # y el inicio de la descripción, solo para videos subidos desde esta fecha (Daniel, 9-dic-2026).
+      TELEGRAM_DESDE_META: ${{ vars.TELEGRAM_DESDE_META_CL || '2026-12-09' }}
       TELEGRAM_ULTIMOS: ${{ github.event_name == 'workflow_dispatch' && inputs.ultimos || '' }}
     steps:
       - uses: actions/checkout@v4

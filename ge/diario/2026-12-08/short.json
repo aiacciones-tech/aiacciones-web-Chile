@@ -1,0 +1,74 @@
+{
+ "cabecera": "Wall Street über Nacht · 8. Dezember 2026",
+ "out": "short-bolsa-2026-12-08-GE.mp4",
+ "fuente": "Quellen: TradingView, Yahoo Finance\nund Motley Fool (8. Dezember 2026).",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "kicker": "Wall Street · Dienstag",
+   "fecha": "Di., 8. Dezember 2026",
+   "indices": [
+    [
+     "Microsoft",
+     "+3,99 %",
+     "476,88 $",
+     "teal"
+    ]
+   ],
+   "pregunta": "KI-Regeln gefordert",
+   "voz": "Microsoft plus 4 Prozent: Der Konzern fordert Grenzen für riskante KI."
+  },
+  {
+   "tipo": "cifra",
+   "n": 1,
+   "label": "Der Vorschlag",
+   "big": "KI-Sicherheit",
+   "delta": "Rahmen für den Kongress",
+   "color": "gold",
+   "nota": "Laut Yahoo Finance: Staat soll gefährliche\nKI-Modelle prüfen und stoppen können.",
+   "voz": "Eins. Laut Yahoo Finance soll der Staat gefährliche KI-Modelle prüfen und stoppen können."
+  },
+  {
+   "tipo": "cifra",
+   "n": 2,
+   "label": "Charter",
+   "big": "+11,48 %",
+   "delta": "Kabelwerte gefragt",
+   "color": "teal",
+   "nota": "AT&T erwartet schwächere\nBreitband-Zuwächse (Unusual Whales).",
+   "voz": "Zwei. Kabelkonzerne springen an: Charter plus 11, Comcast plus 8 Prozent."
+  },
+  {
+   "tipo": "kpis",
+   "n": 3,
+   "label": "Der Markt",
+   "items": [
+    [
+     "+0,48 %",
+     "S&P 500",
+     "teal"
+    ],
+    [
+     "+0,90 %",
+     "Nasdaq 100",
+     "teal"
+    ],
+    [
+     "20 Uhr",
+     "Fed heute",
+     "gold"
+    ]
+   ],
+   "nota": "Deutsche Zeit berechnet.\nDas sind Daten, keine Kauf- oder Verkaufssignale.",
+   "voz": "Drei. Der S&P 500 erholt sich; heute um 20 Uhr entscheidet die Fed."
+  },
+  {
+   "tipo": "fin",
+   "nombre": "Wall Street auf Deutsch",
+   "titular": "Heute:\nFed-Entscheid",
+   "cta": "Das ganze Video auf dem Kanal",
+   "pregunta": "Brauchen wir\nKI-Regeln?",
+   "voz": "Brauchen wir KI-Regeln? Schreiben Sie es in die Kommentare. Das ganze Video finden Sie auf unserem Kanal. Keine Anlageberatung."
+  }
+ ]
+}

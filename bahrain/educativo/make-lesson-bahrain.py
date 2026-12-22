@@ -29,6 +29,8 @@ LG = load_logo(120); LGB = load_logo(230)
 CAP = [e.get("capitulo") for e in ESC if e.get("capitulo")]
 CAP_IDX = [sum(1 for x in ESC[:i + 1] if x.get("capitulo")) for i in range(len(ESC))]
 XR = 0.94
+sys.path.insert(0, os.path.join(HERE, "..", "photos")); import photos_bahrain as PH
+FOTO = VJ.get("foto", VJ["ticker"])  # company photo on the cover (Daniel, 13-dic-2026); "" = none; not in the library -> none
 
 
 def T(f, x, y, s, c=FG, fs=24, w="normal", ha="right", ancho=None, **k):
@@ -64,7 +66,9 @@ def s_portada(i, e, t):
     T(f, XR, 0.52, f"شرح على الرسم البياني الحقيقي لسهم {VJ['nombre']} ({VJ['ticker']})", FG, 40, "bold", alpha=ease((t - 0.15) / 0.5))
     if e.get("sub"): T(f, XR, 0.44, e["sub"], MUTED, 28, alpha=ease((t - 0.25) / 0.5))
     T(f, XR, 0.30, "محتوى تعليمي وليس توصية استثمارية", BLUE, 28, "bold", alpha=ease((t - 0.35) / 0.5))
-    return with_logo(to_arr(f), LGB, x=80, y=40)
+    a = with_logo(to_arr(f), LGB, x=80, y=40)
+    if FOTO: PH.paste(a, FOTO, 80, 600, 500, 260, fs=16)
+    return a
 
 
 def s_puntos(i, e, t):
@@ -87,6 +91,8 @@ def _zigzag(modo):
         pts = [(0, 30), (8, 58), (14, 36), (22, 60), (28, 40), (36, 82), (42, 62), (48, 61), (56, 92)]
     elif modo == "rollentausch_baja":
         pts = [(0, 70), (8, 42), (14, 64), (22, 40), (28, 60), (36, 18), (42, 38), (48, 39), (56, 8)]
+    elif modo == "tendencia":  # rising lows and highs, in a channel (the s_esquema lines go through them)
+        pts = [(0, 22), (8, 45), (14, 33), (22, 56), (28, 44), (36, 67), (42, 55), (50, 78), (56, 70)]
     else:  # fehlausbruch
         pts = [(0, 40), (8, 76), (15, 35), (24, 79), (30, 50), (37, 86), (41, 72), (48, 45), (56, 38)]
     x = np.arange(0, 57); y = np.interp(x, [p[0] for p in pts], [p[1] for p in pts])
@@ -108,6 +114,10 @@ def s_esquema(i, e, t):
     elif modo == "rollentausch_baja":
         ax.axhspan(37, 43, color=GOLD, alpha=0.28 * za)
         lab(1, 30, "دعم أولًا…", TEAL, "left"); lab(57, 47, "…ثم مقاومة", NEG, a=ease((t - 0.6) / 0.3))
+    elif modo == "tendencia":
+        xx = np.array([-1, 58]); zb = ease((t - 0.6) / 0.3)
+        ax.plot(xx, 22 + 11 / 14 * xx - 1.5, color=TEAL, lw=3.2, alpha=za); ax.plot(xx, 38.71 + 11 / 14 * xx + 1.5, color=TEAL, lw=2.4, ls="--", alpha=zb)
+        lab(57, 24, "خط الاتجاه: يصل بين القيعان", TEAL); lab(1, 72, "خط موازٍ يصل بين القمم = قناة", TEAL, "left", zb)
     else:
         ax.axhspan(76, 81, color=NEG, alpha=0.25 * za)
         lab(1, 84, "مقاومة", NEG, "left")
@@ -129,8 +139,8 @@ def _rango(e):
 
 def s_grafico(i, e, t):
     f = base(i, e["kicker"], e["titulo"]); V = _rango(e); n = len(V)
-    vol = e.get("volumen", True)
-    ax = f.add_axes([0.06, 0.325 if vol else 0.24, 0.80, 0.445 if vol else 0.53]); clean(ax)
+    vol = e.get("volumen", True); VC = e.get("vol")  # "vol": big volume panel of the volume lesson (see panel_volumen)
+    ax = f.add_axes([0.06, 0.48, 0.80, 0.29] if VC else [0.06, 0.325 if vol else 0.24, 0.80, 0.445 if vol else 0.53]); clean(ax)
     rev = n if not e.get("animar_velas") else max(2, int(n * ease(t * 1.15)))
     o = np.array([v["o"] for v in V]); hi = np.array([v["h"] for v in V]); lo = np.array([v["l"] for v in V]); c = np.array([v["c"] for v in V])
     up = c >= o; xs = np.arange(n); wd = 0.65 if n < 160 else 0.75
@@ -138,6 +148,9 @@ def s_grafico(i, e, t):
     for z in e.get("zonas", []): ymin = min(ymin, z["de"]); ymax = max(ymax, z["a"])
     MED = medias_rango(VELAS, V, e.get("medias", []))
     for m in MED: ymin = min(ymin, np.nanmin(m["y"])); ymax = max(ymax, np.nanmax(m["y"]))
+    LIN = lineas_rango(VELAS, V, e.get("lineas", []))
+    for m in LIN:
+        if not np.all(np.isnan(m["y"])): ymin = min(ymin, np.nanmin(m["y"])); ymax = max(ymax, np.nanmax(m["y"]))
     pad = (ymax - ymin) * 0.08
     ax.set_ylim(ymin - pad * 2.0, ymax + pad * 1.8); ax.set_xlim(-1, n + (n * 0.25))
     ax.vlines(xs[:rev], lo[:rev], hi[:rev], color=[TEAL if u else NEG for u in up[:rev]], lw=1.1 if n > 160 else 1.6)
@@ -167,10 +180,27 @@ def s_grafico(i, e, t):
         ys_lab.append(yl)
         ax.text(n + n * 0.245, yl, ar(m["texto"]) + f"\n{num(m['y'][rev - 1], DEC)}", color=m["color"], fontsize=17, weight="bold", ha="right", va="center",
                 alpha=ma, linespacing=1.15, bbox=dict(boxstyle="round,pad=0.25", fc=BG, ec="none", alpha=0.85 * ma))
+    # trend and channel lines (lesson 3…): drawn over the candles, with their value on the last session in the label column
+    for k, m in enumerate(LIN):
+        a = ease((t - 0.25 - k * 0.15) / 0.35); ok = ~np.isnan(m["y"])
+        ax.plot(xs[ok], m["y"][ok], color=m["color"], lw=3.0, ls=m["ls"], alpha=0.95 * a, solid_capstyle="round")
+        if not ok[-1] or not m["texto"]: continue
+        yl = m["y"][-1]
+        for y0 in ys_lab:
+            if abs(yl - y0) < (ymax - ymin) * 0.26: yl = y0 - (ymax - ymin) * 0.26
+        ys_lab.append(yl)
+        ax.text(n + n * 0.245, yl, ar(m["texto"]) + f"\n{num(m['y'][-1], DEC)}", color=m["color"], fontsize=17, weight="bold", ha="right", va="center",
+                alpha=a, linespacing=1.15, bbox=dict(boxstyle="round,pad=0.25", fc=BG, ec="none", alpha=0.85 * a))
     idx = {fecha_v(v["t"]).isoformat(): j for j, v in enumerate(V)}
     for k, m in enumerate(e.get("marcas", [])):
         j = idx.get(m["fecha"])
         if j is None: continue
+        if m.get("tipo") == "toque" and LIN:  # touch of a trend line: circle on line m["linea"] (0 by default)
+            a = ease((t - 0.5 - k * 0.08) / 0.3); yv = LIN[m.get("linea", 0)]["y"][j]
+            ax.plot([j], [yv], marker="o", ms=17, mfc="none", mec=FG, mew=2.6, alpha=a)
+            if m.get("texto"): ax.text(j, yv + (ymax - ymin) * 0.09 * (1 if m.get("arriba", True) else -1), ar(m["texto"]), color=FG, fontsize=16, weight="bold",
+                                       ha="center", va="center", alpha=a, bbox=dict(boxstyle="round,pad=0.2", fc=BG, ec="none", alpha=0.8 * a))
+            continue
         if m.get("tipo") == "cruce" and MED:  # moving-average cross: circle on the first average
             a = ease((t - 0.5 - k * 0.07) / 0.3); yv = MED[0]["y"][j]; off = (ymax - ymin) * 0.09 * (1 if m.get("arriba", True) else -1)
             ax.plot([j], [yv], marker="o", ms=17, mfc="none", mec=FG, mew=2.6, alpha=a)
@@ -194,8 +224,13 @@ def s_grafico(i, e, t):
         d = fecha_v(v["t"])
         if d.month != prev: tk.append((j, ar(MESES[d.month - 1]) + (f"\n{d.year}" if d.month == 1 or not tk else ""))); prev = d.month
     step = 1 if len(tk) <= 9 else 2
-    ax.set_xticks([p[0] for p in tk[::step]], [p[1] for p in tk[::step]] if not vol else [])
-    if vol:
+    ax.set_xticks([p[0] for p in tk[::step]], [p[1] for p in tk[::step]] if not (vol or VC) else [])
+    if VC:
+        av = f.add_axes([0.06, 0.235, 0.80, 0.225]); clean(av)
+        panel_volumen(av, V, VC, rev, [TEAL if u else NEG for u in up], ar, GOLD, FG, BG, fs=17, wd=wd, x_lab=n + n * 0.245, alpha=za)
+        av.set_xlim(ax.get_xlim()); av.set_xticks([p[0] for p in tk[::step]], [p[1] for p in tk[::step]]); av.tick_params(labelsize=15)
+        T(f, 0.86, 0.462, "حجم التداول (عدد الأسهم)", MUTED, 16, "bold")
+    elif vol:
         av = f.add_axes([0.06, 0.235, 0.80, 0.08]); clean(av)
         vv = np.array([v["v"] or 0 for v in V]) / 1e6
         av.bar(xs[:rev], vv[:rev], color=[TEAL if u else NEG for u in up[:rev]], width=wd, alpha=0.55)

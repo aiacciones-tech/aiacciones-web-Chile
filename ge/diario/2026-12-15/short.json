@@ -1,0 +1,75 @@
+{
+ "cabecera": "Wall Street über Nacht · 15. Dezember 2026",
+ "out": "short-bolsa-2026-12-15-GE.mp4",
+ "fuente": "Quellen: TradingView, Yahoo Finance,\nReuters (15. Dezember 2026).",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "kicker": "Wall Street · Dienstag",
+   "fecha": "Di., 15. Dezember 2026",
+   "foto": "ORCL",
+   "indices": [
+    [
+     "Oracle",
+     "+9,86 %",
+     "108,32 $",
+     "teal"
+    ]
+   ],
+   "pregunta": "Die Prognose überzeugt",
+   "voz": "Oracle plus 9,9 Prozent an einem Tag."
+  },
+  {
+   "tipo": "cifra",
+   "n": 1,
+   "label": "Der Grund",
+   "big": "bis 2030",
+   "delta": "KI-Ausbau finanziert",
+   "color": "gold",
+   "nota": "Ohne neues Kapital am Markt,\nlaut Yahoo Finance.",
+   "voz": "Eins. Laut Yahoo Finance ist der KI-Ausbau von Oracle bis 2030 finanziert, ohne neues Kapital."
+  },
+  {
+   "tipo": "cifra",
+   "n": 2,
+   "label": "Neue Verträge",
+   "big": "42 Mrd. $",
+   "delta": "u. a. mit Google und Meta",
+   "color": "teal",
+   "nota": "Laut Reuters (Yahoo Finance).",
+   "voz": "Zwei. Laut Reuters schloss Oracle neue Verträge über 42 Milliarden Dollar, unter anderem mit Google und Meta."
+  },
+  {
+   "tipo": "kpis",
+   "n": 3,
+   "label": "Der Markt",
+   "items": [
+    [
+     "+9,86 %",
+     "Oracle",
+     "teal"
+    ],
+    [
+     "−1,30 %",
+     "S&P 500",
+     "neg"
+    ],
+    [
+     "−45 %",
+     "Oracle seit Jahresbeginn",
+     "neg"
+    ]
+   ],
+   "nota": "Quelle: TradingView.\nDas sind Daten, keine Kauf- oder Verkaufssignale.",
+   "voz": "Drei. Der Gesamtmarkt fiel, und seit Jahresbeginn liegt Oracle noch rund 45 Prozent im Minus."
+  },
+  {
+   "tipo": "fin",
+   "nombre": "Wall Street auf Deutsch",
+   "titular": "Jeden Morgen:\nDer Tagesbericht",
+   "cta": "Das ganze Video auf dem Kanal",
+   "pregunta": "Überrascht Sie der\nSprung von Oracle?",
+   "voz": "Überrascht Sie der Sprung von Oracle? Schreiben Sie es in die Kommentare. Das ganze Video finden Sie auf unserem Kanal. Keine Anlageberatung."
+  }
+ ]
+}

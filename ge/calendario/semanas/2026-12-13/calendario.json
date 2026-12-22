@@ -1,0 +1,78 @@
+{
+ "fecha": "2026-12-13",
+ "semana": [
+  "2026-12-14",
+  "2026-12-18"
+ ],
+ "modo": "semana",
+ "out": "calendario-2026-12-13-GE.mp4",
+ "cabecera": "Wochenkalender der Quartalszahlen",
+ "rango": "14.–18. Dezember 2026",
+ "fuente": "Quellen: Oracle (Mitteilung vom 7.12.2026), TipRanks,\nMarketBeat, IG, Earnings Whispers,\nTradingView (Stand 13.12.2026).",
+ "verificacion": {
+  "semana": "Del 14 al 18-dic solo reporta ORCL (14-dic) de las 22 (TradingView, datos-serie20-nabd 13-dic 12:24 UTC). Siguientes: JPM ~12/14-ene, NFLX ~19-ene (estimadas).",
+  "ORCL": "Nota de Oracle (PR Newswire, 7-dic-2026, vía Morningstar): T2 FY2027 el lunes 14-dic tras el cierre, llamada 16:00 CT. BPA ajustado 1,89 $ (TipRanks y MarketBeat citado por El Fondo, 4-dic); ingresos ~21,3 mil M$ (IG citado por El Fondo y Earnings Whispers del 22-nov: 21,31). El Fondo da también 1,93 $/21,75 mil M$ sin etiqueta: se usa la cifra que coincide en dos fuentes.",
+  "JPM": "Sin fecha oficial (IR de JPMorgan sin evento a 13-dic): Earnings Whispers 12-ene antes de la apertura (expected), TradingView 14-ene → «Mitte Januar». Consenso fuera (solo copia antigua de EW).",
+  "NFLX": "Sin fecha oficial: Earnings Whispers ~19-ene tras el cierre (expected, copia de octubre), TradingView 26-ene → «voraussichtlich Ende Januar» sin día. Consenso fuera."
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "titulo": "Diese Woche:\nOracle",
+   "sub": "Nur eine unserer 22 Aktien\nlegt Zahlen vor.\nDanach geht es im Januar weiter:",
+   "lista": [
+    "Oracle · Montag",
+    "JPMorgan · Mitte Januar",
+    "Netflix · 2. Januarhälfte"
+   ],
+   "voz": "Diese Woche berichtet nur eine unserer 22 Aktien: Oracle. Danach ist Weihnachtspause, und im Januar beginnt die neue Berichtssaison."
+  },
+  {
+   "tipo": "empresa",
+   "n": 1,
+   "nombre": "Oracle",
+   "ticker": "ORCL",
+   "dia": "Mo., 14. Dezember",
+   "momento": "nach US-Börsenschluss",
+   "hora": "ab 22 Uhr deutscher Zeit",
+   "umsatz": "rund 21,3 Mrd. $",
+   "eps": "1,89 $",
+   "estado": "bestätigt",
+   "nota": "Gewinn je Aktie bereinigt (ohne Sondereffekte)",
+   "voz": "Montag, 14. Dezember, nach Börsenschluss: Oracle legt die Zahlen zum zweiten Geschäftsquartal vor. Erwartet werden rund 21,3 Milliarden Dollar Umsatz und 1,89 Dollar bereinigter Gewinn je Aktie."
+  },
+  {
+   "tipo": "empresa",
+   "n": 2,
+   "nombre": "JPMorgan",
+   "ticker": "JPM",
+   "dia": "Mitte Januar",
+   "momento": "vor US-Börsenbeginn",
+   "hora": "Termin noch nicht bestätigt",
+   "umsatz": "",
+   "eps": "",
+   "estado": "voraussichtlich",
+   "ausblick": true,
+   "voz": "Mitte Januar eröffnet traditionell JPMorgan die Berichtssaison, vor Börsenbeginn. Den genauen Termin hat die Bank noch nicht genannt."
+  },
+  {
+   "tipo": "empresa",
+   "n": 3,
+   "nombre": "Netflix",
+   "ticker": "NFLX",
+   "dia": "2. Januarhälfte",
+   "momento": "nach US-Börsenschluss",
+   "hora": "Termin noch nicht bestätigt",
+   "umsatz": "",
+   "eps": "",
+   "estado": "voraussichtlich",
+   "ausblick": true,
+   "voz": "Voraussichtlich in der zweiten Januarhälfte folgt Netflix, nach Börsenschluss. Auch hier steht der Termin noch nicht fest."
+  },
+  {
+   "tipo": "fin",
+   "titular": "Folge dem Kanal für die Analyse\njeder Zahlenvorlage.",
+   "voz": "Folge dem Kanal für die Analyse jeder Zahlenvorlage. Keine Anlageberatung. Nur zu Informationszwecken."
+  }
+ ]
+}

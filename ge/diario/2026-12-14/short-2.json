@@ -1,0 +1,75 @@
+{
+ "cabecera": "Aktie des Tages · 14. Dezember 2026",
+ "out": "short-2-bolsa-2026-12-14-GE.mp4",
+ "fuente": "Quellen: TradingView, TipRanks\n(14. Dezember 2026).",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "kicker": "Aktie des Tages · Wall Street",
+   "fecha": "Mo., 14. Dezember 2026",
+   "foto": "META",
+   "indices": [
+    [
+     "Meta",
+     "−4,10 %",
+     "659,14 $",
+     "neg"
+    ]
+   ],
+   "pregunta": "Instagram und WhatsApp gestört",
+   "voz": "Meta minus 4,1 Prozent, nach einer Störung bei Instagram und WhatsApp."
+  },
+  {
+   "tipo": "cifra",
+   "n": 1,
+   "label": "Die Störung",
+   "big": "180.000",
+   "delta": "Meldungen zu Instagram",
+   "color": "neg",
+   "nota": "Mehr als 180.000 bei Downdetector,\nFacebook rund 40.000 (TipRanks).",
+   "voz": "Eins. Laut TipRanks gab es bei Downdetector mehr als 180.000 Meldungen zu Instagram und rund 40.000 zu Facebook."
+  },
+  {
+   "tipo": "cifra",
+   "n": 2,
+   "label": "Die Antwort",
+   "big": "Kein Angriff",
+   "delta": "sagt Meta",
+   "color": "gold",
+   "nota": "Ein technisches Problem in einem\ninternen System (Meta-Sprecher).",
+   "voz": "Zwei. Meta sprach von einem technischen Problem in einem internen System, nicht von einem Cyberangriff."
+  },
+  {
+   "tipo": "kpis",
+   "n": 3,
+   "label": "Der Tag",
+   "items": [
+    [
+     "−4,10 %",
+     "Meta",
+     "neg"
+    ],
+    [
+     "−3,07 %",
+     "Nvidia",
+     "neg"
+    ],
+    [
+     "−1,37 %",
+     "Nasdaq 100",
+     "neg"
+    ]
+   ],
+   "nota": "Quelle: TradingView.\nDas sind Daten, keine Kauf- oder Verkaufssignale.",
+   "voz": "Drei. Auch andere Tech-Werte fielen, der Nasdaq 100 verlor 1,4 Prozent."
+  },
+  {
+   "tipo": "fin",
+   "nombre": "Wall Street auf Deutsch",
+   "titular": "Jeden Morgen:\nDer Tagesbericht",
+   "cta": "Das ganze Video auf dem Kanal",
+   "pregunta": "Hatten Sie auch Probleme\nmit Instagram?",
+   "voz": "Hatten Sie auch Probleme mit Instagram? Schreiben Sie es in die Kommentare. Das ganze Video finden Sie auf unserem Kanal. Keine Anlageberatung."
+  }
+ ]
+}

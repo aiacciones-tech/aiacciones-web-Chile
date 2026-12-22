@@ -39,7 +39,9 @@
    "tema": "الديون والرافعة المالية",
    "tema_es": "Deuda: deuda neta, deuda/patrimonio, cobertura de intereses",
    "empresa": "بروة العقارية",
-   "simbolo": "QSE:BRES"
+   "simbolo": "QSE:BRES",
+   "base": "fundamental-04-barwa",
+   "publicado": "2026-12-12 pSrIpqzQcyA / mWfIa7CiVdE"
   },
   {
    "n": 5,
@@ -47,7 +49,9 @@
    "tema": "التدفق النقدي الحر",
    "tema_es": "Flujo de caja: operativo, inversión (capex) y flujo de caja libre",
    "empresa": "ناقلات",
-   "simbolo": "QSE:QGTS"
+   "simbolo": "QSE:QGTS",
+   "base": "fundamental-05-nakilat",
+   "publicado": "2026-12-19 Uyn5a8Jng28 / hMGd4ikCDqc"
   },
   {
    "n": 6,

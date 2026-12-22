@@ -163,6 +163,8 @@ def accion_del_dia(D, extra=None):
         if L: break
     if not L: return None
     t, v = max(L, key=lambda x: abs(x[1]["change"]))
+    # Daniel, 12-dic-2026: mejor la acción que va contra el mercado (sube en día de caídas o al revés) o la que tiene noticia.
+    # calc() añade "contra_mercado" con el mayor movimiento de signo contrario al de la mayoría de valores.
     r1 = lambda x: None if x is None else round(x, 1)
     return {"ticker": t, "nombre": nom.get(t, t), "cierre": v["close"], "cambio": round(v["change"], 2),
             "valor_negociado_qar": round(v.get("Value.Traded") or 0), "rsi": r1(v.get("RSI")),
@@ -173,6 +175,19 @@ def accion_del_dia(D, extra=None):
             "perf_semana": r1(v.get("Perf.W")), "perf_1m": r1(v.get("Perf.1M")), "perf_ytd": r1(v.get("Perf.YTD")), "sector": v.get("sector")}
 
 
+def contra_mercado(D, extra=None):
+    """Candidata preferida para «سهم اليوم» (12-dic-2026): con más de 5 millones negociados, el mayor movimiento en sentido contrario
+    al de la mayoría de valores del día (None si ninguna va en contra)."""
+    acc = {k: v for k, v in D.get("acciones", {}).items() if v.get("change") is not None and v.get("close")}
+    suben = sum(1 for v in acc.values() if v["change"] > 0); bajan = sum(1 for v in acc.values() if v["change"] < 0)
+    signo = 1 if suben >= bajan else -1
+    sub = {k: v for k, v in acc.items() if v["change"] * signo < 0 and (v.get("Value.Traded") or 0) >= VALOR_ACCION}
+    if not sub: return None
+    r = accion_del_dia({"acciones": sub}, extra)
+    if r: r["mercado"] = {"suben": suben, "bajan": bajan}
+    return r
+
+
 def calc(D, extra=None, semanal=False):
     R = {k: calc_indice(D, k) for k in ("qe",)}
     A = {k: R[k][1] for k in R}; R = {k: R[k][0] for k in R}
@@ -180,6 +195,7 @@ def calc(D, extra=None, semanal=False):
     R["mejores_semana"], R["peores_semana"] = movers(D, extra, "Perf.W")
     if semanal: R["mejores"], R["peores"] = R["mejores_semana"], R["peores_semana"]
     R["accion_dia"] = accion_del_dia(D, extra)
+    R["accion_contra_mercado"] = contra_mercado(D, extra)
     R["amplitud"] = amplitud(D, extra)
     R["fecha"] = R["qe"]["fecha"]
     R["contexto"] = {k: {"close": v.get("close"), "change": None if v.get("change") is None else round(v["change"], 2)} for k, v in D.get("tv", {}).items()}

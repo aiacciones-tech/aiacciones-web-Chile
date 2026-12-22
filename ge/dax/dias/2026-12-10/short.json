@@ -1,0 +1,33 @@
+{
+ "fecha": "2026-12-10",
+ "cabecera": "DAX am Abend · 10. Dezember 2026",
+ "out": "dax-2026-12-10-GE.mp4",
+ "fuente": "Quellen: TradingView (Xetra-Schlusskurse), dpa-AFX\nüber ariva.de (10. Dezember 2026).",
+ "titulo_yt": "SAP Aktie −3,4 % nach Adobe-Ausblick – DAX −1,4 % nach der Fed",
+ "resumen": "Der DAX schließt am Donnerstag, 10. Dezember, 1,43 % tiefer bei 25.605,05 Punkten. Laut dpa-AFX belasten Zins- und KI-Sorgen: Die US-Notenbank stellt zwei weitere Zinsschritte im neuen Jahr in Aussicht, und ein vorsichtiger Ausblick von Adobe drückt auf Softwarewerte.",
+ "claves": ["SAP −3,43 % im Sog des Softwaresektors nach dem Adobe-Ausblick (dpa-AFX)",
+            "Rheinmetall +3,09 % gegen den Trend, Commerzbank +0,89 %",
+            "MDAX −0,99 %, Euro Stoxx 50 −1,44 %",
+            "DAX 2,3 % über der 200-Tage-Linie, 5,2 % unter dem Rekordhoch (berechnet)"],
+ "tags": ["SAP", "Rheinmetall", "Adobe", "Fed", "Softwareaktien"],
+ "escenas": [
+  {"tipo": "titulo", "kicker": "DAX · Handelstag vom", "fecha": "Do., 10. Dezember 2026",
+   "indices": [["DAX", "−1,43 %", "25.605,05", "neg"], ["MDAX", "−0,99 %", "30.319,86", "neg"]],
+   "pregunta": "Zins- und KI-Sorgen",
+   "voz": "DAX, Donnerstag, 10. Dezember. Zins- und KI-Sorgen drücken die Kurse. Drei Punkte."},
+  {"tipo": "cifra", "n": 1, "label": "Das Wichtigste", "big": "−1,43 %", "delta": "DAX schließt bei 25.605 Punkten", "color": "neg",
+   "nota": "Fed stellt zwei weitere Zinsschritte\nim neuen Jahr in Aussicht (dpa-AFX).",
+   "voz": "Eins. Der DAX fällt um 1,4 Prozent auf 25.605 Punkte. Die US-Notenbank stellt laut dpa-AFX zwei weitere Zinsschritte im neuen Jahr in Aussicht."},
+  {"tipo": "cifra", "n": 2, "label": "Gewinner und Verlierer", "big": "−3,43 %", "delta": "SAP Schlusslicht", "color": "neg",
+   "barras": [["Rheinmetall", 3.09], ["Commerzbank", 0.89], ["Brenntag", -3.42], ["SAP", -3.43]],
+   "nota": "SAP im Sog des Softwaresektors\nnach dem Adobe-Ausblick (dpa-AFX).",
+   "voz": "Zwei. SAP verliert 3,4 Prozent, nach einem vorsichtigen Ausblick von Adobe. Brenntag fällt ebenso stark. Gegen den Trend steigt Rheinmetall um 3,1 Prozent."},
+  {"tipo": "kpis", "n": 3, "label": "Charttechnik DAX",
+   "items": [["49", "RSI 14", "blue"], ["+2,3 %", "über der 200-Tage-Linie (berechnet)", "teal"], ["−5,2 %", "unter dem Rekordhoch vom 12. November", "neg"]],
+   "nota": "Das sind Daten, keine Kauf- oder Verkaufssignale.",
+   "voz": "Drei. Der DAX liegt 2,3 Prozent über seiner 200-Tage-Linie und 5,2 Prozent unter dem Rekordhoch."},
+  {"tipo": "fin", "nombre": "Wall Street auf Deutsch", "titular": "Morgen früh:\nWall Street", "cta": "Tagesbericht vor Börsenstart",
+   "pregunta": "Haben Sie SAP\nim Depot?",
+   "voz": "Haben Sie SAP im Depot? Schreiben Sie es in die Kommentare. Den Tagesbericht gibt es morgen früh. Keine Anlageberatung."}
+ ]
+}

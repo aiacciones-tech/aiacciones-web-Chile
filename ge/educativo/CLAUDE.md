@@ -5,6 +5,8 @@ Vídeos educativos de análisis técnico en alemán: **un concepto por vídeo**,
 (Keine Anlageberatung, transparencia IA, secretos `_GE`, todo lo que se entrega termina en `-GE`, solo se toca `ge/`, `*-GE.yml` y `cola-ge/`).
 Instrucciones en español; lo que ve y oye el público, en alemán («Sie»).
 
+> **Enlace de herramientas (afiliado), Daniel 11-dic-2026, permanente:** la descripción de cada vídeo nuevo lleva el enlace a `https://aiacciones.es/wallstreet/?utm_source=youtube&utm_medium=descripcion&utm_campaign=herramientas` con el aviso «*Affiliate-Link (Werbung)». Lo ponen solos los generadores de metadatos (`HERRAMIENTAS` en `ge/diario/comun.py`); no lo quites. En la locución o en pantalla, TradingView solo se nombra si el dato salió de ahí, como fuente y nunca en tono de recomendación. Ver `ge/landing/README.md`.
+
 Plan de temas (orden propuesto): 1 Unterstützung und Widerstand (NVDA) · 2 Gleitende Durchschnitte und 200-Tage-Linie ·
 3 Trendlinien und Trendkanäle · 4 Handelsvolumen · 5 RSI · 6 MACD · 7 Kerzenmuster · 8 Chartformationen (Schulter-Kopf-Schulter, Doppelboden) ·
 9 Kurslücken (Gaps) · 10 Bollinger-Bänder. La acción de ejemplo se elige porque su gráfico enseña bien el concepto (Apple, Microsoft, Tesla, Amazon…).
@@ -31,6 +33,14 @@ Plan de temas (orden propuesto): 1 Unterstützung und Widerstand (NVDA) · 2 Gle
   anclas (pueden caer antes de `desde`), prolongada a trazos hasta `hasta`; `paralela` dibuja el canal. Las anclas deben existir en velas.json.
 - Escena `grafico`, volumen (Folge 4): `vol_grande` (panel de volumen alto), `vol_media` 50 (media del volumen, berechnet, con sesiones previas)
   y `vol_marcas` [{fecha, texto}] (barra dorada con su texto, p. ej. «4,6-fach»). La miniatura dibuja el volumen si la escena lleva `vol_grande`.
+- Escena `grafico`, RSI (Folge 5): `rsi: true` cambia el panel de volumen por el RSI 14 de Wilder (berechnet, con zonas 70/30); `rsi_marcas` [{fecha, texto}]
+  y `rsi_lineas` [{de, a, color}] (línea entre dos valores del RSI, para divergencias; en el precio, una `lineas` con los cierres).
+- Escena `grafico`, MACD (Folge 6): `macd: true` cambia el panel de volumen por el MACD 12/26/9 (EMA desde la primera vela de velas.json, berechnet):
+  MACD-Linie azul, Signallinie naranja, histograma y Nulllinie; `macd_marcas` [{fecha, texto, color teal|neg|gold}] marcan cruces (punto y línea vertical
+  también en el precio; texto vacío = solo el punto). La miniatura dibuja el MACD si la escena de `miniatura.grafico` lleva `macd`.
+- Foto de la empresa (Daniel, 13-dic-2026, permanente; biblioteca `ge/fotos/`): la portada lleva la foto de `foto` o `ticker` con su crédito;
+  en una escena `grafico`, `foto: true` (o un ticker) pone una foto pequeña abajo a la derecha del precio (requiere `ultimo: false`).
+  `meta_leccion.py` añade los créditos con enlace a la descripción. Sin foto libre en la biblioteca, sale sin foto.
 - Voz: `ge/diario/voz_frases.py` ya no parte la frase en «am 6. Oktober» (día con punto + mes); no hace falta escribir las fechas con letras.
 - `make_leccion.py <carpeta> [preview]` (con `AUD`, `VELAS`, `VOZ_DIR`): 4-9 min, control de calidad, escribe mp4, times.json y guion.
 - `meta_leccion.py <carpeta>`: meta de YouTube (language de), posts de Telegram, X, LinkedIn, TikTok e Instagram (Reel), miniatura (gráfico de la escena `miniatura.grafico`).

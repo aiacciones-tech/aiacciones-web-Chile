@@ -46,3 +46,34 @@ De domingo a miércoles **no se hace `video.json` ni se ejecuta `make_video.py`*
 ## Listas de reproducción
 `listas-qatar.yml` (cada día 13:07 UTC) mete los vídeos de `cola-qa/` en sus listas (`scripts/listas-qatar.py`). Las carpetas nuevas deben
 seguir los nombres que allí se listan (`bolsa-<fecha>[-short]`, `accion-<fecha>-short`, ...).
+
+## Llegar al público de Qatar (Daniel, 6-dic-2026)
+Analytics (31-oct a 3-dic): casi todas las vistas vienen de Argelia, Marruecos, Siria, Arabia Saudí y Yemen; Qatar no sale entre los primeros países.
+Telegram es la única red externa que trae vistas.
+- **Palabras clave:** `gen_meta.py` añade «| أسهم قطر» a los títulos sin «قطر», pone «📊 أسهم قطر · بورصة قطر (سوق الدوحة)» al inicio de cada
+  descripción y las etiquetas `KW_TAGS` (سوق الدوحة، الأسهم القطرية، الاستثمار في قطر...). Aun así, escribe los títulos pensando en búsquedas
+  de Qatar: nombre de la empresa en árabe tal como se busca (QNB → بنك قطر الوطني, Ooredoo → أوريدو), «بورصة قطر», «سهم ...».
+- **Martes: Short regional** en lugar de «سهم اليوم» (mismo `short-accion.json`, mismo slug `accion-<fecha>-short`): un tema que interese en todo
+  el Golfo y el mundo árabe, contado desde Qatar. Ideas: بورصة قطر مقابل أسواق الخليج هذا الأسبوع (con los índices del Golfo de `mercado.json` → `tv`),
+  النفط والغاز المسال وأثرهما على أسهم قطر, أعلى عوائد التوزيعات في بنوك قطر والخليج (solo cifras publicadas), الفائدة الأمريكية وبنوك الخليج.
+  El título lleva «قطر» y «الخليج». `info.json` → `accion` con `nombre` = el tema (p. ej. «بورصة قطر والخليج») y `tags` propias. Mismas reglas: cifras con fuente, nada de comprar/vender.
+- **Texto para reenviar:** `gen_meta.py` escribe `post-whatsapp-<fecha>-qatar.txt`. Al final, cambia `{short}` y `{accion}` por los enlaces de YouTube,
+  guárdalo en `/mnt/project-files/qatar-ai-stocks/diario/<fecha>/` y pégalo en la respuesta del día dentro de un bloque de código, para que Daniel
+  lo copie y lo reenvíe a mano en grupos de WhatsApp y Telegram de Qatar (no se publica solo).
+- Medición: el informe semanal de los viernes (`estadisticas-qatar.yml`) da vistas y fuentes de tráfico; compara con la semana del 28-nov (411 vistas, 0 suscriptores).
+
+- **Enlace de herramientas (afiliado) en la descripción (Daniel, 11-dic-2026):** toda descripción de YouTube (vídeo largo y Short) lleva la línea `HERR` de `qatar/diario/herramientas_qatar.py` (https://aiacciones.es/qatar/ con UTM y aviso de afiliado en árabe), antes del enlace final al canal; los generadores la ponen con `con_herramientas()`. En la locución y en pantalla, TradingView solo se nombra si el dato salió de ahí (como fuente) y nunca en tono de recomendación.
+
+## Ajustes de la semana 2 (Daniel, 12-dic-2026)
+Informe del 11-dic: 952 vistas (+132%), pero la duración media bajó a 12 s.
+- **Shorts de 25-30 s** (`make_short.py` corta a 30 s; `short.json` → `"max_dur"` solo si hace falta de verdad): 4 escenas (`titulo`, una `cifra`,
+  una `kpis`, `fin`), unas 45-55 palabras de voz en total. La cifra clave y el gancho se ven desde el primer fotograma y la voz los dice en los
+  2 primeros segundos (la primera frase, ≤ 8 palabras, ya es el gancho). Pantalla final: una frase de ≤ 7 palabras.
+- **«سهم اليوم»**, por orden de preferencia: (1) `accion_contra_mercado` de `tecnico.py` si se mueve ≥ 2% (sube en día de caídas o baja en día
+  de subidas), (2) una acción líquida con noticia publicada ese día, (3) `accion_dia` (el mayor movimiento). Di en el gancho por qué es
+  interesante («+3.28% في يوم تراجع فيه 34 سهمًا»), como el de Al Meera (183 vistas, el mejor «سهم اليوم» de la semana).
+- Los Shorts con récord en el título («6 جلسات متتالية لأول مرة منذ يوليو 2025», «أعلى إغلاق منذ يونيو») fueron los mejores: busca siempre el récord o la racha del día.
+
+- **Foto de la empresa (Daniel, 13-dic-2026, permanente):** toda escena que hable de una empresa concreta lleva `"foto": "<TICKER>"` (biblioteca `qatar/fotos/fotos.json`, solo Wikimedia Commons con licencia libre y crédito; el renderizador la pone con `fotos.aplicar` y el generador de textos añade los créditos a la descripción). Si la empresa no tiene foto libre, búscala con `qatar/fotos/pedir.sh` (ver `qatar/fotos/README.md`); si no hay ninguna clara, la escena va sin foto.
+
+- **«سهم اليوم»:** `"foto"` con el ticker en la escena `titulo` y en las escenas de esa acción de `short-accion.json`. El Short del día y el vídeo semanal hablan del índice: sin foto, salvo una escena dedicada a una sola empresa.

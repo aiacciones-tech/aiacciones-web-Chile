@@ -4,6 +4,8 @@ Short vertical 9:16 de **45 a 60 s**, todo en alemán, voz Azure `de-DE-ConradNe
 y las 20:00 de Berlín**. Instrucciones en español; lo que ve y oye el público, en alemán. Valen las reglas de `ge/diario/CLAUDE.md`
 (Keine Anlageberatung, transparencia IA, secretos `_GE`, solo se toca `ge/`, `*-GE.yml` y `cola-ge/`).
 
+> **Enlace de herramientas (afiliado), Daniel 11-dic-2026, permanente:** la descripción de cada vídeo nuevo lleva el enlace a `https://aiacciones.es/wallstreet/?utm_source=youtube&utm_medium=descripcion&utm_campaign=herramientas` con el aviso «*Affiliate-Link (Werbung)». Lo ponen solos los generadores de metadatos (`HERRAMIENTAS` en `ge/diario/comun.py`); no lo quites. En la locución o en pantalla, TradingView solo se nombra si el dato salió de ahí, como fuente y nunca en tono de recomendación. Ver `ge/landing/README.md`.
+
 ## Contenido
 - **Solo las 22 acciones del canal** (las de `ge/serie20/CLAUDE.md`): NVDA, MSFT, AAPL, GOOGL, AMZN, META, AVGO, TSLA, BRK, JPM, LLY, WMT, ORCL, V, MA,
   XOM, NFLX, COST, JNJ, PLTR, ANT (Anthropic) y SPCX (SpaceX). Ninguna otra.
@@ -39,3 +41,5 @@ Calibrado 22-nov: 103 palabras = 55,9 s con Azure (≈ 9-10 s por empresa con 4 
 7. **A partir de las 18:00 de Berlín** (antes no): `SCRATCH=<scratch> bash ge/calendario/encolar.sh <dir>` → `cola-ge/calendario-<domingo>/`;
    `youtube-GE.yml` lo sube, `telegram-GE.yml` y `buffer-GE.yml` publican (Threads espera sin error si no está conectado en Buffer).
 8. Resumen corto en español para Daniel con el enlace.
+- Semana con pocas empresas (2) y Short por debajo de 45 s: se puede añadir la siguiente de las 22 como avance (`"ausblick": true`, sin consenso si
+  las fuentes no coinciden); queda fuera del título y en los textos sale como «Ausblick:» (6-dic-2026: Broadcom, Costco + Oracle).

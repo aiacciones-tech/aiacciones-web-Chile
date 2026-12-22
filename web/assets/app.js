@@ -167,3 +167,13 @@
     });
   }
 })();
+
+// Clics en enlaces de afiliado (página /herramientas/, Daniel 6-dic-2026): evento "clic_afiliado" de Analytics.
+// Sin consentimiento, el modo de consentimiento de Google lo envía sin cookies ni identificadores.
+(function () {
+  document.addEventListener("click", function (ev) {
+    var a = ev.target.closest && ev.target.closest("a[data-afiliado]");
+    if (!a || typeof gtag !== "function") return;
+    gtag("event", "clic_afiliado", { programa: a.dataset.afiliado, ubicacion: a.dataset.ubicacion || "", transport_type: "beacon" });
+  });
+})();

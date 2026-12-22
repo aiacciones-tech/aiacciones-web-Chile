@@ -1,5 +1,14 @@
 # Serie semanal «التحليل الأساسي ببساطة» (análisis fundamental, fácil) de Nabd Wall Street: instrucciones (Daniel, 20-nov-2026)
 
+> **Foto de la empresa (Daniel, 13-dic-2026, permanente):** cada vídeo de acciones lleva una foto libre de la empresa de la que habla (Wikimedia Commons, CC0/dominio público/CC BY/CC BY-SA, con el crédito del autor en pantalla y en la descripción). La pone sola `make_capitulo.py` en la portada (`"foto"` o `ticker` de `video.json`) y `meta_capitulo.py` añade el crédito. Vale también para los vídeos exprés (`nabd/expres/`) y las guías evergreen cuando tratan de una empresa: pon `"foto": "<TICKER>"` en su `video.json`. Si la empresa no está en `nabd/fotos/fotos.json`, pídela con `nabd/fotos/pedir.sh` (ver `nabd/fotos/README.md`, ~3 min) y súbela en tu PR; si no hay una foto libre clara o no llega a tiempo, el vídeo sale sin foto (nunca fotos sin licencia libre).
+
+> **Enlace de herramientas (afiliados), Daniel 11-dic-2026, permanente:** la descripción de cada vídeo y Short nuevo lleva
+> `https://aiacciones.es/nabd/?utm_source=youtube&utm_medium=descripcion&utm_campaign=herramientas` con el aviso en árabe de que es un
+> enlace de afiliado (rellenado solo por el generador de metadatos con `HERRAMIENTAS_LINEA`/`HERRAMIENTAS_CORTA` de `nabd/diario/comun.py`;
+> no lo quites ni lo dupliques en info.json). Si la descripción pasa de 5000 caracteres, `ajustar_desc()` acorta otras líneas, nunca el enlace.
+> En la locución y en pantalla, menciona TradingView (o Stock Analysis) **solo si el dato salió de ahí** («بيانات من TradingView») y **nunca en
+> tono de recomendación** (nada de «أفضل منصة», «اشترك», descuentos). Landing: `nabd/landing/` (lee su README antes de tocarla).
+
 Vídeos educativos en árabe, **un concepto de análisis fundamental por vídeo**, explicado sobre las **cifras reales de una gran empresa de EE. UU.**
 (Daniel pidió expresamente acciones de EE. UU.; el capítulo 1 es Apple). Unos 6 minutos (5:00-7:30), con subtítulos (quemados y `.srt`),
 miniatura y Short. Misma voz y marca que el canal: Azure `ar-SA-HamedNeural` (voz-Nabd.yml, Piper de respaldo), colores y logo de `nabd/diario/comun.py`.
@@ -28,7 +37,7 @@ Plan de 10 temas en `plan.json` (empresa sugerida, se puede cambiar si otra ense
 - `capitulos/<base>/video.json`: base, capitulo_n, simbolo (p. ej. NASDAQ:AAPL), simbolos_extra, documentos [{id, url}], ticker, nombre, tema,
   publicar (fecha), fuente_general, escenas, info (titulo ≤100, titulo_short, resumen, fuentes, x, hashtags, hashtags_short, tags,
   linkedin {datos 3-4, conclusion}), miniatura (etiqueta, titulo, sub, cifras, pie). Ejemplo: `capitulos/fundamental-01-aapl/`.
-  Escenas (`tipo`): `portada`, `puntos` (≤5 [título, texto]), `cuenta` (columnas, filas [{t, v, tipo ingreso|resta|sub|final|nota, d}], variación calculada),
+  Escenas (`tipo`): `portada`, `puntos` (≤5 [título, texto]), `cuenta` (columnas, filas [{t, v, tipo ingreso|resta|sub|final|nota, d}], variación calculada; `var_neutra: true` la pinta en gris, p. ej. para deudas),
   `cascada` (pasos [{t, v, tipo total|resta|suma}], de derecha a izquierda), `barras` (categorias, series), `kpis` (≤4 {big, label, sub, color}),
   `formula` (formula, ejemplo [[texto, resultado]], nota ≤110 caracteres), `fin` (claves ≤4, siguiente). `capitulo` = capítulo de YouTube y tramo de la barra.
 - `.github/workflows/datos-fundamental-Nabd.yml`: al subir `video.json` a una rama `claude/**` pide a TradingView las cifras (`datos_fundamental.py`,

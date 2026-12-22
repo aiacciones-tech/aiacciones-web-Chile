@@ -1,0 +1,33 @@
+{
+ "fecha": "2026-12-07",
+ "cabecera": "DAX am Abend · 7. Dezember 2026",
+ "out": "dax-2026-12-07-GE.mp4",
+ "fuente": "Quellen: TradingView (Xetra-Schlusskurse), dpa-AFX\nüber onvista (7. Dezember 2026).",
+ "titulo_yt": "Infineon Aktie −3,5 % im Nvidia-Sog – DAX −0,45 %",
+ "resumen": "Der DAX schließt am Montag, 7. Dezember, 0,45 % tiefer bei 25.799,36 Punkten. Laut dpa-AFX drücken die anhaltende Unsicherheit um Nvidia und Sorgen um den KI-Boom auf Technologiewerte; Infineon ist Schlusslicht im DAX.",
+ "claves": ["Infineon −3,48 % im Sog von Nvidia und US-Halbleiterwerten (dpa-AFX)",
+            "Rheinmetall −2,76 % nach der jüngsten Erholung; Münchener Rück +1,96 %, Hannover Rück +1,70 %",
+            "MDAX −0,50 %, Euro Stoxx 50 −0,21 %; US-Notenbank entscheidet am Mittwoch",
+            "DAX 3,1 % über der 200-Tage-Linie, 4,5 % unter dem Rekordhoch (berechnet)"],
+ "tags": ["Infineon", "Rheinmetall", "Münchener Rück", "Hannover Rück", "Nvidia"],
+ "escenas": [
+  {"tipo": "titulo", "kicker": "DAX · Handelstag vom", "fecha": "Mo., 7. Dezember 2026",
+   "indices": [["DAX", "−0,45 %", "25.799,36", "neg"], ["MDAX", "−0,50 %", "30.393,63", "neg"]],
+   "pregunta": "Chipwerte unter Druck",
+   "voz": "DAX, Montag, 7. Dezember. Chipwerte unter Druck. Drei Punkte."},
+  {"tipo": "cifra", "n": 1, "label": "Das Wichtigste", "big": "−0,45 %", "delta": "DAX schließt bei 25.799 Punkten", "color": "neg",
+   "nota": "Unsicherheit um Nvidia belastet\nTechnologiewerte (dpa-AFX).",
+   "voz": "Eins. Der DAX verliert 0,45 Prozent auf 25.799 Punkte. Laut dpa-AFX belastet die Unsicherheit um Nvidia die Technologiewerte."},
+  {"tipo": "cifra", "n": 2, "label": "Gewinner und Verlierer", "big": "−3,48 %", "delta": "Infineon Schlusslicht", "color": "neg",
+   "barras": [["Münchener Rück", 1.96], ["Hannover Rück", 1.7], ["Rheinmetall", -2.76], ["Infineon", -3.48]],
+   "nota": "Infineon im Sog von Nvidia\nund US-Halbleiterwerten (dpa-AFX).",
+   "voz": "Zwei. Infineon fällt um 3,5 Prozent, Rheinmetall um 2,8 Prozent. Vorn liegen die Versicherer: Münchener Rück plus 2 Prozent, Hannover Rück plus 1,7 Prozent."},
+  {"tipo": "kpis", "n": 3, "label": "Charttechnik DAX",
+   "items": [["52", "RSI 14", "blue"], ["+3,1 %", "über der 200-Tage-Linie (berechnet)", "teal"], ["−4,5 %", "unter dem Rekordhoch vom 12. November", "neg"]],
+   "nota": "Das sind Daten, keine Kauf- oder Verkaufssignale.",
+   "voz": "Drei. Der DAX liegt 3,1 Prozent über seiner 200-Tage-Linie und 4,5 Prozent unter dem Rekordhoch."},
+  {"tipo": "fin", "nombre": "Wall Street auf Deutsch", "titular": "Morgen früh:\nWall Street", "cta": "Tagesbericht vor Börsenstart",
+   "pregunta": "Haben Sie Infineon\nim Depot?",
+   "voz": "Haben Sie Infineon im Depot? Schreiben Sie es in die Kommentare. Den Tagesbericht gibt es morgen früh. Keine Anlageberatung."}
+ ]
+}

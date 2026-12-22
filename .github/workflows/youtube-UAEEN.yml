@@ -1,0 +1,71 @@
+# Sube al canal en inglés UAE Stocks & Dividends (@UAEDividends, código uaeen) los vídeos y Shorts que se dejan en
+# cola-uaeen/ de la rama youtube-cola, con uaeen/youtube/subir-UAEEN.py (comprueba el canal antes de subir y declara contenido de IA).
+# No toca nada del canal árabe @AIStocksUAE (cola-eau/, *-eau.yml).
+# Secretos (Settings > Secrets and variables > Actions), guía en uaeen/README.md:
+#   YT_UAEEN_CLIENT_ID, YT_UAEEN_CLIENT_SECRET, YT_UAEEN_REFRESH_TOKEN (obligatorios),
+#   YT_UAEEN_STATS_REFRESH_TOKEN, AZURE_SPEECH_KEY_UAEEN, AZURE_SPEECH_REGION_UAEEN (los comprueba modo=verificar).
+# Variable opcional YT_UAEEN_CHANNEL_ID: con ella se compara el ID del canal en vez del título.
+# "Run workflow" con modo=verificar solo prueba las credenciales y muestra el canal; no sube nada.
+# El código siempre se toma de main; los vídeos, de youtube-cola (para el push, esta copia del workflow tiene que estar también en youtube-cola).
+name: Subir videos a YouTube (UAE Stocks & Dividends)
+concurrency: youtube-uaeen
+on:
+  push:
+    branches: [youtube-cola]
+    paths: ['cola-uaeen/**/meta.json']
+  workflow_dispatch:
+    inputs:
+      modo:
+        description: "verificar (credenciales, canal, estadísticas y Azure), subir (desde la rama youtube-cola) o miniaturas (reintenta las que dieron error)"
+        default: verificar
+      filtro:
+        description: "solo con modo=miniaturas: texto que debe contener la carpeta; vacío = todas"
+        default: ""
+permissions:
+  contents: write
+jobs:
+  subir:
+    runs-on: ubuntu-latest
+    env:
+      YT_CLIENT_ID: ${{ secrets.YT_UAEEN_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_UAEEN_CLIENT_SECRET }}
+      YT_REFRESH_TOKEN: ${{ secrets.YT_UAEEN_REFRESH_TOKEN }}
+      YT_STATS_REFRESH_TOKEN: ${{ secrets.YT_UAEEN_STATS_REFRESH_TOKEN }}
+      AZURE_SPEECH_KEY: ${{ secrets.AZURE_SPEECH_KEY_UAEEN }}
+      AZURE_SPEECH_REGION: ${{ secrets.AZURE_SPEECH_REGION_UAEEN }}
+      YT_UAEEN_CHANNEL_ID: ${{ vars.YT_UAEEN_CHANNEL_ID }}
+      MODO: ${{ github.event_name == 'push' && 'subir' || inputs.modo }}
+      FILTRO: ${{ inputs.filtro }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Revisar que los secretos de YouTube estén cargados
+        run: |
+          for s in YT_CLIENT_ID YT_CLIENT_SECRET YT_REFRESH_TOKEN; do
+            test -n "${!s}" || { echo "Falta el secreto ${s/YT_/YT_UAEEN_} (ver uaeen/README.md)"; exit 1; }
+          done
+      - name: Verificar credenciales
+        if: env.MODO == 'verificar'
+        run: python3 uaeen/youtube/subir-UAEEN.py verificar
+      - name: Traer la cola (rama youtube-cola)
+        if: env.MODO == 'subir' || env.MODO == 'miniaturas'
+        uses: actions/checkout@v4
+        with:
+          ref: youtube-cola
+          path: cola
+      - name: Subir vídeos pendientes
+        if: env.MODO == 'subir'
+        run: python3 uaeen/youtube/subir-UAEEN.py subir cola/cola-uaeen
+      - name: Reintentar miniaturas
+        if: env.MODO == 'miniaturas'
+        run: python3 uaeen/youtube/subir-UAEEN.py miniaturas cola/cola-uaeen "$FILTRO"
+      - name: Guardar IDs de YouTube
+        if: env.MODO == 'subir' || env.MODO == 'miniaturas'
+        run: |
+          cd cola
+          git config user.name "aiacciones-bot"
+          git config user.email "aiacciones-bot@users.noreply.github.com"
+          [ -d cola-uaeen ] || exit 0
+          git add cola-uaeen
+          git diff --cached --quiet || { git commit -m "IDs de YouTube UAEEN $(date -u +%F)" && for i in 1 2 3; do git pull --rebase -q && git push && exit 0; sleep 5; done; exit 1; }

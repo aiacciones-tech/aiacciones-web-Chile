@@ -16,6 +16,15 @@ python3 - "$T" "$WK" "$M" <<'EOF'
 import json, sys, os, re, subprocess
 t, wk, m = sys.argv[1:4]
 d = json.load(open(f"{t}/meta-short-{wk}-bahrain.json", encoding="utf-8"))
+# Daniel, 11-dic-2026: every new video description links the channel's tools page (affiliate links) with the notice
+HERR = "https://aiacciones.es/bahrain/?utm_source=youtube&utm_medium=descripcion&utm_campaign=herramientas"
+if HERR not in d["description"]:
+    lin = f"🛠️ الأدوات التي نستخدمها في القناة: {HERR}\n(رابط تسويق بالعمولة: قد نحصل على عمولة إذا اشتركت عبره، دون أي تكلفة إضافية عليك. ليس توصية.)"
+    k = d["description"].find("📺 https://www.youtube.com/@BahrainAIStocks")
+    d["description"] = d["description"][:k] + lin + "\n\n" + d["description"][k:] if k >= 0 else d["description"].rstrip() + "\n\n" + lin
+    json.dump(d, open(f"{t}/meta-short-{wk}-bahrain.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    print("affiliate line added to the description")
+assert HERR in d["description"] and len(d["description"]) < 5000
 assert len(d["title"]) <= 100 and "youtube.com/@BahrainAIStocks" in d["description"]
 assert "ليس توصية استثمارية" in d["description"]
 li = open(f"{t}/post-linkedin-{wk}-bahrain.txt", encoding="utf-8").read().strip()

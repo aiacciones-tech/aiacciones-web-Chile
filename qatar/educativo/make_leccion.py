@@ -8,6 +8,7 @@
 import os, sys, json, datetime as dt, numpy as np
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 from comun_leccion import *
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "fotos")); import fotos  # foto de la empresa (Daniel, 13-dic-2026)
 import campana
 from tecnico import MESES
 
@@ -262,7 +263,7 @@ def overlay(marcas, leads):
 
 
 def frame(i, t):
-    e = ESC[i]; a = TIPOS[e["tipo"]](i, e, t)
+    e = ESC[i]; a = fotos.aplicar(TIPOS[e["tipo"]](i, e, t), e, t)  # "foto": ticker de qatar/fotos/fotos.json
     return a if e["tipo"] in BIG else with_logo(a, LG, x=40, y=30)
 
 

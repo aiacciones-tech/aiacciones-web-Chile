@@ -1,0 +1,75 @@
+{
+ "cabecera": "Wall Street über Nacht · 14. Dezember 2026",
+ "out": "short-bolsa-2026-12-14-GE.mp4",
+ "fuente": "Quellen: TradingView, Unusual Whales\n(14. Dezember 2026).",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "kicker": "Wall Street · Montag",
+   "fecha": "Mo., 14. Dezember 2026",
+   "foto": "TTWO",
+   "indices": [
+    [
+     "Take-Two",
+     "−9,40 %",
+     "210,15 $",
+     "neg"
+    ]
+   ],
+   "pregunta": "GTA VI Online erst 2027?",
+   "voz": "Take-Two minus 9,4 Prozent an einem Tag."
+  },
+  {
+   "tipo": "cifra",
+   "n": 1,
+   "label": "Der Grund",
+   "big": "2027?",
+   "delta": "GTA VI Online später",
+   "color": "gold",
+   "nota": "Unbestätigter Bericht,\nlaut Unusual Whales.",
+   "voz": "Eins. Laut Unusual Whales startet der Online-Modus von GTA VI nach einem unbestätigten Bericht erst im Sommer 2027 oder später."
+  },
+  {
+   "tipo": "cifra",
+   "n": 2,
+   "label": "Warum das zählt",
+   "big": "81 %",
+   "delta": "Anteil laufender Ausgaben",
+   "color": "neg",
+   "nota": "an den Buchungen im zweiten\nGeschäftsquartal (Unusual Whales).",
+   "voz": "Zwei. Laufende Ausgaben der Spieler machten zuletzt 81 Prozent der Buchungen aus."
+  },
+  {
+   "tipo": "kpis",
+   "n": 3,
+   "label": "Der Markt",
+   "items": [
+    [
+     "−1,15 %",
+     "S&P 500",
+     "neg"
+    ],
+    [
+     "−1,37 %",
+     "Nasdaq 100",
+     "neg"
+    ],
+    [
+     "−18,5 %",
+     "Take-Two seit Jahresbeginn",
+     "neg"
+    ]
+   ],
+   "nota": "Quelle: TradingView.\nDas sind Daten, keine Kauf- oder Verkaufssignale.",
+   "voz": "Drei. Auch der Markt fiel, der S&P 500 um 1,15 Prozent."
+  },
+  {
+   "tipo": "fin",
+   "nombre": "Wall Street auf Deutsch",
+   "titular": "Jeden Morgen:\nDer Tagesbericht",
+   "cta": "Das ganze Video auf dem Kanal",
+   "pregunta": "Spielen Sie\nselbst GTA?",
+   "voz": "Spielen Sie selbst GTA? Schreiben Sie es in die Kommentare. Das ganze Video finden Sie auf unserem Kanal. Keine Anlageberatung."
+  }
+ ]
+}

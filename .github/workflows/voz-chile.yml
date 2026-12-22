@@ -1,7 +1,8 @@
 # Voz Azure (es-CL-LorenzoNeural) de los videos de AIAcciones Chile: diario IPSA, resultados y Shorts. Daniel la eligió el 18-nov-2026.
 # Se lanza cuando voz-cl/pedir.sh sube voz-cl/pedidos/<id>.json a la rama voz-cl-pedido-<id>. Deja <id>/<clave>.wav en la rama
 # voz-cl (un solo commit sin historial; carpetas de más de 10 días se borran) y borra la rama del pedido.
-# Secretos: AZURE_SPEECH_KEY_CL y AZURE_SPEECH_REGION_CL (plan F0: 500.000 caracteres al mes). Sin clave o si Azure falla, el video sale con Piper.
+# Secretos: AZURE_SPEECH_KEY_CL y AZURE_SPEECH_REGION_CL. Desde el 19-dic-2026 es cuenta de PAGO: tope de 500.000 caracteres al mes (variable del repo
+# AZURE_LIMITE_CL para cambiarlo), contados en uso-mensual.json de la rama voz-cl. Si un pedido no cabe, o Azure falla, el video sale con Piper.
 name: Voz Azure de los videos (Chile)
 on:
   push:
@@ -24,6 +25,8 @@ jobs:
       AZURE_SPEECH_KEY: ${{ secrets.AZURE_SPEECH_KEY_CL }}
       AZURE_SPEECH_REGION: ${{ secrets.AZURE_SPEECH_REGION_CL }}
       RAMA: ${{ inputs.rama || github.ref_name }}
+      AZURE_LIMITE_CL: ${{ vars.AZURE_LIMITE_CL || '500000' }}
+      USO_MES: /tmp/voz/uso-mensual.json
     steps:
       - uses: actions/checkout@v4
         with:
@@ -38,6 +41,8 @@ jobs:
           for d in */; do d=${d%/}; [ -f "$d/manifest.json" ] || continue
             python3 -c "import json,sys,datetime as dt;c=json.load(open(sys.argv[1])).get('creado') or '2000-01-01';sys.exit(0 if dt.date.today()-dt.date.fromisoformat(c[:10])>dt.timedelta(days=10) else 1)" "$d/manifest.json" && rm -rf "$d" && echo "borro $d"
           done
+          # uso de diciembre de 2026 antes del tope: 93.232 caracteres según los registros de voz-chile.yml (1 al 19-dic)
+          [ -f uso-mensual.json ] || echo '{"2026-12": 100000}' > uso-mensual.json
           cd "$GITHUB_WORKSPACE"
           for p in voz-cl/pedidos/*.json; do
             id=$(basename "$p" .json)

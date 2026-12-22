@@ -1,0 +1,74 @@
+{
+ "cabecera": "Wall Street über Nacht · 7. Dezember 2026",
+ "out": "short-bolsa-2026-12-07-GE.mp4",
+ "fuente": "Quellen: TradingView\nund Motley Fool (7. Dezember 2026).",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "kicker": "Wall Street · Montag",
+   "fecha": "Mo., 7. Dezember 2026",
+   "indices": [
+    [
+     "Tesla",
+     "−10,36 %",
+     "368,12 $",
+     "neg"
+    ]
+   ],
+   "pregunta": "Fusion geplatzt",
+   "voz": "Tesla minus 10 Prozent: Die Fusion mit SpaceX ist geplatzt."
+  },
+  {
+   "tipo": "cifra",
+   "n": 1,
+   "label": "Der Grund",
+   "big": "Bewertung",
+   "delta": "Gespräche mit SpaceX beendet",
+   "color": "gold",
+   "nota": "Laut Motley Fool: Uneinigkeit\nüber die Bewertung.",
+   "voz": "Eins. Laut Motley Fool konnten sich Tesla und SpaceX nicht auf eine Bewertung einigen."
+  },
+  {
+   "tipo": "cifra",
+   "n": 2,
+   "label": "Nvidia",
+   "big": "−5,72 %",
+   "delta": "Quartalsbericht verschoben",
+   "color": "neg",
+   "nota": "Schwächen in der internen\nFinanzkontrolle (Motley Fool).",
+   "voz": "Zwei. Auch Nvidia fällt fast 6 Prozent, nach einem verschobenen Quartalsbericht."
+  },
+  {
+   "tipo": "kpis",
+   "n": 3,
+   "label": "Der Markt",
+   "items": [
+    [
+     "−1,02 %",
+     "S&P 500",
+     "neg"
+    ],
+    [
+     "363",
+     "Verlierer",
+     "neg"
+    ],
+    [
+     "131",
+     "Gewinner",
+     "teal"
+    ]
+   ],
+   "nota": "Breite berechnet aus den Tagesdaten.\nDas sind Daten, keine Kauf- oder Verkaufssignale.",
+   "voz": "Drei. Der S&P 500 verliert 1 Prozent, fast drei von vier Aktien fallen."
+  },
+  {
+   "tipo": "fin",
+   "nombre": "Wall Street auf Deutsch",
+   "titular": "Mittwoch:\nFed-Entscheid",
+   "cta": "Das ganze Video auf dem Kanal",
+   "pregunta": "Haben Sie Tesla\nim Depot?",
+   "voz": "Haben Sie Tesla im Depot? Schreiben Sie es in die Kommentare. Das ganze Video finden Sie auf unserem Kanal. Keine Anlageberatung."
+  }
+ ]
+}

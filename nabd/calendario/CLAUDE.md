@@ -1,5 +1,14 @@
 # Nabd Wall Street · Short semanal «تقويم النتائج الأسبوعي للأسهم الأمريكية» (calendario de resultados)
 
+> **Foto de la empresa (Daniel, 13-dic-2026, permanente):** cada vídeo de acciones lleva una foto libre de la empresa de la que habla (Wikimedia Commons, CC0/dominio público/CC BY/CC BY-SA, con el crédito del autor en pantalla y en la descripción). La pone sola `make_calendario.py` de fondo en la escena de cada empresa (`"foto"` o `ticker`) y `meta_calendario.py` añade los créditos. Si la empresa no está en `nabd/fotos/fotos.json`, pídela con `nabd/fotos/pedir.sh` (ver `nabd/fotos/README.md`, ~3 min) y súbela en tu PR; si no hay una foto libre clara o no llega a tiempo, el vídeo sale sin foto (nunca fotos sin licencia libre).
+
+> **Enlace de herramientas (afiliados), Daniel 11-dic-2026, permanente:** la descripción de cada vídeo y Short nuevo lleva
+> `https://aiacciones.es/nabd/?utm_source=youtube&utm_medium=descripcion&utm_campaign=herramientas` con el aviso en árabe de que es un
+> enlace de afiliado (rellenado solo por el generador de metadatos con `HERRAMIENTAS_LINEA`/`HERRAMIENTAS_CORTA` de `nabd/diario/comun.py`;
+> no lo quites ni lo dupliques en info.json). Si la descripción pasa de 5000 caracteres, `ajustar_desc()` acorta otras líneas, nunca el enlace.
+> En la locución y en pantalla, menciona TradingView (o Stock Analysis) **solo si el dato salió de ahí** («بيانات من TradingView») y **nunca en
+> tono de recomendación** (nada de «أفضل منصة», «اشترك», descuentos). Landing: `nabd/landing/` (lee su README antes de tocarla).
+
 Pedido por Daniel el 22-nov-2026. Estas instrucciones prevalecen sobre el texto de la tarea programada donde difieran.
 
 **Qué es:** un Short vertical 9:16 de 45 a 60 s, todo en árabe, voz Azure `ar-SA-HamedNeural`, que sale **cada domingo entre las 19:00 y las

@@ -15,6 +15,9 @@ Sale los domingos entre las 18:00 y las 20:00 de Chile, con las empresas que rep
   con una sola empresa, solo "Esta semana reporta [X]."; en `short.json`, `n_mas` 1 o 0) 2) empresas en orden cronológico.
   3) "Sigue el canal para el análisis de cada reporte."
 
+- Foto de la empresa en cada escena (regla de Daniel del 13-dic-2026): clave `"foto"` (ticker de `fotos-cl/fotos.json`) en el gancho y en cada
+  `empresa`; sin foto libre en la biblioteca, sale sin foto. Ver `../fotos-cl/README.md`.
+
 ## Pasos
 1. Copia `semanas/2026-11-23/` a `semanas/<lunes>/` y cambia `short.json` (escenas) y `textos.md` (guion, tabla de fuentes, textos por red).
 2. `AUD=<scratch> python3 calendario-cl/make_calendario.py <dir>/short.json preview` y revisa los PNG.

@@ -61,7 +61,7 @@ fundamental, resultados). Lo manda .github/workflows/buffer-threads-EAU.yml con 
                               repetir en Threads los videos viejos
 Solo usa la biblioteca estándar de Python.
 """
-import json, os, re, subprocess, sys, unicodedata, urllib.request
+import hashlib, json, os, re, subprocess, sys, unicodedata, urllib.request
 from datetime import datetime, time, timedelta, timezone
 from zoneinfo import ZoneInfo
 
@@ -70,6 +70,10 @@ MODOS = {"ahora": "shareNow", "cola": "addToQueue", "borrador": "addToQueue"}
 
 
 CLAVE = "BUFFER_API_KEY"  # España usa BUFFER_API_KEY_ES (su propia cuenta de Buffer) si existe
+
+
+ULTIMO_HTTP = {}  # código y cabeceras de límite del último error HTTP de Buffer
+CACHE_HORAS = 6  # la lista de canales de cada cuenta se guarda 6 h (Daniel, 15-dic-2026)
 
 
 def gql(consulta):
@@ -82,9 +86,10 @@ def gql(consulta):
             datos = json.loads(r.read())
     except urllib.error.HTTPError as e:
         cuerpo = e.read().decode("utf-8", "replace")
+        ULTIMO_HTTP.update(codigo=e.code, retry=e.headers.get("Retry-After"), limite=e.headers.get("RateLimit"))
         if e.code == 401:
             sys.exit(f"Buffer rechazó la clave (401). Revisa el secreto {CLAVE}.")
-        sys.exit(f"Error HTTP {e.code} de Buffer: {cuerpo[:800]}")
+        sys.exit(f"Error HTTP {e.code} de Buffer (clave {CLAVE}): {cuerpo[:800]}")
     if datos.get("errors"):
         sys.exit(f"Error de Buffer: {json.dumps(datos['errors'], ensure_ascii=False)[:800]}")
     return datos["data"]
@@ -103,7 +108,57 @@ def largo_x(texto):
     return n
 
 
+def _cache_archivo():
+    """Archivo de caché de la cuenta de CLAVE en BUFFER_CACHE_DIR (buffer.yml lo guarda con actions/cache), o None.
+    El nombre es un hash corto de la clave: la clave nunca se escribe."""
+    carpeta = os.environ.get("BUFFER_CACHE_DIR")
+    if not carpeta:
+        return None
+    os.makedirs(carpeta, exist_ok=True)
+    return os.path.join(carpeta, hashlib.sha256(os.environ[CLAVE].encode()).hexdigest()[:16] + ".json")
+
+
 def canales():
+    """Canales de la cuenta de CLAVE. La lista se guarda CACHE_HORAS en BUFFER_CACHE_DIR para no gastar en cada corrida
+    el cupo de 30 días de la API (15-dic-2026: consultar los canales 15-20 veces al día agotó dos cuentas). Si la cuenta
+    da 429, se salta (lista vacía, sin error) y no se vuelve a consultar hasta pasadas CACHE_HORAS o el Retry-After."""
+    archivo = _cache_archivo()
+    ahora = datetime.now(timezone.utc).timestamp()
+    previo = {}
+    if archivo and os.path.exists(archivo):
+        try:
+            previo = json.load(open(archivo, encoding="utf-8"))
+        except ValueError:
+            previo = {}
+    if previo.get("bloqueada_hasta", 0) > ahora:
+        hasta = datetime.fromtimestamp(previo["bloqueada_hasta"], timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
+        print(f"Aviso: {CLAVE} tiene el límite de Buffer agotado (429); la salto hasta {hasta}.")
+        return []
+    if previo.get("canales") is not None and ahora - previo.get("fecha", 0) < CACHE_HORAS * 3600:
+        return [dict(c, clave=CLAVE) for c in previo["canales"]]
+    ULTIMO_HTTP.clear()
+    try:
+        todos = _canales_api()
+    except SystemExit:
+        if ULTIMO_HTTP.get("codigo") != 429:
+            raise
+        retry = ULTIMO_HTTP.get("retry")
+        espera = min(int(retry), CACHE_HORAS * 3600) if (retry or "").isdigit() else CACHE_HORAS * 3600
+        libre = (datetime.now(timezone.utc) + timedelta(seconds=int(retry))).strftime("%Y-%m-%d %H:%M UTC") \
+            if (retry or "").isdigit() else "sin fecha (Buffer no mandó Retry-After)"
+        print(f"Aviso: {CLAVE} da 429 (límite de la API de Buffer); la salto y sigo con las demás cuentas. "
+              f"Buffer la libera: {libre}. RateLimit: {ULTIMO_HTTP.get('limite') or '-'}")
+        if archivo:
+            json.dump({"bloqueada_hasta": ahora + espera, "retry_after": retry, "ratelimit": ULTIMO_HTTP.get("limite")},
+                      open(archivo, "w", encoding="utf-8"))
+        return []
+    if archivo:
+        json.dump({"fecha": ahora, "canales": [{k: v for k, v in c.items() if k != "clave"} for c in todos]},
+                  open(archivo, "w", encoding="utf-8"))
+    return todos
+
+
+def _canales_api():
     orgs = gql("query { account { organizations { id name } } }")["account"]["organizations"]
     todos = []
     for org in orgs:
@@ -171,6 +226,11 @@ def subido_antes(carpeta):
 
 
 CANAL_CL = "youtube.com/@aiaccioneschile"  # canal de YouTube de Chile
+# TikTok Chile EN PAUSA (Daniel, 18-dic-2026): la cuenta vieja de TikTok tenía 0 vistas en todos los videos; se deja de
+# publicar ahí. Los post-tiktok.txt de cola/ se marcan como "pausado" en buffer-tiktok.json (no se mandan ni quedan
+# acumulados para la cuenta nueva). Para reactivar (cuenta nueva @aiaccioneschile1 ya conectada en Buffer): variable
+# del repo BUFFER_TIKTOK_CHILE=activo, o cambiar aquí a False. Solo afecta a Chile (cola/); los demás países siguen igual.
+TIKTOK_CHILE_PAUSADO = (os.environ.get("BUFFER_TIKTOK_CHILE") or "pausado").strip().lower() != "activo"
 CLAVES_ES = ("BUFFER_API_KEY_ES", "BUFFER_API_KEY_ES2")  # cuentas de Buffer solo de España
 CLAVES_EAU = ("BUFFER_API_KEY_EAU", "BUFFER_API_KEY_EAU2")  # cuentas de Buffer solo de EAU (@AIStocksUAE)
 CANAL_EAU = "https://www.youtube.com/@AIStocksUAE"
@@ -214,10 +274,13 @@ def canales_chile():
     global CLAVE
     usar_clave("chile")
     lista = canales()
-    for clave in CLAVES_ES:
+    for clave in CLAVES_ES[:1]:  # BUFFER_API_KEY_ES2 es solo el Instagram de España: consultarla en cada corrida de Chile agotaba su cupo
         if os.environ.get(clave):
             CLAVE = clave
-            lista += [c for c in canales() if es_de(c, "chile")]
+            try:  # si la cuenta de España falla (p. ej. 429), Chile sigue con su propia cuenta
+                lista += [c for c in canales() if es_de(c, "chile")]
+            except SystemExit as e:
+                print(f"Aviso: no pude leer los canales de {clave}, sigo sin ellos: {str(e)[:200]}")
     usar_clave("chile")
     return lista
 
@@ -251,10 +314,15 @@ def canales_espana():
     """Canales de España de sus propias cuentas de Buffer (BUFFER_API_KEY_ES y BUFFER_API_KEY_ES2)."""
     global CLAVE
     propios = []
-    for clave in CLAVES_ES:
-        if os.environ.get(clave):
+    for clave in CLAVES_ES + ("BUFFER_API_KEY_CL1",):
+        # BUFFER_API_KEY_CL1: la cuenta vieja de Chile, donde está la página de LinkedIn de España; solo si Chile ya
+        # publica con otra (BUFFER_API_KEY_CL2), para no volver a depender de la cuenta con la que publica Chile
+        if os.environ.get(clave) and not (clave == "BUFFER_API_KEY_CL1" and os.environ[clave] == os.environ.get("BUFFER_API_KEY")):
             CLAVE = clave
-            propios += [c for c in canales() if es_de(c, "espana")]
+            try:  # si una cuenta de España falla (p. ej. 429 en la de Instagram), las demás redes de España salen igual
+                propios += [c for c in canales() if es_de(c, "espana")]
+            except SystemExit as e:
+                print(f"Aviso: no pude leer los canales de {clave}, sigo sin ellos: {str(e)[:200]}")
     return propios
 
 
@@ -398,19 +466,25 @@ def programar(base):
         return
     if pais in PROPIOS and not os.environ.get(PROPIOS[pais][0][0]):
         sys.exit(f"Falta el secreto {PROPIOS[pais][2]} para mandar {base}.")
-    # España: canales de su propia cuenta de Buffer (si hay clave) y, como respaldo, los de la cuenta de Chile
+    # España: solo los canales de sus propias cuentas de Buffer (BUFFER_API_KEY_ES y _ES2), sin consultar la de Chile
+    # (15-dic-2026: un 429 de otra cuenta dejaba a España sin publicar nada). Sin BUFFER_API_KEY_ES, usa la de Chile.
     # EAU y Qatar: solo los de su cuenta
-    lista = canales_eau(pais) if pais in PROPIOS else canales_chile()
-    if pais not in PROPIOS:
+    if pais == "espana" and os.environ.get("BUFFER_API_KEY_ES"):
+        lista = canales_espana()
         usar_clave(pais)
-    if pais == "espana" and CLAVE != "BUFFER_API_KEY":
-        propios = canales_espana()
-        servicios = {c["service"].lower() for c in propios}
-        lista = propios + [c for c in lista if c["service"].lower() not in servicios]
+    else:
+        lista = canales_eau(pais) if pais in PROPIOS else canales_chile()
+        if pais not in PROPIOS:
+            usar_clave(pais)
     fallas = []
     for slug, red in pendientes:
         r = REDES[red]
         carpeta = os.path.join(base, slug)
+        if pais == "chile" and red == "tiktok" and TIKTOK_CHILE_PAUSADO:
+            json.dump({"pausado": True, "fecha": datetime.now(timezone.utc).isoformat(timespec="seconds")},
+                      open(os.path.join(carpeta, r["registro"]), "w", encoding="utf-8"), indent=1)
+            print(f"{slug} (TikTok): TikTok Chile en pausa (BUFFER_TIKTOK_CHILE); no se manda.")
+            continue
         canal = elegir_canal(red, lista, pais)
         if canal is None:
             print(f"{slug}: {r['nombre']} no está conectado en Buffer; queda pendiente.")
@@ -503,8 +577,100 @@ def programar(base):
         sys.exit("No se mandaron:\n" + "\n".join(fallas))
 
 
+def _campos_error():
+    """Subconsulta GraphQL del campo de error del tipo Post de Buffer (por introspección: el esquema no está fijo)."""
+    try:
+        campos = gql('query { __type(name: "Post") { fields { name type { name kind ofType { name kind } } } } }')["__type"]["fields"]
+    except SystemExit as e:
+        print(f"(No pude leer el esquema de Post: {e})")
+        return ""
+    partes = []
+    for f in campos:
+        if "error" not in f["name"].lower():
+            continue
+        t = f["type"].get("ofType") if f["type"]["kind"] == "NON_NULL" else f["type"]
+        if t and t.get("kind") == "OBJECT":
+            try:
+                sub = gql('query { __type(name: %s) { fields { name type { kind ofType { kind } } } } }' % json.dumps(t["name"]))["__type"]["fields"]
+            except SystemExit:
+                continue
+            simples = [s["name"] for s in sub if (s["type"]["kind"] in ("SCALAR", "ENUM")
+                       or (s["type"]["kind"] == "NON_NULL" and (s["type"].get("ofType") or {}).get("kind") in ("SCALAR", "ENUM")))]
+            if simples:
+                partes.append(f"{f['name']} {{ {' '.join(simples)} }}")
+        else:
+            partes.append(f["name"])
+    return " ".join(partes)
+
+
+def reintentar(base):
+    """Busca en Buffer los posts de <base> (cola-nabd, cola-ge...) que fallaron al publicarse (estado error), muestra el
+    motivo y los vuelve a mandar una vez: el registro (buffer-linkedin.json...) pasa a <registro>.fallido-<id>.json y
+    programar() manda de nuevo el post. Un post que ya era un reintento y vuelve a fallar no se repite (Nabd, 19-dic-2026)."""
+    global CLAVE
+    pais = {"cola-nabd": "nabd", "cola-ge": "ge", "cola-eau": "eau", "cola-qa": "qatar", "cola-sa": "saudi",
+            "cola-bahrain": "bahrain"}.get(os.path.basename(os.path.normpath(base)))
+    if pais not in PROPIOS:
+        sys.exit("reintentar solo vale para las colas con cuenta propia de Buffer (cola-nabd, cola-ge, ...).")
+    limite = datetime.now(timezone.utc) - timedelta(days=3)
+    registros = {}
+    for d in os.listdir(base):
+        for red, r in REDES.items():
+            p = os.path.join(base, d, r["registro"])
+            if not os.path.isfile(p):
+                continue
+            try:
+                reg = json.load(open(p, encoding="utf-8"))
+                fecha = datetime.fromisoformat(reg.get("fecha", ""))
+            except (ValueError, json.JSONDecodeError):
+                continue
+            if reg.get("id") and fecha >= limite:
+                registros[reg["id"]] = (d, red, p, reg)
+    if not registros:
+        print("No hay posts recientes que revisar.")
+        return
+    errores = {}
+    for clave in PROPIOS[pais][0]:
+        if not os.environ.get(clave):
+            continue
+        CLAVE = clave
+        extra = _campos_error()
+        try:
+            orgs = gql("query { account { organizations { id } } }")["account"]["organizations"]
+            for org in orgs:
+                q = ("query { posts(first: 50, input: {organizationId: %s, filter: {status: [error]}}) "
+                     "{ edges { node { id status channelId %s } } } }") % (json.dumps(org["id"]), extra)
+                for e in gql(q)["posts"]["edges"]:
+                    errores[e["node"]["id"]] = e["node"]
+        except SystemExit as e:
+            print(f"No pude consultar los posts con error en Buffer ({clave}): {e}")
+    reenviar = 0
+    for pid, (slug, red, p, reg) in sorted(registros.items(), key=lambda x: x[1][0]):
+        if pid not in errores:
+            continue
+        motivo = json.dumps({k: v for k, v in errores[pid].items() if k not in ("id", "status", "channelId")}, ensure_ascii=False)
+        print(f"FALLÓ {slug} ({REDES[red]['nombre']}): post {pid}. Motivo según Buffer: {motivo}")
+        if reg.get("reintento_de"):
+            print("  Ya era un reintento: no se vuelve a mandar (hay que mirar el motivo).")
+            continue
+        os.rename(p, p[:-5] + f".fallido-{pid}.json")
+        reenviar += 1
+    if not reenviar:
+        print("Nada que reintentar." if not errores else "Ningún post fallido que reintentar.")
+        return
+    programar(base)
+    for pid, (slug, red, p, reg) in registros.items():
+        if os.path.exists(p[:-5] + f".fallido-{pid}.json") and os.path.isfile(p):
+            nuevo = json.load(open(p, encoding="utf-8"))
+            if nuevo.get("id") != pid:
+                nuevo["reintento_de"] = pid
+                json.dump(nuevo, open(p, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+
+
 if __name__ == "__main__":
-    if sys.argv[1:] == ["verificar"]:
+    if sys.argv[1:2] == ["reintentar"] and len(sys.argv) == 3:
+        reintentar(sys.argv[2])
+    elif sys.argv[1:] == ["verificar"]:
         verificar()
     elif sys.argv[1:2] == ["verificar"] and len(sys.argv) == 3 and sys.argv[2] in PROPIOS:
         verificar_propio(sys.argv[2])

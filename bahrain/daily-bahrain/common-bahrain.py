@@ -126,3 +126,9 @@ def render(frames, durs, clips, sr, W, H, FPS, out, silent, wav, loud=-16, ANIM=
     subprocess.run([ff, "-y", "-i", silent, "-i", wav, "-af", AF, "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-shortest", "-movflags", "+faststart", out],
                    check=True, stderr=subprocess.DEVNULL)
     return times, t0
+
+# Affiliate tools landing (Daniel, 11-dic-2026, permanent): every new video description of this channel carries this line,
+# with the affiliate disclosure. Mention TradingView in the video only when a figure came from it, never as a recommendation.
+HERRAMIENTAS_URL = "https://aiacciones.es/bahrain/?utm_source=youtube&utm_medium=descripcion&utm_campaign=herramientas"
+HERRAMIENTAS_DESC = ("أدوات الرسوم البيانية والبيانات التي نستخدمها (TradingView): " + HERRAMIENTAS_URL +
+                     "\nإفصاح: رابط تابع (إحالة)، قد نحصل على عمولة إذا اشتركت عبره دون أي تكلفة إضافية عليك. ليس توصية استثمارية.")

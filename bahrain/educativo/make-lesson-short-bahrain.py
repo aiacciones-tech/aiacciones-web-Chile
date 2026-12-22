@@ -13,6 +13,8 @@ DIR = os.path.abspath(sys.argv[1]); PREVIEW = len(sys.argv) > 2 and sys.argv[2] 
 AUD = os.environ.get("AUD", "aud"); os.makedirs(AUD, exist_ok=True)
 VJ = json.load(open(f"{DIR}/video-bahrain.json")); VEL = json.load(open(os.environ.get("VELAS", f"{DIR}/velas-bahrain.json")))
 W, H, FPS, MAXDUR = 1080, 1920, 30, 59.0
+sys.path.insert(0, os.path.join(HERE, "..", "photos")); import photos_bahrain as PH
+FOTO = VJ.get("foto", VJ["ticker"])  # company photo on the title scene (Daniel, 13-dic-2026); "" = none; not in the library -> none
 BASE = VJ["base"]; OUT = f"{DIR}/short-{BASE}-bahrain.mp4"
 ESC = [dict(e) for e in VJ["short"]]
 LARGAS = {e["id"]: e for e in VJ["escenas"]}
@@ -35,13 +37,16 @@ def top(f, n):
 
 def s_titulo(e, t):
     f = fig(W, H); a = ease(t / 0.5)
+    fo = bool(FOTO and PH.entry(FOTO)); Y = (0.44, 0.39, 0.34) if fo else (0.57, 0.47, 0.38)  # with photo the lines move down
     T(f, XR, 0.80, f"{SERIE} · الحلقة {VJ['folge']}", GOLD, 34, "bold", alpha=a)
     f.patches.append(plt.Rectangle((0, 0.64), 1.0, 0.13, transform=f.transFigure, color=GOLD, alpha=a, figure=f))
-    T(f, XR, 0.705, VJ["tema"], BG, 84 if len(VJ["tema"]) <= 16 else 62, "bold", va="center", alpha=a)
-    T(f, XR, 0.57, f"مثال: سهم {VJ.get('nombre_corto', VJ['nombre'])} ({VJ['ticker']})", FG, 44, "bold", alpha=ease((t - 0.15) / 0.5))
-    if e.get("pregunta"): T(f, XR, 0.47, e["pregunta"], BLUE, 44, "bold", alpha=ease((t - 0.3) / 0.5))
-    T(f, XR, 0.38, "محتوى تعليمي وليس توصية استثمارية", MUTED, 30, "bold", alpha=ease((t - 0.4) / 0.5))
-    return with_logo(to_arr(f), LG, x=80, y=170)
+    T(f, XR, 0.705, VJ["tema"], BG, 84 if len(VJ["tema"]) <= 16 else (62 if len(VJ["tema"]) <= 20 else 46), "bold", va="center", alpha=a)
+    T(f, XR, Y[0], f"مثال: سهم {VJ.get('nombre_corto', VJ['nombre'])} ({VJ['ticker']})", FG, 44, "bold", alpha=ease((t - 0.15) / 0.5))
+    if e.get("pregunta"): T(f, XR, Y[1], e["pregunta"], BLUE, 44, "bold", alpha=ease((t - 0.3) / 0.5))
+    T(f, XR, Y[2], "محتوى تعليمي وليس توصية استثمارية", MUTED, 30, "bold", alpha=ease((t - 0.4) / 0.5))
+    a = with_logo(to_arr(f), LG, x=80, y=170)
+    if fo: PH.paste(a, FOTO, 110, 715, 860, 270, fs=19)
+    return a
 
 
 def s_grafico(e, t):
@@ -51,14 +56,18 @@ def s_grafico(e, t):
     T(f, XR, 0.722, f"{VJ['nombre']} ({VJ['ticker']}) · شموع يومية · {VEL['series'][VJ['simbolo']].get('fuente', 'Mubasher')}", MUTED, 22)
     d0 = g.get("desde", "0"); d1 = g.get("hasta", VJ["ultima_vela"])
     V = [v for v in VELAS if d0 <= fecha_v(v["t"]).isoformat() <= d1]; n = len(V)
-    ax = f.add_axes([0.10, 0.38, 0.78, 0.32]); clean(ax)
+    VC = g.get("vol")  # volume lesson: price on top, big volume panel below
+    ax = f.add_axes([0.10, 0.52, 0.78, 0.18] if VC else [0.10, 0.38, 0.78, 0.32]); clean(ax)
     o = np.array([v["o"] for v in V]); hi = np.array([v["h"] for v in V]); lo = np.array([v["l"] for v in V]); c = np.array([v["c"] for v in V])
     up = c >= o; xs = np.arange(n); rev = max(2, int(n * ease(t * 1.3)))
     ymin, ymax = lo.min(), hi.max()
     for z in g.get("zonas", []): ymin = min(ymin, z["de"]); ymax = max(ymax, z["a"])
     MED = medias_rango(VELAS, V, g.get("medias", []))
     for m in MED: ymin = min(ymin, np.nanmin(m["y"])); ymax = max(ymax, np.nanmax(m["y"]))
-    pad = (ymax - ymin) * 0.08; ax.set_ylim(ymin - pad * 1.5, ymax + pad * (2.5 + 1.6 * len(MED))); ax.set_xlim(-1, n + 1)
+    LIN = [m for m in lineas_rango(VELAS, V, g.get("lineas", [])) if not np.all(np.isnan(m["y"]))]
+    for m in LIN: ymin = min(ymin, np.nanmin(m["y"])); ymax = max(ymax, np.nanmax(m["y"]))
+    LEY = MED + [m for m in LIN if m["texto"]]  # legend above the chart
+    pad = (ymax - ymin) * 0.08; ax.set_ylim(ymin - pad * 1.5, ymax + pad * (2.5 + 1.6 * len(LEY))); ax.set_xlim(-1, n + 1)
     cc_ = [TEAL if u else NEG for u in up]
     ax.vlines(xs[:rev], lo[:rev], hi[:rev], color=cc_[:rev], lw=1.6); ax.bar(xs[:rev], np.maximum(np.abs(c - o), (ymax - ymin) * 0.003)[:rev], bottom=np.minimum(o, c)[:rev], width=0.7, color=cc_[:rev])
     for k, z in enumerate(g.get("zonas", [])):
@@ -71,10 +80,18 @@ def s_grafico(e, t):
     for k, m in enumerate(MED):
         ax.plot(xs[:rev], m["y"][:rev], color=m["color"], lw=3.4, alpha=0.95 * ma)
         ax.text(n * 0.99, ymax + pad * (2.3 + 1.6 * k), ar(m["texto"]) + "  ━━", color=m["color"], fontsize=26, weight="bold", ha="right", va="top", alpha=ma)
+    for k, m in enumerate(LIN):
+        b = ease((t - 0.3 - k * 0.12) / 0.35); ok = ~np.isnan(m["y"])
+        ax.plot(xs[ok], m["y"][ok], color=m["color"], lw=3.6, ls=m["ls"], alpha=0.95 * b)
+    for k, m in enumerate([m for m in LIN if m["texto"]]):
+        ax.text(n * 0.99, ymax + pad * (2.3 + 1.6 * (len(MED) + k)), ar(m["texto"]) + ("  ╍╍" if m["ls"] != "-" else "  ━━"), color=m["color"], fontsize=26, weight="bold",
+                ha="right", va="top", alpha=ease((t - 0.3) / 0.35))
     idx = {fecha_v(v["t"]).isoformat(): j for j, v in enumerate(V)}
     for k, m in enumerate(g.get("marcas", [])):
         j = idx.get(m["fecha"]); b = ease((t - 0.5 - k * 0.06) / 0.3)
         if j is None: continue
+        if m.get("tipo") == "toque" and LIN:
+            ax.plot([j], [LIN[m.get("linea", 0)]["y"][j]], marker="o", ms=22, mfc="none", mec=FG, mew=3, alpha=b); continue
         if m.get("tipo") == "cruce" and MED:
             ax.plot([j], [MED[0]["y"][j]], marker="o", ms=22, mfc="none", mec=FG, mew=3, alpha=b); continue
         arriba = m.get("tipo") == "techo"; off = (ymax - ymin) * (0.05 if arriba else -0.05)
@@ -86,6 +103,13 @@ def s_grafico(e, t):
         d = fecha_v(v["t"])
         if d.month != prev: tk.append((j, ar(MESES[d.month - 1]))); prev = d.month
     step = max(1, len(tk) // 4); ax.set_xticks([p[0] for p in tk[::step]], [p[1] for p in tk[::step]])
+    if VC:
+        ax.set_xticks([]); av = f.add_axes([0.10, 0.355, 0.78, 0.15]); clean(av)
+        VS = {"tope": VC.get("tope"), "ref": [dict(r, texto=r.get("texto_short", r["texto"])) for r in VC.get("ref", [])],  # shorter texts on the Short
+              "marcas": [dict(m, texto=m.get("texto_short", m.get("texto"))) for m in VC.get("marcas", [])]}
+        panel_volumen(av, V, VS, rev, cc_, ar, GOLD, FG, BG, fs=22, wd=0.7, alpha=ease((t - 0.3) / 0.35))
+        av.set_xticks([p[0] for p in tk[::step]], [p[1] for p in tk[::step]]); av.tick_params(labelsize=22)
+        T(f, 0.88, 0.512, "حجم التداول", MUTED, 22, "bold")
     return with_logo(to_arr(f), LG, x=80, y=150)
 
 

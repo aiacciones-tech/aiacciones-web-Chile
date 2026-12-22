@@ -1,0 +1,74 @@
+{
+ "cabecera": "Wall Street über Nacht · 18. Dezember 2026",
+ "out": "short-bolsa-2026-12-18-GE.mp4",
+ "fuente": "Quellen: TradingView, Yahoo Finance\n(18. Dezember 2026).",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "kicker": "Wall Street · Freitag",
+   "fecha": "Fr., 18. Dezember 2026",
+   "indices": [
+    [
+     "Anthropic",
+     "+12,78 %",
+     "155,07 $",
+     "teal"
+    ]
+   ],
+   "pregunta": "Rekordhoch an der Börse",
+   "voz": "Anthropic plus 12,8 Prozent an einem Tag."
+  },
+  {
+   "tipo": "cifra",
+   "n": 1,
+   "label": "Börsenwert",
+   "big": "2,07 Bio. $",
+   "delta": "erstmals über 2 Billionen",
+   "color": "gold",
+   "nota": "Laut Yahoo Finance jetzt das\nsiebtgrößte börsennotierte Unternehmen.",
+   "voz": "Eins. Der Börsenwert liegt erstmals über 2 Billionen Dollar, laut Yahoo Finance Platz sieben weltweit."
+  },
+  {
+   "tipo": "cifra",
+   "n": 2,
+   "label": "Auf Wochensicht",
+   "big": "+31,9 %",
+   "delta": "Anthropic-Aktie",
+   "color": "teal",
+   "nota": "Quelle: TradingView.",
+   "voz": "Zwei. Allein in dieser Woche stieg die Aktie um fast 32 Prozent."
+  },
+  {
+   "tipo": "kpis",
+   "n": 3,
+   "label": "Der Tag",
+   "items": [
+    [
+     "+12,78 %",
+     "Anthropic",
+     "teal"
+    ],
+    [
+     "×3,4",
+     "Volumen vs. 10-Tage-Schnitt",
+     "gold"
+    ],
+    [
+     "+1,46 %",
+     "S&P 500",
+     "teal"
+    ]
+   ],
+   "nota": "Quelle: TradingView; Volumen berechnet.\nEine konkrete Meldung fanden wir nicht.",
+   "voz": "Drei. Das Volumen war mehr als dreimal so hoch wie üblich, eine konkrete Meldung fanden wir nicht."
+  },
+  {
+   "tipo": "fin",
+   "nombre": "Wall Street auf Deutsch",
+   "titular": "Jeden Morgen:\nDer Tagesbericht",
+   "cta": "Das ganze Video auf dem Kanal",
+   "pregunta": "Nutzen Sie selbst\nClaude oder ChatGPT?",
+   "voz": "Nutzen Sie selbst Claude oder ChatGPT? Schreiben Sie es in die Kommentare. Das ganze Video finden Sie auf unserem Kanal. Keine Anlageberatung."
+  }
+ ]
+}

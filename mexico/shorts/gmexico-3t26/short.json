@@ -1,0 +1,35 @@
+{
+  "empresa": "Grupo México",
+  "periodo": "3T26",
+  "out": "short.mp4",
+  "voz": "es-MX-JorgeNeural",
+  "rate": "+5%",
+  "fuente": "Fuente: reporte 3T26 de Grupo México (20-oct-2026),\nvía La Jornada e Investing.com. Cifras en dólares.",
+  "escenas": [
+    {"tipo": "titulo", "kicker": "Bolsa Mexicana · GMEXICO",
+     "titulo": "Gana 63% más\ngracias al cobre", "big": "+62.9%", "color": "verde", "big_label": "utilidad neta del 3T26 vs. 3T25",
+     "pregunta": "4 cifras para entenderlo",
+     "voz": "Soy Mateo, presentador con IA de AI Acciones México. Grupo México, la empresa más valiosa de la Bolsa, ganó 62.9 por ciento más. Te lo explico en cuatro cifras."},
+    {"tipo": "cifra", "n": 1, "label": "Ventas del trimestre", "big": "US$6,333 M", "delta": "+37.9% vs. 3T25", "color": "verde",
+     "nota": "Millones de dólares. Julio a septiembre de 2026.",
+     "voz": "Uno. En el tercer trimestre de 2026 vendió 6 mil 333 millones de dólares, 37.9 por ciento más que hace un año."},
+    {"tipo": "cifra", "n": 2, "label": "Utilidad neta", "big": "US$1,970 M", "delta": "+62.9% vs. 3T25", "color": "verde",
+     "barras": [["3T25", 1209], ["3T26", 1970]], "fmt": "{:,.0f}", "nota": "Millones de dólares.",
+     "voz": "Dos. Su utilidad neta subió de mil 209 a mil 970 millones de dólares."},
+    {"tipo": "kpis", "n": 3, "label": "Tres y cuatro: el cobre",
+     "items": [["+44%", "precio del cobre en\nLondres, 3T26 vs. 3T25", "verde"], ["-1.9%", "toneladas de cobre\nproducidas", "rojo"]],
+     "voz": "Tres y cuatro. La clave es el cobre: su precio subió 44 por ciento, aunque la empresa produjo 1.9 por ciento menos."},
+    {"tipo": "fin", "nombre": "Grupo México · 3T26", "titular": "El cobre caro dispara\nla utilidad.", "cta": "Suscríbete: más acciones BMV",
+     "voz": "Son datos, no recomendación. AI Acciones México no tiene posiciones en las empresas analizadas. Suscríbete para ver más acciones de la Bolsa Mexicana."}
+  ],
+  "youtube": {
+    "privacy": "public",
+    "title": "Grupo México gana 62.9% más gracias al cobre: 4 cifras del 3T26 #Shorts",
+    "description": "Grupo México (GMEXICO), la empresa más valiosa de la Bolsa Mexicana, en el tercer trimestre de 2026, en 4 cifras:\n• Ventas: US$6,333 millones (+37.9% anual).\n• Utilidad neta: US$1,970 millones (+62.9%; US$1,209 M en el 3T25).\n• Precio promedio del cobre en Londres: +44% (de 4.44 a 6.41 dólares por libra).\n• Producción de cobre: 260,322 toneladas (-1.9%).\n\nVideo completo con las 6 cifras y qué vigilar, en el canal.\n\nFuente: reporte del 3T26 de Grupo México (20-oct-2026), vía La Jornada e Investing.com.\n\nPresenta Mateo, el presentador virtual de AI Acciones México: es una inteligencia artificial; su voz es sintética y el análisis se revisa con las fuentes oficiales.\n\nSon datos, no recomendación. AI Acciones México no tiene posiciones en las empresas analizadas. Invertir conlleva riesgo.\n\n#GrupoMexico #BolsaMexicana #BMV #Cobre #Shorts",
+    "tags": ["Grupo México", "GMEXICO", "resultados 3T26", "cobre", "Bolsa Mexicana de Valores", "BMV", "acciones mexicanas", "AI Acciones México"]
+  },
+  "redes": {
+    "facebook": "Grupo México ganó 62.9% más en el 3T26 gracias al cobre 📈\n\n• Ventas: US$6,333 M (+37.9%)\n• Utilidad neta: US$1,970 M (+62.9%)\n• Precio del cobre: +44%\n• Producción de cobre: -1.9%\n\nVideo completo en YouTube 👉 https://www.youtube.com/@aiaccionesmexico\n\nPresenta Mateo, presentador virtual con IA (voz sintética). Son datos, no recomendación.\n\n#GrupoMexico #GMEXICO #BolsaMexicana #BMV #Cobre",
+    "instagram": "Grupo México ganó 62.9% más en el 3T26 gracias al cobre 📈\n\n• Ventas: US$6,333 M (+37.9%)\n• Utilidad neta: US$1,970 M (+62.9%)\n• Precio del cobre: +44%\n• Producción de cobre: -1.9%\n\nVideo completo en YouTube: @aiaccionesmexico (enlace en el perfil)\n\nPresenta Mateo, presentador virtual con IA (voz sintética). Son datos, no recomendación.\n\n#GrupoMexico #GMEXICO #BolsaMexicana #BMV #Cobre #Inversiones"
+  }
+}

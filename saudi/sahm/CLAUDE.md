@@ -31,3 +31,17 @@ Título: `سهم <X>: تحليل فني وأساسي | <dato clave> #Shorts` (�
    Copia mp4, portada, metadatos y posts a `/mnt/project-files/saudi-sahm/<base>/`. Apunta fecha e ID en `hechos` de `plan-saudi.json`.
 **Ejecución de la mañana (sesión abierta):** el escáner da el precio en vivo; usa el cierre de la última vela completa y calcula
 semana, mes y año desde las velas (no `Perf.*` del escáner). No subas `velas.json` al repo (se regenera). La cuota de Azure es compartida con Nabd: ~700 caracteres por Short.
+**Antes de cada Short, trae `origin/main` a la rama de trabajo** (`git fetch origin main && git merge origin/main`): las reglas y el código
+nuevos de otros hilos (afiliado, fotos…) llegan por main, y renderizar desde una rama vieja los deja fuera (pasó del 13 al 22-dic-2026).
+
+## Enlace de afiliado y TradingView (regla permanente de Daniel, 11-dic-2026)
+- La descripción de **cada vídeo nuevo** (vídeo largo y Short) lleva la línea de la landing de herramientas con su aviso de afiliado: `AFILIADO` de `saudi/diario/comun.py` (enlace `HERRAMIENTAS` = `https://aiacciones.es/saudi/?utm_source=youtube&utm_medium=descripcion&utm_campaign=herramientas`). El generador de metadatos la pone solo y un `assert` impide encolar sin ella. No quitarla ni cambiar la UTM. No se tocan los vídeos ya publicados.
+- Menciona TradingView en el vídeo (voz, pantalla o texto) **solo si el dato salió de TradingView**, como fuente («المصدر: TradingView»), y **nunca en tono de recomendación** (nada de «أفضل منصة», «ننصحك», «اشترك في TradingView», descuentos ni llamadas a la acción hacia la herramienta). Las llamadas a la acción del vídeo siguen siendo solo comentar y suscribirse al canal.
+- La landing está en `saudi/landing/` (lee su README antes de tocarla). Este pipeline no la modifica; tampoco las landings de otros canales ni `espana/`.
+
+
+## Foto de la empresa (regla permanente de Daniel, 13-dic-2026)
+Cada vídeo de acciones lleva una foto libre de la empresa de la que habla, con crédito del autor (Wikimedia Commons CC0/PD/CC BY/CC BY-SA).
+Biblioteca y pasos en `saudi/fotos/README.md`; si la empresa no tiene foto libre, la escena va sin foto. Busca la foto en Commons antes de
+cada vídeo si la empresa aún no está en `saudi/fotos/fotos.json` (ni en `_sin_foto`).
+En este Short la foto sale sola en la escena `cifras` (por el ticker de `simbolo`) y `meta_sahm.py` pone el crédito en la descripción.
