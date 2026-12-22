@@ -1,0 +1,43 @@
+# Subida de prueba de un Short de AI Azioni Italia SOLO a YouTube (sin Buffer ni Telegram), lanzada por push a una rama prueba-it-<id>
+# para poder probar antes de que short-italia.yml esté en main. Respeta "youtube"."privacy" del JSON (los de prueba van en privado)
+# y no sube si el canal ya tiene un vídeo con el mismo título.
+name: Subida de prueba (Italia)
+concurrency: youtube-italia
+on:
+  push:
+    branches: ["prueba-it-*"]
+permissions:
+  contents: read
+jobs:
+  subir:
+    runs-on: ubuntu-latest
+    env:
+      YT_IT_CLIENT_ID: ${{ secrets.YT_IT_CLIENT_ID }}
+      YT_IT_CLIENT_SECRET: ${{ secrets.YT_IT_CLIENT_SECRET }}
+      YT_IT_REFRESH_TOKEN: ${{ secrets.YT_IT_REFRESH_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Id y control de duplicados
+        id: c
+        run: |
+          ID="${GITHUB_REF_NAME#prueba-it-}"
+          case "$ID" in *[!a-z0-9-]*|"") echo "id no válido"; exit 1;; esac
+          J="italia/shorts/$ID/short.json"; [ -f "$J" ] || { echo "No existe $J"; exit 1; }
+          echo "json=$J" >> "$GITHUB_OUTPUT"
+          T=$(python3 -c "import json,sys,re;print(re.sub(r'\s*#Shorts','',json.load(open(sys.argv[1]))['youtube']['title']).strip())" "$J")
+          set +e; python3 italia/youtube/ya_subido.py "$T"; r=$?; set -e
+          [ $r = 3 ] && echo "dup=si" >> "$GITHUB_OUTPUT" || { [ $r = 0 ] || exit $r; }
+      - name: Dependencias
+        if: steps.c.outputs.dup != 'si'
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq fonts-inter > /dev/null || true
+          pip install -q -U edge-tts matplotlib numpy pillow imageio-ffmpeg
+      - name: Voz de Luca, render y subida
+        if: steps.c.outputs.dup != 'si'
+        env:
+          J: ${{ steps.c.outputs.json }}
+        run: |
+          python3 italia/shorts/voz_it.py "$J"
+          python3 italia/shorts/make_short_it.py "$J"
+          python3 italia/youtube/subir_short.py "$J"
+          cat "$(dirname "$J")/youtube.json"
