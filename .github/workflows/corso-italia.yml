@@ -50,10 +50,6 @@ jobs:
           PY
       - name: Subir el Short
         run: python3 italia/youtube/subir_short.py "$S"
-      - name: Listas de reproducción
+      - name: Lista de reproducción y miniatura
         continue-on-error: true
-        run: |
-          for J in "$V" "$S"; do
-            L=$(python3 -c "import json,sys;print(json.load(open(sys.argv[1]))['youtube'].get('playlist',''))" "$J")
-            [ -z "$L" ] || python3 italia/youtube/lista.py "$(dirname "$J")" "$L"
-          done
+        run: sleep 20; python3 italia/youtube/lista.py "$V" "$S"

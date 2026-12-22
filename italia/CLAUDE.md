@@ -61,3 +61,4 @@ Cada lección tiene un vídeo largo (`videos/<id>/video.json`, render `videos/ma
 que es su gancho: el cierre invita a ver el largo y la descripción lleva `{largo}`, que el workflow cambia por su enlace. Todos los ejemplos, con
 empresas de Piazza Affari. En la voz, «P/E» se escribe «P E» («P/E» y «pi e» suenan a «piedi»). El render deja `capitulos.txt` para la descripción.
 Publicar sin estar en `main`: push a `corso-it-<id>` (`corso-italia.yml`): largo, Short y lista de reproducción; no repite títulos ya subidos.
+Si falla la lista o la miniatura: push a `corso-repaso-it-<id>` (no sube vídeos). Las miniaturas propias necesitan el canal verificado.
