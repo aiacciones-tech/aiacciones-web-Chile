@@ -26,6 +26,9 @@ conectado). Falta TELEGRAM_IT_BOT_TOKEN e Instagram/Threads/LinkedIn en Buffer (
 | `fotos/fotos_it.py`, `fotos/fotos.json`, `fotos/img/` | Biblioteca de fotos libres de Wikimedia Commons por ticker (RACE, ISP…), con autor, licencia y página. |
 | `pedir.sh` + `voz/voz_pedido.py` | Desde el contenedor (que no llega ni a edge-tts ni a Wikimedia): pide voces o fotos a GitHub Actions y espera el resultado. |
 
+Secretos nuevos de Italia: el repo llegó al límite de 100 secretos (22-dic-2026), así que van al **entorno `italia`**
+(Settings → Environments → italia); los workflows `publicar-`, `short-`, `verifica-` y `prueba-telegram-italia.yml` lo declaran (`environment: italia`).
+
 Workflows: `short-italia.yml` (voz → render → subida → Buffer → Telegram; `workflow_dispatch` con `id`, `subir`, `redes`),
 `buffer-italia.yml` (verificar/publicar una carpeta de `italia/buffer/`), `verifica-italia.yml` (comprueba YouTube, Buffer y Telegram
 sin publicar), y dos que se lanzan por push y por eso funcionan sin estar en `main`: `voz-italia.yml` (ramas `voz-it-pedido-*`) y
