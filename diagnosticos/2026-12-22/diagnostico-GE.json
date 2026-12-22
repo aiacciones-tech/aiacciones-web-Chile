@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-22T08:01:16.505313+00:00",
+ "generado": "2026-12-22T08:03:40.113949+00:00",
  "dias": 35,
  "scope": "https://www.googleapis.com/auth/youtube",
  "canal": {
@@ -3865,6 +3865,1640 @@
    ]
   },
   "impresiones": null,
+  "trafico_short": {
+   "60JVMzrcWRQ": {
+    "cols": [
+     "insightTrafficSourceType",
+     "views"
+    ],
+    "filas": []
+   },
+   "nhZv7dwR4RQ": {
+    "cols": [
+     "insightTrafficSourceType",
+     "views"
+    ],
+    "filas": []
+   },
+   "dJrbsXVnJms": {
+    "cols": [
+     "insightTrafficSourceType",
+     "views"
+    ],
+    "filas": []
+   },
+   "Uj-RU6AjtYA": {
+    "cols": [
+     "insightTrafficSourceType",
+     "views"
+    ],
+    "filas": []
+   },
+   "lBj5xHL3anM": {
+    "cols": [
+     "insightTrafficSourceType",
+     "views"
+    ],
+    "filas": [
+     [
+      "NO_LINK_OTHER",
+      0
+     ],
+     [
+      "YT_SEARCH",
+      0
+     ],
+     [
+      "YT_OTHER_PAGE",
+      3
+     ],
+     [
+      "SHORTS",
+      130
+     ]
+    ]
+   },
+   "twHktUqaPmU": {
+    "cols": [
+     "insightTrafficSourceType",
+     "views"
+    ],
+    "filas": [
+     [
+      "NO_LINK_OTHER",
+      0
+     ],
+     [
+      "YT_SEARCH",
+      4
+     ],
+     [
+      "YT_OTHER_PAGE",
+      2
+     ],
+     [
+      "SHORTS",
+      104
+     ]
+    ]
+   },
+   "rI4WLuSYocI": {
+    "cols": [
+     "insightTrafficSourceType",
+     "views"
+    ],
+    "filas": [
+     [
+      "YT_SEARCH",
+      7
+     ],
+     [
+      "YT_OTHER_PAGE",
+      1
+     ],
+     [
+      "SHORTS",
+      37
+     ]
+    ]
+   },
+   "jZSuVzZwC_g": {
+    "cols": [
+     "insightTrafficSourceType",
+     "views"
+    ],
+    "filas": [
+     [
+      "NO_LINK_OTHER",
+      1
+     ],
+     [
+      "YT_CHANNEL",
+      1
+     ],
+     [
+      "YT_SEARCH",
+      16
+     ],
+     [
+      "YT_OTHER_PAGE",
+      1
+     ],
+     [
+      "SHORTS",
+      32
+     ]
+    ]
+   },
+   "1DFDvH38UTE": {
+    "cols": [
+     "insightTrafficSourceType",
+     "views"
+    ],
+    "filas": [
+     [
+      "YT_SEARCH",
+      1
+     ],
+     [
+      "SHORTS",
+      64
+     ]
+    ]
+   },
+   "JTDZ6yJ5ImQ": {
+    "cols": [
+     "insightTrafficSourceType",
+     "views"
+    ],
+    "filas": [
+     [
+      "YT_SEARCH",
+      7
+     ],
+     [
+      "SHORTS",
+      27
+     ]
+    ]
+   },
+   "2-8XNE86fFc": {
+    "cols": [
+     "insightTrafficSourceType",
+     "views"
+    ],
+    "filas": [
+     [
+      "NO_LINK_OTHER",
+      0
+     ],
+     [
+      "YT_SEARCH",
+      19
+     ],
+     [
+      "YT_OTHER_PAGE",
+      3
+     ],
+     [
+      "NOTIFICATION",
+      1
+     ],
+     [
+      "SHORTS",
+      63
+     ]
+    ]
+   },
+   "NcpnrrHjYqU": {
+    "cols": [
+     "insightTrafficSourceType",
+     "views"
+    ],
+    "filas": [
+     [
+      "NO_LINK_OTHER",
+      1
+     ],
+     [
+      "YT_CHANNEL",
+      1
+     ],
+     [
+      "YT_SEARCH",
+      11
+     ],
+     [
+      "SHORTS",
+      39
+     ]
+    ]
+   },
+   "tCDo2x02dJU": {
+    "cols": [
+     "insightTrafficSourceType",
+     "views"
+    ],
+    "filas": [
+     [
+      "NO_LINK_OTHER",
+      0
+     ],
+     [
+      "YT_SEARCH",
+      6
+     ],
+     [
+      "SHORTS",
+      51
+     ]
+    ]
+   },
+   "Tk-pL18wiRg": {
+    "cols": [
+     "insightTrafficSourceType",
+     "views"
+    ],
+    "filas": [
+     [
+      "NO_LINK_OTHER",
+      0
+     ],
+     [
+      "YT_SEARCH",
+      14
+     ],
+     [
+      "SHORTS",
+      49
+     ]
+    ]
+   },
+   "bF_esNNrdwg": {
+    "cols": [
+     "insightTrafficSourceType",
+     "views"
+    ],
+    "filas": [
+     [
+      "NO_LINK_OTHER",
+      0
+     ],
+     [
+      "YT_OTHER_PAGE",
+      1
+     ],
+     [
+      "SHORTS",
+      51
+     ]
+    ]
+   },
+   "g5m5BKHq_iw": {
+    "cols": [
+     "insightTrafficSourceType",
+     "views"
+    ],
+    "filas": [
+     [
+      "NO_LINK_OTHER",
+      0
+     ],
+     [
+      "YT_SEARCH",
+      4
+     ],
+     [
+      "YT_OTHER_PAGE",
+      2
+     ],
+     [
+      "SHORTS",
+      88
+     ]
+    ]
+   },
+   "Bb8ZFTWJPCU": {
+    "cols": [
+     "insightTrafficSourceType",
+     "views"
+    ],
+    "filas": [
+     [
+      "NO_LINK_OTHER",
+      0
+     ],
+     [
+      "YT_SEARCH",
+      17
+     ],
+     [
+      "YT_OTHER_PAGE",
+      6
+     ],
+     [
+      "SHORTS",
+      114
+     ]
+    ]
+   },
+   "Wv_Q4XifAtM": {
+    "cols": [
+     "insightTrafficSourceType",
+     "views"
+    ],
+    "filas": [
+     [
+      "NO_LINK_OTHER",
+      0
+     ],
+     [
+      "YT_SEARCH",
+      9
+     ],
+     [
+      "YT_OTHER_PAGE",
+      1
+     ],
+     [
+      "SHORTS",
+      58
+     ]
+    ]
+   },
+   "S_J1fJhm4Uc": {
+    "cols": [
+     "insightTrafficSourceType",
+     "views"
+    ],
+    "filas": [
+     [
+      "NO_LINK_OTHER",
+      0
+     ],
+     [
+      "YT_SEARCH",
+      2
+     ],
+     [
+      "YT_OTHER_PAGE",
+      0
+     ],
+     [
+      "SHORTS",
+      31
+     ]
+    ]
+   },
+   "QBhrQWgxklI": {
+    "cols": [
+     "insightTrafficSourceType",
+     "views"
+    ],
+    "filas": [
+     [
+      "YT_SEARCH",
+      17
+     ],
+     [
+      "YT_OTHER_PAGE",
+      1
+     ],
+     [
+      "SHORTS",
+      18
+     ]
+    ]
+   },
+   "Ywt36ZsOT5Y": {
+    "cols": [
+     "insightTrafficSourceType",
+     "views"
+    ],
+    "filas": [
+     [
+      "NO_LINK_OTHER",
+      0
+     ],
+     [
+      "YT_CHANNEL",
+      1
+     ],
+     [
+      "YT_SEARCH",
+      2
+     ],
+     [
+      "YT_OTHER_PAGE",
+      4
+     ],
+     [
+      "SHORTS",
+      42
+     ]
+    ]
+   },
+   "wfLG4oR64yo": {
+    "cols": [
+     "insightTrafficSourceType",
+     "views"
+    ],
+    "filas": [
+     [
+      "NO_LINK_OTHER",
+      0
+     ],
+     [
+      "YT_SEARCH",
+      12
+     ],
+     [
+      "YT_OTHER_PAGE",
+      1
+     ],
+     [
+      "SHORTS",
+      58
+     ]
+    ]
+   },
+   "SWUp1oogTLw": {
+    "cols": [
+     "insightTrafficSourceType",
+     "views"
+    ],
+    "filas": [
+     [
+      "NO_LINK_OTHER",
+      0
+     ],
+     [
+      "YT_SEARCH",
+      9
+     ],
+     [
+      "YT_OTHER_PAGE",
+      2
+     ],
+     [
+      "SHORTS",
+      31
+     ]
+    ]
+   },
+   "Jqd1lU0PJ30": {
+    "cols": [
+     "insightTrafficSourceType",
+     "views"
+    ],
+    "filas": [
+     [
+      "YT_SEARCH",
+      9
+     ],
+     [
+      "SHORTS",
+      25
+     ]
+    ]
+   },
+   "LoG_gYcnbcQ": {
+    "cols": [
+     "insightTrafficSourceType",
+     "views"
+    ],
+    "filas": [
+     [
+      "NO_LINK_OTHER",
+      0
+     ],
+     [
+      "YT_SEARCH",
+      12
+     ],
+     [
+      "YT_OTHER_PAGE",
+      0
+     ],
+     [
+      "SHORTS",
+      39
+     ]
+    ]
+   },
+   "_hUjX386aiY": {
+    "cols": [
+     "insightTrafficSourceType",
+     "views"
+    ],
+    "filas": [
+     [
+      "YT_SEARCH",
+      6
+     ],
+     [
+      "YT_OTHER_PAGE",
+      1
+     ],
+     [
+      "SHORTS",
+      52
+     ]
+    ]
+   },
+   "H3NUMAiY6aI": {
+    "cols": [
+     "insightTrafficSourceType",
+     "views"
+    ],
+    "filas": [
+     [
+      "YT_SEARCH",
+      1
+     ],
+     [
+      "YT_OTHER_PAGE",
+      2
+     ],
+     [
+      "SHORTS",
+      60
+     ]
+    ]
+   },
+   "VmoehaqkzdA": {
+    "cols": [
+     "insightTrafficSourceType",
+     "views"
+    ],
+    "filas": [
+     [
+      "NO_LINK_OTHER",
+      0
+     ],
+     [
+      "YT_SEARCH",
+      4
+     ],
+     [
+      "SHORTS",
+      51
+     ]
+    ]
+   },
+   "FOKQL57E3B4": {
+    "cols": [
+     "insightTrafficSourceType",
+     "views"
+    ],
+    "filas": [
+     [
+      "NO_LINK_OTHER",
+      0
+     ],
+     [
+      "YT_SEARCH",
+      9
+     ],
+     [
+      "RELATED_VIDEO",
+      0
+     ],
+     [
+      "SHORTS",
+      88
+     ]
+    ]
+   },
+   "-85dgFmaPO0": {
+    "cols": [
+     "insightTrafficSourceType",
+     "views"
+    ],
+    "filas": [
+     [
+      "YT_SEARCH",
+      5
+     ],
+     [
+      "YT_OTHER_PAGE",
+      1
+     ],
+     [
+      "SHORTS",
+      78
+     ]
+    ]
+   },
+   "DxZ3IvsfLjk": {
+    "cols": [
+     "insightTrafficSourceType",
+     "views"
+    ],
+    "filas": [
+     [
+      "NO_LINK_OTHER",
+      0
+     ],
+     [
+      "YT_SEARCH",
+      9
+     ],
+     [
+      "YT_OTHER_PAGE",
+      3
+     ],
+     [
+      "SHORTS",
+      50
+     ]
+    ]
+   },
+   "rYSxJnXlzK0": {
+    "cols": [
+     "insightTrafficSourceType",
+     "views"
+    ],
+    "filas": [
+     [
+      "NO_LINK_OTHER",
+      0
+     ],
+     [
+      "YT_SEARCH",
+      19
+     ],
+     [
+      "YT_OTHER_PAGE",
+      1
+     ],
+     [
+      "SHORTS",
+      124
+     ]
+    ]
+   },
+   "y3LZmNDpid0": {
+    "cols": [
+     "insightTrafficSourceType",
+     "views"
+    ],
+    "filas": [
+     [
+      "NO_LINK_OTHER",
+      0
+     ],
+     [
+      "YT_SEARCH",
+      9
+     ],
+     [
+      "YT_OTHER_PAGE",
+      2
+     ],
+     [
+      "SHORTS",
+      13
+     ]
+    ]
+   },
+   "rMSVOI5HzlM": {
+    "cols": [
+     "insightTrafficSourceType",
+     "views"
+    ],
+    "filas": [
+     [
+      "NO_LINK_OTHER",
+      0
+     ],
+     [
+      "YT_SEARCH",
+      5
+     ],
+     [
+      "YT_OTHER_PAGE",
+      0
+     ],
+     [
+      "SHORTS",
+      79
+     ]
+    ]
+   },
+   "yfVdYpJxitc": {
+    "cols": [
+     "insightTrafficSourceType",
+     "views"
+    ],
+    "filas": [
+     [
+      "YT_SEARCH",
+      7
+     ],
+     [
+      "YT_OTHER_PAGE",
+      0
+     ],
+     [
+      "EXT_URL",
+      1
+     ],
+     [
+      "SHORTS",
+      40
+     ]
+    ]
+   },
+   "KLzbWVEEluI": {
+    "cols": [
+     "insightTrafficSourceType",
+     "views"
+    ],
+    "filas": [
+     [
+      "YT_SEARCH",
+      1
+     ],
+     [
+      "YT_OTHER_PAGE",
+      2
+     ],
+     [
+      "SHORTS",
+      34
+     ]
+    ]
+   },
+   "MAMSvR6Wvdw": {
+    "cols": [
+     "insightTrafficSourceType",
+     "views"
+    ],
+    "filas": [
+     [
+      "YT_SEARCH",
+      6
+     ],
+     [
+      "YT_OTHER_PAGE",
+      0
+     ],
+     [
+      "SHORTS",
+      82
+     ]
+    ]
+   },
+   "Wkl0jPWpNUE": {
+    "cols": [
+     "insightTrafficSourceType",
+     "views"
+    ],
+    "filas": [
+     [
+      "YT_SEARCH",
+      2
+     ],
+     [
+      "YT_OTHER_PAGE",
+      2
+     ],
+     [
+      "SHORTS",
+      67
+     ]
+    ]
+   },
+   "0HAJpSNL0hU": {
+    "cols": [
+     "insightTrafficSourceType",
+     "views"
+    ],
+    "filas": [
+     [
+      "YT_SEARCH",
+      7
+     ],
+     [
+      "YT_OTHER_PAGE",
+      0
+     ],
+     [
+      "SHORTS",
+      39
+     ]
+    ]
+   },
+   "F_wm3Nqa7nE": {
+    "cols": [
+     "insightTrafficSourceType",
+     "views"
+    ],
+    "filas": [
+     [
+      "NO_LINK_OTHER",
+      0
+     ],
+     [
+      "YT_SEARCH",
+      5
+     ],
+     [
+      "SHORTS",
+      77
+     ]
+    ]
+   },
+   "HC6NJ9ZiYs4": {
+    "cols": [
+     "insightTrafficSourceType",
+     "views"
+    ],
+    "filas": [
+     [
+      "NO_LINK_OTHER",
+      0
+     ],
+     [
+      "YT_SEARCH",
+      12
+     ],
+     [
+      "YT_OTHER_PAGE",
+      2
+     ],
+     [
+      "SHORTS",
+      55
+     ]
+    ]
+   },
+   "ETYMUUeSwLU": {
+    "cols": [
+     "insightTrafficSourceType",
+     "views"
+    ],
+    "filas": [
+     [
+      "YT_SEARCH",
+      12
+     ],
+     [
+      "SHORTS",
+      41
+     ]
+    ]
+   },
+   "fG8Bj8nUoDg": {
+    "cols": [
+     "insightTrafficSourceType",
+     "views"
+    ],
+    "filas": [
+     [
+      "NO_LINK_OTHER",
+      0
+     ],
+     [
+      "YT_SEARCH",
+      13
+     ],
+     [
+      "YT_OTHER_PAGE",
+      3
+     ],
+     [
+      "PLAYLIST",
+      1
+     ],
+     [
+      "SHORTS",
+      186
+     ]
+    ]
+   },
+   "w7N85kv0b8s": {
+    "cols": [
+     "insightTrafficSourceType",
+     "views"
+    ],
+    "filas": [
+     [
+      "NO_LINK_OTHER",
+      0
+     ],
+     [
+      "YT_SEARCH",
+      3
+     ],
+     [
+      "YT_OTHER_PAGE",
+      2
+     ],
+     [
+      "SHORTS",
+      58
+     ]
+    ]
+   },
+   "tcMy-NrcDQk": {
+    "cols": [
+     "insightTrafficSourceType",
+     "views"
+    ],
+    "filas": [
+     [
+      "NO_LINK_OTHER",
+      0
+     ],
+     [
+      "YT_SEARCH",
+      6
+     ],
+     [
+      "YT_OTHER_PAGE",
+      8
+     ],
+     [
+      "SHORTS",
+      132
+     ]
+    ]
+   },
+   "-6DMbhSHNf0": {
+    "cols": [
+     "insightTrafficSourceType",
+     "views"
+    ],
+    "filas": [
+     [
+      "YT_SEARCH",
+      8
+     ],
+     [
+      "YT_OTHER_PAGE",
+      3
+     ],
+     [
+      "SHORTS",
+      56
+     ]
+    ]
+   },
+   "fuCLSUIubXg": {
+    "cols": [
+     "insightTrafficSourceType",
+     "views"
+    ],
+    "filas": [
+     [
+      "YT_SEARCH",
+      4
+     ],
+     [
+      "YT_OTHER_PAGE",
+      1
+     ],
+     [
+      "SHORTS",
+      22
+     ]
+    ]
+   },
+   "67NBPHzUiV0": {
+    "cols": [
+     "insightTrafficSourceType",
+     "views"
+    ],
+    "filas": [
+     [
+      "NO_LINK_OTHER",
+      0
+     ],
+     [
+      "YT_SEARCH",
+      1
+     ],
+     [
+      "YT_OTHER_PAGE",
+      4
+     ],
+     [
+      "SHORTS",
+      55
+     ]
+    ]
+   },
+   "iEcHjsFpp_M": {
+    "cols": [
+     "insightTrafficSourceType",
+     "views"
+    ],
+    "filas": [
+     [
+      "NO_LINK_OTHER",
+      0
+     ],
+     [
+      "YT_SEARCH",
+      28
+     ],
+     [
+      "YT_OTHER_PAGE",
+      7
+     ],
+     [
+      "SHORTS",
+      43
+     ]
+    ]
+   },
+   "cHNJTBXz9Pc": {
+    "cols": [
+     "insightTrafficSourceType",
+     "views"
+    ],
+    "filas": [
+     [
+      "YT_SEARCH",
+      1
+     ],
+     [
+      "YT_OTHER_PAGE",
+      0
+     ],
+     [
+      "EXT_URL",
+      1
+     ],
+     [
+      "SHORTS",
+      69
+     ]
+    ]
+   },
+   "CLKihPk9OdM": {
+    "cols": [
+     "insightTrafficSourceType",
+     "views"
+    ],
+    "filas": [
+     [
+      "YT_SEARCH",
+      8
+     ],
+     [
+      "YT_OTHER_PAGE",
+      1
+     ],
+     [
+      "SHORTS",
+      20
+     ]
+    ]
+   },
+   "9aWTu63CJ48": {
+    "cols": [
+     "insightTrafficSourceType",
+     "views"
+    ],
+    "filas": [
+     [
+      "YT_CHANNEL",
+      1
+     ],
+     [
+      "YT_SEARCH",
+      8
+     ],
+     [
+      "YT_OTHER_PAGE",
+      2
+     ],
+     [
+      "SHORTS",
+      74
+     ]
+    ]
+   },
+   "uqxPmbyuMV8": {
+    "cols": [
+     "insightTrafficSourceType",
+     "views"
+    ],
+    "filas": [
+     [
+      "YT_SEARCH",
+      2
+     ],
+     [
+      "SHORTS",
+      98
+     ]
+    ]
+   },
+   "M5j1cu5sORE": {
+    "cols": [
+     "insightTrafficSourceType",
+     "views"
+    ],
+    "filas": [
+     [
+      "YT_SEARCH",
+      3
+     ],
+     [
+      "SHORTS",
+      37
+     ]
+    ]
+   },
+   "o-J9tg7mLbM": {
+    "cols": [
+     "insightTrafficSourceType",
+     "views"
+    ],
+    "filas": [
+     [
+      "YT_SEARCH",
+      3
+     ],
+     [
+      "YT_OTHER_PAGE",
+      2
+     ],
+     [
+      "SHORTS",
+      75
+     ]
+    ]
+   },
+   "KIZ8eGsJ5NA": {
+    "cols": [
+     "insightTrafficSourceType",
+     "views"
+    ],
+    "filas": [
+     [
+      "NO_LINK_OTHER",
+      1
+     ],
+     [
+      "YT_SEARCH",
+      14
+     ],
+     [
+      "YT_OTHER_PAGE",
+      2
+     ],
+     [
+      "SHORTS",
+      48
+     ]
+    ]
+   },
+   "0TNlfYGsi18": {
+    "cols": [
+     "insightTrafficSourceType",
+     "views"
+    ],
+    "filas": [
+     [
+      "YT_SEARCH",
+      26
+     ],
+     [
+      "SHORTS",
+      36
+     ]
+    ]
+   },
+   "PoW14vO1LII": {
+    "cols": [
+     "insightTrafficSourceType",
+     "views"
+    ],
+    "filas": [
+     [
+      "YT_SEARCH",
+      3
+     ],
+     [
+      "YT_OTHER_PAGE",
+      1
+     ],
+     [
+      "SHORTS",
+      39
+     ]
+    ]
+   },
+   "gvhX4rUJsGU": {
+    "cols": [
+     "insightTrafficSourceType",
+     "views"
+    ],
+    "filas": [
+     [
+      "YT_SEARCH",
+      2
+     ],
+     [
+      "YT_OTHER_PAGE",
+      0
+     ],
+     [
+      "SHORTS",
+      32
+     ]
+    ]
+   },
+   "vr1AVE3ifqI": {
+    "cols": [
+     "insightTrafficSourceType",
+     "views"
+    ],
+    "filas": [
+     [
+      "YT_SEARCH",
+      9
+     ],
+     [
+      "YT_OTHER_PAGE",
+      1
+     ],
+     [
+      "EXT_URL",
+      1
+     ],
+     [
+      "SHORTS",
+      23
+     ]
+    ]
+   },
+   "QrGAwVgNwbc": {
+    "cols": [
+     "insightTrafficSourceType",
+     "views"
+    ],
+    "filas": [
+     [
+      "YT_CHANNEL",
+      1
+     ],
+     [
+      "YT_SEARCH",
+      5
+     ],
+     [
+      "YT_OTHER_PAGE",
+      2
+     ],
+     [
+      "SHORTS",
+      95
+     ]
+    ]
+   },
+   "jzV6cPcY8mk": {
+    "cols": [
+     "insightTrafficSourceType",
+     "views"
+    ],
+    "filas": [
+     [
+      "YT_SEARCH",
+      8
+     ],
+     [
+      "YT_OTHER_PAGE",
+      3
+     ],
+     [
+      "SHORTS",
+      92
+     ]
+    ]
+   },
+   "Jlopnpd0NEc": {
+    "cols": [
+     "insightTrafficSourceType",
+     "views"
+    ],
+    "filas": [
+     [
+      "NO_LINK_OTHER",
+      0
+     ],
+     [
+      "YT_SEARCH",
+      5
+     ],
+     [
+      "SHORTS",
+      51
+     ]
+    ]
+   },
+   "ZWoGE-3OWJY": {
+    "cols": [
+     "insightTrafficSourceType",
+     "views"
+    ],
+    "filas": [
+     [
+      "NO_LINK_OTHER",
+      0
+     ],
+     [
+      "YT_SEARCH",
+      9
+     ],
+     [
+      "YT_OTHER_PAGE",
+      3
+     ],
+     [
+      "EXT_URL",
+      4
+     ],
+     [
+      "SHORTS",
+      56
+     ]
+    ]
+   },
+   "6vG-qLyEMLc": {
+    "cols": [
+     "insightTrafficSourceType",
+     "views"
+    ],
+    "filas": [
+     [
+      "YT_SEARCH",
+      9
+     ],
+     [
+      "YT_OTHER_PAGE",
+      1
+     ],
+     [
+      "EXT_URL",
+      3
+     ],
+     [
+      "SHORTS",
+      48
+     ]
+    ]
+   },
+   "W5GNVNQ-c4Q": {
+    "cols": [
+     "insightTrafficSourceType",
+     "views"
+    ],
+    "filas": [
+     [
+      "YT_SEARCH",
+      2
+     ],
+     [
+      "YT_OTHER_PAGE",
+      4
+     ],
+     [
+      "SHORTS",
+      41
+     ]
+    ]
+   },
+   "kAq9YeK_kNU": {
+    "cols": [
+     "insightTrafficSourceType",
+     "views"
+    ],
+    "filas": [
+     [
+      "YT_SEARCH",
+      7
+     ],
+     [
+      "YT_OTHER_PAGE",
+      3
+     ],
+     [
+      "SHORTS",
+      105
+     ]
+    ]
+   },
+   "oc3tWHit1Nk": {
+    "cols": [
+     "insightTrafficSourceType",
+     "views"
+    ],
+    "filas": [
+     [
+      "YT_SEARCH",
+      20
+     ],
+     [
+      "YT_OTHER_PAGE",
+      2
+     ],
+     [
+      "SHORTS",
+      207
+     ]
+    ]
+   },
+   "bSU1fpDBcGM": {
+    "cols": [
+     "insightTrafficSourceType",
+     "views"
+    ],
+    "filas": [
+     [
+      "YT_SEARCH",
+      3
+     ],
+     [
+      "YT_OTHER_PAGE",
+      3
+     ],
+     [
+      "SHORTS",
+      55
+     ]
+    ]
+   },
+   "r_bYEi0TR-o": {
+    "cols": [
+     "insightTrafficSourceType",
+     "views"
+    ],
+    "filas": [
+     [
+      "NO_LINK_OTHER",
+      0
+     ],
+     [
+      "YT_SEARCH",
+      5
+     ],
+     [
+      "YT_OTHER_PAGE",
+      0
+     ],
+     [
+      "SHORTS",
+      91
+     ]
+    ]
+   },
+   "3PZgR8idyzM": {
+    "cols": [
+     "insightTrafficSourceType",
+     "views"
+    ],
+    "filas": [
+     [
+      "NO_LINK_OTHER",
+      0
+     ],
+     [
+      "YT_SEARCH",
+      9
+     ],
+     [
+      "YT_OTHER_PAGE",
+      2
+     ],
+     [
+      "EXT_URL",
+      1
+     ],
+     [
+      "SHORTS",
+      78
+     ]
+    ]
+   },
+   "wd6JaaCoaiY": {
+    "cols": [
+     "insightTrafficSourceType",
+     "views"
+    ],
+    "filas": [
+     [
+      "NO_LINK_OTHER",
+      0
+     ],
+     [
+      "YT_SEARCH",
+      4
+     ],
+     [
+      "YT_OTHER_PAGE",
+      7
+     ],
+     [
+      "SHORTS",
+      89
+     ]
+    ]
+   },
+   "-5Zp-XYFmN0": {
+    "cols": [
+     "insightTrafficSourceType",
+     "views"
+    ],
+    "filas": [
+     [
+      "SUBSCRIBER",
+      1
+     ],
+     [
+      "YT_SEARCH",
+      21
+     ],
+     [
+      "EXT_URL",
+      1
+     ],
+     [
+      "SHORTS",
+      5
+     ]
+    ]
+   },
+   "KcE0Qj1-qY4": {
+    "cols": [
+     "insightTrafficSourceType",
+     "views"
+    ],
+    "filas": [
+     [
+      "YT_SEARCH",
+      5
+     ],
+     [
+      "YT_OTHER_PAGE",
+      1
+     ],
+     [
+      "SHORTS",
+      22
+     ]
+    ]
+   },
+   "fQPdOOR06_g": {
+    "cols": [
+     "insightTrafficSourceType",
+     "views"
+    ],
+    "filas": [
+     [
+      "NO_LINK_OTHER",
+      0
+     ],
+     [
+      "YT_SEARCH",
+      1
+     ],
+     [
+      "SHORTS",
+      48
+     ]
+    ]
+   },
+   "hxVWLpxmNpw": {
+    "cols": [
+     "insightTrafficSourceType",
+     "views"
+    ],
+    "filas": [
+     [
+      "NO_LINK_OTHER",
+      0
+     ],
+     [
+      "YT_SEARCH",
+      12
+     ],
+     [
+      "SHORTS",
+      66
+     ]
+    ]
+   },
+   "x9-68QQzcoo": {
+    "cols": [
+     "insightTrafficSourceType",
+     "views"
+    ],
+    "filas": [
+     [
+      "NO_LINK_OTHER",
+      0
+     ],
+     [
+      "YT_SEARCH",
+      7
+     ],
+     [
+      "YT_OTHER_PAGE",
+      2
+     ],
+     [
+      "SHORTS",
+      85
+     ]
+    ]
+   }
+  },
   "retencion": {
    "bpmNFJ5rwAQ": {
     "cols": [
