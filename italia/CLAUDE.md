@@ -75,3 +75,7 @@ Facebook y LinkedIn (Daniel, 22-dic-2026: también el curso; LinkedIn usa el tex
 Telegram (Daniel, 22-dic-2026): desde la lección 2 sale con ese mismo push a `publicar-it-<id>`, que declara `environment: italia` (ahí está el secreto).
 Cada lección lleva `redes.telegram` propio, con `{largo}` (se cambia a mano igual que en `redes.facebook`) y `{youtube}` (Short, lo pone el script): sin él
 usaría el texto de Instagram («link in bio»). `corso-` y `corso-repaso-italia.yml` solo tocan YouTube y no necesitan el entorno. La lección 1 no se manda.
+Herramientas de afiliado en el curso (Daniel, 22-dic-2026): la descripción de cada vídeo nuevo, largo y Short, lleva
+`https://aiacciones.es/italia/?utm_source=youtube&utm_medium=descripcion&utm_campaign=herramientas` con el aviso de afiliado en italiano, solo cuando la
+página abra bien (comprobarlo antes de cada lección; si no abre, sin enlace). La herramienta (TradingView) se menciona en el vídeo solo si el dato salió
+de ahí, y nunca como recomendación.
