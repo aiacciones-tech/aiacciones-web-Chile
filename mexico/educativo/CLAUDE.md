@@ -39,3 +39,13 @@ Desde el 3-ene-2027 «Bolsa explicada fácil» pasa a ser un curso de 20 leccion
 (27-dic-2026), solo sobre tendencia y directrices** (el volumen va en otra lección del curso; cuenta como lección 12). En su cierre no se anuncia
 el capítulo 4. Los capítulos 4-10 de `plan-mexico.json` están en estado `sustituido`: **no se preparan ni se publican**. Tras las redes del
 27-dic se borran las tareas programadas del sábado y del domingo de esta serie.
+
+## Gráficos: capturas de TradingView (Daniel, 22-dic-2026)
+Ya no se descargan velas ni capitalización de TradingView con programas (sus condiciones lo prohíben; `datos_leccion.py` ya no se ejecuta).
+Los gráficos son **capturas** con el logo de TradingView visible:
+- `capturas/<base>.json` (lista de capturas: `"pagina": "chart"`, `simbolo`, `intervalo` D/W/M, `rango_boton` 1Y/5Y/All…) → push a claude/** →
+  `capturas-tv-mexico.yml` (tarda ~10 min, casi todo instalar Chromium) deja los PNG en `capturas/<base>/` de la rama voz-mexico-educativo.
+  El widget embebido de TradingView NO muestra acciones de la BMV («símbolo no disponible»): usar `"pagina": "chart"`.
+- Escena `captura` (vídeo y Short): `captura` (archivo), `recorte` [x0,y0,x1,y1] en píxeles (que siga viéndose el logo de TradingView, abajo
+  a la izquierda), `trazos` [{x1,y1,x2,y2,color}] y `rotulos` [{x,y,texto,color}] en píxeles de la imagen recortada. Render con `CAPTURAS_DIR=<dir>`.
+  Miniatura: `"captura"` en `miniatura` (en vez de `foto`). Las cifras dichas tienen que leerse en la captura (eje de precios); sin cálculos de indicadores.

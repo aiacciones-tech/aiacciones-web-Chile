@@ -37,8 +37,8 @@ if VJ.get("tipo", "tecnico") == "tecnico" and FUENTE_DATOS.startswith("TradingVi
     _v = ESC[-1]["voz"]; _i = _v.find("Contenido")
     ESC[-1]["voz"] = (_v[:_i] + TV_VOZ + " " + _v[_i:]) if _i > 0 else _v.rstrip() + " " + TV_VOZ
 FUENTE = (f"Gráficos: capturas de TradingView ({VJ['simbolo']}, al cierre del {fecha_txt(ULT)}). Líneas y rótulos: AI Acciones México." if CAPTURAS else
-          f"Datos: {FUENTE_DATOS} (velas diarias de {VJ['simbolo']}, hasta el cierre del {fecha_txt(ULT)}). "
-          "Medias, indicadores y zonas: calculado por AI Acciones México."))
+          (f"Datos: {FUENTE_DATOS} (velas diarias de {VJ['simbolo']}, hasta el cierre del {fecha_txt(ULT)}). "
+           "Medias, indicadores y zonas: calculado por AI Acciones México."))
 DEC = VJ.get("decimales", 2)
 LG = load_logo(100); LGB = load_logo(180)
 CAP = [e.get("capitulo") for e in ESC if e.get("capitulo")]
@@ -370,7 +370,7 @@ def s_fin(i, e, t):
     tecnico = VJ.get("tipo", "tecnico") == "tecnico"
     aviso = ("AVISO: contenido educativo e informativo. No es una recomendación de inversión, ni una invitación a comprar o vender valores, "
              f"ni asesoría personalizada. {VJ['nombre']} es solo un ejemplo. " +
-             ("El análisis técnico describe el comportamiento pasado del precio y no predice el futuro; las zonas dibujadas no son precios objetivo. "
+             ("El análisis técnico describe el comportamiento pasado del precio y no predice el futuro; las zonas dibujadas no son precios objetivo. " +
               (f"Gráficos: capturas de TradingView; líneas y rótulos: AI Acciones México. " if CAPTURAS else f"Datos: {FUENTE_DATOS}; medias, indicadores y zonas: calculado. ") if tecnico else
               "Las cifras proceden de los reportes de la empresa y de las fuentes citadas en pantalla; los cálculos propios están marcados como calculado. ") +
              "AI Acciones México no tiene posiciones en el valor citado. Invertir conlleva riesgo de pérdida, incluso de todo el capital. "
@@ -402,9 +402,9 @@ def s_foto(i, e, t):
 def s_captura(i, e, t):
     """Captura del gráfico de TradingView (su logo queda visible) con líneas y rótulos propios ("trazos", "rotulos" en píxeles)."""
     f = base(i, e["kicker"], e["titulo"]); img = captura_img(e); h, w = img.shape[:2]
-    alto = 0.60; ancho = alto * H / W * w / h
+    alto = 0.635; ancho = alto * H / W * w / h
     if ancho > 0.86: ancho = 0.86; alto = ancho * W / H * h / w
-    ax = f.add_axes([XL, 0.17 + (0.60 - alto) / 2, ancho, alto]); ax.imshow(img, interpolation="lanczos"); ax.set_xlim(0, w); ax.set_ylim(h, 0); ax.axis("off")
+    ax = f.add_axes([XL + (0.86 - ancho) / 2, 0.165 + (0.635 - alto) / 2, ancho, alto]); ax.imshow(img, interpolation="lanczos"); ax.set_xlim(0, w); ax.set_ylim(h, 0); ax.axis("off")
     dibujar_trazos(ax, e, t)
     if e.get("nota"): T(f, XL, 0.145, e["nota"], NEG, 20, "bold")
     fuente(f, e.get("fuente", FUENTE))

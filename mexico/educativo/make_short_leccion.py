@@ -112,7 +112,7 @@ def s_fin(e, t):
 
 
 def _n(e):
-    return 1 + [x["id"] for x in ESC if x["tipo"] in ("grafico", "cifras", "puntos", "ranking")].index(e["id"])
+    return 1 + [x["id"] for x in ESC if x["tipo"] in ("grafico", "cifras", "puntos", "ranking", "captura")].index(e["id"])
 
 
 def s_cifras(e, t):
@@ -152,10 +152,11 @@ def s_captura(e, t):
     """Captura de TradingView (recortada a lo que importa, "recorte" en píxeles) con trazos y rótulos propios."""
     f = fig(W, H); top(f, _n(e)); a = ease(t / 0.4)
     T(f, XL, 0.815, "\n".join(partir(e["titulo"], 30)), FG, 44, "bold", alpha=a, linespacing=1.1, va="top")
-    img = captura_img(e); h, w = img.shape[:2]; ancho = 0.92; alto = min(ancho * W / H * h / w, 0.46)
-    ax = f.add_axes([0.04, 0.70 - alto, ancho, alto]); ax.imshow(img, interpolation="lanczos"); ax.set_xlim(0, w); ax.set_ylim(h, 0); ax.axis("off")
+    img = captura_img(e); h, w = img.shape[:2]; ancho = 0.92; alto = ancho * W / H * h / w
+    if alto > 0.34: alto = 0.34; ancho = alto * H / W * w / h
+    ax = f.add_axes([(1 - ancho) / 2, 0.70 - alto, ancho, alto]); ax.imshow(img, interpolation="lanczos"); ax.set_xlim(0, w); ax.set_ylim(h, 0); ax.axis("off")
     dibujar_trazos(ax, e, t)
-    T(f, 0.04, 0.70 - alto - 0.022, "Gráfico: captura de TradingView · líneas: AI Acciones México", MUTED, 20, style="italic")
+    T(f, (1 - ancho) / 2, 0.70 - alto - 0.022, "Gráfico: captura de TradingView · líneas: AI Acciones México", MUTED, 20, style="italic")
     return with_logo(to_arr(f), load_logo(180), x=(W - 180) // 2, y=40)
 
 
