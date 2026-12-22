@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-20T10:19:10+00:00",
+ "generado": "2026-12-22T08:04:19+00:00",
  "lunes": "2026-12-21",
  "viernes": "2026-12-25",
  "fuentes": {
@@ -135,6 +135,46 @@
  "adx": [
   {
    "bolsa": "ADX",
+   "ticker": "AGIX",
+   "junta": "2026-12-22",
+   "aed_por_accion_redondeado": 1.75,
+   "limite": "2026-12-22",
+   "ex": "2026-12-22",
+   "registro": "2026-12-22",
+   "pago": "2026-12-23"
+  },
+  {
+   "bolsa": "ADX",
+   "ticker": "KRBN",
+   "junta": "2026-12-22",
+   "aed_por_accion_redondeado": 14.68,
+   "limite": "2026-12-22",
+   "ex": "2026-12-22",
+   "registro": "2026-12-22",
+   "pago": "2026-12-23"
+  },
+  {
+   "bolsa": "ADX",
+   "ticker": "KWIN",
+   "junta": "2026-12-22",
+   "aed_por_accion_redondeado": 0.45,
+   "limite": "2026-12-22",
+   "ex": "2026-12-22",
+   "registro": "2026-12-22",
+   "pago": "2026-12-23"
+  },
+  {
+   "bolsa": "ADX",
+   "ticker": "KWEB",
+   "junta": "2026-12-22",
+   "aed_por_accion_redondeado": 0.04,
+   "limite": "2026-12-22",
+   "ex": "2026-12-22",
+   "registro": "2026-12-22",
+   "pago": "2026-12-23"
+  },
+  {
+   "bolsa": "ADX",
    "ticker": "ADNOCLS",
    "junta": "2026-11-11",
    "aed_por_accion_redondeado": 0.04,
@@ -192,49 +232,50 @@
    "ex": "2026-11-02",
    "registro": "2026-11-03",
    "pago": "2026-11-11"
-  },
-  {
-   "bolsa": "ADX",
-   "ticker": "USTBILL",
-   "junta": "2026-10-09",
-   "aed_por_accion_redondeado": 0.08,
-   "limite": "2026-10-30",
-   "ex": "2026-11-02",
-   "registro": "2026-11-03",
-   "pago": "2026-11-11"
-  },
-  {
-   "bolsa": "ADX",
-   "ticker": "ALPHADATA",
-   "junta": "2026-10-08",
-   "aed_por_accion_redondeado": 0.07,
-   "limite": "2026-10-15",
-   "ex": "2026-10-16",
-   "registro": "2026-10-19",
-   "pago": "2026-10-31"
-  },
-  {
-   "bolsa": "ADX",
-   "ticker": "FERTIGLB",
-   "junta": "2026-09-29",
-   "aed_por_accion_redondeado": 0.07,
-   "limite": "2026-10-07",
-   "ex": "2026-10-08",
-   "registro": "2026-10-09",
-   "pago": "2026-10-29"
-  },
-  {
-   "bolsa": "ADX",
-   "ticker": "ADNHC",
-   "junta": "2026-09-28",
-   "aed_por_accion_redondeado": 0.03,
-   "limite": "2026-10-06",
-   "ex": "2026-10-07",
-   "registro": "2026-10-08",
-   "pago": "2026-10-27"
   }
  ],
- "esta_semana": [],
+ "esta_semana": [
+  {
+   "bolsa": "ADX",
+   "ticker": "AGIX",
+   "junta": "2026-12-22",
+   "aed_por_accion_redondeado": 1.75,
+   "limite": "2026-12-22",
+   "ex": "2026-12-22",
+   "registro": "2026-12-22",
+   "pago": "2026-12-23"
+  },
+  {
+   "bolsa": "ADX",
+   "ticker": "KRBN",
+   "junta": "2026-12-22",
+   "aed_por_accion_redondeado": 14.68,
+   "limite": "2026-12-22",
+   "ex": "2026-12-22",
+   "registro": "2026-12-22",
+   "pago": "2026-12-23"
+  },
+  {
+   "bolsa": "ADX",
+   "ticker": "KWIN",
+   "junta": "2026-12-22",
+   "aed_por_accion_redondeado": 0.45,
+   "limite": "2026-12-22",
+   "ex": "2026-12-22",
+   "registro": "2026-12-22",
+   "pago": "2026-12-23"
+  },
+  {
+   "bolsa": "ADX",
+   "ticker": "KWEB",
+   "junta": "2026-12-22",
+   "aed_por_accion_redondeado": 0.04,
+   "limite": "2026-12-22",
+   "ex": "2026-12-22",
+   "registro": "2026-12-22",
+   "pago": "2026-12-23"
+  }
+ ],
  "anunciados": [],
  "semana_pasada": []
 }
