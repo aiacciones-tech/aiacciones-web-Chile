@@ -1,0 +1,398 @@
+{
+ "base": "cu-01-pu",
+ "curso": true,
+ "capitulo_n": 1,
+ "tipo": "fundamental",
+ "sin_velas": true,
+ "simbolo": "BMV:WALMEX",
+ "ticker": "WALMEX",
+ "nombre": "Walmex",
+ "tema": "¿Qué es el P/U?",
+ "ultima_vela": "2026-12-11",
+ "publicacion": "2027-01-03",
+ "publicar_utc": "2027-01-03T16:00:00Z",
+ "publicar_short_utc": "2027-01-04T00:00:00Z",
+ "portada_txt": "El mercado paga unos 17.6 pesos por cada peso que Walmex ganó en 2025",
+ "lista": {
+  "titulo": "Bolsa explicada fácil: análisis fundamental",
+  "descripcion": "Diez lecciones de análisis fundamental con empresas mexicanas: P/U, ingresos, márgenes, EBITDA, ROE, dividendos, deuda, flujo de caja, reportes y comparaciones. Presenta Mateo, presentador con IA. Contenido educativo, no es una recomendación de inversión.",
+  "videos_previos": [
+   "qgHifk_ZhRc"
+  ]
+ },
+ "escenas": [
+  {
+   "id": "intro",
+   "tipo": "portada",
+   "capitulo": "Introducción",
+   "foto": "walmex.jpg",
+   "sub": "Con Walmex y Chedraui, paso a paso",
+   "voz": "Hola, soy Mateo, presentador con IA de AI Acciones México. Al cierre del 11 de diciembre de 2026, el mercado pagaba unos 17.6 pesos por cada peso que Walmex ganó en 2025. Ese número se llama P/U, y es de las primeras cifras que aparecen cuando buscas una acción. Al terminar este video vas a saber calcularlo, qué te dice y, sobre todo, qué no te dice. Es la lección uno del curso «Bolsa explicada fácil». Contenido educativo; no es una recomendación de inversión."
+  },
+  {
+   "id": "que_es",
+   "tipo": "cifras",
+   "capitulo": "Qué significa P/U",
+   "kicker": "El concepto",
+   "titulo": "P/U: precio entre utilidad por acción",
+   "cifras": [
+    [
+     "100",
+     "P: precio de una acción, en pesos",
+     "acc"
+    ],
+    [
+     "10",
+     "U: utilidad por acción en un año, en pesos",
+     "acc2"
+    ],
+    [
+     "10",
+     "P/U: 100 entre 10",
+     "pur"
+    ]
+   ],
+   "nota": "Ejemplo inventado: una tortillería que cotiza en la bolsa. También se escribe P/E o PER.",
+   "voz": "Empecemos por las letras. La P es el precio de una acción. La U es la utilidad por acción: lo que ganó la empresa en un año, dividido entre sus acciones. Y la diagonal es una división: precio entre utilidad. Un ejemplo inventado: una tortillería que cotiza en la bolsa. Cada acción cuesta 100 pesos, y la empresa gana 10 pesos al año por acción. Cien entre diez, diez. Su P/U es 10: se pagan 10 pesos por cada peso de utilidad anual. En páginas en inglés lo verás como P/E, y en otras, como PER. Es lo mismo."
+  },
+  {
+   "id": "utilidad",
+   "tipo": "foto",
+   "capitulo": "La utilidad de Walmex",
+   "foto": "walmex.jpg",
+   "kicker": "Primero, la U",
+   "titulo": "La utilidad de Walmex en 2025",
+   "datos": [
+    "Utilidad neta: 49,891 millones de pesos",
+    "Utilidad por acción: 2.87 pesos",
+    "La publica la empresa en su reporte",
+    "Utilidad no es lo mismo que dividendo"
+   ],
+   "voz": "Ahora, una empresa real: Walmex, la dueña de Bodega Aurrera, Sam's Club y Walmart en México. Primero buscamos la U. En 2025, Walmex tuvo una utilidad neta de 49,891 millones de pesos. Son muchos millones, pero también son muchas acciones: más de 17 mil millones. Por eso la cifra que nos sirve es la utilidad por acción: 2.87 pesos. No tienes que calcularla, porque la empresa la publica en su reporte. Y ojo: esa utilidad no es dinero que te depositan. Lo que se reparte a los accionistas es el dividendo, y tendrá su propia lección."
+  },
+  {
+   "id": "cuenta",
+   "tipo": "cifras",
+   "capitulo": "La cuenta",
+   "kicker": "Calcularlo",
+   "titulo": "Walmex: 50.44 entre 2.87",
+   "cifras": [
+    [
+     "50.44",
+     "Precio en pesos, cierre del 11-dic-2026",
+     "acc"
+    ],
+    [
+     "2.87",
+     "Utilidad por acción 2025, en pesos",
+     "acc2"
+    ],
+    [
+     "≈17.6",
+     "P/U de Walmex",
+     "pur"
+    ]
+   ],
+   "nota": "El P/U es un cálculo de AI Acciones México, redondeado.",
+   "fuente": "Precio: Simply Wall St y TickerStat (cierre del 11-dic-2026). Utilidad por acción 2025: Walmex y Stock Analysis.",
+   "voz": "Ya tenemos la U. Falta la P. El 11 de diciembre de 2026, la acción de Walmex cerró en 50.44 pesos. Entonces, 50.44 entre 2.87 da 17.6, redondeado. Ese es el P/U de Walmex con la utilidad de 2025. La división es un cálculo nuestro, hecho con dos datos publicados, y la puedes repetir con cualquier calculadora."
+  },
+  {
+   "id": "significa",
+   "tipo": "puntos",
+   "capitulo": "Qué significa 17.6",
+   "kicker": "Leerlo",
+   "titulo": "¿Qué significa un P/U de 17.6?",
+   "puntos": [
+    [
+     "17.6 pesos",
+     "Lo que paga el mercado por cada peso de utilidad anual."
+    ],
+    [
+     "17 años y medio",
+     "Lo que tardarían en sumar el precio, si las utilidades no cambiaran nunca."
+    ],
+    [
+     "Ojo",
+     "Es una forma de imaginarlo, no una previsión: las utilidades cambian cada año."
+    ]
+   ],
+   "fuente": "P/U: cálculo de AI Acciones México. Precio: Simply Wall St y TickerStat (cierre del 11-dic-2026). Utilidad por acción 2025: Walmex y Stock Analysis.",
+   "voz": "¿Y qué significa 17.6? Que el mercado paga 17.6 pesos por cada peso que la empresa gana en un año. Hay otra forma de imaginarlo: si Walmex ganara exactamente lo mismo todos los años, tendrían que pasar unos 17 años y medio para que la suma de sus utilidades igualara el precio de la acción. Es solo una imagen, no una previsión. En la vida real, las utilidades cambian cada año, para arriba y para abajo."
+  },
+  {
+   "id": "cambia",
+   "tipo": "barras",
+   "capitulo": "Por qué cambia",
+   "kicker": "El P/U se mueve",
+   "titulo": "P/U de Walmex con la misma utilidad de 2025",
+   "barras": [
+    [
+     "Cierre de 2025",
+     19.5
+    ],
+    [
+     "11-dic-2026",
+     17.6
+    ]
+   ],
+   "formato": "{:.1f}",
+   "destacar": "11-dic-2026",
+   "color_destacado": "acc2",
+   "nota": "Misma utilidad por acción (2.87 pesos), distinto precio: unos 56 y 50.44 pesos.",
+   "fuente": "P/U: cálculo de AI Acciones México. Precio al cierre de 2025: informe anual de Walmex y Yahoo Finance. Precio: Simply Wall St y TickerStat (cierre del 11-dic-2026). Utilidad por acción 2025: Walmex y Stock Analysis.",
+   "voz": "El P/U no se queda quieto. Al cierre de 2025, la acción de Walmex estaba en unos 56 pesos. Con la misma utilidad por acción, 2.87, el P/U era de 19.5. El 11 de diciembre de 2026 era de 17.6. La utilidad que usamos es la misma; lo que cambió fue el precio, que bajó cerca de un 10 %. También puede pasar al revés: el precio no se mueve, la empresa publica una utilidad distinta y el P/U cambia. Por eso, cuando veas un P/U, pregunta siempre dos cosas: ¿de qué día es el precio? ¿Y de qué año es la utilidad?"
+  },
+  {
+   "id": "alto_bajo",
+   "tipo": "puntos",
+   "capitulo": "¿Alto o bajo?",
+   "kicker": "Interpretarlo",
+   "titulo": "¿Un P/U alto es malo? ¿Uno bajo es bueno?",
+   "puntos": [
+    [
+     "P/U alto",
+     "Se suele esperar que las utilidades crezcan. Puede ocurrir o no."
+    ],
+    [
+     "P/U bajo",
+     "Se suele esperar poco crecimiento, o se ven más riesgos."
+    ],
+    [
+     "Por sí solo",
+     "Ninguno es bueno ni malo: es una pregunta, no una respuesta."
+    ]
+   ],
+   "voz": "¿Un P/U alto es malo? ¿Uno bajo es bueno? Ni una cosa ni la otra. Un P/U alto suele indicar que el mercado espera que las utilidades crezcan, y paga hoy por ese crecimiento, que puede llegar o no. Un P/U bajo suele indicar que se espera poco crecimiento, o que se ven más riesgos. El número no te da la respuesta. Te da una buena pregunta: ¿qué está esperando el mercado de esta empresa?"
+  },
+  {
+   "id": "chedraui",
+   "tipo": "foto",
+   "capitulo": "Comparar con Chedraui",
+   "foto": "chdraui.jpg",
+   "kicker": "Mismo sector",
+   "titulo": "¿Se paga el doble por Chedraui?",
+   "datos": [
+    "Acción de Chedraui: 115.63 pesos",
+    "Acción de Walmex: 50.44 pesos",
+    "Cierres del 11 de diciembre de 2026"
+   ],
+   "voz": "Para responderla, hay que comparar con empresas del mismo sector. Pongamos al lado a Chedraui, otra cadena de supermercados. Ese mismo 11 de diciembre, su acción cerró en 115.63 pesos, más del doble que la de Walmex. ¿Quiere decir que se paga el doble? Hagamos la cuenta."
+  },
+  {
+   "id": "comparar",
+   "tipo": "tabla",
+   "kicker": "Mismo sector, mismo día",
+   "titulo": "El precio de la acción, solo, no dice casi nada",
+   "columnas": [
+    "Empresa",
+    "Precio (11-dic-2026)",
+    "Utilidad por acción 2025",
+    "P/U"
+   ],
+   "filas": [
+    [
+     "Walmex",
+     "50.44",
+     "2.87",
+     "17.6"
+    ],
+    [
+     "Chedraui",
+     "115.63",
+     "6.80",
+     "17.0"
+    ]
+   ],
+   "anchos": [
+    0.28,
+    0.26,
+    0.28,
+    0.18
+   ],
+   "nota": "P/U: cálculo de AI Acciones México. No indica cuál es mejor.",
+   "fuente": "Precio: Simply Wall St y TickerStat (cierre del 11-dic-2026). Utilidad por acción 2025: Walmex y Stock Analysis. Chedraui: MarketScreener y 6ix (precio); estados financieros 2025 en la BMV y 6ix (utilidad por acción).",
+   "voz": "Chedraui ganó 6.80 pesos por acción en 2025. 115.63 entre 6.80 da 17. O sea que, por cada peso de utilidad, el mercado paga casi lo mismo en las dos: 17.6 en Walmex y 17 en Chedraui. Esta es la gran lección: el precio de una acción, solo, no dice casi nada. Y tampoco son empresas idénticas: Chedraui también opera en Estados Unidos, y Walmex, en Centroamérica. El P/U no te dice cuál es mejor."
+  },
+  {
+   "id": "trampas",
+   "tipo": "puntos",
+   "capitulo": "Tres trampas",
+   "kicker": "Cuándo engaña",
+   "titulo": "Tres trampas del P/U",
+   "puntos": [
+    [
+     "Pérdidas",
+     "Volaris perdió 104 millones de dólares en 2025: su P/U no sirve."
+    ],
+    [
+     "Ganancia única",
+     "Deshacerse de un edificio infla la utilidad de un solo año."
+    ],
+    [
+     "¿Qué utilidad?",
+     "Walmex, mismo cierre: 17.5, 17.6 o 18.1 según la página y el periodo."
+    ]
+   ],
+   "fuente": "Volaris: comunicado de resultados del 4T25 y El CEO. Walmex: Simply Wall St (17.5), TickerStat (18.1) y cálculo de AI Acciones México (17.6).",
+   "voz": "Ahora, tres trampas. Uno: si la empresa pierde dinero, el P/U no sirve. Volaris, por ejemplo, tuvo una pérdida neta de 104 millones de dólares en 2025. No hay utilidad entre la cual dividir. Dos: una ganancia que no se repite, como la de una empresa que se deshace de un edificio, infla la utilidad de ese año y hace que el P/U parezca más bajo. Y tres: no todas las páginas usan la misma utilidad. Con ese mismo cierre de Walmex, una página daba 17.5 y otra, 18.1. Nosotros usamos el año 2025 completo; otras toman los últimos doce meses, y otras, lo que los analistas estiman para el futuro."
+  },
+  {
+   "id": "lista",
+   "tipo": "puntos",
+   "capitulo": "Lista para practicar",
+   "kicker": "Para practicar",
+   "titulo": "Cinco pasos con cualquier empresa",
+   "puntos": [
+    [
+     "Precio",
+     "Anótalo con su fecha."
+    ],
+    [
+     "Utilidad por acción",
+     "Búscala en el reporte y anota el periodo."
+    ],
+    [
+     "Divide",
+     "Precio entre utilidad por acción."
+    ],
+    [
+     "Compara",
+     "Mismo sector, mismo día y mismo periodo."
+    ],
+    [
+     "Pregunta",
+     "¿Por qué son distintas?"
+    ]
+   ],
+   "voz": "Te dejo la lista para practicar con cualquier empresa. Primero, anota el precio y su fecha. Segundo, busca la utilidad por acción en el reporte, y anota el periodo. Tercero, divide el precio entre la utilidad. Cuarto, compara con empresas del mismo sector, usando el mismo día y el mismo periodo. Y quinto, pregúntate por qué son distintas."
+  },
+  {
+   "id": "fin",
+   "tipo": "fin",
+   "capitulo": "Resumen",
+   "foto": "chdraui.jpg",
+   "claves": [
+    "P/U = precio entre utilidad por acción",
+    "Dice cuántos pesos se pagan por cada peso de utilidad anual",
+    "Compara solo empresas parecidas, con la misma fecha y periodo",
+    "No sirve cuando la empresa tiene pérdidas"
+   ],
+   "siguiente": "ingresos y utilidad, con Grupo Bimbo",
+   "voz": "En resumen: el P/U dice cuántos pesos paga el mercado por cada peso de utilidad anual. Es útil para comparar empresas parecidas, pero no sirve cuando hay pérdidas y nunca se lee solo. En la próxima lección vemos de dónde sale esa utilidad: la diferencia entre lo que una empresa ingresa y lo que gana, con Grupo Bimbo. Las fuentes están en la descripción. Si quieres seguir el curso, suscríbete. Contenido educativo; no es una recomendación de inversión. AI Acciones México no tiene posiciones en las empresas citadas."
+  }
+ ],
+ "short": [
+  {
+   "id": "s_gancho",
+   "tipo": "gancho",
+   "foto": "chdraui.jpg",
+   "cifras": [
+    [
+     "115.63",
+     "Chedraui, pesos por acción",
+     "acc"
+    ],
+    [
+     "50.44",
+     "Walmex, pesos por acción",
+     "fg"
+    ]
+   ],
+   "pregunta": "¿En cuál se paga más por cada peso de utilidad?",
+   "voz": "Una acción de Chedraui, más de 115 pesos. Una de Walmex, poco más de 50. ¿En cuál paga más el mercado por cada peso de utilidad?"
+  },
+  {
+   "id": "s_clave",
+   "tipo": "cifras",
+   "titulo": "La respuesta está en el P/U",
+   "cifras": [
+    [
+     "P",
+     "precio de la acción",
+     "acc"
+    ],
+    [
+     "÷ U",
+     "utilidad por acción en un año",
+     "acc2"
+    ]
+   ],
+   "nota": "Mateo, presentador con IA de AI Acciones México",
+   "voz": "Soy Mateo, presentador con IA de AI Acciones México. La respuesta está en el P/U: el precio entre la utilidad por acción."
+  },
+  {
+   "id": "s_cuenta",
+   "tipo": "cifras",
+   "titulo": "Pesos por cada peso de utilidad",
+   "cifras": [
+    [
+     "≈17.6",
+     "Walmex: 50.44 ÷ 2.87",
+     "acc"
+    ],
+    [
+     "≈17.0",
+     "Chedraui: 115.63 ÷ 6.80",
+     "acc2"
+    ]
+   ],
+   "nota": "Cálculo de AI Acciones México. Cierres del 11-dic-2026 y utilidad por acción de 2025.",
+   "voz": "Walmex: 50.44 entre 2.87, unos 17.6 pesos. Chedraui: 115.63 entre 6.80, unos 17."
+  },
+  {
+   "id": "s_sorpresa",
+   "tipo": "puntos",
+   "titulo": "El precio solo no dice casi nada",
+   "puntos": [
+    "Se paga un poco más en Walmex: 17.6 frente a 17.0",
+    "Su acción cuesta menos de la mitad",
+    "No dice cuál es mejor"
+   ],
+   "voz": "Se paga un poco más en Walmex, aunque su acción cueste menos de la mitad. Y eso no dice cuál es mejor."
+  },
+  {
+   "id": "s_fin",
+   "tipo": "fin",
+   "voz": "¿Y cuándo engaña el P/U? Hay tres trampas, y te las explico en el video completo, en nuestro canal. Son datos, no una recomendación."
+  }
+ ],
+ "info": {
+  "titulo": "¿Qué es el P/U? Con Walmex y Chedraui, paso a paso | Lección 1",
+  "titulo_short": "¿En cuál se paga más por cada peso de utilidad: Walmex o Chedraui? #Shorts",
+  "resumen": "Lección 1 del curso «Bolsa explicada fácil»: qué es el P/U, cómo se calcula y cuándo engaña, con los números reales de Walmex y Chedraui. Presenta Mateo, presentador con IA.",
+  "fuentes": "precios de Walmex (Simply Wall St y TickerStat) y Chedraui (MarketScreener y 6ix) al cierre del 11-dic-2026; Walmex al cierre de 2025 (informe anual y Yahoo Finance); utilidad 2025 de Walmex (reporte a la BMV y Stock Analysis) y de Chedraui (estados financieros en la BMV y 6ix); pérdida 2025 de Volaris (comunicado y El CEO); interpretación del P/U (Rankia México y VT Markets)",
+  "hashtags": "#PU #AnálisisFundamental #Walmex #Chedraui #BMV #AprenderBolsa",
+  "hashtags_short": "#AnálisisFundamental #Walmex #Chedraui #BMV #Shorts",
+  "tags": [
+   "qué es el P/U",
+   "P/U",
+   "precio utilidad",
+   "múltiplo P/U",
+   "PER",
+   "utilidad por acción",
+   "Walmex",
+   "Chedraui",
+   "aprender bolsa",
+   "curso de bolsa"
+  ],
+  "x": "¿Qué es el P/U? Chedraui cuesta 115.63 pesos por acción y Walmex, 50.44. Por cada peso de utilidad se paga casi lo mismo: 17.0 y 17.6 (cálculo propio, 11-dic).",
+  "tiktok": "Una acción de Chedraui cuesta más del doble que una de Walmex. ¿En cuál se paga más por cada peso de utilidad? La respuesta está en el P/U.",
+  "linkedin": {
+   "datos": [
+    "Walmex cerró el 11 de diciembre de 2026 en 50.44 pesos. Con una utilidad por acción de 2.87 pesos en 2025, su P/U es de unos 17.6 (cálculo propio).",
+    "Chedraui cerró en 115.63 pesos. Con 6.80 pesos de utilidad por acción, su P/U es de unos 17.0 (cálculo propio).",
+    "Con la misma utilidad de 2025, el P/U de Walmex era de 19.5 al cierre de ese año: lo que cambió fue el precio."
+   ],
+   "conclusion": "El precio de una acción, solo, no dice casi nada: hay que compararlo con lo que gana la empresa."
+  }
+ },
+ "miniatura": {
+  "etiqueta": "BOLSA EXPLICADA FÁCIL · LECCIÓN 1",
+  "titulo": "¿Qué es el P/U?",
+  "sub": "Walmex y Chedraui, con números reales",
+  "big": "17.6",
+  "big_label": "pesos por cada peso de utilidad de Walmex",
+  "foto": "walmex.jpg"
+ }
+}

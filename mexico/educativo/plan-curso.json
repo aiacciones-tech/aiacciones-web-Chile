@@ -1,0 +1,145 @@
+{
+ "curso": "Bolsa explicada fácil",
+ "lecciones": [
+  {
+   "n": 1,
+   "tema": "¿Qué es el P/U?",
+   "empresa": "Walmex y Chedraui",
+   "fecha": "2027-01-03",
+   "estado": "pendiente"
+  },
+  {
+   "n": 2,
+   "tema": "Ingresos y utilidad: ¿qué diferencia hay?",
+   "empresa": "Bimbo",
+   "fecha": "2027-01-10",
+   "estado": "pendiente"
+  },
+  {
+   "n": 3,
+   "tema": "¿Qué son los márgenes?",
+   "empresa": "Gruma",
+   "fecha": "2027-01-17",
+   "estado": "pendiente"
+  },
+  {
+   "n": 4,
+   "tema": "¿Qué es el EBITDA?",
+   "empresa": "América Móvil",
+   "fecha": "2027-01-24",
+   "estado": "pendiente"
+  },
+  {
+   "n": 5,
+   "tema": "¿Qué es el ROE?",
+   "empresa": "Banorte",
+   "fecha": "2027-01-31",
+   "estado": "pendiente"
+  },
+  {
+   "n": 6,
+   "tema": "¿Qué es el rendimiento por dividendo?",
+   "empresa": "Kimberly-Clark de México",
+   "fecha": "2027-02-07",
+   "estado": "pendiente"
+  },
+  {
+   "n": 7,
+   "tema": "¿Cuánta deuda es demasiada?",
+   "empresa": "Cemex",
+   "fecha": "2027-02-14",
+   "estado": "pendiente"
+  },
+  {
+   "n": 8,
+   "tema": "¿Qué es el flujo de caja libre?",
+   "empresa": "Femsa",
+   "fecha": "2027-02-21",
+   "estado": "pendiente"
+  },
+  {
+   "n": 9,
+   "tema": "Cómo leer un reporte trimestral",
+   "empresa": "Grupo México",
+   "fecha": "2026-12-20",
+   "estado": "publicada como capítulo 2 (fu-02-gmexico)"
+  },
+  {
+   "n": 10,
+   "tema": "Cómo comparar dos empresas del mismo sector",
+   "empresa": "Arca Continental y Coca-Cola FEMSA",
+   "fecha": "2027-02-28",
+   "estado": "pendiente"
+  },
+  {
+   "n": 11,
+   "tema": "¿Cómo se lee una vela?",
+   "empresa": "América Móvil",
+   "fecha": "2027-03-07",
+   "estado": "pendiente"
+  },
+  {
+   "n": 12,
+   "tema": "¿Qué es una tendencia?",
+   "empresa": "Grupo México",
+   "fecha": "2026-12-27",
+   "estado": "capítulo 3 de la serie (at-03-gmexico), en claude/mexico-educativo"
+  },
+  {
+   "n": 13,
+   "tema": "Soportes y resistencias",
+   "empresa": "Grupo México",
+   "fecha": "2026-12-13",
+   "estado": "publicada como capítulo 1 (at-01-gmexico)"
+  },
+  {
+   "n": 14,
+   "tema": "¿Por qué importa el volumen?",
+   "empresa": "Walmex",
+   "fecha": "2027-03-14",
+   "estado": "pendiente"
+  },
+  {
+   "n": 15,
+   "tema": "¿Qué es un gap?",
+   "empresa": "Chedraui",
+   "fecha": "2027-03-21",
+   "estado": "pendiente"
+  },
+  {
+   "n": 16,
+   "tema": "¿Qué son las medias móviles?",
+   "empresa": "Cemex",
+   "fecha": "2027-03-28",
+   "estado": "pendiente"
+  },
+  {
+   "n": 17,
+   "tema": "¿Qué es el RSI?",
+   "empresa": "Banorte",
+   "fecha": "2027-04-04",
+   "estado": "pendiente"
+  },
+  {
+   "n": 18,
+   "tema": "¿Qué es el MACD?",
+   "empresa": "Bimbo",
+   "fecha": "2027-04-11",
+   "estado": "pendiente"
+  },
+  {
+   "n": 19,
+   "tema": "5 errores comunes con los gráficos",
+   "empresa": "Índice IPC",
+   "fecha": "2027-04-18",
+   "estado": "pendiente"
+  },
+  {
+   "n": 20,
+   "tema": "Cómo leer un gráfico completo",
+   "empresa": "Femsa",
+   "fecha": "2027-04-25",
+   "estado": "pendiente"
+  }
+ ]
+}
