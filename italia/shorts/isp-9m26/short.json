@@ -1,0 +1,120 @@
+{
+  "empresa": "Intesa Sanpaolo",
+  "periodo": "9 mesi 2026",
+  "foto": "ISP",
+  "out": "short.mp4",
+  "voz": "it-IT-DiegoNeural",
+  "rate": "+5%",
+  "fuente": "Fonte: risultati dei primi nove mesi 2026 di Intesa Sanpaolo\n(3 nov 2026), via Teleborsa e FinanzaOnline. Cifre in euro.",
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "kicker": "Piazza Affari · FTSE MIB · ISP",
+      "big": "8,2 mld €",
+      "big_fs": 150,
+      "color": "verde",
+      "big_label": "utile netto in 9 mesi (+8,1%)",
+      "titulo": "Intesa Sanpaolo\nguadagna di più",
+      "pregunta": "E quanto va agli azionisti?",
+      "voz": "Otto virgola due miliardi: l'utile di Intesa Sanpaolo in nove mesi. E agli azionisti quanto va? Sono Luca, presentatore con IA di AI Azioni Italia."
+    },
+    {
+      "tipo": "kpis",
+      "n": 1,
+      "label": "Uno: i ricavi crescono",
+      "items": [
+        [
+          "+5%",
+          "proventi operativi\nnetti",
+          "verde"
+        ],
+        [
+          "+5,2%",
+          "commissioni\nnette",
+          "verde"
+        ]
+      ],
+      "nota": "Interessi netti: +2,3%. Gen-set 2026 vs 2025.",
+      "voz": "Uno. I proventi operativi netti salgono del cinque per cento, le commissioni del cinque virgola due."
+    },
+    {
+      "tipo": "cifra",
+      "n": 2,
+      "label": "CET1 ratio (solidità del capitale)",
+      "big": "13,1%",
+      "delta": "al 30 settembre 2026",
+      "color": "azzurro",
+      "nota": "13,8% considerando l'assorbimento delle DTA.",
+      "voz": "Due. Il CET1, l'indice di solidità del capitale, è al tredici virgola uno per cento."
+    },
+    {
+      "tipo": "cifra",
+      "n": 3,
+      "label": "Distribuzioni agli azionisti",
+      "big": "7,8 mld €",
+      "delta": "di cui 6,1 mld in dividendi",
+      "color": "verde",
+      "nota": "Acconto da 3,8 mld pagato a novembre.\nBuyback da 2,3 mld completato a ottobre.",
+      "voz": "Tre. Agli azionisti vanno sette virgola otto miliardi, di cui sei virgola uno in dividendi."
+    },
+    {
+      "tipo": "cifra",
+      "n": 4,
+      "label": "Utile netto atteso nel 2026",
+      "big": "> 10 mld €",
+      "delta": "«ben oltre 10 miliardi»",
+      "color": "azzurro",
+      "nota": "Previsione alzata il 3 novembre 2026.",
+      "voz": "Quattro. E la banca alza le stime: per il duemilaventisei prevede un utile ben oltre i dieci miliardi."
+    },
+    {
+      "tipo": "fin",
+      "nombre": "Intesa · 9 mesi 2026",
+      "titular": "Più utile, più ricavi\ne stime 2026 alzate.",
+      "cta": "Iscriviti: altre azioni del FTSE MIB",
+      "voz": "Sono dati, non una raccomandazione. AI Azioni Italia non ha posizioni nelle società analizzate. Iscriviti per altre azioni di Piazza Affari."
+    }
+  ],
+  "youtube": {
+    "privacy": "public",
+    "title": "Intesa Sanpaolo: utile di 8,2 miliardi in 9 mesi (+8,1%), in 4 cifre #Shorts",
+    "description": "Intesa Sanpaolo (ISP) nei primi nove mesi del 2026, in 4 cifre:\n• Utile netto: circa 8,2 miliardi di euro (8.199 milioni), +8,1%.\n• Proventi operativi netti: +5%; commissioni nette +5,2%; interessi netti +2,3%.\n• CET1 ratio: 13,1% al 30 settembre 2026 (13,8% considerando l'assorbimento delle DTA).\n• Distribuzioni agli azionisti: 7,8 miliardi, di cui 6,1 in dividendi (acconto da 3,8 miliardi pagato a novembre); buyback da 2,3 miliardi completato a ottobre.\nPrevisione 2026: utile netto «ben oltre i 10 miliardi di euro».\n\nFonti: comunicato sui risultati al 30 settembre 2026 di Intesa Sanpaolo (3 novembre 2026), via Teleborsa e FinanzaOnline.\n\nFoto: grattacielo Intesa Sanpaolo a Torino. «Torino - Grattacielo Intesa Sanpaolo.jpg», Fred Romero, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Torino_-_Grattacielo_Intesa_Sanpaolo.jpg (ritagliata e scurita).\n\nPresenta Luca, il presentatore virtuale di AI Azioni Italia: è un'intelligenza artificiale, la sua voce è sintetica e i dati sono verificati su almeno due fonti.\n\nContenuto a scopo informativo ed educativo. Non costituisce consulenza finanziaria né sollecitazione all'investimento. Sono dati, non una raccomandazione. AI Azioni Italia non ha posizioni nelle società analizzate. Investire comporta rischi.\n\n#IntesaSanpaolo #PiazzaAffari #FTSEMIB #BorsaItaliana #Shorts",
+    "tags": [
+      "Intesa Sanpaolo",
+      "ISP",
+      "Intesa Sanpaolo risultati",
+      "banche italiane",
+      "dividendi",
+      "Piazza Affari",
+      "FTSE MIB",
+      "Borsa Italiana",
+      "azioni italiane",
+      "AI Azioni Italia"
+    ]
+  },
+  "redes": {
+    "facebook": "Intesa Sanpaolo: utile di 8,2 miliardi in nove mesi (+8,1%) 🏦\n\n• Proventi operativi netti: +5%\n• Commissioni nette: +5,2%\n• CET1 ratio: 13,1%\n• Distribuzioni agli azionisti: 7,8 mld €, di cui 6,1 in dividendi\n• Utile 2026 atteso «ben oltre 10 miliardi»\n\nAltre azioni di Piazza Affari su YouTube 👉 https://www.youtube.com/@aiazioniitalia\n\nPresenta Luca, presentatore virtuale con IA (voce sintetica). Sono dati, non una raccomandazione.\nFoto: Fred Romero, CC BY 2.0 (Wikimedia Commons).\n\n#IntesaSanpaolo #PiazzaAffari #FTSEMIB #BorsaItaliana",
+    "instagram": "Intesa Sanpaolo: utile di 8,2 miliardi in nove mesi (+8,1%) 🏦\n\n• Proventi operativi netti: +5%\n• Commissioni nette: +5,2%\n• CET1 ratio: 13,1%\n• Distribuzioni agli azionisti: 7,8 mld €, di cui 6,1 in dividendi\n• Utile 2026 atteso «ben oltre 10 miliardi»\n\nAltre azioni di Piazza Affari su YouTube: @aiazioniitalia (link in bio)\n\nPresenta Luca, presentatore virtuale con IA (voce sintetica). Sono dati, non una raccomandazione.\nFoto: Fred Romero, CC BY 2.0 (Wikimedia Commons).\n\n#IntesaSanpaolo #PiazzaAffari #FTSEMIB #BorsaItaliana #Investimenti",
+    "threads": "Intesa Sanpaolo: utile di 8,2 miliardi in nove mesi (+8,1%) 🏦\n\n• Proventi operativi netti: +5%\n• Commissioni nette: +5,2%\n• CET1 ratio: 13,1%\n• Agli azionisti: 7,8 mld €\n\nAltre azioni di Piazza Affari su YouTube: @aiazioniitalia\n\nPresenta Luca, presentatore con IA (voce sintetica). Sono dati, non una raccomandazione. Foto: Fred Romero, CC BY 2.0."
+  },
+  "verificacion": {
+    "fuentes": [
+      "https://www.teleborsa.it/DettaglioNews/85_2026-11-03_TLB/Intesa-utile-9-nove-mesi-81-Prospettiva-per-2026-alzata-a-ben-oltre-10-miliardi-di-euro.html",
+      "https://www.finanzaonline.com/notizie/intesa-utile-a-82-miliardi-nei-primi-nove-mesi-alza-guidance-2026-sopra-10-miliardi"
+    ],
+    "cifras": {
+      "utile 9M 8,2 mld +8,1%": "Teleborsa, FinanzaOnline",
+      "proventi operativi +5%": "Teleborsa, FinanzaOnline",
+      "commissioni +5,2%, interessi +2,3%": "Teleborsa, FinanzaOnline",
+      "CET1 13,1% (13,8% DTA)": "Teleborsa, FinanzaOnline",
+      "distribuzioni 7,8 mld, dividendi 6,1 mld": "Teleborsa, FinanzaOnline",
+      "acconto 3,8 mld": "Teleborsa (3.813 mln), FinanzaOnline",
+      "buyback 2,3 mld": "Teleborsa, FinanzaOnline",
+      "guidance utile >10 mld": "Teleborsa, FinanzaOnline"
+    },
+    "fuera": [
+      "proventi operativi 21,46 mld: solo FinanzaOnline (no se muestra)",
+      "acconto 0,22 € per azione: solo Teleborsa"
+    ]
+  }
+}

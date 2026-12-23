@@ -1,3 +1,16 @@
 [
- {"fecha": "2026-12-22", "id": "ferrari-3t26", "empresa": "Ferrari", "ticker": "RACE", "tema": "risultati Q3 2026"}
+ {
+  "fecha": "2026-12-22",
+  "id": "ferrari-3t26",
+  "empresa": "Ferrari",
+  "ticker": "RACE",
+  "tema": "risultati Q3 2026"
+ },
+ {
+  "fecha": "2026-12-23",
+  "id": "isp-9m26",
+  "empresa": "Intesa Sanpaolo",
+  "ticker": "ISP",
+  "tema": "risultati 9 mesi 2026"
+ }
 ]
