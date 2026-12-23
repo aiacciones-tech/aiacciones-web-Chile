@@ -1,0 +1,171 @@
+{
+ "fecha": "2026-12-22",
+ "titular": "Chip-Gesetz gegen China: Cadence −13,9 %, Nasdaq 100 −1,3 %",
+ "nombres": {
+  "CDNS": "Cadence",
+  "NVDA": "Nvidia",
+  "ANT": "Anthropic",
+  "COHR": "Coherent",
+  "GILD": "Gilead"
+ },
+ "ticker": [
+  "S&P 500 −0,42 %, Nasdaq 100 −1,33 %, Dow −0,04 %",
+  "Kongress beschließt Chip-Exportgesetz gegen China",
+  "Cadence −13,86 %, Synopsys −10,68 %",
+  "Nvidia −4,6 %: S&P Global senkt Bonitätsnote",
+  "Verbrauchervertrauen 92,2 statt 101,6",
+  "Öl WTI +3,3 %"
+ ],
+ "voz": {
+  "s_gancho": "Cadence minus 13,9 Prozent, der größte Tagesverlust seit 2008, und Nvidia minus 4,6 Prozent. Was das neue Chip-Gesetz gegen China bedeutet, in fünf Minuten.",
+  "s_title": "Willkommen zum Tagesbericht von Wall Street auf Deutsch, Sitzung vom Dienstag, 22. Dezember. Das Fazit: Ein Gesetz gegen Chip-Exporte nach China traf die Halbleiterwerte und beendete die Serie von vier Gewinntagen im S&P 500.",
+  "s_indices": "Der S&P 500 verlor 0,42 Prozent auf 7.318,07 Punkte. Der Nasdaq 100 fiel um 1,33 Prozent, der Dow Jones hielt sich mit minus 0,04 Prozent fast stabil. Im S&P 500 stiegen trotzdem mehr Aktien, als fielen: 305 gegen 190.",
+  "s_grandes": "Nvidia fiel um 4,6 Prozent, Broadcom um 2,7 Prozent, Amazon stieg um 1,2 Prozent. Im Dow drückten Goldman Sachs, Caterpillar und Nvidia zusammen rund 136 Punkte, berechnet. Visa stützte am stärksten.",
+  "s_news": "Was bewegte den Markt? Laut StockTitan hat das Repräsentantenhaus am Montagabend das Gesetz zur Modernisierung der Exportkontrollen mit 331 zu 0 Stimmen beschlossen. Es verbietet Lizenzen für die stärksten KI-Chips nach China und beschränkt Maschinen für die Chipfertigung. Jetzt muss Präsident Trump unterschreiben. Dazu fiel das Verbrauchervertrauen des Conference Board auf 92,2 Punkte, erwartet waren 101,6.",
+  "s_sectores": "Technologie war der schwächste Sektor mit minus 2,28 Prozent, der Halbleiter-ETF SMH verlor laut StockTitan 4,7 Prozent. Energie führte mit plus 1,49 Prozent, vor den Finanzwerten mit plus 0,55 Prozent.",
+  "s_macro": "Der Ölpreis WTI stieg um 3,3 Prozent auf 84,53 Dollar, laut CNBC nach neuen Angriffen auf Schiffe in der Straße von Hormus. Die Rendite der 10-jährigen US-Staatsanleihe blieb bei 5,02 Prozent, der VIX stieg auf 17,34. Für Anleger im Euroraum: Der Euro blieb fast unverändert, der S&P 500 verlor in Euro gerechnet 0,39 Prozent, berechnet. Der DAX hatte 0,59 Prozent zugelegt.",
+  "s_tech_spx": "Charttechnik: Der S&P 500 liegt 1,4 Prozent über seiner 20-Tage-Linie und 0,9 Prozent unter der 200-Tage-Linie bei 7.385 Punkten. Der RSI steht bei 52, im neutralen Bereich.",
+  "s_esc_spx": "Positiv wäre ein Schluss über dem Hoch vom Montag bei 7.367 Punkten, die nächste Marke wäre die 50-Tage-Linie bei 7.420. Unter der 20-Tage-Linie bei 7.220 käme das Tief vom 16. Dezember in den Blick. Das sind Bedingungen, keine Prognosen.",
+  "s_tech_ndx": "Der Nasdaq 100 fiel wieder unter seine 50-Tage-Linie. Er liegt 2,7 Prozent über der 20-Tage-Linie und 2,6 Prozent unter der 200-Tage-Linie. Der RSI steht bei 53.",
+  "s_esc_ndx": "Für den Nasdaq 100 wäre ein Schluss über der 50-Tage-Linie bei 27.747 Punkten positiv. Unter der 20-Tage-Linie bei 26.817 würde sich das Bild eintrüben.",
+  "s_agenda": "New York öffnet heute um 15:30 Uhr unserer Zeit. Um 14:30 Uhr deutscher Zeit kommen die dritte Schätzung zum Wachstum im dritten Quartal und der PCE-Preisindex, das Inflationsmaß der Fed. Morgen, an Heiligabend, schließt die Börse schon um 19:00 Uhr.",
+  "s_fin": "Unser Fazit: Die Politik ist zurück als Risiko für die KI-Werte, und die Verbraucher werden vorsichtiger. Folgen Sie uns kostenlos auf Telegram, der Link steht in der Beschreibung. Keine Anlageberatung. Text, Stimme und Grafiken sind mit KI erstellt. Bis morgen."
+ },
+ "indices": {
+  "titulo": "S&P 500 −0,42 %, Nasdaq 100 −1,33 %, Dow −0,04 %"
+ },
+ "grandes": {
+  "titulo": "Nvidia −4,6 %, Broadcom −2,7 % · Goldman bremst den Dow"
+ },
+ "noticias": {
+  "titulo": "Chip-Gesetz gegen China",
+  "fuente": "Quellen: StockTitan (mit CNBC, Benzinga, Gesetzestext), JournalArta (22. Dezember 2026).",
+  "items": [
+   [
+    "Gesetz",
+    "Repräsentantenhaus 331:0 für schärfere Chip-Exportkontrollen"
+   ],
+   [
+    "Inhalt",
+    "Keine Lizenzen für die stärksten KI-Chips nach China"
+   ],
+   [
+    "Nächster Schritt",
+    "Unterschrift von Präsident Trump steht aus"
+   ],
+   [
+    "Konjunktur",
+    "Verbrauchervertrauen 92,2 (erwartet 101,6)"
+   ]
+  ]
+ },
+ "sectores": {
+  "titulo": "Technologie −2,3 % · Energie +1,5 %",
+  "items": [
+   [
+    "Vorn",
+    "Energie +1,49 %; Finanzen +0,55 %; zyklischer Konsum +0,46 %",
+    "teal"
+   ],
+   [
+    "Hinten",
+    "Technologie −2,28 %; Industrie −0,19 %; Gesundheit +0,27 %",
+    "neg"
+   ]
+  ]
+ },
+ "acciones": [
+  {
+   "ticker": "CDNS",
+   "noticia": "Größter Tagesverlust seit Dezember 2008 (StockTitan, berechnet); China 16 % des Umsatzes im 3. Quartal (10-Q).",
+   "lectura": "Synopsys −10,7 %: Sorge um weniger Chip-Designs.",
+   "fuente": "Kurs und Volumen: TradingView. Meldung: StockTitan mit Benzinga und 10-Q (22. Dezember 2026). Euro berechnet.",
+   "voz": "Die erste Aktie: Cadence, Software für den Entwurf von Chips. Minus 13,86 Prozent auf 277,71 Dollar, umgerechnet rund 260 Euro. Laut StockTitan der größte Tagesverlust seit 2008. Das Gesetz zielt nicht auf Software, Anleger fürchten aber weniger neue Chip-Designs."
+  },
+  {
+   "ticker": "NVDA",
+   "noticia": "S&P Global senkt die Bonitätsnote auf AA- (Ausblick negativ) wegen möglicher Verstöße gegen Exportregeln (StockTitan).",
+   "lectura": "Seit Jahresbeginn rund −29 %.",
+   "fuente": "Kurs und Volumen: TradingView. Meldung: StockTitan, JournalArta (22. Dezember 2026).",
+   "voz": "Nvidia verlor 4,6 Prozent auf 134,93 Dollar. Am Mittag senkte die Ratingagentur S&P Global die Bonitätsnote auf AA minus, wegen Ermittlungen zu möglichen Verstößen gegen Exportregeln. Mehr zu Nvidia finden Sie in unserer Giganten-Folge."
+  },
+  {
+   "ticker": "ANT",
+   "noticia": "KI-Ausverkauf, Gewinnmitnahmen; Sperrfristen für Altaktionäre enden ab 5. Januar (Motley Fool).",
+   "lectura": "In zwei Tagen rund −11 % (berechnet).",
+   "fuente": "Kurs und Volumen: TradingView. Meldung: Motley Fool (22. Dezember 2026).",
+   "voz": "Anthropic fiel um 7,17 Prozent auf 137,85 Dollar. Laut Motley Fool kamen der Ausverkauf bei KI-Werten, Gewinnmitnahmen und die Sorge vor dem Ende der Sperrfristen ab dem 5. Januar zusammen."
+  },
+  {
+   "ticker": "COHR",
+   "noticia": "Geplante Regel des Handelsministeriums: weniger Zugang chinesischer Firmen zu US-Rechenzentren (CNBC).",
+   "lectura": "Volumen 1,7-mal so hoch wie üblich.",
+   "fuente": "Kurs und Volumen: TradingView. Meldung: CNBC laut StockTitan (22. Dezember 2026).",
+   "voz": "Coherent verlor 12,62 Prozent. Laut CNBC belastete zusätzlich eine geplante Regel des Handelsministeriums, die chinesischen Firmen den Zugang zu US-Rechenzentren erschweren soll."
+  },
+  {
+   "ticker": "GILD",
+   "noticia": "FDA-Zulassung für die Zelltherapie Zenddmya gegen das multiple Myelom (StockTitan).",
+   "lectura": "Einer der besten Werte im S&P 500.",
+   "fuente": "Kurs und Volumen: TradingView. Meldung: StockTitan (22. Dezember 2026).",
+   "voz": "Gegen den Trend stieg Gilead um 3,76 Prozent. Die US-Arzneimittelbehörde FDA ließ die Zelltherapie Zenddmya gegen Knochenmarkkrebs beschleunigt zu."
+  }
+ ],
+ "macro": {
+  "titulo": "Öl +3,3 % · Rendite 5,02 % · VIX 17,34",
+  "items": {
+   "TVC:US10Y": "Rendite stabil",
+   "TVC:DXY": "Dollar stabil",
+   "TVC:VIX": "Volatilität steigt",
+   "TVC:USOIL": "Ölpreis steigt",
+   "TVC:GOLD": "Gold fällt"
+  },
+  "europa": "DAX +0,59 %, Euro Stoxx 50 +0,21 % am Dienstag: Xetra öffnet heute um 9:00 Uhr."
+ },
+ "tecnico": {
+  "spx": {
+   "titulo": "0,9 % unter der 200-Tage-Linie, RSI 52",
+   "rsi_txt": "neutral",
+   "leyenda": "lower left"
+  },
+  "ndx": {
+   "titulo": "Wieder unter der 50-Tage-Linie, RSI 53",
+   "rsi_txt": "neutral",
+   "leyenda": "lower left"
+  }
+ },
+ "agenda": {
+  "titulo": "Heute: BIP und PCE-Inflation",
+  "fuente": "Quellen: StockTitan (BEA-Kalender); NYSE-Handelskalender. Deutsche Zeit berechnet.",
+  "filas": [
+   [
+    "2026-12-23",
+    "BIP 3. Quartal (3. Schätzung) und PCE-Preisindex",
+    "08:30",
+    "geplant"
+   ],
+   [
+    "2026-12-23",
+    "Handelsbeginn New York",
+    "09:30",
+    "geplant"
+   ],
+   [
+    "2026-12-24",
+    "Verkürzter Handel (Heiligabend)",
+    "13:00",
+    "Schluss"
+   ],
+   [
+    "2026-12-25",
+    "Weihnachten: Börse geschlossen",
+    "",
+    "geschlossen"
+   ]
+  ]
+ },
+ "fin": {
+  "titular": "Chip-Gesetz gegen China: Cadence −13,9 %, Nasdaq 100 −1,3 %",
+  "fuentes": "TradingView, StockTitan, CNBC, Benzinga, JournalArta, Motley Fool"
+ }
+}

@@ -1,0 +1,60 @@
+{
+ "cabecera": "Die Marken für heute · 23. Dezember 2026",
+ "out": "short-3-bolsa-2026-12-22-GE.mp4",
+ "fuente": "Quellen: TradingView, eigene Berechnungen\n(Schlusskurse bis 22. Dezember 2026).",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "kicker": "Vor der US-Sitzung · S&P 500",
+   "fecha": "Mi., 23. Dezember 2026",
+   "indices": [
+    [
+     "S&P 500 (Schluss Di.)",
+     "7.318,07",
+     "−0,42 %",
+     "neg"
+    ]
+   ],
+   "pregunta": "Drei Marken für heute",
+   "voz": "Vor der Sitzung heute: drei Marken im S&P 500."
+  },
+  {
+   "tipo": "cifra",
+   "n": 1,
+   "label": "200-Tage-Linie",
+   "big": "7.385,07",
+   "delta": "0,92 % über dem Schluss (berechnet)",
+   "color": "blue",
+   "nota": "Schließt der S&P 500 darüber,\nliegt er wieder über dieser Linie.",
+   "voz": "Eins. Die 200-Tage-Linie liegt bei 7.385 Punkten."
+  },
+  {
+   "tipo": "cifra",
+   "n": 2,
+   "label": "Hoch vom 21. Dezember",
+   "big": "7.366,67",
+   "delta": "0,66 % über dem Schluss (berechnet)",
+   "color": "gold",
+   "nota": "Das Tageshoch vom Montag.",
+   "voz": "Zwei. Das Hoch vom Montag liegt bei 7.367 Punkten."
+  },
+  {
+   "tipo": "cifra",
+   "n": 3,
+   "label": "20-Tage-Linie",
+   "big": "7.220,12",
+   "delta": "1,34 % unter dem Schluss (berechnet)",
+   "color": "teal",
+   "nota": "Das sind Daten, keine Kauf- oder Verkaufssignale.",
+   "voz": "Drei. Darunter liegt die 20-Tage-Linie bei 7.220 Punkten."
+  },
+  {
+   "tipo": "fin",
+   "nombre": "Wall Street auf Deutsch",
+   "titular": "Heute:\nNew York 15:30 Uhr",
+   "cta": "Das ganze Video auf dem Kanal",
+   "pregunta": "Was erwarten Sie von\nden Inflationsdaten?",
+   "voz": "Was erwarten Sie von den Inflationsdaten? Schreiben Sie es in die Kommentare. New York öffnet heute um 15:30 Uhr unserer Zeit. Keine Anlageberatung."
+  }
+ ]
+}

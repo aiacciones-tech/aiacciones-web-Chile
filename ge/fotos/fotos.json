@@ -246,5 +246,21 @@
   "licencia": "CC BY-SA 4.0",
   "pagina": "https://commons.wikimedia.org/wiki/File:Port_of_Detroit_and_Renaissance_Center_from_the_Detroit_River,_Detroit,_Michigan,_2025-07-27.jpg",
   "y": 0.45
+ },
+ "CDNS": {
+  "archivo": "img/cdns.jpg",
+  "titulo": "File:Cadence Building 2.jpg",
+  "autor": "",
+  "licencia": "Public domain",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Cadence_Building_2.jpg",
+  "y": 0.5
+ },
+ "GILD": {
+  "archivo": "img/gild.jpg",
+  "titulo": "File:333 Lakeside Drive.jpg",
+  "autor": "Coolcaesar",
+  "licencia": "CC BY 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:333_Lakeside_Drive.jpg",
+  "y": 0.55
  }
 }
