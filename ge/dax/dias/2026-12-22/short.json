@@ -1,0 +1,33 @@
+{
+ "fecha": "2026-12-22",
+ "cabecera": "DAX am Abend · 22. Dezember 2026",
+ "out": "dax-2026-12-22-GE.mp4",
+ "fuente": "Quellen: TradingView (Xetra-Schlusskurse), dpa-AFX\nüber ariva.de (22. Dezember 2026).",
+ "titulo_yt": "Mercedes Aktie +2,6 %: Autowerte vorn – DAX +0,6 %, vierter Gewinntag",
+ "resumen": "Die Mercedes Aktie steigt am Dienstag, 22. Dezember, um 2,56 %: Laut dpa-AFX stehen die in diesem Jahr schwachen Autowerte vorn im DAX. Der DAX schließt 0,59 % höher bei 25.939,93 Punkten, der vierte Gewinntag in Folge. Infineon verliert 2,25 %, nachdem in den USA Gesetze gegen KI-Chip-Lieferungen nach China beschlossen wurden.",
+ "claves": ["DAX +0,59 %: vierter Gewinntag in Folge, Weihnachtsrally (dpa-AFX)",
+            "Mercedes-Benz +2,56 %, BMW +2,17 %: Autowerte vorn (dpa-AFX)",
+            "Infineon −2,25 %: US-Gesetze sollen KI-Chips von China fernhalten (dpa-AFX)",
+            "DAX 3,4 % über der 200-Tage-Linie, 3,9 % unter dem Rekordhoch (berechnet)"],
+ "tags": ["Mercedes Aktie", "Mercedes-Benz", "BMW", "Infineon", "Weihnachtsrally"],
+ "escenas": [
+  {"tipo": "titulo", "kicker": "DAX · Handelstag vom", "fecha": "Di., 22. Dezember 2026",
+   "indices": [["DAX", "+0,59 %", "25.939,93", "teal"], ["MDAX", "+0,75 %", "30.832,00", "teal"]],
+   "pregunta": "Vierter Gewinntag",
+   "voz": "DAX, Dienstag, 22. Dezember. Vierter Gewinntag."},
+  {"tipo": "cifra", "n": 1, "label": "Das Wichtigste", "big": "+0,59 %", "delta": "DAX schließt bei 25.940 Punkten", "color": "teal",
+   "nota": "Weihnachtsrally: vierter\nGewinntag in Folge (dpa-AFX).",
+   "voz": "Eins. Der DAX steigt um 0,6 Prozent auf 25.940 Punkte. Die Weihnachtsrally geht weiter."},
+  {"tipo": "cifra", "n": 2, "label": "Gewinner und Verlierer", "big": "+2,56 %", "delta": "Mercedes-Benz vorn", "color": "teal",
+   "barras": [["Mercedes-Benz", 2.56], ["BMW", 2.17], ["SAP", -1.41], ["Infineon", -2.25]],
+   "nota": "Autos vorn. Infineon: US-Gesetze\ngegen KI-Chips für China (dpa-AFX).",
+   "voz": "Zwei. Autowerte vorn: Mercedes plus 2,6 Prozent. Infineon minus 2,3 Prozent, wegen US-Gesetzen gegen KI-Chips für China."},
+  {"tipo": "kpis", "n": 3, "label": "Charttechnik DAX",
+   "items": [["56", "RSI 14", "blue"], ["+3,4 %", "über der 200-Tage-Linie (berechnet)", "teal"], ["−3,9 %", "unter dem Rekordhoch vom 12. November", "neg"]],
+   "nota": "Das sind Daten, keine Kauf- oder Verkaufssignale.",
+   "voz": "Drei. Noch 3,9 Prozent bis zum Rekordhoch."},
+  {"tipo": "fin", "nombre": "Wall Street auf Deutsch", "titular": "Morgen früh:\nWall Street", "cta": "Tagesbericht vor Börsenstart",
+   "pregunta": "Haben Sie Autowerte\nim Depot?",
+   "voz": "Haben Sie Autowerte im Depot? Schreiben Sie es in die Kommentare. Morgen früh: Tagesbericht. Keine Anlageberatung."}
+ ]
+}

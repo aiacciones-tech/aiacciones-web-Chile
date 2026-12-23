@@ -1,0 +1,75 @@
+{
+ "cabecera": "Aktie des Tages · 22. Dezember 2026",
+ "out": "short-2-bolsa-2026-12-22-GE.mp4",
+ "fuente": "Quellen: TradingView, StockTitan\n(22. Dezember 2026).",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "kicker": "Aktie des Tages · Wall Street",
+   "fecha": "Di., 22. Dezember 2026",
+   "indices": [
+    [
+     "Nvidia",
+     "−4,60 %",
+     "134,93 $",
+     "neg"
+    ]
+   ],
+   "pregunta": "Bonitätsnote gesenkt",
+   "foto": "NVDA",
+   "voz": "Nvidia minus 4,6 Prozent an einem Tag."
+  },
+  {
+   "tipo": "cifra",
+   "n": 1,
+   "label": "Bonitätsnote von S&P Global",
+   "big": "AA-",
+   "delta": "vorher AA, Ausblick negativ",
+   "color": "neg",
+   "nota": "Grund: Ermittlungen zu möglichen Verstößen\ngegen Exportregeln (StockTitan).",
+   "voz": "Eins. S&P Global senkte die Bonitätsnote auf AA minus, wegen Ermittlungen zu möglichen Verstößen gegen Exportregeln."
+  },
+  {
+   "tipo": "cifra",
+   "n": 2,
+   "label": "Kunden aus China",
+   "big": "9,5 %",
+   "delta": "des Umsatzes im letzten Quartal",
+   "color": "gold",
+   "nota": "Inklusive Hongkong (10-Q, laut StockTitan).",
+   "voz": "Zwei. Kunden aus China brachten zuletzt 9,5 Prozent des Umsatzes."
+  },
+  {
+   "tipo": "kpis",
+   "n": 3,
+   "label": "Die Aktie",
+   "items": [
+    [
+     "−4,60 %",
+     "am Dienstag",
+     "neg"
+    ],
+    [
+     "−29 %",
+     "seit Jahresbeginn",
+     "neg"
+    ],
+    [
+     "134,93 $",
+     "Schlusskurs",
+     "gold"
+    ]
+   ],
+   "nota": "Quelle: TradingView.\nDas sind Daten, keine Kauf- oder Verkaufssignale.",
+   "voz": "Drei. Seit Jahresbeginn liegt die Aktie rund 29 Prozent im Minus."
+  },
+  {
+   "tipo": "fin",
+   "nombre": "Wall Street auf Deutsch",
+   "titular": "Jeden Morgen:\nDer Tagesbericht",
+   "cta": "Das ganze Video auf dem Kanal",
+   "pregunta": "Haben Sie Nvidia\nim Depot?",
+   "voz": "Haben Sie Nvidia im Depot? Schreiben Sie es in die Kommentare. Unsere Giganten-Folge zu Nvidia finden Sie auf dem Kanal. Keine Anlageberatung."
+  }
+ ]
+}

@@ -20,7 +20,8 @@ Locución con cifras en palabras («ستة عشر ريالا وهللة واحد
 Título: `سهم <X>: تحليل فني وأساسي | <dato clave> #Shorts` (≤100; `meta_sahm.py` exige que empiece por la búsqueda). Tags: «سهم X», «تحليل سهم X».
 
 ## Pasos de cada Short
-1. Siguiente acción de `plan-saudi.json` (la que lleva más tiempo sin Short). `python3 saudi/sahm/datos_sahm.py <ticker> <scratch>/<id>` → velas + ficha.
+1. Siguiente acción de `plan-saudi.json`: la primera, en su orden, sin carpeta `cola-sa/stock-<id>-*-short/` en la rama `youtube-cola` en esta vuelta
+   (la cola manda: `hechos` puede ir por detrás de main si el PR de registro no está fusionado). `python3 saudi/sahm/datos_sahm.py <ticker> <scratch>/<id>` → velas + ficha.
 2. Escribe `acciones/<id>-<fecha de publicación>/short.json` (ejemplo: `acciones/jarir-2026-12-06/`). `ultima_vela` = último cierre.
 3. Preview: `AUD=<scratch> VELAS=<scratch>/<id>/velas.json python3 saudi/sahm/make_sahm.py <carpeta> preview` y mira los 4 PNG.
 4. Commit y push del short.json a una rama `claude/**` → `sahm-saudi.yml` hace la voz (~1 min) en la rama `voz-saudi-sahm`.
@@ -28,7 +29,10 @@ Título: `سهم <X>: تحليل فني وأساسي | <dato clave> #Shorts` (�
 5. Render con `VOZ_DIR=<scratch>/voz/<carpeta>` y `VELAS=...`; `meta_sahm.py <carpeta>` (con `VELAS`).
 6. `SCRATCH=<scratch> bash saudi/sahm/encolar.sh <carpeta>` → `cola-sa/stock-<id>-<fecha>-short/`; entra solo en la playlist de la empresa.
    Copia mp4, portada, metadatos y posts a `/mnt/project-files/saudi-sahm/<base>/`. Apunta fecha e ID en `hechos` de `plan-saudi.json`.
-No subas `velas.json` al repo (se regenera). La cuota de Azure es compartida con Nabd: ~700 caracteres por Short.
+**Ejecución de la mañana (sesión abierta):** el escáner da el precio en vivo; usa el cierre de la última vela completa y calcula
+semana, mes y año desde las velas (no `Perf.*` del escáner). No subas `velas.json` al repo (se regenera). La cuota de Azure es compartida con Nabd: ~700 caracteres por Short.
+**Antes de cada Short, trae `origin/main` a la rama de trabajo** (`git fetch origin main && git merge origin/main`): las reglas y el código
+nuevos de otros hilos (afiliado, fotos…) llegan por main, y renderizar desde una rama vieja los deja fuera (pasó del 13 al 22-dic-2026).
 
 ## Enlace de afiliado y TradingView (regla permanente de Daniel, 11-dic-2026)
 - La descripción de **cada vídeo nuevo** (vídeo largo y Short) lleva la línea de la landing de herramientas con su aviso de afiliado: `AFILIADO` de `saudi/diario/comun.py` (enlace `HERRAMIENTAS` = `https://aiacciones.es/saudi/?utm_source=youtube&utm_medium=descripcion&utm_campaign=herramientas`). El generador de metadatos la pone solo y un `assert` impide encolar sin ella. No quitarla ni cambiar la UTM. No se tocan los vídeos ya publicados.
