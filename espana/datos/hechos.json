@@ -1,6 +1,44 @@
 {
- "actualizado": "2026-12-22T19:37Z",
+ "actualizado": "2026-12-23T12:01Z",
  "items": [
+  {
+   "id": "042b369b-a3ed-43f9-ac39-e2adb6bc648b",
+   "tipo": "OIR",
+   "fecha": "2026-12-23 11:23",
+   "entidad": "BANKINTER, S.A.",
+   "nif": "A28157360",
+   "categoria": "Otra información relevante",
+   "titulo": "Bankinter informa que el próximo 21 de enero de 2027 presentará los resultados económicos correspondientes al cierre del ejercicio 2026.",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b042b369b-a3ed-43f9-ac39-e2adb6bc648b%7d",
+   "ticker": "BKT",
+   "temas": [
+    "resultados"
+   ]
+  },
+  {
+   "id": "d747af63-c87a-488d-af35-b86a542279ea",
+   "tipo": "OIR",
+   "fecha": "2026-12-23 11:01",
+   "entidad": "FERROVIAL N.V.",
+   "nif": "N0119863I",
+   "categoria": "Programas de recompra de acciones, estabilización y autocartera",
+   "titulo": "Operaciones efectuadas por Ferrovial al amparo de su programa de recompra de acciones propias entre el 14 y el 18 de diciembre de 2026",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7bd747af63-c87a-488d-af35-b86a542279ea%7d",
+   "ticker": "FER",
+   "temas": []
+  },
+  {
+   "id": "dd08484e-74e5-4be3-ac6d-75343f65f294",
+   "tipo": "OIR",
+   "fecha": "2026-12-23 09:22",
+   "entidad": "CAIXABANK, S.A.",
+   "nif": "A08663619",
+   "categoria": "Programas de recompra de acciones, estabilización y autocartera",
+   "titulo": "La Sociedad comunica la finalización de su Programa de recompra de acciones propias y últimas operaciones ejecutadas conforme al Programa.",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7bdd08484e-74e5-4be3-ac6d-75343f65f294%7d",
+   "ticker": "CABK",
+   "temas": []
+  },
   {
    "id": "693193e9-a934-4eca-80bf-f2dba5420ed9",
    "tipo": "OIR",
