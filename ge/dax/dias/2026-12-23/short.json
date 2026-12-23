@@ -1,0 +1,33 @@
+{
+ "fecha": "2026-12-23",
+ "cabecera": "DAX am Abend · 23. Dezember 2026",
+ "out": "dax-2026-12-23-GE.mp4",
+ "fuente": "Quellen: TradingView (Xetra-Schlusskurse), dpa-AFX\nüber ariva.de (23. Dezember 2026).",
+ "titulo_yt": "Rheinmetall Aktie +3,6 %: Aufholjagd – DAX +1,4 %, fünfter Gewinntag",
+ "resumen": "Die Rheinmetall Aktie führt den DAX am Mittwoch, 23. Dezember, mit +3,56 % an. Der DAX schließt 1,41 % höher bei 26.305,62 Punkten, der fünfte Gewinntag in Folge; laut dpa-AFX tragen Bank-, Bau- und Autowerte die Weihnachtsrally. Xetra ist vom 24. bis 26. Dezember geschlossen.",
+ "claves": ["DAX +1,41 %: fünfter Gewinntag, getragen von Bank-, Bau- und Autowerten (dpa-AFX)",
+            "Rheinmetall +3,56 %: Aufholjagd, im Jahr aber rund −47 % (dpa-AFX)",
+            "Fast alle DAX-Werte im Plus, Zalando −0,26 %",
+            "DAX 2,6 % unter dem Rekordhoch vom 12. November (berechnet)"],
+ "tags": ["Rheinmetall Aktie", "Rheinmetall", "Siemens Energy", "BMW", "Weihnachtsrally"],
+ "escenas": [
+  {"tipo": "titulo", "kicker": "DAX · Handelstag vom", "fecha": "Mi., 23. Dezember 2026",
+   "indices": [["DAX", "+1,41 %", "26.305,62", "teal"]], "foto": "RHM",
+   "pregunta": "Fünf Gewinntage",
+   "voz": "DAX, Mittwoch, 23. Dezember. Fünf Gewinntage in Folge."},
+  {"tipo": "cifra", "n": 1, "label": "Das Wichtigste", "big": "+1,41 %", "delta": "DAX schließt bei 26.306 Punkten", "color": "teal",
+   "nota": "Bank-, Bau- und Autowerte\ntragen die Rally (dpa-AFX).",
+   "voz": "Eins. Der DAX steigt um 1,4 Prozent auf 26.306 Punkte, getragen von Bank-, Bau- und Autowerten."},
+  {"tipo": "cifra", "n": 2, "label": "Gewinner und Verlierer", "big": "+3,56 %", "delta": "Rheinmetall vorn", "color": "teal",
+   "barras": [["Rheinmetall", 3.56], ["Siemens Energy", 3.12], ["Qiagen", 0.11], ["Zalando", -0.26]],
+   "nota": "Rheinmetall: Aufholjagd,\nim Jahr rund −47 % (dpa-AFX).",
+   "voz": "Zwei. Rheinmetall plus 3,6 Prozent, eine Aufholjagd nach rund 47 Prozent Minus im Jahr."},
+  {"tipo": "kpis", "n": 3, "label": "Charttechnik DAX",
+   "items": [["61", "RSI 14", "blue"], ["+4,8 %", "über der 200-Tage-Linie (berechnet)", "teal"], ["−2,6 %", "unter dem Rekordhoch vom 12. November", "neg"]],
+   "nota": "Das sind Daten, keine Kauf- oder Verkaufssignale.",
+   "voz": "Drei. Noch 2,6 Prozent bis zum Rekordhoch."},
+  {"tipo": "fin", "nombre": "Wall Street auf Deutsch", "titular": "Morgen früh:\nWall Street", "cta": "Tagesbericht vor Börsenstart",
+   "pregunta": "Haben Sie Rheinmetall\nim Depot?",
+   "voz": "Haben Sie Rheinmetall im Depot? Schreiben Sie es in die Kommentare. Morgen früh: Tagesbericht. Keine Anlageberatung."}
+ ]
+}
