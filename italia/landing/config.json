@@ -1,0 +1,78 @@
+{
+ "slug": "italia",
+ "dominio": "https://aiacciones.es/italia",
+ "lang": "it-IT",
+ "dir": "ltr",
+ "og_locale": "it_IT",
+ "canal": "AI Azioni Italia",
+ "youtube": "https://www.youtube.com/channel/UC6MAYvtdx7_ARJcFHQIlP0w",
+ "ga_id": "",
+ "tradingview": "https://www.tradingview.com/?aff_id=1176842",
+ "stockanalysis": null,
+ "titular": {
+  "nombre": "Daniel Weinstein",
+  "empresa": "AIAcciones",
+  "nif": "RUT 8.494.956-6 (Cile)",
+  "domicilio": "11 Norte 620, appartamento 1101, Viña del Mar, Cile",
+  "email_visible": "aiacciones [at] gmail.com"
+ },
+ "textos": {
+  "titulo": "Gli strumenti che usiamo",
+  "descripcion": "Gli strumenti per seguire Borsa Italiana, come TradingView, con avvertenze su pubblicità e rischi. AI Azioni Italia.",
+  "eyebrow": "AI Azioni Italia",
+  "h1": "Gli strumenti per seguire Borsa Italiana",
+  "lede": "Sono gli strumenti che usiamo nel progetto AIAcciones. Puoi usarli anche tu per seguire le azioni di Piazza Affari e mettere in pratica quello che spieghiamo nei video di AI Azioni Italia.",
+  "publi": "<b>Pubblicità.</b> Questa pagina contiene link di affiliazione. Se da qui sottoscrivi un piano a pagamento, possiamo ricevere una commissione, senza costi aggiuntivi per te. Segnaliamo solo strumenti che usiamo e la commissione non influisce sulle nostre analisi.",
+  "tv_intro": "TradingView è una piattaforma di grafici e dati di mercato che funziona dal browser e dallo smartphone. Con AIAcciones la usiamo per i prezzi, i grafici a candele e i dati di bilancio di più anni, indicando sempre la data di ogni dato.",
+  "que_puedes_h": "Che cosa puoi fare",
+  "planes_h": "Piani",
+  "tv_lista": [
+   "Aprire il grafico di un titolo quotato a Milano, per esempio <span class=\"ltr\">MIL:ENI</span> (Eni) o <span class=\"ltr\">MIL:ISP</span> (Intesa Sanpaolo), e quello dell’indice FTSE MIB.",
+   "Aggiungere gli indicatori che spieghiamo: medie mobili, RSI, MACD, stocastico, bande di Bollinger e volumi.",
+   "Tracciare supporti, resistenze e linee di tendenza, e salvare i tuoi grafici.",
+   "Creare liste di titoli da seguire e avvisi di prezzo."
+  ],
+  "tv_planes": "C’è un piano gratuito, sufficiente per seguire i nostri video, e ci sono piani a pagamento con più indicatori per grafico e più avvisi. I dati di alcune borse possono essere in ritardo: controlla sul grafico se sono in tempo reale. Prezzi e contenuto dei piani li decide TradingView e possono cambiare: verificali sul suo sito prima di abbonarti.",
+  "tv_practica_h": "Per fare pratica",
+  "tv_practica": "Apri il grafico giornaliero di <span class=\"ltr\">MIL:ENI</span>, aggiungi la media mobile a 200 sedute e l’RSI a 14 e osserva come si muovono insieme al prezzo. Lo scopo è capire il grafico, non cercare segnali di acquisto o di vendita.",
+  "tv_boton": "Apri TradingView",
+  "tv_afiliado": "Pubblicità · Link di affiliazione",
+  "avisos": [
+   "<b>Sono dati e informazioni, non una raccomandazione di investimento.</b> I contenuti hanno finalità informative ed educative e non costituiscono consulenza finanziaria né sollecitazione all’investimento. Prima di investire, rivolgiti a un intermediario o a un consulente autorizzato.",
+   "Pubblicità: i link a TradingView in questa pagina sono di affiliazione. TradingView non ha verificato né sponsorizzato i nostri video o le nostre analisi.",
+   "TradingView è uno strumento di grafici e dati. Se lo colleghi a un broker per operare, controlla prima che sia autorizzato a prestare servizi di investimento in Italia: puoi verificarlo sul sito della CONSOB.",
+   "Investire in borsa comporta il rischio di perdere anche tutto il capitale. I prodotti a leva, come i CFD, sono complessi e presentano un rischio elevato di perdere denaro rapidamente. I rendimenti passati non garantiscono quelli futuri e l’analisi tecnica non prevede l’andamento dei prezzi.",
+   "Quando apri un link passi al sito del fornitore, che applica le proprie regole su privacy e cookie. Maggiori informazioni nella pagina <a href=\"privacy/index.html\">Privacy</a>."
+  ],
+  "canal_btn": "Canale YouTube",
+  "nav_inicio": "Strumenti",
+  "nav_legal": "Note legali",
+  "nav_privacidad": "Privacy",
+  "pie": "AI Azioni Italia è un canale YouTube del progetto AIAcciones. Contenuti informativi ed educativi: sono dati, non una raccomandazione di investimento.",
+  "cookies_config": "Impostazioni cookie",
+  "cookies_no": "Rifiuta",
+  "cookies_si": "Accetta",
+  "cookies_texto": "Usiamo i cookie di Google Analytics per contare le visite, solo se li accetti. <a href=\"{privacidad}\">Maggiori informazioni</a>.",
+  "legal": {
+   "eyebrow": "Informazioni legali",
+   "h1": "Note legali",
+   "descripcion": "Note legali della pagina degli strumenti di AI Azioni Italia.",
+   "l_titular": "Titolare",
+   "l_nif": "Identificativo fiscale",
+   "l_domicilio": "Indirizzo",
+   "l_correo": "E-mail",
+   "html": "<h2>Titolare del sito</h2>\n{titular}\n<p>Questa pagina fa parte del progetto AIAcciones e del canale YouTube AI Azioni Italia.</p>\n<h2>Natura dei contenuti</h2><p>Contenuti informativi ed educativi basati su informazioni pubbliche. Non sono una raccomandazione di investimento, né un invito a comprare o vendere titoli, né una consulenza personalizzata: non tengono conto della tua situazione, dei tuoi obiettivi o del tuo profilo di rischio.</p>\n<h2>Pubblicità e link di affiliazione</h2><p>La pagina degli strumenti contiene link di affiliazione (TradingView), segnalati come pubblicità. Se da lì sottoscrivi un piano a pagamento, possiamo ricevere una commissione, senza costi aggiuntivi per te. La commissione non influisce sulle nostre analisi.</p>\n<h2>Conflitti di interesse</h2><p>Il progetto e i suoi autori non hanno posizioni nelle società analizzate e non ricevono compensi da esse.</p>\n<h2>Rischi</h2><p>Investire in borsa comporta il rischio di perdere anche tutto il capitale. I rendimenti passati non garantiscono quelli futuri. I dati possono contenere errori: verificali alle fonti originali.</p>\n<h2>Produzione</h2><p>Testi, grafici e voce (sintetica) dei video sono generati con strumenti di intelligenza artificiale e controllati con le fonti citate.</p>"
+  },
+  "privacidad": {
+   "eyebrow": "Informazioni legali",
+   "h1": "Privacy",
+   "descripcion": "Informativa sulla privacy della pagina degli strumenti di AI Azioni Italia.",
+   "l_titular": "Titolare",
+   "l_nif": "Identificativo fiscale",
+   "l_domicilio": "Indirizzo",
+   "l_correo": "E-mail",
+   "html": "<h2>Titolare del trattamento</h2>\n{titular}\n<h2>Quali dati raccogliamo</h2><p>Questa pagina non prevede registrazione né moduli e non usa cookie o strumenti di analisi. Il server di hosting può conservare registri tecnici di accesso (come l’indirizzo IP) per motivi di sicurezza, per il tempo stabilito dal fornitore (art. 6, par. 1, lett. f, del GDPR).</p>\n<h2 id=\"afiliados\">Link di affiliazione</h2><p>I link a TradingView contengono il nostro codice di affiliazione, così la piattaforma sa che arrivi da noi. Quando li apri passi al sito del fornitore, che applica le proprie regole su privacy e cookie.</p>\n<h2>YouTube e Telegram</h2><p>Sono semplici link: non incorporiamo video né altri contenuti. Solo quando li apri passi a quei servizi, che applicano le proprie informative sulla privacy.</p>\n<h2>I tuoi diritti</h2><p>Puoi chiedere l’accesso ai tuoi dati, la rettifica, la cancellazione o la limitazione del trattamento, e puoi opporti al trattamento. Scrivici all’indirizzo e-mail indicato sopra. Puoi anche presentare un reclamo al Garante per la protezione dei dati personali.</p>"
+  }
+ },
+ "telegram": "https://t.me/aiazioniitalia"
+}

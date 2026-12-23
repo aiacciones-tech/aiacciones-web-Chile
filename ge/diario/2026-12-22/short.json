@@ -1,0 +1,75 @@
+{
+ "cabecera": "Wall Street über Nacht · 22. Dezember 2026",
+ "out": "short-bolsa-2026-12-22-GE.mp4",
+ "fuente": "Quellen: TradingView, StockTitan\n(22. Dezember 2026).",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "kicker": "Wall Street · Dienstag",
+   "fecha": "Di., 22. Dezember 2026",
+   "indices": [
+    [
+     "Cadence",
+     "−13,86 %",
+     "277,71 $",
+     "neg"
+    ]
+   ],
+   "pregunta": "Chip-Gesetz gegen China",
+   "foto": "CDNS",
+   "voz": "Cadence minus 13,9 Prozent an einem Tag."
+  },
+  {
+   "tipo": "cifra",
+   "n": 1,
+   "label": "Größter Tagesverlust",
+   "big": "seit 2008",
+   "delta": "laut StockTitan (berechnet)",
+   "color": "neg",
+   "nota": "Cadence liefert Software\nfür den Entwurf von Chips.",
+   "voz": "Eins. Laut StockTitan der größte Tagesverlust seit 2008."
+  },
+  {
+   "tipo": "cifra",
+   "n": 2,
+   "label": "US-Repräsentantenhaus",
+   "big": "331 : 0",
+   "delta": "für schärfere Exportkontrollen",
+   "color": "gold",
+   "nota": "Keine Lizenzen für die stärksten KI-Chips\nnach China; Trump muss noch unterschreiben.",
+   "voz": "Zwei. Das Repräsentantenhaus stimmte mit 331 zu 0 für schärfere Chip-Exportkontrollen gegen China."
+  },
+  {
+   "tipo": "kpis",
+   "n": 3,
+   "label": "Die Chip-Branche",
+   "items": [
+    [
+     "−13,86 %",
+     "Cadence",
+     "neg"
+    ],
+    [
+     "−10,68 %",
+     "Synopsys",
+     "neg"
+    ],
+    [
+     "−4,60 %",
+     "Nvidia",
+     "neg"
+    ]
+   ],
+   "nota": "Quelle: TradingView.",
+   "voz": "Drei. Auch Synopsys und Nvidia fielen deutlich."
+  },
+  {
+   "tipo": "fin",
+   "nombre": "Wall Street auf Deutsch",
+   "titular": "Jeden Morgen:\nDer Tagesbericht",
+   "cta": "Das ganze Video auf dem Kanal",
+   "pregunta": "Ist es richtig, Chips\nfür China zu stoppen?",
+   "voz": "Ist es richtig, Chips für China zu stoppen? Schreiben Sie es in die Kommentare. Das ganze Video finden Sie auf unserem Kanal. Keine Anlageberatung."
+  }
+ ]
+}
