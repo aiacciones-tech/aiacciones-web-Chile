@@ -73,5 +73,14 @@
   "pagina": "https://commons.wikimedia.org/wiki/File:Tienda_Oxxo,_Loma_Linda.jpg",
   "y": 0.5,
   "nota": "Recorte: tienda OXXO en Querétaro"
+ },
+ "BIMBO": {
+  "archivo": "img/bimbo.jpg",
+  "titulo": "File:Bimbo Bread Vehicle.JPG",
+  "autor": "Bull-Doser",
+  "licencia": "Dominio público",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Bimbo_Bread_Vehicle.JPG",
+  "y": 0.5,
+  "nota": "Recorte: camión de reparto en Cancún"
  }
 }

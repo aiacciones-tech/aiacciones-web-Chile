@@ -7,5 +7,6 @@
  {"fecha": "2026-12-18", "id": "cemex-3t26", "emisora": "CEMEX", "tema": "3T26: utilidad +55%, EBITDA México +30%"},
  {"fecha": "2026-12-19", "id": "walmex-3t26-diario", "emisora": "WALMEX", "tema": "3T26: vende +3% pero utilidad -6.1% (primer gancho nuevo)"},
  {"fecha": "2026-12-21", "id": "kof-3t26", "emisora": "KOF", "tema": "3T26: flujo +16.2% pero utilidad +5.5%"},
- {"fecha": "2026-12-22", "id": "asur-3t26", "emisora": "ASUR", "tema": "3T26: pasajeros México -4.6%, utilidad +2.1%"}
+ {"fecha": "2026-12-22", "id": "asur-3t26", "emisora": "ASUR", "tema": "3T26: pasajeros México -4.6%, utilidad +2.1%"},
+ {"fecha": "2026-12-23", "id": "bimbo-3t26", "emisora": "BIMBO", "tema": "3T26: utilidad +22.1% con ventas -1.3% en pesos"}
 ]

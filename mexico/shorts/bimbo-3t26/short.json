@@ -1,0 +1,108 @@
+{
+  "empresa": "Grupo Bimbo",
+  "periodo": "3T26",
+  "foto": "BIMBO",
+  "out": "short.mp4",
+  "voz": "es-MX-JorgeNeural",
+  "rate": "+5%",
+  "fuente": "Fuente: reporte 3T26 de Grupo Bimbo (22-oct-2026),\nvía Expansión y EFE (Revista EyN). Cifras en pesos.",
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "kicker": "Bolsa Mexicana · BIMBO",
+      "big": "+22.1%",
+      "big_fs": 190,
+      "color": "verde",
+      "big_label": "utilidad neta vs. 3T25",
+      "titulo": "Bimbo vende menos\nen pesos…",
+      "pregunta": "¿Y gana más?",
+      "voz": "Más 22.1 por ciento. Eso ganó Bimbo, aunque sus ventas en pesos bajaron. ¿Cómo? Soy Mateo, presentador con IA, y te lo explico."
+    },
+    {
+      "tipo": "cifra",
+      "n": 1,
+      "label": "Ventas netas",
+      "big": "$106,061 M",
+      "delta": "-1.3% · +3.6% sin tipo de cambio",
+      "color": "oro",
+      "nota": "Millones de pesos.",
+      "voz": "Uno. Vendió 106 mil millones de pesos, 1.3 por ciento menos; sin el efecto del peso, habría crecido 3.6."
+    },
+    {
+      "tipo": "cifra",
+      "n": 2,
+      "label": "Utilidad neta mayoritaria",
+      "big": "$4,109 M",
+      "delta": "+22.1% vs. 3T25",
+      "color": "verde",
+      "nota": "Millones de pesos.",
+      "voz": "Dos. Su utilidad neta fue de 4 mil 109 millones, 22 por ciento más."
+    },
+    {
+      "tipo": "cifra",
+      "n": 3,
+      "label": "EBITDA ajustado",
+      "big": "$16,644 M",
+      "delta": "+5.5% vs. 3T25",
+      "color": "verde",
+      "nota": "Millones de pesos.",
+      "voz": "Tres. Su flujo operativo ajustado creció 5.5 por ciento."
+    },
+    {
+      "tipo": "kpis",
+      "n": 4,
+      "label": "Cuatro: por región",
+      "items": [
+        [
+          "+5.2%",
+          "ventas en\nMéxico",
+          "verde"
+        ],
+        [
+          "+1%",
+          "ventas en\nNorteamérica",
+          "verde"
+        ]
+      ],
+      "voz": "Cuatro. Por región, México vendió 5.2 por ciento más, y Norteamérica, uno por ciento.",
+      "nota": "Norteamérica: sin efecto del tipo de cambio."
+    },
+    {
+      "tipo": "fin",
+      "nombre": "Bimbo · 3T26",
+      "titular": "El peso resta ventas,\npero la utilidad sube.",
+      "cta": "Suscríbete: más acciones BMV",
+      "voz": "Son datos, no recomendación. AI Acciones México no tiene posiciones en las empresas analizadas. Suscríbete para ver más acciones de la Bolsa Mexicana."
+    }
+  ],
+  "youtube": {
+    "privacy": "public",
+    "title": "Bimbo gana 22.1% más aunque vende menos en pesos | 3T26 #Shorts",
+    "description": "Grupo Bimbo (BIMBO) en el tercer trimestre de 2026, en 4 cifras:\n• Ventas netas: 106,061 millones de pesos (-1.3%; +3.6% sin efecto del tipo de cambio).\n• Utilidad neta mayoritaria: 4,109 millones de pesos (+22.1%).\n• EBITDA (UAFIDA) ajustado: 16,644 millones de pesos (+5.5%).\n• Ventas por región: México +5.2%; Norteamérica +1% sin efecto cambiario.\n\nFuente: reporte del 3T26 de Grupo Bimbo (22 de octubre de 2026), vía Expansión y EFE (Revista EyN).\n\nFoto: camión de reparto de Bimbo en Cancún. «Bimbo Bread Vehicle.JPG», Bull-Doser (Wikipedia en inglés), dominio público, https://commons.wikimedia.org/wiki/File:Bimbo_Bread_Vehicle.JPG (recortada y oscurecida).\n\nHerramientas que usamos para seguir la Bolsa (enlace de afiliado: si te suscribes, el canal puede recibir una comisión sin costo extra para ti): https://aiacciones.es/mexico/?utm_source=youtube&utm_medium=descripcion&utm_campaign=herramientas\n\nPresenta Mateo, el presentador virtual de AI Acciones México: es una inteligencia artificial; su voz es sintética y el análisis se revisa con las fuentes oficiales.\n\nSon datos, no recomendación. AI Acciones México no tiene posiciones en las empresas analizadas. Invertir conlleva riesgo.\n\n#GrupoBimbo #Bimbo #BolsaMexicana #BMV #Shorts",
+    "tags": [
+      "Grupo Bimbo",
+      "Bimbo",
+      "BIMBOA",
+      "resultados 3T26",
+      "Bolsa Mexicana de Valores",
+      "BMV",
+      "acciones mexicanas",
+      "AI Acciones México"
+    ]
+  },
+  "redes": {
+    "facebook": "Bimbo ganó 22.1% más en el 3T26, aunque vendió menos en pesos 🍞\n\n• Ventas: $106,061 M (-1.3%; +3.6% sin tipo de cambio)\n• Utilidad neta: $4,109 M (+22.1%)\n• EBITDA ajustado: $16,644 M (+5.5%)\n• México +5.2%, Norteamérica +1%\n\nMás acciones de la Bolsa Mexicana en YouTube 👉 https://www.youtube.com/@aiaccionesmexico\n\nPresenta Mateo, presentador virtual con IA (voz sintética). Son datos, no recomendación.\nFoto: Bull-Doser, dominio público (Wikimedia Commons).\n\n#GrupoBimbo #Bimbo #BolsaMexicana #BMV",
+    "instagram": "Bimbo ganó 22.1% más en el 3T26, aunque vendió menos en pesos 🍞\n\n• Ventas: $106,061 M (-1.3%; +3.6% sin tipo de cambio)\n• Utilidad neta: $4,109 M (+22.1%)\n• EBITDA ajustado: $16,644 M (+5.5%)\n• México +5.2%, Norteamérica +1%\n\nMás acciones de la Bolsa Mexicana en YouTube: @aiaccionesmexico (enlace en el perfil)\n\nPresenta Mateo, presentador virtual con IA (voz sintética). Son datos, no recomendación.\nFoto: Bull-Doser, dominio público (Wikimedia Commons).\n\n#GrupoBimbo #Bimbo #BolsaMexicana #BMV #Inversiones",
+    "threads": "Bimbo ganó 22.1% más en el 3T26, aunque vendió menos en pesos 🍞\n\n• Ventas: $106,061 M (-1.3%)\n• Utilidad neta: $4,109 M (+22.1%)\n• EBITDA ajustado: $16,644 M (+5.5%)\n• México +5.2%, Norteamérica +1%\n\nMás acciones de la BMV en YouTube: @aiaccionesmexico\n\nPresenta Mateo, presentador con IA (voz sintética). Son datos, no recomendación. Foto: Bull-Doser, dominio público."
+  },
+  "verificacion": {
+    "fuentes": [
+      "https://expansion.mx/empresas/2026/10/22/bimbo-utilidad-tercer-trimestre-mexico-ventas",
+      "https://www.revistaeyn.com/empresasymanagement/beneficios-netos-de-grupo-bimbo-aumentan-un-221-en-tercer-trimestre-DE32417532"
+    ],
+    "fuera": [
+      "UAFIDA México 9,152 mdp +15.2% (solo Expansión)",
+      "Latinoamérica +15.2% y Europa/África/Asia +2.1% (solo EFE)"
+    ]
+  }
+}
