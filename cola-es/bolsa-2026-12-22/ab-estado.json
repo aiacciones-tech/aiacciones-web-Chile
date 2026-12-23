@@ -1,0 +1,29 @@
+{
+ "slug": "bolsa-2026-12-22",
+ "videoId": "tTkPOAmC5gY",
+ "que": "ambos",
+ "variantes": {
+  "A": {
+   "estilo": "fecha",
+   "titulo": "IBEX 35 hoy (22-dic-2026): +0,84%; cuarta subida y vuelve a los 19.300 | Técnico y fundamental"
+  },
+  "B": {
+   "estilo": "gancho",
+   "titulo": "IBEX 35 hoy +0,84%: cuarta subida seguida y vuelve sobre la media de 50 | Bolsa (22-dic-2026)"
+  }
+ },
+ "orden": "BA",
+ "inicio": "2026-12-22",
+ "mostrada": "B",
+ "cambios": [
+  {
+   "variante": "A",
+   "utc": "2026-12-22T17:24:06+00:00"
+  },
+  {
+   "variante": "B",
+   "utc": "2026-12-23T15:45:01+00:00"
+  }
+ ],
+ "dias": []
+}
