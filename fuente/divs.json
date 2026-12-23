@@ -200,13 +200,13 @@
 {
 "n": "AFP Habitat",
 "t": "HABITAT",
-"monto": "Ref. $20 (ene-2026)",
+"monto": "$20,00",
 "tipo": "Provisorio",
-"limite": "Por anunciar",
-"pago": "Enero 2027",
-"st": "E",
-"nota": "",
-"sort": "2027-01-09"
+"limite": "7 ene 2027",
+"pago": "13 ene 2027",
+"st": "C",
+"nota": "Monto confirmado en hecho esencial del 22-dic-2026.",
+"sort": "2027-01-13"
 },
 {
 "n": "Enel Generación Chile",
