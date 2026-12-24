@@ -310,5 +310,21 @@
   "licencia": "CC BY-SA 4.0",
   "pagina": "https://commons.wikimedia.org/wiki/File:Mountain_Pass_Rare_Earth_Mine_%26_Processing_Facility.jpg",
   "y": 0.55
+ },
+ "TPR": {
+  "archivo": "img/tpr.jpg",
+  "titulo": "File:Coach Store (16342138617).jpg",
+  "autor": "Mike Mozart from Funny YouTube, USA",
+  "licencia": "CC BY 2.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Coach_Store_(16342138617).jpg",
+  "y": 0.5
+ },
+ "COIN": {
+  "archivo": "img/coin.jpg",
+  "titulo": "File:Coinbase.png",
+  "autor": "Jami Fodx",
+  "licencia": "Public domain",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Coinbase.png",
+  "y": 0.5
  }
 }
