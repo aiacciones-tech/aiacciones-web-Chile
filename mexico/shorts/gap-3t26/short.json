@@ -1,0 +1,117 @@
+{
+  "empresa": "GAP",
+  "periodo": "3T26",
+  "foto": "GAP",
+  "out": "short.mp4",
+  "voz": "es-MX-JorgeNeural",
+  "rate": "+5%",
+  "fuente": "Fuente: reporte 3T26 de GAP (19-oct-2026),\nvía Reforma (Plano Informativo) y The Rio Times. Cifras en pesos.",
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "kicker": "Bolsa Mexicana · GAP",
+      "big": "+37%",
+      "color": "verde",
+      "big_label": "ingresos no aeronáuticos",
+      "titulo": "Menos pasajeros\nen sus aeropuertos…",
+      "pregunta": "¿De dónde sale el dinero?",
+      "voz": "Más 37 por ciento. Así crecieron los ingresos de GAP que no vienen de los vuelos. ¿De dónde sale? Soy Mateo, presentador con IA, y te lo explico."
+    },
+    {
+      "tipo": "cifra",
+      "n": 1,
+      "label": "Pasajeros",
+      "big": "15.44 M",
+      "delta": "-1.4% vs. 3T25",
+      "color": "rojo",
+      "nota": "Julio a septiembre de 2026.",
+      "voz": "Uno. Por sus aeropuertos pasaron 15.4 millones de personas, 1.4 por ciento menos."
+    },
+    {
+      "tipo": "kpis",
+      "n": 2,
+      "label": "Dos: de dónde vienen los ingresos",
+      "items": [
+        [
+          "+2.6%",
+          "ingresos\naeronáuticos",
+          "oro"
+        ],
+        [
+          "+37%",
+          "ingresos no\naeronáuticos",
+          "verde"
+        ]
+      ],
+      "voz": "Dos. Lo que cobra por los vuelos subió apenas 2.6 por ciento; lo que no viene de los vuelos, 37 por ciento."
+    },
+    {
+      "tipo": "cifra",
+      "n": 3,
+      "label": "Ingresos totales",
+      "big": "$11,668 M",
+      "delta": "+21.8% vs. 3T25",
+      "color": "verde",
+      "nota": "Millones de pesos. Incluye ingresos por construcción.",
+      "voz": "Tres. Sus ingresos totales llegaron a 11 mil 668 millones de pesos, casi 22 por ciento más."
+    },
+    {
+      "tipo": "cifra",
+      "n": 4,
+      "label": "Utilidad neta",
+      "big": "$2,914 M",
+      "delta": "+8.1% vs. 3T25",
+      "color": "verde",
+      "barras": [
+        [
+          "3T25",
+          2696
+        ],
+        [
+          "3T26",
+          2914
+        ]
+      ],
+      "fmt": "{:,.0f}",
+      "nota": "Millones de pesos.",
+      "voz": "Cuatro. Y su utilidad neta subió 8.1 por ciento, a 2 mil 914 millones."
+    },
+    {
+      "tipo": "fin",
+      "nombre": "GAP · 3T26",
+      "titular": "Menos pasajeros,\npero más utilidad.",
+      "cta": "Suscríbete: más acciones BMV",
+      "voz": "Son datos, no recomendación. AI Acciones México no tiene posiciones en las empresas analizadas. Suscríbete para ver más acciones de la Bolsa Mexicana."
+    }
+  ],
+  "youtube": {
+    "privacy": "public",
+    "title": "GAP: menos pasajeros, pero sus ingresos sin vuelos suben 37% | 3T26 #Shorts",
+    "description": "Grupo Aeroportuario del Pacífico (GAP) en el tercer trimestre de 2026, en 4 cifras:\n• Pasajeros: 15.44 millones (-1.4%).\n• Ingresos aeronáuticos +2.6%; ingresos no aeronáuticos +37%.\n• Ingresos totales: 11,668 millones de pesos (+21.8%; incluyen ingresos por construcción).\n• Utilidad neta: 2,914 millones de pesos (+8.1%; 2,696 millones en el 3T25).\n\nFuente: reporte del 3T26 de GAP (19 de octubre de 2026), vía Reforma (Plano Informativo) y The Rio Times.\n\nFoto: entrada del Aeropuerto Internacional de Los Cabos, operado por GAP. «Aeropuerto Internacional de Los Cabos (main entrance) 2024.jpg», Alexis Doine, CC0, https://commons.wikimedia.org/wiki/File:Aeropuerto_Internacional_de_Los_Cabos_(main_entrance)_2024.jpg (recortada y oscurecida).\n\nHerramientas que usamos para seguir la Bolsa (enlace de afiliado: si te suscribes, el canal puede recibir una comisión sin costo extra para ti): https://aiacciones.es/mexico/?utm_source=youtube&utm_medium=descripcion&utm_campaign=herramientas\n\nPresenta Mateo, el presentador virtual de AI Acciones México: es una inteligencia artificial; su voz es sintética y el análisis se revisa con las fuentes oficiales.\n\nSon datos, no recomendación. AI Acciones México no tiene posiciones en las empresas analizadas. Invertir conlleva riesgo.\n\n#GAP #Aeropuertos #BolsaMexicana #BMV #Shorts",
+    "tags": [
+      "GAP",
+      "GAPB",
+      "Grupo Aeroportuario del Pacífico",
+      "aeropuertos",
+      "resultados 3T26",
+      "Bolsa Mexicana de Valores",
+      "BMV",
+      "AI Acciones México"
+    ]
+  },
+  "redes": {
+    "facebook": "GAP tuvo menos pasajeros… pero sus ingresos que no vienen de los vuelos subieron 37% ✈️\n\n• Pasajeros: 15.44 M (-1.4%)\n• Ingresos aeronáuticos +2.6%, no aeronáuticos +37%\n• Ingresos totales: $11,668 M (+21.8%)\n• Utilidad neta: $2,914 M (+8.1%)\n\nMás acciones de la Bolsa Mexicana en YouTube 👉 https://www.youtube.com/@aiaccionesmexico\n\nPresenta Mateo, presentador virtual con IA (voz sintética). Son datos, no recomendación.\nFoto: Alexis Doine, CC0 (Wikimedia Commons).\n\n#GAP #Aeropuertos #BolsaMexicana #BMV",
+    "instagram": "GAP tuvo menos pasajeros… pero sus ingresos que no vienen de los vuelos subieron 37% ✈️\n\n• Pasajeros: 15.44 M (-1.4%)\n• Ingresos aeronáuticos +2.6%, no aeronáuticos +37%\n• Ingresos totales: $11,668 M (+21.8%)\n• Utilidad neta: $2,914 M (+8.1%)\n\nMás acciones de la Bolsa Mexicana en YouTube: @aiaccionesmexico (enlace en el perfil)\n\nPresenta Mateo, presentador virtual con IA (voz sintética). Son datos, no recomendación.\nFoto: Alexis Doine, CC0 (Wikimedia Commons).\n\n#GAP #Aeropuertos #BolsaMexicana #BMV #Inversiones",
+    "threads": "GAP tuvo menos pasajeros… pero sus ingresos sin vuelos subieron 37% ✈️\n\n• Pasajeros: 15.44 M (-1.4%)\n• Aeronáuticos +2.6%, no aeronáuticos +37%\n• Ingresos totales: $11,668 M (+21.8%)\n• Utilidad neta: $2,914 M (+8.1%)\n\nMás acciones de la BMV en YouTube: @aiaccionesmexico\n\nPresenta Mateo, presentador con IA (voz sintética). Son datos, no recomendación. Foto: Alexis Doine, CC0."
+  },
+  "verificacion": {
+    "fuentes": [
+      "https://planoinformativo.com/1177072/aumenta-gap-sus-ganancias-pese-a-caida-de-pasajeros-",
+      "https://www.riotimesonline.com/grupo-aeroportuario-del-pacifico-q3-earnings-2026/"
+    ],
+    "fuera": [
+      "EBITDA 6.06 mil M +19.2% y margen 67.8% (solo Rio Times)",
+      "Montos de ingresos aeronáuticos/no aeronáuticos (solo Rio Times)"
+    ]
+  }
+}
