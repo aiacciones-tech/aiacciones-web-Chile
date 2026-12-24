@@ -1,0 +1,118 @@
+{
+  "empresa": "UniCredit",
+  "periodo": "Q3 2026",
+  "foto": "UCG",
+  "out": "short.mp4",
+  "voz": "it-IT-DiegoNeural",
+  "rate": "+5%",
+  "fuente": "Fonte: risultati del 3° trimestre 2026 di UniCredit (9 nov 2026),\nvia Forbes Italia, FinanzaOnline e La Notizia. Cifre in euro.",
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "kicker": "Piazza Affari · FTSE MIB · UCG",
+      "big": "+24%",
+      "color": "verde",
+      "big_label": "utile netto Q3 2026 vs. Q3 2025",
+      "titulo": "UniCredit: 3,3 miliardi\nin tre mesi",
+      "pregunta": "Da dove arrivano?",
+      "voz": "Più ventiquattro per cento: l'utile di UniCredit in un solo trimestre. Da dove arriva? Sono Luca, presentatore con IA di AI Azioni Italia."
+    },
+    {
+      "tipo": "cifra",
+      "n": 1,
+      "label": "Ricavi del trimestre",
+      "big": "6,9 mld €",
+      "delta": "+12% vs. Q3 2025",
+      "color": "verde",
+      "nota": "Luglio-settembre 2026.",
+      "voz": "Uno. I ricavi salgono a sei virgola nove miliardi, il dodici per cento in più."
+    },
+    {
+      "tipo": "kpis",
+      "n": 2,
+      "label": "Due: costi sotto controllo",
+      "items": [
+        [
+          "-1%",
+          "costi\noperativi",
+          "verde"
+        ],
+        [
+          "32,8%",
+          "cost/income\n(costi su ricavi)",
+          "azzurro"
+        ]
+      ],
+      "voz": "Due. I costi scendono dell'uno per cento: per ogni cento euro di ricavi ne spende meno di trentatré."
+    },
+    {
+      "tipo": "cifra",
+      "n": 3,
+      "label": "Acconto sul dividendo",
+      "big": "4,5 mld €",
+      "delta": "circa 3 € per azione",
+      "color": "verde",
+      "nota": "Più che raddoppiato. Pagato il 25 novembre 2026.",
+      "voz": "Tre. Agli azionisti un acconto sul dividendo di quattro virgola cinque miliardi, più del doppio."
+    },
+    {
+      "tipo": "cifra",
+      "n": 4,
+      "label": "Utile netto atteso nel 2026",
+      "big": "> 11,5 mld €",
+      "delta": "prima delle poste straordinarie",
+      "color": "azzurro",
+      "nota": "Nei primi nove mesi: 9,4 mld € (+7%).",
+      "voz": "Quattro. Dopo nove virgola quattro miliardi in nove mesi, UniCredit punta a oltre undici virgola cinque nel duemilaventisei."
+    },
+    {
+      "tipo": "fin",
+      "nombre": "UniCredit · Q3 2026",
+      "titular": "Più ricavi, meno costi\ne un acconto raddoppiato.",
+      "cta": "Iscriviti: altre azioni del FTSE MIB",
+      "voz": "Sono dati, non una raccomandazione. AI Azioni Italia non ha posizioni nelle società analizzate. Iscriviti per altre azioni di Piazza Affari."
+    }
+  ],
+  "youtube": {
+    "privacy": "public",
+    "title": "UniCredit: utile +24% a 3,3 miliardi in un trimestre, in 4 cifre #Shorts",
+    "description": "UniCredit (UCG) nel terzo trimestre 2026, in 4 cifre:\n• Utile netto: 3,3 miliardi di euro, +24% sul terzo trimestre 2025.\n• Ricavi: 6,9 miliardi (+12%).\n• Costi operativi: -1%; cost/income al 32,8%.\n• Acconto sul dividendo: 4,5 miliardi, più che raddoppiato, circa 3 euro per azione, pagato il 25 novembre 2026.\nNei primi nove mesi l'utile netto è di 9,4 miliardi (+7%). Previsione 2026: utile oltre 11,5 miliardi di euro prima delle poste straordinarie.\n\nFonti: comunicato sui risultati del terzo trimestre 2026 di UniCredit (9 novembre 2026), via Forbes Italia, FinanzaOnline e La Notizia.\n\nFoto: Torre UniCredit a Milano. «TorreUnicreditdalGiardinoMalgeri.jpg», Marty5550, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:TorreUnicreditdalGiardinoMalgeri.jpg (ritagliata e scurita).\n\nPresenta Luca, il presentatore virtuale di AI Azioni Italia: è un'intelligenza artificiale, la sua voce è sintetica e i dati sono verificati su almeno due fonti.\n\nContenuto a scopo informativo ed educativo. Non costituisce consulenza finanziaria né sollecitazione all'investimento. Sono dati, non una raccomandazione. AI Azioni Italia non ha posizioni nelle società analizzate. Investire comporta rischi.\n\n#UniCredit #PiazzaAffari #FTSEMIB #BorsaItaliana #Shorts",
+    "tags": [
+      "UniCredit",
+      "UCG",
+      "UniCredit risultati",
+      "banche italiane",
+      "dividendi",
+      "Piazza Affari",
+      "FTSE MIB",
+      "Borsa Italiana",
+      "azioni italiane",
+      "AI Azioni Italia"
+    ]
+  },
+  "redes": {
+    "facebook": "UniCredit: utile +24% a 3,3 miliardi nel terzo trimestre 2026 🏦\n\n• Ricavi: 6,9 mld € (+12%)\n• Costi operativi: -1%\n• Cost/income: 32,8%\n• Acconto sul dividendo: 4,5 mld €, circa 3 € per azione\n• Utile 2026 atteso oltre 11,5 mld € (prima delle poste straordinarie)\n\nAltre azioni di Piazza Affari su YouTube 👉 https://www.youtube.com/@aiazioniitalia\n\nPresenta Luca, presentatore virtuale con IA (voce sintetica). Sono dati, non una raccomandazione.\nFoto: Marty5550, CC BY-SA 4.0 (Wikimedia Commons).\n\n#UniCredit #PiazzaAffari #FTSEMIB #BorsaItaliana",
+    "instagram": "UniCredit: utile +24% a 3,3 miliardi nel terzo trimestre 2026 🏦\n\n• Ricavi: 6,9 mld € (+12%)\n• Costi operativi: -1%\n• Cost/income: 32,8%\n• Acconto sul dividendo: 4,5 mld €, circa 3 € per azione\n• Utile 2026 atteso oltre 11,5 mld € (prima delle poste straordinarie)\n\nAltre azioni di Piazza Affari su YouTube: @aiazioniitalia (link in bio)\n\nPresenta Luca, presentatore virtuale con IA (voce sintetica). Sono dati, non una raccomandazione.\nFoto: Marty5550, CC BY-SA 4.0 (Wikimedia Commons).\n\n#UniCredit #PiazzaAffari #FTSEMIB #BorsaItaliana #Investimenti",
+    "threads": "UniCredit: utile +24% a 3,3 miliardi nel terzo trimestre 2026 🏦\n\n• Ricavi: 6,9 mld € (+12%)\n• Costi: -1%\n• Acconto sul dividendo: 4,5 mld €\n\nAltre azioni di Piazza Affari su YouTube: @aiazioniitalia\n\nPresenta Luca, presentatore con IA (voce sintetica). Sono dati, non una raccomandazione. Foto: Marty5550, CC BY-SA 4.0."
+  },
+  "verificacion": {
+    "fuentes": [
+      "https://forbes.it/2026/11/09/unicredit-trimestrale-record-terzo-trimestre-utili-orcel-commerzbank",
+      "https://www.finanzaonline.com/?p=787205",
+      "https://www.lanotiziagiornale.it/unicredit-macina-nuovi-record-utili-da-33-miliardi-in-soli-tre-mesi/"
+    ],
+    "cifras": {
+      "utile Q3 3,3 mld +24%": "Forbes, FinanzaOnline, La Notizia",
+      "ricavi 6,9 mld +12%": "FinanzaOnline, La Notizia (Forbes: +11,8%)",
+      "costi -1%": "FinanzaOnline (Forbes: -1,3%)",
+      "cost/income 32,8%": "Forbes, FinanzaOnline",
+      "acconto 4,5 mld, ~3 €/azione, 25 nov": "Forbes (3,0034 €), FinanzaOnline (3 €); La Notizia (4,5 mld, 25 nov)",
+      "utile 9M 9,4 mld +7%": "Forbes, FinanzaOnline",
+      "guidance >11,5 mld prima delle poste straordinarie": "Forbes, FinanzaOnline, La Notizia"
+    },
+    "fuera": [
+      "CET1 15%: solo FinanzaOnline",
+      "RoTE 25,5%: solo FinanzaOnline"
+    ]
+  }
+}

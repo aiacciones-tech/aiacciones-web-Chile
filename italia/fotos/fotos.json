@@ -16,5 +16,14 @@
   "pagina": "https://commons.wikimedia.org/wiki/File:Torino_-_Grattacielo_Intesa_Sanpaolo.jpg",
   "descripcion": "Grattacielo Intesa Sanpaolo, Torino (Renzo Piano)",
   "y": 0.45
+ },
+ "UCG": {
+  "archivo": "img/ucg.jpg",
+  "titulo": "File:TorreUnicreditdalGiardinoMalgeri.jpg",
+  "autor": "Marty5550",
+  "licencia": "CC BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:TorreUnicreditdalGiardinoMalgeri.jpg",
+  "descripcion": "Torre UniCredit, Milano (Porta Nuova)",
+  "y": 0.3
  }
 }
