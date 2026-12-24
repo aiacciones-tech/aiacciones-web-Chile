@@ -1,0 +1,32 @@
+{
+ "CDNS": {
+  "titulo": "File:Cadence Logo at night.jpg",
+  "licencia": "Public domain",
+  "libre": true,
+  "autor": "",
+  "ancho": 1644,
+  "alto": 1224,
+  "pagina": "https://commons.wikimedia.org/wiki/File:Cadence_Logo_at_night.jpg",
+  "desc": "Cadence Design Systems corporate logo in front of Building 1 on the San Jose campus at night"
+ },
+ "MRVL": {
+  "titulo": "File:Marvell Technology office in Santa Clara.jpg",
+  "licencia": "CC BY 4.0",
+  "libre": true,
+  "autor": "Jason Zhang",
+  "ancho": 5616,
+  "alto": 3744,
+  "pagina": "https://commons.wikimedia.org/wiki/File:Marvell_Technology_office_in_Santa_Clara.jpg",
+  "desc": "The global headquarters of Marvell Technology in Santa Clara, California. This photograph was taken from the San Tomas Aquino Creek Trail."
+ },
+ "GILD": {
+  "titulo": "File:Gilead Sciences headquarters (Foster City, CA) - 2.jpg",
+  "licencia": "CC BY-SA 4.0",
+  "libre": true,
+  "autor": "Suiren2022",
+  "ancho": 4032,
+  "alto": 3024,
+  "pagina": "https://commons.wikimedia.org/wiki/File:Gilead_Sciences_headquarters_(Foster_City,_CA)_-_2.jpg",
+  "desc": "Gilead Sciences headquarters at Foster City, CA"
+ }
+}
