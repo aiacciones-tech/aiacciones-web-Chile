@@ -125,7 +125,7 @@ def s_fact(t):
     ax=f.add_axes([0.20,0.13,0.30,0.60]); clean(ax); e=ease(t)
     y=np.arange(len(L))[::-1]; v=[x[1] for x in L]; lim=max(abs(min(v)),abs(max(v)))*1.6
     ax.barh(y,[x*e for x in v],color=[(ACC2 if n=="IBEX 35" else (ACC if x>0 else NEG)) for n,x in L],height=0.6)
-    ax.set_yticks(y,[n for n,_ in L]); ax.tick_params(colors=FG,labelsize=20); ax.set_xticks([]); ax.set_xlim(-lim if min(v)<0 else -lim*0.35,lim*0.6 if max(v)>0 else lim*0.35); ax.axvline(0,color=DIM,lw=1.5)
+    ax.set_yticks(y,[n for n,_ in L]); ax.tick_params(colors=FG,labelsize=20); ax.set_xticks([]); ax.set_xlim(min(-lim*0.35,min(v)*1.6),max(lim*0.35,max(v)*1.6)); ax.axvline(0,color=DIM,lw=1.5)
     if t>=0.6:
         for yy,x in zip(y,v): ax.text(x*e+(lim*0.02 if x>0 else -lim*0.02),yy,pc(x),va="center",ha="left" if x>0 else "right",color=FG,fontsize=19,weight="bold")
     f.text(0.06,0.745,F.get("bolsas_titulo","Bolsas en la sesión"),color=MUTED,fontsize=20)
