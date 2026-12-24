@@ -1,6 +1,26 @@
 {
- "actualizado": "2026-12-23T01:44Z",
+ "actualizado": "2026-12-24T01:53Z",
  "items": [
+  {
+   "num": "2026120797573",
+   "id": "provida",
+   "ent": "ADMINISTRADORA DE FONDOS DE PENSIONES PROVIDA S.A.",
+   "fecha": "2026-12-23 17:54",
+   "materias": [
+    "Reparto de utilidades (pago de dividendos)"
+   ],
+   "url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=fd78881c38602545b5a5b35cbb5836b7VFdwQmVVNXFSWGxOUkdNMVRucFZNMDEzUFQwPQ==&secuencia=-1&t=1798077181"
+  },
+  {
+   "num": "2026120796774",
+   "id": "andina-a",
+   "ent": "EMBOTELLADORA ANDINA S.A.",
+   "fecha": "2026-12-23 11:43",
+   "materias": [
+    "Reparto de utilidades (pago de dividendos)"
+   ],
+   "url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=88f127814ab973b2481d30d846e15c31VFdwQmVVNXFSWGxOUkdNMVRtcGpNMDVCUFQwPQ==&secuencia=-1&t=1798077181"
+  },
   {
    "num": "2026120795066",
    "id": "habitat",
@@ -9,7 +29,7 @@
    "materias": [
     "Reparto de utilidades (pago de dividendos)"
    ],
-   "url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=c027e5afbd79195ef6a0bc3000bb127fVFdwQmVVNXFSWGxOUkdNMVRsUkJNazVuUFQwPQ==&secuencia=-1&t=1797990241"
+   "url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=c027e5afbd79195ef6a0bc3000bb127fVFdwQmVVNXFSWGxOUkdNMVRsUkJNazVuUFQwPQ==&secuencia=-1&t=1798077181"
   },
   {
    "num": "2026120784317",
@@ -19,7 +39,7 @@
    "materias": [
     "Otros"
    ],
-   "url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=bf87a3e4eabdfb2838d2677da9863bdaVFdwQmVVNXFSWGxOUkdNMFRrUk5lRTUzUFQwPQ==&secuencia=-1&t=1797990241"
+   "url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=bf87a3e4eabdfb2838d2677da9863bdaVFdwQmVVNXFSWGxOUkdNMFRrUk5lRTUzUFQwPQ==&secuencia=-1&t=1798077181"
   },
   {
    "num": "2026120779310",
@@ -29,7 +49,7 @@
    "materias": [
     "Otros"
    ],
-   "url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=4f6d4d8cfe870647ffff64c9c25ee6caVFdwQmVVNXFSWGxOUkdNelQxUk5lRTFCUFQwPQ==&secuencia=-1&t=1797990241"
+   "url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=4f6d4d8cfe870647ffff64c9c25ee6caVFdwQmVVNXFSWGxOUkdNelQxUk5lRTFCUFQwPQ==&secuencia=-1&t=1798077181"
   },
   {
    "num": "2026120776364",

@@ -1,6 +1,54 @@
 {
- "actualizado": "2026-12-23T12:01Z",
+ "actualizado": "2026-12-23T19:08Z",
  "items": [
+  {
+   "id": "82036b3b-43a0-4c3c-aa79-7b7390d74583",
+   "tipo": "OIR",
+   "fecha": "2026-12-23 17:55",
+   "entidad": "TECNICAS REUNIDAS, S.A.",
+   "nif": "A",
+   "categoria": "Sobre Gobierno corporativo",
+   "titulo": "Toma de razón de la reelección de consejeros y de los cambios en la composición de las comisiones del Consejo.",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b82036b3b-43a0-4c3c-aa79-7b7390d74583%7d",
+   "ticker": "TRE",
+   "temas": []
+  },
+  {
+   "id": "93ffb471-f1e7-43ef-8a98-9fcffe45144a",
+   "tipo": "OIR",
+   "fecha": "2026-12-23 16:48",
+   "entidad": "BANCO SANTANDER, S.A.",
+   "nif": "A39000013",
+   "categoria": "Otra información relevante",
+   "titulo": "Banco Santander informa de la exención de publicación de folleto en relación con las acciones ordinarias de nueva emisión en el contexto de las ofertas de canje en Brasil y Estados Unidos sobre valores de Santander Brasil",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b93ffb471-f1e7-43ef-8a98-9fcffe45144a%7d",
+   "ticker": "SAN",
+   "temas": []
+  },
+  {
+   "id": "d0d5fe78-b4a6-4a18-b552-8e872d2e6e20",
+   "tipo": "OIR",
+   "fecha": "2026-12-23 16:20",
+   "entidad": "FLUIDRA, S.A.",
+   "nif": "A",
+   "categoria": "Programas de recompra de acciones, estabilización y autocartera",
+   "titulo": "Operaciones realizadas bajo el programa de recompra el 15 de diciembre de 2026",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7bd0d5fe78-b4a6-4a18-b552-8e872d2e6e20%7d",
+   "ticker": "FDR",
+   "temas": []
+  },
+  {
+   "id": "445950ef-a376-4a29-87df-1bd7218ceb74",
+   "tipo": "OIR",
+   "fecha": "2026-12-23 15:14",
+   "entidad": "BANCO SANTANDER, S.A.",
+   "nif": "A39000013",
+   "categoria": "Otra información relevante",
+   "titulo": "Santander lanza la oferta de canje para adquirir las acciones de Santander Brasil que aún no posee",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b445950ef-a376-4a29-87df-1bd7218ceb74%7d",
+   "ticker": "SAN",
+   "temas": []
+  },
   {
    "id": "042b369b-a3ed-43f9-ac39-e2adb6bc648b",
    "tipo": "OIR",
