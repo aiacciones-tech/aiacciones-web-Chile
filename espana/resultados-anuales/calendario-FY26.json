@@ -1,18 +1,20 @@
 {
  "periodo": "FY26",
  "titulo": "Resultados anuales 2026 (ejercicio cerrado el 31-dic-2026; Inditex, el 31-ene-2027)",
- "actualizado": "2026-12-05",
+ "actualizado": "2026-12-23",
  "nota": "Fechas confirmadas por cada empresa (CNMV, web de inversores o prensa) van en «fecha» con estado «Confirmada» y su fuente; «fecha_2025» es solo la referencia del año pasado y NUNCA se publica como fecha de este año.",
  "fuente_url_2025": "https://es.finance.yahoo.com/noticias/calendario-resultados-ejercicio-2025-empresas-055000016.html",
  "empresas": [
   {
    "empresa": "Bankinter",
    "ticker": "BKT",
-   "fecha": null,
-   "estado": "Sin fecha",
+   "fecha": "2027-01-21",
+   "estado": "Confirmada",
    "fecha_2025": "2026-01-22",
-   "nota": "El año pasado tenía fecha el 2026-01-22 para sus resultados de 2025. Aún sin fecha confirmada para los de 2026.",
-   "fuente_2025": "Estrategias de Inversión, «Calendario de resultados del ejercicio 2025 de todas las empresas del Ibex 35» (14-ene-2026, vía Yahoo Finanzas)"
+   "nota": "Confirmada por Bankinter en la CNMV el 23-dic-2026: presentará los resultados del ejercicio 2026 el 21-ene-2027.",
+   "fuente_2025": "Estrategias de Inversión, «Calendario de resultados del ejercicio 2025 de todas las empresas del Ibex 35» (14-ene-2026, vía Yahoo Finanzas)",
+   "fuente": "Bankinter, otra información relevante en la CNMV (23-dic-2026)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b042b369b-a3ed-43f9-ac39-e2adb6bc648b%7d"
   },
   {
    "empresa": "CaixaBank",

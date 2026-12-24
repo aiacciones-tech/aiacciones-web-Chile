@@ -1,0 +1,74 @@
+{
+ "cabecera": "Wall Street über Nacht · 23. Dezember 2026",
+ "out": "short-bolsa-2026-12-23-GE.mp4",
+ "fuente": "Quellen: TradingView, Yahoo Finance\n(23. Dezember 2026).",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "kicker": "Wall Street · Mittwoch",
+   "fecha": "Mi., 23. Dezember 2026",
+   "indices": [
+    [
+     "Anthropic",
+     "+10,92 %",
+     "152,91 $",
+     "teal"
+    ]
+   ],
+   "pregunta": "Comeback nach zwei Verlusttagen",
+   "voz": "Anthropic plus 10,9 Prozent an einem Tag."
+  },
+  {
+   "tipo": "cifra",
+   "n": 1,
+   "label": "Montag und Dienstag",
+   "big": "−11 %",
+   "delta": "davor (berechnet)",
+   "color": "neg",
+   "nota": "Gewinnmitnahmen nach der Rekordwoche.",
+   "voz": "Eins. Am Montag und Dienstag hatte die Aktie zusammen elf Prozent verloren."
+  },
+  {
+   "tipo": "cifra",
+   "n": 2,
+   "label": "Nächste Sperrfrist endet",
+   "big": "5. Januar",
+   "delta": "bis zu 303 Mio. Aktien",
+   "color": "gold",
+   "nota": "Altaktionäre dürfen dann verkaufen\n(Yahoo Finance).",
+   "voz": "Zwei. Am 5. Januar dürfen Altaktionäre laut Yahoo Finance bis zu 303 Millionen weitere Aktien verkaufen."
+  },
+  {
+   "tipo": "kpis",
+   "n": 3,
+   "label": "Der Tag",
+   "items": [
+    [
+     "+10,92 %",
+     "Anthropic",
+     "teal"
+    ],
+    [
+     "+4,36 %",
+     "Nvidia",
+     "teal"
+    ],
+    [
+     "+0,82 %",
+     "S&P 500",
+     "teal"
+    ]
+   ],
+   "nota": "Quelle: TradingView.",
+   "voz": "Drei. Auch Nvidia und der breite Markt erholten sich."
+  },
+  {
+   "tipo": "fin",
+   "nombre": "Wall Street auf Deutsch",
+   "titular": "Jeden Morgen:\nDer Tagesbericht",
+   "cta": "Das ganze Video auf dem Kanal",
+   "pregunta": "Nutzen Sie Claude\nim Alltag?",
+   "voz": "Nutzen Sie Claude im Alltag? Schreiben Sie es in die Kommentare. Das ganze Video finden Sie auf unserem Kanal. Keine Anlageberatung."
+  }
+ ]
+}
