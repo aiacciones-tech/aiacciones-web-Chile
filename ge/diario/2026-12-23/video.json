@@ -1,0 +1,171 @@
+{
+ "fecha": "2026-12-23",
+ "titular": "Anthropic +10,9 %, Nvidia +4,4 %, Dow wieder über 50.000",
+ "nombres": {
+  "ANT": "Anthropic",
+  "NVDA": "Nvidia",
+  "SPCX": "SpaceX",
+  "AVGO": "Broadcom",
+  "LUV": "Southwest Airlines"
+ },
+ "ticker": [
+  "S&P 500 +0,82 %, Nasdaq 100 +1,22 %, Dow +0,65 %",
+  "Anthropic +10,92 % nach zwei Verlusttagen",
+  "Nvidia +4,36 %: Bericht über SpaceX-Großauftrag",
+  "Trump warnt vor Handelskrieg durch Chip-Gesetz",
+  "PCE-Kerninflation 3,4 %",
+  "Öl WTI −3,95 %"
+ ],
+ "voz": {
+  "s_gancho": "Anthropic plus 10,9 Prozent, Nvidia plus 4,4 Prozent, und der Dow wieder über 50.000 Punkten. Warum die Chipwerte zurück sind, in fünf Minuten.",
+  "s_title": "Willkommen zum Tagesbericht von Wall Street auf Deutsch, Sitzung vom Mittwoch, 23. Dezember. Das Fazit: Zweifel von Präsident Trump am Chip-Gesetz und ein fallender Ölpreis brachten die Käufer zurück, trotz hoher Inflation.",
+  "s_indices": "Der S&P 500 stieg um 0,82 Prozent auf 7.378,44 Punkte, der Nasdaq 100 um 1,22 Prozent. Der Dow Jones gewann 0,65 Prozent und schloss laut The Company Chronicle erstmals seit dem 9. Dezember wieder über 50.000 Punkten. Im S&P 500 standen 406 Gewinnern nur 92 Verlierer gegenüber.",
+  "s_grandes": "Nvidia stieg um 4,4 Prozent, SpaceX um 3 Prozent, Broadcom um 2,8 Prozent. Im Dow trugen Caterpillar, Amgen und Nvidia zusammen rund 148 Punkte bei, berechnet.",
+  "s_news": "Was bewegte den Markt? Laut Eurasia Business News sagte Trump dem Wall Street Journal, das Chip-Gesetz gegen China könne wohl einen großen Handelskrieg auslösen. Er hat bis zum 1. Januar Zeit. Die Wirtschaft wuchs im dritten Quartal um 4,3 Prozent. Die PCE-Kerninflation stieg aber auf 3,4 Prozent, den höchsten Stand seit November 2023. Laut CME FedWatch erwarten Anleger zu rund 83 Prozent eine Zinserhöhung im Januar.",
+  "s_sectores": "Alle sechs Sektoren, die wir verfolgen, stiegen. Industrie führte mit plus 1,28 Prozent, knapp vor Technologie mit plus 1,26 Prozent. Am schwächsten war Energie mit plus 0,15 Prozent, wegen des fallenden Ölpreises.",
+  "s_macro": "Der Ölpreis WTI fiel um 3,95 Prozent auf 81,19 Dollar. Laut Eurasia Business News sagte Trump, ein Militärschlag gegen den Iran sei vorerst nicht geplant. Der VIX fiel um 9,6 Prozent auf 15,68. Die Rendite der 10-jährigen US-Staatsanleihe blieb bei 5,02 Prozent. Für Anleger im Euroraum: Der Euro blieb fast unverändert, der S&P 500 gewann in Euro gerechnet 0,83 Prozent, berechnet. Der DAX hatte 1,41 Prozent zugelegt.",
+  "s_tech_spx": "Charttechnik: Der S&P 500 liegt nur noch 0,13 Prozent unter seiner 200-Tage-Linie bei 7.388 Punkten und 2,1 Prozent über der 20-Tage-Linie. Der RSI steht bei 55, im neutralen Bereich.",
+  "s_esc_spx": "Positiv wäre ein Schluss über der 200-Tage-Linie bei 7.388 Punkten, die nächste Marke wäre das Hoch vom 12. November bei 7.653. Negativ wäre ein Schluss unter der 20-Tage-Linie bei 7.229. Das sind Bedingungen, keine Prognosen.",
+  "s_tech_ndx": "Der Nasdaq 100 liegt wieder 0,6 Prozent über seiner 50-Tage-Linie und 3,6 Prozent über der 20-Tage-Linie, aber 1,5 Prozent unter der 200-Tage-Linie. Der RSI steht bei 56.",
+  "s_esc_ndx": "Für den Nasdaq 100 wäre ein Schluss über dem Hoch vom 21. Dezember bei 28.039 Punkten positiv. Unter der 50-Tage-Linie bei 27.693 würde sich das Bild eintrüben.",
+  "s_agenda": "Heute ist Heiligabend: New York öffnet um 15:30 Uhr unserer Zeit und schließt schon um 19:00 Uhr. Am Freitag bleibt die Börse wegen Weihnachten geschlossen. Die nächste volle Sitzung ist am Montag.",
+  "s_fin": "Unser Fazit: Die Chipwerte erholen sich, doch Inflation und Zinsen bleiben das Risiko für 2027. Folgen Sie uns kostenlos auf Telegram, der Link steht in der Beschreibung. Keine Anlageberatung. Text, Stimme und Grafiken sind mit KI erstellt. Frohe Weihnachten und bis morgen."
+ },
+ "indices": {
+  "titulo": "S&P 500 +0,82 %, Nasdaq 100 +1,22 %, Dow +0,65 %"
+ },
+ "grandes": {
+  "titulo": "Nvidia +4,4 %, SpaceX +3,0 % · Caterpillar trägt den Dow"
+ },
+ "noticias": {
+  "titulo": "Trump zweifelt am Chip-Gesetz",
+  "fuente": "Quellen: Eurasia Business News, Yahoo Finance, investingLive, Motley Fool, The Company Chronicle (23. Dezember 2026).",
+  "items": [
+   [
+    "Chip-Gesetz",
+    "Trump: könnte großen Handelskrieg auslösen (WSJ)"
+   ],
+   [
+    "Wachstum",
+    "BIP 3. Quartal +4,3 % (3. Schätzung)"
+   ],
+   [
+    "Inflation",
+    "PCE-Kernrate 3,4 %, höchster Stand seit Nov. 2023"
+   ],
+   [
+    "Fed",
+    "Rund 83 % erwarten Zinserhöhung im Januar"
+   ]
+  ]
+ },
+ "sectores": {
+  "titulo": "Alle Sektoren im Plus · Industrie +1,3 %",
+  "items": [
+   [
+    "Vorn",
+    "Industrie +1,28 %; Technologie +1,26 %; Gesundheit +0,68 %",
+    "teal"
+   ],
+   [
+    "Hinten",
+    "Energie +0,15 %; zyklischer Konsum +0,26 %; Finanzen +0,49 %",
+    "neg"
+   ]
+  ]
+ },
+ "acciones": [
+  {
+   "ticker": "ANT",
+   "noticia": "Erholung nach zwei Verlusttagen; nächste Sperrfrist für Altaktionäre endet am 5. Januar (Yahoo Finance).",
+   "lectura": "Bester Wert im Nasdaq 100 (Yahoo Finance).",
+   "fuente": "Kurs und Volumen: TradingView. Meldung: Yahoo Finance (23. Dezember 2026). Euro berechnet.",
+   "voz": "Die erste Aktie: Anthropic. Plus 10,92 Prozent auf 152,91 Dollar, umgerechnet rund 143 Euro. Laut Yahoo Finance der beste Wert im Nasdaq 100, nach elf Prozent Minus am Montag und Dienstag. Am 5. Januar endet die nächste Sperrfrist für Altaktionäre."
+  },
+  {
+   "ticker": "NVDA",
+   "noticia": "Bericht: SpaceX kauft KI-Chips für 250 Mrd. $ (Motley Fool); weniger Sorge um das Exportverbot.",
+   "lectura": "Fast das ganze Minus vom Dienstag aufgeholt.",
+   "fuente": "Kurs und Volumen: TradingView. Meldung: Motley Fool (23. Dezember 2026).",
+   "voz": "Nvidia stieg um 4,36 Prozent auf 140,81 Dollar. Laut Motley Fool soll SpaceX KI-Chips für 250 Milliarden Dollar kaufen, die Erstquelle nennt der Bericht nicht. Mehr zu Nvidia in unserer Giganten-Folge."
+  },
+  {
+   "ticker": "SPCX",
+   "noticia": "Beide Starship-Stufen beim Testflug geborgen; Stifel und Dan Ives erhöhen Kursziele (Yahoo Finance).",
+   "lectura": "Im Tagesverlauf bis zu +6 % (Yahoo Finance).",
+   "fuente": "Kurs und Volumen: TradingView. Meldung: Yahoo Finance (23. Dezember 2026).",
+   "voz": "SpaceX gewann 3,03 Prozent. Laut Yahoo Finance hatte das Unternehmen beim Testflug am Dienstag beide Stufen des Starship geborgen."
+  },
+  {
+   "ticker": "AVGO",
+   "noticia": "Chipwerte erholen sich nach dem Ausverkauf vom Dienstag (Invezz).",
+   "lectura": "Seit Jahresbeginn rund +13 %.",
+   "fuente": "Kurs und Volumen: TradingView. Meldung: Invezz (23. Dezember 2026).",
+   "voz": "Broadcom stieg um 2,75 Prozent, im Sog der Erholung bei den Chipwerten, berichtete Invezz. Auch zu Broadcom gibt es eine Giganten-Folge auf unserem Kanal."
+  },
+  {
+   "ticker": "LUV",
+   "noticia": "Fluggesellschaften steigen dank billigerem Öl (The Company Chronicle); United +2,2 %.",
+   "lectura": "Am selben Tag: Öl WTI −3,95 %.",
+   "fuente": "Kurs und Volumen: TradingView. Meldung: The Company Chronicle (23. Dezember 2026).",
+   "voz": "Southwest Airlines gewann 3,76 Prozent. Laut The Company Chronicle profitierten die Fluggesellschaften vom fallenden Ölpreis, auch United stieg um gut 2 Prozent."
+  }
+ ],
+ "macro": {
+  "titulo": "Öl −4 % · VIX 15,68 · Rendite 5,02 %",
+  "items": {
+   "TVC:US10Y": "Rendite stabil",
+   "TVC:DXY": "Dollar fester",
+   "TVC:VIX": "Volatilität fällt",
+   "TVC:USOIL": "Ölpreis fällt",
+   "TVC:GOLD": "Gold steigt"
+  },
+  "europa": "DAX +1,41 %, Euro Stoxx 50 +1,11 % am Mittwoch: Xetra heute geschlossen (Heiligabend)."
+ },
+ "tecnico": {
+  "spx": {
+   "titulo": "0,13 % unter der 200-Tage-Linie, RSI 55",
+   "rsi_txt": "neutral",
+   "leyenda": "lower left"
+  },
+  "ndx": {
+   "titulo": "Wieder über der 50-Tage-Linie, RSI 56",
+   "rsi_txt": "neutral",
+   "leyenda": "lower left"
+  }
+ },
+ "agenda": {
+  "titulo": "Heute: verkürzter Handel",
+  "fuente": "Quellen: NYSE-Handelskalender; The Company Chronicle (23. Dezember 2026). Deutsche Zeit berechnet.",
+  "filas": [
+   [
+    "2026-12-24",
+    "Handelsbeginn New York",
+    "09:30",
+    "geplant"
+   ],
+   [
+    "2026-12-24",
+    "Verkürzter Handel (Heiligabend)",
+    "13:00",
+    "Schluss"
+   ],
+   [
+    "2026-12-25",
+    "Weihnachten: Börse geschlossen",
+    "",
+    "geschlossen"
+   ],
+   [
+    "2026-12-28",
+    "Nächste volle Sitzung",
+    "09:30",
+    "geplant"
+   ]
+  ]
+ },
+ "fin": {
+  "titular": "Anthropic +10,9 %, Nvidia +4,4 %, Dow wieder über 50.000",
+  "fuentes": "TradingView, Eurasia Business News, Yahoo Finance, investingLive, Motley Fool, The Company Chronicle, Invezz, CME FedWatch"
+ }
+}

@@ -1,0 +1,75 @@
+{
+ "cabecera": "Aktie des Tages · 23. Dezember 2026",
+ "out": "short-2-bolsa-2026-12-23-GE.mp4",
+ "fuente": "Quellen: TradingView, Motley Fool\n(23. Dezember 2026).",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "kicker": "Aktie des Tages · Wall Street",
+   "fecha": "Mi., 23. Dezember 2026",
+   "indices": [
+    [
+     "Nvidia",
+     "+4,36 %",
+     "140,81 $",
+     "teal"
+    ]
+   ],
+   "pregunta": "Großauftrag von SpaceX?",
+   "foto": "NVDA",
+   "voz": "Nvidia plus 4,4 Prozent an einem Tag."
+  },
+  {
+   "tipo": "cifra",
+   "n": 1,
+   "label": "Bericht: Chips für SpaceX",
+   "big": "250 Mrd. $",
+   "delta": "laut Motley Fool",
+   "color": "gold",
+   "nota": "Die Erstquelle nennt der Bericht nicht.",
+   "voz": "Eins. Laut Motley Fool soll SpaceX KI-Chips für 250 Milliarden Dollar kaufen."
+  },
+  {
+   "tipo": "cifra",
+   "n": 2,
+   "label": "Chip-Gesetz",
+   "big": "1. Januar",
+   "delta": "Frist für Präsident Trump",
+   "color": "blue",
+   "nota": "Trump warnte vor einem Handelskrieg\n(Eurasia Business News).",
+   "voz": "Zwei. Trump hat bis zum 1. Januar Zeit für das Chip-Gesetz und warnte vor einem Handelskrieg."
+  },
+  {
+   "tipo": "kpis",
+   "n": 3,
+   "label": "Die Aktie",
+   "items": [
+    [
+     "+4,36 %",
+     "am Mittwoch",
+     "teal"
+    ],
+    [
+     "−4,60 %",
+     "am Dienstag",
+     "neg"
+    ],
+    [
+     "140,81 $",
+     "Schlusskurs",
+     "gold"
+    ]
+   ],
+   "nota": "Quelle: TradingView.\nDas sind Daten, keine Kauf- oder Verkaufssignale.",
+   "voz": "Drei. Damit holte die Aktie fast das ganze Minus vom Dienstag auf."
+  },
+  {
+   "tipo": "fin",
+   "nombre": "Wall Street auf Deutsch",
+   "titular": "Jeden Morgen:\nDer Tagesbericht",
+   "cta": "Das ganze Video auf dem Kanal",
+   "pregunta": "Haben Sie Nvidia\nim Depot?",
+   "voz": "Haben Sie Nvidia im Depot? Schreiben Sie es in die Kommentare. Unsere Giganten-Folge zu Nvidia finden Sie auf dem Kanal. Keine Anlageberatung."
+  }
+ ]
+}
