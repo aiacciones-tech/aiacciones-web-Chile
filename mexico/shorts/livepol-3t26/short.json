@@ -1,0 +1,108 @@
+{
+  "empresa": "Liverpool",
+  "periodo": "3T26",
+  "foto": "LIVEPOL",
+  "out": "short.mp4",
+  "voz": "es-MX-JorgeNeural",
+  "rate": "+5%",
+  "fuente": "Fuente: reporte 3T26 de El Puerto de Liverpool (26-oct-2026),\nvía Modaes y El CEO.",
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "kicker": "Bolsa Mexicana · LIVEPOL",
+      "big": "-14.5%",
+      "big_fs": 200,
+      "color": "rojo",
+      "big_label": "utilidad neta vs. 3T25",
+      "titulo": "Liverpool vende más\ny gana menos…",
+      "pregunta": "¿La culpa es de Nordstrom?",
+      "voz": "Menos 14.5 por ciento. Eso cayó la utilidad de Liverpool, aunque vendió más. ¿Culpa de Nordstrom? Soy Mateo, presentador con IA, y te lo explico."
+    },
+    {
+      "tipo": "cifra",
+      "n": 1,
+      "label": "Ingresos consolidados",
+      "big": "+2.2%",
+      "delta": "vs. 3T25",
+      "color": "verde",
+      "nota": "Julio a septiembre de 2026.",
+      "voz": "Uno. Sus ingresos subieron 2.2 por ciento."
+    },
+    {
+      "tipo": "kpis",
+      "n": 2,
+      "label": "Dos: ventas en tiendas iguales",
+      "items": [
+        [
+          "+0.8%",
+          "Liverpool",
+          "oro"
+        ],
+        [
+          "-0.5%",
+          "Suburbia",
+          "rojo"
+        ]
+      ],
+      "voz": "Dos. Pero en tiendas iguales, Liverpool vendió apenas 0.8 por ciento más, y Suburbia, 0.5 por ciento menos."
+    },
+    {
+      "tipo": "cifra",
+      "n": 3,
+      "label": "EBITDA (flujo operativo)",
+      "big": "+8.5%",
+      "delta": "vs. 3T25",
+      "color": "verde",
+      "nota": "Su operación sí mejoró.",
+      "voz": "Tres. Su flujo operativo creció 8.5 por ciento: la operación mejoró."
+    },
+    {
+      "tipo": "cifra",
+      "n": 4,
+      "label": "Utilidad sin Nordstrom",
+      "big": "+5.8%",
+      "delta": "utilidad neta ajustada",
+      "color": "verde",
+      "nota": "Cifra ajustada que da la empresa.",
+      "voz": "Cuatro. Sin los ajustes contables por la compra de Nordstrom, su utilidad habría subido 5.8 por ciento."
+    },
+    {
+      "tipo": "fin",
+      "nombre": "Liverpool · 3T26",
+      "titular": "Nordstrom pesa\nen la utilidad.",
+      "cta": "Suscríbete: más acciones BMV",
+      "voz": "Son datos, no recomendación. AI Acciones México no tiene posiciones en las empresas analizadas. Suscríbete para ver más acciones de la Bolsa Mexicana."
+    }
+  ],
+  "youtube": {
+    "privacy": "public",
+    "title": "Liverpool gana 14.5% menos: ¿culpa de Nordstrom? | 3T26 #Shorts",
+    "description": "El Puerto de Liverpool (LIVEPOL) en el tercer trimestre de 2026, en 4 cifras:\n• Ingresos consolidados: +2.2%.\n• Ventas en tiendas iguales: Liverpool +0.8%; Suburbia -0.5%.\n• EBITDA: +8.5%.\n• Utilidad neta: -14.5%; sin los efectos contables de la compra de Nordstrom, la utilidad ajustada habría subido 5.8%, según la empresa.\n\nFuente: reporte del 3T26 de El Puerto de Liverpool (26 de octubre de 2026), vía Modaes y El CEO.\n\nFoto: tienda Liverpool del Centro de la Ciudad de México. «Exterior of Liverpool department store, Centro, Mexico City.jpg», Keizers, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Exterior_of_Liverpool_department_store,_Centro,_Mexico_City.jpg (recortada y oscurecida).\n\nHerramientas que usamos para seguir la Bolsa (enlace de afiliado: si te suscribes, el canal puede recibir una comisión sin costo extra para ti): https://aiacciones.es/mexico/?utm_source=youtube&utm_medium=descripcion&utm_campaign=herramientas\n\nPresenta Mateo, el presentador virtual de AI Acciones México: es una inteligencia artificial; su voz es sintética y el análisis se revisa con las fuentes oficiales.\n\nSon datos, no recomendación. AI Acciones México no tiene posiciones en las empresas analizadas. Invertir conlleva riesgo.\n\n#Liverpool #LIVEPOL #Nordstrom #BolsaMexicana #BMV #Shorts",
+    "tags": [
+      "Liverpool",
+      "El Puerto de Liverpool",
+      "LIVEPOL",
+      "Suburbia",
+      "Nordstrom",
+      "resultados 3T26",
+      "Bolsa Mexicana de Valores",
+      "BMV",
+      "AI Acciones México"
+    ]
+  },
+  "redes": {
+    "facebook": "Liverpool ganó 14.5% menos en el 3T26… ¿culpa de Nordstrom? 🛍️\n\n• Ingresos: +2.2%\n• Tiendas iguales: Liverpool +0.8%, Suburbia -0.5%\n• EBITDA: +8.5%\n• Utilidad neta: -14.5% (sin los efectos contables de Nordstrom, +5.8%)\n\nMás acciones de la Bolsa Mexicana en YouTube 👉 https://www.youtube.com/@aiaccionesmexico\n\nPresenta Mateo, presentador virtual con IA (voz sintética). Son datos, no recomendación.\nFoto: Keizers, CC BY-SA 4.0 (Wikimedia Commons).\n\n#Liverpool #LIVEPOL #BolsaMexicana #BMV",
+    "instagram": "Liverpool ganó 14.5% menos en el 3T26… ¿culpa de Nordstrom? 🛍️\n\n• Ingresos: +2.2%\n• Tiendas iguales: Liverpool +0.8%, Suburbia -0.5%\n• EBITDA: +8.5%\n• Utilidad neta: -14.5% (sin los efectos contables de Nordstrom, +5.8%)\n\nMás acciones de la Bolsa Mexicana en YouTube: @aiaccionesmexico (enlace en el perfil)\n\nPresenta Mateo, presentador virtual con IA (voz sintética). Son datos, no recomendación.\nFoto: Keizers, CC BY-SA 4.0 (Wikimedia Commons).\n\n#Liverpool #LIVEPOL #Suburbia #BolsaMexicana #BMV",
+    "threads": "Liverpool ganó 14.5% menos en el 3T26… ¿culpa de Nordstrom? 🛍️\n\n• Ingresos: +2.2%\n• Tiendas iguales: Liverpool +0.8%, Suburbia -0.5%\n• EBITDA: +8.5%\n• Utilidad: -14.5% (sin Nordstrom, +5.8%)\n\nMás acciones de la BMV en YouTube: @aiaccionesmexico\n\nPresenta Mateo, presentador con IA (voz sintética). Son datos, no recomendación. Foto: Keizers, CC BY-SA 4.0."
+  },
+  "verificacion": {
+    "fuentes": [
+      "https://www.modaes.com/empresas/liverpool-encoge-un-145-su-beneficio-por-nordstrom-pese-a-elevar-ingresos-un-22",
+      "https://elceo.com/negocios/liverpool-resiente-consumo-cauteloso-prioriza-margenes-sobre-descuentos-ganancias-caen/"
+    ],
+    "fuera": [
+      "Montos (ingresos 49,115 mdp, utilidad 3,382 mdp, EBITDA 6,929 mdp, margen 14.1%): solo Modaes",
+      "Cartera vencida 5.2%: no confirmada"
+    ]
+  }
+}

@@ -91,5 +91,14 @@
   "pagina": "https://commons.wikimedia.org/wiki/File:Aeropuerto_Internacional_de_Los_Cabos_(main_entrance)_2024.jpg",
   "y": 0.5,
   "nota": "Recorte: entrada del aeropuerto de Los Cabos (GAP)"
+ },
+ "LIVEPOL": {
+  "archivo": "img/livepol.jpg",
+  "titulo": "File:Exterior of Liverpool department store, Centro, Mexico City.jpg",
+  "autor": "Keizers",
+  "licencia": "CC BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Exterior_of_Liverpool_department_store,_Centro,_Mexico_City.jpg",
+  "y": 0.3,
+  "nota": "Recorte: tienda Liverpool del Centro, CDMX"
  }
 }
