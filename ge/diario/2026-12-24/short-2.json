@@ -1,0 +1,74 @@
+{
+ "cabecera": "Aktie des Tages · 24. Dezember 2026",
+ "out": "short-2-bolsa-2026-12-24-GE.mp4",
+ "fuente": "Quellen: TradingView, Yahoo Finance\n(24. Dezember 2026).",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "kicker": "Aktie des Tages · Wall Street",
+   "fecha": "Do., 24. Dezember 2026",
+   "indices": [
+    [
+     "Coinbase",
+     "+3,55 %",
+     "101,72 $",
+     "teal"
+    ]
+   ],
+   "pregunta": "Bitcoin zieht an",
+   "voz": "Coinbase plus 3,6 Prozent an einem Tag."
+  },
+  {
+   "tipo": "cifra",
+   "n": 1,
+   "label": "Bitcoin",
+   "big": "+4,6 %",
+   "delta": "auf 49.187 $",
+   "color": "teal",
+   "nota": "Quelle: TradingView (Bitstamp).",
+   "voz": "Eins. Bitcoin stieg um 4,6 Prozent auf gut 49.000 Dollar."
+  },
+  {
+   "tipo": "cifra",
+   "n": 2,
+   "label": "Seit Jahresbeginn",
+   "big": "−56 %",
+   "delta": "Coinbase (berechnet)",
+   "color": "neg",
+   "nota": "Trotz des Anstiegs ein schwaches Jahr.",
+   "voz": "Zwei. Seit Jahresbeginn liegt Coinbase trotzdem rund 56 Prozent im Minus."
+  },
+  {
+   "tipo": "kpis",
+   "n": 3,
+   "label": "Der Tag",
+   "items": [
+    [
+     "+3,55 %",
+     "Coinbase",
+     "teal"
+    ],
+    [
+     "+4,62 %",
+     "Bitcoin",
+     "teal"
+    ],
+    [
+     "+0,71 %",
+     "S&P 500",
+     "teal"
+    ]
+   ],
+   "nota": "Quelle: TradingView.\nDas sind Daten, keine Kauf- oder Verkaufssignale.",
+   "voz": "Drei. Laut Yahoo Finance verbesserte sich die Stimmung bei Kryptowerten, ohne konkreten Auslöser."
+  },
+  {
+   "tipo": "fin",
+   "nombre": "Wall Street auf Deutsch",
+   "titular": "Jeden Morgen:\nDer Tagesbericht",
+   "cta": "Das ganze Video auf dem Kanal",
+   "pregunta": "Besitzen Sie\nBitcoin?",
+   "voz": "Besitzen Sie Bitcoin? Schreiben Sie es in die Kommentare. Das ganze Video finden Sie auf unserem Kanal. Keine Anlageberatung."
+  }
+ ]
+}
