@@ -1,0 +1,120 @@
+{
+  "empresa": "Enel",
+  "periodo": "9 mesi 2026",
+  "foto": "ENEL",
+  "out": "short.mp4",
+  "voz": "it-IT-DiegoNeural",
+  "rate": "+5%",
+  "fuente": "Fonte: risultati dei primi nove mesi 2026 di Enel (12 nov 2026),\nvia Teleborsa e Il Sole 24 Ore. Cifre in euro.",
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "kicker": "Piazza Affari · FTSE MIB · ENEL",
+      "big": "6 mld",
+      "color": "verde",
+      "big_label": "di euro: utile ordinario in 9 mesi",
+      "titulo": "Enel: +6%\nin nove mesi",
+      "pregunta": "Da dove arriva?",
+      "voz": "Sei miliardi: l'utile ordinario di Enel in nove mesi. Da dove arriva? Sono Luca, presentatore con IA di AI Azioni Italia."
+    },
+    {
+      "tipo": "cifra",
+      "n": 1,
+      "label": "Ricavi in nove mesi",
+      "big": "65 mld €",
+      "delta": "+8,9% vs. 9 mesi 2025",
+      "color": "verde",
+      "nota": "Gennaio-settembre 2026.",
+      "voz": "Uno. I ricavi salgono a sessantacinque miliardi, quasi il nove per cento in più."
+    },
+    {
+      "tipo": "kpis",
+      "n": 2,
+      "label": "Due: margini, Italia in calo",
+      "items": [
+        [
+          "+4%",
+          "EBITDA ordinario\n17,9 mld €",
+          "verde"
+        ],
+        [
+          "Italia",
+          "margini in calo:\nprezzi e meno idro",
+          "rojo"
+        ]
+      ],
+      "voz": "Due. Il margine operativo sale del quattro per cento, ma in Italia scende: prezzi più bassi e meno idroelettrico."
+    },
+    {
+      "tipo": "cifra",
+      "n": 3,
+      "label": "Acconto sul dividendo",
+      "big": "0,245 €",
+      "delta": "per azione, +7%",
+      "color": "verde",
+      "nota": "Pagamento dal 20 gennaio 2027.",
+      "voz": "Tre. Acconto sul dividendo: zero virgola duecentoquarantacinque euro per azione, più sette per cento."
+    },
+    {
+      "tipo": "cifra",
+      "n": 4,
+      "label": "Debito finanziario netto",
+      "big": "66,2 mld €",
+      "delta": "da 57,2 mld a fine 2025",
+      "color": "rojo",
+      "nota": "Utile per azione 2026 atteso: circa 0,74 €.",
+      "voz": "Quattro. Il debito netto sale a sessantasei miliardi, da cinquantasette a fine duemilaventicinque."
+    },
+    {
+      "tipo": "fin",
+      "nombre": "Enel · 9 mesi 2026",
+      "titular": "Ricavi e utile in crescita,\nma più debito.",
+      "cta": "Iscriviti: altre azioni del FTSE MIB",
+      "voz": "Sono dati, non una raccomandazione. AI Azioni Italia non ha posizioni nelle società analizzate. Iscriviti per altre azioni di Piazza Affari."
+    }
+  ],
+  "youtube": {
+    "privacy": "public",
+    "title": "Enel: 6 miliardi di utile in nove mesi, in 4 cifre #Shorts",
+    "description": "Enel (ENEL) nei primi nove mesi del 2026, in 4 cifre:\n• Utile netto ordinario: 6 miliardi di euro, +6%.\n• Ricavi: 65 miliardi (+8,9%).\n• EBITDA ordinario: 17,9 miliardi (+4%); in Italia margini in calo per prezzi più bassi e minore produzione idroelettrica.\n• Acconto sul dividendo: 0,245 euro per azione (+7%), in pagamento dal 20 gennaio 2027.\n• Debito finanziario netto: 66,2 miliardi, da 57,2 a fine 2025.\nPer il 2026 Enel stima un utile ordinario per azione di circa 0,74 euro.\n\nFonti: comunicato sui risultati dei primi nove mesi 2026 di Enel (12 novembre 2026), via Teleborsa e Il Sole 24 Ore.\n\nFoto: sede Enel a Roma. «Sede ENEL Roma.jpeg», Carlo Dani, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Sede_ENEL_Roma.jpeg (ritagliata e scurita).\n\nPresenta Luca, il presentatore virtuale di AI Azioni Italia: è un'intelligenza artificiale, la sua voce è sintetica e i dati sono verificati su almeno due fonti.\n\nContenuto a scopo informativo ed educativo. Non costituisce consulenza finanziaria né sollecitazione all'investimento. Sono dati, non una raccomandazione. AI Azioni Italia non ha posizioni nelle società analizzate. Investire comporta rischi.\n\n#Enel #PiazzaAffari #FTSEMIB #BorsaItaliana #Shorts",
+    "tags": [
+      "Enel",
+      "ENEL",
+      "Enel risultati",
+      "Enel dividendo",
+      "energia",
+      "utility",
+      "Piazza Affari",
+      "FTSE MIB",
+      "Borsa Italiana",
+      "azioni italiane",
+      "AI Azioni Italia"
+    ]
+  },
+  "redes": {
+    "facebook": "Enel: utile ordinario di 6 miliardi nei primi nove mesi 2026 (+6%) ⚡\n\n• Ricavi: 65 mld € (+8,9%)\n• EBITDA ordinario: 17,9 mld € (+4%), Italia in calo\n• Acconto sul dividendo: 0,245 € per azione (+7%), dal 20 gennaio 2027\n• Debito netto: 66,2 mld €\n\nAltre azioni di Piazza Affari su YouTube 👉 https://www.youtube.com/@aiazioniitalia\n\nPresenta Luca, presentatore virtuale con IA (voce sintetica). Sono dati, non una raccomandazione.\nFoto: Carlo Dani, CC BY-SA 4.0 (Wikimedia Commons).\n\n#Enel #PiazzaAffari #FTSEMIB #BorsaItaliana",
+    "instagram": "Enel: utile ordinario di 6 miliardi nei primi nove mesi 2026 (+6%) ⚡\n\n• Ricavi: 65 mld € (+8,9%)\n• EBITDA ordinario: 17,9 mld € (+4%), Italia in calo\n• Acconto sul dividendo: 0,245 € per azione (+7%), dal 20 gennaio 2027\n• Debito netto: 66,2 mld €\n\nAltre azioni di Piazza Affari su YouTube: @aiazioniitalia (link in bio)\n\nPresenta Luca, presentatore virtuale con IA (voce sintetica). Sono dati, non una raccomandazione.\nFoto: Carlo Dani, CC BY-SA 4.0 (Wikimedia Commons).\n\n#Enel #PiazzaAffari #FTSEMIB #BorsaItaliana #Investimenti",
+    "threads": "Enel: utile ordinario di 6 miliardi in nove mesi (+6%) ⚡\n\n• Ricavi: 65 mld € (+8,9%)\n• Acconto sul dividendo: 0,245 € (+7%)\n• Debito netto: 66,2 mld €\n\nAltre azioni di Piazza Affari su YouTube: @aiazioniitalia\n\nPresenta Luca, presentatore con IA (voce sintetica). Sono dati, non una raccomandazione. Foto: Carlo Dani, CC BY-SA 4.0."
+  },
+  "verificacion": {
+    "fuentes": [
+      "https://www.teleborsa.it/DettaglioNews/229_2026-11-12_TLB/Enel-ricavi-89-a-65-miliardi-ed-Ebitda-ordinario-4-nei-nove-mesi.html",
+      "https://en.ilsole24ore.com/art/enel-ordinary-profit-for-the-first-nine-months-6-billion-6-per-cent-from-overseas-interim-dividend-of-0245-euros-AJbpqXEC"
+    ],
+    "cifras": {
+      "utile netto ordinario 6,0 mld +6%": "Teleborsa (6.018 mln), Il Sole 24 Ore",
+      "ricavi 65 mld +8,9%": "Teleborsa (65.022 mln), Il Sole 24 Ore",
+      "EBITDA ordinario 17,9 mld +4%": "Teleborsa (17.946 mln), Il Sole 24 Ore",
+      "Italia margini in calo (prezzi, idro)": "Teleborsa, Il Sole 24 Ore",
+      "acconto 0,245 €/azione +7%, pagamento dal 20 gen 2027": "Teleborsa, Il Sole 24 Ore",
+      "debito netto 66,2 mld (57,2 a fine 2025)": "Teleborsa (66.158 e 57.182 mln), Il Sole 24 Ore (66,158 mld, +15,7%)",
+      "EPS ordinario 2026 ~0,74 €": "Teleborsa, Il Sole 24 Ore"
+    },
+    "fuera": [
+      "stacco 18 gen e record date 19 gen 2027: solo Teleborsa",
+      "investimenti 8,1 mld: solo Teleborsa",
+      "guidance utile 7,1-7,3 mld ed EBITDA 23,1-23,6 mld: solo Teleborsa",
+      "utile netto reported 5,6 mld: solo Teleborsa"
+    ]
+  }
+}

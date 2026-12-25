@@ -19,5 +19,12 @@
   "empresa": "UniCredit",
   "ticker": "UCG",
   "tema": "risultati Q3 2026"
+ },
+ {
+  "fecha": "2026-12-25",
+  "id": "enel-9m26",
+  "empresa": "Enel",
+  "ticker": "ENEL",
+  "tema": "risultati 9 mesi 2026"
  }
 ]
