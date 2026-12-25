@@ -1,0 +1,25 @@
+{
+ "slug": "guide-eg-10-order-types",
+ "videoId": "PDLSO5hulVA",
+ "que": "ambos",
+ "variantes": {
+  "A": {
+   "estilo": "guia",
+   "titulo": "أنواع أوامر البيع والشراء في تداول: أمر السوق والأمر المحدد بمثال على أرامكو"
+  },
+  "B": {
+   "estilo": "gancho",
+   "titulo": "لماذا يُرفض أمرك بسبب هللة؟ أوامر البيع والشراء في السوق السعودية ببساطة"
+  }
+ },
+ "orden": "AB",
+ "inicio": "2026-12-25",
+ "mostrada": "A",
+ "cambios": [
+  {
+   "variante": "A",
+   "utc": "2026-12-25T09:56:02+00:00"
+  }
+ ],
+ "dias": []
+}
