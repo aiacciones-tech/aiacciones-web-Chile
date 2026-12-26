@@ -1,0 +1,15 @@
+{
+ "base": "fundamental-06-nebras",
+ "capitulo_n": 6,
+ "simbolo": "QSE:QEWS",
+ "simbolos_extra": ["QSE:QNBK"],
+ "documentos": [
+  {"id": "pen-fy25", "url": "http://thepeninsulaqatar.com/article/09/02/2026/nebras-energy-achieves-net-profit-of-qr1361m-in-2025"},
+  {"id": "pen-pdf-fy25", "url": "https://thepeninsulaqatar.com/pdf/20260209_1770589185-763.pdf"},
+  {"id": "qna-q326", "url": "https://www.qna.org.qa/en/News-Area/News/2026-10/25/nebras-energy-profits-rise-1-in-2026-q3"},
+  {"id": "qna-h126", "url": "https://qna.org.qa/en/News-Area/News/2026-8/2/nebras-energy-reports-125-decline-in-first-half-net-profit-corrected-repeat"},
+  {"id": "nb-q126", "url": "https://www.nebrasenergy.qa/nebras-energy-achieves-net-profit-of-qr295-million-in-q1-2026/"},
+  {"id": "cbfs", "url": "https://www.cbfs.qa/en-us/News-Analysis/News-Details/nid/5792a71c-74c6-4250-8600-5181775f4e7a/Type/1"}
+ ],
+ "escenas": []
+}
