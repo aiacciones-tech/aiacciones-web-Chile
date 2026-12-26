@@ -1,0 +1,363 @@
+{
+  "formato": "video",
+  "out": "video.mp4",
+  "voz": "it-IT-DiegoNeural",
+  "rate": "+5%",
+  "tema": "Lezione 2 · Ricavi e utile",
+  "fuente": "Fonti: comunicato Leonardo sui risultati 2025, ANSA, FTA Online; Evaluation.it, Euroborsa, MarketScreener, Analisi Difesa\ne Startmag (primi nove mesi 2026 e 2025); Borsa Italiana, Finom e Money.it (definizioni). Percentuale sui ricavi: nostro calcolo.",
+  "escenas": [
+    {
+      "tipo": "portada",
+      "capitulo": "19,5 miliardi di ricavi, 1,3 di utile",
+      "kicker": "Corso di analisi fondamentale · Lezione 2",
+      "titulo": "Ricavi e utile:\nche differenza c'è?",
+      "titulo_fs": 76,
+      "big": "19,5 mld  →  1,3 mld",
+      "big_fs": 94,
+      "color": "verde",
+      "big_label": "Leonardo nel 2025: ricavi e utile netto, in miliardi di euro",
+      "fuente_corta": "Fonti: comunicato Leonardo sui risultati 2025 (12 mar 2026), ANSA, FTA Online",
+      "voz": "Nel duemilaventicinque Leonardo ha avuto diciannove miliardi e mezzo di euro di ricavi. L'utile netto è stato di un miliardo e tre. Dove sono finiti gli altri diciotto? Sono Luca, presentatore con IA di AI Azioni Italia, e questa è la seconda lezione del corso di analisi fondamentale."
+    },
+    {
+      "tipo": "puntos",
+      "capitulo": "Cosa vedremo",
+      "label": "In questa lezione",
+      "items": [
+        [
+          "Cosa sono i ricavi e cos'è l'utile",
+          "verde"
+        ],
+        [
+          "Il caso Leonardo: da 19,5 a 1,3 miliardi",
+          "verde"
+        ],
+        [
+          "Perché lo stesso utile può crescere dell'8% o del 74%",
+          "azzurro"
+        ],
+        [
+          "Quattro errori da evitare",
+          "rojo"
+        ]
+      ],
+      "voz": "Vedremo quattro cose. Che cosa sono i ricavi e che cos'è l'utile. Il caso di Leonardo, passo per passo. Poi un piccolo mistero: perché, nello stesso periodo, l'utile di Leonardo cresce dell'otto per cento, oppure del settantaquattro. E alla fine, quattro errori da evitare."
+    },
+    {
+      "tipo": "kpis",
+      "capitulo": "Le due definizioni",
+      "label": "Due parole, due cose diverse",
+      "items": [
+        [
+          "Ricavi",
+          "il valore di quello che\nl'azienda vende in un\ncerto periodo",
+          "azzurro"
+        ],
+        [
+          "Utile netto",
+          "quello che resta dopo\ntutti i costi, gli interessi\ne le tasse",
+          "verde"
+        ]
+      ],
+      "nota": "I ricavi si chiamano spesso anche fatturato. Se il risultato finale è negativo, si chiama perdita.",
+      "fuente_corta": "Fonti: Borsa Italiana, Finom, Money.it",
+      "voz": "Partiamo dalle definizioni. I ricavi sono il valore di tutto quello che l'azienda vende in un certo periodo: prodotti e servizi. Spesso si chiamano anche fatturato. L'utile netto, invece, è quello che resta alla fine, dopo aver tolto tutti i costi, gli interessi e le tasse. Se alla fine il numero è negativo, non c'è un utile: c'è una perdita. I ricavi stanno nella prima riga del conto economico. L'utile netto sta nell'ultima."
+    },
+    {
+      "tipo": "puntos",
+      "capitulo": "Un esempio semplice: il bar",
+      "label": "Un esempio inventato: il bar sotto casa",
+      "items": [
+        [
+          "Ricavi: 120.000 €",
+          "azzurro"
+        ],
+        [
+          "− Caffè, affitto e stipendi: 104.000 €",
+          "rojo"
+        ],
+        [
+          "= Risultato operativo: 16.000 €",
+          "fg"
+        ],
+        [
+          "− Interessi e tasse: 6.000 €",
+          "rojo"
+        ],
+        [
+          "= Utile netto: 10.000 €",
+          "verde"
+        ]
+      ],
+      "fs": 42,
+      "voz": "Torniamo al bar della prima lezione. È sempre un esempio inventato. In un anno vende caffè e cornetti per centoventimila euro: questi sono i ricavi. Poi paga il caffè, l'affitto e gli stipendi: centoquattromila euro. Restano sedicimila euro: è il risultato operativo, cioè quello che rende l'attività di ogni giorno. Infine paga gli interessi sul prestito e le tasse: altri seimila euro. Alla fine restano diecimila euro. Questo è l'utile netto."
+    },
+    {
+      "tipo": "cifra",
+      "capitulo": "Leonardo: da 19,5 a 1,3 miliardi",
+      "label": "Leonardo nel 2025",
+      "big": "Dai ricavi all'utile netto",
+      "big_fs": 70,
+      "delta": "Miliardi di euro",
+      "nota": "EBITA: una misura del risultato operativo, prima di interessi e tasse.\nUtile netto consolidato, compresa la quota dei soci di minoranza.",
+      "barras": [
+        [
+          "Ricavi",
+          19.5
+        ],
+        [
+          "EBITA",
+          1.75
+        ],
+        [
+          "Utile netto",
+          1.33
+        ]
+      ],
+      "fmt": "{:.2f}",
+      "color": "verde",
+      "ejes": [
+        0.2,
+        0.14,
+        0.6,
+        0.22
+      ],
+      "fuente_corta": "Fonti: comunicato Leonardo sui risultati 2025 (12 mar 2026), ANSA, FTA Online",
+      "voz": "Ora un caso vero: Leonardo, il gruppo italiano dell'aerospazio e della difesa. Produce elicotteri, aerei, elettronica e sistemi di sicurezza. Nel duemilaventicinque i ricavi sono stati diciannove miliardi e mezzo di euro. Il primo gradino è l'ebita, una misura del risultato operativo, prima di interessi e tasse: un miliardo e settecentocinquantadue milioni. Quindi la parte più grande dei ricavi se ne va qui: stipendi, materiali, fornitori. L'ultimo gradino è l'utile netto: un miliardo e trecentotrentaquattro milioni."
+    },
+    {
+      "tipo": "kpis",
+      "capitulo": "Su 100 euro di ricavi",
+      "label": "Leonardo 2025: su 100 euro di ricavi",
+      "items": [
+        [
+          "≈9 €",
+          "restano come EBITA\n(1.752 mln ÷ 19,5 mld)",
+          "azzurro"
+        ],
+        [
+          "≈6,8 €",
+          "restano come utile netto\n(1.334 mln ÷ 19,5 mld)",
+          "verde"
+        ]
+      ],
+      "nota": "Utile netto su ricavi: nostro calcolo. EBITA su ricavi: 9,0%, dato pubblicato dalla società.",
+      "fuente_corta": "Fonti: comunicato Leonardo sui risultati 2025 (12 mar 2026), ANSA, FTA Online",
+      "voz": "Con i miliardi è facile perdersi. Allora riportiamo tutto a cento euro. Su cento euro di ricavi, a Leonardo ne restano circa nove come ebita. E circa sei euro e ottanta come utile netto. È un nostro calcolo: utile diviso ricavi. È tanto o è poco? Dipende dal settore, e dalla storia dell'azienda. Un supermercato e una casa di lusso lavorano con percentuali molto diverse. Ne parliamo nella prossima lezione, dedicata proprio ai margini."
+    },
+    {
+      "tipo": "kpis",
+      "capitulo": "Due utili nello stesso anno",
+      "label": "Leonardo 2025: due utili, entrambi corretti",
+      "items": [
+        [
+          "1.334 mln €",
+          "utile netto:\ncomprende plusvalenze\nda vendite straordinarie",
+          "fg"
+        ],
+        [
+          "1.015 mln €",
+          "utile netto adjusted\n(rettificato): senza le\nvoci straordinarie",
+          "verde"
+        ]
+      ],
+      "big_fs": 84,
+      "nota": "Plusvalenze da: cessione del business UAS a Fincantieri e di una parte delle azioni Avio.",
+      "fuente_corta": "Fonti: comunicato Leonardo sui risultati 2025 (12 mar 2026), ANSA, FTA Online",
+      "voz": "E adesso una sorpresa: nel duemilaventicinque Leonardo ha pubblicato due utili. Uno è di un miliardo e trecentotrentaquattro milioni. L'altro, di un miliardo e quindici milioni. Sono corretti tutti e due. Il primo comprende anche delle plusvalenze, cioè guadagni ottenuti vendendo pezzi dell'azienda. Leonardo ha ceduto a Fincantieri l'attività dei sistemi subacquei, e ha venduto una parte delle sue azioni Avio. Sono soldi veri, ma non si ripetono ogni anno. Il secondo utile si chiama adjusted, in italiano rettificato: prova a escludere le voci straordinarie, per mostrare l'andamento normale."
+    },
+    {
+      "tipo": "cifra",
+      "capitulo": "+8% o +74%? Il mistero del 2026",
+      "label": "Leonardo, primi nove mesi del 2026",
+      "big": "+7,8%  oppure  +74,2%",
+      "big_fs": 84,
+      "delta": "Utile netto oppure utile adjusted, sul 2025",
+      "nota": "In milioni di euro",
+      "barras": [
+        [
+          "Netto 2025",
+          735
+        ],
+        [
+          "Netto 2026",
+          792
+        ],
+        [
+          "Adjusted 2025",
+          466
+        ],
+        [
+          "Adjusted 2026",
+          812
+        ]
+      ],
+      "fmt": "{:,.0f}",
+      "color": "verde",
+      "ejes": [
+        0.2,
+        0.13,
+        0.6,
+        0.28
+      ],
+      "fuente_corta": "Fonti: Evaluation.it, Euroborsa, MarketScreener, Analisi Difesa (9 mesi 2026 e 2025)",
+      "voz": "Questo spiega il nostro mistero. Nei primi nove mesi del duemilaventisei, l'utile netto di Leonardo è di settecentonovantadue milioni, contro i settecentotrentacinque di un anno prima: più sette virgola otto per cento. L'utile adjusted, invece, passa da quattrocentosessantasei a ottocentododici milioni: più settantaquattro per cento. Stessa azienda, stesso periodo. Perché? Perché il dato del duemilaventicinque comprendeva una plusvalenza di circa duecentottantatré milioni, quella della vendita a Fincantieri. Nel confronto normale quella base è più alta, e la crescita sembra più piccola."
+    },
+    {
+      "tipo": "kpis",
+      "capitulo": "Ricavi e utile non crescono insieme",
+      "label": "Leonardo, primi nove mesi 2026 sul 2025",
+      "items": [
+        [
+          "+14,2%",
+          "ricavi:\n15,3 miliardi di euro",
+          "azzurro"
+        ],
+        [
+          "+37,7%",
+          "EBITA:\n1,3 miliardi di euro",
+          "fg"
+        ],
+        [
+          "+74,2%",
+          "utile adjusted:\n812 milioni di euro",
+          "verde"
+        ]
+      ],
+      "nota": "Se i costi crescono meno dei ricavi, il risultato cresce di più. Vale anche al contrario.",
+      "fuente_corta": "Fonti: Evaluation.it, Euroborsa, MarketScreener, Analisi Difesa (9 mesi 2026 e 2025)",
+      "voz": "C'è un'altra cosa da notare. In quei nove mesi i ricavi sono cresciuti del quattordici per cento, l'ebita di quasi il trentotto, e l'utile adjusted del settantaquattro. Perché così diversi? Quando i costi crescono meno dei ricavi, la parte che resta cresce più in fretta. E se si pagano anche meno interessi, l'utile finale sale ancora di più. Attenzione, però: funziona anche al contrario. Se i costi corrono più dei ricavi, un'azienda può vendere di più e guadagnare di meno."
+    },
+    {
+      "tipo": "puntos",
+      "capitulo": "Quattro errori da evitare",
+      "label": "Quattro errori da evitare",
+      "items": [
+        [
+          "Pensare che i ricavi siano il guadagno",
+          "rojo"
+        ],
+        [
+          "Confondere i ricavi con i soldi già incassati",
+          "rojo"
+        ],
+        [
+          "Confrontare un utile netto con un utile adjusted",
+          "rojo"
+        ],
+        [
+          "Guardare un solo anno",
+          "rojo"
+        ]
+      ],
+      "fuente_corta": "Fonti: Borsa Italiana, Finom",
+      "voz": "Vediamo i quattro errori più comuni. Primo: pensare che i ricavi siano il guadagno. Un'azienda può vendere miliardi e chiudere in perdita. Secondo: confondere i ricavi con i soldi già incassati. Una vendita può essere nei ricavi anche se il cliente non ha ancora pagato. Terzo: confrontare l'utile netto di un anno con l'utile adjusted di un altro. Sono due misure diverse. Quarto: guardare un solo anno. Una vendita straordinaria può cambiare il risultato, come abbiamo appena visto."
+    },
+    {
+      "tipo": "puntos",
+      "capitulo": "Come leggerli in tre passi",
+      "label": "Come leggerli in tre passi",
+      "items": [
+        [
+          "1. I ricavi crescono? Rispetto allo stesso periodo di un anno prima",
+          "verde"
+        ],
+        [
+          "2. L'utile cresce di più o di meno dei ricavi?",
+          "verde"
+        ],
+        [
+          "3. Ci sono voci straordinarie? Confronta netto e adjusted",
+          "verde"
+        ]
+      ],
+      "voz": "Allora, quando esce un bilancio, fai tre domande. Uno: i ricavi crescono, rispetto allo stesso periodo di un anno prima? Due: l'utile cresce di più o di meno dei ricavi? Tre: ci sono voci straordinarie? Se l'utile netto e l'utile adjusted sono molto lontani, vai a cercare il motivo nel comunicato."
+    },
+    {
+      "tipo": "puntos",
+      "capitulo": "Prova tu",
+      "label": "Prova tu (esempio inventato)",
+      "items": [
+        [
+          "Ricavi: 200 milioni di euro",
+          "fg"
+        ],
+        [
+          "Costi, interessi e tasse: 188 milioni",
+          "fg"
+        ],
+        [
+          "Qual è l'utile? E quanto resta su 100 euro?",
+          "azzurro"
+        ],
+        [
+          "200 − 188 = 12 milioni, cioè 6 euro su 100",
+          "verde"
+        ]
+      ],
+      "fs": 44,
+      "voz": "Adesso prova tu, con un esempio inventato. Un'azienda ha ricavi per duecento milioni di euro. Tra costi, interessi e tasse spende centottantotto milioni. Qual è l'utile netto? E quanto resta su cento euro di ricavi? Se vuoi, metti in pausa il video. Ecco la risposta: duecento meno centottantotto fa dodici milioni. Dodici diviso duecento è il sei per cento: sei euro ogni cento."
+    },
+    {
+      "tipo": "fin",
+      "capitulo": "In sintesi",
+      "nombre": "Ricavi e utile",
+      "titular": "I ricavi dicono quanto si vende.\nL'utile dice quanto resta.",
+      "cta": "Prossima lezione: i margini",
+      "voz": "In sintesi: i ricavi dicono quanto l'azienda vende. L'utile dice quanto resta. Per capire un'azienda servono tutti e due. Nella prossima lezione vedremo i margini, con l'esempio di Moncler. Sono dati, non una raccomandazione. AI Azioni Italia non ha posizioni nelle società analizzate. Iscriviti per seguire tutto il corso."
+    }
+  ],
+  "miniatura": {
+    "kicker": "Ricavi e utile · Lezione 2",
+    "titulo": "Leonardo\n19,5 mld → 1,3",
+    "titulo_fs": 70,
+    "big": "E il resto?",
+    "big_fs": 110,
+    "color": "verde"
+  },
+  "youtube": {
+    "privacy": "public",
+    "playlist": "Corso di analisi fondamentale",
+    "title": "Ricavi e utile: che differenza c'è? Il caso Leonardo | Analisi fondamentale, lezione 2",
+    "description": "Nel 2025 Leonardo ha avuto 19,5 miliardi di euro di ricavi e 1,3 miliardi di utile netto. In questa seconda lezione del corso di analisi fondamentale vediamo che differenza c'è tra ricavi e utile, cos'è l'utile adjusted e perché, nello stesso periodo, l'utile può crescere dell'8% o del 74%.\n\nDati usati (Leonardo, LDO):\n• 2025: ricavi 19,5 mld €, EBITA 1.752 mln €, utile netto 1.334 mln €, utile netto adjusted 1.015 mln €\n• Primi nove mesi 2026: ricavi 15,3 mld € (+14,2%), utile netto 792 mln € (+7,8%), utile netto adjusted 812 mln € (+74,2%)\n• Utile netto su ricavi 2025: circa 6,8% (nostro calcolo)\nL'utile netto è quello consolidato, compresa la quota dei soci di minoranza.\n\nCapitoli:\n0:00 19,5 miliardi di ricavi, 1,3 di utile\n0:19 Cosa vedremo\n0:40 Le due definizioni\n1:10 Un esempio semplice: il bar\n1:42 Leonardo: da 19,5 a 1,3 miliardi\n2:19 Su 100 euro di ricavi\n2:53 Due utili nello stesso anno\n3:34 +8% o +74%? Il mistero del 2026\n4:14 Ricavi e utile non crescono insieme\n4:47 Quattro errori da evitare\n5:22 Come leggerli in tre passi\n5:44 Prova tu\n6:14 In sintesi\n\nLezione 1, cos'è il P/E: https://www.youtube.com/watch?v=uCPFz6TJpik\n\nFonti: comunicato di Leonardo sui risultati 2025 (12 marzo 2026), ANSA, FTA Online, Evaluation.it, Euroborsa, MarketScreener, Analisi Difesa e Startmag; definizioni da Borsa Italiana e Finom.\n\nPresenta Luca, il presentatore virtuale di AI Azioni Italia: è un'intelligenza artificiale, la sua voce è sintetica e i dati sono verificati su almeno due fonti.\n\nContenuto a scopo informativo ed educativo. Non costituisce consulenza finanziaria né sollecitazione all'investimento. Sono dati, non una raccomandazione. AI Azioni Italia non ha posizioni nelle società analizzate. Investire comporta rischi.\n\n#AnalisiFondamentale #Leonardo #PiazzaAffari #Ricavi #Utile",
+    "tags": [
+      "ricavi e utile",
+      "differenza tra ricavi e utile",
+      "fatturato",
+      "utile netto",
+      "utile adjusted",
+      "analisi fondamentale",
+      "corso di borsa",
+      "Leonardo",
+      "Piazza Affari",
+      "AI Azioni Italia"
+    ]
+  },
+  "verificacion": {
+    "cifras": {
+      "Ricavi 2025 19,5 mld": "comunicato Leonardo, FTA Online",
+      "EBITA 2025 1.752 mln (ROS 9,0%)": "comunicato Leonardo, md80.it, L'Identità",
+      "Utile netto 2025 1.334 mln": "comunicato Leonardo, ANSA",
+      "Utile adjusted 2025 1.015 mln": "comunicato Leonardo, ANSA",
+      "Utile netto 9M 2026 792 mln (9M 2025: 735), +7,8%": "Evaluation.it, Euroborsa, Difesa Online",
+      "Utile adjusted 9M 2026 812 mln, +74,2%": "MarketScreener, Euroborsa, Evaluation.it",
+      "Utile ordinario 9M 2025 466 mln": "Analisi Difesa; 812 ÷ 1,742 = 466",
+      "Plusvalenza UAS ≈283 mln": "Startmag, MarketScreener, Analisi Difesa",
+      "Ricavi 9M 2026 15,3 mld +14,2%, EBITA +37,7%": "MarketScreener, Italia Informa",
+      "6,8 su 100": "calcolo proprio 1.334 ÷ 19.500 = 6,84%"
+    },
+    "fuentes": [
+      "https://www.leonardo.com/en/press-release-detail/-/detail/12-03-2026-leonardo-board-of-directors-approves-fy2025-results-and-2026-guidance",
+      "https://www.ansa.it/sito/notizie/economia/2026/03/12/leonardo-15-lutile-2025-a-13-miliardi-la-cedola-sale-del-21_10f3444c-3edd-4c45-a83c-81819796b73a.html",
+      "https://www.ftaonline.com/leonardo-utile-netto-a-1-3-mld-nel-2025-proposto-dividendo-di-0-63-euro.html",
+      "https://www.md80.it/2026/03/12/leonardo-il-cda-approva-i-risultati-2025-e-la-guidance-2026/",
+      "https://www.evaluation.it/analisi/news/leonardo-ricavi-e-ordini-in-crescita-a-doppia-cifra-nei-9-mesi-2026-337a25c1",
+      "https://euroborsa.it/leonardo-ordini-record-60-miliardi-utili-risultati-nove-mesi-2026-guidance-mariani.aspx",
+      "https://it.marketscreener.com/notizie/leonardo-74-utile-adj-9-mesi-a-812-mln-e-14-2-ricavi-alza-stime-ordini-ce785fdcdb8eff22",
+      "https://www.analisidifesa.it/2025/11/ordini-e-ricavi-in-crescita-nel-bilancio-trimestrale-di-leonardo-approvato-dal-cda/",
+      "https://www.startmag.it/economia/come-vanno-i-conti-di-leonardo-3/",
+      "https://www.borsaitaliana.it/notizie/sotto-la-lente/risultato-esercizio-rettificato-normalizzato172.htm",
+      "https://finom.co/it-it/blog/differenza-tra-fatturato-e-utile/"
+    ]
+  }
+}

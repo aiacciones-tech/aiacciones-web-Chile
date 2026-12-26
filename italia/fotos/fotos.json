@@ -35,5 +35,15 @@
   "descripcion": "Sede Enel, Roma (viale Regina Margherita)",
   "y": 0.5,
   "x": 0.75
+ },
+ "LDO": {
+  "archivo": "img/ldo.jpg",
+  "titulo": "File:G-CIJX AgustaWestland AW139 English Channel 2016.jpg",
+  "autor": "Niels Johannes",
+  "licencia": "CC BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:G-CIJX_AgustaWestland_AW139_English_Channel_2016.jpg",
+  "descripcion": "Elicottero AW139 della guardia costiera britannica",
+  "y": 0.5,
+  "x": 0.55
  }
 }

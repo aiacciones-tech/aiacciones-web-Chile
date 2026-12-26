@@ -1,0 +1,130 @@
+{
+  "empresa": "Leonardo",
+  "periodo": "Lezione 2 · Ricavi e utile",
+  "foto": "LDO",
+  "out": "short.mp4",
+  "voz": "it-IT-DiegoNeural",
+  "rate": "+5%",
+  "fuente": "Fonti: comunicato Leonardo sui risultati 2025, ANSA,\nEuroborsa. Percentuale: nostro calcolo.",
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "kicker": "Analisi fondamentale · Lezione 2",
+      "big": "19,5 mld",
+      "big_fs": 145,
+      "color": "verde",
+      "big_label": "i ricavi di Leonardo nel 2025, in euro",
+      "titulo": "Utile: 1,3 mld",
+      "pregunta": "Perché?",
+      "voz": "Diciannove miliardi e mezzo di ricavi, uno virgola tre di utile. Perché? Sono Luca, presentatore con IA di AI Azioni Italia."
+    },
+    {
+      "tipo": "cifra",
+      "n": 1,
+      "label": "I ricavi",
+      "big": "19,5 mld €",
+      "delta": "quello che l'azienda vende",
+      "color": "azzurro",
+      "nota": "Leonardo, anno 2025.",
+      "voz": "Uno. I ricavi sono il valore di tutto quello che l'azienda vende in un anno."
+    },
+    {
+      "tipo": "cifra",
+      "n": 2,
+      "label": "L'utile netto",
+      "big": "1,3 mld €",
+      "delta": "quello che resta alla fine",
+      "color": "verde",
+      "nota": "Dopo costi, interessi e tasse. Anno 2025.",
+      "voz": "Due. L'utile netto è quello che resta dopo costi, interessi e tasse: un miliardo e tre."
+    },
+    {
+      "tipo": "cifra",
+      "n": 3,
+      "label": "Su 100 € di ricavi",
+      "big": "≈6,8 €",
+      "delta": "restano come utile netto",
+      "color": "verde",
+      "nota": "1.334 mln ÷ 19,5 mld. Nostro calcolo.",
+      "voz": "Tre. Su cento euro di ricavi, ne restano meno di sette."
+    },
+    {
+      "tipo": "kpis",
+      "n": 4,
+      "label": "Quattro: due utili",
+      "items": [
+        [
+          "1,33",
+          "miliardi: utile netto,\ncon plusvalenze",
+          "fg"
+        ],
+        [
+          "1,02",
+          "miliardi: adjusted,\nsenza straordinari",
+          "verde"
+        ]
+      ],
+      "nota": "Leonardo, anno 2025, in euro.",
+      "voz": "Quattro. Senza i guadagni straordinari, l'utile scende a circa un miliardo."
+    },
+    {
+      "tipo": "fin",
+      "nombre": "Utile 9 mesi 2026:\n+8% o +74%?",
+      "titular": "Sono veri tutti e due",
+      "cta": "Guarda il video completo",
+      "voz": "E nei primi nove mesi del duemilaventisei, l'utile cresce dell'otto o del settantaquattro per cento? Te lo spiego nel video completo. Sono dati, non una raccomandazione. AI Azioni Italia non ha posizioni nelle società analizzate."
+    }
+  ],
+  "youtube": {
+    "privacy": "public",
+    "playlist": "Corso di analisi fondamentale",
+    "title": "Ricavi e utile: che differenza c'è? L'esempio di Leonardo #Shorts",
+    "description": "▶ Video completo, con il mistero dell'utile che cresce dell'8% o del 74%: {largo}\n\nLezione 2: ricavi e utile, con l'esempio di Leonardo (LDO), anno 2025:\n• Ricavi: 19,5 miliardi di euro.\n• Utile netto: 1.334 milioni di euro (consolidato).\n• Su 100 euro di ricavi ne restano circa 6,8 (nostro calcolo).\n• Utile netto adjusted, senza le voci straordinarie: 1.015 milioni di euro.\n\nFonti: comunicato di Leonardo sui risultati 2025 (12 marzo 2026), ANSA, FTA Online, Evaluation.it, Euroborsa, MarketScreener, Analisi Difesa e Startmag; definizioni da Borsa Italiana e Finom.\n\nFoto: elicottero AgustaWestland AW139 (oggi Leonardo). «G-CIJX AgustaWestland AW139 English Channel 2016.jpg», Niels Johannes, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:G-CIJX_AgustaWestland_AW139_English_Channel_2016.jpg (ritagliata e scurita).\n\nPresenta Luca, il presentatore virtuale di AI Azioni Italia: è un'intelligenza artificiale, la sua voce è sintetica e i dati sono verificati su almeno due fonti.\n\nContenuto a scopo informativo ed educativo. Non costituisce consulenza finanziaria né sollecitazione all'investimento. Sono dati, non una raccomandazione. AI Azioni Italia non ha posizioni nelle società analizzate. Investire comporta rischi.\n\n#RicaviEUtile #AnalisiFondamentale #Leonardo #PiazzaAffari #Shorts",
+    "tags": [
+      "ricavi e utile",
+      "differenza tra ricavi e utile",
+      "fatturato",
+      "utile netto",
+      "utile adjusted",
+      "analisi fondamentale",
+      "corso di borsa",
+      "Leonardo",
+      "Piazza Affari",
+      "AI Azioni Italia"
+    ]
+  },
+  "verificacion": {
+    "cifras": {
+      "Ricavi 2025 19,5 mld": "comunicato Leonardo, FTA Online",
+      "EBITA 2025 1.752 mln (ROS 9,0%)": "comunicato Leonardo, md80.it, L'Identità",
+      "Utile netto 2025 1.334 mln": "comunicato Leonardo, ANSA",
+      "Utile adjusted 2025 1.015 mln": "comunicato Leonardo, ANSA",
+      "Utile netto 9M 2026 792 mln (9M 2025: 735), +7,8%": "Evaluation.it, Euroborsa, Difesa Online",
+      "Utile adjusted 9M 2026 812 mln, +74,2%": "MarketScreener, Euroborsa, Evaluation.it",
+      "Utile ordinario 9M 2025 466 mln": "Analisi Difesa; 812 ÷ 1,742 = 466",
+      "Plusvalenza UAS ≈283 mln": "Startmag, MarketScreener, Analisi Difesa",
+      "Ricavi 9M 2026 15,3 mld +14,2%, EBITA +37,7%": "MarketScreener, Italia Informa",
+      "6,8 su 100": "calcolo proprio 1.334 ÷ 19.500 = 6,84%"
+    },
+    "fuentes": [
+      "https://www.leonardo.com/en/press-release-detail/-/detail/12-03-2026-leonardo-board-of-directors-approves-fy2025-results-and-2026-guidance",
+      "https://www.ansa.it/sito/notizie/economia/2026/03/12/leonardo-15-lutile-2025-a-13-miliardi-la-cedola-sale-del-21_10f3444c-3edd-4c45-a83c-81819796b73a.html",
+      "https://www.ftaonline.com/leonardo-utile-netto-a-1-3-mld-nel-2025-proposto-dividendo-di-0-63-euro.html",
+      "https://www.md80.it/2026/03/12/leonardo-il-cda-approva-i-risultati-2025-e-la-guidance-2026/",
+      "https://www.evaluation.it/analisi/news/leonardo-ricavi-e-ordini-in-crescita-a-doppia-cifra-nei-9-mesi-2026-337a25c1",
+      "https://euroborsa.it/leonardo-ordini-record-60-miliardi-utili-risultati-nove-mesi-2026-guidance-mariani.aspx",
+      "https://it.marketscreener.com/notizie/leonardo-74-utile-adj-9-mesi-a-812-mln-e-14-2-ricavi-alza-stime-ordini-ce785fdcdb8eff22",
+      "https://www.analisidifesa.it/2025/11/ordini-e-ricavi-in-crescita-nel-bilancio-trimestrale-di-leonardo-approvato-dal-cda/",
+      "https://www.startmag.it/economia/come-vanno-i-conti-di-leonardo-3/",
+      "https://www.borsaitaliana.it/notizie/sotto-la-lente/risultato-esercizio-rettificato-normalizzato172.htm",
+      "https://finom.co/it-it/blog/differenza-tra-fatturato-e-utile/"
+    ],
+    "fuera": []
+  },
+  "redes": {
+    "facebook": "Leonardo, 2025: 19,5 miliardi di ricavi, 1,3 di utile netto. E il resto?\n\n• Ricavi: quello che l'azienda vende\n• Utile netto: quello che resta dopo costi, interessi e tasse\n• Su 100 € di ricavi ne restano circa 6,8 (nostro calcolo)\n\nE nei primi nove mesi del 2026 l'utile cresce dell'8% o del 74%: dipende da quale utile si guarda.\n\n▶️ La lezione completa: {largo}\n\nPresenta Luca, presentatore virtuale con IA (voce sintetica). Sono dati, non una raccomandazione.\nFoto: Niels Johannes, CC BY-SA 4.0 (Wikimedia Commons).\n\n#AnalisiFondamentale #PiazzaAffari #Leonardo",
+    "instagram": "Leonardo, 2025: 19,5 miliardi di ricavi, 1,3 di utile netto. E il resto?\n\n• Ricavi: quello che l'azienda vende\n• Utile netto: quello che resta dopo costi, interessi e tasse\n• Su 100 € di ricavi ne restano circa 6,8 (nostro calcolo)\n\nE nei primi nove mesi del 2026 l'utile cresce dell'8% o del 74%: dipende da quale utile si guarda.\n\n▶️ La lezione completa è su YouTube: @aiazioniitalia (link in bio)\n\nPresenta Luca, presentatore virtuale con IA (voce sintetica). Sono dati, non una raccomandazione.\nFoto: Niels Johannes, CC BY-SA 4.0 (Wikimedia Commons).\n\n#AnalisiFondamentale #PiazzaAffari #Leonardo",
+    "threads": "Leonardo, 2025: 19,5 miliardi di ricavi, 1,3 di utile netto. E il resto?\n\nI ricavi dicono quanto si vende, l'utile quanto resta: circa 6,8 € su 100 (nostro calcolo).\n\n▶️ La lezione completa: {largo}\n\nPresenta Luca, presentatore virtuale con IA (voce sintetica). Sono dati, non una raccomandazione. Foto: Niels Johannes, CC BY-SA 4.0.",
+    "telegram": "Leonardo, 2025: 19,5 miliardi di ricavi, 1,3 di utile netto. E il resto?\n\n• Ricavi: quello che l'azienda vende\n• Utile netto: quello che resta dopo costi, interessi e tasse\n• Su 100 € di ricavi ne restano circa 6,8 (nostro calcolo)\n\nE nei primi nove mesi del 2026 l'utile cresce dell'8% o del 74%: dipende da quale utile si guarda.\n\n▶️ La lezione completa: {largo}\n📱 Lo Short: {youtube}\n\nPresenta Luca, presentatore virtuale con IA (voce sintetica). Sono dati, non una raccomandazione.\nFoto: Niels Johannes, CC BY-SA 4.0 (Wikimedia Commons).\n\n#AnalisiFondamentale #PiazzaAffari #Leonardo"
+  }
+}
