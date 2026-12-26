@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25T01:47Z",
+ "actualizado": "2026-12-26T01:44Z",
  "acciones": {
   "andina-a": {
    "t": "ANDINA-A",
@@ -327,7 +327,7 @@
   }
  },
  "fwd": {
-  "v": 11.25,
+  "v": 11.26,
   "cobertura": 93,
   "empresas": 30,
   "fecha": "2026-12-24"
