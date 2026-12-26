@@ -57,8 +57,14 @@ Mientras Daniel no confirme cómo lee Diego las cifras con punto y coma, la `voz
 6. Publicar: `git push origin HEAD:refs/heads/publicar-it-<id>` (workflow `publicar-italia.yml`). Cuando esté en `main`, también vale
    `short-italia.yml` por `workflow_dispatch`. Pruebas: `prueba-it-<id>` (solo YouTube), `buffer-it-<carpeta>` (Buffer), `verifica-it-*` (cuentas).
 
-Descripción de YouTube: cifras, fuentes, crédito de la foto, enlace de afiliado
-`https://aiacciones.es/italia/?utm_source=youtube&utm_medium=descripcion&utm_campaign=herramientas` con «link di affiliazione»
-(solo cuando la landing exista), la frase de Luca (IA, voz sintética), «Contenuto a scopo informativo ed educativo. Non costituisce
+Descripción de YouTube: cifras, fuentes, crédito de la foto, el bloque de herramientas (la landing https://aiacciones.es/italia está
+publicada desde el 26-dic-2026; texto exacto, con `&` normales, justo antes de la frase de Luca):
+
+```
+Strumenti che usiamo: https://aiacciones.es/italia/?utm_source=youtube&utm_medium=descripcion&utm_campaign=herramientas
+Link di affiliazione (pubblicità): se sottoscrivi un piano a pagamento, possiamo ricevere una commissione, senza costi aggiuntivi per te. Sono dati, non una raccomandazione.
+```
+
+En el vídeo, TradingView se menciona solo si el dato salió de ahí, y nunca como recomendación. Después, la frase de Luca (IA, voz sintética), «Contenuto a scopo informativo ed educativo. Non costituisce
 consulenza finanziaria né sollecitazione all'investimento» y «Sono dati, non una raccomandazione». Nunca «da comprare», «occasione»,
 «sottovalutata», precios objetivo propios ni recomendaciones (CONSOB / MiFID II / MAR).
