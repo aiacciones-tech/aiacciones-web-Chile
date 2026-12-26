@@ -1,4 +1,4 @@
-# Diagnóstico Wall Street auf Deutsch (2026-12-26 18:32 UTC, últimos 7 días)
+# Diagnóstico Wall Street auf Deutsch (2026-12-26 18:32 UTC, últimos 14 días)
 
 Canal Wall Street auf Deutsch (@wallstreetaufdeutsch): **6 suscriptores**, 6309 vistas, 132 videos.
 
@@ -75,86 +75,94 @@ Playlists: [{'titulo': 'Dividenden der Woche | US-Aktien und Index-ETFs', 'video
 ## total
 
 ['views', 'estimatedMinutesWatched', 'averageViewDuration', 'averageViewPercentage', 'subscribersGained', 'subscribersLost', 'likes', 'shares', 'comments']
-[899, 86, 20, 33.96, 1, 1, 2, 0, 5]
+[1997, 247, 22, 38.89, 3, 2, 11, 1, 8]
 
 ## tipo
 
 ['creatorContentType', 'views', 'estimatedMinutesWatched', 'averageViewDuration', 'averageViewPercentage', 'subscribersGained']
-['shorts', 869, 79, 20, 53.66, 1]
-['videoOnDemand', 35, 7, 26, 7.449999999999999, 0]
+['shorts', 1912, 197, 18, 46.06, 2]
+['videoOnDemand', 90, 50, 82, 25.36, 1]
 
 ## trafico
 
 ['insightTrafficSourceType', 'views', 'estimatedMinutesWatched']
-['SHORTS', 724, 53]
-['YT_SEARCH', 145, 26]
-['YT_OTHER_PAGE', 14, 2]
-['YT_CHANNEL', 10, 3]
-['SUBSCRIBER', 3, 0]
-['NO_LINK_OTHER', 2, 0]
-['EXT_URL', 1, 0]
+['SHORTS', 1570, 134]
+['YT_SEARCH', 357, 84]
+['YT_OTHER_PAGE', 34, 5]
+['YT_CHANNEL', 14, 4]
+['SUBSCRIBER', 10, 0]
+['NO_LINK_OTHER', 5, 2]
+['RELATED_VIDEO', 3, 15]
+['EXT_URL', 3, 0]
+['NOTIFICATION', 1, 0]
 
 ## trafico_tipo
 
 ['creatorContentType', 'insightTrafficSourceType', 'views']
-['shorts', 'SHORTS', 724]
-['shorts', 'YT_SEARCH', 122]
-['videoOnDemand', 'YT_SEARCH', 23]
-['shorts', 'YT_OTHER_PAGE', 14]
-['videoOnDemand', 'YT_CHANNEL', 9]
-['videoOnDemand', 'SUBSCRIBER', 2]
-['shorts', 'NO_LINK_OTHER', 1]
+['shorts', 'SHORTS', 1570]
+['shorts', 'YT_SEARCH', 293]
+['videoOnDemand', 'YT_SEARCH', 64]
+['shorts', 'YT_OTHER_PAGE', 34]
+['videoOnDemand', 'YT_CHANNEL', 10]
+['videoOnDemand', 'SUBSCRIBER', 9]
+['shorts', 'YT_CHANNEL', 4]
+['shorts', 'NO_LINK_OTHER', 3]
+['videoOnDemand', 'RELATED_VIDEO', 3]
+['videoOnDemand', 'NO_LINK_OTHER', 2]
+['videoOnDemand', 'EXT_URL', 2]
 ['shorts', 'SUBSCRIBER', 1]
-['shorts', 'YT_CHANNEL', 1]
 ['shorts', 'EXT_URL', 1]
-['videoOnDemand', 'NO_LINK_OTHER', 1]
+['shorts', 'NOTIFICATION', 1]
 
 ## pais
 
 ['country', 'views', 'estimatedMinutesWatched', 'subscribersGained']
-['DE', 724, 66, 0]
+['DE', 1537, 155, 0]
+['AT', 28, 2, 0]
 ['CH', 0, 0, 0]
 
 ## suscrito
 
 ['subscribedStatus', 'views', 'estimatedMinutesWatched']
-['UNSUBSCRIBED', 894, 84]
-['SUBSCRIBED', 5, 1]
+['UNSUBSCRIBED', 1990, 245]
+['SUBSCRIBED', 7, 1]
 
 ## dispositivo
 
 ['deviceType', 'views']
-['MOBILE', 706]
-['DESKTOP', 92]
-['TABLET', 80]
-['TV', 21]
+['MOBILE', 1531]
+['DESKTOP', 228]
+['TABLET', 187]
+['TV', 48]
 
 ## busquedas
 
 ['insightTrafficSourceDetail', 'views']
-['rheinmetall aktie', 13]
-['aktien', 10]
-['pfizer aktie', 8]
-['infineon aktie', 7]
+['rheinmetall aktie', 26]
+['nvidia aktie', 21]
+['infineon aktie', 13]
+['mtu aktie', 13]
+['pfizer aktie', 12]
+['aktien', 11]
+['broadcom aktie', 11]
+['oracle aktie', 10]
+['micron aktie', 9]
+['bayer aktie', 8]
+['wallstreet online', 8]
+['alphabet aktie', 7]
 ['mercedes aktie', 5]
-['mtu aktie', 5]
-['nvidia aktie', 5]
+['micron technology aktie', 5]
+['take two aktie', 5]
+['bmw aktie', 4]
+['heidelberg materials aktie', 4]
 ['nike aktie', 3]
 ['sandisk aktie', 3]
-['wallstreet online', 3]
 ['200 tage', 2]
 ['anthropic aktie', 2]
 ['china aktien', 2]
+['fenerbahçe', 2]
 ['meta aktie', 2]
-['alibaba aktie', 1]
-['atlassian aktie', 1]
-['bayer aktie', 1]
-['dax', 1]
-['dividenden', 1]
-['micron aktie', 1]
-['micron technology aktie', 1]
-['netflix aktie', 1]
-['vistra energy aktie', 1]
+['micron', 2]
 
 ## demografia
 
