@@ -5,7 +5,7 @@
   "vistas": 5235,
   "videos": {
    "L4WR2UY4r2s": 0,
-   "FpWbKBtYwtI": 2,
+   "FpWbKBtYwtI": 3,
    "tiI4q8mcqME": 4,
    "WLRTCzcCU-0": 47,
    "SeguU73LiQ8": 1,
@@ -96,26 +96,26 @@
  "telegram": 2,
  "buffer": {
   "Instagram": {
-   "posts": 6,
+   "posts": 11,
    "reactions": 0,
    "comments": 0,
-   "views": 6,
+   "views": 20,
    "shares": 0,
    "saves": 0,
-   "totalTimeWatched": 0.11000000000000001,
-   "averageTimeWatched": 4.3100000000000005,
-   "reach": 6
+   "totalTimeWatched": 0.49,
+   "averageTimeWatched": 11.63,
+   "reach": 19
   },
   "X": {
-   "posts": 6,
+   "posts": 11,
    "reactions": 0,
    "comments": 0,
    "reposts": 0,
-   "impressions": 57,
+   "impressions": 155,
    "clicks": 2
   },
   "TikTok": {
-   "posts": 6,
+   "posts": 11,
    "reactions": 0,
    "comments": 0,
    "views": 0,
@@ -125,7 +125,7 @@
    "averageTimeWatched": 0
   },
   "LinkedIn": {
-   "posts": 6,
+   "posts": 11,
    "reactions": 0,
    "comments": 0,
    "impressions": 0,
@@ -133,10 +133,10 @@
    "shares": 0
   },
   "Threads": {
-   "posts": 6,
+   "posts": 11,
    "reactions": 0,
    "comments": 0,
-   "views": 6,
+   "views": 15,
    "quotes": 0,
    "reposts": 0,
    "shares": 0

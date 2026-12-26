@@ -1,40 +1,40 @@
 # Informe semanal · Bahrain AI Stocks · 2026-12-26
 
-Semana del 2026-12-19 al 2026-12-26 (UTC). Comparado con el informe del 2026-12-25.
+Semana del 2026-12-12 al 2026-12-26 (UTC). Comparado con el informe del 2026-12-26.
 
 ## Resumen
 
 | Red | Seguidores | Esta semana |
 |---|---|---|
-| YouTube | 10 (+0) | 12 videos nuevos · 333 vistas |
-| Instagram | — | 6 posts · 6 alcance · 6 vistas |
-| LinkedIn | — | 6 posts |
-| Threads | — | 6 posts · 6 vistas |
-| TikTok | — | 6 posts |
-| X | — | 6 posts · 57 impresiones · 2 clics |
+| YouTube | 10 (+0) | 21 videos nuevos · 1.343 vistas |
+| Instagram | — | 11 posts · 19 alcance · 20 vistas |
+| LinkedIn | — | 11 posts |
+| Threads | — | 11 posts · 15 vistas |
+| TikTok | — | 11 posts |
+| X | — | 11 posts · 155 impresiones · 2 clics |
 | Telegram | 2 (+0) | — |
 
 ## YouTube
 
-- Canal: 10 suscriptores (+0), 5.235 vistas en total (+4), 87 videos.
-- Del 2026-12-19 al 2026-12-25 (YouTube Analytics): 333 vistas, 17 minutos vistos, 10 s de duración media, +1 / −0 suscriptores, 1 me gusta, 0 comentarios, 0 compartidos.
-- De dónde vienen las vistas: SHORTS 307, YT_SEARCH 20, RELATED_VIDEO 4, NO_LINK_OTHER 1, YT_OTHER_PAGE 1.
-- Países: IQ 0, SA 0.
+- Canal: 10 suscriptores (+0), 5.235 vistas en total (+0), 87 videos.
+- Del 2026-12-12 al 2026-12-25 (YouTube Analytics): 1.343 vistas, 91 minutos vistos, 22 s de duración media, +3 / −0 suscriptores, 8 me gusta, 0 comentarios, 0 compartidos.
+- De dónde vienen las vistas: SHORTS 1.252, YT_SEARCH 80, RELATED_VIDEO 6, EXT_URL 3, NO_LINK_OTHER 1, YT_OTHER_PAGE 1.
+- Países: IQ 228, DZ 89, DE 0, EG 0, ID 0, JO 0, PS 0, SA 0.
 
-**Los más vistos del 2026-12-19 al 2026-12-25 (Analytics)**
+**Los más vistos del 2026-12-12 al 2026-12-25 (Analytics)**
 
 | Video | Vistas | Minutos | % visto | Suscr. |
 |---|---|---|---|---|
+| [بورصة البحرين 15 ديسمبر 2026: السلام يقود قبل العطلة #Shorts](https://youtu.be/QNbs9eIU0cA) | 769 | 53 | 74 % | 1 |
 | [بورصة البحرين 20 ديسمبر 2026: مصرف السلام عند قمة 52 أسبوعًا](https://youtu.be/4dKsHJqtY2A) | 138 | 6 | 26 % | 1 |
+| [بورصة البحرين 13 ديسمبر 2026: القوة النسبية تتجاوز 30 #Short](https://youtu.be/GFw5GcxXVyg) | 102 | 2 | 16 % | 0 |
+| [بورصة البحرين 14 ديسمبر 2026: 7 أسهم تتراجع مقابل سهم واحد #](https://youtu.be/_h09ZMdqRko) | 59 | 4 | 33 % | 0 |
 | [حجم التداول في أقل من دقيقة: مثال بنك البحرين والكويت #Short](https://youtu.be/lDBLoWjMYDI) | 57 | 2 | 27 % | 0 |
+| [خط الاتجاه في أقل من دقيقة: مثال بنك البحرين والكويت #Shorts](https://youtu.be/trIAYrpLOVQ) | 53 | 4 | 39 % | 0 |
 | [بورصة البحرين 23 ديسمبر 2026: جي إف إتش يقود +2% #Shorts](https://youtu.be/ij5wcYWARaA) | 42 | 1 | 18 % | 0 |
 | [بورصة البحرين 21 ديسمبر 2026: ألبا تضغط والسلام عند قمة جديد](https://youtu.be/b5lQF1_TXGA) | 41 | 1 | 31 % | 0 |
 | [بورصة البحرين 22 ديسمبر 2026: تصمد والخليج يتراجع #Shorts](https://youtu.be/MHd-RoQDJfs) | 34 | 4 | 38 % | 0 |
-| [تقويم النتائج الأسبوعي: بايتشكس وكيه بي هوم في أسبوع عيد الم](https://youtu.be/szOpISN1XPw) | 8 | 0 | 11 % | 0 |
-| [بورصة البحرين 13 ديسمبر 2026: القوة النسبية تتجاوز 30 #Short](https://youtu.be/GFw5GcxXVyg) | 4 | 0 | 0 % | 0 |
-| [بورصة البحرين اليوم (21 ديسمبر 2026): المؤشر العام -0.15% إل](https://youtu.be/RJvlq2xYriY) | 3 | 0 | 1 % | 0 |
-| [بورصة البحرين اليوم (20 ديسمبر 2026): المؤشر العام +0.41% إل](https://youtu.be/J4ihDkVpTP8) | 2 | 0 | 3 % | 0 |
-| [بورصة البحرين 15 ديسمبر 2026: السلام يقود قبل العطلة #Shorts](https://youtu.be/QNbs9eIU0cA) | 2 | 0 | 0 % | 0 |
+| [هبوط وول ستريت 3%: ماذا يعني لبورصة البحرين؟ #Shorts](https://youtu.be/HeX9eOLwYcU) | 11 | 0 | 24 % | 0 |
 
 **Videos largos: los 10 con más vistas** (36 en total, 88 vistas)
 
@@ -51,7 +51,7 @@ Semana del 2026-12-19 al 2026-12-26 (UTC). Comparado con el informe del 2026-12-
 | [الدعم والمقاومة ببساطة: شرح على سهم ألبا / التحليل الفني ببس](https://youtu.be/K6n7HkE_gi8) | 2026-11-28 | 4 | +0 | 0 | 0 |
 | [بورصة البحرين اليوم (24 نوفمبر 2026): المؤشر العام +0.04% إل](https://youtu.be/0MFe7hk7MSM) | 2026-11-24 | 4 | +0 | 0 | 0 |
 
-**Shorts: los 10 con más vistas** (51 en total, 5.149 vistas)
+**Shorts: los 10 con más vistas** (51 en total, 5.150 vistas)
 
 | Video | Publicado | Vistas | Semana | Me gusta | Coment. |
 |---|---|---|---|---|---|
@@ -68,44 +68,50 @@ Semana del 2026-12-19 al 2026-12-26 (UTC). Comparado con el informe del 2026-12-
 
 ## X, Facebook, Instagram, TikTok y Threads (vía Buffer)
 
-**Instagram** (bahrainaistocks): 6 posts enviados en la semana.
+**Instagram** (bahrainaistocks): 11 posts enviados en la semana.
 
 | Post | Fecha | Alcance | Vistas |
 |---|---|---|---|
+| [📅 تقويم النتائج الأسبوعي: أسبوع هادئ لعيد الميلاد، تتصدره بايتشكس وكيه](https://www.instagram.com/reel/DhI1pO-nO7s/) | 2026-12-19 | 8 | 8 |
+| [بورصة البحرين، الأحد 13 ديسمبر 2026: المؤشر العام +0.34% إلى 1,796.77 ](https://www.instagram.com/reel/Dg4w-4CzILM/) | 2026-12-13 | 3 | 3 |
+| [حجم التداول في أقل من دقيقة، على الرسم البياني الحقيقي لسهم بنك البحري](https://www.instagram.com/reel/DhIiwdKHJ2D/) | 2026-12-19 | 2 | 3 |
 | [بورصة البحرين، الاثنين 21 ديسمبر 2026: المؤشر العام -0.15% إلى 1,795.7](https://www.instagram.com/reel/DhNX6vdMeYy/) | 2026-12-21 | 2 | 2 |
 | [بورصة البحرين، الأحد 20 ديسمبر 2026: المؤشر العام +0.41% إلى 1,798.48 ](https://www.instagram.com/reel/DhKzVybBC9g/) | 2026-12-20 | 2 | 2 |
 | [بورصة البحرين، الأربعاء 23 ديسمبر 2026: المؤشر العام +0.09% إلى 1,797.](https://www.instagram.com/reel/DhSiLtZNrM2/) | 2026-12-23 | 1 | 1 |
 | [بورصة البحرين، الثلاثاء 22 ديسمبر 2026: المؤشر العام +0.03% إلى 1,796.](https://www.instagram.com/reel/DhP8O6GCroq/) | 2026-12-22 | 1 | 1 |
 | [مؤشر القوة النسبية RSI في أقل من دقيقة، على الرسم البياني الحقيقي لسهم](https://www.instagram.com/reel/DhakxoUhiBB/) | 2026-12-26 | 0 | 0 |
-| [بورصة البحرين، الخميس 24 ديسمبر 2026: المؤشر العام +0.31% إلى 1,803.47](https://www.instagram.com/reel/DhVFpEChjYz/) | 2026-12-24 | 0 | 0 |
 
-**LinkedIn** (bahrainaistocks): 6 posts enviados en la semana.
+**LinkedIn** (bahrainaistocks): 11 posts enviados en la semana.
 Buffer no devuelve métricas de estos posts (puede que el plan gratis no las incluya, o que todavía no las haya recogido) o están todas en 0.
 
-**Threads** (bahrainaistocks): 6 posts enviados en la semana.
+**Threads** (bahrainaistocks): 11 posts enviados en la semana.
 
 | Post | Fecha | Vistas |
 |---|---|---|
 | [بورصة البحرين 23 ديسمبر 2026:](https://www.threads.com/@bahrainaistocks/post/DhSiJ_ZG_0v) | 2026-12-23 | 4 |
+| [بورصة البحرين 15 ديسمبر 2026:](https://www.threads.com/@bahrainaistocks/post/Dg975KKETJ9) | 2026-12-15 | 4 |
+| [بورصة البحرين 13 ديسمبر 2026:](https://www.threads.com/@bahrainaistocks/post/Dg4xqFEloB1) | 2026-12-13 | 4 |
 | [بورصة البحرين 21 ديسمبر 2026:](https://www.threads.com/@bahrainaistocks/post/DhNX49_Fucf) | 2026-12-21 | 1 |
 | [بورصة البحرين 20 ديسمبر 2026:](https://www.threads.com/@bahrainaistocks/post/DhKzREXnjQa) | 2026-12-20 | 1 |
+| [بورصة البحرين 14 ديسمبر 2026:](https://www.threads.com/@bahrainaistocks/post/Dg7W-CRFhnV) | 2026-12-14 | 1 |
 | [التحليل الفني ببساطة / الحلقة 5: مؤشر القوة النسبية RSI](https://www.threads.com/@bahrainaistocks/post/DhalhNsG0e-) | 2026-12-26 | 0 |
 | [بورصة البحرين 24 ديسمبر 2026:](https://www.threads.com/@bahrainaistocks/post/DhVGM6uEYdU) | 2026-12-24 | 0 |
-| [بورصة البحرين 22 ديسمبر 2026:](https://www.threads.com/@bahrainaistocks/post/DhP89-pnKF_) | 2026-12-22 | 0 |
 
-**TikTok** (bahrainaistocks): 6 posts enviados en la semana.
+**TikTok** (bahrainaistocks): 11 posts enviados en la semana.
 Buffer no devuelve métricas de estos posts (puede que el plan gratis no las incluya, o que todavía no las haya recogido) o están todas en 0.
 
-**X** (BahrainAIStocks): 6 posts enviados en la semana.
+**X** (BahrainAIStocks): 11 posts enviados en la semana.
 
 | Post | Fecha | Impresiones | Clics |
 |---|---|---|---|
+| [بورصة البحرين 14 ديسمبر 2026:](https://x.com/2119152074629746688/status/2132439297756184808) | 2026-12-14 | 48 | 0 |
+| [بورصة البحرين 15 ديسمبر 2026:](https://x.com/2119152074629746688/status/2132801979210441147) | 2026-12-15 | 22 | 0 |
 | [بورصة البحرين 21 ديسمبر 2026:](https://x.com/2119152074629746688/status/2134974601155182956) | 2026-12-21 | 15 | 0 |
 | [بورصة البحرين 24 ديسمبر 2026:](https://x.com/2119152074629746688/status/2136061601715306873) | 2026-12-24 | 13 | 0 |
 | [بورصة البحرين 23 ديسمبر 2026:](https://x.com/2119152074629746688/status/2135700864039805336) | 2026-12-23 | 11 | 2 |
+| [بورصة البحرين 13 ديسمبر 2026:](https://x.com/2119152074629746688/status/2132075759669805319) | 2026-12-13 | 13 | 0 |
 | [بورصة البحرين 22 ديسمبر 2026:](https://x.com/2119152074629746688/status/2135337559014130045) | 2026-12-22 | 10 | 0 |
 | [بورصة البحرين 20 ديسمبر 2026:](https://x.com/2119152074629746688/status/2134612548758446455) | 2026-12-20 | 8 | 0 |
-| [التحليل الفني ببساطة / الحلقة 5: مؤشر القوة النسبية RSI](https://x.com/2119152074629746688/status/2136834159083483568) | 2026-12-26 | 0 | 0 |
 
 ## Telegram
 
