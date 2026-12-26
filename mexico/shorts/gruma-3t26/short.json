@@ -1,0 +1,91 @@
+{
+  "empresa": "Gruma",
+  "periodo": "3T26",
+  "out": "short.mp4",
+  "voz": "es-MX-JorgeNeural",
+  "rate": "+5%",
+  "fuente": "Fuente: reporte 3T26 de Gruma (21-oct-2026),\nvía El CEO y The Rio Times.",
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "kicker": "Bolsa Mexicana · GRUMA",
+      "big": "-4%",
+      "color": "rojo",
+      "big_label": "EBITDA vs. 3T25",
+      "titulo": "Gruma vende más\ny gana menos…",
+      "pregunta": "¿Se le enfría Estados Unidos?",
+      "voz": "Menos 4 por ciento. Eso cayó el flujo operativo de Gruma, la dueña de Maseca, aunque vendió más. Soy Mateo, presentador con IA, y te lo explico."
+    },
+    {
+      "tipo": "cifra",
+      "n": 1,
+      "label": "Ventas netas",
+      "big": "US$1,651 M",
+      "big_fs": 150,
+      "delta": "+1% vs. 3T25",
+      "color": "verde",
+      "nota": "Julio a septiembre de 2026.",
+      "voz": "Uno. Vendió mil 650 millones de dólares, uno por ciento más."
+    },
+    {
+      "tipo": "cifra",
+      "n": 2,
+      "label": "Volumen vendido",
+      "big": "1.07 M t",
+      "big_fs": 170,
+      "delta": "-2% vs. 3T25",
+      "color": "rojo",
+      "nota": "Toneladas vendidas en el trimestre.",
+      "voz": "Dos. Pero vendió 2 por ciento menos toneladas: 1.07 millones."
+    },
+    {
+      "tipo": "kpis",
+      "n": 3,
+      "label": "Tres: Gruma en México",
+      "items": [
+        ["-1%", "Ventas", "rojo"],
+        ["+4%", "EBITDA", "verde"]
+      ],
+      "voz": "Tres. En México, las ventas bajaron uno por ciento, pero el flujo operativo subió 4 por ciento."
+    },
+    {
+      "tipo": "cifra",
+      "n": 4,
+      "label": "Utilidad neta",
+      "big": "US$131.6 M",
+      "big_fs": 150,
+      "delta": "-1% vs. 3T25",
+      "color": "rojo",
+      "nota": "La debilidad vino de Estados Unidos.",
+      "voz": "Cuatro. Ganó 131.6 millones de dólares, uno por ciento menos, por la debilidad en Estados Unidos."
+    },
+    {
+      "tipo": "fin",
+      "nombre": "Gruma · 3T26",
+      "titular": "México aguanta;\nEE. UU. pesa.",
+      "cta": "Suscríbete: más acciones BMV",
+      "voz": "Son datos, no recomendación. AI Acciones México no tiene posiciones en las empresas analizadas. Suscríbete para ver más acciones de la Bolsa Mexicana."
+    }
+  ],
+  "youtube": {
+    "privacy": "public",
+    "title": "Gruma (Maseca) vende más y gana menos: -4% | 3T26 #Shorts",
+    "description": "Gruma (GRUMA), la dueña de Maseca y Mission, en el tercer trimestre de 2026, en 4 cifras:\n• Ventas netas: US$1,650.6 millones (+1%).\n• Volumen: 1.07 millones de toneladas (-2%).\n• México: ventas -1%, EBITDA +4%.\n• Utilidad neta: US$131.6 millones (-1%). El EBITDA consolidado bajó 4%, a US$280.3 millones, por la debilidad en Estados Unidos.\n\nFuente: reporte del 3T26 de Gruma (21 de octubre de 2026), vía El CEO y The Rio Times.\n\nHerramientas que usamos para seguir la Bolsa (enlace de afiliado: si te suscribes, el canal puede recibir una comisión sin costo extra para ti): https://aiacciones.es/mexico/?utm_source=youtube&utm_medium=descripcion&utm_campaign=herramientas\n\nPresenta Mateo, el presentador virtual de AI Acciones México: es una inteligencia artificial; su voz es sintética y el análisis se revisa con las fuentes oficiales.\n\nSon datos, no recomendación. AI Acciones México no tiene posiciones en las empresas analizadas. Invertir conlleva riesgo.\n\n#Gruma #Maseca #GRUMA #BolsaMexicana #BMV #Shorts",
+    "tags": ["Gruma", "Maseca", "GRUMA", "Mission Foods", "resultados 3T26", "Bolsa Mexicana de Valores", "BMV", "AI Acciones México"]
+  },
+  "redes": {
+    "facebook": "Gruma, la dueña de Maseca, vendió más pero su flujo operativo cayó 4% en el 3T26 🌽\n\n• Ventas: US$1,650.6 M (+1%)\n• Volumen: 1.07 M t (-2%)\n• México: ventas -1%, EBITDA +4%\n• Utilidad neta: US$131.6 M (-1%)\n\nMás acciones de la Bolsa Mexicana en YouTube 👉 https://www.youtube.com/@aiaccionesmexico\n\nPresenta Mateo, presentador virtual con IA (voz sintética). Son datos, no recomendación.\n\n#Gruma #Maseca #BolsaMexicana #BMV",
+    "instagram": "Gruma, la dueña de Maseca, vendió más pero su flujo operativo cayó 4% en el 3T26 🌽\n\n• Ventas: US$1,650.6 M (+1%)\n• Volumen: 1.07 M t (-2%)\n• México: ventas -1%, EBITDA +4%\n• Utilidad neta: US$131.6 M (-1%)\n\nMás acciones de la Bolsa Mexicana en YouTube: @aiaccionesmexico (enlace en el perfil)\n\nPresenta Mateo, presentador virtual con IA (voz sintética). Son datos, no recomendación.\n\n#Gruma #Maseca #GRUMA #BolsaMexicana #BMV",
+    "threads": "Gruma, la dueña de Maseca, vendió más pero su flujo operativo cayó 4% en el 3T26 🌽\n\n• Ventas: US$1,650.6 M (+1%)\n• Volumen: 1.07 M t (-2%)\n• México: ventas -1%, EBITDA +4%\n• Utilidad: US$131.6 M (-1%)\n\nMás acciones de la BMV en YouTube: @aiaccionesmexico\n\nPresenta Mateo, presentador con IA (voz sintética). Son datos, no recomendación."
+  },
+  "verificacion": {
+    "fuentes": [
+      "https://elceo.com/mercados/gruma-reduce-ganancias-trimestre-debilidad-estados-unidos/",
+      "https://www.riotimesonline.com/gruma-profit-third-quarter-us-demand-weak-2026/"
+    ],
+    "fuera": [
+      "Gruma USA (ventas -4%, volumen -4%, utilidad de operación -22%): solo The Rio Times",
+      "Foto: sin foto libre de Gruma en Wikimedia Commons (dos búsquedas sin resultados)"
+    ]
+  }
+}
