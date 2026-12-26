@@ -110,6 +110,7 @@ else:
             k = pos[m["fecha"]]; ax.plot([k], [IND[g["lineas"][0]["ind"]][J][k]], "o", ms=34, mfc="none", mec=FG, mew=5)
     ax.set_xlim(-1, len(V))
 if g is None:
+    if th.get("captura"): f.text(0.97, 0.035, "Gráfico: TradingView", color=FG, fontsize=20, weight="bold", ha="right", va="center")
     f.canvas.draw(); _ov = np.asarray(f.canvas.buffer_rgba()).copy(); plt.close(f)
     os.environ.setdefault("FOTOS_DIR", os.path.join(HERE, "fotos"))
     if th.get("captura"):   # capítulos técnicos con capturas de TradingView: la captura, oscurecida, de fondo
