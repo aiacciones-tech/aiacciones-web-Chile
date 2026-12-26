@@ -1,0 +1,315 @@
+{
+ "generado": "2026-12-26T12:24:19+00:00",
+ "inicio": "2026-10-01",
+ "fuente": "TradingView",
+ "empresas": [
+  {
+   "ticker": "NVDA",
+   "simbolo": "NASDAQ:NVDA",
+   "cap": 3403920043945,
+   "evento": {
+    "fecha": "2026-11-17",
+    "hora_utc": "2026-11-17T21:21+00:00",
+    "periodo": "2026-Q3",
+    "fin_periodo": "2026-10-31",
+    "datos_listos": true
+   },
+   "proxima": "2027-02-24T12:00+00:00",
+   "proxima_ny": "2027-02-24"
+  },
+  {
+   "ticker": "MSFT",
+   "simbolo": "NASDAQ:MSFT",
+   "cap": 3465285099239,
+   "evento": {
+    "fecha": "2026-10-28",
+    "hora_utc": "2026-10-28T20:08+00:00",
+    "periodo": "2027-Q1",
+    "fin_periodo": "2026-09-30",
+    "datos_listos": true
+   },
+   "proxima": "2027-01-26T12:00+00:00",
+   "proxima_ny": "2027-01-26"
+  },
+  {
+   "ticker": "AAPL",
+   "simbolo": "NASDAQ:AAPL",
+   "cap": 5023339422849,
+   "evento": {
+    "fecha": "2026-11-02",
+    "hora_utc": "2026-11-02T21:30+00:00",
+    "periodo": "2026-Q4",
+    "fin_periodo": "2026-09-30",
+    "datos_listos": true
+   },
+   "proxima": "2027-02-04T12:00+00:00",
+   "proxima_ny": "2027-02-04"
+  },
+  {
+   "ticker": "GOOGL",
+   "simbolo": "NASDAQ:GOOGL",
+   "cap": 3559733851990,
+   "evento": {
+    "fecha": "2026-10-28",
+    "hora_utc": "2026-10-28T21:10+00:00",
+    "periodo": "2026-Q3",
+    "fin_periodo": "2026-09-30",
+    "datos_listos": true
+   },
+   "proxima": "2027-02-02T12:00+00:00",
+   "proxima_ny": "2027-02-02"
+  },
+  {
+   "ticker": "AMZN",
+   "simbolo": "NASDAQ:AMZN",
+   "cap": 2965070395034,
+   "evento": {
+    "fecha": "2026-10-29",
+    "hora_utc": "2026-10-29T20:03+00:00",
+    "periodo": "2026-Q3",
+    "fin_periodo": "2026-09-30",
+    "datos_listos": true
+   },
+   "proxima": "2027-02-04T12:00+00:00",
+   "proxima_ny": "2027-02-04"
+  },
+  {
+   "ticker": "META",
+   "simbolo": "NASDAQ:META",
+   "cap": 1883668507704,
+   "evento": {
+    "fecha": "2026-10-21",
+    "hora_utc": "2026-10-21T20:03+00:00",
+    "periodo": "2026-Q3",
+    "fin_periodo": "2026-09-30",
+    "datos_listos": true
+   },
+   "proxima": "2027-02-03T12:00+00:00",
+   "proxima_ny": "2027-02-03"
+  },
+  {
+   "ticker": "AVGO",
+   "simbolo": "NASDAQ:AVGO",
+   "cap": 1905840606328,
+   "evento": {
+    "fecha": "2026-12-09",
+    "hora_utc": "2026-12-09T21:34+00:00",
+    "periodo": "2026-Q4",
+    "fin_periodo": "2026-10-31",
+    "datos_listos": true
+   },
+   "proxima": "2027-03-11T12:00+00:00",
+   "proxima_ny": "2027-03-11"
+  },
+  {
+   "ticker": "TSLA",
+   "simbolo": "NASDAQ:TSLA",
+   "cap": 1555489307023,
+   "evento": {
+    "fecha": "2026-10-21",
+    "hora_utc": "2026-10-21T20:06+00:00",
+    "periodo": "2026-Q3",
+    "fin_periodo": "2026-09-30",
+    "datos_listos": true
+   },
+   "proxima": "2027-02-03T12:00+00:00",
+   "proxima_ny": "2027-02-03"
+  },
+  {
+   "ticker": "BRK",
+   "simbolo": "NYSE:BRK.A",
+   "cap": 1248993010461,
+   "evento": {
+    "fecha": "2026-11-07",
+    "hora_utc": "2026-11-07T05:00+00:00",
+    "periodo": "2026-Q3",
+    "fin_periodo": "2026-09-30",
+    "datos_listos": true
+   },
+   "proxima": "2027-02-22T12:00+00:00",
+   "proxima_ny": "2027-02-22"
+  },
+  {
+   "ticker": "JPM",
+   "simbolo": "NYSE:JPM",
+   "cap": 827222396362,
+   "evento": {
+    "fecha": "2026-10-13",
+    "hora_utc": "2026-10-13T10:47+00:00",
+    "periodo": "2026-Q3",
+    "fin_periodo": "2026-09-30",
+    "datos_listos": true
+   },
+   "proxima": "2027-01-14T12:00+00:00",
+   "proxima_ny": "2027-01-14"
+  },
+  {
+   "ticker": "LLY",
+   "simbolo": "NYSE:LLY",
+   "cap": 1269827056981,
+   "evento": {
+    "fecha": "2026-10-29",
+    "hora_utc": "2026-10-29T10:45+00:00",
+    "periodo": "2026-Q3",
+    "fin_periodo": "2026-09-30",
+    "datos_listos": true
+   },
+   "proxima": "2027-02-10T12:00+00:00",
+   "proxima_ny": "2027-02-10"
+  },
+  {
+   "ticker": "WMT",
+   "simbolo": "NASDAQ:WMT",
+   "cap": 987512413244,
+   "evento": {
+    "fecha": "2026-11-19",
+    "hora_utc": "2026-11-19T12:06+00:00",
+    "periodo": "2026-Q3",
+    "fin_periodo": "2026-10-31",
+    "datos_listos": true
+   },
+   "proxima": "2027-02-18T12:00+00:00",
+   "proxima_ny": "2027-02-18"
+  },
+  {
+   "ticker": "ORCL",
+   "simbolo": "NYSE:ORCL",
+   "cap": 376859223333,
+   "evento": {
+    "fecha": "2026-12-14",
+    "hora_utc": "2026-12-14T21:06+00:00",
+    "periodo": "2026-Q2",
+    "fin_periodo": "2026-11-30",
+    "datos_listos": true
+   },
+   "proxima": "2027-03-15T12:00+00:00",
+   "proxima_ny": "2027-03-15"
+  },
+  {
+   "ticker": "V",
+   "simbolo": "NYSE:V",
+   "cap": 828999929476,
+   "evento": {
+    "fecha": "2026-10-27",
+    "hora_utc": "2026-10-27T20:12+00:00",
+    "periodo": "2026-Q4",
+    "fin_periodo": "2026-09-30",
+    "datos_listos": true
+   },
+   "proxima": "2027-01-28T12:00+00:00",
+   "proxima_ny": "2027-01-28"
+  },
+  {
+   "ticker": "MA",
+   "simbolo": "NYSE:MA",
+   "cap": 597182502788,
+   "evento": {
+    "fecha": "2026-10-29",
+    "hora_utc": "2026-10-29T12:01+00:00",
+    "periodo": "2026-Q3",
+    "fin_periodo": "2026-09-30",
+    "datos_listos": true
+   },
+   "proxima": "2027-01-28T12:00+00:00",
+   "proxima_ny": "2027-01-28"
+  },
+  {
+   "ticker": "XOM",
+   "simbolo": "NYSE:XOM",
+   "cap": 653328276462,
+   "evento": {
+    "fecha": "2026-10-30",
+    "hora_utc": "2026-10-30T10:30+00:00",
+    "periodo": "2026-Q3",
+    "fin_periodo": "2026-09-30",
+    "datos_listos": true
+   },
+   "proxima": "2027-02-02T12:00+00:00",
+   "proxima_ny": "2027-02-02"
+  },
+  {
+   "ticker": "NFLX",
+   "simbolo": "NASDAQ:NFLX",
+   "cap": 269333918575.00003,
+   "evento": {
+    "fecha": "2026-10-20",
+    "hora_utc": "2026-10-20T20:09+00:00",
+    "periodo": "2026-Q3",
+    "fin_periodo": "2026-09-30",
+    "datos_listos": true
+   },
+   "proxima": "2027-01-21T21:01+00:00",
+   "proxima_ny": "2027-01-21"
+  },
+  {
+   "ticker": "COST",
+   "simbolo": "NASDAQ:COST",
+   "cap": 466765172707,
+   "evento": {
+    "fecha": "2026-12-10",
+    "hora_utc": "2026-12-10T21:17+00:00",
+    "periodo": "2027-Q1",
+    "fin_periodo": "2026-11-30",
+    "datos_listos": true
+   },
+   "proxima": "2027-03-04T12:00+00:00",
+   "proxima_ny": "2027-03-04"
+  },
+  {
+   "ticker": "JNJ",
+   "simbolo": "NYSE:JNJ",
+   "cap": 620508327142,
+   "evento": {
+    "fecha": "2026-10-13",
+    "hora_utc": "2026-10-13T10:20+00:00",
+    "periodo": "2026-Q3",
+    "fin_periodo": "2026-09-30",
+    "datos_listos": true
+   },
+   "proxima": "2027-01-26T11:20+00:00",
+   "proxima_ny": "2027-01-26"
+  },
+  {
+   "ticker": "PLTR",
+   "simbolo": "NASDAQ:PLTR",
+   "cap": 501560971427,
+   "evento": {
+    "fecha": "2026-11-02",
+    "hora_utc": "2026-11-02T21:08+00:00",
+    "periodo": "2026-Q3",
+    "fin_periodo": "2026-09-30",
+    "datos_listos": true
+   },
+   "proxima": "2027-02-17T12:00+00:00",
+   "proxima_ny": "2027-02-17"
+  },
+  {
+   "ticker": "SPCX",
+   "simbolo": "NASDAQ:SPCX",
+   "cap": 2107101920161,
+   "evento": {
+    "fecha": "2026-10-20",
+    "hora_utc": "2026-10-20T20:05+00:00",
+    "periodo": "2026-Q3",
+    "fin_periodo": "2026-09-30",
+    "datos_listos": true
+   },
+   "proxima": "2027-02-25T12:00+00:00",
+   "proxima_ny": "2027-02-25"
+  },
+  {
+   "ticker": "ANT",
+   "simbolo": "NASDAQ:ANT",
+   "cap": 2099231211478.9998,
+   "evento": {
+    "fecha": "2026-11-10",
+    "hora_utc": "2026-11-10T05:00+00:00",
+    "periodo": "2026-Q3",
+    "fin_periodo": "2026-09-30",
+    "datos_listos": true
+   },
+   "proxima": "2027-02-24T12:00+00:00",
+   "proxima_ny": "2027-02-24"
+  }
+ ]
+}
