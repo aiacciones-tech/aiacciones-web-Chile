@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-26T16:31:37.988969+00:00",
+ "generado": "2026-12-26T18:31:15.519662+00:00",
  "dias": 28,
  "scope": "https://www.googleapis.com/auth/youtube.readonly https://www.googleapis.com/auth/yt-analytics.readonly",
  "canal": {
@@ -3551,7 +3551,7 @@
    ],
    "filas": [
     [
-     2477,
+     2479,
      1556,
      95,
      41,
@@ -3742,7 +3742,7 @@
     ],
     [
      "2026-12-22",
-     102,
+     104,
      46,
      1,
      0

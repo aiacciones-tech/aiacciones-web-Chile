@@ -1,4 +1,4 @@
-# Estadísticas AIAcciones Chile (2026-12-26 16:31 UTC, últimos 28 días)
+# Estadísticas AIAcciones Chile (2026-12-26 18:31 UTC, últimos 28 días)
 
 Canal Ai Acciones Chile (@aiaccioneschile): **71 suscriptores**, 8899 vistas, 205 videos.
 
@@ -58,7 +58,7 @@ Permisos del token: `https://www.googleapis.com/auth/youtube.readonly https://ww
 ## total
 
 ['views', 'estimatedMinutesWatched', 'averageViewDuration', 'averageViewPercentage', 'subscribersGained', 'subscribersLost', 'likes', 'shares', 'comments']
-[2477, 1556, 95, 41, 23, 1, 89, 16, 34]
+[2479, 1556, 95, 41, 23, 1, 89, 16, 34]
 
 ## tipo
 
