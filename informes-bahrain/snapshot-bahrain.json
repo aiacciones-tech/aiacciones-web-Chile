@@ -1,14 +1,16 @@
 {
- "fecha": "2026-12-25",
+ "fecha": "2026-12-26",
  "youtube": {
   "suscriptores": 10,
-  "vistas": 5231,
+  "vistas": 5235,
   "videos": {
+   "L4WR2UY4r2s": 0,
+   "FpWbKBtYwtI": 2,
    "tiI4q8mcqME": 4,
-   "WLRTCzcCU-0": 49,
-   "SeguU73LiQ8": 2,
+   "WLRTCzcCU-0": 47,
+   "SeguU73LiQ8": 1,
    "ij5wcYWARaA": 40,
-   "MHd-RoQDJfs": 34,
+   "MHd-RoQDJfs": 35,
    "E2EkGHSiKD0": 1,
    "RJvlq2xYriY": 3,
    "b5lQF1_TXGA": 41,
@@ -59,7 +61,7 @@
    "Mxl6j69CIv8": 3,
    "r61ZrYV-Lt4": 549,
    "0MFe7hk7MSM": 4,
-   "SuOD5CrRceU": 12,
+   "SuOD5CrRceU": 14,
    "Jx085dEb3AQ": 3,
    "AI-2gQME3Kk": 53,
    "B-amqrLLqWc": 24,
@@ -94,26 +96,26 @@
  "telegram": 2,
  "buffer": {
   "Instagram": {
-   "posts": 7,
+   "posts": 6,
    "reactions": 0,
    "comments": 0,
-   "views": 17,
+   "views": 6,
    "shares": 0,
    "saves": 0,
-   "totalTimeWatched": 0.39,
-   "averageTimeWatched": 9.66,
-   "reach": 16
+   "totalTimeWatched": 0.11000000000000001,
+   "averageTimeWatched": 4.3100000000000005,
+   "reach": 6
   },
   "X": {
-   "posts": 7,
+   "posts": 6,
    "reactions": 0,
    "comments": 0,
    "reposts": 0,
-   "impressions": 62,
+   "impressions": 57,
    "clicks": 2
   },
   "TikTok": {
-   "posts": 7,
+   "posts": 6,
    "reactions": 0,
    "comments": 0,
    "views": 0,
@@ -123,7 +125,7 @@
    "averageTimeWatched": 0
   },
   "LinkedIn": {
-   "posts": 7,
+   "posts": 6,
    "reactions": 0,
    "comments": 0,
    "impressions": 0,
@@ -131,7 +133,7 @@
    "shares": 0
   },
   "Threads": {
-   "posts": 7,
+   "posts": 6,
    "reactions": 0,
    "comments": 0,
    "views": 6,
