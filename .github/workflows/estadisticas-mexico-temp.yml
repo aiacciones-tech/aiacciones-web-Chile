@@ -1,0 +1,20 @@
+# TEMPORAL: estadísticas de solo lectura de AI Acciones México. Se borra al terminar.
+name: Estadísticas México (temporal)
+on:
+  push:
+    branches: [claude/estadisticas-mexico]
+    paths: [mexico/estadisticas/LANZAR]
+permissions:
+  contents: read
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 mexico/estadisticas/stats_mx.py
+        env:
+          YT_MX_CLIENT_ID: ${{ secrets.YT_MX_CLIENT_ID }}
+          YT_MX_CLIENT_SECRET: ${{ secrets.YT_MX_CLIENT_SECRET }}
+          YT_MX_STATS_REFRESH_TOKEN: ${{ secrets.YT_MX_STATS_REFRESH_TOKEN }}
+          BUFFER_MX_TOKEN: ${{ secrets.BUFFER_MX_TOKEN }}
+          TELEGRAM_MX_BOT_TOKEN: ${{ secrets.TELEGRAM_MX_BOT_TOKEN }}
