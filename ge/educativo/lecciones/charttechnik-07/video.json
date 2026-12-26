@@ -1,0 +1,32 @@
+{
+ "base": "charttechnik-07",
+ "folge": 7,
+ "simbolo": "NASDAQ:AMZN",
+ "simbolos_extra": [
+  "NASDAQ:NVDA",
+  "NASDAQ:AMD",
+  "NASDAQ:AAPL",
+  "NASDAQ:MSFT",
+  "NASDAQ:GOOGL",
+  "NASDAQ:NFLX",
+  "NASDAQ:AVGO",
+  "NASDAQ:WMT",
+  "NYSE:JPM",
+  "NASDAQ:COST",
+  "NYSE:ORCL",
+  "NYSE:LLY",
+  "NYSE:V",
+  "NYSE:XOM",
+  "NYSE:JNJ",
+  "NASDAQ:MU",
+  "NASDAQ:TSLA",
+  "NASDAQ:META"
+ ],
+ "velas_n": 700,
+ "ticker": "AMZN",
+ "nombre": "Amazon",
+ "tema": "Kerzenmuster",
+ "ultima_vela": "2026-12-24",
+ "voz": {},
+ "escenas": []
+}
