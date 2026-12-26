@@ -1,0 +1,14 @@
+{
+ "base": "fundamental-06-dewa",
+ "capitulo_n": 6,
+ "simbolo": "DFM:DEWA",
+ "simbolos_extra": ["ADX:ADNOCGAS", "DFM:EMAAR"],
+ "documentos": [
+  {"id": "fs-2025", "url": "https://www.dewa.gov.ae/-/media/Files/Investor-Relations-Files/DEWA_Consolidated-FS-2025_English.ashx"},
+  {"id": "fs-q3-26", "url": "https://www.dewa.gov.ae/-/media/Files/Investor-Relations-Files/Financial-statements-for-the-3rd-QTR-of-2026.ashx"},
+  {"id": "fs-h1-26", "url": "https://www.dewa.gov.ae/-/media/Files/Investor-Relations-Files/Financial-statements-for-the-2nd-QTR-of-2026.ashx"},
+  {"id": "prl-fy25", "url": "https://feeds.dfm.ae/documents/2026/Feb/10/53c34868-d6de-44d5-87ba-310ce204db3a/PRL.Q4.2025.Draft.Vf.pdf"},
+  {"id": "ir-2025", "url": "https://www.dewa.gov.ae/-/media/Files/Investor-Relations-Files/Integrated-report-for-the-year-2025.ashx"}
+ ],
+ "escenas": []
+}
