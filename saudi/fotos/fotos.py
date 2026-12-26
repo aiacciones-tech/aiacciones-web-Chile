@@ -74,6 +74,8 @@ def poner(arr, t, x, y, w, h, alpha=1.0, radio=22):
     im = Image.fromarray(f.copy()); d = ImageDraw.Draw(im, "RGBA")
     fs = 17; c, fu = _texto(credito(t)); fnt = ImageFont.truetype(fu, fs) if fu else ImageFont.load_default()
     tw = d.textlength(c, font=fnt)
+    while fu and tw > w - 24 and fs > 11:  # crédito largo: letra más pequeña para que quepa entero en la foto
+        fs -= 1; fnt = ImageFont.truetype(fu, fs); tw = d.textlength(c, font=fnt)
     d.rectangle((w - tw - 22, h - fs - 14, w, h), fill=(0, 0, 0, 150)); d.text((w - tw - 12, h - fs - 9), c, fill=(235, 235, 235, 255), font=fnt)
     reg = Image.fromarray(arr[y:y + h, x:x + w]); reg.paste(im, (0, 0), m); arr[y:y + h, x:x + w] = np.asarray(reg)
     return True
