@@ -1,0 +1,453 @@
+{
+ "base": "at-03-gmexico",
+ "capitulo_n": 3,
+ "tipo": "tecnico",
+ "simbolo": "BMV:GMEXICO/B",
+ "ticker": "GMEXICO B",
+ "nombre": "Grupo México",
+ "tema": "Tendencias y directrices",
+ "ultima_vela": "2026-12-24",
+ "publicacion": "2026-12-27",
+ "publicar_utc": "2026-12-27T16:00:00Z",
+ "decimales": 2,
+ "portada_txt": "Con el gráfico real de Grupo México, la mayor empresa de la Bolsa Mexicana",
+ "escenas": [
+  {
+   "id": "intro",
+   "tipo": "portada",
+   "capitulo": "Introducción",
+   "foto": "asarco-mission-tajo.jpg",
+   "sub": "Máximos, mínimos y la línea que los une",
+   "voz": "Hola, soy Mateo, presentador con IA de AI Acciones México. Una tendencia es la dirección que lleva el precio: si cada máximo y cada mínimo quedan más arriba que los anteriores, es alcista. En 2026, Grupo México encadenó mínimos cada vez más altos de marzo a septiembre… hasta que en noviembre esa serie se rompió. Hoy veremos cómo se reconoce una tendencia y cómo se dibuja una directriz, siempre sobre el gráfico real. Esto es «Bolsa explicada fácil»: hace dos semanas vimos soportes y resistencias, y hoy damos el siguiente paso. Contenido educativo; no es una recomendación de inversión."
+  },
+  {
+   "id": "que_es",
+   "tipo": "puntos",
+   "capitulo": "Qué es una tendencia",
+   "kicker": "El concepto",
+   "titulo": "Tres tendencias posibles",
+   "puntos": [
+    [
+     "Alcista",
+     "Cada máximo y cada mínimo, más altos que los anteriores."
+    ],
+    [
+     "Bajista",
+     "Cada máximo y cada mínimo, más bajos que los anteriores."
+    ],
+    [
+     "Lateral",
+     "El precio va y viene entre un techo y un suelo, sin dirección clara."
+    ],
+    [
+     "Plazo",
+     "Una misma acción puede tener una tendencia en el gráfico mensual y otra en el diario."
+    ]
+   ],
+   "voz": "Primero, el concepto. El precio nunca va en línea recta: sube, retrocede, vuelve a subir. Por eso la tendencia se mira en los puntos de giro, los máximos y los mínimos. Si cada máximo y cada mínimo son más altos que los anteriores, la tendencia es alcista. Si cada uno es más bajo, es bajista. Y si el precio va y viene entre un techo y un suelo, es lateral. Un detalle importante: depende del plazo. Una acción puede estar en tendencia alcista en el gráfico mensual y en tendencia bajista en el diario, al mismo tiempo."
+  },
+  {
+   "id": "esquema_alcista",
+   "tipo": "esquema",
+   "modo": "alcista",
+   "capitulo": "La directriz",
+   "kicker": "Cómo se dibuja",
+   "titulo": "La directriz alcista une los mínimos",
+   "notas": [
+    "Hacen falta al menos dos mínimos; un tercero la confirma",
+    "Se traza por debajo, sin cruzar el cuerpo de las velas",
+    "Es una referencia, no una línea exacta"
+   ],
+   "voz": "Ahora, la herramienta. Una directriz es una línea recta que une puntos de giro. En una tendencia alcista se une los mínimos, por debajo del precio; en una bajista, los máximos, por encima. Para trazarla hacen falta al menos dos mínimos, y si el precio rebota en ella una tercera vez, la línea gana importancia. No hay una única forma correcta de dibujarla: dos personas pueden trazarla un poco distinta. Por eso se usa como referencia, como una franja, no como un precio exacto."
+  },
+  {
+   "id": "esquema_bajista",
+   "tipo": "esquema",
+   "modo": "bajista",
+   "kicker": "Al revés",
+   "titulo": "La directriz bajista une los máximos",
+   "notas": [
+    "Máximos cada vez más bajos",
+    "La línea va por encima del precio",
+    "Lo mismo vale: es una referencia"
+   ],
+   "voz": "En una tendencia bajista funciona igual, pero al revés. Los máximos son cada vez más bajos, y la directriz los une por encima del precio. Mientras el precio se quede por debajo de esa línea, la tendencia bajista sigue en pie; cuando la supera, algo ha cambiado."
+  },
+  {
+   "id": "esquema_ruptura",
+   "tipo": "esquema",
+   "modo": "ruptura_directriz",
+   "kicker": "Cuándo cambia",
+   "titulo": "Cuando el precio rompe la directriz",
+   "notas": [
+    "Primera señal: cierra por debajo de la línea",
+    "Segunda: marca un mínimo más bajo que el anterior",
+    "Solo entonces deja de haber mínimos crecientes"
+   ],
+   "voz": "¿Y cuándo se acaba una tendencia? Hay dos pistas que se suelen mirar juntas. La primera: el precio cierra por debajo de la directriz y se queda ahí varios días. La segunda, más importante: marca un mínimo más bajo que el anterior. Cuando pasan las dos cosas, la serie de mínimos crecientes se ha roto. Ojo, que la tendencia alcista se interrumpa no significa que empiece una bajista: muchas veces el precio pasa a moverse de lado durante un tiempo."
+  },
+  {
+   "id": "mensual",
+   "tipo": "captura",
+   "capitulo": "El largo plazo",
+   "kicker": "Gráfico mensual, desde 2005",
+   "titulo": "Grupo México: casi diez años de lateral, después una subida fuerte",
+   "captura": "mensual-todo.png",
+   "recorte": [
+    56,
+    40,
+    1565,
+    1040
+   ],
+   "trazos": [
+    {
+     "x1": 397,
+     "y1": 695,
+     "x2": 959,
+     "y2": 695,
+     "color": "neg",
+     "estilo": "--",
+     "grosor": 4
+    },
+    {
+     "x1": 397,
+     "y1": 810,
+     "x2": 959,
+     "y2": 810,
+     "color": "acc",
+     "estilo": "--",
+     "grosor": 4
+    }
+   ],
+   "rotulos": [
+    {
+     "x": 420,
+     "y": 600,
+     "texto": "2011-2020: lateral, entre unos 30 y 67 pesos",
+     "color": "fg"
+    },
+    {
+     "x": 1290,
+     "y": 330,
+     "texto": "2025-2026: subida fuerte",
+     "color": "acc",
+     "ha": "right"
+    }
+   ],
+   "voz": "Vamos al gráfico real, empezando por el plazo más largo: velas mensuales desde 2005, en una captura de TradingView. Entre 2011 y 2020, Grupo México estuvo casi diez años en lateral, aproximadamente entre 30 y 67 pesos: ni máximos ni mínimos claramente más altos. Después vinieron dos saltos: uno en 2020 y 2021, y otro, mucho más fuerte, en 2025 y 2026. En el gráfico mensual, la tendencia de largo plazo es alcista."
+  },
+  {
+   "id": "semanal",
+   "tipo": "captura",
+   "capitulo": "Cinco años",
+   "kicker": "Gráfico semanal, 2022-2026",
+   "titulo": "Del lateral a la tendencia alcista",
+   "captura": "semanal-5a.png",
+   "recorte": [
+    56,
+    40,
+    1565,
+    1040
+   ],
+   "trazos": [
+    {
+     "x1": 0,
+     "y1": 642,
+     "x2": 804,
+     "y2": 642,
+     "color": "neg",
+     "estilo": "--",
+     "grosor": 4
+    },
+    {
+     "x1": 0,
+     "y1": 898,
+     "x2": 804,
+     "y2": 898,
+     "color": "acc",
+     "estilo": "--",
+     "grosor": 4
+    },
+    {
+     "x1": 919,
+     "y1": 765,
+     "x2": 1324,
+     "y2": 252,
+     "color": "acc2",
+     "grosor": 5
+    }
+   ],
+   "rotulos": [
+    {
+     "x": 120,
+     "y": 560,
+     "texto": "2022-2024: entre unos 60 y 120 pesos",
+     "color": "fg"
+    },
+    {
+     "x": 600,
+     "y": 360,
+     "texto": "Directriz alcista desde abril de 2025",
+     "color": "acc2"
+    }
+   ],
+   "voz": "Acerquemos la lupa: velas semanales de los últimos cinco años. De 2022 a mediados de 2024, la acción se movió más o menos entre 60 y 120 pesos: otra fase lateral. En 2025 cambió el patrón. Desde un mínimo de unos 92 pesos en abril de 2025, empezó a marcar máximos y mínimos más altos, y a mitad de año superó la zona de 120 pesos. Si unimos el mínimo de abril de 2025 con el de marzo de 2026, cerca de 170 pesos, obtenemos una directriz alcista muy inclinada. Fíjate: en la segunda mitad de 2026 el precio ya se movía por debajo de esa línea."
+  },
+  {
+   "id": "diario",
+   "tipo": "captura",
+   "capitulo": "2026, al detalle",
+   "kicker": "Gráfico diario, 2026",
+   "titulo": "Mínimos cada vez más altos, de marzo a septiembre",
+   "captura": "diario-1a.png",
+   "recorte": [
+    56,
+    40,
+    1565,
+    1040
+   ],
+   "trazos": [
+    {
+     "x1": 227,
+     "y1": 890,
+     "x2": 1224,
+     "y2": 502,
+     "color": "acc2",
+     "grosor": 5
+    }
+   ],
+   "rotulos": [
+    {
+     "x": 290,
+     "y": 950,
+     "texto": "Marzo: unos 170",
+     "color": "acc",
+     "fs": 20
+    },
+    {
+     "x": 690,
+     "y": 810,
+     "texto": "Julio: unos 188",
+     "color": "acc",
+     "fs": 20
+    },
+    {
+     "x": 1000,
+     "y": 625,
+     "texto": "Septiembre: unos 208",
+     "color": "acc",
+     "fs": 20
+    }
+   ],
+   "voz": "Y ahora el gráfico diario de 2026. Aquí la tendencia se ve con claridad. Mínimos: unos 170 pesos en marzo, unos 188 en julio y unos 208 en septiembre, cada uno más alto que el anterior. Máximos: unos 219 en marzo, 221 en junio, casi 239 en agosto y unos 247 en octubre. De manual: máximos y mínimos crecientes. La directriz que une los mínimos de marzo y julio sirvió de suelo en septiembre, cuando el precio bajó, la tocó casi, y rebotó hasta el máximo del año."
+  },
+  {
+   "id": "ruptura",
+   "tipo": "captura",
+   "capitulo": "La ruptura",
+   "kicker": "Gráfico diario, noviembre y diciembre",
+   "titulo": "Noviembre: un mínimo más bajo y la directriz rota",
+   "captura": "diario-1a.png",
+   "recorte": [
+    56,
+    40,
+    1565,
+    1040
+   ],
+   "trazos": [
+    {
+     "x1": 227,
+     "y1": 890,
+     "x2": 1394,
+     "y2": 436,
+     "color": "acc2",
+     "grosor": 5
+    },
+    {
+     "x1": 984,
+     "y1": 506,
+     "x2": 1394,
+     "y2": 506,
+     "color": "neg",
+     "estilo": "--",
+     "grosor": 4
+    }
+   ],
+   "rotulos": [
+    {
+     "x": 1180,
+     "y": 820,
+     "texto": "Noviembre: unos 183",
+     "color": "neg",
+     "fs": 20,
+     "ha": "right"
+    },
+    {
+     "x": 1390,
+     "y": 400,
+     "texto": "24-dic: 210.71",
+     "color": "fg",
+     "fs": 20,
+     "ha": "right"
+    }
+   ],
+   "voz": "Pero en noviembre el dibujo cambió. El precio cayó con fuerza, atravesó la directriz y perforó el mínimo de septiembre, el de unos 208 pesos, hasta unos 183. Ya no había mínimos cada vez más altos: la serie se rompió. Eso no convierte la tendencia en bajista de forma automática; para eso harían falta máximos y mínimos más bajos. En diciembre el precio se recuperó y el 24 de diciembre cerró en 210.71 pesos, justo por debajo de la directriz prolongada. Son condiciones del gráfico, no previsiones."
+  },
+  {
+   "id": "errores",
+   "tipo": "puntos",
+   "capitulo": "Errores comunes",
+   "kicker": "Para recordar",
+   "titulo": "Cuatro errores con las tendencias",
+   "puntos": [
+    [
+     "Forzar la línea",
+     "Si hay que cruzar muchas velas para trazarla, no es una buena directriz."
+    ],
+    [
+     "Mezclar plazos",
+     "La tendencia del diario no es la del mensual."
+    ],
+    [
+     "Ver una ruptura en un día",
+     "Un cierre por debajo puede ser solo ruido; se espera confirmación."
+    ],
+    [
+     "Creer que predice",
+     "Describe lo que hizo el precio, no lo que hará."
+    ]
+   ],
+   "voz": "Cuatro errores frecuentes. Uno: forzar la línea; si para trazarla hay que atravesar muchas velas, no es una buena directriz. Dos: mezclar plazos; lo que pasa en el diario no cambia por sí solo la tendencia del mensual. Tres: dar por rota una tendencia por un solo día por debajo; conviene esperar a ver si el precio se queda ahí. Y cuatro, el más importante: creer que una tendencia predice el futuro. Describe lo que hizo el precio, no lo que hará."
+  },
+  {
+   "id": "fin",
+   "tipo": "fin",
+   "capitulo": "Resumen",
+   "foto": "ferromex-4051.jpg",
+   "claves": [
+    "Alcista: máximos y mínimos cada vez más altos",
+    "La directriz une mínimos (alcista) o máximos (bajista)",
+    "Cada plazo tiene su propia tendencia",
+    "Una ruptura se confirma; no predice"
+   ],
+   "siguiente": "un nuevo concepto de «Bolsa explicada fácil»",
+   "voz": "En resumen: una tendencia alcista encadena máximos y mínimos cada vez más altos; una bajista, cada vez más bajos; y una lateral se mueve entre un techo y un suelo. La directriz une los mínimos o los máximos y sirve de referencia, no de precio exacto. Y cada plazo tiene su propia tendencia. El próximo domingo sigue «Bolsa explicada fácil», con un nuevo concepto. Contenido educativo; no es una recomendación de inversión."
+  }
+ ],
+ "short": [
+  {
+   "id": "s_titulo",
+   "tipo": "titulo",
+   "foto": "asarco-mission-camion.jpg",
+   "tema": "Tendencias",
+   "pregunta": "¿Qué es una tendencia?",
+   "voz": "Soy Mateo, presentador con IA de AI Acciones México. ¿Cómo se sabe si una acción está en tendencia alcista? Te lo explico en un minuto, con el gráfico real de Grupo México."
+  },
+  {
+   "id": "s_diario",
+   "tipo": "captura",
+   "titulo": "Mínimos cada vez más altos",
+   "captura": "diario-1a.png",
+   "recorte": [
+    56,
+    40,
+    1565,
+    1040
+   ],
+   "trazos": [
+    {
+     "x1": 227,
+     "y1": 890,
+     "x2": 1224,
+     "y2": 502,
+     "color": "acc2",
+     "grosor": 7
+    }
+   ],
+   "voz": "Mira los mínimos de 2026: unos 170 pesos en marzo, 188 en julio y 208 en septiembre. Cada uno, más alto que el anterior. Eso es una tendencia alcista, y la línea que los une es la directriz."
+  },
+  {
+   "id": "s_ruptura",
+   "tipo": "captura",
+   "titulo": "Noviembre: la serie se rompe",
+   "captura": "diario-1a.png",
+   "recorte": [
+    56,
+    40,
+    1565,
+    1040
+   ],
+   "trazos": [
+    {
+     "x1": 227,
+     "y1": 890,
+     "x2": 1394,
+     "y2": 436,
+     "color": "acc2",
+     "grosor": 7
+    },
+    {
+     "x1": 984,
+     "y1": 506,
+     "x2": 1394,
+     "y2": 506,
+     "color": "neg",
+     "estilo": "--",
+     "grosor": 6
+    }
+   ],
+   "voz": "En noviembre el precio atravesó la directriz y bajó a unos 183 pesos, por debajo del mínimo de septiembre. Hoy está en 210.71, justo debajo de la línea. Son condiciones, no previsiones."
+  },
+  {
+   "id": "s_fin",
+   "tipo": "fin",
+   "voz": "El capítulo completo, en nuestro canal. Contenido educativo, no es una recomendación."
+  }
+ ],
+ "info": {
+  "titulo": "Tendencias y directrices: así se dibujan en el gráfico de Grupo México | Bolsa explicada fácil 3",
+  "titulo_b": "¿Qué es una tendencia alcista? Grupo México marcó mínimos cada vez más altos… hasta noviembre",
+  "titulo_short": "¿Qué es una tendencia alcista? El gráfico de Grupo México lo explica #Shorts",
+  "resumen": "Capítulo 3 de «Bolsa explicada fácil», la serie semanal de AI Acciones México: qué es una tendencia (alcista, bajista y lateral), cómo se dibuja una directriz y por qué cada plazo tiene su propia tendencia. Todo sobre capturas del gráfico real de Grupo México (GMEXICO B) en TradingView, mensual, semanal y diario, hasta el cierre del 24 de diciembre de 2026. Presenta Mateo, presentador con IA.",
+  "fuentes": "TradingView (capturas de los gráficos mensual, semanal y diario de Grupo México, BMV:GMEXICO/B, hasta el cierre del 24 de diciembre de 2026); niveles leídos en el eje de precios de las capturas y redondeados; líneas y rótulos: AI Acciones México",
+  "hashtags": "#AnálisisTécnico #Tendencia #Directriz #GrupoMéxico #BMV #AprenderBolsa",
+  "hashtags_short": "#AnálisisTécnico #Tendencia #GrupoMéxico #BMV #Shorts",
+  "tags": [
+   "tendencia alcista",
+   "tendencia bajista",
+   "directriz",
+   "línea de tendencia",
+   "análisis técnico",
+   "aprender bolsa",
+   "Grupo México",
+   "GMEXICO",
+   "BMV",
+   "bolsa mexicana"
+  ],
+  "x": "Bolsa explicada fácil | Cap. 3: tendencias y directrices\nGrupo México marcó mínimos cada vez más altos en 2026 (unos 170, 188 y 208 pesos) hasta que en noviembre bajó a unos 183. Cierre del 24-dic: 210.71.",
+  "tiktok": "Qué es una tendencia alcista y cómo se dibuja una directriz, en 1 minuto, con el gráfico real de Grupo México. Condiciones, no previsiones.",
+  "linkedin": {
+   "datos": [
+    "Entre 2011 y 2020 la acción de Grupo México estuvo casi diez años en lateral, aproximadamente entre 30 y 67 pesos (gráfico mensual).",
+    "En 2025 pasó de un mínimo de unos 92 pesos en abril a superar los 120 a mitad de año: máximos y mínimos cada vez más altos.",
+    "En 2026 sus mínimos subieron de unos 170 pesos (marzo) a 188 (julio) y 208 (septiembre); el máximo del año fue de unos 247 en octubre.",
+    "En noviembre perforó la directriz y el mínimo de septiembre, hasta unos 183; el 24 de diciembre cerró en 210.71 pesos."
+   ],
+   "conclusion": "Una tendencia se reconoce por sus máximos y mínimos, se mide en cada plazo por separado y describe el pasado: no predice."
+  }
+ },
+ "miniatura": {
+  "etiqueta": "BOLSA EXPLICADA FÁCIL · CAP. 3",
+  "titulo": "Tendencias",
+  "sub": "Grupo México: cómo se dibuja una directriz",
+  "big": "210.71",
+  "big_label": "pesos el 24-dic, justo debajo de su directriz",
+  "captura": "semanal-5a.png",
+  "recorte": [
+   56,
+   40,
+   1565,
+   1040
+  ]
+ }
+}

@@ -206,7 +206,11 @@ def _zigzag(modo):
          "cambio_rol_baja": [(0, 70), (8, 42), (14, 64), (22, 40), (28, 60), (36, 18), (42, 38), (48, 39), (56, 8)],
          "falsa_ruptura": [(0, 40), (8, 76), (15, 35), (24, 79), (30, 50), (37, 86), (41, 72), (48, 45), (56, 38)],
          "media": [(0, 30), (10, 48), (16, 40), (26, 68), (32, 58), (40, 80), (46, 70), (56, 74)],
-         "cruces": [(0, 75), (12, 60), (22, 34), (30, 28), (38, 44), (48, 72), (56, 84)]}[modo]
+         "cruces": [(0, 75), (12, 60), (22, 34), (30, 28), (38, 44), (48, 72), (56, 84)],
+         "alcista": [(0, 22), (8, 42), (14, 32), (24, 56), (30, 45), (40, 70), (46, 59), (56, 86)],
+         "bajista": [(0, 86), (8, 66), (14, 76), (24, 52), (30, 63), (40, 38), (46, 49), (56, 22)],
+         "lateral": [(0, 40), (9, 68), (16, 38), (26, 70), (33, 41), (42, 67), (49, 39), (56, 55)],
+         "ruptura_directriz": [(0, 22), (8, 42), (14, 32), (24, 56), (30, 45), (38, 66), (44, 54), (50, 42), (56, 34)]}[modo]
     x = np.arange(0, 57, 0.5); y = np.interp(x, [p[0] for p in P], [p[1] for p in P])
     rng = np.random.default_rng(7); return x, y + rng.normal(0, 2.2 if modo in ("media", "cruces") else 1.4, len(x))
 
@@ -241,6 +245,25 @@ def s_esquema(i, e, t):
         for j in cr:
             if j < n: ax.plot([x[j]], [m1[j]], "o", ms=18, mfc="none", mec=NEG, mew=3, alpha=ease((t - 0.6) / 0.3))
         lab(1, 92, "Media rápida", ACC2); lab(1, 84, "Media lenta", PUR)
+    elif modo in ("alcista", "bajista", "lateral", "ruptura_directriz"):   # tendencias y directrices (puntos de giro del esquema)
+        G = {"alcista": ([0, 14, 30, 46], [22, 32, 45, 59], [8, 24, 40, 56], [42, 56, 70, 86]),
+             "bajista": ([8, 24, 40], [66, 52, 38], [0, 14, 30, 46], [86, 76, 63, 49]),
+             "lateral": ([0, 16, 33, 49], [40, 38, 41, 39], [9, 26, 42], [68, 70, 67]),
+             "ruptura_directriz": ([0, 14, 30], [22, 32, 45], [8, 24, 38], [42, 56, 66])}[modo]
+        for xs_, ys_, c in ((G[0], G[1], ACC), (G[2], G[3], NEG)):
+            ax.plot(xs_, ys_, "o", ms=13, color=c, alpha=za)
+        if modo in ("alcista", "ruptura_directriz"):
+            m_ = (32 - 22) / 14; xx = np.array([0, 56 if modo == "alcista" else 50]); ax.plot(xx, 22 + m_ * xx - 3, color=ACC2, lw=4, alpha=za)
+            lab(1, 92, "Máximos y mínimos cada vez más altos", ACC); lab(57, 18, "Directriz alcista: une los mínimos", ACC2, "right")
+            if modo == "ruptura_directriz":
+                ax.annotate("Rompe la directriz", (48, 45), (50, 70), color=NEG, fontsize=22, weight="bold", alpha=ease((t - 0.7) / 0.3), ha="center",
+                            arrowprops=dict(arrowstyle="->", color=NEG, lw=2, alpha=ease((t - 0.7) / 0.3)))
+        elif modo == "bajista":
+            m_ = (76 - 86) / 14; xx = np.array([0, 56]); ax.plot(xx, 86 + m_ * xx + 3, color=ACC2, lw=4, alpha=za)
+            lab(57, 94, "Directriz bajista: une los máximos", ACC2, "right"); lab(1, 18, "Máximos y mínimos cada vez más bajos", NEG)
+        else:
+            ax.axhline(69, color=NEG, lw=3, ls="--", alpha=za); ax.axhline(39, color=ACC, lw=3, ls="--", alpha=za)
+            lab(1, 92, "Lateral: sin máximos ni mínimos más altos", FG)
     ax.plot(x[:n], y[:n], color=FG, lw=2.6 if modo in ("media", "cruces") else 3.2, alpha=0.75 if modo in ("media", "cruces") else 1)
     T(f, XL, 0.215, "Esquema ilustrativo: no son datos reales de cotización", MUTED, 17, "bold")
     for k, s in enumerate(e.get("notas", [])[:4]):
