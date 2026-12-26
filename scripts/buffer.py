@@ -227,11 +227,12 @@ def subido_antes(carpeta):
 
 CANAL_CL = "youtube.com/@aiaccioneschile"  # canal de YouTube de Chile
 # TikTok Chile: del 18 al 26-dic-2026 en pausa (la cuenta vieja tenía 0 vistas). Desde el 26-dic-2026 publica en la cuenta
-# nueva @aiaccioneschile1 (Daniel). Buffer la muestra en la cuenta de Chile como el canal TIKTOK_CHILE_CANAL, aunque su API
-# todavía devuelve el nombre viejo "aiaccioneschile". Solo se usa ese canal (nunca la cuenta vieja). Para volver a pausar:
+# nueva @aiaccioneschile1 (Daniel), canal TIKTOK_CHILE_CANAL de la cuenta de Buffer de Chile. Solo se usa ese canal, o uno
+# que se llame aiaccioneschile1 si Daniel la reconecta; nunca la cuenta vieja "aiaccioneschile". Para volver a pausar:
 # variable del repo BUFFER_TIKTOK_CHILE=pausado (los posts se marcan "pausado" en buffer-tiktok.json y no se mandan).
 TIKTOK_CHILE_PAUSADO = (os.environ.get("BUFFER_TIKTOK_CHILE") or "activo").strip().lower() == "pausado"
-TIKTOK_CHILE_CANAL = "6b215160b77058c040d1f807"  # @aiaccioneschile1 en la cuenta de Buffer de Chile (26-dic-2026)
+TIKTOK_CHILE_CANAL = "6b2f92c301be4a856c0591a6"  # @aiaccioneschile1 en la cuenta de Buffer de Chile (26-dic-2026)
+TIKTOK_CHILE_NOMBRE = "aiaccioneschile1"
 CLAVES_ES = ("BUFFER_API_KEY_ES", "BUFFER_API_KEY_ES2")  # cuentas de Buffer solo de España
 CLAVES_EAU = ("BUFFER_API_KEY_EAU", "BUFFER_API_KEY_EAU2")  # cuentas de Buffer solo de EAU (@AIStocksUAE)
 CANAL_EAU = "https://www.youtube.com/@AIStocksUAE"
@@ -294,7 +295,8 @@ def elegir_canal(red, lista, pais="chile"):
         elegido = [c for c in lista if c["id"] == os.environ[variable]]
     elif red == "tiktok" and pais == "chile":
         # solo la cuenta nueva @aiaccioneschile1; si no está conectada, TikTok Chile queda pendiente
-        elegido = [c for c in lista if c["id"] == TIKTOK_CHILE_CANAL]
+        elegido = ([c for c in lista if c["id"] == TIKTOK_CHILE_CANAL]
+                   or [c for c in lista if c["service"].lower() == "tiktok" and c["name"].lower() == TIKTOK_CHILE_NOMBRE])
     else:
         elegido = [c for c in lista if c["service"].lower() in r["servicios"]]
         if pais == "espana":
