@@ -1,0 +1,30 @@
+{
+ "video": "P7CfzNFc3ag",
+ "url": "https://www.youtube.com/watch?v=P7CfzNFc3ag",
+ "publishAt": "2026-12-27T16:00:00Z",
+ "estado_video": {
+  "uploadStatus": "uploaded",
+  "privacyStatus": "private",
+  "publishAt": "2026-12-27T16:00:00Z",
+  "license": "youtube",
+  "embeddable": true,
+  "publicStatsViewable": true,
+  "selfDeclaredMadeForKids": false,
+  "containsSyntheticMedia": true
+ },
+ "miniatura": "no (403 hasta verificar el canal por tel\u00e9fono)",
+ "short": "vweFO4hYJFU",
+ "url_short": "https://youtube.com/shorts/vweFO4hYJFU",
+ "estado_short": {
+  "uploadStatus": "uploaded",
+  "privacyStatus": "private",
+  "publishAt": "2026-12-27T16:00:00Z",
+  "license": "youtube",
+  "embeddable": true,
+  "publicStatsViewable": true,
+  "selfDeclaredMadeForKids": false,
+  "containsSyntheticMedia": true
+ },
+ "lista": "https://www.youtube.com/playlist?list=PLDcNIivt5_mQ",
+ "en_lista": false
+}
