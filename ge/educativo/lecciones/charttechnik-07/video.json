@@ -1,0 +1,280 @@
+{
+ "base": "charttechnik-07-amzn",
+ "folge": 7,
+ "simbolo": "NASDAQ:AMZN",
+ "simbolos_extra": [
+  "NASDAQ:NVDA",
+  "NASDAQ:AMD",
+  "NASDAQ:AAPL",
+  "NASDAQ:MSFT",
+  "NASDAQ:GOOGL",
+  "NASDAQ:NFLX",
+  "NASDAQ:AVGO",
+  "NASDAQ:WMT",
+  "NYSE:JPM",
+  "NASDAQ:COST",
+  "NYSE:ORCL",
+  "NYSE:LLY",
+  "NYSE:V",
+  "NYSE:XOM",
+  "NYSE:JNJ",
+  "NASDAQ:MU",
+  "NASDAQ:TSLA",
+  "NASDAQ:META"
+ ],
+ "velas_n": 700,
+ "ticker": "AMZN",
+ "nombre": "Amazon",
+ "tema": "Kerzenmuster",
+ "ultima_vela": "2026-12-24",
+ "voz": {},
+ "escenas": [
+  {
+   "id": "einstieg",
+   "tipo": "portada",
+   "capitulo": "Einstieg",
+   "sub": "Hammer, Sternschnuppe, Doji und Engulfing, und wie oft sie wirklich stimmten",
+   "voz": "Willkommen bei Wall Street auf Deutsch und zur siebten Folge von Charttechnik einfach erklärt. Nach zwei Indikatoren schauen wir heute auf den Baustein jedes Charts: die einzelne Kerze. Wir zeigen die bekanntesten Kerzenmuster am Chart von Amazon, mit einem Beispiel von Micron. Und wir prüfen, wie oft diese Muster in der Vergangenheit wirklich gestimmt haben. Wie immer gilt: Das ist Bildung, keine Anlageberatung. Die Aktien dienen nur als Beispiel."
+  },
+  {
+   "id": "anatomie",
+   "tipo": "esquema",
+   "modo": "kerze",
+   "capitulo": "Die Kerze",
+   "kicker": "Die Begriffe",
+   "titulo": "Ein Handelstag in vier Preisen",
+   "notas": [
+    "Körper: Eröffnung bis Schluss",
+    "Grün: Schluss über Eröffnung",
+    "Rot: Schluss unter Eröffnung",
+    "Dochte: Hoch und Tief des Tages"
+   ],
+   "voz": "Jede Tageskerze fasst einen Handelstag in vier Preisen zusammen: Eröffnung, Hoch, Tief und Schluss. Der dicke Teil ist der Körper. Er reicht vom Eröffnungs- bis zum Schlusskurs. Schließt die Aktie höher, als sie eröffnet hat, ist die Kerze grün. Schließt sie tiefer, ist sie rot. Die dünnen Linien darüber und darunter heißen Dochte oder Schatten. Sie zeigen, wie weit der Kurs im Tagesverlauf gestiegen oder gefallen ist. Ein langer Docht erzählt also eine Geschichte: Der Kurs war dort, wurde aber bis zum Schluss nicht gehalten."
+  },
+  {
+   "id": "muster",
+   "tipo": "esquema",
+   "modo": "muster",
+   "capitulo": "Die Muster",
+   "kicker": "Vier bekannte Muster",
+   "titulo": "Hammer, Doji, Sternschnuppe, Engulfing",
+   "notas": [
+    "Hammer: nach einem Rückgang",
+    "Doji: Unentschlossenheit",
+    "Sternschnuppe: nach einem Anstieg",
+    "Engulfing: zwei Kerzen"
+   ],
+   "voz": "Aus diesen Teilen entstehen die bekannten Muster. Der Hammer hat einen kleinen Körper oben und einen langen unteren Docht. Nach einem Rückgang gilt er als mögliches Zeichen, dass Käufer zurückkommen. Beim Doji liegen Eröffnung und Schluss fast gleich. Er zeigt Unentschlossenheit. Die Sternschnuppe ist das Spiegelbild des Hammers: kleiner Körper unten, langer Docht nach oben. Nach einem Anstieg gilt sie als Warnzeichen. Und beim bullischen Engulfing umschließt der Körper einer grünen Kerze den Körper der roten Kerze vom Vortag vollständig. Wichtig bei allen Mustern: Sie haben nur im Zusammenhang eine Bedeutung, also nach einem klaren Anstieg oder Rückgang."
+  },
+  {
+   "id": "engulfing",
+   "tipo": "grafico",
+   "simbolo": "NASDAQ:MU",
+   "nombre": "Micron",
+   "ticker": "MU",
+   "foto": true,
+   "capitulo": "Engulfing",
+   "kicker": "Micron, Februar und März 2026",
+   "titulo": "Bullisches Engulfing: grün umschließt rot",
+   "desde": "2026-02-09",
+   "hasta": "2026-03-27",
+   "ultimo": false,
+   "volumen": false,
+   "velas_marcas": [
+    {
+     "fecha": "2026-03-09",
+     "n": 2,
+     "texto": "6./9. März",
+     "pos": "abajo"
+    }
+   ],
+   "marcas": [
+    {
+     "fecha": "2026-03-18",
+     "tipo": "techo",
+     "texto": "461,73"
+    }
+   ],
+   "voz": "Ein Lehrbuchbeispiel für ein bullisches Engulfing lieferte Micron im März 2026. Am 6. März fiel die Aktie und schloss mit einer roten Kerze bei 370,30 Dollar. Am 9. März eröffnete sie noch tiefer, bei 363,96 Dollar, drehte im Tagesverlauf und schloss bei 389,32 Dollar. Der grüne Körper umschloss damit den roten Körper des Vortags vollständig. In den folgenden Tagen stieg Micron weiter, bis zum 18. März auf 461,73 Dollar. Das sind gut 18 Prozent über dem Schlusskurs des Musters, von uns berechnet. Doch schon am nächsten Tag eröffnete die Aktie deutlich tiefer. Das Muster beschreibt also einen Tag, keinen dauerhaften Trend."
+  },
+  {
+   "id": "sternschnuppe",
+   "tipo": "grafico",
+   "capitulo": "Sternschnuppe",
+   "kicker": "Amazon, September bis Dezember 2026",
+   "titulo": "Oben gewesen, nicht gehalten",
+   "desde": "2026-09-15",
+   "hasta": "2026-12-04",
+   "ultimo": false,
+   "volumen": false,
+   "animar_velas": true,
+   "velas_marcas": [
+    {
+     "fecha": "2026-11-09",
+     "texto": "Sternschnuppe"
+    }
+   ],
+   "marcas": [
+    {
+     "fecha": "2026-11-20",
+     "tipo": "suelo",
+     "texto": "246,82"
+    }
+   ],
+   "voz": "Jetzt zu Amazon. Anfang November stieg die Aktie kräftig, in zehn Handelstagen um gut 7 Prozent. Am 9. November erreichte sie im Tagesverlauf 275,34 Dollar, schloss aber bei 266,93 Dollar, knapp unter dem Eröffnungskurs. Das ergab eine Sternschnuppe: kleiner roter Körper, langer oberer Docht. Der Kurs war oben, wurde aber nicht gehalten. In den folgenden Tagen gab Amazon nach. Am 20. November schloss die Aktie bei 246,82 Dollar, rund siebeneinhalb Prozent unter dem Schlusskurs der Sternschnuppe, berechnet. Hier passte das Muster also zum weiteren Verlauf."
+  },
+  {
+   "id": "hammer",
+   "tipo": "grafico",
+   "capitulo": "Hammer",
+   "kicker": "Amazon, Januar bis März 2025",
+   "titulo": "Ein fast perfekter Hammer, der nicht hielt",
+   "desde": "2025-01-21",
+   "hasta": "2025-03-21",
+   "ultimo": false,
+   "volumen": false,
+   "animar_velas": true,
+   "velas_marcas": [
+    {
+     "fecha": "2025-02-25",
+     "texto": "Hammer",
+     "pos": "abajo"
+    }
+   ],
+   "marcas": [
+    {
+     "fecha": "2025-03-13",
+     "tipo": "suelo",
+     "texto": "193,89"
+    }
+   ],
+   "voz": "Dass Kerzenmuster auch scheitern, zeigt Amazon im Februar 2025. Die Aktie war in zehn Handelstagen um knapp 9 Prozent gefallen. Am 25. Februar rutschte sie im Tagesverlauf bis auf 204,16 Dollar, erholte sich aber und schloss bei 212,80 Dollar. Ein fast perfekter Hammer: kleiner Körper oben, langer unterer Docht. Nach der Lehrbuchregel ein mögliches Zeichen, dass die Käufer zurückkommen. Doch der Rückgang ging weiter. Am 13. März schloss Amazon bei 193,89 Dollar, knapp 9 Prozent unter dem Schlusskurs des Hammers, berechnet. Das Muster hatte also nur einen einzelnen Tag beschrieben."
+  },
+  {
+   "id": "statistik",
+   "tipo": "puntos",
+   "capitulo": "Wie oft stimmt es?",
+   "kicker": "Unsere Auszählung (berechnet)",
+   "titulo": "Wie oft stimmten die Muster?",
+   "puntos": [
+    [
+     "Hammer nach Rückgang",
+     "24 Fälle: 10 Handelstage später nur 11-mal höher"
+    ],
+    [
+     "Sternschnuppe nach Anstieg",
+     "39 Fälle: 10 Handelstage später 21-mal tiefer"
+    ],
+    [
+     "Bullisches Engulfing",
+     "23 Fälle: 10 Handelstage später 14-mal höher"
+    ],
+    [
+     "Grundlage",
+     "19 große US-Aktien, Tageskerzen seit Frühjahr 2024, eigene Regeln"
+    ]
+   ],
+   "voz": "Wie zuverlässig sind solche Muster? Wir haben die Tageskerzen von 19 großen US-Aktien seit dem Frühjahr 2024 durchsucht, mit festen Regeln, die wir selbst festgelegt haben. Gezählt haben wir nur Muster nach einem Rückgang oder Anstieg von mehr als 6 Prozent in zehn Handelstagen. Hämmer fanden wir 24-mal. Zehn Handelstage später stand der Kurs nur in 11 Fällen höher, also in weniger als der Hälfte. Bei den Sternschnuppen waren es 39 Fälle, davon lag der Kurs zehn Tage später in 21 Fällen tiefer. Beim bullischen Engulfing stand er in 14 von 23 Fällen höher. Das ist eine kleine Stichprobe, und andere Regeln ergäben andere Zahlen. Aber sie zeigt: Allein ist ein Kerzenmuster kaum verlässlicher als ein Münzwurf."
+  },
+  {
+   "id": "heute",
+   "tipo": "grafico",
+   "capitulo": "Amazon heute",
+   "kicker": "Amazon, September bis Dezember 2026",
+   "titulo": "Zurück am Hoch der Sternschnuppe",
+   "desde": "2026-09-15",
+   "hasta": "2026-12-24",
+   "ultimo": true,
+   "volumen": false,
+   "zonas": [
+    {
+     "de": 273.15,
+     "a": 275.6,
+     "texto": "Hochs Nov./Dez.",
+     "color": "gold"
+    }
+   ],
+   "velas_marcas": [
+    {
+     "fecha": "2026-11-09",
+     "texto": "9. Nov"
+    },
+    {
+     "fecha": "2026-12-24",
+     "n": 2,
+     "texto": "23./24. Dez",
+     "pos": "abajo"
+    }
+   ],
+   "voz": "Und Amazon heute? Seit dem 16. Dezember stieg die Aktie fünf Tage in Folge, von 250,29 auf 273,24 Dollar. Am 24. Dezember, einem verkürzten Handelstag, schloss sie bei 274,21 Dollar. Die Kerzen der letzten beiden Tage sind klein, der Kurs bewegte sich nur in einer engen Spanne. Das Tageshoch vom 24. Dezember lag bei 275,60 Dollar, fast genau auf dem Hoch der Sternschnuppe vom 9. November. Ob dort ein Widerstand liegt, kann keine Kerze vorhersagen. Sollte an dieser Stelle eine neue Sternschnuppe entstehen, wäre das nach der Lehrbuchregel ein Warnzeichen. Ein Schluss klar über dem Hoch vom November wäre dagegen ein Zeichen, dass die Käufer dort die Oberhand hatten."
+  },
+  {
+   "id": "regeln",
+   "tipo": "puntos",
+   "capitulo": "Regeln und Fehler",
+   "kicker": "Worauf Sie achten sollten",
+   "titulo": "Vier Regeln zu Kerzenmustern",
+   "puntos": [
+    [
+     "Zusammenhang zuerst",
+     "Ein Muster zählt nur nach einem klaren Anstieg oder Rückgang."
+    ],
+    [
+     "Bestätigung abwarten",
+     "Erst die nächsten Tage zeigen, ob der Kurs folgt."
+    ],
+    [
+     "Auf den Ort achten",
+     "An Unterstützung oder Widerstand gilt es als aussagekräftiger."
+    ],
+    [
+     "Nie allein verwenden",
+     "Mit Trend, Volumen, RSI oder MACD kombinieren."
+    ]
+   ],
+   "voz": "Zum Schluss vier Regeln. Erstens: Ein Muster zählt nur im Zusammenhang, also nach einem klaren Anstieg oder Rückgang. Zweitens: Warten Sie die Bestätigung ab. Erst die folgenden Tage zeigen, ob der Kurs der Richtung des Musters folgt. Drittens: Achten Sie darauf, wo das Muster entsteht. An einer Unterstützung oder einem Widerstand, wie in Folge eins, gilt es als aussagekräftiger als mitten in einer Bewegung. Und viertens: Verwenden Sie Kerzenmuster nie allein, sondern zusammen mit Trend, Volumen und Indikatoren wie dem RSI oder dem MACD."
+  },
+  {
+   "id": "fazit",
+   "tipo": "fin",
+   "capitulo": "Fazit",
+   "claves": [
+    "Jede Kerze: Eröffnung, Hoch, Tief und Schluss",
+    "Lange Dochte: Der Kurs wurde nicht gehalten",
+    "Hammer, Doji, Sternschnuppe, Engulfing",
+    "Allein kaum verlässlich: immer im Zusammenhang"
+   ],
+   "siguiente": "Chartformationen",
+   "voz": "Das war Folge sieben von Charttechnik einfach erklärt. Wenn Ihnen die Folge geholfen hat, abonnieren Sie den Kanal, dann verpassen Sie die nächste nicht. In Folge acht geht es um Chartformationen wie Schulter-Kopf-Schulter und Doppelboden, also um Muster aus vielen Kerzen. Die Kursdaten stammen von TradingView, die Auszählung haben wir selbst berechnet. Keine Anlageberatung. Bis zum nächsten Samstag."
+  }
+ ],
+ "info": {
+  "titulo": "Kerzenmuster einfach erklärt: Amazon Aktie im Chart | Charttechnik für Anfänger (Folge 7)",
+  "resumen": "In dieser Folge lernen Sie, Kerzencharts zu lesen und die bekanntesten Kerzenmuster zu erkennen: Hammer, Doji, Sternschnuppe und bullisches Engulfing. Wir erklären sie am echten Chart der Amazon Aktie und an Micron und zählen nach, wie oft diese Muster bei 19 großen US-Aktien seit 2024 wirklich gestimmt haben.",
+  "fuentes": "Kursdaten: TradingView (Tageskerzen von 19 großen US-Aktien, u. a. NASDAQ:AMZN und NASDAQ:MU, Stand Schlusskurs 24. Dezember 2026). Mustererkennung, Auszählung und Prozentangaben: eigene Berechnung nach eigenen Regeln; Markierungen eingezeichnet.",
+  "hashtags": "#Charttechnik #Kerzenmuster #Candlestick #Amazon #AMZN #Micron #TechnischeAnalyse #Chartanalyse #Börsenwissen",
+  "x": "Kerzenmuster einfach erklärt, Folge 7 von Charttechnik für Anfänger: Hammer, Doji, Sternschnuppe und Engulfing am Chart von Amazon und Micron, und wie oft sie stimmten.",
+  "tags": [
+   "Kerzenmuster erklärt",
+   "Candlestick Muster",
+   "Kerzenchart lesen",
+   "Hammer Kerze",
+   "Doji",
+   "Sternschnuppe",
+   "Engulfing",
+   "Chartanalyse",
+   "Charttechnik für Anfänger",
+   "technische Analyse lernen",
+   "Amazon Aktie",
+   "AMZN",
+   "Micron Aktie",
+   "Börse lernen"
+  ]
+ },
+ "miniatura": {
+  "etiqueta": "Charttechnik für Anfänger · Folge 7",
+  "titulo": "Kerzenmuster einfach erklärt",
+  "sub": "Am Chart der Amazon Aktie",
+  "grafico": "sternschnuppe"
+ }
+}

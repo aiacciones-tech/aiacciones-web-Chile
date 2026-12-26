@@ -38,6 +38,8 @@ Plan de temas (orden propuesto): 1 Unterstützung und Widerstand (NVDA) · 2 Gle
 - Escena `grafico`, MACD (Folge 6): `macd: true` cambia el panel de volumen por el MACD 12/26/9 (EMA desde la primera vela de velas.json, berechnet):
   MACD-Linie azul, Signallinie naranja, histograma y Nulllinie; `macd_marcas` [{fecha, texto, color teal|neg|gold}] marcan cruces (punto y línea vertical
   también en el precio; texto vacío = solo el punto). La miniatura dibuja el MACD si la escena de `miniatura.grafico` lleva `macd`.
+- Velas (Folge 7): `esquema` con `modo` `kerze` (anatomía de una vela verde y una roja) o `muster` (Hammer, Doji, Sternschnuppe, Engulfing);
+  en `grafico`, `velas_marcas` [{fecha, n, texto, pos arriba|abajo, color}] enmarca `n` velas que acaban en `fecha`. `volumen: false` deja velas grandes.
 - Foto de la empresa (Daniel, 13-dic-2026, permanente; biblioteca `ge/fotos/`): la portada lleva la foto de `foto` o `ticker` con su crédito;
   en una escena `grafico`, `foto: true` (o un ticker) pone una foto pequeña abajo a la derecha del precio (requiere `ultimo: false`).
   `meta_leccion.py` añade los créditos con enlace a la descripción. Sin foto libre en la biblioteca, sale sin foto.
