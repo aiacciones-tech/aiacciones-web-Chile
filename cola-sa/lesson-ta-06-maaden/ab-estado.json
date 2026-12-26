@@ -1,0 +1,29 @@
+{
+ "slug": "lesson-ta-06-maaden",
+ "videoId": "IhgLIk-sKpY",
+ "que": "ambos",
+ "variantes": {
+  "A": {
+   "estilo": "serie",
+   "titulo": "مؤشر الماكد MACD ببساطة: شرح على سهم معادن | التحليل الفني ببساطة، الحلقة 6"
+  },
+  "B": {
+   "estilo": "pregunta",
+   "titulo": "كيف تقرأ مؤشر الماكد؟ التقاطعات وخط الصفر على سهم معادن"
+  }
+ },
+ "orden": "BA",
+ "inicio": "2026-12-25",
+ "mostrada": "B",
+ "cambios": [
+  {
+   "variante": "A",
+   "utc": "2026-12-26T07:52:48+00:00"
+  },
+  {
+   "variante": "B",
+   "utc": "2026-12-26T14:51:45+00:00"
+  }
+ ],
+ "dias": []
+}
