@@ -1,0 +1,65 @@
+{
+ "base": "at-04-inditex",
+ "capitulo_n": 4,
+ "simbolo": "BME:ITX",
+ "ticker": "ITX",
+ "nombre": "Inditex",
+ "tema": "Soportes y resistencias",
+ "velas_n": 760,
+ "ultima_vela": "2026-12-24",
+ "publicacion": "2026-12-27",
+ "decimales": 2,
+ "escenas": [
+  {
+   "id": "intro",
+   "tipo": "portada",
+   "capitulo": "Introducción",
+   "sub": "Soportes",
+   "voz": "Soportes."
+  }
+ ],
+ "short": [
+  {
+   "id": "s_fin",
+   "tipo": "fin",
+   "voz": "Soportes."
+  }
+ ],
+ "info": {
+  "titulo": "El volumen: Inditex subió un 8,9 % con 2,6 veces su volumen | Análisis técnico fácil, cap. 3",
+  "titulo_short": "¿Qué dice el volumen? Explicado con Inditex en 1 minuto #Shorts",
+  "resumen": "Capítulo 3 de «Análisis técnico, explicado fácil», la serie semanal de AIAcciones España: qué es el volumen, cómo se compara con su media de 20 sesiones, qué indica un volumen alto en una caída o en una subida y por qué el volumen no tiene dirección. Todo sobre el gráfico real de Inditex (ITX), la mayor empresa del IBEX 35, con velas diarias hasta el cierre del 18 de diciembre de 2026.",
+  "fuentes": "TradingView (velas y volumen diarios de Inditex, BME:ITX, hasta el cierre del 18 de diciembre de 2026); media de volumen de 20 sesiones: calculado. Fechas de resultados: Infobae/EFE (11-dic-2024, https://www.infobae.com/espana/agencias/2024/12/11/inditex-cae-un-65-en-bolsa-tras-presentar-resultados-su-mayor-descenso-desde-2022/) y FashionUnited (3-dic-2025, https://fashionunited.es/noticias/empresas/las-acciones-de-inditex-vuelan-en-bolsa-con-una-subida-de-mas-del-8-por-ciento/2025120347795)",
+  "hashtags": "#AnálisisTécnico #Volumen #Inditex #IBEX35 #Bolsa #AprenderBolsa",
+  "hashtags_short": "#AnálisisTécnico #Volumen #Inditex #IBEX35 #Shorts",
+  "tags": [
+   "volumen",
+   "volumen en bolsa",
+   "media de volumen",
+   "análisis técnico",
+   "aprender bolsa",
+   "Inditex",
+   "ITX",
+   "IBEX 35",
+   "bolsa española"
+  ],
+  "x": "Análisis técnico, explicado fácil | Cap. 3: el volumen\nInditex: −6,5 % el 11-dic-2024 con 3,5 veces su volumen medio; +8,9 % el 3-dic-2025 con 2,6 veces. El volumen no tiene dirección.",
+  "tiktok": "El volumen en 1 minuto, con el gráfico real de Inditex: qué es, cómo se compara con su media de 20 sesiones y por qué un día de mucho volumen no dice hacia dónde va el precio. Datos, no señales.",
+  "linkedin": {
+   "datos": [
+    "11-dic-2024: Inditex cayó un 6,54 % tras sus resultados de nueve meses, con 7,23 millones de acciones, 3,5 veces la media de las 20 sesiones anteriores.",
+    "3-dic-2025: subió un 8,86 % tras los mismos resultados del año siguiente, con 7,39 millones, 2,6 veces su media; después, el precio se mantuvo y el volumen volvió a lo normal.",
+    "22-oct-2025: 17,06 millones de acciones (casi 7 veces la media), el mayor volumen del periodo, con el precio casi sin cambios (−0,84 %).",
+    "Último año: 1,97 millones de acciones al día de media; los días de subida y de bajada tuvieron un volumen casi igual (2,04 y 1,92 millones)."
+   ],
+   "conclusion": "El volumen mide la participación detrás de un movimiento, pero no su dirección: siempre se lee junto al precio y comparado con su media."
+  },
+  "titulo_b": "¿Qué es el volumen en bolsa? Explicado con el gráfico real de Inditex"
+ },
+ "miniatura": {
+  "etiqueta": "ANÁLISIS TÉCNICO, EXPLICADO FÁCIL · CAP. 3",
+  "titulo": "El volumen",
+  "sub": "Qué confirma y qué no, con el gráfico real de Inditex",
+  "grafico": "ano_medio"
+ }
+}
