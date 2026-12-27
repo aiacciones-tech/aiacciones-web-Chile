@@ -1,0 +1,25 @@
+{
+ "slug": "curso-at-04-inditex",
+ "videoId": "pK7RwT0BzN8",
+ "que": "titulo",
+ "variantes": {
+  "A": {
+   "estilo": "serie",
+   "titulo": "Soportes y resistencias: Inditex, entre 57,1 y 60,8 € cinco semanas | Análisis técnico fácil, cap. 4"
+  },
+  "B": {
+   "estilo": "pregunta",
+   "titulo": "¿Qué son los soportes y las resistencias? Con el gráfico real de Inditex"
+  }
+ },
+ "orden": "AB",
+ "inicio": "2026-12-27",
+ "mostrada": "A",
+ "cambios": [
+  {
+   "variante": "A",
+   "utc": "2026-12-27T08:55:09+00:00"
+  }
+ ],
+ "dias": []
+}
