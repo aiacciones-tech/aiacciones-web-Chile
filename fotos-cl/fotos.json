@@ -118,5 +118,21 @@
   "licencia": "CC BY-SA 4.0",
   "pagina": "https://commons.wikimedia.org/wiki/File:Enel-Chile-Edificio-Corporativo.jpg",
   "y": 0.55
+ },
+ "PROVIDA": {
+  "archivo": "img/provida.jpg",
+  "titulo": "File:ProVida AFP 20171120 fRF01.jpg",
+  "autor": "Rodrigo Fernández",
+  "licencia": "CC BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:ProVida_AFP_20171120_fRF01.jpg",
+  "y": 0.6
+ },
+ "HABITAT": {
+  "archivo": "img/habitat.jpg",
+  "titulo": "File:AFP Habitat, Providencia, Santiago 20230328.jpg",
+  "autor": "Carlos yo",
+  "licencia": "CC BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:AFP_Habitat,_Providencia,_Santiago_20230328.jpg",
+  "y": 0.45
  }
 }

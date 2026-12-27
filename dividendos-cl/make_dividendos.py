@@ -61,7 +61,7 @@ def s_gancho(e, t):
     f.text(0.07, 0.72, "DIVIDENDOS DE LA SEMANA", color=ACC, fontsize=40, weight="bold", alpha=a)
     f.text(0.07, 0.675, f"Semana del {S['semana']}", color=ACC2, fontsize=34, weight="bold", alpha=a)
     f.text(0.07, 0.56, e.get("frase", "Esta semana paga"), color=FG, fontsize=54, alpha=a)
-    fs = 150 if len(e["top"]) <= 8 else 110
+    fs = 150 if len(e["top"]) <= 8 else (110 if len(e["top"]) <= 11 else 92)
     f.text(0.07, 0.465, e["top"], color=FG, fontsize=fs, weight="bold", alpha=b)
     n = e.get("n_mas", 0)
     if n:  # con una sola empresa no hay «y N más»
@@ -88,7 +88,7 @@ def s_pago(e, t):
         f.text(x + 0.025, 0.42, v, color=FG, fontsize=vs, weight="bold", alpha=c)
     y = 0.36
     if e.get("nota"): f.text(0.07, y, e["nota"], color=FG, fontsize=32, alpha=c); y -= 0.035
-    f.text(0.07, y, f"Fecha límite: {e['limite']}  ·  Pago: {e['pago']}", color=MUTED, fontsize=28, alpha=c)
+    f.text(0.07, y, (f"Fecha límite: {e['limite']}  ·  " if e.get("limite") else "") + f"Pago: {e['pago']}", color=MUTED, fontsize=28, alpha=c)
     f.text(0.07, 0.27, "Fuente: " + e["src"], color=MUTED, fontsize=23, alpha=c)
     pie_foto(f, e.get("foto"), c)
     return with_logo(to_arr(f))
