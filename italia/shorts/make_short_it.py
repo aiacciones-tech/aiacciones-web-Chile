@@ -118,15 +118,15 @@ def contar(txt, p):
     return txt[:m.start()] + out + txt[m.end():]
 
 def s_gancho(e, t):
-    """Gancho (Daniel, 19-dic-2026): la cifra en grande desde el segundo 0, contando hasta su valor, con zoom sobre la foto;
-    debajo el contraste o pregunta. Luca se presenta en voz hacia el segundo 3; el rótulo de IA está en pantalla desde el inicio."""
+    """Gancho (arranque directo, Daniel 27-dic-2026): todo el texto visible y la cifra REAL desde el primer fotograma (sin contar desde
+    menos, sin fundidos), solo el zoom de la foto se mueve. Debajo, el contraste (`pregunta`). El rótulo de IA está en pantalla desde
+    el inicio; Luca dice que es una IA en el cierre."""
     f = fig(); fondo_foto(f, zoom=1.0 + 0.12 * (1 - ease(t)))
     f.text(0.07, 0.765, e["kicker"].upper(), color=FG, fontsize=32, weight="bold")
-    f.text(0.06, 0.585, contar(e["big"], 0.35 + 0.65 * ease(t / 0.7)), color=col(e["color"]), fontsize=e.get("big_fs", 215), weight="bold")
+    f.text(0.06, 0.585, e["big"], color=col(e["color"]), fontsize=e.get("big_fs", 215), weight="bold")
     f.text(0.07, 0.545, e["big_label"], color=FG, fontsize=42, weight="bold")
-    b = ease((t - 0.25) / 0.5)
-    f.text(0.07, 0.40, e["titulo"], color=FG, fontsize=66, weight="bold", alpha=b, linespacing=1.05)
-    f.text(0.07, 0.31, e.get("pregunta", ""), color=AZZURRO, fontsize=44, weight="bold", alpha=ease((t - 0.45) / 0.5), linespacing=1.15)
+    f.text(0.07, 0.40, e["titulo"], color=FG, fontsize=66, weight="bold", linespacing=1.05)
+    f.text(0.07, 0.31, e.get("pregunta", ""), color=AZZURRO, fontsize=44, weight="bold", linespacing=1.15)
     luca(f, 1.0)
     return with_logo(to_arr(f), LG, y=150)
 

@@ -63,7 +63,8 @@ def cabecera(f, e, a=1.0):
         for i in range(n): rect(f, 0.07 + i * wd, 0.785, wd - 0.012, 0.006, VERDE if i <= i0 else DIM)
 
 def s_gancho(e, t):
-    f = fig(); a = ease(t / 0.45); b = ease((t - 0.25) / 0.45)
+    # Arranque directo (Daniel, 27-dic-2026): todo visible desde el primer fotograma, sin fundido desde negro.
+    f = fig(); a = b = 1.0
     if banda(f, e.get("foto"), a, 0.33, 0.62): pie_foto(f, e.get("foto"), a, 0.30)
     f.text(0.07, 0.72, "DIVIDENDI DELLA SETTIMANA", color=VERDE, fontsize=40, weight="bold", alpha=a)
     f.text(0.07, 0.675, f"Settimana del {S['semana']}", color=ORO, fontsize=34, weight="bold", alpha=a)
@@ -73,8 +74,8 @@ def s_gancho(e, t):
     n = e.get("n_mas", 0)
     if n:
         mas = "… e un'altra società" if n == 1 else f"… e altre {n} società"
-        f.text(0.07, 0.395, mas, color=ORO, fontsize=56, weight="bold", alpha=ease((t - 0.45) / 0.4))
-        f.text(0.07, 0.345, "di Piazza Affari", color=MUTED, fontsize=44, alpha=ease((t - 0.45) / 0.4))
+        f.text(0.07, 0.395, mas, color=ORO, fontsize=56, weight="bold")
+        f.text(0.07, 0.345, "di Piazza Affari", color=MUTED, fontsize=44)
     mateo(f, a)
     return with_logo(to_arr(f), LGB, y=140)
 

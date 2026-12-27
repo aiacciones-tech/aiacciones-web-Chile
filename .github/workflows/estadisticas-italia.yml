@@ -1,0 +1,23 @@
+# Estadísticas de AI Azioni Italia (solo lectura): YouTube (Data API + Analytics, últimos 28 días) y miembros de Telegram.
+# Se lanza al subir un commit a una rama estadisticas-it-* (funciona sin estar en main) o a mano. El resumen sale en el log.
+name: Estadisticas (Italia)
+on:
+  workflow_dispatch:
+  push:
+    branches: ["estadisticas-it-*"]
+permissions:
+  contents: read
+jobs:
+  estadisticas:
+    runs-on: ubuntu-latest
+    environment: italia
+    steps:
+      - uses: actions/checkout@v4
+      - name: Estadísticas
+        env:
+          YT_IT_CLIENT_ID: ${{ secrets.YT_IT_CLIENT_ID }}
+          YT_IT_CLIENT_SECRET: ${{ secrets.YT_IT_CLIENT_SECRET }}
+          YT_IT_STATS_REFRESH_TOKEN: ${{ secrets.YT_IT_STATS_REFRESH_TOKEN }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_IT_BOT_TOKEN }}
+          TELEGRAM_CHANNEL: ${{ vars.TELEGRAM_CHANNEL_IT || '@aiazioniitalia' }}
+        run: python3 italia/youtube/estadisticas_it.py
