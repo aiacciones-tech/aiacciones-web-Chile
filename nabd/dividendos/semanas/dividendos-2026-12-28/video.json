@@ -1,0 +1,118 @@
+{
+ "base": "dividendos-2026-12-28",
+ "semana": [
+  "2026-12-28",
+  "2026-12-31"
+ ],
+ "titulo": "توزيعات الأسبوع: برودكوم تصرف 0.72$ ليلة رأس السنة",
+ "fuentes": "المصادر: بيانات الشركات وملفات SEC، وجدول توزيعات State Street، وdividendhistory وDividend Vision وStock Analysis وFinviz.",
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "destacada": "برودكوم",
+   "linea1": "تصرف توزيعها ليلة رأس السنة",
+   "foto": "AVGO",
+   "lineas": [
+    "ومواعيد مهمة في أول أسبوع من يناير",
+    "جي بي مورغان وأوراكل وماستركارد"
+   ],
+   "voz": "توزيعات الأسبوع في وول ستريت: برودكوم تصرف أرباحها يوم الخميس، آخر يوم في السنة، ومواعيد مهمة لأول أسبوع من يناير."
+  },
+  {
+   "tipo": "pago",
+   "seccion": "semana",
+   "nombre": "برودكوم",
+   "ticker": "AVGO",
+   "foto": "AVGO",
+   "monto": 0.72,
+   "tipo_div": "نقدي ربع سنوي",
+   "nota": "بعد زيادته 11 بالمئة",
+   "registro": "2026-12-21",
+   "pago": "2026-12-31",
+   "fuentes_dato": [
+    "Broadcom, nota de resultados 4T FY26 (8-K SEC, ex. 99.1, 10-dic-2026): 0,72 $, registro 21-dic-2026, pago 31-dic-2026",
+    "Heygotrade (AVGO dividend): 0,72 $, registro 21-dic-2026, pago 31-dic-2026",
+    "Finviz, nota de Broadcom del 10-dic-2026"
+   ],
+   "voz": "برودكوم تصرف يوم الخميس اثنين وسبعين سنتاً للسهم، لمن كان يملك السهم في الحادي والعشرين من ديسمبر. وهو توزيع رفعته الشركة أحد عشر بالمئة مع نتائجها."
+  },
+  {
+   "tipo": "lista",
+   "titulo": "آخر يوم للشراء الأسبوع القادم",
+   "subtitulo": "توزيعات أُعلنت في ديسمبر",
+   "color": "#D4AF37",
+   "filas": [
+    {
+     "nombre": "جي بي مورغان",
+     "ticker": "JPM",
+     "foto": "JPM",
+     "derecha": "$1.65",
+     "registro": "2027-01-06",
+     "pago": "2027-01-31",
+     "fuentes_dato": [
+      "JPMorgan Chase IR, 8-dic-2026: 1,65 $, registro 6-ene-2027, pago 31-ene-2027",
+      "dividendhistory.net: 1,65 $, ex 6-ene-2027, pago 31-ene-2027, declarado 8-dic"
+     ]
+    },
+    {
+     "nombre": "أوراكل",
+     "ticker": "ORCL",
+     "foto": "ORCL",
+     "derecha": "$0.50",
+     "registro": "2027-01-08",
+     "pago": "2027-01-25",
+     "fuentes_dato": [
+      "Oracle, nota de resultados 2T FY27 del 14-dic-2026",
+      "Oracle 8-K SEC del 14-dic-2026"
+     ]
+    },
+    {
+     "nombre": "ماستركارد",
+     "ticker": "MA",
+     "derecha": "$1.00",
+     "registro": "2027-01-08",
+     "pago": "2027-02-09",
+     "fuentes_dato": [
+      "Mastercard, nota del 1-dic-2026 (Finviz): 1,00 $, registro 8-ene-2027, pago 9-feb-2027",
+      "FX News Group: 1 $, registro 8-ene-2027, pago 9-feb-2027"
+     ]
+    }
+   ],
+   "voz": "وفي الأسبوع القادم: آخر يوم لشراء جي بي مورغان الثلاثاء الخامس من يناير، وأوراكل وماستركارد الخميس السابع من يناير."
+  },
+  {
+   "tipo": "lista",
+   "titulo": "صُرفت الأسبوع الماضي",
+   "color": "#22C55E",
+   "filas": [
+    {
+     "nombre": "ميتا",
+     "ticker": "META",
+     "foto": "META",
+     "derecha": "$0.525",
+     "pago": "2026-12-22",
+     "fuentes_dato": [
+      "Meta IR, 3-dic-2026",
+      "Briefs.co, 3-dic-2026"
+     ]
+    },
+    {
+     "nombre": "إنفيديا",
+     "ticker": "NVDA",
+     "foto": "NVDA",
+     "derecha": "$0.25",
+     "pago": "2026-12-23",
+     "fuentes_dato": [
+      "Hargreaves Lansdown",
+      "dividendhistory.net"
+     ]
+    }
+   ],
+   "voz": "والأسبوع الماضي صرفت ميتا اثنين وخمسين سنتاً ونصف السنت، وإنفيديا خمسة وعشرين سنتاً للسهم."
+  },
+  {
+   "tipo": "cierre",
+   "voz": "تابع القناة لتوزيعات كل أسبوع. محتوى إعلامي، وليس توصية استثمارية."
+  }
+ ]
+}

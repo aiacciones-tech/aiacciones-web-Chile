@@ -70,7 +70,7 @@ def s_portada(i, e, t):
     rect(f, 0, 0.60, 1.0, 0.22, GOLD, a)
     T(f, XR, 0.765, VJ.get("etiqueta") or f"الحلقة {ORD[VJ['capitulo_n']] if VJ['capitulo_n'] < len(ORD) else VJ['capitulo_n']}", BG, 34, "bold", va="center", alpha=a)
     T(f, XR, 0.665, VJ["tema"], BG, 70 if len(VJ["tema"]) <= 28 else 54, "bold", va="center", alpha=a)
-    if NOMBRE: T(f, XR, 0.50, f"بالأرقام الحقيقية لشركة {NOMBRE}", FG, 42, "bold", alpha=ease((t - 0.15) / 0.5))
+    if NOMBRE: T(f, XR, 0.50, f"بالأرقام الحقيقية لشركة {NOMBRE}", FG, 42 if len(NOMBRE) <= 14 else 34, "bold", alpha=ease((t - 0.15) / 0.5))
     if VJ.get("ticker"): T(f, XR, 0.44, f"({VJ['ticker']})", MUTED, 28, "bold", alpha=ease((t - 0.2) / 0.5))
     if e.get("sub"): T(f, XR, 0.36, e["sub"], MUTED, 28, alpha=ease((t - 0.25) / 0.5))
     T(f, XR, 0.25, "محتوى تعليمي، وليس توصية استثمارية", BLUE, 28, "bold", alpha=ease((t - 0.35) / 0.5))

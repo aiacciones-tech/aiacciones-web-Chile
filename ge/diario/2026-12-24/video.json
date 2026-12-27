@@ -1,0 +1,177 @@
+{
+ "fecha": "2026-12-24",
+ "titular": "S&P 500 so hoch wie seit 13. November nicht, Generac +6,4 %",
+ "nombres": {
+  "GNRC": "Generac",
+  "ANT": "Anthropic",
+  "MSFT": "Microsoft",
+  "COIN": "Coinbase",
+  "V": "Visa"
+ },
+ "ticker": [
+  "S&P 500 +0,71 %, Nasdaq 100 +0,50 %, Dow +0,86 %",
+  "Generac +6,41 %: Netzregel milder als befürchtet",
+  "Handelsfrieden mit China bis Juli 2027 verlängert",
+  "Trump will Chip-Gesetz unterschreiben",
+  "Bitcoin +4,6 %",
+  "Börse heute geschlossen"
+ ],
+ "voz": {
+  "s_gancho": "Der S&P 500 schließt so hoch wie seit dem 13. November nicht mehr, Generac springt um 6,4 Prozent. Was hinter dem Weihnachtsplus steckt, in fünf Minuten.",
+  "s_title": "Willkommen zum Tagesbericht von Wall Street auf Deutsch, verkürzte Sitzung vom Donnerstag, 24. Dezember. Das Fazit: Die Verlängerung des Handelsfriedens mit China trug den Markt, bei sehr geringem Volumen.",
+  "s_indices": "Der S&P 500 stieg um 0,71 Prozent auf 7.430,93 Punkte, der Nasdaq 100 um 0,50 Prozent. Der Dow Jones gewann 0,86 Prozent auf 50.539 Punkte. Auf Wochensicht liegt der S&P 500 1,8 Prozent im Plus. Das Volumen lag aber rund 69 Prozent unter dem Schnitt der letzten zehn Tage, berechnet.",
+  "s_grandes": "Microsoft stieg um 1,4 Prozent, Alphabet um 1,2 Prozent, Apple um knapp ein Prozent. Im Dow trugen Visa und Microsoft zusammen rund 78 Punkte bei, berechnet.",
+  "s_news": "Was bewegte den Markt? Finanzminister Scott Bessent verlängerte den Handelsfrieden mit China bis zum 10. Juli 2027, Chinas Handelsministerium bestätigte das. Das Chip-Gesetz habe dabei keine Rolle gespielt, sagte ein hoher Regierungsvertreter laut The Company Chronicle. Laut The Company Chronicle begrenzt die Einigung die Zölle und sichert Lieferungen kritischer Rohstoffe. Zum Chip-Gesetz sagte Präsident Trump dem Sender NBC, er werde es unterschreiben. Laut Reuters drohte Chinas Botschaft mit Gegenmaßnahmen.",
+  "s_sectores": "Alle sechs Sektoren, die wir verfolgen, stiegen. Finanzen führten mit plus 1,04 Prozent, vor Gesundheit mit plus 0,96 Prozent. Technologie war mit plus 0,45 Prozent am schwächsten.",
+  "s_macro": "Der VIX fiel um 5,4 Prozent auf 14,83. Die Rendite der 10-jährigen US-Staatsanleihe stieg leicht auf 5,03 Prozent, der Ölpreis WTI gab um 0,7 Prozent nach. Bitcoin legte um 4,6 Prozent zu. Für Anleger im Euroraum: Der Euro stieg um 0,31 Prozent, der S&P 500 gewann in Euro gerechnet nur 0,40 Prozent, berechnet.",
+  "s_tech_spx": "Charttechnik: Der S&P 500 schloss wieder über seiner 200-Tage-Linie bei 7.391 Punkten und über der 50-Tage-Linie bei 7.406. Der RSI steht bei 57, im neutralen Bereich.",
+  "s_esc_spx": "Positiv wäre ein Anstieg Richtung Hoch vom 12. November bei 7.653 Punkten. Negativ wäre ein Schluss unter der 50-Tage-Linie, dann rückt die 20-Tage-Linie bei 7.241 in den Blick. Das sind Bedingungen, keine Prognosen.",
+  "s_tech_ndx": "Der Nasdaq 100 liegt 1,3 Prozent über seiner 50-Tage-Linie, aber noch 1 Prozent unter der 200-Tage-Linie. Der RSI steht bei 57.",
+  "s_esc_ndx": "Für den Nasdaq 100 wäre ein Schluss über dem Hoch vom Donnerstag bei 28.118 Punkten positiv, die nächste Marke wäre die 200-Tage-Linie bei 28.299. Unter der 50-Tage-Linie bei 27.654 würde sich das Bild eintrüben.",
+  "s_agenda": "Heute bleibt die Börse wegen Weihnachten geschlossen. Die nächste Sitzung ist am Montag, sie beginnt um 15:30 Uhr unserer Zeit. Am Donnerstag ist der letzte Handelstag des Jahres, am Neujahrstag bleibt New York geschlossen.",
+  "s_fin": "Unser Fazit: Der Handelsfrieden gibt Rückenwind, doch das Chip-Gesetz kann den Streit mit China neu entfachen. Folgen Sie uns kostenlos auf Telegram, der Link steht in der Beschreibung. Keine Anlageberatung. Text, Stimme und Grafiken sind mit KI erstellt. Frohe Weihnachten und bis Dienstag."
+ },
+ "indices": {
+  "titulo": "S&P 500 +0,71 %, Nasdaq 100 +0,50 %, Dow +0,86 %"
+ },
+ "grandes": {
+  "titulo": "Microsoft +1,4 % · Visa trägt den Dow"
+ },
+ "noticias": {
+  "titulo": "Handelsfrieden mit China verlängert",
+  "fuente": "Quellen: StockTitan, The Company Chronicle, N Globe, Reuters über StockTitan (24. Dezember 2026).",
+  "items": [
+   [
+    "China",
+    "Handelsfrieden bis 10. Juli 2027 verlängert (Bessent)"
+   ],
+   [
+    "Bestätigt",
+    "Chinas Handelsministerium: Einigung gilt"
+   ],
+   [
+    "Chip-Gesetz",
+    "Trump zu NBC: Er werde es unterschreiben"
+   ],
+   [
+    "Peking",
+    "Botschaft droht mit Gegenmaßnahmen (Reuters)"
+   ]
+  ]
+ },
+ "sectores": {
+  "titulo": "Alle Sektoren im Plus · Finanzen +1,0 %",
+  "items": [
+   [
+    "Vorn",
+    "Finanzen +1,04 %; Gesundheit +0,96 %; Energie +0,88 %",
+    "teal"
+   ],
+   [
+    "Hinten",
+    "Technologie +0,45 %; zyklischer Konsum +0,52 %; Industrie +0,65 %",
+    "neg"
+   ]
+  ]
+ },
+ "acciones": [
+  {
+   "ticker": "GNRC",
+   "noticia": "Energieministerium: Prüfung ausländischer Netztechnik im Einzelfall statt Verbot; Piper Sandler: milder als befürchtet (Yahoo Finance).",
+   "lectura": "Seit Jahresbeginn rund +74 %.",
+   "fuente": "Kurs und Volumen: TradingView. Meldung: Yahoo Finance/GuruFocus (24. Dezember 2026). Euro berechnet.",
+   "voz": "Die erste Aktie: Generac. Plus 6,41 Prozent auf 239,55 Dollar, umgerechnet rund 224 Euro. Laut Yahoo Finance will das Energieministerium ausländische Netztechnik nur im Einzelfall prüfen, statt sie zu verbieten. Die Analysten von Piper Sandler nannten die Regel milder als befürchtet. Generac liefert Notstrom auch für Rechenzentren."
+  },
+  {
+   "ticker": "ANT",
+   "noticia": "Weiterer Anstieg nach +10,9 % am Mittwoch; kein eigener Anlass gemeldet.",
+   "lectura": "Bester der großen Nasdaq-100-Werte.",
+   "fuente": "Kurs und Volumen: TradingView (24. Dezember 2026).",
+   "voz": "Anthropic stieg um weitere 2,71 Prozent auf 157,05 Dollar, nach fast 11 Prozent am Mittwoch. Einen eigenen Anlass meldete die Presse nicht."
+  },
+  {
+   "ticker": "MSFT",
+   "noticia": "Kein eigener Anlass gemeldet; zweitgrößter Beitrag zum Dow.",
+   "lectura": "Seit Jahresbeginn noch −3,7 %.",
+   "fuente": "Kurs und Volumen: TradingView (24. Dezember 2026). Dow-Beitrag berechnet.",
+   "voz": "Microsoft gewann 1,40 Prozent auf 466,63 Dollar und brachte dem Dow rund 38 Punkte, berechnet. Seit Jahresbeginn liegt die Aktie aber noch 3,7 Prozent im Minus."
+  },
+  {
+   "ticker": "COIN",
+   "noticia": "Bitcoin +4,6 %; bessere Stimmung bei Kryptowerten (Yahoo Finance).",
+   "lectura": "Seit Jahresbeginn rund −56 %.",
+   "fuente": "Kurs und Volumen: TradingView. Meldung: Yahoo Finance/Investing.com (24. Dezember 2026).",
+   "voz": "Coinbase stieg um 3,55 Prozent. Bitcoin legte um 4,6 Prozent auf gut 49.000 Dollar zu. Laut Yahoo Finance verbesserte sich die Stimmung bei Kryptowerten, einen konkreten Auslöser nannte der Bericht nicht."
+  },
+  {
+   "ticker": "V",
+   "noticia": "Größter Beitrag zum Dow; kein eigener Anlass gemeldet.",
+   "lectura": "Seit Jahresbeginn rund +28 %.",
+   "fuente": "Kurs und Volumen: TradingView (24. Dezember 2026). Dow-Beitrag berechnet.",
+   "voz": "Visa gewann 1,51 Prozent auf 447,41 Dollar und war mit rund 40 Punkten der größte Beitrag zum Dow, berechnet."
+  }
+ ],
+ "macro": {
+  "titulo": "VIX 14,83 · Rendite 5,03 % · Bitcoin +4,6 %",
+  "items": {
+   "TVC:US10Y": "Rendite leicht höher",
+   "TVC:DXY": "Dollar schwächer",
+   "TVC:VIX": "Volatilität fällt",
+   "TVC:USOIL": "Ölpreis leicht tiefer",
+   "TVC:GOLD": "Gold leicht höher"
+  },
+  "europa": "Xetra war am 24. Dezember geschlossen; Euro Stoxx 50 +0,25 % (verkürzt)."
+ },
+ "tecnico": {
+  "spx": {
+   "titulo": "Wieder über der 200-Tage-Linie, RSI 57",
+   "rsi_txt": "neutral",
+   "leyenda": "lower left"
+  },
+  "ndx": {
+   "titulo": "Über der 50-Tage-Linie, RSI 57",
+   "rsi_txt": "neutral",
+   "leyenda": "lower left"
+  }
+ },
+ "agenda": {
+  "titulo": "Nächste Sitzung: Montag",
+  "fuente": "Quellen: NYSE-Handelskalender; The Company Chronicle (24. Dezember 2026). Deutsche Zeit berechnet.",
+  "filas": [
+   [
+    "2026-12-25",
+    "Weihnachten: Börse geschlossen",
+    "",
+    "geschlossen"
+   ],
+   [
+    "2026-12-28",
+    "Handelsbeginn New York",
+    "09:30",
+    "geplant"
+   ],
+   [
+    "2026-12-31",
+    "Letzter Handelstag des Jahres",
+    "09:30",
+    "geplant"
+   ],
+   [
+    "2027-01-01",
+    "Neujahr: Börse geschlossen",
+    "",
+    "geschlossen"
+   ],
+   [
+    "2027-01-08",
+    "US-Arbeitsmarktbericht Dezember",
+    "08:30",
+    "geplant"
+   ]
+  ]
+ },
+ "fin": {
+  "titular": "S&P 500 so hoch wie seit 13. November nicht, Generac +6,4 %",
+  "fuentes": "TradingView, StockTitan, The Company Chronicle, N Globe, Yahoo Finance, GuruFocus, Investing.com, Reuters"
+ }
+}

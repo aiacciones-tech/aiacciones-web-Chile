@@ -1,0 +1,74 @@
+{
+ "cabecera": "Wall Street über Nacht · 24. Dezember 2026",
+ "out": "short-bolsa-2026-12-24-GE.mp4",
+ "fuente": "Quellen: TradingView, Yahoo Finance\n(24. Dezember 2026).",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "kicker": "Wall Street · Heiligabend",
+   "fecha": "Do., 24. Dezember 2026",
+   "indices": [
+    [
+     "Generac",
+     "+6,41 %",
+     "239,55 $",
+     "teal"
+    ]
+   ],
+   "pregunta": "Entwarnung bei der Netzregel",
+   "voz": "Generac plus 6,4 Prozent an Heiligabend."
+  },
+  {
+   "tipo": "cifra",
+   "n": 1,
+   "label": "Neue Netzregel",
+   "big": "kein Verbot",
+   "delta": "Prüfung im Einzelfall",
+   "color": "teal",
+   "nota": "Ausländische Netztechnik wird geprüft,\nnicht verboten (Yahoo Finance).",
+   "voz": "Eins. Das Energieministerium will ausländische Netztechnik nur im Einzelfall prüfen, statt sie zu verbieten."
+  },
+  {
+   "tipo": "cifra",
+   "n": 2,
+   "label": "Auftragsbestand Rechenzentren",
+   "big": "4,5 Mrd. $",
+   "delta": "im Oktober (Yahoo Finance)",
+   "color": "gold",
+   "nota": "Notstrom für Rechenzentren.",
+   "voz": "Zwei. Für Rechenzentren hatte Generac im Oktober Aufträge über rund 4,5 Milliarden Dollar in den Büchern."
+  },
+  {
+   "tipo": "kpis",
+   "n": 3,
+   "label": "Die Aktie",
+   "items": [
+    [
+     "+6,41 %",
+     "am Donnerstag",
+     "teal"
+    ],
+    [
+     "+74 %",
+     "seit Jahresbeginn",
+     "teal"
+    ],
+    [
+     "×1,5",
+     "Volumen vs. 10 Tage",
+     "gold"
+    ]
+   ],
+   "nota": "Quelle: TradingView, berechnet.",
+   "voz": "Drei. Seit Jahresbeginn liegt die Aktie rund 74 Prozent im Plus."
+  },
+  {
+   "tipo": "fin",
+   "nombre": "Wall Street auf Deutsch",
+   "titular": "Jeden Morgen:\nDer Tagesbericht",
+   "cta": "Das ganze Video auf dem Kanal",
+   "pregunta": "Haben Sie ein\nNotstromaggregat?",
+   "voz": "Haben Sie ein Notstromaggregat? Schreiben Sie es in die Kommentare. Das ganze Video finden Sie auf unserem Kanal. Keine Anlageberatung."
+  }
+ ]
+}

@@ -178,13 +178,13 @@
 {
 "n": "AFP Provida",
 "t": "PROVIDA",
-"monto": "Ref. $237 (dic-2025)",
+"monto": "$301,00",
 "tipo": "Provisorio",
-"limite": "Por anunciar",
-"pago": "Diciembre",
-"st": "E",
-"nota": "",
-"sort": "2026-12-22"
+"limite": "21 dic 2026",
+"pago": "28 dic 2026",
+"st": "C",
+"nota": "Confirmado en hecho esencial del 23-dic-2026.",
+"sort": "2026-12-28"
 },
 {
 "n": "CMPC",
@@ -295,5 +295,27 @@
 "st": "C",
 "nota": "Monto en pesos por fijar.",
 "sort": "2026-12-28"
+},
+{
+"n": "Embotelladora Andina",
+"t": "ANDINA-B",
+"monto": "$69,30",
+"tipo": "Provisorio",
+"limite": "19 feb 2027",
+"pago": "25 feb 2027",
+"st": "C",
+"nota": "Anunciado el 23-dic-2026.",
+"sort": "2027-02-25"
+},
+{
+"n": "Embotelladora Andina",
+"t": "ANDINA-A",
+"monto": "$63,00",
+"tipo": "Provisorio",
+"limite": "19 feb 2027",
+"pago": "25 feb 2027",
+"st": "C",
+"nota": "Anunciado el 23-dic-2026.",
+"sort": "2027-02-25"
 }
 ]
