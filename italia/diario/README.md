@@ -2,7 +2,7 @@
 
 Daniel (22-dic-2026): publicar sin pedirle permiso. Un Short de lunes a viernes, **publicado entre las 18:30 y las 19:30 de Milán**
 (tras el cierre de la Borsa a las 17:30), automático y sin revisión previa. Lo lanza la tarea programada «Short diario (Italia)».
-Plantilla: `italia/shorts/ferrari-3t26/short.json`. Reglas generales y del gancho: `italia/CLAUDE.md`.
+Plantilla de formato: `italia/shorts/enel-9m26/short.json` (los guiones anteriores al 27-dic usan el arranque viejo). Reglas generales y del gancho: `italia/CLAUDE.md`.
 
 ## Elegir el tema
 - Una empresa del FTSE MIB (Euronext Milan). Mira `historial.json`: no repitas empresa en 10 días ni el mismo tema nunca.
@@ -14,8 +14,9 @@ Plantilla: `italia/shorts/ferrari-3t26/short.json`. Reglas generales y del ganch
 
 ## Guion (`italia/shorts/<id>/short.json`)
 - `id`: `<empresa>-<tema>` en minúsculas (`isp-9m26`, `eni-buyback-dic26`).
-- Escenas: `gancho` (cifra en el segundo 0 y primeras palabras de la voz; pregunta; «Sono Luca, presentatore con IA di AI Azioni Italia»;
-  voz ≤ 10 s, unas 25-30 palabras), 3-4 `cifra`/`kpis` con `n`, `fin` con el cierre fijo. Total 45-55 s.
+- Escenas (regla «Arranque directo» de `italia/CLAUDE.md`, 27-dic-2026): `gancho` (cifra + contraste en una frase de 5-7 s, sin
+  presentación de Luca), 3 `cifra`/`kpis` con `n` (≤ 6 s de voz cada una), `fin` con el cierre fijo «Sono Luca, presentatore con IA…».
+  Total 35-45 s.
 - En pantalla, formato italiano (`1.896 mln €`, `39,7%`, `+13%`); en `voz`, números en letras.
 - Colores: `verde` subida, `rojo` bajada, `azzurro` neutro.
 - `"foto"`: ticker de `italia/fotos/fotos.json`; si falta, búscala y bájala con `italia/pedir.sh` (ver `italia/CLAUDE.md`). Sin foto libre clara, sin foto.

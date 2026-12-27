@@ -44,9 +44,20 @@ Mientras Daniel no confirme cómo lee Diego las cifras con punto y coma, la `voz
 
 ## Flujo de un Short
 
-1. Guion en `italia/shorts/<id>/short.json` (plantilla: `ferrari-3t26`). Regla del gancho: la cifra en el segundo 0 y en voz como
-   primeras palabras, luego la pregunta, y Luca se presenta («Sono Luca, presentatore con IA di AI Azioni Italia»); voz del gancho ≤ 10 s;
-   total 45-55 s. Cierre: «Sono dati, non una raccomandazione. AI Azioni Italia non ha posizioni nelle società analizzate. Iscriviti…».
+**Arranque directo (Daniel, 27-dic-2026; vale para todos los Shorts nuevos, también los del curso).** Con los datos hasta el 23-dic
+la gente veía 16 s de media (un tercio del Short) y casi todo llega del feed de Shorts. Por eso:
+- Primer fotograma = cifra real y titular ya visibles (el render ya no cuenta desde menos ni funde; solo se mueve el zoom de la foto).
+- Voz del gancho 5-7 s (12-18 palabras): la cifra como primeras palabras + el contraste o la consecuencia en la misma frase, sacado de
+  las cifras verificadas, p. ej. «Sei miliardi di utile in nove mesi per Enel, ma in Italia i margini scendono.» Nada de preguntas
+  genéricas («Da dove arriva?») ni presentación de Luca al inicio. En pantalla, `pregunta` = ese contraste en ≤ 6 palabras.
+- 3 cifras (no 4), voz de cada escena ≤ 6 s (12-15 palabras), sin repetir el gancho. Total 35-45 s.
+- Cierre (voz ≤ 8 s): «Sono Luca, presentatore con IA di AI Azioni Italia. Sono dati, non una raccomandazione. Iscriviti per la
+  prossima azione.» La IA queda dicha en voz (cierre), en el rótulo de pantalla desde el segundo 0, en la descripción y con la marca de
+  contenido sintético. «Non ha posizioni nelle società analizzate» queda en pantalla y en la descripción.
+- Sin clickbait: el contraste tiene que ser verdad con las cifras de dos fuentes; nunca «da comprare», «occasione», «sottovalutata».
+
+
+1. Guion en `italia/shorts/<id>/short.json` (plantilla de formato: `enel-9m26`). Gancho, cifras y cierre según «Arranque directo», abajo.
 2. Cada cifra en dos fuentes (Teleborsa, Il Sole 24 Ore, Milano Finanza, Forbes Italia, Reuters, comunicados); lo de una sola fuente va
    a `verificacion.fuera`. Nada calculado presentado como dato.
 3. Foto: `bash italia/pedir.sh fotos-buscar <id> <pedido> <dir>`, mirar las miniaturas, `fotos-bajar`, copiar a `fotos/img/<ticker>.jpg`
