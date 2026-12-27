@@ -82,6 +82,10 @@ consulenza finanziaria né sollecitazione all'investimento» y «Sono dati, non 
 
 ## Curso (lecciones con vídeo largo y Short)
 
+Desde la lección 3, el Short sigue «Arranque directo» (arriba): gancho de 5-7 s con la cifra del ejemplo antes que el concepto, 3 escenas de cifras,
+35-45 s en total. En el cierre, la invitación al vídeo completo sustituye a «Iscriviti…» y se mantienen «Sono Luca, presentatore con IA di AI Azioni
+Italia» y «Sono dati, non una raccomandazione». `corso-02-ricavi-utile/short.json` vale solo como plantilla de formato (su gancho es del estilo antiguo).
+
 Cada lección tiene un vídeo largo (`videos/<id>/video.json`, render `videos/make_video_it.py`, 5-8 min) y un Short (`shorts/<id>/short.json`)
 que es su gancho: el cierre invita a ver el largo y la descripción lleva `{largo}`, que el workflow cambia por su enlace. Todos los ejemplos, con
 empresas de Piazza Affari. En la voz, «P/E» se escribe «P E» («P/E» y «pi e» suenan a «piedi»). El render deja `capitulos.txt` para la descripción.
