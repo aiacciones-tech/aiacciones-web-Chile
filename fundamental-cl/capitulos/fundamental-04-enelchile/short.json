@@ -1,0 +1,86 @@
+{
+ "out": "short-fundamental-04-enelchile-2026-12-27.mp4",
+ "empresa": "Análisis fundamental",
+ "trimestre": "Cap. 4 · ENELCHILE",
+ "fuente": "Fuente: Enel Chile, Colbún y Engie Energía Chile (3T 2026). Cálculos propios.",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "kicker": "Análisis fundamental en simple",
+   "titulo": "La deuda",
+   "sub": "deuda neta ÷ EBITDA, con Enel Chile",
+   "big": "2,3x",
+   "big_fs": 200,
+   "big_label": "¿qué significa?",
+   "color": "acc",
+   "pregunta": "¿Cuánta deuda es mucha?",
+   "voz": "Dos coma tres veces. ¿Cuánto pesa la deuda de Enel Chile? Veámoslo en treinta segundos."
+  },
+  {
+   "tipo": "cifra",
+   "n": 1,
+   "label": "Deuda neta, sep-2026",
+   "big": "US$ 3.424 MM",
+   "delta": "deuda bruta 3.795 − caja 371",
+   "color": "acc2",
+   "foto": "ENELCHILE",
+   "voz": "A septiembre, Enel Chile debía tres mil setecientos noventa y cinco millones de dólares y tenía trescientos setenta y uno en caja. Su deuda neta: tres mil cuatrocientos veinticuatro millones."
+  },
+  {
+   "tipo": "kpis",
+   "n": 2,
+   "label": "El cálculo",
+   "items": [
+    [
+     "3.424",
+     "deuda neta\nUS$ MM",
+     "acc2"
+    ],
+    [
+     "1.490",
+     "÷ EBITDA 12M\nUS$ MM",
+     "acc"
+    ],
+    [
+     "2,3x",
+     "deuda neta\n/ EBITDA",
+     "neg"
+    ]
+   ],
+   "nota": "Cálculo propio",
+   "voz": "Dividida por un EBITDA de doce meses de mil cuatrocientos noventa millones, da dos coma tres veces: unos dos años y tres meses de EBITDA."
+  },
+  {
+   "tipo": "cifra",
+   "n": 3,
+   "label": "Cobertura de intereses",
+   "big": "4,85x",
+   "delta": "EBITDA ÷ gastos financieros",
+   "color": "acc",
+   "barras": [
+    [
+     "Colbún",
+     3.11
+    ],
+    [
+     "Engie",
+     5.74
+    ],
+    [
+     "Enel Chile",
+     4.85
+    ]
+   ],
+   "fmt": "{:.2f}",
+   "nota": "Informada por cada empresa, 3T 2026",
+   "voz": "Y la operación paga sus intereses cuatro coma ocho cinco veces. Colbún, tres coma uno; Engie, cinco coma siete."
+  },
+  {
+   "tipo": "fin",
+   "nombre": "Enel Chile",
+   "titular": "Deuda neta ÷ EBITDA\ny cobertura: se miran juntas.",
+   "cta": "Capítulo completo en el canal",
+   "voz": "El capítulo completo está en nuestro canal. Contenido educativo, no es recomendación de inversión."
+  }
+ ]
+}

@@ -1,0 +1,443 @@
+1
+00:00:00,250 --> 00:00:05,202
+Bienvenido al capítulo cuatro de Análisis fundamental en simple, la serie de AIAcciones Chile.
+
+2
+00:00:05,376 --> 00:00:07,856
+Ya vimos el estado de resultados con SQM,
+
+3
+00:00:07,876 --> 00:00:11,458
+los márgenes con CCU y la razón precio utilidad con el Banco de Chile.
+
+4
+00:00:11,632 --> 00:00:14,226
+Hoy hablamos de la deuda: cuánto debe una empresa,
+
+5
+00:00:14,246 --> 00:00:17,792
+cómo se compara con lo que genera y si le alcanza para pagar los intereses.
+
+6
+00:00:17,966 --> 00:00:21,131
+Nuestro ejemplo es Enel Chile, la mayor eléctrica del país,
+
+7
+00:00:21,151 --> 00:00:24,100
+con su reporte del tercer trimestre de dos mil veintiséis.
+
+8
+00:00:24,274 --> 00:00:27,212
+Enel Chile es solo un ejemplo para explicar los conceptos:
+
+9
+00:00:27,232 --> 00:00:30,355
+esto es contenido educativo y no una recomendación de inversión.
+
+10
+00:00:31,220 --> 00:00:33,015
+Empecemos por las definiciones.
+
+11
+00:00:33,189 --> 00:00:35,911
+La deuda bruta es el dinero que la empresa pidió prestado,
+
+12
+00:00:35,931 --> 00:00:39,607
+con bonos o con préstamos de bancos, y que debe devolver con intereses.
+
+13
+00:00:39,781 --> 00:00:43,344
+La caja es el efectivo y las inversiones de corto plazo que tiene a mano.
+
+14
+00:00:43,518 --> 00:00:46,829
+Si a la deuda bruta le restas la caja, obtienes la deuda neta:
+
+15
+00:00:46,849 --> 00:00:50,186
+lo que la empresa quedaría debiendo si usara toda su caja para pagar.
+
+16
+00:00:50,360 --> 00:00:51,351
+¿Por qué importa?
+
+17
+00:00:51,525 --> 00:00:53,348
+Porque los acreedores cobran primero.
+
+18
+00:00:53,522 --> 00:00:56,755
+Los intereses se pagan antes de que quede algo para los accionistas.
+
+19
+00:00:57,620 --> 00:00:59,423
+Paso uno: la deuda neta.
+
+20
+00:00:59,597 --> 00:01:01,850
+Enel Chile informa sus cifras en dólares.
+
+21
+00:01:02,024 --> 00:01:06,488
+Al treinta de septiembre tenía una deuda financiera bruta de tres mil setecientos noventa y
+
+22
+00:01:06,508 --> 00:01:10,202
+cinco millones de dólares y una caja de trescientos setenta y un millones.
+
+23
+00:01:10,376 --> 00:01:14,569
+La resta da una deuda neta de tres mil cuatrocientos veinticuatro millones de dólares.
+
+24
+00:01:14,743 --> 00:01:17,677
+Es un número grande, pero un número suelto no dice mucho.
+
+25
+00:01:17,851 --> 00:01:22,146
+Tres mil millones pueden ser demasiado para una empresa pequeña y poco para una gigante.
+
+26
+00:01:22,320 --> 00:01:24,528
+Hay que compararlo con lo que la empresa genera.
+
+27
+00:01:25,380 --> 00:01:29,055
+Antes de seguir, una aclaración: la deuda no es mala por sí sola.
+
+28
+00:01:29,229 --> 00:01:32,928
+Una eléctrica construye centrales y redes que funcionan durante décadas,
+
+29
+00:01:32,948 --> 00:01:35,781
+y tiene sentido financiarlas con deuda de largo plazo,
+
+30
+00:01:35,801 --> 00:01:39,081
+igual que una familia que paga su casa con un crédito hipotecario.
+
+31
+00:01:39,255 --> 00:01:42,137
+Además, sus ingresos son relativamente estables,
+
+32
+00:01:42,157 --> 00:01:45,492
+por los contratos de suministro y las tarifas reguladas de la distribución.
+
+33
+00:01:45,666 --> 00:01:49,363
+Y la inversión no para: en los primeros nueve meses de dos mil veintiséis,
+
+34
+00:01:49,383 --> 00:01:53,088
+Enel Chile invirtió cuatrocientos cinco millones de dólares en activo fijo.
+
+35
+00:01:53,262 --> 00:01:56,277
+El límite es que la operación pueda pagar esa deuda con holgura,
+
+36
+00:01:56,297 --> 00:01:58,502
+y eso es lo que miden las razones que vienen.
+
+37
+00:01:59,350 --> 00:02:01,945
+Paso dos: la razón deuda neta sobre EBITDA,
+
+38
+00:02:01,965 --> 00:02:04,224
+la más usada para medir el peso de la deuda.
+
+39
+00:02:04,398 --> 00:02:07,863
+Recuerda que el EBITDA es el resultado antes de intereses, impuestos,
+
+40
+00:02:07,883 --> 00:02:11,829
+depreciación y amortización: una aproximación a lo que genera la operación.
+
+41
+00:02:12,003 --> 00:02:14,259
+Como con el P U, usamos doce meses.
+
+42
+00:02:14,433 --> 00:02:18,836
+Al EBITDA de dos mil veinticinco, mil cuatrocientos setenta y tres millones de dólares,
+
+43
+00:02:18,856 --> 00:02:21,413
+le restamos los nueve meses de dos mil veinticinco y
+
+44
+00:02:21,433 --> 00:02:23,646
+le sumamos los nueve de dos mil veintiséis.
+
+45
+00:02:23,820 --> 00:02:25,977
+Da mil cuatrocientos noventa millones.
+
+46
+00:02:26,151 --> 00:02:31,007
+Tres mil cuatrocientos veinticuatro dividido por mil cuatrocientos noventa: dos coma tres veces.
+
+47
+00:02:31,850 --> 00:02:32,675
+¿Cómo se lee?
+
+48
+00:02:32,849 --> 00:02:37,216
+Dos coma tres veces quiere decir que, si la empresa usara todo su EBITDA para pagar,
+
+49
+00:02:37,236 --> 00:02:40,456
+tardaría unos dos años y tres meses en saldar la deuda neta.
+
+50
+00:02:40,630 --> 00:02:43,788
+En la práctica nadie hace eso, porque también hay que invertir,
+
+51
+00:02:43,808 --> 00:02:46,770
+pagar impuestos y dividendos; es solo una vara de medir.
+
+52
+00:02:46,944 --> 00:02:48,804
+Ahora, un detalle importante:
+
+53
+00:02:48,824 --> 00:02:51,718
+este año Enel Chile registró ciento cuarenta millones de
+
+54
+00:02:51,738 --> 00:02:53,695
+dólares por un acuerdo de gas con Shell,
+
+55
+00:02:53,715 --> 00:02:54,834
+que no se repetirán.
+
+56
+00:02:55,008 --> 00:02:58,264
+Sin ese ingreso, la razón sube a dos coma cinco veces.
+
+57
+00:02:58,438 --> 00:03:00,813
+Y la propia empresa se puso como meta bajar a
+
+58
+00:03:00,833 --> 00:03:02,985
+dos veces o menos en dos mil veintiocho.
+
+59
+00:03:03,850 --> 00:03:06,172
+Paso tres: la cobertura de intereses.
+
+60
+00:03:06,346 --> 00:03:09,926
+La deuda neta sobre EBITDA mira el monto; la cobertura mira el costo.
+
+61
+00:03:10,100 --> 00:03:13,092
+Se calcula dividiendo el EBITDA por los gastos financieros,
+
+62
+00:03:13,112 --> 00:03:15,987
+y dice cuántas veces la operación paga los intereses.
+
+63
+00:03:16,161 --> 00:03:19,622
+Enel Chile informa una cobertura de cuatro coma ocho cinco veces.
+
+64
+00:03:19,796 --> 00:03:22,991
+Su deuda le cuesta en promedio cuatro coma nueve por ciento al año.
+
+65
+00:03:23,165 --> 00:03:24,246
+Como aproximación,
+
+66
+00:03:24,266 --> 00:03:28,043
+cuatro coma nueve por ciento de tres mil setecientos noventa y cinco millones son
+
+67
+00:03:28,063 --> 00:03:31,230
+unos ciento ochenta y seis millones de dólares de intereses al año.
+
+68
+00:03:31,404 --> 00:03:33,737
+Cuanto más alta la cobertura, más holgura.
+
+69
+00:03:33,911 --> 00:03:36,895
+Por debajo de dos veces, los intereses ya pesan mucho.
+
+70
+00:03:37,750 --> 00:03:40,525
+Ahora, varios años, con datos de TradingView.
+
+71
+00:03:40,699 --> 00:03:43,981
+Ojo: aquí usamos la deuda total, sin restar la caja,
+
+72
+00:03:44,001 --> 00:03:47,556
+y el EBITDA como lo calcula TradingView, que no es igual al de la empresa.
+
+73
+00:03:47,730 --> 00:03:49,989
+Mira dos mil veintiuno: ocho veces.
+
+74
+00:03:50,163 --> 00:03:54,599
+Fue un año muy seco, las centrales hidroeléctricas produjeron menos y el EBITDA se hundió,
+
+75
+00:03:54,619 --> 00:03:56,114
+mientras la deuda siguió ahí.
+
+76
+00:03:56,288 --> 00:04:00,005
+En dos mil veinticinco, en cambio, la razón bajó a dos coma siete.
+
+77
+00:04:00,179 --> 00:04:03,205
+La lección: en una eléctrica, la deuda cambia lento,
+
+78
+00:04:03,225 --> 00:04:05,485
+pero el EBITDA puede saltar de un año a otro.
+
+79
+00:04:05,659 --> 00:04:08,507
+Por eso es mejor mirar varios años y no solo una foto.
+
+80
+00:04:09,350 --> 00:04:11,807
+Como siempre, compara dentro de la industria.
+
+81
+00:04:11,981 --> 00:04:16,015
+A septiembre, Colbún tenía una deuda neta de dos coma cuatro veces su EBITDA,
+
+82
+00:04:16,035 --> 00:04:17,173
+según su reporte,
+
+83
+00:04:17,193 --> 00:04:21,673
+y Engie Energía Chile, tres coma cuatro veces, según nuestro cálculo con sus cifras.
+
+84
+00:04:21,847 --> 00:04:23,753
+Enel Chile, dos coma tres.
+
+85
+00:04:23,927 --> 00:04:27,503
+Pero mira la cobertura de intereses: Engie, con más deuda relativa,
+
+86
+00:04:27,523 --> 00:04:32,015
+cubre sus intereses cinco coma siete veces, y Colbún, con menos, tres coma uno.
+
+87
+00:04:32,189 --> 00:04:32,823
+¿Por qué?
+
+88
+00:04:32,997 --> 00:04:35,335
+Depende de las tasas que paga cada una y de
+
+89
+00:04:35,355 --> 00:04:38,027
+cuántos intereses se cargan a proyectos en construcción.
+
+90
+00:04:38,201 --> 00:04:40,026
+Las dos razones se miran juntas.
+
+91
+00:04:40,880 --> 00:04:41,964
+Cuatro cuidados.
+
+92
+00:04:42,138 --> 00:04:45,591
+Primero, el EBITDA no es caja: no descuenta las inversiones,
+
+93
+00:04:45,611 --> 00:04:49,636
+los impuestos ni el capital de trabajo, y eso lo veremos en el próximo capítulo.
+
+94
+00:04:49,810 --> 00:04:52,235
+Segundo, importa cuándo vence la deuda.
+
+95
+00:04:52,410 --> 00:04:53,235
+Por ejemplo,
+
+96
+00:04:53,255 --> 00:04:57,232
+la liquidez corriente de Enel Chile bajó a cero coma siete siete veces porque un
+
+97
+00:04:57,252 --> 00:05:00,587
+bono de su filial Enel Generación pasó a vencer en menos de un año.
+
+98
+00:05:00,761 --> 00:05:05,559
+Tercero, la moneda: una deuda en dólares con ingresos en pesos agrega riesgo cambiario.
+
+99
+00:05:05,733 --> 00:05:08,586
+Y cuarto, en los bancos la deuda es su materia prima,
+
+100
+00:05:08,606 --> 00:05:10,472
+así que estas razones no se usan.
+
+101
+00:05:11,320 --> 00:05:14,517
+En resumen: la deuda neta es la deuda bruta menos la caja;
+
+102
+00:05:14,537 --> 00:05:18,222
+para Enel Chile, tres mil cuatrocientos veinticuatro millones de dólares.
+
+103
+00:05:18,396 --> 00:05:21,527
+Dividida por el EBITDA de doce meses da dos coma tres veces,
+
+104
+00:05:21,547 --> 00:05:23,641
+o dos coma cinco sin el ingreso de Shell.
+
+105
+00:05:23,815 --> 00:05:26,989
+La cobertura de intereses, cuatro coma ocho cinco veces,
+
+106
+00:05:27,009 --> 00:05:29,684
+dice que la operación paga los intereses con holgura.
+
+107
+00:05:29,858 --> 00:05:34,491
+Mira siempre varios años, compara con empresas parecidas y revisa vencimientos y moneda.
+
+108
+00:05:34,665 --> 00:05:39,631
+El próximo domingo, tres de enero, vemos el flujo de caja, con el ejemplo de CMPC.
+
+109
+00:05:39,805 --> 00:05:42,837
+Este video es educativo y no una recomendación de inversión.
+
+110
+00:05:43,011 --> 00:05:45,473
+Más análisis en aiacciones punto ce ele.
+
+111
+00:05:45,647 --> 00:05:49,570
+Las series de varios años salen de TradingView; tienes el enlace en la descripción.
