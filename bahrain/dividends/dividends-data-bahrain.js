@@ -11,16 +11,20 @@ const URL = "https://bahrainbourse.com/en/Quotes%20and%20Market/Stocks/Pages/Div
   const p = await (await b.newContext({ userAgent: "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36", locale: "en-US" })).newPage();
   const r = await p.goto(URL, { waitUntil: "domcontentloaded", timeout: 90000 });
   console.log("HTTP", r && r.status(), await p.title());
-  try { await p.waitForSelector("table.dyn-table", { timeout: 90000 }); }
-  catch (e) { console.error("no table:", await p.title(), (await p.content()).slice(0, 600)); throw e; }
+  // The period list comes first; a period without dividends draws no table at all (e.g. a new quarter just added), so the
+  // table is not required on load: each period is read on its own and an empty one gives [].
+  await p.waitForFunction(() => [...document.querySelectorAll("select option")].some(o => /\d{4} Q\d/.test(o.text)), null, { timeout: 90000 });
+  await p.waitForTimeout(5000);
   const periods = await p.evaluate(() => { const s = [...document.querySelectorAll("select")].find(x => [...x.options].some(o => /\d{4} Q\d/.test(o.text)));
     return s ? [...s.options].map(o => o.value) : []; });
   const res = { source: URL, fetched_utc: new Date().toISOString(), periods: {} };
+  console.log("periods", periods.slice(0, N).join(", "));
   for (const per of periods.slice(0, N)) {
     await p.evaluate(v => { const s = [...document.querySelectorAll("select")].find(x => [...x.options].some(o => o.value === v));
       s.value = v; s.dispatchEvent(new Event("change", { bubbles: true })); }, per);
     await p.waitForTimeout(6000);
     res.periods[per] = await p.evaluate(() => {
+      if (!document.querySelector("table.dyn-table")) return [];
       const head = [...document.querySelectorAll("table.dyn-table thead th")].map(t => t.innerText.trim()); const rows = []; let sector = "";
       for (const tr of document.querySelectorAll("table.dyn-table tbody tr")) {
         const td = [...tr.querySelectorAll("td")];
