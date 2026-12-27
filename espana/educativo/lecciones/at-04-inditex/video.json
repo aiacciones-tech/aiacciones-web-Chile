@@ -14,28 +14,305 @@
    "id": "intro",
    "tipo": "portada",
    "capitulo": "Introducción",
-   "sub": "Soportes",
-   "voz": "Soportes."
+   "sub": "Las zonas donde el precio se ha frenado una y otra vez",
+   "voz": "Un soporte es una zona de precios donde las caídas se han frenado varias veces, y una resistencia, una zona donde se han frenado las subidas. Inditex lleva cinco semanas entre dos zonas así: un soporte en torno a 57,1 euros y una resistencia entre 60,2 y 60,8 euros. Bienvenido al capítulo cuatro de «Análisis técnico, explicado fácil», la serie de AIAcciones España que cada domingo explica un concepto sobre el gráfico real de Inditex, la mayor empresa del IBEX 35. Hoy: qué son los soportes y las resistencias, por qué se dibujan como zonas, qué es el cambio de papel y qué es una falsa ruptura. Es contenido educativo, no una recomendación de inversión."
+  },
+  {
+   "id": "que_es",
+   "tipo": "puntos",
+   "capitulo": "Qué son",
+   "kicker": "El concepto",
+   "titulo": "Soportes y resistencias: donde el precio se ha frenado antes",
+   "puntos": [
+    [
+     "Soporte",
+     "Zona por debajo del precio donde las caídas se han detenido varias veces."
+    ],
+    [
+     "Resistencia",
+     "Zona por encima del precio donde las subidas se han detenido varias veces."
+    ],
+    [
+     "Por qué existen",
+     "Muchos inversores recuerdan esos precios y vuelven a actuar cuando el precio se acerca."
+    ],
+    [
+     "Son el pasado",
+     "Marcan dónde se frenó el precio, no dónde se frenará."
+    ]
+   ],
+   "voz": "Empecemos por las definiciones. Un soporte es una zona por debajo del precio donde, en el pasado, las caídas se detuvieron varias veces. Una resistencia es lo contrario: una zona por encima del precio donde se detuvieron las subidas. ¿Por qué existen? Porque muchos inversores recuerdan esos precios, y cuando el precio vuelve a acercarse a ellos, vuelven a actuar. Pero hay que tener clara una cosa desde el principio: un soporte o una resistencia marcan dónde se frenó el precio en el pasado, no dónde se frenará en el futuro."
+  },
+  {
+   "id": "esquema",
+   "tipo": "esquema",
+   "modo": "sr",
+   "kicker": "Cómo se ve",
+   "titulo": "El precio rebota entre un soporte y una resistencia",
+   "notas": [
+    "Resistencia: las subidas se frenan",
+    "Soporte: las caídas se frenan",
+    "Cuantos más toques, más se vigila la zona"
+   ],
+   "voz": "Así se ve en un esquema. El precio sube hasta la zona naranja, se frena y baja. Al llegar a la zona verde, se frena otra vez y rebota. Cada vez que el precio llega a una de esas zonas y se da la vuelta, se habla de un toque. Cuantos más toques acumula una zona, más inversores la vigilan, y más se tiene en cuenta cuando el precio vuelve a ella."
+  },
+  {
+   "id": "como_leer",
+   "tipo": "puntos",
+   "kicker": "Cómo se leen",
+   "titulo": "Cuatro ideas para leer soportes y resistencias",
+   "puntos": [
+    [
+     "Zonas, no líneas",
+     "El precio rara vez se frena en el céntimo exacto: se dibuja una franja."
+    ],
+    [
+     "Los toques",
+     "Cuantas más veces se ha frenado el precio en una zona, más relevante se considera."
+    ],
+    [
+     "El cambio de papel",
+     "Una resistencia superada puede actuar después como soporte, y al revés."
+    ],
+    [
+     "Rupturas con cierre",
+     "Se mira el cierre, no un movimiento dentro de la sesión, y mejor con volumen."
+    ]
+   ],
+   "colores": [
+    "#2FB7A3",
+    "#4C8DF0",
+    "#C38BF2",
+    "#F2A541"
+   ],
+   "voz": "Para leerlos bastan cuatro ideas. La primera: son zonas, no líneas. El precio rara vez se frena en el céntimo exacto, así que se dibuja una franja. La segunda: los toques. Cuantas más veces se ha frenado el precio en una zona, más relevante se considera. La tercera: el cambio de papel. Cuando el precio supera una resistencia, esa zona puede actuar después como soporte, y al revés. Y la cuarta: para hablar de ruptura se mira el cierre de la sesión, no un movimiento dentro del día, y se tiene en cuenta el volumen, del que hablamos en el capítulo anterior."
+  },
+  {
+   "tipo": "grafico",
+   "panel": "",
+   "id": "panorama",
+   "capitulo": "Inditex en 2026: suelo y techo del año",
+   "kicker": "Gráfico real",
+   "titulo": "Inditex en 2026: entre 48,3 y 60,8 euros",
+   "desde": "2026-01-02",
+   "nota": "Zonas calculadas con los mínimos y máximos",
+   "zonas": [
+    {
+     "de": 48.29,
+     "a": 48.98,
+     "texto": "Soporte de primavera",
+     "color": "acc",
+     "corto": "Soporte"
+    },
+    {
+     "de": 60.18,
+     "a": 60.8,
+     "texto": "Resistencia",
+     "color": "neg",
+     "corto": "Resistencia"
+    }
+   ],
+   "marcas": [
+    {
+     "fecha": "2026-03-27",
+     "tipo": "suelo",
+     "texto": "48,98\n27 mar"
+    },
+    {
+     "fecha": "2026-05-13",
+     "tipo": "suelo",
+     "texto": "48,29\n13 may"
+    }
+   ],
+   "voz": "Pasemos al gráfico real: Inditex en 2026. El año se ha movido entre dos extremos. Abajo, una zona de soporte entre 48,29 y 48,98 euros, que frenó las caídas dos veces en primavera: el 27 de marzo, con un mínimo de 48,98, y el 13 de mayo, con un mínimo de 48,29. Arriba, la zona de resistencia entre 60,18 y 60,80 euros, que frenó las subidas en noviembre y diciembre. Entre una y otra hay casi un 26 % de recorrido. Fíjate en que las dos son franjas, no líneas: los mínimos de marzo y mayo no coinciden al céntimo, pero están muy cerca."
+  },
+  {
+   "tipo": "grafico",
+   "panel": "",
+   "id": "falsa",
+   "capitulo": "La falsa ruptura",
+   "kicker": "Falsa ruptura",
+   "titulo": "12 de mayo de 2026: cierre bajo el soporte, y vuelta arriba al día siguiente",
+   "desde": "2026-03-02",
+   "hasta": "2026-06-30",
+   "ultimo": false,
+   "zonas": [
+    {
+     "de": 48.98,
+     "a": 49.5,
+     "texto": "Soporte de marzo",
+     "color": "acc",
+     "corto": "Soporte"
+    }
+   ],
+   "marcas": [
+    {
+     "fecha": "2026-05-12",
+     "tipo": "suelo",
+     "texto": "Cierre 48,48\n12 may"
+    }
+   ],
+   "voz": "Ahora, una falsa ruptura. A finales de marzo, Inditex marcó un soporte entre 48,98 y 49,50 euros. El 12 de mayo, la acción cerró en 48,48 euros, por debajo de esa zona. Sobre el papel, era una ruptura del soporte. Pero al día siguiente volvió a cerrar dentro de la zona, en 49,05, y el 20 de mayo ya estaba en 50,74 euros. Es lo que se llama una falsa ruptura: el precio atraviesa la zona, pero no se mantiene al otro lado. Por eso muchos analistas esperan a que el precio se mantenga varias sesiones fuera de la zona antes de dar la ruptura por buena."
+  },
+  {
+   "id": "esquema_rol",
+   "tipo": "esquema",
+   "modo": "cambio_rol",
+   "kicker": "El cambio de papel",
+   "titulo": "Una resistencia superada puede convertirse en soporte",
+   "notas": [
+    "Primero, el precio se frena por debajo",
+    "Después la supera con un cierre claro",
+    "Al volver, la zona frena las caídas"
+   ],
+   "voz": "Vamos con el cambio de papel. En el esquema, el precio choca dos veces con una zona y se da la vuelta: es una resistencia. Después la supera con claridad. Y cuando más tarde vuelve a bajar, esa misma zona frena la caída. La antigua resistencia actúa ahora como soporte."
+  },
+  {
+   "tipo": "grafico",
+   "panel": "",
+   "id": "cambio_rol",
+   "kicker": "Cambio de papel, en Inditex",
+   "titulo": "57,1-57,7 euros: techo en enero y julio, suelo en noviembre y diciembre",
+   "desde": "2025-09-01",
+   "ultimo": false,
+   "zonas": [
+    {
+     "de": 57.08,
+     "a": 57.74,
+     "texto": "Zona",
+     "color": "pur",
+     "corto": "Zona"
+    }
+   ],
+   "marcas": [
+    {
+     "fecha": "2026-01-07",
+     "tipo": "techo",
+     "texto": "57,74\n7 ene"
+    },
+    {
+     "fecha": "2026-07-06",
+     "tipo": "techo",
+     "texto": "57,72\n6 jul"
+    },
+    {
+     "fecha": "2026-12-01",
+     "tipo": "suelo",
+     "texto": "57,08\n1 dic"
+    }
+   ],
+   "voz": "Y aquí está el mismo fenómeno en Inditex. Entre 57,08 y 57,74 euros hay una zona que en 2026 hizo los dos papeles. En enero y en julio frenó las subidas: el 7 de enero, con un máximo de 57,74, y el 6 de julio, con 57,72. El 4 de noviembre, la acción la superó con un cierre de 59,06 euros. Y desde entonces, la misma zona ha frenado las caídas tres veces: el 20 de noviembre, con un mínimo de 57,32, el 1 de diciembre, con 57,08, y el 16 de diciembre, con 57,30. Primero fue techo y ahora hace de suelo."
+  },
+  {
+   "id": "limites",
+   "tipo": "puntos",
+   "kicker": "Para recordar",
+   "titulo": "Lo que un soporte o una resistencia pueden y no pueden hacer",
+   "puntos": [
+    [
+     "Describen",
+     "Dónde se frenó el precio en el pasado, y cuántas veces."
+    ],
+    [
+     "No garantizan",
+     "Una zona puede romperse en cualquier momento."
+    ],
+    [
+     "Son subjetivas",
+     "Cada analista dibuja la franja de forma algo distinta."
+    ],
+    [
+     "Fallan",
+     "Las falsas rupturas son frecuentes: por eso se mira el cierre."
+    ],
+    [
+     "Se combinan",
+     "Con el volumen, las medias o el RSI de los capítulos anteriores."
+    ]
+   ],
+   "voz": "Resumamos lo que un soporte o una resistencia pueden y no pueden hacer. Describen dónde se frenó el precio en el pasado y cuántas veces. No garantizan nada: cualquier zona puede romperse. Son algo subjetivos, porque cada analista dibuja la franja de forma un poco distinta. Tienen falsas rupturas, y por eso se mira el cierre. Y se combinan con el volumen, las medias móviles o el RSI, que ya hemos visto en esta serie."
+  },
+  {
+   "tipo": "grafico",
+   "panel": "",
+   "id": "ahora",
+   "capitulo": "La situación actual",
+   "kicker": "Situación actual, como condiciones",
+   "titulo": "Inditex hoy: en 59,70 euros, entre su soporte y su resistencia",
+   "desde": "2026-09-01",
+   "nota": "Datos, no señales",
+   "zonas": [
+    {
+     "de": 57.08,
+     "a": 57.74,
+     "texto": "Soporte",
+     "color": "acc",
+     "corto": "Soporte"
+    },
+    {
+     "de": 60.18,
+     "a": 60.8,
+     "texto": "Resistencia",
+     "color": "neg",
+     "corto": "Resistencia"
+    }
+   ],
+   "voz": "¿Y cómo está Inditex ahora? Desde el 19 de noviembre, el precio se mueve entre dos zonas. Abajo, el soporte de 57,08 a 57,74 euros, el de la antigua resistencia. Arriba, la resistencia de 60,18 a 60,80 euros, que se tocó en al menos seis sesiones entre el 16 de noviembre y el 10 de diciembre sin que el precio cerrara por encima. Al cierre del jueves 24 de diciembre, la última sesión de la semana, la acción estaba en 59,70 euros, un 1,8 % por debajo del máximo de 60,80. Lo planteamos como condiciones, no como previsión. Si el precio cerrara por encima de 60,80 euros, sobre todo con un volumen por encima de su media, rompería la resistencia y marcaría máximos del periodo. Si cerrara por debajo de 57,08, rompería el soporte. Y mientras siga entre las dos zonas, el precio seguirá en un rango lateral."
+  },
+  {
+   "id": "fin",
+   "tipo": "fin",
+   "capitulo": "Resumen",
+   "claves": [
+    "Soporte: zona donde las caídas se han frenado",
+    "Resistencia: zona donde las subidas se han frenado",
+    "Son zonas, no líneas; cuentan los toques",
+    "Cambio de papel y falsas rupturas: mirar el cierre"
+   ],
+   "siguiente": "las líneas de tendencia y los canales",
+   "voz": "En resumen: un soporte es una zona donde las caídas se han frenado varias veces, y una resistencia, una zona donde se han frenado las subidas. Se dibujan como franjas, cuentan los toques, pueden cambiar de papel y tienen falsas rupturas, por eso se mira el cierre. El próximo domingo, en el capítulo cinco, explicamos las líneas de tendencia y los canales, también sobre el gráfico de Inditex. Esto es contenido educativo: no es una recomendación de inversión."
   }
  ],
  "short": [
   {
+   "id": "s_titulo",
+   "tipo": "titulo",
+   "pregunta": "¿Qué es un soporte?",
+   "voz": "Inditex lleva cinco semanas atrapada entre un soporte en torno a 57 euros y una resistencia en torno a 60,8. ¿Qué son los soportes y las resistencias? Te lo explicamos en un minuto."
+  },
+  {
+   "id": "s_rol",
+   "tipo": "grafico",
+   "grafico": "cambio_rol",
+   "titulo": "Primero techo, después suelo",
+   "voz": "Un soporte es una zona donde las caídas se han frenado varias veces; una resistencia, donde se han frenado las subidas. La zona de 57 euros frenó las subidas de Inditex en enero y julio, y desde noviembre frena las caídas."
+  },
+  {
+   "id": "s_ahora",
+   "tipo": "grafico",
+   "grafico": "ahora",
+   "titulo": "Hoy: 59,70 euros, en el rango",
+   "voz": "Al cierre del 24 de diciembre, Inditex estaba en 59,70 euros. Un cierre por encima de 60,80 o por debajo de 57,08 cambiaría la lectura. Son condiciones, no previsiones."
+  },
+  {
    "id": "s_fin",
    "tipo": "fin",
-   "voz": "Soportes."
+   "voz": "El capítulo completo, en nuestro canal. Contenido educativo, no es una recomendación."
   }
  ],
  "info": {
-  "titulo": "El volumen: Inditex subió un 8,9 % con 2,6 veces su volumen | Análisis técnico fácil, cap. 3",
-  "titulo_short": "¿Qué dice el volumen? Explicado con Inditex en 1 minuto #Shorts",
-  "resumen": "Capítulo 3 de «Análisis técnico, explicado fácil», la serie semanal de AIAcciones España: qué es el volumen, cómo se compara con su media de 20 sesiones, qué indica un volumen alto en una caída o en una subida y por qué el volumen no tiene dirección. Todo sobre el gráfico real de Inditex (ITX), la mayor empresa del IBEX 35, con velas diarias hasta el cierre del 18 de diciembre de 2026.",
-  "fuentes": "TradingView (velas y volumen diarios de Inditex, BME:ITX, hasta el cierre del 18 de diciembre de 2026); media de volumen de 20 sesiones: calculado. Fechas de resultados: Infobae/EFE (11-dic-2024, https://www.infobae.com/espana/agencias/2024/12/11/inditex-cae-un-65-en-bolsa-tras-presentar-resultados-su-mayor-descenso-desde-2022/) y FashionUnited (3-dic-2025, https://fashionunited.es/noticias/empresas/las-acciones-de-inditex-vuelan-en-bolsa-con-una-subida-de-mas-del-8-por-ciento/2025120347795)",
-  "hashtags": "#AnálisisTécnico #Volumen #Inditex #IBEX35 #Bolsa #AprenderBolsa",
-  "hashtags_short": "#AnálisisTécnico #Volumen #Inditex #IBEX35 #Shorts",
+  "titulo": "Soportes y resistencias: Inditex, entre 57,1 y 60,8 € cinco semanas | Análisis técnico fácil, cap. 4",
+  "titulo_short": "¿Qué es un soporte? Soportes y resistencias con Inditex en 1 minuto #Shorts",
+  "resumen": "Capítulo 4 de «Análisis técnico, explicado fácil», la serie semanal de AIAcciones España: qué son los soportes y las resistencias, por qué se dibujan como zonas y no como líneas, qué es el cambio de papel y qué es una falsa ruptura. Todo sobre el gráfico real de Inditex (ITX), la mayor empresa del IBEX 35, con velas diarias hasta el cierre del 24 de diciembre de 2026.",
+  "fuentes": "TradingView (velas diarias de Inditex, BME:ITX, hasta el cierre del 24 de diciembre de 2026); zonas de soporte y resistencia: calculado con los mínimos y máximos",
+  "hashtags": "#AnálisisTécnico #Soportes #Resistencias #Inditex #IBEX35 #AprenderBolsa",
+  "hashtags_short": "#AnálisisTécnico #Soportes #Inditex #IBEX35 #Shorts",
   "tags": [
-   "volumen",
-   "volumen en bolsa",
-   "media de volumen",
+   "soportes y resistencias",
+   "soporte",
+   "resistencia",
+   "cambio de papel",
+   "falsa ruptura",
    "análisis técnico",
    "aprender bolsa",
    "Inditex",
@@ -43,23 +320,23 @@
    "IBEX 35",
    "bolsa española"
   ],
-  "x": "Análisis técnico, explicado fácil | Cap. 3: el volumen\nInditex: −6,5 % el 11-dic-2024 con 3,5 veces su volumen medio; +8,9 % el 3-dic-2025 con 2,6 veces. El volumen no tiene dirección.",
-  "tiktok": "El volumen en 1 minuto, con el gráfico real de Inditex: qué es, cómo se compara con su media de 20 sesiones y por qué un día de mucho volumen no dice hacia dónde va el precio. Datos, no señales.",
+  "x": "Análisis técnico, explicado fácil | Cap. 4: soportes y resistencias\nInditex lleva cinco semanas entre 57,1 € (antigua resistencia, hoy soporte) y 60,8 €. Cierre del 24-dic: 59,70 €.",
+  "tiktok": "Soportes y resistencias en 1 minuto, con el gráfico real de Inditex: la zona de 57 euros que fue techo en enero y julio y desde noviembre hace de suelo, y el rango actual hasta 60,80. Condiciones, no previsiones.",
   "linkedin": {
    "datos": [
-    "11-dic-2024: Inditex cayó un 6,54 % tras sus resultados de nueve meses, con 7,23 millones de acciones, 3,5 veces la media de las 20 sesiones anteriores.",
-    "3-dic-2025: subió un 8,86 % tras los mismos resultados del año siguiente, con 7,39 millones, 2,6 veces su media; después, el precio se mantuvo y el volumen volvió a lo normal.",
-    "22-oct-2025: 17,06 millones de acciones (casi 7 veces la media), el mayor volumen del periodo, con el precio casi sin cambios (−0,84 %).",
-    "Último año: 1,97 millones de acciones al día de media; los días de subida y de bajada tuvieron un volumen casi igual (2,04 y 1,92 millones)."
+    "En 2026, Inditex se ha movido entre un soporte de 48,29-48,98 € (mínimos del 27-mar y 13-may) y una resistencia de 60,18-60,80 € (máximo del 16-nov).",
+    "Falsa ruptura: el 12-may cerró en 48,48 €, bajo el soporte de marzo, y al día siguiente volvió a cerrar dentro de la zona; el 20-may estaba en 50,74 €.",
+    "Cambio de papel: la zona de 57,08-57,74 € frenó las subidas en enero y julio; tras superarla el 4-nov, ha frenado las caídas tres veces (20-nov, 1-dic y 16-dic).",
+    "Al cierre del 24-dic: 59,70 €, entre ese soporte y la resistencia de 60,18-60,80 €, tocada en al menos seis sesiones sin cerrar por encima."
    ],
-   "conclusion": "El volumen mide la participación detrás de un movimiento, pero no su dirección: siempre se lee junto al precio y comparado con su media."
+   "conclusion": "Los soportes y las resistencias describen dónde se frenó el precio, no dónde se frenará: son zonas, cuentan los toques y una ruptura se confirma con el cierre."
   },
-  "titulo_b": "¿Qué es el volumen en bolsa? Explicado con el gráfico real de Inditex"
+  "titulo_b": "¿Qué son los soportes y las resistencias? Con el gráfico real de Inditex"
  },
  "miniatura": {
-  "etiqueta": "ANÁLISIS TÉCNICO, EXPLICADO FÁCIL · CAP. 3",
-  "titulo": "El volumen",
-  "sub": "Qué confirma y qué no, con el gráfico real de Inditex",
-  "grafico": "ano_medio"
+  "etiqueta": "ANÁLISIS TÉCNICO, EXPLICADO FÁCIL · CAP. 4",
+  "titulo": "Soportes y resistencias",
+  "sub": "Zonas, toques y cambio de papel, con el gráfico real de Inditex",
+  "grafico": "panorama"
  }
 }
