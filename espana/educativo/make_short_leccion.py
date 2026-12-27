@@ -63,6 +63,7 @@ def s_grafico(e, t):
     LIN = [(l, IND[l["ind"]][J]) for l in g.get("lineas", [])]
     ymin, ymax = lo.min(), hi.max()
     for _, s in LIN: ymin = min(ymin, np.nanmin(s)); ymax = max(ymax, np.nanmax(s))
+    for z in g.get("zonas", []): ymin = min(ymin, z["de"]); ymax = max(ymax, z["a"])
     pad = (ymax - ymin) * 0.08; ax.set_ylim(ymin - pad * 1.5, ymax + pad * 2.5); ax.set_xlim(-1, n + 1)
     cc_ = [ACC if u else NEG for u in up]
     ax.vlines(xs[:rev], lo[:rev], hi[:rev], color=cc_[:rev], lw=1.2, alpha=0.75)
@@ -71,6 +72,10 @@ def s_grafico(e, t):
         ax.plot(xs[:rev], s[:rev], color=col(l.get("color", "acc2")), lw=4)
         T(f, XL + k * 0.42, 0.285 if RSI_P else 0.325, f"— {l.get('texto', l['ind'])}: {num(s[-1], DEC)}", col(l.get("color", "acc2")), 28, "bold", alpha=a)
     idx = {FECHAS[j]: k for k, j in enumerate(J)}
+    for k, z in enumerate(g.get("zonas", [])):   # zonas de soporte/resistencia de la escena larga
+        b = ease((t - 0.3 - k * 0.1) / 0.3); zc = col(z.get("color", "neg"))
+        ax.axhspan(z["de"], z["a"], color=zc, alpha=0.25 * b, lw=0)
+        ax.text(0, z["a"], f"{z.get('corto', z['texto'])} {num(z['de'], DEC)}–{num(z['a'], DEC)}", color=zc, fontsize=22, weight="bold", va="bottom", alpha=b)
     for k, m in enumerate(g.get("marcas", [])):
         j = idx.get(m["fecha"]); b = ease((t - 0.5 - k * 0.06) / 0.3)
         if j is None: continue
