@@ -1,0 +1,14 @@
+{
+ "base": "fundamental-04-enelchile",
+ "capitulo_n": 4,
+ "simbolo": "BCS:ENELCHILE",
+ "simbolos_extra": ["BCS:COLBUN", "BCS:ECL"],
+ "documentos": [
+  {"id": "fsa-3q26", "url": "https://www.enel.cl/content/dam/enel-cl/en/investors/enel-chile/information-for-the-shareholder/quarterly-results/financial-statements-analysis/2026/Enel-Chile-Financial-Statements-Analysis-Q3-9M-2026.pdf"}
+ ],
+ "escenas": [],
+ "ticker": "ENELCHILE",
+ "nombre": "Enel Chile",
+ "tema": "Deuda",
+ "publicar": "2026-12-27"
+}
