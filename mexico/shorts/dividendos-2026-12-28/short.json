@@ -1,0 +1,87 @@
+{
+ "plantilla": "dividendos",
+ "formato": "short",
+ "semana": "28 de diciembre al 1 de enero",
+ "rango": "28 DIC-1 ENE",
+ "out": "short.mp4",
+ "voz": "es-MX-JorgeNeural",
+ "rate": "+5%",
+ "fuente": "Montos y fechas: avisos de las emisoras a la BMV, ad-hoc-news,\nTradingView y dividendosmx.com (27-dic-2026).",
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "frase": "Esta semana paga",
+   "top": "Cultiba",
+   "n_mas": 0,
+   "sub": "la única de la Bolsa Mexicana",
+   "voz": "Soy Mateo, presentador con IA de AI Acciones México. En la última semana del año, solo una acción de la Bolsa Mexicana paga dividendos: Organización Cultiba."
+  },
+  {
+   "tipo": "pago",
+   "dia": "martes 29",
+   "nombre": "Cultiba",
+   "ticker": "CULTIBA B",
+   "montos": [
+    {
+     "lab": "En efectivo",
+     "v": "$0.40"
+    }
+   ],
+   "nota": "Hasta 272 millones de pesos en total",
+   "limite": "jue 24 dic (ya cerró)",
+   "pago": "mar 29 dic",
+   "src": "ad-hoc-news (14-dic), dividendosmx.com, TradingView",
+   "voz": "El martes veintinueve paga Cultiba cuarenta centavos por acción, hasta doscientos setenta y dos millones de pesos en total. El derecho ya cerró el jueves veinticuatro, porque el viernes de Navidad la Bolsa no abrió."
+  },
+  {
+   "tipo": "lista",
+   "titulo": "Ya pagaron",
+   "sub": "Semana del 21 al 25 de diciembre",
+   "items": [
+    {
+     "nombre": "ASUR",
+     "det": "Extraordinario · pagó el mié 23 dic",
+     "monto": "$10.00",
+     "foto": "ASUR"
+    },
+    {
+     "nombre": "Genomma Lab",
+     "det": "LAB B · pagó el mié 23 dic",
+     "monto": "$0.20"
+    }
+   ],
+   "src": "aviso de Genomma Lab a la BMV, Investing México, dividendosmx",
+   "voz": "La semana pasada pagaron ASUR, diez pesos por acción, y Genomma Lab, veinte centavos."
+  },
+  {
+   "tipo": "fin",
+   "voz": "El viernes primero de enero la Bolsa cierra por Año Nuevo. Son datos, no recomendación. Sigue el canal para ver los dividendos de cada semana."
+  }
+ ],
+ "youtube": {
+  "privacy": "public",
+  "title": "Dividendos de la semana en la Bolsa Mexicana: solo Cultiba paga (28 dic-1 ene) #Shorts",
+  "description": "Dividendos de la Bolsa Mexicana, semana del 28 de diciembre de 2026 al 1 de enero de 2027:\n\nEsta semana paga\n• Organización Cultiba (CULTIBA B): $0.40 por acción en efectivo, hasta 272 millones de pesos en total. Excupón el lunes 28 (el derecho cerró el jueves 24, porque el 25 la Bolsa no operó); pago el martes 29.\n\nYa pagaron (semana del 21 al 25 de diciembre)\n• ASUR (ASUR B): $10.00 por acción, segunda parte de su dividendo extraordinario, el 23 de diciembre.\n• Genomma Lab (LAB B): $0.20 por acción, el 23 de diciembre.\n\nEl viernes 1 de enero la Bolsa Mexicana no opera por Año Nuevo.\n\nMontos brutos por acción. Solo incluimos datos que coinciden en al menos dos fuentes: avisos de las emisoras a la BMV, ad-hoc-news, TradingView, Investing.com México y dividendosmx.com.\n\nFotos (Wikimedia Commons, licencias libres; Cultiba y Genomma Lab sin foto libre disponible):\n• ASUR: «Cancún International Airport 2024a.jpg», Antony-22, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Canc%C3%BAn_International_Airport_2024a.jpg\n\n🔧 Herramientas que usamos para seguir el mercado (enlace de afiliado: si te registras, el canal puede recibir una comisión sin costo para ti): https://aiacciones.es/mexico/?utm_source=youtube&utm_medium=descripcion&utm_campaign=herramientas\n\nPresenta Mateo, el presentador virtual de AI Acciones México: es una inteligencia artificial; su voz es sintética y los datos se revisan con las fuentes.\n\nSon datos, no recomendación de inversión. AI Acciones México no tiene posiciones en las empresas mencionadas.\n\n#Dividendos #BolsaMexicana #BMV #Cultiba #Shorts",
+  "tags": [
+   "dividendos",
+   "dividendos México",
+   "Bolsa Mexicana de Valores",
+   "BMV",
+   "Cultiba",
+   "ASUR",
+   "Genomma Lab",
+   "acciones mexicanas",
+   "AI Acciones México"
+  ]
+ },
+ "redes": {
+  "facebook": "Dividendos de la Bolsa Mexicana, última semana del año 💰\n\n• Cultiba: $0.40 por acción · pago mar 29 dic (el derecho cerró el jue 24)\n\nYa pagaron: ASUR ($10.00) y Genomma Lab ($0.20).\nEl viernes 1 de enero la Bolsa no opera.\n\nPresenta Mateo, presentador virtual con IA. Son datos, no recomendación.\n\n#Dividendos #BolsaMexicana #BMV #Cultiba",
+  "instagram": "Dividendos de la Bolsa Mexicana, última semana del año 💰\n\n• Cultiba: $0.40 por acción · pago mar 29 dic (el derecho cerró el jue 24)\n\nYa pagaron: ASUR ($10.00) y Genomma Lab ($0.20).\nEl viernes 1 de enero la Bolsa no opera.\n\nPresenta Mateo, presentador virtual con IA. Son datos, no recomendación.\n\n#Dividendos #BolsaMexicana #BMV #Cultiba\n\nShort en YouTube: @aiaccionesmexico (enlace en el perfil)",
+  "threads": "Dividendos de la Bolsa Mexicana, última semana del año 💰\n\n• Cultiba: $0.40 por acción · pago mar 29 dic (el derecho cerró el jue 24)\n\nYa pagaron: ASUR ($10.00) y Genomma Lab ($0.20).\nEl viernes 1 de enero la Bolsa no opera.\n\nPresenta Mateo, presentador virtual con IA. Son datos, no recomendación.",
+  "telegram": "Dividendos de la Bolsa Mexicana, última semana del año 💰\n\n• Cultiba: $0.40 por acción · pago mar 29 dic (el derecho cerró el jue 24)\n\nYa pagaron: ASUR ($10.00) y Genomma Lab ($0.20).\nEl viernes 1 de enero la Bolsa no opera.\n\n▶️ {youtube}\n\nPresenta Mateo, presentador virtual con IA. Son datos, no recomendación."
+ },
+ "verificacion": {
+  "CULTIBA": "$0.40, pago 29-dic: ad-hoc-news 14-dic-2026 (asamblea aprobó, hasta 272.09 mdp); dividendosmx (ex 28, pago 29); TradingView (0.40, comprar antes del 28). Sin foto libre en Wikimedia (búsqueda 27-dic).",
+  "fuera": "ODOCK y MVPV (certificados/fideicomisos, no acciones); FMX23 y FCFE18 (FIBRAs); Gruma ($1.44, 8-ene) y FEMSA ($0.99, 14-ene): solo dividendosmx."
+ }
+}

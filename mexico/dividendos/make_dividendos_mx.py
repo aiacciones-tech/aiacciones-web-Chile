@@ -75,6 +75,8 @@ def s_gancho(e, t):
         mas = "… y una empresa más" if n == 1 else f"… y {n} empresas más"
         f.text(0.07, 0.395, mas, color=ORO, fontsize=56, weight="bold", alpha=ease((t - 0.45) / 0.4))
         f.text(0.07, 0.345, "de la Bolsa Mexicana", color=MUTED, fontsize=44, alpha=ease((t - 0.45) / 0.4))
+    elif e.get("sub"):  # una sola empresa: frase corta en lugar de «… y N más»
+        f.text(0.07, 0.395, e["sub"], color=ORO, fontsize=44, weight="bold", alpha=ease((t - 0.45) / 0.4))
     mateo(f, a)
     return with_logo(to_arr(f), LGB, y=140)
 
