@@ -40,8 +40,12 @@
    "tema": "Tendencias y directrices",
    "contenido": "Solo tendencia y directrices (el volumen va en otra lección del curso). Cuenta como lección 12 del curso. En el cierre NO anunciar el capítulo 4: decir que el próximo domingo sigue la serie.",
    "base": "at-03-gmexico",
-   "estado": "pendiente",
-   "leccion_curso": 12
+   "estado": "publicada",
+   "leccion_curso": 12,
+   "publicada": "2026-12-27",
+   "youtube": "P7CfzNFc3ag",
+   "short": "vweFO4hYJFU",
+   "telegram": "https://t.me/aiaccionesmexico/26"
   },
   {
    "n": 4,
