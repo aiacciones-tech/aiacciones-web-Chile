@@ -1,0 +1,347 @@
+{
+ "base": "fundamental-04-enelchile",
+ "capitulo_n": 4,
+ "simbolo": "BCS:ENELCHILE",
+ "simbolos_extra": [
+  "BCS:COLBUN",
+  "BCS:ECL"
+ ],
+ "documentos": [
+  {
+   "id": "fsa-3q26",
+   "url": "https://www.enel.cl/content/dam/enel-cl/en/investors/enel-chile/information-for-the-shareholder/quarterly-results/financial-statements-analysis/2026/Enel-Chile-Financial-Statements-Analysis-Q3-9M-2026.pdf"
+  }
+ ],
+ "escenas": [
+  {
+   "id": "intro",
+   "tipo": "portada",
+   "capitulo": "Introducción",
+   "sub": "Deuda neta, deuda/EBITDA y cobertura de intereses: cuánto pesa lo que debe una empresa",
+   "voz": "Bienvenido al capítulo cuatro de Análisis fundamental en simple, la serie de AIAcciones Chile. Ya vimos el estado de resultados con SQM, los márgenes con CCU y la razón precio utilidad con el Banco de Chile. Hoy hablamos de la deuda: cuánto debe una empresa, cómo se compara con lo que genera y si le alcanza para pagar los intereses. Nuestro ejemplo es Enel Chile, la mayor eléctrica del país, con su reporte del tercer trimestre de dos mil veintiséis. Enel Chile es solo un ejemplo para explicar los conceptos: esto es contenido educativo y no una recomendación de inversión."
+  },
+  {
+   "id": "que_es",
+   "tipo": "puntos",
+   "capitulo": "Qué es la deuda",
+   "kicker": "La deuda financiera",
+   "titulo": "Tres números para entender lo que se debe",
+   "puntos": [
+    [
+     "Deuda bruta",
+     "Bonos y préstamos bancarios: el dinero que la empresa pidió y debe devolver con intereses."
+    ],
+    [
+     "Caja",
+     "El efectivo y las inversiones de corto plazo que tiene disponibles."
+    ],
+    [
+     "Deuda neta",
+     "Deuda bruta − caja: lo que quedaría debiendo si usara toda su caja."
+    ],
+    [
+     "Por qué importa",
+     "Los intereses se pagan antes que los dividendos: la deuda va primero."
+    ]
+   ],
+   "fuente": "Definiciones generales.",
+   "voz": "Empecemos por las definiciones. La deuda bruta es el dinero que la empresa pidió prestado, con bonos o con préstamos de bancos, y que debe devolver con intereses. La caja es el efectivo y las inversiones de corto plazo que tiene a mano. Si a la deuda bruta le restas la caja, obtienes la deuda neta: lo que la empresa quedaría debiendo si usara toda su caja para pagar. ¿Por qué importa? Porque los acreedores cobran primero. Los intereses se pagan antes de que quede algo para los accionistas."
+  },
+  {
+   "id": "deuda_neta",
+   "tipo": "cascada",
+   "capitulo": "Deuda neta",
+   "kicker": "Paso 1",
+   "titulo": "Deuda neta de Enel Chile al 30 de septiembre de 2026",
+   "unidad": "US$ millones",
+   "pasos": [
+    {
+     "t": "Deuda financiera bruta",
+     "v": 3795,
+     "tipo": "total",
+     "d": 0
+    },
+    {
+     "t": "Caja",
+     "v": 371,
+     "tipo": "resta",
+     "d": 0
+    },
+    {
+     "t": "Deuda neta",
+     "v": 3424,
+     "tipo": "total",
+     "d": 0
+    }
+   ],
+   "nota": "Diciembre de 2025: deuda bruta 3.841. Deuda neta: 3.378 (dic-2025) y 3.509 (jun-2026).",
+   "fuente": "Fuente: Enel Chile, Financial Statements Analysis Q3-9M 2026 (28-oct-2026). Deuda neta: calculado (deuda bruta − caja).",
+   "voz": "Paso uno: la deuda neta. Enel Chile informa sus cifras en dólares. Al treinta de septiembre tenía una deuda financiera bruta de tres mil setecientos noventa y cinco millones de dólares y una caja de trescientos setenta y un millones. La resta da una deuda neta de tres mil cuatrocientos veinticuatro millones de dólares. Es un número grande, pero un número suelto no dice mucho. Tres mil millones pueden ser demasiado para una empresa pequeña y poco para una gigante. Hay que compararlo con lo que la empresa genera."
+  },
+  {
+   "id": "por_que",
+   "tipo": "puntos",
+   "capitulo": "Por qué se endeudan",
+   "kicker": "La deuda no es mala por sí sola",
+   "titulo": "Por qué una eléctrica usa deuda",
+   "puntos": [
+    [
+     "Activos de larga vida",
+     "Centrales y redes que operan durante décadas se financian a largo plazo."
+    ],
+    [
+     "Ingresos estables",
+     "Contratos de suministro y tarifas reguladas en distribución."
+    ],
+    [
+     "Inversión constante",
+     "Enel Chile invirtió US$ 405 millones en activo fijo en nueve meses de 2026."
+    ],
+    [
+     "El límite",
+     "La deuda ayuda mientras la operación la pague con holgura."
+    ]
+   ],
+   "fuente": "Fuente: Enel Chile, Financial Statements Analysis Q3-9M 2026 (28-oct-2026) (inversión en activo fijo, nueve meses de 2026: 405). Resto: definiciones generales.",
+   "voz": "Antes de seguir, una aclaración: la deuda no es mala por sí sola. Una eléctrica construye centrales y redes que funcionan durante décadas, y tiene sentido financiarlas con deuda de largo plazo, igual que una familia que paga su casa con un crédito hipotecario. Además, sus ingresos son relativamente estables, por los contratos de suministro y las tarifas reguladas de la distribución. Y la inversión no para: en los primeros nueve meses de dos mil veintiséis, Enel Chile invirtió cuatrocientos cinco millones de dólares en activo fijo. El límite es que la operación pueda pagar esa deuda con holgura, y eso es lo que miden las razones que vienen."
+  },
+  {
+   "id": "dn_ebitda",
+   "tipo": "formula",
+   "capitulo": "Deuda/EBITDA",
+   "kicker": "Paso 2",
+   "titulo": "¿Cuántos años de EBITDA hacen falta para pagar la deuda?",
+   "formula": "Deuda neta / EBITDA = deuda neta ÷ EBITDA de 12 meses",
+   "ejemplo": [
+    [
+     "EBITDA oct-2025 a sep-2026 = 1.473 − 1.004 + 1.021",
+     "US$ 1.490 millones"
+    ],
+    [
+     "Deuda neta al 30-sep-2026",
+     "US$ 3.424 millones"
+    ],
+    [
+     "Deuda neta / EBITDA = 3.424 ÷ 1.490",
+     "2,3 veces"
+    ]
+   ],
+   "nota": "EBITDA = resultado antes de intereses, impuestos, depreciación y amortización: una aproximación a lo que genera la operación.",
+   "fuente": "Fuente: Enel Chile, Financial Statements Analysis Q3-9M 2026 (28-oct-2026) y 6-K del 4T 2025 (EBITDA 2025: 1.473; nueve meses 2025: 1.004; nueve meses 2026: 1.021). EBITDA de 12 meses y razón: calculado.",
+   "voz": "Paso dos: la razón deuda neta sobre EBITDA, la más usada para medir el peso de la deuda. Recuerda que el EBITDA es el resultado antes de intereses, impuestos, depreciación y amortización: una aproximación a lo que genera la operación. Como con el P U, usamos doce meses. Al EBITDA de dos mil veinticinco, mil cuatrocientos setenta y tres millones de dólares, le restamos los nueve meses de dos mil veinticinco y le sumamos los nueve de dos mil veintiséis. Da mil cuatrocientos noventa millones. Tres mil cuatrocientos veinticuatro dividido por mil cuatrocientos noventa: dos coma tres veces."
+  },
+  {
+   "id": "lectura",
+   "tipo": "kpis",
+   "capitulo": "Cómo se lee",
+   "kicker": "Qué dice ese 2,3x",
+   "titulo": "La deuda neta equivale a 2,3 años de EBITDA",
+   "items": [
+    {
+     "big": "2,3x",
+     "label": "Deuda neta / EBITDA",
+     "sub": "septiembre de 2026 (calculado)",
+     "color": "acc"
+    },
+    {
+     "big": "2,5x",
+     "label": "Sin el ingreso de Shell",
+     "sub": "EBITDA 12M sin US$ 140 MM no recurrentes",
+     "color": "neg"
+    },
+    {
+     "big": "≤ 2,0x",
+     "label": "Meta de la empresa",
+     "sub": "para 2028 (plan estratégico)",
+     "color": "acc2"
+    }
+   ],
+   "nota": "Si el EBITDA incluye ingresos que no se repiten, la razón se ve mejor de lo que es.",
+   "fuente": "Fuente: Enel Chile, Financial Statements Analysis Q3-9M 2026 (28-oct-2026) (acuerdo de optimización de gas con Shell: US$ 140 millones en 2026) y Plan Estratégico 2026-2028 de Enel Chile. 3.424 ÷ (1.490 − 140) = 2,5x: calculado.",
+   "voz": "¿Cómo se lee? Dos coma tres veces quiere decir que, si la empresa usara todo su EBITDA para pagar, tardaría unos dos años y tres meses en saldar la deuda neta. En la práctica nadie hace eso, porque también hay que invertir, pagar impuestos y dividendos; es solo una vara de medir. Ahora, un detalle importante: este año Enel Chile registró ciento cuarenta millones de dólares por un acuerdo de gas con Shell, que no se repetirán. Sin ese ingreso, la razón sube a dos coma cinco veces. Y la propia empresa se puso como meta bajar a dos veces o menos en dos mil veintiocho."
+  },
+  {
+   "id": "cobertura",
+   "tipo": "formula",
+   "capitulo": "Cobertura de intereses",
+   "kicker": "Paso 3",
+   "titulo": "¿Le alcanza para pagar los intereses?",
+   "formula": "Cobertura de intereses = EBITDA ÷ gastos financieros",
+   "ejemplo": [
+    [
+     "Cobertura informada por Enel Chile, septiembre de 2026",
+     "4,85 veces"
+    ],
+    [
+     "Costo promedio de la deuda",
+     "4,9% al año"
+    ],
+    [
+     "Aproximación: 3.795 × 4,9%",
+     "~US$ 186 millones al año"
+    ]
+   ],
+   "nota": "Cuanto más alta la cobertura, más holgura. Bajo 2 veces, los intereses ya pesan mucho.",
+   "fuente": "Fuente: Enel Chile, Financial Statements Analysis Q3-9M 2026 (28-oct-2026) (cobertura EBITDA/gastos financieros y costo promedio de la deuda). Intereses aproximados: calculado.",
+   "voz": "Paso tres: la cobertura de intereses. La deuda neta sobre EBITDA mira el monto; la cobertura mira el costo. Se calcula dividiendo el EBITDA por los gastos financieros, y dice cuántas veces la operación paga los intereses. Enel Chile informa una cobertura de cuatro coma ocho cinco veces. Su deuda le cuesta en promedio cuatro coma nueve por ciento al año. Como aproximación, cuatro coma nueve por ciento de tres mil setecientos noventa y cinco millones son unos ciento ochenta y seis millones de dólares de intereses al año. Cuanto más alta la cobertura, más holgura. Por debajo de dos veces, los intereses ya pesan mucho."
+  },
+  {
+   "id": "historia",
+   "tipo": "barras",
+   "capitulo": "Varios años",
+   "kicker": "La deuda cambió poco; el EBITDA, mucho",
+   "titulo": "Deuda total / EBITDA de Enel Chile, según TradingView",
+   "unidad": "veces",
+   "d": 1,
+   "categorias": [
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025"
+   ],
+   "series": [
+    {
+     "nombre": "Deuda total / EBITDA del año",
+     "valores": [
+      3.2,
+      8.0,
+      3.5,
+      3.9,
+      5.6,
+      2.7
+     ],
+     "color": "acc2"
+    }
+   ],
+   "nota": "Deuda total (sin restar la caja) y EBITDA con la definición de TradingView: no son las cifras de la empresa.",
+   "fuente": "Fuente: TradingView (BCS:ENELCHILE, deuda total al cierre y EBITDA de cada año). Razones: calculado.",
+   "voz": "Ahora, varios años, con datos de TradingView. Ojo: aquí usamos la deuda total, sin restar la caja, y el EBITDA como lo calcula TradingView, que no es igual al de la empresa. Mira dos mil veintiuno: ocho veces. Fue un año muy seco, las centrales hidroeléctricas produjeron menos y el EBITDA se hundió, mientras la deuda siguió ahí. En dos mil veinticinco, en cambio, la razón bajó a dos coma siete. La lección: en una eléctrica, la deuda cambia lento, pero el EBITDA puede saltar de un año a otro. Por eso es mejor mirar varios años y no solo una foto."
+  },
+  {
+   "id": "pares",
+   "tipo": "barras",
+   "capitulo": "Frente a sus pares",
+   "kicker": "Comparar dentro de la industria",
+   "titulo": "Deuda neta / EBITDA de tres generadoras, septiembre de 2026",
+   "unidad": "veces",
+   "d": 1,
+   "categorias": [
+    "Enel Chile",
+    "Colbún",
+    "Engie Energía Chile"
+   ],
+   "series": [
+    {
+     "nombre": "Deuda neta / EBITDA de 12 meses",
+     "valores": [
+      2.3,
+      2.4,
+      3.4
+     ],
+     "color": "acc"
+    }
+   ],
+   "nota": "Cobertura de intereses: Enel Chile 4,85x · Colbún 3,11x · Engie 5,74x.",
+   "fuente": "Fuente: reportes del 3T 2026 de Enel Chile, Colbún (deuda neta/EBITDA y cobertura informadas) y Engie Energía Chile (cobertura informada; deuda neta 2.403,9 ÷ EBITDA 12M 708,6). Enel Chile y Engie: calculado.",
+   "voz": "Como siempre, compara dentro de la industria. A septiembre, Colbún tenía una deuda neta de dos coma cuatro veces su EBITDA, según su reporte, y Engie Energía Chile, tres coma cuatro veces, según nuestro cálculo con sus cifras. Enel Chile, dos coma tres. Pero mira la cobertura de intereses: Engie, con más deuda relativa, cubre sus intereses cinco coma siete veces, y Colbún, con menos, tres coma uno. ¿Por qué? Depende de las tasas que paga cada una y de cuántos intereses se cargan a proyectos en construcción. Las dos razones se miran juntas."
+  },
+  {
+   "id": "trampas",
+   "tipo": "puntos",
+   "capitulo": "Cuidados",
+   "kicker": "Cuatro cuidados",
+   "titulo": "Antes de sacar conclusiones sobre la deuda",
+   "puntos": [
+    [
+     "El EBITDA no es caja",
+     "No descuenta inversiones, impuestos ni cambios en capital de trabajo."
+    ],
+    [
+     "Cuándo vence",
+     "Una deuda que vence pronto pesa más: mira los vencimientos y la liquidez."
+    ],
+    [
+     "En qué moneda",
+     "Deuda en dólares con ingresos en pesos agrega riesgo de tipo de cambio."
+    ],
+    [
+     "Bancos aparte",
+     "En un banco la deuda es su materia prima: estas razones no aplican."
+    ]
+   ],
+   "fuente": "Definiciones generales. Enel Chile: liquidez corriente de 0,77 veces a septiembre de 2026 por la reclasificación de un bono de Enel Generación al corto plazo (Financial Statements Analysis Q3-9M 2026).",
+   "voz": "Cuatro cuidados. Primero, el EBITDA no es caja: no descuenta las inversiones, los impuestos ni el capital de trabajo, y eso lo veremos en el próximo capítulo. Segundo, importa cuándo vence la deuda. Por ejemplo, la liquidez corriente de Enel Chile bajó a cero coma siete siete veces porque un bono de su filial Enel Generación pasó a vencer en menos de un año. Tercero, la moneda: una deuda en dólares con ingresos en pesos agrega riesgo cambiario. Y cuarto, en los bancos la deuda es su materia prima, así que estas razones no se usan."
+  },
+  {
+   "id": "fin",
+   "tipo": "fin",
+   "capitulo": "En resumen",
+   "claves": [
+    "Deuda neta = deuda bruta − caja. Enel Chile: 3.795 − 371 = US$ 3.424 millones.",
+    "Deuda neta / EBITDA de 12 meses: 2,3 veces (2,5x sin el ingreso de Shell; calculado).",
+    "Cobertura de intereses: EBITDA ÷ gastos financieros = 4,85 veces (Enel Chile).",
+    "Mira varios años, compara con pares y revisa vencimientos y moneda."
+   ],
+   "siguiente": "Flujo de caja: operacional, capex y flujo libre, con CMPC (3 de enero)",
+   "voz": "En resumen: la deuda neta es la deuda bruta menos la caja; para Enel Chile, tres mil cuatrocientos veinticuatro millones de dólares. Dividida por el EBITDA de doce meses da dos coma tres veces, o dos coma cinco sin el ingreso de Shell. La cobertura de intereses, cuatro coma ocho cinco veces, dice que la operación paga los intereses con holgura. Mira siempre varios años, compara con empresas parecidas y revisa vencimientos y moneda. El próximo domingo, tres de enero, vemos el flujo de caja, con el ejemplo de CMPC. Este video es educativo y no una recomendación de inversión. Más análisis en aiacciones punto ce ele. Las series de varios años salen de TradingView; tienes el enlace en la descripción."
+  }
+ ],
+ "ticker": "ENELCHILE",
+ "nombre": "Enel Chile",
+ "tema": "Deuda",
+ "publicar": "2026-12-27",
+ "foto": "ENELCHILE",
+ "fuente_general": "Fuente: Enel Chile, Financial Statements Analysis Q3-9M 2026 (28-oct-2026) y 6-K del 4T 2025. Series de varios años: TradingView (BCS:ENELCHILE). Cálculos: calculado.",
+ "info": {
+  "titulo": "Deuda neta, deuda/EBITDA y cobertura de intereses, con Enel Chile | Análisis fundamental 4",
+  "titulo_short": "¿Cuánto debe Enel Chile? Deuda/EBITDA en simple #Shorts",
+  "resumen": "Capítulo 4 de «Análisis fundamental en simple»: qué es la deuda neta, cómo se calcula la razón deuda neta/EBITDA y qué mide la cobertura de intereses, con las cifras reales de Enel Chile (reporte del 3T 2026) y sus pares Colbún y Engie Energía Chile.",
+  "fuentes": "Enel Chile (Financial Statements Analysis Q3-9M 2026 y 6-K del 4T 2025), Colbún y Engie Energía Chile (reportes del 3T 2026) y TradingView (series de deuda y EBITDA)",
+  "x": "📚 Análisis fundamental en simple, cap. 4: la deuda.\nEnel Chile: deuda neta US$3.424 MM ÷ EBITDA 12M US$1.490 MM = 2,3x (2,5x sin el ingreso de Shell). Cobertura de intereses: 4,85x.",
+  "linkedin": {
+   "datos": [
+    "Deuda neta de Enel Chile al 30-sep-2026: US$3.424 millones (deuda bruta 3.795 − caja 371).",
+    "Con un EBITDA de 12 meses de US$1.490 millones, la deuda neta equivale a 2,3 veces el EBITDA; 2,5x sin los US$140 millones no recurrentes del acuerdo con Shell (calculado).",
+    "Cobertura de intereses informada: 4,85 veces. Meta de la empresa: deuda neta/EBITDA de 2,0x o menos en 2028.",
+    "Frente a sus pares a septiembre: Colbún 2,4x (cobertura 3,11x) y Engie Energía Chile 3,4x (cobertura 5,74x)."
+   ],
+   "conclusion": "la deuda se mide contra lo que la empresa genera y contra lo que le cuesta: monto y cobertura se miran juntos, en varios años y frente a empresas parecidas."
+  },
+  "hashtags": "#AnálisisFundamental #EnelChile #IPSA #AccionesChilenas #EducaciónFinanciera #BolsaDeSantiago",
+  "hashtags_short": "#Shorts #AnálisisFundamental #EnelChile #IPSA #EducaciónFinanciera",
+  "tags": [
+   "deuda neta",
+   "deuda/EBITDA",
+   "cobertura de intereses",
+   "apalancamiento",
+   "Enel Chile",
+   "eléctricas",
+   "educación financiera"
+  ]
+ },
+ "miniatura": {
+  "etiqueta": "ANÁLISIS FUNDAMENTAL · CAP. 4",
+  "titulo": "¿Cuánta deuda es mucha?",
+  "sub": "Deuda neta y deuda/EBITDA, con las cifras reales de Enel Chile",
+  "cifras": [
+   [
+    "3.424",
+    "Deuda neta, US$ MM",
+    "acc"
+   ],
+   [
+    "2,3x",
+    "Deuda neta / EBITDA",
+    "acc2"
+   ],
+   [
+    "4,85x",
+    "Cobertura de intereses",
+    "neg"
+   ]
+  ],
+  "pie": "Contenido educativo · aiacciones.cl"
+ }
+}
