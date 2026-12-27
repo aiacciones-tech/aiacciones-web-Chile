@@ -58,8 +58,10 @@
    "fecha": "2026-12-26",
    "tema": "توزيعات الأرباح",
    "tema_es": "Dividendos: rentabilidad por dividendo y payout",
-   "empresa": "الكهرباء والماء القطرية",
-   "simbolo": "QSE:QEWS"
+   "empresa": "نبراس للطاقة (الكهرباء والماء القطرية سابقًا)",
+   "simbolo": "QSE:QEWS",
+   "base": "fundamental-06-nebras",
+   "publicado": "2026-12-26"
   },
   {
    "n": 7,
