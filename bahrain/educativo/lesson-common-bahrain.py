@@ -191,3 +191,42 @@ def panel_volumen(av, V, cfg, rev, cols, ar, gold, fg, bg, fs=16, wd=0.7, x_lab=
                     bbox=dict(boxstyle="round,pad=0.2", fc=bg, ec="none", alpha=0.8 * alpha))
     av.set_ylim(0, h); av.set_xlim(-1, n + 1); av.set_yticks([])
     return av
+
+
+def rsi(cierres, n=14):
+    """Wilder's RSI of the closes (None for the first n sessions)."""
+    out = [None] * len(cierres)
+    if len(cierres) <= n: return out
+    g = sum(max(cierres[i] - cierres[i - 1], 0) for i in range(1, n + 1)) / n
+    l = sum(max(cierres[i - 1] - cierres[i], 0) for i in range(1, n + 1)) / n
+    out[n] = 100.0 if l == 0 else 100 - 100 / (1 + g / l)
+    for i in range(n + 1, len(cierres)):
+        d = cierres[i] - cierres[i - 1]; g = (g * (n - 1) + max(d, 0)) / n; l = (l * (n - 1) + max(-d, 0)) / n
+        out[i] = 100.0 if l == 0 else 100 - 100 / (1 + g / l)
+    return out
+
+
+def panel_rsi(av, velas, V, cfg, rev, ar, gold, fg, bg, teal, neg, muted, fs=16, x_lab=None, alpha=1.0):
+    """RSI panel of the RSI lesson (lesson 5…) in the axes av, under the candles V (a contiguous slice of velas; RSI computed on all of velas).
+    cfg = {"n": 14, "marcas": [{"fecha": "YYYY-MM-DD", "texto": …}]}: line, 70/30 bands, circles with text. Returns the RSI values on V."""
+    import datetime as _dt
+    n_ = int(cfg.get("n", 14)); i0 = next(k for k, v in enumerate(velas) if v["t"] == V[0]["t"])
+    y = np.array([np.nan if x is None else x for x in rsi([v["c"] for v in velas], n_)[i0:i0 + len(V)]], float); n = len(V); xs = np.arange(n)
+    av.axhspan(70, 100, color=neg, alpha=0.13 * alpha, lw=0); av.axhspan(0, 30, color=teal, alpha=0.13 * alpha, lw=0)
+    for lv in (70, 30): av.axhline(lv, color=muted, lw=1.2, ls="--", alpha=0.8 * alpha)
+    av.axhline(50, color=muted, lw=0.8, ls=":", alpha=0.6 * alpha)
+    av.plot(xs[:rev], y[:rev], color=gold, lw=2.4, alpha=alpha)
+    xl = n * 0.99 if x_lab is None else x_lab
+    av.text(xl, 85, ar("تشبع شرائي") + " 70+", color=neg, fontsize=fs, weight="bold", ha="right", va="center", alpha=alpha)
+    av.text(xl, 15, ar("تشبع بيعي") + " 30-", color=teal, fontsize=fs, weight="bold", ha="right", va="center", alpha=alpha)
+    idx = {_dt.datetime.fromtimestamp(v["t"], _dt.timezone.utc).date().isoformat(): j for j, v in enumerate(V)}
+    for m in cfg.get("marcas", []):
+        j = idx.get(m["fecha"])
+        if j is None or j >= rev or np.isnan(y[j]): continue
+        av.plot([j], [y[j]], marker="o", ms=fs * 1.0, mfc="none", mec=fg, mew=2.4, alpha=alpha)
+        if m.get("texto"):
+            arriba = y[j] < 50; ha = "left" if j < n * 0.6 else "right"; dx = n * 0.03 * (1 if ha == "left" else -1)
+            av.text(j + dx, y[j] + (24 if arriba else -22), ar(m["texto"]), color=fg, fontsize=fs, weight="bold", ha=ha, va="center", alpha=alpha,
+                    bbox=dict(boxstyle="round,pad=0.2", fc=bg, ec="none", alpha=0.8 * alpha))
+    av.set_ylim(0, 100); av.set_xlim(-1, n + 1); av.set_yticks([30, 50, 70]); av.tick_params(labelsize=fs - 2, colors=muted)
+    return y
