@@ -23,13 +23,14 @@ lista = "\n".join(linea(e) for e in E); lista_corta = "\n".join(linea(e, True) f
 otras = G.get("otras") or ("وشركة أخرى" if len(E) == 2 else f"و{len(E) - 1} شركات أخرى")  # "otras" en el gancho manda (p. ej. «وكيه بي هوم»)
 gancho = (f"هذا الأسبوع تعلن {G['estrella']} {otras} نتائجهما." if len(E) == 2
           else f"هذا الأسبوع تعلن {G['estrella']} نتائجها، {otras}.")
-nota_qse = "" if hay_qse else "بورصة قطر: اكتمل موسم نتائج الربع الثالث، ولا إفصاحات نتائج مقررة هذا الأسبوع."
+gancho = G.get("gancho_texto") or gancho  # semana sin reportes (modo «próximos»): el gancho lo escribe calendario.json
+nota_qse = S.get("nota_qse") or ("" if hay_qse else "بورصة قطر: اكتمل موسم نتائج الربع الثالث، ولا إفصاحات نتائج مقررة هذا الأسبوع.")
 nabd = f"ولأسهم وول ستريت بالعربي تابع قناة نبض وول ستريت: {NABD}" if hay_eeuu else ""
 tags_t = " ".join(f"#{e['ticker']}" for e in E[:5])
 hashtags = f"#تقويم_النتائج #أسهم_قطر #بورصة_قطر {'#وول_ستريت ' if hay_eeuu else ''}{tags_t} #Shorts"
 
 meta = {
-    "title": f"تقويم النتائج الأسبوعي: {G['estrella']} {otras} ({G['semana']}) #Shorts",
+    "title": S.get("titulo") or f"تقويم النتائج الأسبوعي: {G['estrella']} {otras} ({G['semana']}) #Shorts",
     "description": "\n".join(x for x in [
         f"تقويم النتائج الأسبوعي ({G['semana']}): {gancho}", nota_qse, "", lista, "",
         "التقديرات متوسط توقعات المحللين وقد تتغير قبل الإعلان. التوقيت: بورصة قطر بتوقيت الدوحة، ووول ستريت بتوقيت نيويورك.",
@@ -46,7 +47,7 @@ x = f"📅 تقويم النتائج الأسبوعي ({G['semana']})\n{gancho}\
     f"\n\n▶️ {{youtube}}\nقناتنا على يوتيوب: {CANAL}\n{AVISO}"
 if len(x) > 280:  # X: la versión mínima
     x = f"📅 تقويم النتائج الأسبوعي: {gancho}\n▶️ {{youtube}}\nقناتنا على يوتيوب: {CANAL}\n" + (f"وول ستريت بالعربي: {NABD}\n" if hay_eeuu else "") + AVISO
-threads = f"📅 تقويم النتائج الأسبوعي ({G['semana']})\n{gancho}\n\n💬 أي تقرير تنتظره هذا الأسبوع؟\n\n▶️ {{youtube}}\nقناتنا على يوتيوب: {CANAL}\n" + (f"وول ستريت بالعربي: {NABD}\n" if hay_eeuu else "") + f"\n{AVISO}"
+threads = f"📅 تقويم النتائج الأسبوعي ({G['semana']})\n{gancho}\n\n💬 {S.get('pregunta') or 'أي تقرير تنتظره هذا الأسبوع؟'}\n\n▶️ {{youtube}}\nقناتنا على يوتيوب: {CANAL}\n" + (f"وول ستريت بالعربي: {NABD}\n" if hay_eeuu else "") + f"\n{AVISO}"
 assert len(threads) <= 500, len(threads)
 social = "\n".join(x for x in [f"📅 تقويم النتائج الأسبوعي ({G['semana']})", gancho, lista_corta,
                                "▶️ تحليل كل تقرير على يوتيوب: Qatar AI Stocks", f"قناتنا على يوتيوب: {CANAL}",
