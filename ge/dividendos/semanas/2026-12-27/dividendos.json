@@ -1,0 +1,68 @@
+{
+ "fecha": "2026-12-27",
+ "semana": ["2026-12-28", "2027-01-01"],
+ "out": "dividenden-2026-12-27-GE.mp4",
+ "cabecera": "Dividenden der Woche",
+ "rango": "28. Dez. 2026 – 1. Jan. 2027",
+ "kurs": "1 € = 1,071 $, 25.12.2026",
+ "fuente": "Quellen: Mitteilungen der Unternehmen (IR, SEC),\nDividend Vision, dividendhistory.net,\nWallStreetZen (Stand 27.12.2026).",
+ "verificacion": {
+  "semana": "De las 22 acciones y SPY, QQQ, DIA, IWM, del 28-dic al 1-ene solo paga AVGO (jue 31-dic). Sin anuncios nuevos del 21 al 25-dic. Próximos: WMT 4-ene, QQQ 11-ene, ORCL 25-ene (ya en la edición anterior), SPY 29-ene, JPM 31-ene, MA 9-feb. Contrastado con el Short de Nabd del 27-dic. Revisado 27-dic 09:30 UTC.",
+  "AVGO": {"fuentes": ["SEC 8-K Broadcom 9-dic-2026: 0,72 $, registro 21-dic, pago 31-dic-2026", "fourweekmba.com: 0,72 $ (+11 %), pago 31-dic, registro 21-dic"]},
+  "WMT": {"fuentes": ["Nota de Walmart (19-feb-2026, copia en windpress.info): 0,2475 $ por trimestre, registro 11-dic-2026, pago 4-ene-2027", "wallstreetzen.com: 0,2475 $, ex 11-dic-2026, pago 4-ene-2027"]},
+  "QQQ": {"fuentes": ["dividendvision.com: 1,18121 $, ex 21-dic-2026, pago 11-ene-2027", "dividendhistory.net: 1,18121 $, ex 21-dic, pago 11-ene-2027, declarado 18-dic"]},
+  "JPM": {"fuentes": ["Nota de JPMorgan Chase (IR) 8-dic-2026: 1,65 $, registro 6-ene-2027, pago 31-ene-2027", "dividendhistory.net: 1,65 $, ex 6-ene-2027, pago 31-ene-2027, declarado 8-dic"]},
+  "MA": {"fuentes": ["Nota de Mastercard 1-dic-2026 (finviz): 1,00 $ (+15 %), registro 8-ene-2027, pago 9-feb-2027", "fxnewsgroup.com: 1 $, registro 8-ene-2027, pago 9-feb-2027"]},
+  "META": {"fuentes": ["Nota de Meta (IR) 3-dic-2026: 0,525 $, pago 22-dic-2026", "briefs.co: 0,525 $, pago 22-dic-2026"]},
+  "NVDA": {"fuentes": ["Nota de NVIDIA T3 FY2027 (IR): 0,25 $, pago 23-dic-2026", "Benzinga (copia de la nota): 0,25 $, pago 23-dic-2026"]}
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "titulo": "Broadcom zahlt\nzu Silvester",
+   "lista": ["Broadcom · Donnerstag", "Bald: Walmart, QQQ, JPMorgan", "Letzte Woche: Meta, Nvidia"],
+   "foto": "AVGO",
+   "voz": "Dividenden der Woche: Zum Jahresende zahlt Broadcom, und im Januar folgen Walmart, der Nasdaq-ETF und JPMorgan."
+  },
+  {
+   "tipo": "pago",
+   "nombre": "Broadcom",
+   "ticker": "AVGO",
+   "foto": "AVGO",
+   "betrag": "0,72 $",
+   "eur": "≈ 0,67 €",
+   "art": "je Aktie · Quartalsdividende, +11 %",
+   "zahltag": "Zahltag: Do., 31. Dezember",
+   "stichtag": "Stichtag war der 21. Dezember",
+   "dia_corto": "Do., 31.12.",
+   "voz": "Donnerstag, Silvester: Broadcom zahlt 72 Cent je Aktie, elf Prozent mehr als zuvor. Stichtag war der 21. Dezember."
+  },
+  {
+   "tipo": "lista",
+   "titulo": "Demnächst fällig",
+   "sub": "Bereits festgelegt",
+   "filas": [
+    {"nombre": "Walmart", "ticker": "WMT", "foto": "WMT", "betrag": "0,2475 $", "detalle": "≈ 0,23 € · Zahltag 4. Januar"},
+    {"nombre": "Invesco QQQ", "ticker": "QQQ", "betrag": "1,18 $", "detalle": "≈ 1,10 € · Zahltag 11. Januar"},
+    {"nombre": "JPMorgan Chase", "ticker": "JPM", "foto": "JPM", "betrag": "1,65 $", "detalle": "≈ 1,54 € · Ex-Tag 6.1. · Zahltag 31.1."},
+    {"nombre": "Mastercard", "ticker": "MA", "betrag": "1,00 $", "extra": "+15 %", "detalle": "≈ 0,93 € · Ex-Tag 8.1. · Zahltag 9.2."}
+   ],
+   "voz": "Bald fällig: Walmart am 4. Januar, der Nasdaq-ETF QQQ mit 1,18 Dollar am 11., JPMorgan mit 1,65 Dollar Ende Januar, und Mastercard im Februar."
+  },
+  {
+   "tipo": "lista",
+   "titulo": "Letzte Woche gezahlt",
+   "sub": "21.–25. Dezember",
+   "filas": [
+    {"nombre": "Meta", "ticker": "META", "foto": "META", "betrag": "0,525 $", "detalle": "≈ 0,49 € · 22. Dezember"},
+    {"nombre": "Nvidia", "ticker": "NVDA", "foto": "NVDA", "betrag": "0,25 $", "detalle": "≈ 0,23 € · 23. Dezember"}
+   ],
+   "voz": "Letzte Woche gezahlt: Meta 52,5 Cent und Nvidia 25 Cent je Aktie."
+  },
+  {
+   "tipo": "fin",
+   "titular": "Folge dem Kanal für die\nDividenden jeder Woche.",
+   "voz": "Folge dem Kanal für die Dividenden jeder Woche. Keine Anlageberatung. Nur zu Informationszwecken."
+  }
+ ]
+}

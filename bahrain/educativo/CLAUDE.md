@@ -43,6 +43,8 @@ el script avisa si la última vela tiene más de 10 días: entonces usa otra acc
   esas barras de 1-2 millones sin movimiento de precio son frecuentes: compara con la mediana de las sesiones, no con la media.
   Acciones con velas al día en Mubasher (19-dic-2026): ALBH, BBK, BEYON, SALAM (líquidas), APMTB, DUTYF, BKIC, BMMI, ABC, ZAINBH, SEEF. Paradas: NBB, GFH, BISB,
   INOVEST, NASS, ESTERAD, TRAFCO, CPARK, BFM, ARIG, ITHMR. `simbolos_extra` admite candidatas: las que fallan solo avisan.
+  RSI (desde la lección 5): `"rsi": {"n": 14, "marcas": [{"fecha", "texto", "texto_short"?, "miniatura"?}]}` en una escena `grafico` = panel RSI de Wilder
+  con bandas 70/30 (vídeo, Short y miniatura); `rsi()` está en `lesson-common-bahrain.py`. Para el MACD (lección 6) añade un panel igual.
   `short`: 4 escenas (titulo, grafico, grafico, fin), < 59 s. `info`: titulo, titulo_short, resumen, fuentes, hashtags, hashtags_short, tags, x, tiktok, linkedin {datos, conclusion}.
 - `levels-bahrain.py <velas-bahrain.json> [ventana] [tolerancia %] [sesiones]`: pivotes y zonas candidatas, para escribir el guion.
 - `make-lesson-bahrain.py <carpeta> [preview]` y `make-lesson-short-bahrain.py <carpeta> [preview]` (con `AUD`, `VELAS`): voz Piper

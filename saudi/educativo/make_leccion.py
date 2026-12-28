@@ -145,8 +145,9 @@ def s_grafico(i, e, t):
     vol = e.get("volumen", True)
     vg = vol and e.get("vol_grande")  # lección de volumen: panel de volumen más alto
     RS = e.get("rsi")  # lección de RSI: panel del RSI (n sesiones) bajo las velas, en lugar del volumen
-    if RS: vol = vg = False
-    ax = f.add_axes([0.06, 0.45, 0.80, 0.32] if (vg or RS) else [0.06, 0.325 if vol else 0.24, 0.80, 0.445 if vol else 0.53]); clean(ax)
+    MC = e.get("macd")  # lección de MACD: panel del MACD (12, 26, 9) bajo las velas, en lugar del volumen
+    if RS or MC: vol = vg = False
+    ax = f.add_axes([0.06, 0.45, 0.80, 0.32] if (vg or RS or MC) else [0.06, 0.325 if vol else 0.24, 0.80, 0.445 if vol else 0.53]); clean(ax)
     rev = n if not e.get("animar_velas") else max(2, int(n * ease(t * 1.15)))
     o = np.array([v["o"] for v in V]); hi = np.array([v["h"] for v in V]); lo = np.array([v["l"] for v in V]); c = np.array([v["c"] for v in V])
     up = c >= o; xs = np.arange(n); wd = 0.65 if n < 160 else 0.75
@@ -283,6 +284,31 @@ def s_grafico(i, e, t):
                 ax.plot([j1, j2], [hi[j1], hi[j2]], color=GOLD, lw=3, alpha=b_); rp.plot([j1, j2], [R[j1], R[j2]], color=GOLD, lw=3, alpha=b_)
         rp.set_xticks([p[0] for p in tk[::step]], [p[1] for p in tk[::step]]); rp.tick_params(axis="x", labelsize=15)
         T(f, 0.06, 0.425, f"مؤشر القوة النسبية RSI ({RS} جلسة)", MUTED, 17, "bold", ha="left")
+    if MC:
+        ax.set_xticks([p[0] for p in tk[::step]], [])
+        mp = f.add_axes([0.06, 0.235, 0.80, 0.195]); clean(mp); ML, MS, MH = macd_rango(VELAS, V); ma_ = ease((t - 0.2) / 0.4)
+        lim = np.nanmax(np.abs(np.concatenate([ML, MS]))) * 1.25
+        mp.set_xlim(ax.get_xlim()); mp.set_ylim(-lim, lim); mp.axhline(0, color=DIM, lw=1.0)
+        mp.bar(xs[:rev], np.nan_to_num(MH[:rev]), width=wd, color=[TEAL if h_ >= 0 else NEG for h_ in np.nan_to_num(MH[:rev])], alpha=0.55 * ma_)
+        mp.plot(xs[:rev], ML[:rev], color=COL_MACD, lw=2.6, alpha=ma_); mp.plot(xs[:rev], MS[:rev], color=COL_SENAL, lw=2.2, alpha=ma_)
+        mp.yaxis.tick_left(); mp.tick_params(labelsize=14); mp.set_yticks([-round(lim * 0.6, 1), 0, round(lim * 0.6, 1)])
+        mp.set_yticklabels([num(y_, 1) for y_ in mp.get_yticks()])
+        if not np.isnan(ML[rev - 1]):
+            l1, l2 = ML[rev - 1], MS[rev - 1]; y1, y2 = (lim * 0.45, -lim * 0.45) if l1 >= l2 else (-lim * 0.45, lim * 0.45)
+            mp.text(n + n * 0.245, y1, f"MACD\n{l1:.2f}", color=COL_MACD, fontsize=15, weight="bold", ha="right", va="center", alpha=ma_, linespacing=1.1,
+                    bbox=dict(boxstyle="round,pad=0.2", fc=BG, ec="none", alpha=0.85 * ma_))
+            mp.text(n + n * 0.245, y2, ar("خط الإشارة") + f"\n{l2:.2f}", color=COL_SENAL, fontsize=15, weight="bold", ha="right", va="center", alpha=ma_,
+                    linespacing=1.1, bbox=dict(boxstyle="round,pad=0.2", fc=BG, ec="none", alpha=0.85 * ma_))
+        ix_ = {fecha_v(v["t"]).isoformat(): q for q, v in enumerate(V)}
+        for k, m in enumerate(e.get("macd_marcas", [])):  # [{fecha, texto, arriba?}]: círculo sobre la línea MACD (cruces con la señal)
+            j = ix_.get(m["fecha"])
+            if j is None or j >= rev or np.isnan(ML[j]): continue
+            b_ = ease((t - 0.5 - k * 0.08) / 0.3); up_ = m.get("arriba", ML[j] < 0)
+            mp.plot([j], [ML[j]], marker="o", ms=13, mfc="none", mec=FG, mew=2.4, alpha=b_)
+            mp.text(j, ML[j] + lim * (0.42 if up_ else -0.42), ar(m["texto"]), color=FG, fontsize=14, weight="bold", ha="center", va="center", alpha=b_,
+                    bbox=dict(boxstyle="round,pad=0.15", fc=BG, ec="none", alpha=0.8 * b_))
+        mp.set_xticks([p[0] for p in tk[::step]], [p[1] for p in tk[::step]]); mp.tick_params(axis="x", labelsize=15)
+        T(f, 0.06, 0.425, "مؤشر الماكد MACD · الأعمدة = الفرق بين الخطين", MUTED, 17, "bold", ha="left")
     T(f, XR, 0.785, f"{VJ['nombre']} ({VJ['ticker']}) · شموع يومية · بالريال السعودي", MUTED, 19, "bold")
     if e.get("nota"):
         b = ease((t - 0.5) / 0.4); T(f, 0.06, 0.785, e["nota"], GOLD, 21, "bold", ha="left", alpha=b)

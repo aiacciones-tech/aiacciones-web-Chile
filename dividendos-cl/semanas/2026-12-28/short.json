@@ -1,0 +1,81 @@
+{
+ "semana": "28 de diciembre al 1 de enero",
+ "rango": "28 DIC-1 ENE",
+ "out": "dividendos-semana-2026-12-28.mp4",
+ "fuente": "Montos y fechas: hechos esenciales a la CMF, Bolsa de Santiago\n(vía trii.cl), Dividendera y Diario Estrategia (27-dic-2026).",
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "frase": "Esta semana paga",
+   "top": "Concha y Toro",
+   "n_mas": 2,
+   "foto": "CONCHATORO",
+   "voz": "La última semana del año pagan dividendos Concha y Toro… y dos empresas más de la bolsa chilena."
+  },
+  {
+   "tipo": "pago",
+   "dia": "lunes 28",
+   "nombre": "Provida",
+   "ticker": "PROVIDA",
+   "foto": "PROVIDA",
+   "montos": [{"lab": "Provisorio", "v": "$301"}],
+   "nota": "Administradora de fondos de pensiones",
+   "pago": "28 dic",
+   "src": "hecho esencial CMF (22-dic), Diario Estrategia",
+   "voz": "El lunes abre AFP Provida, con un dividendo provisorio de trescientos un pesos por acción, aprobado por su directorio el veintidós de diciembre."
+  },
+  {
+   "tipo": "pago",
+   "dia": "lunes 28",
+   "nombre": "SAAM",
+   "ticker": "SMSAAM",
+   "foto": "SMSAAM",
+   "montos": [{"lab": "Provisorio, en pesos", "v": "US$0,0041"}],
+   "nota": "Servicios portuarios y logística",
+   "limite": "21 dic",
+   "pago": "28 dic",
+   "src": "Diario Estrategia, fuente/divs.json",
+   "voz": "El mismo lunes paga SAAM, la empresa de puertos y logística: un dividendo fijado en dólares que se paga en pesos. La fecha límite fue el veintiuno."
+  },
+  {
+   "tipo": "pago",
+   "dia": "martes 29",
+   "nombre": "Concha y Toro",
+   "ticker": "CONCHATORO · IPSA",
+   "foto": "CONCHATORO",
+   "montos": [{"lab": "Provisorio", "v": "$5"}],
+   "nota": "La mayor viña de Chile",
+   "pago": "29 dic",
+   "src": "Bolsa de Santiago (vía trii.cl), Dividendera",
+   "voz": "Y el martes, Concha y Toro, la mayor viña de Chile: cinco pesos por acción de dividendo provisorio."
+  },
+  {
+   "tipo": "lista",
+   "titulo": "Ya anunciados",
+   "sub": "Pagos de enero y febrero",
+   "items": [
+    {"nombre": "Andina serie B", "det": "Provisorio · límite 19 feb · pago 25 feb", "monto": "$69,30", "foto": "ANDINA-B"},
+    {"nombre": "Enel Américas", "det": "Provisorio · límite 16 ene · pago 22 ene", "monto": "US$0,0014", "foto": "ENELAM"},
+    {"nombre": "Enel Generación", "det": "Provisorio · límite 9 ene · pago 15 ene", "monto": "US$0,0069", "foto": "ENELGXCH"},
+    {"nombre": "AFP Habitat", "det": "Provisorio · límite 7 ene · pago 13 ene", "monto": "$20", "foto": "HABITAT"}
+   ],
+   "src": "hechos esenciales CMF, Diario Estrategia, Dividendera",
+   "voz": "Ya anunciados: Andina pagará sesenta y nueve con treinta la serie B el veinticinco de febrero. En enero pagan Enel Américas y Enel Generación, fijados en dólares, y AFP Habitat, veinte pesos el trece."
+  },
+  {
+   "tipo": "lista",
+   "titulo": "Ya pagaron",
+   "sub": "Semana del 21 de diciembre",
+   "items": [
+    {"nombre": "Quiñenco", "det": "Provisorio · 23 dic", "monto": "$60", "foto": "QUINENCO"},
+    {"nombre": "Lipigas", "det": "Provisorio · 21 dic", "monto": "$170", "foto": "LIPIGAS"}
+   ],
+   "src": "hechos esenciales CMF, Bolsa de Santiago, Dividendera",
+   "voz": "Y la semana de Navidad pagaron Quiñenco, sesenta pesos por acción, y Lipigas, ciento setenta."
+  },
+  {
+   "tipo": "fin",
+   "voz": "Sigue el canal para los dividendos de cada semana. ¡Feliz año nuevo!"
+  }
+ ]
+}

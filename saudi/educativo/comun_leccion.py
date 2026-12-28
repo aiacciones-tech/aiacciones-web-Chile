@@ -149,3 +149,28 @@ def rsi_rango(velas, V, n=14):
     """RSI calculado con todas las velas y recortado a las velas V (subconjunto contiguo)."""
     i0 = next(k for k, v in enumerate(velas) if v["t"] == V[0]["t"])
     return rsi([v["c"] for v in velas], n)[i0:i0 + len(V)]
+
+
+def ema(cierres, n):
+    """Media móvil exponencial de n sesiones (arranca con la media simple de las n primeras). Cálculo propio, «محسوب»."""
+    c = np.asarray(cierres, dtype=float); o = np.full(len(c), np.nan)
+    if len(c) < n: return o
+    o[n - 1] = c[:n].mean(); k = 2 / (n + 1)
+    for i in range(n, len(c)): o[i] = c[i] * k + o[i - 1] * (1 - k)
+    return o
+
+
+def macd(cierres, r=12, l=26, s=9):
+    """MACD clásico (12, 26, 9): línea = EMA r − EMA l, señal = EMA s de la línea, histograma = línea − señal."""
+    m = ema(cierres, r) - ema(cierres, l); sig = np.full(len(m), np.nan); ok = ~np.isnan(m)
+    if ok.sum() >= s: i0 = np.argmax(ok); sig[i0:] = ema(m[i0:], s)
+    return m, sig, m - sig
+
+
+def macd_rango(velas, V, r=12, l=26, s=9):
+    """MACD calculado con todas las velas y recortado a las velas V: (línea, señal, histograma)."""
+    i0 = next(k for k, v in enumerate(velas) if v["t"] == V[0]["t"])
+    return tuple(x[i0:i0 + len(V)] for x in macd([v["c"] for v in velas], r, l, s))
+
+
+COL_MACD, COL_SENAL = "#6FB6F5", "#F2A65A"
