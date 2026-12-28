@@ -1,6 +1,56 @@
 {
- "actualizado": "2026-12-23T19:08Z",
+ "actualizado": "2026-12-28T22:04Z",
  "items": [
+  {
+   "id": "83dca297-55c5-4b0f-800a-0a26241bb733",
+   "tipo": "OIR",
+   "fecha": "2026-12-28 19:37",
+   "entidad": "INDRA SISTEMAS, S.A.",
+   "nif": "A",
+   "categoria": "Programas de recompra de acciones, estabilización y autocartera",
+   "titulo": "Operaciones realizadas en el marco del Programa de Recompra de Acciones",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b83dca297-55c5-4b0f-800a-0a26241bb733%7d",
+   "ticker": "IDR",
+   "temas": []
+  },
+  {
+   "id": "d29fdd57-1577-4179-9abb-97771d32da1d",
+   "tipo": "OIR",
+   "fecha": "2026-12-28 18:51",
+   "entidad": "CELLNEX TELECOM, S.A.",
+   "nif": "A64907306",
+   "categoria": "Programas de recompra de acciones, estabilización y autocartera",
+   "titulo": "La Sociedad informa de la finalización de su programa de recompra de acciones propias y últimas operaciones ejecutadas conforme al programa",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7bd29fdd57-1577-4179-9abb-97771d32da1d%7d",
+   "ticker": "CLNX",
+   "temas": []
+  },
+  {
+   "id": "4faae9f2-593e-4a18-b377-b985848265bd",
+   "tipo": "OIR",
+   "fecha": "2026-12-28 17:50",
+   "entidad": "ACERINOX, S.A.",
+   "nif": "A",
+   "categoria": "Otra información relevante",
+   "titulo": "Pago de dividendo a cuenta del ejercicio 2026",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b4faae9f2-593e-4a18-b377-b985848265bd%7d",
+   "ticker": "ACX",
+   "temas": [
+    "dividendos"
+   ]
+  },
+  {
+   "id": "93495d09-b107-4399-9324-400d26b55ba3",
+   "tipo": "OIR",
+   "fecha": "2026-12-28 11:03",
+   "entidad": "BANCO BILBAO VIZCAYA ARGENTARIA, S.A.",
+   "nif": "A48265169",
+   "categoria": "Programas de recompra de acciones, estabilización y autocartera",
+   "titulo": "La Sociedad comunica información relativa a la ejecución del programa de recompra de acciones.",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b93495d09-b107-4399-9324-400d26b55ba3%7d",
+   "ticker": "BBVA",
+   "temas": []
+  },
   {
    "id": "82036b3b-43a0-4c3c-aa79-7b7390d74583",
    "tipo": "OIR",
