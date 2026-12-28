@@ -86,6 +86,10 @@ DIVIDENDOS = [
      "ex": "2027-01-13", "pago": "2027-01-15",
      "fuente": "Amadeus, «Política de dividendos y dividendo a cuenta resultados 2026» (CNMV, 14-dic-2026); Finect y Estrategias de Inversión",
      "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b9e6941a4-c178-4e41-9348-821a966c3321%7d"},
+    {"ticker": "ACX", "importe": "0,31 €", "tipo": "A cuenta 2026 (bruto)",
+     "ex": "2027-01-20", "pago": "2027-01-22",
+     "fuente": "Acerinox, «Pago de dividendo a cuenta del ejercicio 2026» (CNMV, 28-dic-2026); Europa Press (Forbes España) y Demócrata",
+     "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b4faae9f2-593e-4a18-b377-b985848265bd%7d"},
 ]
 
 # Dividendos que la empresa ha anunciado sin importe o sin fecha todavía (texto de su última comunicación).
