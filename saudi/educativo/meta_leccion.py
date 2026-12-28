@@ -102,6 +102,13 @@ if g.get("rsi"):  # lección de RSI: línea del RSI en el tercio inferior, con l
     RR = rsi_rango(VEL, V, g["rsi"]); b0 = ylo - (yhi - ylo) * 0.6; sc = (yhi - ylo) * 0.5 / 100
     ax.set_ylim(b0, yhi); ax.axhspan(b0 + 70 * sc, b0 + 100 * sc, color=NEG, alpha=0.15, lw=0); ax.axhspan(b0, b0 + 30 * sc, color=TEAL, alpha=0.15, lw=0)
     ax.plot(xs, b0 + RR * sc, color="#C792EA", lw=3.5)
+if g.get("macd"):  # lección de MACD: histograma y las dos líneas en el tercio inferior
+    ML, MS, MH = macd_rango(VEL, V); lm = np.nanmax(np.abs(np.concatenate([ML, MS]))); b0 = ylo - (yhi - ylo) * 0.35; sc = (yhi - ylo) * 0.22 / lm
+    def dib_macd(ax):
+        ax.set_ylim(ylo - (yhi - ylo) * 0.6, yhi); ax.axhline(b0, color=DIM, lw=1.2)
+        ax.bar(xs, np.nan_to_num(MH) * sc, bottom=b0, color=[TEAL if x_ >= 0 else NEG for x_ in np.nan_to_num(MH)], width=0.7, alpha=0.6)
+        ax.plot(xs, b0 + ML * sc, color=COL_MACD, lw=3.5); ax.plot(xs, b0 + MS * sc, color=COL_SENAL, lw=3)
+    dib_macd(ax)
 if g.get("vol_grande"):  # lección de volumen: barras de volumen en el tercio inferior
     VV = np.array([v["v"] or 0 for v in V], float); tp = g.get("vol_tope", VV.max() / 1e6 * 1.1) * 1e6
     ax.set_ylim(ylo - (yhi - ylo) * 0.55, yhi)
@@ -123,6 +130,7 @@ ax.set_xlim(-1, len(V)); ax.set_ylim(ylo, yhi)
 if g.get("rsi"):
     ax.set_ylim(b0, yhi); ax.axhspan(b0 + 70 * sc, b0 + 100 * sc, color=NEG, alpha=0.15, lw=0); ax.axhspan(b0, b0 + 30 * sc, color=TEAL, alpha=0.15, lw=0)
     ax.plot(xs, b0 + RR * sc, color="#C792EA", lw=3.5)
+if g.get("macd"): dib_macd(ax)
 if g.get("vol_grande"):
     ax.set_ylim(ylo - (yhi - ylo) * 0.55, yhi)
     ax.bar(xs, np.minimum(VV, tp) / tp * (yhi - ylo) * 0.45, bottom=ylo - (yhi - ylo) * 0.55, color=cc, width=0.7, alpha=0.8)

@@ -1,0 +1,94 @@
+{
+ "fecha": "2026-12-27",
+ "semana": [
+  "2026-12-28",
+  "2027-01-01"
+ ],
+ "modo": "proximos",
+ "out": "calendario-2026-12-27-GE.mp4",
+ "cabecera": "Wochenkalender der Quartalszahlen",
+ "rango": "28.12.2026 – 1.1.2027",
+ "fuente": "Quellen: Netflix (Mitteilung 14.12.), Earnings Whispers,\nMarketBeat, TradingView (Stand 27.12.2026).",
+ "verificacion": {
+  "sin_reportes": "Ninguna de las 22 reporta del 28-dic al 1-ene (TradingView, datos-serie20-nabd 27-dic 12:24 UTC). Siguientes: JPM 14-ene, NFLX 21-ene, JNJ y MSFT 26/27-ene.",
+  "JPM": "Jueves 14-ene antes de la apertura: Earnings Whispers «confirmed» (7:10 ET), MarketBeat (estimado, llamada 8:30 ET) y TradingView 14-ene. Consenso: EW 5,92 $ / 50,95 mil M$, MarketBeat 5,82 $ / 51,02 mil M$, GNG Research 5,87 $ / 51,73 mil M$ → «rund 5,9 $» y «rund 51 Mrd. $» (redondeado, coinciden tres fuentes).",
+  "NFLX": "Nota de Netflix (PR Newswire 14-dic, vía StockTitan): resultados T4 el jueves 21-ene-2027 hacia las 13:01 PT (16:01 ET = 22:01 en Alemania), tras el cierre; Wall Street Horizon «confirmed» y TradingView 21-ene 21:01 UTC. Consenso: sin dos fuentes actuales (EW no cargó): fuera.",
+  "JNJ": "Sin nota de J&J. TradingView 26-ene 11:20 UTC (antes de la apertura); Earnings Whispers 26-ene «confirmed» el 20-dic, pero hoy solo sirve copia de octubre (12-ene, expected) → «voraussichtlich Di., 26. Januar». Consenso fuera (solo copia antigua).",
+  "MSFT": "Sin fecha oficial: Earnings Whispers 27-ene (expected, 4:05 PM ET), TradingView 26-ene → «Ende Januar», tras el cierre. Consenso solo en EW (4,86 $ / 96,54 mil M$): fuera."
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "titulo": "Jahreswechsel:\nkeine Zahlen",
+   "sub": "Keine unserer 22 Aktien berichtet.\nDie ersten Termine 2027:",
+   "lista": [
+    "JPMorgan",
+    "Netflix",
+    "Johnson & Johnson",
+    "Microsoft"
+   ],
+   "voz": "Zwischen den Jahren legt keine unserer 22 Aktien Zahlen vor. Im Januar startet die neue Berichtssaison, und zwei Termine stehen schon fest."
+  },
+  {
+   "tipo": "empresa",
+   "n": 1,
+   "nombre": "JPMorgan",
+   "ticker": "JPM",
+   "dia": "Do., 14. Januar",
+   "momento": "vor US-Börsenbeginn",
+   "hora": "ab etwa 13 Uhr deutscher Zeit",
+   "umsatz": "rund 51 Mrd. $",
+   "eps": "rund 5,90 $",
+   "estado": "bestätigt",
+   "voz": "Donnerstag, 14. Januar, vor Börsenbeginn: JPMorgan eröffnet die Saison. Erwartet werden rund 51 Milliarden Dollar Umsatz und etwa 5,90 Dollar Gewinn je Aktie.",
+   "nota": "Traditionell der Auftakt der Berichtssaison."
+  },
+  {
+   "tipo": "empresa",
+   "n": 2,
+   "nombre": "Netflix",
+   "ticker": "NFLX",
+   "dia": "Do., 21. Januar",
+   "momento": "nach US-Börsenschluss",
+   "hora": "ab etwa 22 Uhr deutscher Zeit",
+   "umsatz": "",
+   "eps": "",
+   "estado": "bestätigt",
+   "voz": "Eine Woche später, am Donnerstag, 21. Januar, nach Börsenschluss: Netflix. Den Termin hat das Unternehmen bereits bestätigt.",
+   "nota": "Termin von Netflix bestätigt.\nKonsens folgt vor der Zahlenvorlage."
+  },
+  {
+   "tipo": "empresa",
+   "n": 3,
+   "nombre": "J&J",
+   "ticker": "JNJ",
+   "dia": "Di., 26. Januar",
+   "momento": "vor US-Börsenbeginn",
+   "hora": "ab etwa 12:20 Uhr deutscher Zeit",
+   "umsatz": "",
+   "eps": "",
+   "estado": "voraussichtlich",
+   "voz": "Voraussichtlich am Dienstag, 26. Januar, vor Börsenbeginn: Johnson und Johnson, als erstes Gesundheitsunternehmen unserer Liste.",
+   "nota": "Johnson & Johnson.\nTermin vom Unternehmen\nnoch nicht veröffentlicht."
+  },
+  {
+   "tipo": "empresa",
+   "n": 4,
+   "nombre": "Microsoft",
+   "ticker": "MSFT",
+   "dia": "Ende Januar",
+   "momento": "nach US-Börsenschluss",
+   "hora": "Termin noch nicht bestätigt",
+   "umsatz": "",
+   "eps": "",
+   "estado": "voraussichtlich",
+   "voz": "Und Ende Januar, nach Börsenschluss, berichtet Microsoft. Die Erwartungen der Analysten nennen wir, sobald die Termine feststehen.",
+   "nota": "Konsens folgt, sobald der Termin feststeht."
+  },
+  {
+   "tipo": "fin",
+   "titular": "Folge dem Kanal für die Analyse\njeder Zahlenvorlage.",
+   "voz": "Folge dem Kanal für die Analyse jeder Zahlenvorlage. Keine Anlageberatung. Nur zu Informationszwecken."
+  }
+ ]
+}

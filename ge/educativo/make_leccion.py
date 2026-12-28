@@ -95,8 +95,43 @@ def _zigzag(modo):
     rng = np.random.default_rng(7); return x, y + rng.normal(0, 1.4, len(x))
 
 
+def _kerze(ax, x, o, h, l, c, a=1.0, w=0.5):
+    cc = TEAL if c >= o else NEG
+    ax.plot([x, x], [l, h], color=cc, lw=4, alpha=a, solid_capstyle="round")
+    ax.add_patch(plt.Rectangle((x - w / 2, min(o, c)), w, max(abs(c - o), 0.6), color=cc, alpha=a))
+
+
+def s_kerzen(f, e, t):
+    """Esquemas de velas (Folge 7): modo kerze (anatomía de una vela verde y una roja) o muster (Hammer, Doji, Sternschnuppe, Engulfing)."""
+    ax = f.add_axes([0.06, 0.25, 0.56, 0.52]); clean(ax); ax.set_xticks([]); ax.set_yticks([]); ax.set_ylim(0, 100)
+    lab = lambda x, y, s_, c=FG, ha="left", a=1.0: ax.text(x, y, s_, color=col(c), fontsize=19, weight="bold", ha=ha, va="center", alpha=a)
+    if e.get("modo") == "kerze":
+        ax.set_xlim(0, 10); a1 = ease(t / 0.35); a2 = ease((t - 0.35) / 0.35)
+        _kerze(ax, 2.6, 35, 88, 18, 72, a1, 1.2); _kerze(ax, 7.4, 72, 85, 12, 32, a2, 1.2)
+        for y_, s_ in ((88, "Hoch"), (72, "Schluss"), (35, "Eröffnung"), (18, "Tief")): lab(3.45, y_, s_, a=a1)
+        lab(0.2, 80, "oberer\nDocht", MUTED, a=a1); lab(0.2, 53, "Körper", MUTED, a=a1); lab(0.2, 25, "unterer\nDocht", MUTED, a=a1)
+        for y_, s_ in ((85, "Hoch"), (72, "Eröffnung"), (32, "Schluss"), (12, "Tief")): lab(8.25, y_, s_, a=a2)
+        lab(2.6, 4, "Schluss über Eröffnung", TEAL, "center", a1); lab(7.4, 4, "Schluss unter Eröffnung", NEG, "center", a2)
+    else:
+        ax.set_xlim(0, 16)
+        M = [("Hammer", [(1.6, 70, 74, 30, 73)]), ("Doji", [(5.6, 55, 75, 35, 55.4)]), ("Sternschnuppe", [(9.6, 43, 82, 39, 40)]),
+             ("Engulfing", [(13.2, 60, 63, 45, 48), (14.6, 46, 76, 44, 70)])]
+        for k, (nm, ks) in enumerate(M):
+            a = ease((t - k * 0.18) / 0.3)
+            for (x, o, h, l, c) in ks: _kerze(ax, x, o, h, l, c, a, 0.9)
+            lab(ks[0][0] + (0.7 if len(ks) > 1 else 0), 10, nm, GOLD, "center", a)
+    T(f, 0.06, 0.215, "Schematische Darstellung, keine echten Kursdaten", MUTED, 16, "bold")
+
+
 def s_esquema(i, e, t):
     f = base(i, e["kicker"], e["titulo"]); modo = e.get("modo", "sr")
+    if modo in ("kerze", "muster"):
+        s_kerzen(f, e, t)
+        for k, s_ in enumerate(e.get("notas", [])[:4]):
+            b = ease((t - 0.2 - k * 0.12) / 0.4); yy = 0.70 - k * 0.135
+            rect(f, 0.65, yy - 0.05, 0.29, 0.115, NAVY, b); rect(f, 0.65, yy - 0.05, 0.004, 0.115, GOLD, b)
+            T(f, 0.665, yy + 0.008, "\n".join(textwrap.wrap(s_, 30)), FG, 21, "bold", va="center", alpha=b, linespacing=1.3)
+        return to_arr(f)
     ax = f.add_axes([0.06, 0.25, 0.56, 0.52]); clean(ax); ax.set_xticks([]); ax.set_yticks([])
     x, y = _zigzag(modo); n = max(2, int(len(x) * min(1, ease(t * 1.2)))); ax.set_xlim(-1, 58); ax.set_ylim(15, 100)
     za = ease((t - 0.3) / 0.4)
@@ -239,6 +274,15 @@ def s_grafico(i, e, t):
         yv = hi[j] if arriba else lo[j]; off = (ymax - ymin) * (0.07 if arriba else -0.07)
         ax.plot([j], [yv + off * 0.35], marker="v" if arriba else "^", color=GOLD, ms=15, alpha=a)
         if m.get("texto"): ax.text(j, yv + off * 1.25, m["texto"], color=GOLD, fontsize=15, weight="bold", ha="center", va="center", alpha=a)
+    for k, m in enumerate(e.get("velas_marcas", [])):   # recuadro alrededor de 1-3 velas (patrón de velas, Folge 7), con texto arriba o abajo
+        j = idx.get(m["fecha"]); a = ease((t - 0.35 - k * min(0.08, 0.3 / len(e["velas_marcas"]))) / 0.3)
+        if j is None or a <= 0 or j >= rev: continue
+        j0 = j - m.get("n", 1) + 1; cc = col(m.get("color", "gold")); y0, y1 = lo[j0:j + 1].min(), hi[j0:j + 1].max(); pd_ = (ymax - ymin) * 0.025
+        ax.add_patch(plt.Rectangle((j0 - 0.6, y0 - pd_), j - j0 + 1.2, y1 - y0 + 2 * pd_, fill=False, ec=cc, lw=2.6, alpha=a))
+        if m.get("texto"):
+            arriba = m.get("pos", "arriba") == "arriba"
+            ax.text((j0 + j) / 2, (y1 + pd_ * 2.2) if arriba else (y0 - pd_ * 2.2), m["texto"], color=cc, fontsize=15, weight="bold", ha="center",
+                    va="bottom" if arriba else "top", alpha=a, bbox=dict(boxstyle="round,pad=0.15", fc=BG, ec="none", alpha=0.8 * a))
     if e.get("ultimo", True) and rev == n:
         ax.axhline(c[-1], color=FG, lw=0.8, alpha=0.5 * za)
         ax.text(n + 0.5, c[-1], f" {num(c[-1])} $", color=BG, fontsize=15, weight="bold", va="center",
@@ -404,7 +448,7 @@ def control():
                 for fch in [L["de"][0], L["a"][0]] + ([L["paralela"][0]] if L.get("paralela") else []):
                     if fch not in todas: err.append(f"escena {k}: línea con fecha {fch} sin vela")
                 if L.get("hasta") and L["hasta"] not in fechas: err.append(f"escena {k}: «hasta» {L['hasta']} fuera del rango")
-            for m in e.get("marcas", []) + e.get("vol_marcas", []) + e.get("rsi_marcas", []) + e.get("macd_marcas", []) + [{"fecha": L[x]} for L in e.get("rsi_lineas", []) for x in ("de", "a")]:
+            for m in e.get("marcas", []) + e.get("vol_marcas", []) + e.get("rsi_marcas", []) + e.get("macd_marcas", []) + e.get("velas_marcas", []) + [{"fecha": L[x]} for L in e.get("rsi_lineas", []) for x in ("de", "a")]:
                 if m["fecha"] not in fechas: err.append(f"escena {k}: marca {m['fecha']} sin vela")
     if VJ.get("ultima_vela") and VJ["ultima_vela"] != ULT.isoformat(): err.append(f"velas.json acaba el {ULT}, video.json espera {VJ['ultima_vela']}")
     if err: sys.exit("CONTROL DE CALIDAD:\n- " + "\n- ".join(err))
