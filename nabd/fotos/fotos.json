@@ -326,5 +326,21 @@
   "licencia": "Public domain",
   "pagina": "https://commons.wikimedia.org/wiki/File:Coinbase.png",
   "y": 0.5
+ },
+ "NCLH": {
+  "archivo": "img/nclh.jpg",
+  "titulo": "File:Norwegian Pearl Cruise Ship of Norwegian Cruise Line in PortMiami Florida.jpg",
+  "autor": "EgorovaSvetlana",
+  "licencia": "CC BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Norwegian_Pearl_Cruise_Ship_of_Norwegian_Cruise_Line_in_PortMiami_Florida.jpg",
+  "y": 0.6
+ },
+ "LRCX": {
+  "archivo": "img/lrcx.jpg",
+  "titulo": "File:Gebäude von Lam Research in Fremont.jpg",
+  "autor": "Olaf2",
+  "licencia": "CC BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Geb%C3%A4ude_von_Lam_Research_in_Fremont.jpg",
+  "y": 0.5
  }
 }
