@@ -1,6 +1,18 @@
 {
- "actualizado": "2026-12-28T22:04Z",
+ "actualizado": "2026-12-28T23:44Z",
  "items": [
+  {
+   "id": "1dbeaa3a-99f5-4c84-b318-76c4624cd872",
+   "tipo": "OIR",
+   "fecha": "2026-12-28 23:18",
+   "entidad": "MERLIN PROPERTIES, SOCIMI, S.A.",
+   "nif": "A86977790",
+   "categoria": "Programas de recompra de acciones, estabilización y autocartera",
+   "titulo": "MERLIN - Operaciones de recompra de acciones propias",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b1dbeaa3a-99f5-4c84-b318-76c4624cd872%7d",
+   "ticker": "MRL",
+   "temas": []
+  },
   {
    "id": "83dca297-55c5-4b0f-800a-0a26241bb733",
    "tipo": "OIR",
