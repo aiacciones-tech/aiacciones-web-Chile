@@ -100,5 +100,14 @@
   "pagina": "https://commons.wikimedia.org/wiki/File:Exterior_of_Liverpool_department_store,_Centro,_Mexico_City.jpg",
   "y": 0.3,
   "nota": "Recorte: tienda Liverpool del Centro, CDMX"
+ },
+ "AC": {
+  "archivo": "img/ac.jpg",
+  "titulo": "File:Skyscraper in Monterrey con Coca-Cola.jpg",
+  "autor": "Matthew Rutledge",
+  "licencia": "CC BY 2.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Skyscraper_in_Monterrey_con_Coca-Cola.jpg",
+  "y": 0.4,
+  "nota": "Edificio con mural de Coca-Cola en Monterrey, sede de Arca Continental"
  }
 }

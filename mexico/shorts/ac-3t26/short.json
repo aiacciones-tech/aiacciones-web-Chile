@@ -1,0 +1,95 @@
+{
+  "empresa": "Arca Continental",
+  "periodo": "3T26",
+  "foto": "AC",
+  "out": "short.mp4",
+  "voz": "es-MX-JorgeNeural",
+  "rate": "+5%",
+  "fuente": "Fuente: reporte 3T26 de Arca Continental (30-oct-2026),\nvía Excélsior y The Rio Times.",
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "kicker": "Bolsa Mexicana · AC",
+      "big": "+30.1%",
+      "big_fs": 180,
+      "color": "verde",
+      "big_label": "ventas en Sudamérica vs. 3T25",
+      "titulo": "Arca Continental\nmira al sur…",
+      "pregunta": "¿Y en Estados Unidos?",
+      "voz": "Más 30 por ciento. Eso crecieron las ventas de Arca Continental en Sudamérica. ¿Y en Estados Unidos? Soy Mateo, presentador con IA, y te lo cuento."
+    },
+    {
+      "tipo": "cifra",
+      "n": 1,
+      "label": "Ventas netas",
+      "big": "66,613 mdp",
+      "big_fs": 150,
+      "delta": "+5.9% vs. 3T25",
+      "color": "verde",
+      "nota": "Julio a septiembre de 2026.",
+      "voz": "Uno. La embotelladora de Coca-Cola vendió 66 mil 613 millones de pesos, 5.9 por ciento más."
+    },
+    {
+      "tipo": "cifra",
+      "n": 2,
+      "label": "Volumen",
+      "big": "652.3 M",
+      "big_fs": 170,
+      "delta": "cajas unidad, +4.6%",
+      "color": "verde",
+      "nota": "Más bebidas vendidas que hace un año.",
+      "voz": "Dos. Vendió 652 millones de cajas unidad, 4.6 por ciento más."
+    },
+    {
+      "tipo": "kpis",
+      "n": 3,
+      "label": "Tres: EBITDA por región",
+      "items": [
+        ["+23%", "Sudamérica", "verde"],
+        ["+7.5%", "México", "verde"],
+        ["-3.3%", "EE. UU. (en pesos)", "rojo"]
+      ],
+      "voz": "Tres. Su flujo operativo subió 23 por ciento en Sudamérica y 7.5 en México, pero bajó 3.3 por ciento en Estados Unidos, medido en pesos."
+    },
+    {
+      "tipo": "cifra",
+      "n": 4,
+      "label": "EBITDA consolidado",
+      "big": "13,625 mdp",
+      "big_fs": 150,
+      "delta": "+6.2% vs. 3T25",
+      "color": "verde",
+      "nota": "Margen EBITDA: 20.5%.",
+      "voz": "Cuatro. En total, su flujo operativo fue de 13 mil 625 millones de pesos, 6.2 por ciento más."
+    },
+    {
+      "tipo": "fin",
+      "nombre": "Arca Continental · 3T26",
+      "titular": "Sudamérica empuja;\nEE. UU. frena.",
+      "cta": "Suscríbete: más acciones BMV",
+      "voz": "Son datos, no recomendación. AI Acciones México no tiene posiciones en las empresas analizadas. Suscríbete para ver más acciones de la Bolsa Mexicana."
+    }
+  ],
+  "youtube": {
+    "privacy": "public",
+    "title": "Arca Continental: ventas +30% en Sudamérica | 3T26 #Shorts",
+    "description": "Arca Continental (AC), embotelladora de Coca-Cola, en el tercer trimestre de 2026, en 4 cifras:\n• Ventas netas: 66,613 millones de pesos (+5.9%).\n• Volumen: 652.3 millones de cajas unidad (+4.6%).\n• EBITDA por región: Sudamérica +23.3%, México +7.5%, Estados Unidos -3.3% (en pesos).\n• EBITDA consolidado: 13,625 millones de pesos (+6.2%), margen de 20.5%.\nVentas por región: Sudamérica +30.1%, México +3.7%, Estados Unidos -0.8% (en pesos).\n\nFuente: reporte del 3T26 de Arca Continental (30 de octubre de 2026), vía Excélsior y The Rio Times.\n\nFoto: edificio con mural de Coca-Cola en Monterrey, ciudad sede de Arca Continental. «Skyscraper in Monterrey con Coca-Cola.jpg», Matthew Rutledge, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Skyscraper_in_Monterrey_con_Coca-Cola.jpg (recortada y oscurecida).\n\nHerramientas que usamos para seguir la Bolsa (enlace de afiliado: si te suscribes, el canal puede recibir una comisión sin costo extra para ti): https://aiacciones.es/mexico/?utm_source=youtube&utm_medium=descripcion&utm_campaign=herramientas\n\nPresenta Mateo, el presentador virtual de AI Acciones México: es una inteligencia artificial; su voz es sintética y el análisis se revisa con las fuentes oficiales.\n\nSon datos, no recomendación. AI Acciones México no tiene posiciones en las empresas analizadas. Invertir conlleva riesgo.\n\n#ArcaContinental #AC #CocaCola #BolsaMexicana #BMV #Shorts",
+    "tags": ["Arca Continental", "AC", "Coca-Cola", "embotelladora", "resultados 3T26", "Bolsa Mexicana de Valores", "BMV", "AI Acciones México"]
+  },
+  "redes": {
+    "facebook": "Arca Continental vendió 30.1% más en Sudamérica en el 3T26… ¿y en Estados Unidos? 🥤\n\n• Ventas: 66,613 mdp (+5.9%)\n• Volumen: 652.3 M cajas (+4.6%)\n• EBITDA: Sudamérica +23.3%, México +7.5%, EE. UU. -3.3% (en pesos)\n• EBITDA total: 13,625 mdp (+6.2%)\n\nMás acciones de la Bolsa Mexicana en YouTube 👉 https://www.youtube.com/@aiaccionesmexico\n\nPresenta Mateo, presentador virtual con IA (voz sintética). Son datos, no recomendación.\nFoto: Matthew Rutledge, CC BY 2.0 (Wikimedia Commons).\n\n#ArcaContinental #CocaCola #BolsaMexicana #BMV",
+    "instagram": "Arca Continental vendió 30.1% más en Sudamérica en el 3T26… ¿y en Estados Unidos? 🥤\n\n• Ventas: 66,613 mdp (+5.9%)\n• Volumen: 652.3 M cajas (+4.6%)\n• EBITDA: Sudamérica +23.3%, México +7.5%, EE. UU. -3.3% (en pesos)\n• EBITDA total: 13,625 mdp (+6.2%)\n\nMás acciones de la Bolsa Mexicana en YouTube: @aiaccionesmexico (enlace en el perfil)\n\nPresenta Mateo, presentador virtual con IA (voz sintética). Son datos, no recomendación.\nFoto: Matthew Rutledge, CC BY 2.0 (Wikimedia Commons).\n\n#ArcaContinental #CocaCola #AC #BolsaMexicana #BMV",
+    "threads": "Arca Continental vendió 30.1% más en Sudamérica en el 3T26… ¿y en EE. UU.? 🥤\n\n• Ventas: 66,613 mdp (+5.9%)\n• Volumen: 652.3 M cajas (+4.6%)\n• EBITDA: Sudamérica +23.3%, México +7.5%, EE. UU. -3.3%\n\nMás acciones de la BMV en YouTube: @aiaccionesmexico\n\nPresenta Mateo, presentador con IA (voz sintética). Son datos, no recomendación. Foto: Matthew Rutledge, CC BY 2.0."
+  },
+  "verificacion": {
+    "fuentes": [
+      "https://www.excelsior.com.mx/finanzas/arca-continental-crece-mexico-y-sudamerica",
+      "https://www.riotimesonline.com/mexico-arca-continental-third-quarter-results/",
+      "https://www.liderempresarial.com/arca-continental-vende-mas-en-2026-que-revelan-sus-resultados-financieros/"
+    ],
+    "fuera": [
+      "Utilidad neta 5,054 mdp: en Rio Times y Líder Empresarial, pero su variación (-4.8%) solo en Rio Times",
+      "Ventas EE. UU. +6.5% en dólares: solo Rio Times"
+    ]
+  }
+}
