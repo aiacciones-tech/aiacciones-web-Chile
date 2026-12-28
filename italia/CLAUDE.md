@@ -51,7 +51,7 @@ la gente veía 16 s de media (un tercio del Short) y casi todo llega del feed de
   las cifras verificadas, p. ej. «Sei miliardi di utile in nove mesi per Enel, ma in Italia i margini scendono.» Nada de preguntas
   genéricas («Da dove arriva?») ni presentación de Luca al inicio. En pantalla, `pregunta` = ese contraste en ≤ 6 palabras.
 - 3 cifras (no 4), voz de cada escena ≤ 6 s (12-15 palabras), sin repetir el gancho. Total 35-45 s.
-- Cierre (voz ≤ 8 s): «Sono Luca, presentatore con IA di AI Azioni Italia. Sono dati, non una raccomandazione. Iscriviti per la
+- Cierre (voz ≤ 10 s, es la frase fija): «Sono Luca, presentatore con IA di AI Azioni Italia. Sono dati, non una raccomandazione. Iscriviti per la
   prossima azione.» La IA queda dicha en voz (cierre), en el rótulo de pantalla desde el segundo 0, en la descripción y con la marca de
   contenido sintético. «Non ha posizioni nelle società analizzate» queda en pantalla y en la descripción.
 - Sin clickbait: el contraste tiene que ser verdad con las cifras de dos fuentes; nunca «da comprare», «occasione», «sottovalutata».
