@@ -56,9 +56,12 @@ h2{font-size:clamp(24px,3.5vw,30px);line-height:1.25;margin:0}h3{font-size:19px;
 .practica h3{margin-top:0}
 .btn{display:inline-block;padding:13px 26px;background:var(--green);color:#fff;border-radius:10px;text-decoration:none;font-weight:700;margin-top:10px;box-shadow:0 6px 16px rgba(11,93,59,.25)}
 .btn:hover{color:#fff;background:var(--green2)}
+.ava-boton{text-align:center}
 .ava .btn{background:#1d2b4f;box-shadow:0 6px 16px rgba(29,43,79,.25)}.ava .btn:hover{background:#121c36}
 .ava-banners{display:grid;gap:14px;justify-items:center;margin:18px 0}.ava-banners img{display:block;border-radius:12px;box-shadow:0 8px 24px rgba(0,0,0,.18)}
-.ava-video{max-width:560px;margin:18px auto;aspect-ratio:16/9;border-radius:12px;overflow:hidden;background:#000;box-shadow:0 8px 24px rgba(0,0,0,.18)}.ava-video iframe{width:100%;height:100%;border:0;display:block}
+.ava-texto{text-align:center;max-width:620px;margin:26px auto 0}.ava-texto h3{margin:0 0 6px}.ava-texto p{margin:0;color:var(--muted)}
+.ava-video{width:400px;height:225px;margin:16px auto 18px;border-radius:12px;overflow:hidden;background:#000;box-shadow:0 8px 24px rgba(0,0,0,.18)}.ava-video iframe{width:400px;height:225px;border:0;display:block}
+@media(max-width:480px){.ava-video{zoom:.75}}
 .riesgo{margin:16px 0;padding:14px 18px;border:2px solid var(--warn);border-radius:12px;background:#fdf6e7;color:#5a3d0a;font-weight:700;font-size:16px}
 .pdf{display:inline-flex;align-items:center;gap:8px;font-weight:600}
 .avisos{padding:22px 26px;background:#e9eeeb;border-radius:16px;font-size:14px;color:var(--muted)}
@@ -193,8 +196,8 @@ def portada(c):
 <div class="tool-head"><h2>AvaTrade</h2><span class="tag ad">{e(t['ava_tag'])}</span></div>
 <p class="riesgo">{t['ava_riesgo']}</p>
 {imgs}
-{f'<div class="ava-video"><iframe src="{e(a["video"])}" title="{e(t["ava_video_t"])}" loading="lazy" frameborder="0" scrolling="no" allow="autoplay; fullscreen"></iframe></div>' if a.get("video") else ''}
-<p>{boton}</p>
+{f'<div class="ava-texto"><h3>{e(t["ava_video_h"])}</h3><p>{t["ava_video_p"]}</p></div><div class="ava-video"><iframe src="{e(a["video"])}" title="{e(t["ava_video_t"])}" width="400" height="225" loading="lazy" frameborder="0" scrolling="no" allow="autoplay; fullscreen"></iframe></div>' if a.get("video") else ''}
+<p class="ava-boton">{boton}</p>
 {f'<p class="riesgo">{t["ava_riesgo"]}</p>' if imgs else ''}
 <p>{t['ava_intro']}</p>
 <ul>{li(t['ava_lista'])}</ul>
