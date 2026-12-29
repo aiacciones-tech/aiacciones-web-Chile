@@ -16,7 +16,7 @@
   "600": "tradingview-600x500.jpg"
  },
  "avatrade": {
-  "nota": "Banners oficiales de AvaPartner que pasó Daniel el 29-dic-2026 (affid 241033, affsub1=QATAR). Las imágenes remotas de tracking.avapartner.com no cargan (Cloudflare): hay que bajarlas de avapartner.com a assets/ y poner su nombre en \"archivo\". Sin archivo solo sale el botón de texto.",
+  "nota": "Banners oficiales de AvaPartner que pasó Daniel el 29-dic-2026 (affid 241033, affsub1=QATAR). Las imágenes remotas de tracking.avapartner.com no cargan (Cloudflare): hay que bajarlas de avapartner.com a assets/ y poner su nombre en \"archivo\". Sin archivo solo sale el botón de texto. 29-dic: Daniel mandó capturas (~360 px) sin decir el id; asignadas a 38037/38038 a ojo. Cambiar por los originales cuando lleguen.",
   "riesgo_pdf": "https://origin.avatrades.net/legal-docs/intl/risk-disclosure/ar.pdf",
   "enlace": "https://tracking.avapartner.com/imp/click/?affid=241033&bannerid=38037&adTheme=853&affsub1=QATAR&campaign=248923&campaignName=Default%20Campaign&tag=241033",
   "banners": [
@@ -24,13 +24,13 @@
     "id": 38037,
     "click": "https://tracking.avapartner.com/imp/click/?affid=241033&bannerid=38037&adTheme=853&affsub1=QATAR&campaign=248923&campaignName=Default%20Campaign&tag=241033",
     "img": "https://tracking.avapartner.com/imp/?affid=241033&bannerid=38037&adTheme=853&affsub1=QATAR&campaign=248923&campaignName=Default%20Campaign&tag=241033",
-    "archivo": ""
+    "archivo": "avatrade-indices-cuadrado-qatar.jpg"
    },
    {
     "id": 38038,
     "click": "https://tracking.avapartner.com/imp/click/?affid=241033&bannerid=38038&adTheme=853&affsub1=QATAR&campaign=248923&campaignName=Default%20Campaign&tag=241033",
     "img": "https://tracking.avapartner.com/imp/?affid=241033&bannerid=38038&adTheme=853&affsub1=QATAR&campaign=248923&campaignName=Default%20Campaign&tag=241033",
-    "archivo": ""
+    "archivo": "avatrade-indices-vertical-qatar.jpg"
    },
    {
     "id": 38059,
