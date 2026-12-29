@@ -1,0 +1,75 @@
+{
+ "cabecera": "Aktie des Tages · 28. Dezember 2026",
+ "out": "short-2-bolsa-2026-12-28-GE.mp4",
+ "fuente": "Quellen: TradingView, Vista Partners\n(28. Dezember 2026).",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "kicker": "Aktie des Tages · Wall Street",
+   "fecha": "Mo., 28. Dezember 2026",
+   "indices": [
+    [
+     "Dollar Tree",
+     "+4,26 %",
+     "153,58 $",
+     "teal"
+    ]
+   ],
+   "pregunta": "Bester Wert im S&P 500",
+   "foto": "DLTR",
+   "voz": "Dollar Tree plus 4,3 Prozent an einem Tag."
+  },
+  {
+   "tipo": "cifra",
+   "n": 1,
+   "label": "Platz im S&P 500",
+   "big": "Nr. 1",
+   "delta": "laut Vista Partners",
+   "color": "gold",
+   "nota": "An einem Tag mit leichtem Minus im Index.",
+   "voz": "Eins. Laut Vista Partners war Dollar Tree der beste Wert im S&P 500."
+  },
+  {
+   "tipo": "kpis",
+   "n": 2,
+   "label": "Defensive Werte",
+   "items": [
+    [
+     "+4,26 %",
+     "Dollar Tree",
+     "teal"
+    ],
+    [
+     "+3,52 %",
+     "Dollar General",
+     "teal"
+    ],
+    [
+     "+3,15 %",
+     "Hershey",
+     "teal"
+    ]
+   ],
+   "nota": "Quelle: TradingView.",
+   "voz": "Zwei. Auch Dollar General und Hershey stiegen um mehr als drei Prozent."
+  },
+  {
+   "tipo": "cifra",
+   "n": 3,
+   "label": "Seit Jahresbeginn",
+   "big": "+25 %",
+   "delta": "Dollar Tree (TradingView)",
+   "color": "teal",
+   "nota": "Das sind Daten, keine Kauf- oder Verkaufssignale.",
+   "voz": "Drei. Seit Jahresbeginn liegt Dollar Tree rund 25 Prozent im Plus."
+  },
+  {
+   "tipo": "fin",
+   "nombre": "Wall Street auf Deutsch",
+   "titular": "Jeden Morgen:\nDer Tagesbericht",
+   "cta": "Das ganze Video auf dem Kanal",
+   "pregunta": "Kaufen Sie bei\nDiscountern ein?",
+   "voz": "Kaufen Sie bei Discountern ein? Schreiben Sie es in die Kommentare. Das ganze Video finden Sie auf unserem Kanal. Keine Anlageberatung."
+  }
+ ]
+}
