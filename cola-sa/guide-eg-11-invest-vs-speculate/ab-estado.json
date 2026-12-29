@@ -1,0 +1,25 @@
+{
+ "slug": "guide-eg-11-invest-vs-speculate",
+ "videoId": "1954QuGx4lM",
+ "que": "ambos",
+ "variantes": {
+  "A": {
+   "estilo": "guia",
+   "titulo": "الفرق بين الاستثمار والمضاربة في السوق السعودية بأرقام مؤشر تاسي"
+  },
+  "B": {
+   "estilo": "gancho",
+   "titulo": "يوم واحد في تاسي = رمي عملة؟ الفرق بين الاستثمار والمضاربة بالأرقام"
+  }
+ },
+ "orden": "BA",
+ "inicio": "2026-12-29",
+ "mostrada": "A",
+ "cambios": [
+  {
+   "variante": "A",
+   "utc": "2026-12-29T09:59:47+00:00"
+  }
+ ],
+ "dias": []
+}
