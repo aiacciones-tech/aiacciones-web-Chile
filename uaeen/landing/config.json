@@ -9,6 +9,14 @@
  "ga_id": "",
  "tradingview": "https://www.tradingview.com/?aff_id=1176842",
  "stockanalysis": null,
+ "avatrade": {
+  "nota": "AvaTrade para el canal inglés de EAU (Daniel, 29-dic-2026). Faltan enlace, imagen y video PROPIOS de este canal: no copiar los de saudi/ ni los de eau/. Mientras falten, landing.py se niega a armar la web (salvo VISTA_PREVIA=1). riesgo_pdf: declaración de riesgos en inglés de Ava Trade Middle East Limited, pedirla a AvaPartner. ava_riesgo: texto de la guía de AvaPartner (3.2 y 6.1), genérico; confirmar con AvaPartner el de la entidad de EAU.",
+  "enlace": null,
+  "imagen": null,
+  "imagen_lado": 300,
+  "video": null,
+  "riesgo_pdf": null
+ },
  "banners": {
   "728": "tradingview-728x90.jpg",
   "1456": "tradingview-1456x180.jpg",
@@ -24,11 +32,11 @@
  },
  "textos": {
   "titulo": "Tools we use",
-  "descripcion": "The tools UAE Stocks & Dividends uses to follow UAE stocks and dividends, such as TradingView, with advertising and risk disclosures.",
+  "descripcion": "The tools UAE Stocks & Dividends uses to follow UAE stocks and dividends, such as TradingView, and advertising from AvaTrade, with risk disclosures.",
   "eyebrow": "UAE Stocks & Dividends",
   "h1": "Tools to follow UAE stocks",
   "lede": "The tools we use to prepare the UAE Stocks &amp; Dividends videos on YouTube, which you can use to follow the Dubai Financial Market (DFM) and the Abu Dhabi Securities Exchange (ADX) and practise what we explain.",
-  "publi": "<b>Advertising.</b> This page contains affiliate links. If you buy a paid plan through them, we may receive a commission at no extra cost to you. We only include tools we use, and the commission does not change our analysis.",
+  "publi": "<b>Advertising.</b> This page contains affiliate links. If you buy a paid plan or open an account through them, we may receive a commission at no extra cost to you. The commission does not change our analysis, and nothing on this page is a recommendation to invest or trade.",
   "banner_alt": "TradingView: the fastest way to follow markets. Launch chart",
   "tv_intro": "TradingView is a charting and market data platform that works in the browser and on your phone. We use it for prices, charts and some of the multi-year financial data shown in our videos on UAE stocks, always with the date of each figure.",
   "que_puedes_h": "What you can do with it",
@@ -44,7 +52,7 @@
   "tv_practica": "Open the daily chart of <span class=\"ltr\">DFM:EMAAR</span>, add the 200-day moving average and the 14-day RSI, and compare what you see with our videos. The goal is to understand the chart, not to look for buy or sell signals.",
   "tv_boton": "Open TradingView",
   "avisos": [
-   "Advertising: the links on this page are affiliate links. TradingView has not reviewed or sponsored our videos or analysis.",
+   "Advertising: the links on this page are affiliate links. Neither TradingView nor AvaTrade has reviewed or sponsored our videos or analysis, and we do not speak on their behalf.",
    "Information and education only. This is not investment advice or a personal recommendation. Before investing, consult a firm licensed by the regulator in your country.",
    "TradingView is a charting and data tool. If you connect a broker through it to trade, first check that the broker is licensed in your country.",
    "Investing in shares carries the risk of loss, including all of your capital. Leveraged products such as CFDs are complex and carry a high risk of losing money rapidly. Past performance does not guarantee future results, and technical analysis does not predict price movements.",
@@ -67,7 +75,7 @@
    "l_nif": "Tax ID",
    "l_domicilio": "Address",
    "l_correo": "Email",
-   "html": "<h2>Website owner</h2>\n{titular}\n<p>This page is part of the AIAcciones project and belongs to the UAE Stocks &amp; Dividends YouTube channel.</p>\n<h2>Nature of the content</h2><p>Information and education based on public information. It is not investment advice, an offer to buy or sell securities, or a personal recommendation, and it does not take into account your situation, objectives or risk tolerance.</p>\n<h2>Advertising and affiliate links</h2><p>The tools page contains affiliate links (TradingView), marked as advertising. If you buy a paid plan through them, we may receive a commission at no extra cost to you. The commission does not influence our analysis.</p>\n<h2>Conflicts of interest</h2><p>The project and its authors hold no positions in the companies covered and receive no payment from them.</p>\n<h2>Risks</h2><p>Investing in shares carries the risk of loss, including all of your capital. Past performance does not guarantee future results. Data may contain errors; check them with the original sources.</p>\n<h2>Production</h2><p>Video scripts, charts and narration (synthetic voice) are produced with artificial intelligence tools and checked against the sources cited.</p>"
+   "html": "<h2>Website owner</h2>\n{titular}\n<p>This page is part of the AIAcciones project and belongs to the UAE Stocks &amp; Dividends YouTube channel.</p>\n<h2>Nature of the content</h2><p>Information and education based on public information. It is not investment advice, an offer to buy or sell securities, or a personal recommendation, and it does not take into account your situation, objectives or risk tolerance.</p>\n<h2>Advertising and affiliate links</h2><p>The tools page contains affiliate links (TradingView and AvaTrade), marked as advertising. If you buy a paid plan or open an account through them, we may receive a commission at no extra cost to you. The commission does not influence our analysis. We are an independent affiliate, not an agent or representative of these companies, and we do not mention AvaTrade in our analysis videos.</p>\n<h2>AvaTrade and CFDs</h2><p>AvaTrade's company in the UAE is Ava Trade Middle East Limited, listed in the public register of the Financial Services Regulatory Authority (FSRA) of Abu Dhabi Global Market (ADGM) under number 190018. ADGM is a financial free zone with its own regulator, separate from the federal Capital Market Authority (CMA). Before opening an account, check the register and make sure your contract names that company. The licence does not mean that any regulator has reviewed or approved this advertisement. We are an independent affiliate, not a broker or an agent of AvaTrade, and we hold no licence from the FSRA or the CMA.</p><p>Forex/CFD, Spread-betting &amp; FX Options trading involves substantial risk of loss and is not suitable for all investors. AvaTrade services and products are only available to individuals who are at least 18 years old.</p>\n<h2>Conflicts of interest</h2><p>The project and its authors hold no positions in the companies covered and receive no payment from them.</p>\n<h2>Risks</h2><p>Investing in shares carries the risk of loss, including all of your capital. Past performance does not guarantee future results. Data may contain errors; check them with the original sources.</p>\n<h2>Production</h2><p>Video scripts, charts and narration (synthetic voice) are produced with artificial intelligence tools and checked against the sources cited.</p>"
   },
   "privacidad": {
    "eyebrow": "Legal information",
@@ -77,7 +85,24 @@
    "l_nif": "Tax ID",
    "l_domicilio": "Address",
    "l_correo": "Email",
-   "html": "<h2>Data controller</h2>\n{titular}\n<h2>What data we collect</h2><p>This page has no user accounts or forms, and sets no cookies or analytics tools. The hosting server may keep technical access logs (such as IP addresses) for security, for the period set by the hosting provider.</p>\n<h2 id=\"afiliados\">Affiliate links</h2><p>The TradingView links carry our referral code in the address so the platform knows you came from us. When you click them you go to the provider's website, which applies its own privacy and cookie policy.</p>\n<h2>YouTube</h2><p>Links to YouTube are plain links; we do not embed videos. When you open a video you go to YouTube, which applies its own privacy policy.</p>\n<h2>Your rights</h2><p>If you have any question about your data, write to the email address above.</p>"
-  }
+   "html": "<h2>Data controller</h2>\n{titular}\n<h2>What data we collect</h2><p>This page has no user accounts or forms, and we set no cookies or analytics tools of our own. The hosting server may keep technical access logs (such as IP addresses) for security, for the period set by the hosting provider.</p>\n<h2 id=\"afiliados\">Affiliate links</h2><p>The TradingView and AvaTrade links carry our referral code in the address so the provider knows you came from us. When you click them you go to the provider's website, which applies its own privacy and cookie policy.</p>\n<h2>AvaTrade advertising</h2><p>The AvaTrade banner image is hosted on our own website. The AvaTrade advertising video is loaded from the servers of its affiliate programme, AvaPartner (tracking.avapartner.com). When it loads, AvaPartner receives technical data such as your IP address and browser, records that the ad was shown, and may set its own cookies under its own policy. Clicks on the banner and the button also go through that address.</p>\n<h2>YouTube</h2><p>Links to YouTube are plain links; we do not embed YouTube videos. When you open a video you go to YouTube, which applies its own privacy policy.</p>\n<h2>Your rights</h2><p>If you have any question about your data, write to the email address above.</p>"
+  },
+  "tag_tool": "A tool we use",
+  "ava_tag": "Advertisement",
+  "ava_alt": "AvaTrade advertisement",
+  "ava_boton": "Visit AvaTrade",
+  "ava_riesgo": "Forex/CFD, Spread-betting &amp; FX Options trading involves substantial risk of loss and is not suitable for all investors. AvaTrade services and products are only available to individuals who are at least 18 years old.",
+  "ava_video_t": "Advertising video by AvaTrade",
+  "ava_video_h": "Watch: How the AvaTrade platform works",
+  "ava_video_p": "This is an advertisement produced by AvaTrade, not our own analysis.",
+  "ava_intro": "AvaTrade is a broker that offers contracts for difference (CFDs) on currencies, shares, commodities and indices. This is paid affiliate advertising: we do not use AvaTrade to prepare our videos or as a source for their data.",
+  "ava_lista": [
+   "When you trade CFDs you do not buy or own the underlying asset (the share, currency or commodity). You trade on the change in its price.",
+   "CFDs are complex, leveraged products. Leverage magnifies losses as well as gains, and you can lose all the money you deposit quickly.",
+   "They are only for people aged 18 or over who understand how they work.",
+   "Do not trade with money you cannot afford to lose, and seek independent advice if you are unsure."
+  ],
+  "ava_entidad": "<b>Company and licence in the UAE:</b> AvaTrade's company in the UAE is Ava Trade Middle East Limited, listed in the public register of the Financial Services Regulatory Authority (FSRA) of Abu Dhabi Global Market (ADGM) under number 190018. ADGM is a financial free zone with its own regulator, separate from the federal Capital Market Authority (CMA). Before opening an account, check the register and make sure your contract names that company. The licence does not mean that any regulator has reviewed or approved this advertisement. We are an independent affiliate, not a broker or an agent of AvaTrade, and we hold no licence from the FSRA or the CMA.",
+  "ava_pdf": "Read AvaTrade's risk disclosure statement (PDF)"
  }
 }

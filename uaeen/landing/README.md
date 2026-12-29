@@ -1,6 +1,6 @@
 # Landing de herramientas de UAE Stocks & Dividends — https://aiacciones.es/uaedividends/
 
-Página de conversión del canal (enlaces de afiliado de TradingView), con su aviso legal y su página de privacidad,
+Página de conversión del canal (enlaces de afiliado de TradingView y anuncio de AvaTrade), con su aviso legal y su página de privacidad,
 en el idioma del canal. Daniel, 11-dic-2026. Es **solo de este canal**: no depende de aiacciones.es ni de las landings de los otros canales.
 
 | Pieza | Dónde |
@@ -16,7 +16,13 @@ en el idioma del canal. Daniel, 11-dic-2026. Es **solo de este canal**: no depen
 2. Fusiona en `main`: el workflow `landing-UAEEN.yml` la publica solo. No toques `espana/` ni las carpetas `landing/` de otros canales.
 
 ## Reglas
-- Solo enlaces de afiliado de **TradingView** (`aff_id=1176842`) y **Stock Analysis** (`ref=danielES`), con `rel="sponsored"` y el aviso de publicidad.
+- Solo enlaces de afiliado de **TradingView** (`aff_id=1176842`), **Stock Analysis** (`ref=danielES`) y **AvaTrade** (enlace de AvaPartner propio de este canal; Daniel, 29-dic-2026), con `rel="sponsored"` y el aviso de publicidad.
+- AvaTrade (bróker de CFD): arriba, marcado «Advertisement»; aviso de riesgo y +18 encima y debajo. Solo el banner cuadrado (en `assets/`) y un botón,
+  con el mismo enlace; vídeo a 400×225, más pequeño en móvil. **No se menciona en los vídeos de análisis.** No copiar enlace, vídeo ni datos legales de `saudi/` ni de `eau/`.
+- **Antes de publicar AvaTrade:** AvaPartner debe confirmar por escrito que un afiliado sin licencia puede captar clientes de EAU. Riesgos: ley federal 33/2025
+  (promoción sin licencia de la CMA, también desde fuera de EAU) y COBS de ADGM (referidos de minoristas pagados a personas no reguladas).
+- Si falta `avatrade.enlace`, `imagen` o `video`, `landing.py` falla a propósito y no se publica. Vista previa: `VISTA_PREVIA=1 python3 uaeen/landing/landing.py`.
+- La URL de `styles.css` lleva `?v=<hash>`: el navegador baja los estilos nuevos en cada cambio.
 - Nunca tono de recomendación de inversión, ni descuentos, ni «la mejor plataforma». Mantén los avisos de riesgo.
 - Sin Analytics: la página no pone cookies. Si algún día se rellena `ga_id` en config.json, sale un aviso de cookies,
   pero **antes** hay que reescribir la sección de datos de `textos.privacidad.html` para contar Google Analytics.
