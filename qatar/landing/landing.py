@@ -7,7 +7,7 @@ otra carpeta, otra rama publicada (landing-<slug>-publicada), otro workflow y ot
 
 Uso:  python3 <canal>/landing/landing.py      -> arma <canal>/landing/web/ (se commitea; el workflow lo publica)
 Para cambiar textos o enlaces: editar config.json y volver a correrlo. Sin dependencias (solo la biblioteca estándar).
-Reglas: solo enlaces de afiliado de TradingView y Stock Analysis; nunca tono de recomendación de inversión.
+Reglas: solo enlaces de afiliado de TradingView y Stock Analysis (en Qatar también AvaTrade, Daniel 29-dic-2026, con su aviso de riesgo); nunca tono de recomendación de inversión.
 """
 import html
 import json
@@ -40,6 +40,8 @@ h2{font-size:24px;margin:0 0 10px}h3{font-size:18px;margin:22px 0 6px}
 .tool{padding:22px;background:var(--surface);border:1px solid var(--line);border-radius:10px}
 .tool ul,.avisos ul,.prose ul{padding-inline-start:20px;margin:8px 0}
 .banner{margin:14px 0 18px}.banner img{display:block;border:1px solid var(--line);border-radius:6px}
+.banners-av{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-start;margin:14px 0 18px}.banners-av img{display:block;max-width:100%;height:auto}
+.riesgo{margin:12px 0;padding:12px 16px;border:1px solid #8a5a1a;background:rgba(230,150,40,.08);border-radius:6px;font-size:14px}
 .btn{display:inline-block;padding:11px 20px;background:var(--accent);color:#fff;border-radius:6px;text-decoration:none;font-weight:600}
 .btn:hover{color:#fff;filter:brightness(1.1)}
 .avisos{padding:18px 20px;border:1px dashed var(--line);border-radius:6px;font-size:14px;color:var(--muted)}
@@ -146,6 +148,19 @@ def portada(c):
 {f"<h3>{e(t['tv_practica_h'])}</h3><p>{t['tv_practica']}</p>" if t.get('tv_practica') else ''}
 <p>{afiliado(c['tradingview'], 'tradingview', 'boton', e(t['tv_boton']), 'btn')}</p>
 </section>"""
+    av = ""
+    if c.get("avatrade"):
+        A = c["avatrade"]
+        imgs = "".join(afiliado(x["click"], "avatrade", "banner", f'<img src="{e(x["img"])}" alt="{e(t["av_banner_alt"])}" loading="lazy">')
+                       for x in A["banners"])
+        av = f"""<section class="tool">
+<h2>AvaTrade</h2>
+<p class="riesgo">{t['av_riesgo']}</p>
+<div class="banners-av">{imgs}</div>
+<p>{t['av_intro']}</p>
+<p>{t['av_regulacion']}</p>
+<p>{afiliado(A['enlace'], 'avatrade', 'boton', e(t['av_boton']), 'btn')}</p>
+</section>"""
     sa = ""
     if c.get("stockanalysis"):
         sa = f"""<section class="tool">
@@ -162,6 +177,7 @@ def portada(c):
 </section>
 <p class="publi">{t['publi']}</p>
 {tv}
+{av}
 {sa}
 <section class="avisos"><ul>{li(t['avisos'])}</ul></section>"""
     return pagina(c, "", t["titulo"], t["descripcion"], cuerpo)
