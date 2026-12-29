@@ -167,7 +167,7 @@ def portada(c):
                                 f'<img src="assets/{e(b["archivo"])}" alt="{e(t["ava_alt"])}" loading="lazy">')
                        for b in a["banners"] if b.get("archivo"))
         imgs = f'<div class="ava-banners">{imgs}</div>' if imgs else ""
-        boton = afiliado(a["banners"][0]["click"], "avatrade", "boton", e(t["ava_boton"]), "btn")
+        boton = afiliado(a.get("enlace") or a["banners"][0]["click"], "avatrade", "boton", e(t["ava_boton"]), "btn")
         # Guía de AvaPartner (3.2, 3.6, 3.7): aviso de riesgo siempre junto a los banners, visible y en negrita.
         ava = f"""<section class="tool">
 <h2>{e(t['ava_h'])}</h2>
