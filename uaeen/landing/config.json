@@ -10,11 +10,11 @@
  "tradingview": "https://www.tradingview.com/?aff_id=1176842",
  "stockanalysis": null,
  "avatrade": {
-  "nota": "AvaTrade para el canal inglés de EAU (Daniel, 29-dic-2026). Faltan enlace, imagen y video PROPIOS de este canal: no copiar los de saudi/ ni los de eau/. Mientras falten, landing.py se niega a armar la web (salvo VISTA_PREVIA=1). riesgo_pdf: declaración de riesgos en inglés de Ava Trade Middle East Limited, pedirla a AvaPartner. ava_riesgo: texto de la guía de AvaPartner (3.2 y 6.1), genérico; confirmar con AvaPartner el de la entidad de EAU.",
+  "nota": "AvaTrade para el canal inglés de EAU (Daniel, 29-dic-2026). El video (36986) es el propio de este canal. Faltan enlace e imagen propios: no copiar los de saudi/ ni los de eau/. Mientras falten, landing.py se niega a armar la web (salvo VISTA_PREVIA=1). riesgo_pdf: declaración de riesgos en inglés de Ava Trade Middle East Limited, pedirla a AvaPartner. ava_riesgo: texto de la guía de AvaPartner (3.2 y 6.1), genérico; confirmar con AvaPartner el de la entidad de EAU.",
   "enlace": null,
   "imagen": null,
   "imagen_lado": 300,
-  "video": null,
+  "video": "https://tracking.avapartner.com/impression/?affid=241033&videoId=36986&adTheme=827&controls=true&muted=true&autoplay=false&affsub1=UAEENGLISH&campaign=248923&campaignName=Default%20Campaign&tag=241033",
   "riesgo_pdf": null
  },
  "banners": {
