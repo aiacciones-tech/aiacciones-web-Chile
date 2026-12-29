@@ -60,7 +60,7 @@ h2{font-size:clamp(24px,3.5vw,30px);line-height:1.25;margin:0}h3{font-size:19px;
 .btn:hover{color:#fff;background:var(--teal2)}
 .ava-boton{text-align:center}
 .ava .btn{background:var(--navy);box-shadow:0 6px 16px rgba(15,35,71,.25)}.ava .btn:hover{background:var(--navy2)}
-.ava-banners{display:grid;gap:14px;justify-items:center;margin:18px 0}.ava-banners img{display:block;border-radius:12px;box-shadow:0 8px 24px rgba(0,0,0,.18)}
+.ava-banners{display:grid;gap:14px;justify-items:center;margin:18px 0}.ava-banners img{display:block;height:auto;max-width:100%;border-radius:12px;box-shadow:0 8px 24px rgba(0,0,0,.18)}
 .ava-texto{text-align:center;max-width:620px;margin:26px auto 0}.ava-texto h3{margin:0 0 6px}.ava-texto p{margin:0;color:var(--muted)}
 .ava-video{width:400px;height:225px;margin:16px auto 18px;border-radius:12px;overflow:hidden;background:#000;box-shadow:0 8px 24px rgba(0,0,0,.18)}.ava-video iframe{width:400px;height:225px;border:0;display:block}
 @media(max-width:480px){.ava-video{zoom:.75}.ava-banners img{width:260px;height:auto}}
