@@ -1,6 +1,6 @@
 # Landing de herramientas de Bahrain AI Stocks — https://aiacciones.es/bahrain/
 
-Página de conversión del canal (diseño azul marino y rojo desde el 29-dic-2026; la sección AvaTrade solo sale si config.json trae la clave `avatrade`, como en qatar/landing/) (enlaces de afiliado de TradingView), con su aviso legal y su página de privacidad,
+Página de conversión del canal (diseño azul marino y rojo desde el 29-dic-2026; sección AvaTrade desde el mismo día con el vídeo oficial de AvaPartner, `affsub1=BAHAREIN`, que solo se carga al pulsar play para no poner cookies de terceros; más banners o enlace de clic van en `avatrade` de config.json) (enlaces de afiliado de TradingView), con su aviso legal y su página de privacidad,
 en el idioma del canal. Daniel, 11-dic-2026. Es **solo de este canal**: no depende de aiacciones.es ni de las landings de los otros canales.
 
 | Pieza | Dónde |
@@ -16,7 +16,7 @@ en el idioma del canal. Daniel, 11-dic-2026. Es **solo de este canal**: no depen
 2. Fusiona en `main`: el workflow `landing-bahrain.yml` la publica solo. No toques `espana/` ni las carpetas `landing/` de otros canales.
 
 ## Reglas
-- Solo enlaces de afiliado de **TradingView** (`aff_id=1176842`) y **Stock Analysis** (`ref=danielES`), con `rel="sponsored"` y el aviso de publicidad.
+- Solo enlaces de afiliado de **AvaTrade** (affid 241033, siempre con su aviso de riesgo CFD), **TradingView** (`aff_id=1176842`) y **Stock Analysis** (`ref=danielES`), con `rel="sponsored"` y el aviso de publicidad.
 - Nunca tono de recomendación de inversión, ni descuentos, ni «la mejor plataforma». Mantén los avisos de riesgo.
 - Sin Analytics: la página no pone cookies. Si algún día se rellena `ga_id` en config.json, sale un aviso de cookies,
   pero **antes** hay que reescribir la sección de datos de `textos.privacidad.html` para contar Google Analytics.
