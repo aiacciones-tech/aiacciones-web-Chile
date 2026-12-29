@@ -11,6 +11,7 @@ Reglas: solo enlaces de afiliado de TradingView, Stock Analysis y (donde config.
 """
 import html
 import json
+import hashlib
 import shutil
 from pathlib import Path
 
@@ -71,6 +72,9 @@ footer a{color:#fff}footer a:hover{color:var(--gold)}
 footer p{margin:6px 0}
 @media(max-width:600px){.tool,.prose{padding:22px}.hero{padding:40px 0 76px}body{font-size:16px}}
 """
+
+# Versión del CSS en la URL: así los navegadores no usan una hoja de estilos vieja guardada en caché (Daniel veía el vídeo descentrado).
+CSS_V = hashlib.sha1(CSS.encode()).hexdigest()[:8]
 
 YT_SVG = ('<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 '
           '31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8ZM9.7 15.1V8.9l5.8 3.1-5.8 3.1Z"/></svg>')
@@ -134,7 +138,7 @@ def pagina(c, ruta, titulo, descripcion, cuerpo, hero=""):
 <meta property="og:title" content="{e(titulo_full)}">
 <meta property="og:description" content="{e(descripcion)}">
 <meta property="og:url" content="{url}">
-<link rel="stylesheet" href="{r}assets/styles.css">
+<link rel="stylesheet" href="{r}assets/styles.css?v={CSS_V}">
 {ga_head(ga)}</head>
 <body>
 <header><div class="bar">
@@ -190,7 +194,7 @@ def portada(c):
         piezas = [f'<div class="ava-banners">{x}</div>' for x in piezas]
         v = a.get("video")
         if v:
-            piezas.insert(1 if piezas else 0, f'<div class="ava-video"><iframe src="{e(v["src"])}" title="{e(t.get("ava_video_titulo", "AvaTrade"))}" '
+            piezas.insert(1 if piezas else 0, f'<div class="ava-video" style="width:400px;max-width:100%;height:225px;margin:18px auto"><iframe src="{e(v["src"])}" title="{e(t.get("ava_video_titulo", "AvaTrade"))}" '
                           f'loading="lazy" scrolling="no" allow="autoplay; fullscreen" referrerpolicy="no-referrer-when-downgrade"></iframe></div>')
         boton = afiliado(a.get("enlace") or a["banners"][0]["click"], "avatrade", "boton", e(t["ava_boton"]), "btn")
         lista = t["ava_lista"]
