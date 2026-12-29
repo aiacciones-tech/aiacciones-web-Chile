@@ -183,27 +183,38 @@ def portada(c):
         # Si el banner tiene "archivo" (imagen bajada de AvaPartner a assets/), se sirve desde aquí: la imagen remota de
         # tracking.avapartner.com no carga en muchos navegadores (Cloudflare / bloqueadores). Sin archivo, no se pinta el
         # banner (nunca un icono roto) y queda el botón de texto con el mismo enlace de afiliado.
-        imgs = "".join(afiliado(b["click"], "avatrade", f"banner-{b['id']}",
-                                f'<img src="assets/{e(b["archivo"])}" alt="{e(t["ava_alt"])}" loading="lazy">')
-                       for b in a["banners"] if b.get("archivo"))
-        imgs = f'<div class="ava-banners">{imgs}</div>' if imgs else ""
+        # Daniel, 29-dic-2026: nunca dos piezas seguidas (banner, vídeo); siempre un texto entre ellas.
+        piezas = [afiliado(b["click"], "avatrade", f"banner-{b['id']}",
+                           f'<img src="assets/{e(b["archivo"])}" alt="{e(t["ava_alt"])}" loading="lazy">')
+                  for b in a["banners"] if b.get("archivo")]
+        piezas = [f'<div class="ava-banners">{x}</div>' for x in piezas]
         v = a.get("video")
-        video = (f'<div class="ava-video"><iframe src="{e(v["src"])}" title="{e(t.get("ava_video_titulo", "AvaTrade"))}" '
-                 f'loading="lazy" scrolling="no" allow="autoplay; fullscreen" referrerpolicy="no-referrer-when-downgrade"></iframe></div>') if v else ""
+        if v:
+            piezas.insert(1 if piezas else 0, f'<div class="ava-video"><iframe src="{e(v["src"])}" title="{e(t.get("ava_video_titulo", "AvaTrade"))}" '
+                          f'loading="lazy" scrolling="no" allow="autoplay; fullscreen" referrerpolicy="no-referrer-when-downgrade"></iframe></div>')
         boton = afiliado(a.get("enlace") or a["banners"][0]["click"], "avatrade", "boton", e(t["ava_boton"]), "btn")
+        lista = t["ava_lista"]
+        textos = [f"<p>{t['ava_intro']}</p>",
+                  f"<ul>{li(lista[:2])}</ul>",
+                  f"<ul>{li(lista[2:])}</ul>",
+                  f'<p class="riesgo">{t["ava_riesgo"]}</p>\n<p>{boton}</p>']
+        partes = []
+        for k, x in enumerate(piezas):
+            partes.append(x)
+            if k < len(textos) - 1:
+                partes.append(textos[k])
+            elif k < len(piezas) - 1:  # más piezas que textos: el aviso de riesgo las separa
+                partes.append(f'<p class="riesgo">{t["ava_riesgo"]}</p>')
+        partes += textos[len(piezas):] if len(piezas) < len(textos) else textos[-1:]
+        cuerpo_ava = "\n".join(partes)
         # Guía de AvaPartner (3.2, 3.6, 3.7): aviso de riesgo siempre junto a los banners, visible y en negrita.
         ava = f"""<section class="tool ava" id="avatrade">
 <div class="tool-head"><h2>AvaTrade</h2><span class="tag ad">{e(t['ava_tag'])}</span></div>
 <p class="riesgo">{t['ava_riesgo']}</p>
-{imgs}
-{video}
-<p>{boton}</p>
-{f'<p class="riesgo">{t["ava_riesgo"]}</p>' if imgs else ''}
-<p>{t['ava_intro']}</p>
-<ul>{li(t['ava_lista'])}</ul>
+{cuerpo_ava}
 <p><a class="pdf" href="{e(a['riesgo_pdf'])}" target="_blank" rel="noopener">{e(t['ava_pdf'])}</a></p>
 </section>"""
-    chips = [("#tradingview", "TradingView")] + ([("#avatrade", "AvaTrade")] if c.get("avatrade") else [])
+    chips = ([("#avatrade", "AvaTrade")] if c.get("avatrade") else []) + [("#tradingview", "TradingView")]
     hero = f"""<section class="hero"><div class="wrap">
 <p class="eyebrow">{e(t['eyebrow'])}</p>
 <h1>{e(t['h1'])}</h1>
@@ -212,9 +223,9 @@ def portada(c):
 </div></section>
 """
     cuerpo = f"""<p class="publi">{t['publi']}</p>
+{ava}
 {tv}
 {sa}
-{ava}
 <section class="avisos"><ul>{li(t['avisos'])}</ul></section>"""
     return pagina(c, "", t["titulo"], t["descripcion"], cuerpo, hero)
 
