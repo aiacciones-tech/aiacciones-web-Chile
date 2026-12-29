@@ -262,5 +262,21 @@
   "licencia": "CC BY 4.0",
   "pagina": "https://commons.wikimedia.org/wiki/File:333_Lakeside_Drive.jpg",
   "y": 0.55
+ },
+ "DLTR": {
+  "archivo": "img/dltr.jpg",
+  "titulo": "File:Dollar Tree store in Orlando, Florida.jpg",
+  "autor": "Nielsoncaetanosalmeron",
+  "licencia": "CC BY 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Dollar_Tree_store_in_Orlando,_Florida.jpg",
+  "y": 0.5
+ },
+ "RCL": {
+  "archivo": "img/rcl.jpg",
+  "titulo": "File:Harmony of the Seas, Royal Caribbean International cruise ship.jpg",
+  "autor": "Richard N Horne",
+  "licencia": "CC BY 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Harmony_of_the_Seas,_Royal_Caribbean_International_cruise_ship.jpg",
+  "y": 0.5
  }
 }

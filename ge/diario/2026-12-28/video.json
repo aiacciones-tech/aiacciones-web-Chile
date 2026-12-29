@@ -1,0 +1,171 @@
+{
+ "fecha": "2026-12-28",
+ "titular": "US-Schlag gegen Kuba, Moderna −6,4 %, Dollar Tree +4,3 %",
+ "nombres": {
+  "MRNA": "Moderna",
+  "DLTR": "Dollar Tree",
+  "RCL": "Royal Caribbean",
+  "COIN": "Coinbase",
+  "ANT": "Anthropic"
+ },
+ "ticker": [
+  "S&P 500 −0,16 %, Nasdaq 100 −0,28 %, Dow −0,11 %",
+  "USA greifen Ziele in Kuba an",
+  "Moderna −6,39 % trotz Studiendaten",
+  "Chip-Gesetz: Trump lässt es ohne Unterschrift in Kraft treten",
+  "Dollar Tree +4,26 %",
+  "Mittwoch: Fed-Protokoll"
+ ],
+ "voz": {
+  "s_gancho": "Die USA greifen Ziele in Kuba an, Moderna fällt um 6,4 Prozent. Warum Wall Street trotzdem kaum nachgab, in fünf Minuten.",
+  "s_title": "Willkommen zum Tagesbericht von Wall Street auf Deutsch, Sitzung vom Montag, 28. Dezember. Das Fazit: Der Angriff auf Kuba und das Chip-Gesetz bremsten den Markt nur leicht, Anleger griffen zu defensiven Aktien.",
+  "s_indices": "Der S&P 500 gab um 0,16 Prozent auf 7.418,97 Punkte nach, der Nasdaq 100 um 0,28 Prozent. Der Dow Jones verlor 0,11 Prozent auf 50.482 Punkte. Im S&P 500 hielten sich 245 Gewinner und 252 Verlierer fast die Waage. Das Volumen lag 45 Prozent unter dem Schnitt der letzten zehn Tage, berechnet.",
+  "s_grandes": "Broadcom stieg um 1,4 Prozent, Nvidia blieb unverändert. Alphabet fiel um 0,9 Prozent, Anthropic um 1,8 Prozent. Im Dow stützten UnitedHealth und Chevron, Microsoft, IBM und Alphabet bremsten.",
+  "s_news": "Was bewegte den Markt? Laut Yahoo Finance griffen die USA am Montag eine Militäranlage und eine Werft im Hafen von Havanna an. Präsident Trump sprach von einem Präzisionsschlag gegen Drohnen und Raketen und warnte Kuba vor Vergeltung. Zum Chip-Gesetz sagte Trump am Sonntag, er werde es nicht unterschreiben, lasse es aber ohne Unterschrift in Kraft treten. Laut Yahoo Finance drohte China mit Vergeltung, Aktien von Seltenen-Erden-Firmen stiegen.",
+  "s_sectores": "Energie lag mit plus 0,35 Prozent vorn, Industrie blieb unverändert. Am schwächsten war der zyklische Konsum mit minus 0,42 Prozent, vor Finanzen mit minus 0,21 Prozent.",
+  "s_macro": "Der VIX stieg um 4,1 Prozent auf 15,44. Der Ölpreis WTI gab trotz des Angriffs um 0,6 Prozent auf 80,11 Dollar nach, Gold fiel um 1,1 Prozent. Die Rendite der 10-jährigen US-Staatsanleihe blieb bei 5,03 Prozent. Für Anleger im Euroraum: Der Euro blieb fast unverändert, der S&P 500 verlor in Euro 0,14 Prozent, berechnet. Der DAX hatte am Montag 0,57 Prozent zugelegt.",
+  "s_tech_spx": "Charttechnik: Der S&P 500 hält sich knapp über der 50-Tage-Linie bei 7.399 Punkten und der 200-Tage-Linie bei 7.395. Der RSI steht bei 56, im neutralen Bereich.",
+  "s_esc_spx": "Positiv wäre ein Schluss über dem Hoch vom 24. Dezember bei 7.437 Punkten, die nächste Marke wäre das Hoch vom 13. November bei 7.622. Negativ wäre ein Schluss unter der 50-Tage-Linie, dann rückt das Tief vom 22. Dezember bei 7.277 in den Blick. Das sind Bedingungen, keine Prognosen.",
+  "s_tech_ndx": "Der Nasdaq 100 liegt 1,1 Prozent über seiner 50-Tage-Linie, aber 1,4 Prozent unter der 200-Tage-Linie. Der RSI steht bei 56.",
+  "s_esc_ndx": "Für den Nasdaq 100 wäre ein Schluss über dem Hoch vom 24. Dezember bei 28.118 Punkten positiv. Unter der 50-Tage-Linie bei 27.614 würde sich das Bild eintrüben.",
+  "s_agenda": "Heute ist ein ruhiger Tag mit wenig Daten. Am Mittwoch um 20:00 Uhr unserer Zeit veröffentlicht die US-Notenbank das Protokoll ihrer Dezember-Sitzung. Donnerstag ist der letzte Handelstag des Jahres, am Neujahrstag bleibt New York geschlossen.",
+  "s_fin": "Unser Fazit: Geopolitik und Chip-Streit verunsichern, doch der Markt hält seine wichtigen Linien. Folgen Sie uns kostenlos auf Telegram, der Link steht in der Beschreibung. Keine Anlageberatung. Text, Stimme und Grafiken sind mit KI erstellt. Bis morgen."
+ },
+ "indices": {
+  "titulo": "S&P 500 −0,16 %, Nasdaq 100 −0,28 %, Dow −0,11 %"
+ },
+ "grandes": {
+  "titulo": "Broadcom +1,4 % · UnitedHealth stützt den Dow"
+ },
+ "noticias": {
+  "titulo": "USA greifen Ziele in Kuba an",
+  "fuente": "Quellen: Yahoo Finance, Vista Partners, GuruFocus (28. Dezember 2026).",
+  "items": [
+   [
+    "Kuba",
+    "US-Schlag auf Militäranlage und Werft in Havanna"
+   ],
+   [
+    "Trump",
+    "Präzisionsschlag; Warnung vor Vergeltung"
+   ],
+   [
+    "Chip-Gesetz",
+    "Wird ohne Trumps Unterschrift Gesetz"
+   ],
+   [
+    "China",
+    "Droht mit Vergeltung (Yahoo Finance)"
+   ]
+  ]
+ },
+ "sectores": {
+  "titulo": "Energie vorn · zyklischer Konsum −0,4 %",
+  "items": [
+   [
+    "Vorn",
+    "Energie +0,35 %; Industrie ±0,00 %; Gesundheit −0,07 %",
+    "teal"
+   ],
+   [
+    "Hinten",
+    "Zyklischer Konsum −0,42 %; Finanzen −0,21 %; Technologie −0,13 %",
+    "neg"
+   ]
+  ]
+ },
+ "acciones": [
+  {
+   "ticker": "MRNA",
+   "noticia": "Fiel trotz positiver Studiendaten zu mRNA-3927 (GuruFocus); Gewinnmitnahmen (Vista Partners).",
+   "lectura": "Seit Jahresbeginn noch rund +687 %.",
+   "fuente": "Kurs und Volumen: TradingView. Meldung: GuruFocus, Vista Partners, Yahoo Finance (28. Dezember 2026). Euro berechnet.",
+   "voz": "Die erste Aktie: Moderna. Minus 6,39 Prozent auf 234,82 Dollar, umgerechnet rund 220 Euro. Laut GuruFocus fiel die Aktie trotz positiver Studiendaten zu einem Mittel gegen eine seltene Stoffwechselkrankheit. Vista Partners spricht von Gewinnmitnahmen: Seit Jahresbeginn liegt Moderna noch rund 687 Prozent im Plus."
+  },
+  {
+   "ticker": "DLTR",
+   "noticia": "Bester Wert im S&P 500; defensive Werte gefragt, auch Dollar General und Hershey (Vista Partners).",
+   "lectura": "Dollar General +3,5 %, Hershey +3,2 %.",
+   "fuente": "Kurs und Volumen: TradingView. Meldung: Vista Partners (28. Dezember 2026).",
+   "voz": "Dollar Tree stieg um 4,26 Prozent auf 153,58 Dollar, laut Vista Partners der beste Wert im S&P 500. Anleger setzten auf defensive Aktien, auch Dollar General und Hershey legten deutlich zu."
+  },
+  {
+   "ticker": "RCL",
+   "noticia": "Kreuzfahrt- und Flugwerte unter Druck nach dem Angriff auf Kuba (Yahoo Finance).",
+   "lectura": "Norwegian Cruise Line −3,0 %.",
+   "fuente": "Kurs und Volumen: TradingView. Meldung: Yahoo Finance (28. Dezember 2026).",
+   "voz": "Royal Caribbean verlor 2,3 Prozent. Laut Yahoo Finance gerieten Kreuzfahrt- und Flugwerte nach dem Angriff auf Kuba unter Druck, die Luftfahrtbehörde sperrte den kubanischen Luftraum."
+  },
+  {
+   "ticker": "COIN",
+   "noticia": "Hacker nutzten laut Unternehmen einen Fehler der Plattform und stahlen Firmengelder (Vista Partners).",
+   "lectura": "Seit Jahresbeginn rund −57 %.",
+   "fuente": "Kurs und Volumen: TradingView. Meldung: Vista Partners (28. Dezember 2026).",
+   "voz": "Coinbase fiel um 3,58 Prozent. Laut Vista Partners meldete das Unternehmen, dass Hacker einen Fehler der Plattform ausnutzten und Firmengelder stahlen."
+  },
+  {
+   "ticker": "ANT",
+   "noticia": "Leichter nach dem Anstieg vor Weihnachten; kein eigener Anlass gemeldet.",
+   "lectura": "Seit Jahresbeginn rund +38 %.",
+   "fuente": "Kurs und Volumen: TradingView (28. Dezember 2026).",
+   "voz": "Anthropic gab um 1,84 Prozent auf 154,16 Dollar nach. Einen eigenen Anlass meldete die Presse nicht."
+  }
+ ],
+ "macro": {
+  "titulo": "VIX 15,44 · Öl −0,6 % · Gold −1,1 %",
+  "items": {
+   "TVC:US10Y": "Rendite stabil",
+   "TVC:DXY": "Dollar fester",
+   "TVC:VIX": "Volatilität steigt",
+   "TVC:USOIL": "Ölpreis leicht tiefer",
+   "TVC:GOLD": "Gold fällt"
+  },
+  "europa": "DAX +0,57 %, Euro Stoxx 50 +0,53 % am Montag."
+ },
+ "tecnico": {
+  "spx": {
+   "titulo": "Knapp über 50- und 200-Tage-Linie, RSI 56",
+   "rsi_txt": "neutral",
+   "leyenda": "lower left"
+  },
+  "ndx": {
+   "titulo": "Über der 50-Tage-Linie, RSI 56",
+   "rsi_txt": "neutral",
+   "leyenda": "lower left"
+  }
+ },
+ "agenda": {
+  "titulo": "Mittwoch: Fed-Protokoll",
+  "fuente": "Quellen: Yahoo Finance, Vista Partners; NYSE-Handelskalender (28. Dezember 2026). Deutsche Zeit berechnet.",
+  "filas": [
+   [
+    "2026-12-29",
+    "Handelsbeginn New York",
+    "09:30",
+    "geplant"
+   ],
+   [
+    "2026-12-30",
+    "Protokoll der Fed-Sitzung (Dezember)",
+    "14:00",
+    "geplant"
+   ],
+   [
+    "2026-12-31",
+    "Letzter Handelstag des Jahres",
+    "09:30",
+    "geplant"
+   ],
+   [
+    "2027-01-01",
+    "Neujahr: Börse geschlossen",
+    "",
+    "geschlossen"
+   ]
+  ]
+ },
+ "fin": {
+  "titular": "US-Schlag gegen Kuba, Moderna −6,4 %, Dollar Tree +4,3 %",
+  "fuentes": "TradingView, Yahoo Finance, Vista Partners, GuruFocus"
+ }
+}
