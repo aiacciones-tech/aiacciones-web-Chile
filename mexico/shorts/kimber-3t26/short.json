@@ -1,0 +1,90 @@
+{
+  "empresa": "Kimberly-Clark de México",
+  "periodo": "3T26",
+  "out": "short.mp4",
+  "voz": "es-MX-JorgeNeural",
+  "rate": "+5%",
+  "fuente": "Fuente: reporte 3T26 de Kimberly-Clark de México\n(20-oct-2026), publicado en la BMV.",
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "kicker": "Bolsa Mexicana · KIMBER",
+      "big": "-15%",
+      "color": "rojo",
+      "big_label": "exportaciones vs. 3T25",
+      "titulo": "Kimberly-Clark\nvende lo mismo…",
+      "pregunta": "¿Y cómo cuidó su margen?",
+      "voz": "Menos 15 por ciento. Eso cayeron las exportaciones de Kimberly-Clark de México. ¿Y aun así ganó margen? Soy Mateo, presentador con IA."
+    },
+    {
+      "tipo": "cifra",
+      "n": 1,
+      "label": "Ventas netas",
+      "big": "13,362 mdp",
+      "big_fs": 150,
+      "delta": "0% vs. 3T25",
+      "color": "oro",
+      "nota": "Julio a septiembre de 2026.",
+      "voz": "Uno. Vendió 13 mil 362 millones de pesos: igual que hace un año."
+    },
+    {
+      "tipo": "kpis",
+      "n": 2,
+      "label": "Dos: ventas por negocio",
+      "items": [
+        ["+2%", "Consumo", "verde"],
+        ["-5%", "Away from Home", "rojo"]
+      ],
+      "voz": "Dos. Productos al consumidor, más 2 por ciento. Fuera del hogar, menos 5."
+    },
+    {
+      "tipo": "cifra",
+      "n": 3,
+      "label": "Margen bruto",
+      "big": "40.3%",
+      "delta": "+1.6 puntos vs. 3T25",
+      "color": "verde",
+      "nota": "Con ahorros de unos 450 mdp.",
+      "voz": "Tres. Su margen bruto subió 1.6 puntos, a 40.3 por ciento."
+    },
+    {
+      "tipo": "cifra",
+      "n": 4,
+      "label": "Utilidad neta",
+      "big": "1,676 mdp",
+      "big_fs": 160,
+      "delta": "0% vs. 3T25",
+      "color": "oro",
+      "nota": "Costos financieros: 456 mdp (404 en 3T25).",
+      "voz": "Cuatro. Ganó mil 676 millones de pesos, igual que en 2025."
+    },
+    {
+      "tipo": "fin",
+      "nombre": "Kimberly-Clark · 3T26",
+      "titular": "Más margen,\nmisma utilidad.",
+      "cta": "Suscríbete: más acciones BMV",
+      "voz": "Son datos, no recomendación. AI Acciones México no tiene posiciones en las empresas analizadas. Suscríbete para ver más acciones de la Bolsa Mexicana."
+    }
+  ],
+  "youtube": {
+    "privacy": "public",
+    "title": "Kimberly-Clark México: exportaciones -15% | 3T26 #Shorts",
+    "description": "Kimberly-Clark de México (KIMBER) en el tercer trimestre de 2026, en 4 cifras:\n• Ventas netas: 13,362 millones de pesos (0%).\n• Por negocio: productos al consumidor +2%, Away from Home -5%, exportaciones -15%.\n• Margen bruto: 40.3% (+160 puntos base), con ahorros de unos 450 millones de pesos.\n• Utilidad neta: 1,676 millones de pesos (0%).\n\nFuente: reporte del tercer trimestre de 2026 de Kimberly-Clark de México, publicado en la BMV el 20 de octubre de 2026 (versiones en español e inglés).\n\nHerramientas que usamos para seguir la Bolsa (enlace de afiliado: si te suscribes, el canal puede recibir una comisión sin costo extra para ti): https://aiacciones.es/mexico/?utm_source=youtube&utm_medium=descripcion&utm_campaign=herramientas\n\nPresenta Mateo, el presentador virtual de AI Acciones México: es una inteligencia artificial; su voz es sintética y el análisis se revisa con las fuentes oficiales.\n\nSon datos, no recomendación. AI Acciones México no tiene posiciones en las empresas analizadas. Invertir conlleva riesgo.\n\n#KimberlyClark #KIMBER #BolsaMexicana #BMV #Shorts",
+    "tags": ["Kimberly-Clark de México", "KIMBER", "Kleenex", "Huggies", "resultados 3T26", "Bolsa Mexicana de Valores", "BMV", "AI Acciones México"]
+  },
+  "redes": {
+    "facebook": "Kimberly-Clark de México vendió lo mismo en el 3T26, con exportaciones -15%… pero ganó margen 🧻\n\n• Ventas: 13,362 mdp (0%)\n• Consumo +2%, Away from Home -5%\n• Margen bruto: 40.3% (+1.6 puntos)\n• Utilidad neta: 1,676 mdp (0%)\n\nMás acciones de la Bolsa Mexicana en YouTube 👉 https://www.youtube.com/@aiaccionesmexico\n\nPresenta Mateo, presentador virtual con IA (voz sintética). Son datos, no recomendación.\n\n#KimberlyClark #KIMBER #BolsaMexicana #BMV",
+    "instagram": "Kimberly-Clark de México vendió lo mismo en el 3T26, con exportaciones -15%… pero ganó margen 🧻\n\n• Ventas: 13,362 mdp (0%)\n• Consumo +2%, Away from Home -5%\n• Margen bruto: 40.3% (+1.6 puntos)\n• Utilidad neta: 1,676 mdp (0%)\n\nMás acciones de la Bolsa Mexicana en YouTube: @aiaccionesmexico (enlace en el perfil)\n\nPresenta Mateo, presentador virtual con IA (voz sintética). Son datos, no recomendación.\n\n#KimberlyClark #KIMBER #BolsaMexicana #BMV",
+    "threads": "Kimberly-Clark de México vendió lo mismo en el 3T26, con exportaciones -15%… pero ganó margen 🧻\n\n• Ventas: 13,362 mdp (0%)\n• Consumo +2%, Away from Home -5%\n• Margen bruto: 40.3% (+1.6 puntos)\n• Utilidad neta: 1,676 mdp (0%)\n\nMás acciones de la BMV en YouTube: @aiaccionesmexico\n\nPresenta Mateo, presentador con IA (voz sintética). Son datos, no recomendación."
+  },
+  "verificacion": {
+    "fuentes": [
+      "https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1596564_1.pdf (reporte oficial, español)",
+      "https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1596567_1.pdf (reporte oficial, inglés)"
+    ],
+    "fuera": [
+      "Sin nota de prensa del 3T26 encontrada: se usó el reporte oficial publicado en la BMV (dos versiones coinciden)",
+      "Foto: sin foto libre de Kimberly-Clark de México en Wikimedia Commons"
+    ]
+  }
+}

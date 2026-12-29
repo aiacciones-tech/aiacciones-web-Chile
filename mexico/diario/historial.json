@@ -12,5 +12,6 @@
  {"fecha": "2026-12-24", "id": "gap-3t26", "emisora": "GAP", "tema": "3T26: pasajeros -1.4%, no aeronáuticos +37%, utilidad +8.1%"},
  {"fecha": "2026-12-25", "id": "livepol-3t26", "emisora": "LIVEPOL", "tema": "3T26: utilidad -14.5% por Nordstrom, ajustada +5.8%"},
  {"fecha": "2026-12-26", "id": "gruma-3t26", "emisora": "GRUMA", "tema": "resultados 3T26"},
- {"fecha": "2026-12-28", "id": "ac-3t26", "emisora": "AC", "tema": "3T26: ventas Sudamérica +30.1%, EBITDA EE. UU. -3.3%"}
+ {"fecha": "2026-12-28", "id": "ac-3t26", "emisora": "AC", "tema": "3T26: ventas Sudamérica +30.1%, EBITDA EE. UU. -3.3%"},
+ {"fecha": "2026-12-29", "id": "kimber-3t26", "emisora": "KIMBER", "tema": "3T26: ventas 0%, exportaciones -15%, margen bruto +160 pb"}
 ]
