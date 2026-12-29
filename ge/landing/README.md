@@ -16,7 +16,7 @@ en el idioma del canal. Daniel, 11-dic-2026. Es **solo de este canal**: no depen
 2. Fusiona en `main`: el workflow `landing-GE.yml` la publica solo. No toques `espana/` ni las carpetas `landing/` de otros canales.
 
 ## Reglas
-- Solo enlaces de afiliado de **TradingView** (`aff_id=1176842`), **Stock Analysis** (`ref=danielES`) y **AvaTrade** (AvaPartner, `affid=241033`, `affsub1=GLOBALWSGERMAN`, banner 38045 y vídeo 38461; Daniel, 29-dic-2026), con `rel="sponsored"` y el aviso de publicidad.
+- Solo enlaces de afiliado de **TradingView** (`aff_id=1176842`), **Stock Analysis** (`ref=danielES`) y **AvaTrade** (AvaPartner, `affid=241033`, `affsub1=GLOBALWSGERMAN`, banner F1 (antes 38045) y vídeo 38461; Daniel, 29-dic-2026), con `rel="sponsored"` y el aviso de publicidad.
 - AvaTrade (bróker de CFD, no herramienta) va arriba, marcado «Anzeige». Para DE/AT atiende **AVA Trade EU Ltd** (Central Bank of Ireland, C53877). Aviso ESMA oficial en alemán con el porcentaje de cuentas minoristas que pierden dinero
   **encima y debajo** de la publicidad, en negrita, +18. El porcentaje cambia cada trimestre: cámbialo en `avatrade.porcentaje` y en `textos.ava_riesgo` a la vez (fuente y fecha en `porcentaje_fuente`).
   Suiza: AvaTrade no tiene licencia de la FINMA (lo dice la página). Nada de «fácil», «seguro», «sin experiencia», «el mejor» ni promesas de ganancias (guía de AvaPartner).
