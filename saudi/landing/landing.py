@@ -7,7 +7,7 @@ otra carpeta, otra rama publicada (landing-<slug>-publicada), otro workflow y ot
 
 Uso:  python3 <canal>/landing/landing.py      -> arma <canal>/landing/web/ (se commitea; el workflow lo publica)
 Para cambiar textos o enlaces: editar config.json y volver a correrlo. Sin dependencias (solo la biblioteca estándar).
-Reglas: solo enlaces de afiliado de TradingView y Stock Analysis; nunca tono de recomendación de inversión.
+Reglas: solo enlaces de afiliado de TradingView, Stock Analysis y (donde config.json lo traiga) AvaTrade; nunca tono de recomendación de inversión.
 """
 import html
 import json
@@ -42,6 +42,8 @@ h2{font-size:24px;margin:0 0 10px}h3{font-size:18px;margin:22px 0 6px}
 .banner{margin:14px 0 18px}.banner img{display:block;border:1px solid var(--line);border-radius:6px}
 .btn{display:inline-block;padding:11px 20px;background:var(--accent);color:#fff;border-radius:6px;text-decoration:none;font-weight:600}
 .btn:hover{color:#fff;filter:brightness(1.1)}
+.ava-banners{display:grid;gap:12px;justify-items:center;margin:14px 0}.ava-banners img{display:block;border-radius:6px}
+.riesgo{margin:0 0 14px;padding:12px 16px;border:2px solid #e0a43a;border-radius:6px;background:rgba(224,164,58,.08);font-weight:700}
 .avisos{padding:18px 20px;border:1px dashed var(--line);border-radius:6px;font-size:14px;color:var(--muted)}
 .avisos ul{display:grid;gap:6px}
 .prose h2{margin-top:26px}
@@ -155,6 +157,21 @@ def portada(c):
 <h3>{e(t['planes_h'])}</h3><p>{t['sa_planes']}</p>
 <p>{afiliado(c['stockanalysis'], 'stockanalysis', 'boton', e(t['sa_boton']), 'btn')}</p>
 </section>"""
+    ava = ""
+    if c.get("avatrade"):
+        a = c["avatrade"]
+        imgs = "".join(afiliado(b["click"], "avatrade", f"banner-{b['id']}",
+                                f'<img src="{e(b["img"])}" alt="{e(t["ava_alt"])}" loading="lazy">') for b in a["banners"])
+        # Guía de AvaPartner (3.2, 3.6, 3.7): aviso de riesgo siempre junto a los banners, visible y en negrita.
+        ava = f"""<section class="tool">
+<h2>{e(t['ava_h'])}</h2>
+<p class="riesgo">{t['ava_riesgo']}</p>
+<div class="ava-banners">{imgs}</div>
+<p class="riesgo">{t['ava_riesgo']}</p>
+<p>{t['ava_intro']}</p>
+<ul>{li(t['ava_lista'])}</ul>
+<p><a href="{e(a['riesgo_pdf'])}" target="_blank" rel="noopener">{e(t['ava_pdf'])}</a></p>
+</section>"""
     cuerpo = f"""<section>
 <p class="eyebrow">{e(t['eyebrow'])}</p>
 <h1>{e(t['h1'])}</h1>
@@ -163,6 +180,7 @@ def portada(c):
 <p class="publi">{t['publi']}</p>
 {tv}
 {sa}
+{ava}
 <section class="avisos"><ul>{li(t['avisos'])}</ul></section>"""
     return pagina(c, "", t["titulo"], t["descripcion"], cuerpo)
 
