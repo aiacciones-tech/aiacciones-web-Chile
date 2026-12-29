@@ -57,7 +57,7 @@ h2{font-size:clamp(24px,3.5vw,30px);line-height:1.25;margin:0}h3{font-size:19px;
 .btn{display:inline-block;padding:13px 26px;background:var(--green);color:#fff;border-radius:10px;text-decoration:none;font-weight:700;margin-top:10px;box-shadow:0 6px 16px rgba(138,21,56,.25)}
 .btn:hover{color:#fff;background:var(--green2)}
 .ava .btn{background:#1d2b4f;box-shadow:0 6px 16px rgba(29,43,79,.25)}.ava .btn:hover{background:#121c36}
-.ava-banners{display:grid;gap:14px;justify-items:center;margin:18px 0}.ava-banners img{display:block;border-radius:10px}
+.ava-banners{display:flex;flex-wrap:wrap;gap:16px;justify-content:center;align-items:center;margin:18px 0}.ava-banners img{display:block;border-radius:10px;max-width:min(100%,360px);box-shadow:0 6px 18px rgba(0,0,0,.12)}
 .riesgo{margin:16px 0;padding:14px 18px;border:2px solid var(--warn);border-radius:12px;background:#fdf6e7;color:#5a3d0a;font-weight:700;font-size:16px}
 .pdf{display:inline-flex;align-items:center;gap:8px;font-weight:600}
 .avisos{padding:22px 26px;background:#efe7ea;border-radius:16px;font-size:14px;color:var(--muted)}
