@@ -17,12 +17,12 @@
   "email_visible": "aiacciones [at] gmail.com"
  },
  "textos": {
-  "titulo": "Gli strumenti che usiamo",
-  "descripcion": "Gli strumenti per seguire Borsa Italiana, come TradingView, con avvertenze su pubblicità e rischi. AI Azioni Italia.",
+  "titulo": "Strumenti per seguire la Borsa",
+  "descripcion": "Gli strumenti per seguire Borsa Italiana, come TradingView, e la pubblicità di AvaTrade, con avvertenze sui rischi. AI Azioni Italia.",
   "eyebrow": "AI Azioni Italia",
   "h1": "Gli strumenti per seguire Borsa Italiana",
-  "lede": "Sono gli strumenti che usiamo nel progetto AIAcciones. Puoi usarli anche tu per seguire le azioni di Piazza Affari e mettere in pratica quello che spieghiamo nei video di AI Azioni Italia.",
-  "publi": "<b>Pubblicità.</b> Questa pagina contiene link di affiliazione. Se da qui sottoscrivi un piano a pagamento, possiamo ricevere una commissione, senza costi aggiuntivi per te. Segnaliamo solo strumenti che usiamo e la commissione non influisce sulle nostre analisi.",
+  "lede": "Uno strumento che usiamo nel progetto AIAcciones per seguire le azioni di Piazza Affari e una pubblicità, segnalata come tale. Qui trovi a che cosa servono e quali rischi comportano.",
+  "publi": "<b>Pubblicità.</b> Questa pagina contiene link di affiliazione e una pubblicità di AvaTrade. Se da qui sottoscrivi un piano a pagamento o apri un conto, possiamo ricevere una commissione. La commissione non influisce sulle nostre analisi e niente di questa pagina è una raccomandazione di investimento o di trading.",
   "tv_intro": "TradingView è una piattaforma di grafici e dati di mercato che funziona dal browser e dallo smartphone. Con AIAcciones la usiamo per i prezzi, i grafici a candele e i dati di bilancio di più anni, indicando sempre la data di ogni dato.",
   "que_puedes_h": "Che cosa puoi fare",
   "planes_h": "Piani",
@@ -38,8 +38,8 @@
   "tv_boton": "Apri TradingView",
   "tv_afiliado": "Pubblicità · Link di affiliazione",
   "avisos": [
-   "<b>Sono dati e informazioni, non una raccomandazione di investimento.</b> I contenuti hanno finalità informative ed educative e non costituiscono consulenza finanziaria né sollecitazione all’investimento. Prima di investire, rivolgiti a un intermediario o a un consulente autorizzato.",
-   "Pubblicità: i link a TradingView in questa pagina sono di affiliazione. TradingView non ha verificato né sponsorizzato i nostri video o le nostre analisi.",
+   "<b>Sono dati e informazioni, non una raccomandazione di investimento.</b> I contenuti del canale hanno finalità informative ed educative e non costituiscono consulenza finanziaria. Prima di investire, rivolgiti a un intermediario o a un consulente autorizzato.",
+   "Pubblicità: i link a TradingView e ad AvaTrade in questa pagina sono di affiliazione. Nessuna delle due società ha verificato o sponsorizzato i nostri video o le nostre analisi, e non parliamo a nome loro.",
    "TradingView è uno strumento di grafici e dati. Se lo colleghi a un broker per operare, controlla prima che sia autorizzato a prestare servizi di investimento in Italia: puoi verificarlo sul sito della CONSOB.",
    "Investire in borsa comporta il rischio di perdere anche tutto il capitale. I prodotti a leva, come i CFD, sono complessi e presentano un rischio elevato di perdere denaro rapidamente. I rendimenti passati non garantiscono quelli futuri e l’analisi tecnica non prevede l’andamento dei prezzi.",
    "Quando apri un link passi al sito del fornitore, che applica le proprie regole su privacy e cookie. Maggiori informazioni nella pagina <a href=\"privacy/index.html\">Privacy</a>."
@@ -61,7 +61,7 @@
    "l_nif": "Identificativo fiscale",
    "l_domicilio": "Indirizzo",
    "l_correo": "E-mail",
-   "html": "<h2>Titolare del sito</h2>\n{titular}\n<p>Questa pagina fa parte del progetto AIAcciones e del canale YouTube AI Azioni Italia.</p>\n<h2>Natura dei contenuti</h2><p>Contenuti informativi ed educativi basati su informazioni pubbliche. Non sono una raccomandazione di investimento, né un invito a comprare o vendere titoli, né una consulenza personalizzata: non tengono conto della tua situazione, dei tuoi obiettivi o del tuo profilo di rischio.</p>\n<h2>Pubblicità e link di affiliazione</h2><p>La pagina degli strumenti contiene link di affiliazione (TradingView), segnalati come pubblicità. Se da lì sottoscrivi un piano a pagamento, possiamo ricevere una commissione, senza costi aggiuntivi per te. La commissione non influisce sulle nostre analisi.</p>\n<h2>Conflitti di interesse</h2><p>Il progetto e i suoi autori non hanno posizioni nelle società analizzate e non ricevono compensi da esse.</p>\n<h2>Rischi</h2><p>Investire in borsa comporta il rischio di perdere anche tutto il capitale. I rendimenti passati non garantiscono quelli futuri. I dati possono contenere errori: verificali alle fonti originali.</p>\n<h2>Produzione</h2><p>Testi, grafici e voce (sintetica) dei video sono generati con strumenti di intelligenza artificiale e controllati con le fonti citate.</p>"
+   "html": "<h2>Titolare del sito</h2>\n{titular}\n<p>Questa pagina fa parte del progetto AIAcciones e del canale YouTube AI Azioni Italia.</p>\n<h2>Natura dei contenuti</h2><p>Contenuti informativi ed educativi basati su informazioni pubbliche. Non sono una raccomandazione di investimento, né un invito a comprare o vendere titoli, né una consulenza personalizzata: non tengono conto della tua situazione, dei tuoi obiettivi o del tuo profilo di rischio.</p>\n<h2>Pubblicità e link di affiliazione</h2><p>La pagina degli strumenti contiene link di affiliazione a TradingView e una pubblicità di AvaTrade, entrambi segnalati come pubblicità. Se da lì sottoscrivi un piano a pagamento o apri un conto, possiamo ricevere una commissione. La commissione non influisce sulle nostre analisi. Siamo un affiliato pubblicitario indipendente: non siamo consulenti finanziari, agenti collegati o rappresentanti di queste società, non riceviamo ordini né denaro dei clienti e non diamo assistenza per l’apertura di conti.</p><p>AvaTrade (AVA Trade EU Ltd, autorizzata dalla Central Bank of Ireland, n. C53877) offre CFD, strumenti complessi con un elevato rischio di perdita del denaro in tempi brevi a causa della leva. La pubblicità è riservata ai maggiorenni. Nei nostri video di analisi AvaTrade non viene menzionata.</p>\n<h2>Conflitti di interesse</h2><p>Il progetto e i suoi autori non hanno posizioni nelle società analizzate e non ricevono compensi da esse.</p>\n<h2>Rischi</h2><p>Investire in borsa comporta il rischio di perdere anche tutto il capitale. I rendimenti passati non garantiscono quelli futuri. I dati possono contenere errori: verificali alle fonti originali.</p>\n<h2>Produzione</h2><p>Testi, grafici e voce (sintetica) dei video sono generati con strumenti di intelligenza artificiale e controllati con le fonti citate.</p>"
   },
   "privacidad": {
    "eyebrow": "Informazioni legali",
@@ -71,8 +71,42 @@
    "l_nif": "Identificativo fiscale",
    "l_domicilio": "Indirizzo",
    "l_correo": "E-mail",
-   "html": "<h2>Titolare del trattamento</h2>\n{titular}\n<h2>Quali dati raccogliamo</h2><p>Questa pagina non prevede registrazione né moduli e non usa cookie o strumenti di analisi. Il server di hosting può conservare registri tecnici di accesso (come l’indirizzo IP) per motivi di sicurezza, per il tempo stabilito dal fornitore (art. 6, par. 1, lett. f, del GDPR).</p>\n<h2 id=\"afiliados\">Link di affiliazione</h2><p>I link a TradingView contengono il nostro codice di affiliazione, così la piattaforma sa che arrivi da noi. Quando li apri passi al sito del fornitore, che applica le proprie regole su privacy e cookie.</p>\n<h2>YouTube e Telegram</h2><p>Sono semplici link: non incorporiamo video né altri contenuti. Solo quando li apri passi a quei servizi, che applicano le proprie informative sulla privacy.</p>\n<h2>I tuoi diritti</h2><p>Puoi chiedere l’accesso ai tuoi dati, la rettifica, la cancellazione o la limitazione del trattamento, e puoi opporti al trattamento. Scrivici all’indirizzo e-mail indicato sopra. Puoi anche presentare un reclamo al Garante per la protezione dei dati personali.</p>"
-  }
+   "html": "<h2>Titolare del trattamento</h2>\n{titular}\n<h2>Quali dati raccogliamo</h2><p>Questa pagina non prevede registrazione né moduli e non usa cookie o strumenti di analisi. Il server di hosting può conservare registri tecnici di accesso (come l’indirizzo IP) per motivi di sicurezza, per il tempo stabilito dal fornitore (art. 6, par. 1, lett. f, del GDPR).</p>\n<h2 id=\"afiliados\">Link di affiliazione</h2><p>I link a TradingView contengono il nostro codice di affiliazione, così la piattaforma sa che arrivi da noi. Quando li apri passi al sito del fornitore, che applica le proprie regole su privacy e cookie.</p>\n<h2 id=\"avatrade\">Pubblicità di AvaTrade</h2><p>L’immagine della pubblicità si trova sul nostro server: quando apri la pagina non parte nessuna richiesta verso AvaTrade o AvaPartner. I link ad AvaTrade passano dal server di tracciamento del programma AvaPartner (<span class=\"ltr\">tracking.avapartner.com</span>), così il clic può esserci attribuito. Ci arrivi solo se apri uno di questi link; da quel momento valgono le regole su privacy e cookie di AvaTrade.</p><p>Il video pubblicitario viene caricato solo se premi «Carica il video». Premendo, acconsenti a che il tuo browser si colleghi a <span class=\"ltr\">tracking.avapartner.com</span>, che riceve dati come l’indirizzo IP, le informazioni sul browser e la visualizzazione del video, e può usare cookie o strumenti simili (art. 6, par. 1, lett. a, del GDPR e art. 122 del Codice Privacy). Il consenso vale solo per quella visita alla pagina: se la ricarichi, il video non parte da solo e nessun dato viene inviato.</p>\n<h2>YouTube e Telegram</h2><p>Sono semplici link: non incorporiamo video né altri contenuti. Solo quando li apri passi a quei servizi, che applicano le proprie informative sulla privacy.</p>\n<h2>I tuoi diritti</h2><p>Puoi chiedere l’accesso ai tuoi dati, la rettifica, la cancellazione o la limitazione del trattamento, e puoi opporti al trattamento. Scrivici all’indirizzo e-mail indicato sopra. Puoi anche presentare un reclamo al Garante per la protezione dei dati personali.</p>"
+  },
+  "tag_tool": "Strumento che usiamo",
+  "ava_tag": "Pubblicità",
+  "ava_alt": "Pubblicità di AvaTrade: trading con CFD. Il 66% dei conti CFD al dettaglio perde denaro.",
+  "ava_riesgo": "<b>I CFD sono strumenti complessi e comportano un elevato rischio di perdita del denaro in tempi brevi a causa della leva. Il {porcentaje} dei conti di clienti al dettaglio perde denaro facendo trading con i CFD con questo broker.</b> Valuta se comprendi il funzionamento dei CFD e se riesci a sostenere l’elevato rischio di perdita di denaro. <span class=\"ab18\">18+</span>Riservato ai maggiorenni.",
+  "ava_boton": "Vai al sito di AvaTrade",
+  "ava_afiliado": "Pubblicità · Link di affiliazione",
+  "ava_video_h": "Guarda come funziona la piattaforma AvaTrade",
+  "ava_video_p": "Questo è un video pubblicitario realizzato da AvaTrade, non un’analisi di AI Azioni Italia.",
+  "ava_video_t": "Video pubblicitario di AvaTrade",
+  "ava_video_boton": "Carica il video",
+  "ava_video_consent": "Solo se premi, il video viene caricato da AvaPartner (<span class=\"ltr\">tracking.avapartner.com</span>), che riceve dati come il tuo indirizzo IP e può usare cookie. <a href=\"privacy/index.html#avatrade\">Privacy</a>",
+  "ava_intro": "AvaTrade è un broker che offre CFD su valute, azioni, materie prime, indici ed ETF. I clienti in Italia sono seguiti da AVA Trade EU Ltd, con sede in Irlanda, autorizzata e vigilata dalla Central Bank of Ireland (n. C53877). È una pubblicità a pagamento: non usiamo AvaTrade per i nostri video e non ne ricaviamo dati.",
+  "ava_lista": [
+   "Con un CFD non compri l’attività sottostante (azione, indice, valuta o materia prima): fai trading sulla differenza del suo prezzo.",
+   "La leva amplifica sia i guadagni sia le perdite, e puoi perdere rapidamente il denaro depositato. Nell’UE i clienti al dettaglio hanno limiti alla leva e la protezione dal saldo negativo.",
+   "I CFD sono riservati ai maggiorenni e adatti solo a chi ha conoscenze ed esperienza sufficienti.",
+   "Prima di aprire un conto controlla quale società del gruppo lo gestisce e verifica la sua autorizzazione negli elenchi della CONSOB."
+  ],
+  "ava_pdf": "Leggi i documenti legali di AvaTrade"
  },
- "telegram": "https://t.me/aiazioniitalia"
+ "telegram": "https://t.me/aiazioniitalia",
+ "avatrade": {
+  "nota": "Daniel, 29-dic-2026: banner 37479 y vídeo 37621 de AvaPartner (affsub1=ITALIA). Sin 'enlace' no sale la sección; sin 'video' sale sin vídeo. El vídeo es cuadrado (360x360): video_marco '400x225' lo encoge entero dentro de ese marco; 'cuadrado' lo muestra a 360x360. El porcentaje cambia: actualizar 'porcentaje' (y el banner, que lo lleva escrito).",
+  "entidad": "AVA Trade EU Ltd, Central Bank of Ireland, C53877 (MiFID); en Italia, libre prestación de servicios, elenco CONSOB n. 2640 (fuentes secundarias, falta verlo en consob.it)",
+  "porcentaje": "66%",
+  "porcentaje_fuente": "Banner oficial italiano 37479 (29-dic-2026) y ficha de AvaSocial en Google Play (9-nov-2026). El vídeo 37621 lleva 63% (desactualizado).",
+  "enlace": "https://tracking.avapartner.com/imp/click/?affid=241033&bannerid=37479&adTheme=827&affsub1=ITALIA&campaign=248923&campaignName=Default%20Campaign&tag=241033",
+  "video": "https://tracking.avapartner.com/impression/?affid=241033&videoId=37621&adTheme=827&controls=true&muted=true&autoplay=false&affsub1=ITALIA&campaign=248923&campaignName=Default%20Campaign&tag=241033",
+  "video_marco": "400x225",
+  "riesgo_pdf": "https://www.avatrade.it/about-avatrade/legal-documentation",
+  "imagen": {
+   "cuadrado": "avatrade-f1-it-cuadrado.jpg",
+   "ancho": 311,
+   "alto": 311
+  }
+ }
 }
