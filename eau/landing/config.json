@@ -11,11 +11,12 @@
  "stockanalysis": null,
  "avatrade": {
   "nota": "AvaTrade para EAU (Daniel, 29-dic-2026). Entidad para clientes de EAU según fuentes públicas a 29-dic-2026: Ava Trade Middle East Ltd, FSRA de ADGM, licencia 190018 (comprobar en el registro de FSRA). No copiar datos de Arabia Saudí: enlace, banner, vídeo y PDF de riesgos son propios de EAU. Mientras falte alguno, landing.py se niega a armar la web (salvo VISTA_PREVIA=1), así que fusionar no publica nada a medias. Solo se muestra el banner cuadrado, alojado en assets/.",
-  "enlace": null,
+  "enlace": "https://tracking.avapartner.com/imp/click/?affid=241033&bannerid=35790&adTheme=776&affsub1=EAU&campaign=248923&campaignName=Default%20Campaign&tag=241033",
   "imagen": null,
   "imagen_lado": 300,
   "video": "https://tracking.avapartner.com/impression/?affid=241033&videoId=38458&adTheme=880&controls=true&muted=true&autoplay=false&affsub1=EAU&campaign=248923&campaignName=Default%20Campaign&tag=241033",
-  "riesgo_pdf": null
+  "riesgo_pdf": null,
+  "banner_id": 35790
  },
  "banners": {
   "728": "tradingview-728x90.jpg",
