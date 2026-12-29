@@ -57,6 +57,7 @@ h2{font-size:clamp(24px,3.5vw,30px);line-height:1.25;margin:0}h3{font-size:19px;
 .btn{display:inline-block;padding:13px 26px;background:var(--green);color:#fff;border-radius:10px;text-decoration:none;font-weight:700;margin-top:10px;box-shadow:0 6px 16px rgba(138,21,56,.25)}
 .btn:hover{color:#fff;background:var(--green2)}
 .ava .btn{background:#1d2b4f;box-shadow:0 6px 16px rgba(29,43,79,.25)}.ava .btn:hover{background:#121c36}
+.ava-video{max-width:560px;margin:18px auto;aspect-ratio:16/9;border-radius:12px;overflow:hidden;background:#111;box-shadow:0 6px 18px rgba(0,0,0,.12)}.ava-video iframe{display:block;width:100%;height:100%;border:0}
 .ava-banners{display:flex;flex-wrap:wrap;gap:16px;justify-content:center;align-items:center;margin:18px 0}.ava-banners img{display:block;border-radius:10px;max-width:min(100%,360px);box-shadow:0 6px 18px rgba(0,0,0,.12)}
 .riesgo{margin:16px 0;padding:14px 18px;border:2px solid var(--warn);border-radius:12px;background:#fdf6e7;color:#5a3d0a;font-weight:700;font-size:16px}
 .pdf{display:inline-flex;align-items:center;gap:8px;font-weight:600}
@@ -186,12 +187,16 @@ def portada(c):
                                 f'<img src="assets/{e(b["archivo"])}" alt="{e(t["ava_alt"])}" loading="lazy">')
                        for b in a["banners"] if b.get("archivo"))
         imgs = f'<div class="ava-banners">{imgs}</div>' if imgs else ""
+        v = a.get("video")
+        video = (f'<div class="ava-video"><iframe src="{e(v["src"])}" title="{e(t.get("ava_video_titulo", "AvaTrade"))}" '
+                 f'loading="lazy" scrolling="no" allow="autoplay; fullscreen" referrerpolicy="no-referrer-when-downgrade"></iframe></div>') if v else ""
         boton = afiliado(a.get("enlace") or a["banners"][0]["click"], "avatrade", "boton", e(t["ava_boton"]), "btn")
         # Guía de AvaPartner (3.2, 3.6, 3.7): aviso de riesgo siempre junto a los banners, visible y en negrita.
         ava = f"""<section class="tool ava" id="avatrade">
 <div class="tool-head"><h2>AvaTrade</h2><span class="tag ad">{e(t['ava_tag'])}</span></div>
 <p class="riesgo">{t['ava_riesgo']}</p>
 {imgs}
+{video}
 <p>{boton}</p>
 {f'<p class="riesgo">{t["ava_riesgo"]}</p>' if imgs else ''}
 <p>{t['ava_intro']}</p>
