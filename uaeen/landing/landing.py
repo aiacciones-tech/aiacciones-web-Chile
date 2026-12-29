@@ -202,6 +202,11 @@ def main():
     urls = "".join(f"<url><loc>{c['dominio']}/{r}</loc></url>" for r in ("", "legal/", "privacy/"))
     escribir("sitemap.xml", f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{urls}</urlset>\n')
     escribir("robots.txt", f"User-agent: *\nAllow: /\nSitemap: {c['dominio']}/sitemap.xml\n")
+    # Vista previa de AvaTrade (Daniel, 29-dic-2026): páginas fijas con noindex en /preview-avatrade/, sin enlazar desde la landing.
+    # Al retirarla no basta con borrar la carpeta (actualizar.php no borra nada): hay que publicar antes un index.html vacío.
+    prev = AQUI / "vista-previa-avatrade"
+    if prev.is_dir():
+        shutil.copytree(prev, WEB / "preview-avatrade")
     print("Landing armada en", WEB)
 
 
