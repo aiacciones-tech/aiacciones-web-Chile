@@ -200,7 +200,7 @@ def portada(c):
         enlace = a.get("enlace") or "#pendiente"
         # Solo el banner cuadrado, alojado en assets/ (las imágenes de tracking.avapartner.com no cargan fuera de su panel).
         if a.get("imagen"):
-            pic = f'<img src="assets/{e(a["imagen"])}" width="{a.get("imagen_lado", 300)}" height="{a.get("imagen_lado", 300)}" alt="{e(t["ava_alt"])}" loading="lazy">'
+            pic = f'<img src="assets/{e(a["imagen"])}" width="{a.get("imagen_lado", 300)}" height="{a.get("imagen_alto") or a.get("imagen_lado", 300)}" alt="{e(t["ava_alt"])}" loading="lazy">'
             imgs = f'<div class="ava-banners">{afiliado(enlace, "avatrade", "banner", pic)}</div>'
         else:
             imgs = f'<div class="ava-banners">{pend("Banner cuadrado de AvaTrade (pendiente)", 300, 300)}</div>'
