@@ -1,0 +1,60 @@
+{
+ "cabecera": "Die Marken für heute · 29. Dezember 2026",
+ "out": "short-3-bolsa-2026-12-28-GE.mp4",
+ "fuente": "Quellen: TradingView, eigene Berechnungen\n(Schlusskurse bis 28. Dezember 2026).",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "kicker": "Vor der US-Sitzung · S&P 500",
+   "fecha": "Di., 29. Dezember 2026",
+   "indices": [
+    [
+     "S&P 500 (Schluss Mo.)",
+     "7.418,97",
+     "−0,16 %",
+     "neg"
+    ]
+   ],
+   "pregunta": "Drei Marken für heute",
+   "voz": "Vor der Sitzung heute: drei Marken im S&P 500."
+  },
+  {
+   "tipo": "cifra",
+   "n": 1,
+   "label": "Hoch vom 24. Dezember",
+   "big": "7.436,59",
+   "delta": "0,24 % über dem Schluss (berechnet)",
+   "color": "gold",
+   "nota": "Die nächste Marke darüber.",
+   "voz": "Eins. Das Hoch vom 24. Dezember liegt bei 7.437 Punkten."
+  },
+  {
+   "tipo": "cifra",
+   "n": 2,
+   "label": "50-Tage-Linie",
+   "big": "7.399,19",
+   "delta": "0,27 % unter dem Schluss (berechnet)",
+   "color": "blue",
+   "nota": "Die 200-Tage-Linie liegt fast gleich\nbei 7.395,06.",
+   "voz": "Zwei. Knapp darunter liegt die 50-Tage-Linie bei 7.399 Punkten, die 200-Tage-Linie fast gleichauf."
+  },
+  {
+   "tipo": "cifra",
+   "n": 3,
+   "label": "Tief vom 22. Dezember",
+   "big": "7.277,36",
+   "delta": "1,91 % unter dem Schluss (berechnet)",
+   "color": "teal",
+   "nota": "Das sind Daten, keine Kauf- oder Verkaufssignale.",
+   "voz": "Drei. Weiter darunter liegt das Tief vom 22. Dezember bei 7.277 Punkten."
+  },
+  {
+   "tipo": "fin",
+   "nombre": "Wall Street auf Deutsch",
+   "titular": "Heute:\nNew York ab 15:30 Uhr",
+   "cta": "Das ganze Video auf dem Kanal",
+   "pregunta": "Kommt die Jahresend-\nrallye noch?",
+   "voz": "Kommt die Jahresendrallye noch? Schreiben Sie es in die Kommentare. Heute öffnet New York um 15:30 Uhr unserer Zeit. Keine Anlageberatung."
+  }
+ ]
+}

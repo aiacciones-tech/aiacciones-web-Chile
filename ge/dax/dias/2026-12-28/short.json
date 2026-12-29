@@ -1,0 +1,33 @@
+{
+ "fecha": "2026-12-28",
+ "cabecera": "DAX am Abend · 28. Dezember 2026",
+ "out": "dax-2026-12-28-GE.mp4",
+ "fuente": "Quellen: TradingView (Xetra-Schlusskurse), dpa-AFX\nüber ariva.de (28. Dezember 2026).",
+ "titulo_yt": "Rheinmetall Aktie +3,2 % nach US-Angriff auf Kuba – DAX +0,6 %, sechster Gewinntag",
+ "resumen": "Die Rheinmetall Aktie führt den DAX am Montag, 28. Dezember, mit +3,19 % an: Laut dpa-AFX waren Rüstungswerte nach dem US-Angriff auf Kuba gefragt. Der DAX schließt 0,57 % höher bei 26.454,58 Punkten, der sechste Gewinntag in Folge und der höchste Stand seit Mitte November. Autowerte lagen am Indexende.",
+ "claves": ["DAX +0,57 %: sechster Gewinntag trotz US-Angriff auf Kuba (dpa-AFX)",
+            "Rheinmetall +3,19 %: Rüstungswerte gefragt (dpa-AFX)",
+            "Autowerte am DAX-Ende: BMW −1,21 %, Volkswagen −1,12 %",
+            "DAX 2,0 % unter dem Rekordhoch vom 12. November (berechnet)"],
+ "tags": ["Rheinmetall Aktie", "Rheinmetall", "Commerzbank", "BMW", "Volkswagen", "Kuba"],
+ "escenas": [
+  {"tipo": "titulo", "kicker": "DAX · Handelstag vom", "fecha": "Mo., 28. Dezember 2026",
+   "indices": [["DAX", "+0,57 %", "26.454,58", "teal"]], "foto": "RHM",
+   "pregunta": "Sechs Gewinntage",
+   "voz": "DAX, Montag, 28. Dezember. Sechs Gewinntage in Folge."},
+  {"tipo": "cifra", "n": 1, "label": "Das Wichtigste", "big": "+0,57 %", "delta": "DAX schließt bei 26.455 Punkten", "color": "teal",
+   "nota": "Plus trotz US-Angriff auf Kuba,\nhöchster Stand seit Mitte November\n(dpa-AFX).",
+   "voz": "Eins. Der DAX steigt um 0,6 Prozent, trotz des US-Angriffs auf Kuba. Höchster Stand seit Mitte November."},
+  {"tipo": "cifra", "n": 2, "label": "Gewinner und Verlierer", "big": "+3,19 %", "delta": "Rheinmetall vorn", "color": "teal",
+   "barras": [["Rheinmetall", 3.19], ["Commerzbank", 2.15], ["Volkswagen", -1.12], ["BMW", -1.21]],
+   "nota": "Rüstungswerte gefragt,\nAutowerte am Ende (dpa-AFX).",
+   "voz": "Zwei. Rheinmetall plus 3,2 Prozent, Rüstungswerte waren gefragt. Autowerte wie BMW am Ende."},
+  {"tipo": "kpis", "n": 3, "label": "Charttechnik DAX",
+   "items": [["62", "RSI 14", "blue"], ["+5,3 %", "über der 200-Tage-Linie (berechnet)", "teal"], ["−2,0 %", "unter dem Rekordhoch vom 12. November", "neg"]],
+   "nota": "Das sind Daten, keine Kauf- oder Verkaufssignale.",
+   "voz": "Drei. Noch zwei Prozent bis zum Rekordhoch vom November."},
+  {"tipo": "fin", "nombre": "Wall Street auf Deutsch", "titular": "Morgen früh:\nWall Street", "cta": "Tagesbericht vor Börsenstart",
+   "pregunta": "Überrascht Sie das\nRheinmetall-Plus?",
+   "voz": "Überrascht Sie das Rheinmetall-Plus? Schreiben Sie es in die Kommentare. Morgen früh: Tagesbericht. Keine Anlageberatung."}
+ ]
+}
