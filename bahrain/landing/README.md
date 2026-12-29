@@ -1,6 +1,6 @@
 # Landing de herramientas de Bahrain AI Stocks — https://aiacciones.es/bahrain/
 
-Página de conversión del canal (enlaces de afiliado de TradingView), con su aviso legal y su página de privacidad,
+Página de conversión del canal (diseño azul marino y rojo desde el 29-dic-2026; la sección AvaTrade solo sale si config.json trae la clave `avatrade`, como en qatar/landing/) (enlaces de afiliado de TradingView), con su aviso legal y su página de privacidad,
 en el idioma del canal. Daniel, 11-dic-2026. Es **solo de este canal**: no depende de aiacciones.es ni de las landings de los otros canales.
 
 | Pieza | Dónde |
