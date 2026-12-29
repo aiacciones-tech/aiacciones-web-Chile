@@ -78,6 +78,12 @@ h2{font-size:clamp(24px,3.5vw,30px);line-height:1.25;margin:0}h3{font-size:19px;
 .btn:hover{color:#fff;background:var(--red2);transform:translateY(-2px)}
 .ava .btn{background:var(--navy);box-shadow:0 8px 20px rgba(15,34,64,.25)}.ava .btn:hover{background:var(--navy2)}
 .ava-banners{display:flex;flex-wrap:wrap;gap:16px;justify-content:center;align-items:center;margin:18px 0}.ava-banners img{display:block;border-radius:12px;max-width:min(100%,360px);box-shadow:0 6px 18px rgba(0,0,0,.12)}
+.ava-video{width:min(100%,560px);aspect-ratio:16/9;border-radius:12px;overflow:hidden;background:#0a1830;box-shadow:0 8px 24px rgba(15,34,64,.18)}.ava-video iframe{display:block;width:100%;height:100%;border:0}
+.ava-play{all:unset;box-sizing:border-box;cursor:pointer;width:100%;height:100%;display:grid;place-content:center;justify-items:center;gap:8px;color:#fff;text-align:center;padding:16px;font-weight:700;background:radial-gradient(400px 200px at 50% 0,rgba(206,17,38,.35),transparent 70%),linear-gradient(160deg,#0f2240,#0a1830)}
+.ava-play small{font-weight:400;font-size:13px;color:#9fb0c8;max-width:380px}
+.ava-play .play{width:64px;height:64px;border-radius:50%;background:var(--red);box-shadow:0 8px 20px rgba(206,17,38,.4);position:relative;transition:transform .15s}
+.ava-play .play::after{content:"";position:absolute;inset:0;margin:auto;width:0;height:0;border-top:12px solid transparent;border-bottom:12px solid transparent;border-left:20px solid #fff;transform:translateX(3px)}
+.ava-play:hover .play{transform:scale(1.08)}.ava-play:focus-visible{outline:3px solid #ff8a96;outline-offset:-3px}
 .riesgo{margin:16px 0;padding:14px 18px;border:2px solid var(--warn);border-radius:12px;background:#fdf6e7;color:#5a3d0a;font-weight:700;font-size:16px}
 .pdf{display:inline-flex;align-items:center;gap:8px;font-weight:600}
 .avisos{padding:24px 28px;background:#e9edf3;border-radius:20px;font-size:14px;color:var(--muted)}
@@ -231,15 +237,24 @@ def portada(c):
         # banner (nunca un icono roto) y queda el botón de texto con el mismo enlace de afiliado.
         imgs = "".join(afiliado(b["click"], "avatrade", f"banner-{b['id']}",
                                 f'<img src="assets/{e(b["archivo"])}" alt="{e(t["ava_alt"])}" loading="lazy">')
-                       for b in a["banners"] if b.get("archivo"))
+                       for b in a.get("banners", []) if b.get("archivo"))
+        # Vídeo oficial de AvaPartner (código que pasó Daniel): mismo iframe que crea su script, pero adaptable (16:9).
+        # Se carga solo al pulsar (privacidad: hasta entonces la página no conecta con AvaPartner ni recibe sus cookies).
+        if a.get("video"):
+            imgs += (f'<div class="ava-video"><button type="button" class="ava-play" data-src="{e(a["video"])}" data-title="{e(t["ava_alt"])}">'
+                     f'<span class="play" aria-hidden="true"></span><span>{e(t["ava_video"])}</span><small>{e(t["ava_video_nota"])}</small></button></div>'
+                     '<script>document.addEventListener("click",function(v){var b=v.target.closest(".ava-play");if(!b)return;'
+                     'var f=document.createElement("iframe");f.src=b.dataset.src+"&sid="+Math.random();f.title=b.dataset.title;'
+                     'f.setAttribute("frameborder","0");f.setAttribute("scrolling","no");f.allow="autoplay; fullscreen";b.replaceWith(f);});</script>')
         imgs = f'<div class="ava-banners">{imgs}</div>' if imgs else ""
-        boton = afiliado(a.get("enlace") or a["banners"][0]["click"], "avatrade", "boton", e(t["ava_boton"]), "btn")
+        enlace = a.get("enlace") or next((b["click"] for b in a.get("banners", [])), "")
+        boton = afiliado(enlace, "avatrade", "boton", e(t["ava_boton"]), "btn") if enlace else ""
         # Guía de AvaPartner (3.2, 3.6, 3.7): aviso de riesgo siempre junto a los banners, visible y en negrita.
         ava = f"""<section class="tool ava" id="avatrade">
 <div class="tool-head"><h2><span class="logo">AVA</span>AvaTrade</h2><span class="tag ad">{e(t['ava_tag'])}</span></div>
 <p class="riesgo">{t['ava_riesgo']}</p>
 {imgs}
-<p>{boton}</p>
+{f"<p>{boton}</p>" if boton else ""}
 {f'<p class="riesgo">{t["ava_riesgo"]}</p>' if imgs else ''}
 <p>{t['ava_intro']}</p>
 <ul>{li(t['ava_lista'])}</ul>
@@ -294,7 +309,7 @@ def main():
         escribir("assets/app.js", JS_GA)
     for nombre in c["banners"].values():
         shutil.copyfile(AQUI / "assets" / nombre, WEB / "assets" / nombre)
-    for b in (c.get("avatrade") or {}).get("banners", []):
+    for b in (c.get("avatrade") or {}).get("banners") or []:
         if b.get("archivo"):
             shutil.copyfile(AQUI / "assets" / b["archivo"], WEB / "assets" / b["archivo"])
     urls = "".join(f"<url><loc>{c['dominio']}/{r}</loc></url>" for r in ("", "legal/", "privacy/"))
