@@ -1,0 +1,33 @@
+{
+ "fecha": "2026-12-29",
+ "cabecera": "DAX am Abend · 29. Dezember 2026",
+ "out": "dax-2026-12-29-GE.mp4",
+ "fuente": "Quellen: TradingView (Xetra-Schlusskurse), dpa-AFX\nüber ariva.de (29. Dezember 2026).",
+ "titulo_yt": "DAX +0,15 %: siebter Gewinntag in Folge – Siemens Energy Aktie vorn, Rheinmetall +1,3 %",
+ "resumen": "Der DAX schließt am Dienstag, 29. Dezember, 0,15 % höher bei 26.493,64 Punkten, der siebte Gewinntag in Folge. Laut dpa-AFX war es ein ruhiger Handelstag mit geringen Umsätzen; möglicherweise half das sogenannte Window Dressing. Siemens Energy führt den DAX mit +1,84 % an, Rüstungswerte wie Rheinmetall erholten sich weiter.",
+ "claves": ["DAX +0,15 %: siebter Gewinntag in Folge, geringe Umsätze (dpa-AFX)",
+            "Siemens Energy +1,84 % an der DAX-Spitze",
+            "Rheinmetall +1,33 %: Rüstungswerte erholen sich weiter (dpa-AFX)",
+            "DAX 1,9 % unter dem Rekordhoch vom 12. November (berechnet)"],
+ "tags": ["Siemens Energy Aktie", "Siemens Energy", "Rheinmetall", "Henkel", "Window Dressing"],
+ "escenas": [
+  {"tipo": "titulo", "kicker": "DAX · Handelstag vom", "fecha": "Di., 29. Dezember 2026",
+   "indices": [["DAX", "+0,15 %", "26.493,64", "teal"], ["MDAX", "+0,61 %", "31.508,50", "teal"]],
+   "pregunta": "Sieben Gewinntage",
+   "voz": "DAX, Dienstag, 29. Dezember. Sieben Gewinntage in Folge."},
+  {"tipo": "cifra", "n": 1, "label": "Das Wichtigste", "big": "+0,15 %", "delta": "DAX schließt bei 26.494 Punkten", "color": "teal",
+   "nota": "Ruhiger Handel, geringe Umsätze,\nmöglicherweise Window Dressing\n(dpa-AFX).",
+   "voz": "Eins. Der DAX steigt nur leicht, bei geringen Umsätzen. Möglicherweise half Window Dressing zum Jahresende."},
+  {"tipo": "cifra", "n": 2, "label": "Gewinner und Verlierer", "big": "+1,84 %", "delta": "Siemens Energy vorn", "color": "teal",
+   "barras": [["Siemens Energy", 1.84], ["Rheinmetall", 1.33], ["Merck KGaA", -1.05], ["Henkel", -1.13]],
+   "nota": "Rüstungswerte erholen sich\nweiter (dpa-AFX).",
+   "voz": "Zwei. Siemens Energy vorn mit 1,8 Prozent. Rheinmetall plus 1,3 Prozent, Rüstungswerte erholen sich weiter."},
+  {"tipo": "kpis", "n": 3, "label": "Charttechnik DAX",
+   "items": [["63", "RSI 14", "blue"], ["+5,4 %", "über der 200-Tage-Linie (berechnet)", "teal"], ["−1,9 %", "unter dem Rekordhoch vom 12. November", "neg"]],
+   "nota": "Das sind Daten, keine Kauf- oder Verkaufssignale.",
+   "voz": "Drei. Noch 1,9 Prozent bis zum Rekordhoch vom November."},
+  {"tipo": "fin", "nombre": "Wall Street auf Deutsch", "titular": "Morgen früh:\nWall Street", "cta": "Tagesbericht vor Börsenstart",
+   "pregunta": "Haben Sie Siemens Energy\nim Depot?",
+   "voz": "Haben Sie Siemens Energy im Depot? Schreiben Sie es in die Kommentare. Morgen früh: Tagesbericht. Keine Anlageberatung."}
+ ]
+}
