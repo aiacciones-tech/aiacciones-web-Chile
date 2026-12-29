@@ -317,5 +317,27 @@
 "st": "C",
 "nota": "Anunciado el 23-dic-2026.",
 "sort": "2027-02-25"
+},
+{
+"n": "Viña Concha y Toro",
+"t": "CONCHATORO",
+"monto": "$5,00",
+"tipo": "Provisorio",
+"limite": "22 dic 2026",
+"pago": "29 dic 2026",
+"st": "C",
+"nota": "",
+"sort": "2026-12-29"
+},
+{
+"n": "Viña Concha y Toro",
+"t": "CONCHATORO",
+"monto": "$5,00",
+"tipo": "Provisorio",
+"limite": "22 mar 2027",
+"pago": "30 mar 2027",
+"st": "C",
+"nota": "Segundo provisorio de $5,00.",
+"sort": "2027-03-30"
 }
 ]
