@@ -16,7 +16,14 @@ en el idioma del canal. Daniel, 11-dic-2026. Es **solo de este canal**: no depen
 2. Fusiona en `main`: el workflow `landing-GE.yml` la publica solo. No toques `espana/` ni las carpetas `landing/` de otros canales.
 
 ## Reglas
-- Solo enlaces de afiliado de **TradingView** (`aff_id=1176842`) y **Stock Analysis** (`ref=danielES`), con `rel="sponsored"` y el aviso de publicidad.
+- Solo enlaces de afiliado de **TradingView** (`aff_id=1176842`), **Stock Analysis** (`ref=danielES`) y **AvaTrade** (AvaPartner, `affid=241033`, `affsub1=GLOBALWSGERMAN`, banner 38045 y vídeo 38461; Daniel, 29-dic-2026), con `rel="sponsored"` y el aviso de publicidad.
+- AvaTrade (bróker de CFD, no herramienta) va arriba, marcado «Anzeige». Para DE/AT atiende **AVA Trade EU Ltd** (Central Bank of Ireland, C53877). Aviso ESMA oficial en alemán con el porcentaje de cuentas minoristas que pierden dinero
+  **encima y debajo** de la publicidad, en negrita, +18. El porcentaje cambia cada trimestre: cámbialo en `avatrade.porcentaje` y en `textos.ava_riesgo` a la vez (fuente y fecha en `porcentaje_fuente`).
+  Suiza: AvaTrade no tiene licencia de la FINMA (lo dice la página). Nada de «fácil», «seguro», «sin experiencia», «el mejor» ni promesas de ganancias (guía de AvaPartner).
+- Banner de AvaTrade: solo el cuadrado, alojado en `assets/` (las imágenes de tracking.avapartner.com no cargan fuera). Sin `avatrade.enlace` la sección no sale.
+- Vídeo de AvaTrade con **dos clics**: el iframe de AvaPartner solo se carga al pulsar «Video laden» (§ 25 TDDDG). Sin clic, la página no hace ninguna petición a terceros.
+- AvaTrade **no** se menciona dentro de los vídeos de análisis del canal.
+- Caché: `styles.css?v=<hash>` y `video.js?v=<hash>` cambian solos con cada cambio de contenido.
 - Nunca tono de recomendación de inversión, ni descuentos, ni «la mejor plataforma». Mantén los avisos de riesgo.
 - Sin Analytics: la página no pone cookies. Si algún día se rellena `ga_id` en config.json, sale un aviso de cookies,
   pero **antes** hay que reescribir la sección de datos de `textos.privacidad.html` para contar Google Analytics.

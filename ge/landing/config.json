@@ -9,6 +9,24 @@
  "ga_id": "",
  "tradingview": "https://www.tradingview.com/?aff_id=1176842",
  "stockanalysis": "https://stockanalysis.com/pro/?ref=danielES",
+ "avatrade": {
+  "nota": "Daniel, 29-dic-2026. Enlace del banner 38045 y vídeo 38461 de AvaPartner (affsub1=GLOBALWSGERMAN), que pasó Daniel el 29-dic-2026. Sin 'enlace' no sale la sección. Banners que pasó Daniel (capturas, las imágenes remotas de AvaPartner no cargan): solo se muestra el cuadrado; el vertical queda guardado. El porcentaje del aviso cambia cada trimestre: actualizar 'porcentaje' y el texto ava_riesgo a la vez.",
+  "entidad": "AVA Trade EU Ltd, Central Bank of Ireland, Ref. C53877 (MiFID)",
+  "porcentaje": 65,
+  "porcentaje_fuente": "65 % (Stand 15.12.2026) según BrokerChooser y aktiendepot24 (23.11.2026); confirmar en AvaPartner. El banner de AvaPartner trae impreso 70 %.",
+  "enlace": "https://tracking.avapartner.com/imp/click/?affid=241033&bannerid=38045&adTheme=853&affsub1=GLOBALWSGERMAN&campaign=248923&campaignName=Default%20Campaign&tag=241033",
+  "video": "https://tracking.avapartner.com/impression/?affid=241033&videoId=38461&adTheme=880&controls=true&muted=true&autoplay=false&affsub1=GLOBALWSGERMAN&campaign=248923&campaignName=Default%20Campaign&tag=241033",
+  "riesgo_pdf": "https://www.avatrade.de/about-avatrade/legal-documentation",
+  "imagen": {
+   "cuadrado": "avatrade-index-de-cuadrado.jpg",
+   "ancho": 357,
+   "alto": 356,
+   "guardadas": [
+    "avatrade-index-de-355x447.jpg"
+   ]
+  },
+  "banner_id": 38045
+ },
  "banners": {
   "728": "tradingview-728x90.jpg",
   "1456": "tradingview-1456x180.jpg",
@@ -24,11 +42,11 @@
  },
  "textos": {
   "titulo": "Unsere Tools",
-  "descripcion": "Die Tools, mit denen Wall Street auf Deutsch US-Aktien und den DAX verfolgt, wie TradingView und Stock Analysis, mit Werbe- und Risikohinweisen.",
+  "descripcion": "Die Tools, mit denen Wall Street auf Deutsch US-Aktien und den DAX verfolgt, wie TradingView und Stock Analysis, und Werbung von AvaTrade, mit Werbe- und Risikohinweisen.",
   "eyebrow": "Wall Street auf Deutsch",
   "h1": "Tools für US-Aktien und den DAX",
   "lede": "Die Tools, mit denen wir die Videos von Wall Street auf Deutsch auf YouTube vorbereiten. Du kannst sie nutzen, um die Wall Street und den DAX zu verfolgen und das Erklärte selbst nachzuvollziehen.",
-  "publi": "<b>Werbung.</b> Diese Seite enthält Affiliate-Links. Wenn du darüber ein kostenpflichtiges Abo abschließt, erhalten wir möglicherweise eine Provision. Für dich entstehen keine Mehrkosten. Wir nennen nur Tools, die wir selbst nutzen, und die Provision ändert nichts an unseren Analysen.",
+  "publi": "<b>Werbung.</b> Diese Seite enthält Affiliate-Links und eine Anzeige von AvaTrade. Wenn du darüber ein kostenpflichtiges Abo abschließt oder ein Konto eröffnest, erhalten wir möglicherweise eine Provision. Für dich entstehen keine Mehrkosten. Die Provision ändert nichts an unseren Analysen, und nichts auf dieser Seite ist eine Anlage- oder Handelsempfehlung.",
   "banner_alt": "TradingView: Das schnellste Mittel, um die Märkte im Auge zu behalten. Chart öffnen",
   "tv_intro": "TradingView ist eine Plattform für Charts und Marktdaten, die im Browser und auf dem Handy läuft. Daraus stammen die Kurse, Kerzen und viele Kennzahlen in unseren Videos zur Wall Street und zum DAX, immer mit Datum.",
   "que_puedes_h": "Was du damit machen kannst",
@@ -52,7 +70,7 @@
   "sa_planes": "Die Website ist mit Einschränkungen kostenlos nutzbar. Das kostenpflichtige Abo Stock Analysis Pro erweitert die Datenhistorie, die Downloads und den Screener. Preise und Leistungen legt Stock Analysis fest und können sich ändern: Prüfe sie vor dem Abschluss auf der Website.",
   "sa_boton": "Stock Analysis Pro ansehen",
   "avisos": [
-   "Werbung: Die Links auf dieser Seite sind Affiliate-Links. Weder TradingView noch Stock Analysis haben unsere Videos oder Analysen geprüft oder gesponsert.",
+   "Werbung: Die Links auf dieser Seite sind Affiliate-Links, der Bereich AvaTrade ist eine Anzeige. Weder TradingView noch Stock Analysis noch AvaTrade haben unsere Videos oder Analysen geprüft oder gesponsert, und wir sprechen nicht in ihrem Namen. Wir sind ein unabhängiger Werbepartner, kein Vertreter oder Vermittler dieser Unternehmen.",
    "Nur zur Information und Bildung. Keine Anlageberatung und keine persönliche Empfehlung. Wende dich vor einer Anlage an ein zugelassenes Institut (in Deutschland von der BaFin beaufsichtigt).",
    "TradingView ist ein Chart- und Datentool. Wenn du darüber einen Broker zum Handeln verbindest, prüfe vorher, ob er in deinem Land zugelassen ist.",
    "Aktienanlagen sind mit dem Risiko von Verlusten bis zum Totalverlust verbunden. Gehebelte Produkte wie CFDs sind komplex und bergen ein hohes Risiko, schnell Geld zu verlieren. Vergangene Wertentwicklungen sind kein Indikator für künftige Ergebnisse, und die Chartanalyse sagt keine Kursentwicklung voraus.",
@@ -75,7 +93,7 @@
    "l_nif": "Steuernummer",
    "l_domicilio": "Anschrift",
    "l_correo": "E-Mail",
-   "html": "<h2>Angaben zum Anbieter</h2>\n{titular}\n<p>Diese Seite gehört zum Projekt AIAcciones und zum YouTube-Kanal Wall Street auf Deutsch.</p>\n<h2>Art der Inhalte</h2><p>Information und Bildung auf Grundlage öffentlich verfügbarer Informationen. Keine Anlageberatung, kein Angebot zum Kauf oder Verkauf von Wertpapieren und keine persönliche Empfehlung; deine persönliche Situation, Ziele und Risikobereitschaft werden nicht berücksichtigt.</p>\n<h2>Werbung und Affiliate-Links</h2><p>Die Tools-Seite enthält als Werbung gekennzeichnete Affiliate-Links (TradingView und Stock Analysis). Wenn du darüber ein kostenpflichtiges Abo abschließt, erhalten wir möglicherweise eine Provision, ohne Mehrkosten für dich. Die Provision beeinflusst unsere Analysen nicht.</p>\n<h2>Interessenkonflikte</h2><p>Das Projekt und seine Autoren halten keine Positionen in den besprochenen Unternehmen und erhalten von ihnen keine Zahlungen.</p>\n<h2>Risiken</h2><p>Aktienanlagen sind mit dem Risiko von Verlusten bis zum Totalverlust verbunden. Vergangene Wertentwicklungen sind kein Indikator für künftige Ergebnisse. Daten können Fehler enthalten; prüfe sie in den Originalquellen.</p>\n<h2>Produktion</h2><p>Skripte, Grafiken und Sprecherstimme (synthetische Stimme) der Videos werden mit Werkzeugen der künstlichen Intelligenz erstellt und anhand der genannten Quellen geprüft.</p>"
+   "html": "<h2>Angaben zum Anbieter</h2>\n{titular}\n<p>Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV: Daniel Weinstein, Anschrift wie oben.</p>\n<p>Diese Seite gehört zum Projekt AIAcciones und zum YouTube-Kanal Wall Street auf Deutsch.</p>\n<h2>Art der Inhalte</h2><p>Information und Bildung auf Grundlage öffentlich verfügbarer Informationen. Keine Anlageberatung, kein Angebot zum Kauf oder Verkauf von Wertpapieren und keine persönliche Empfehlung; deine persönliche Situation, Ziele und Risikobereitschaft werden nicht berücksichtigt.</p>\n<h2>Werbung und Affiliate-Links</h2><p>Die Tools-Seite enthält als Werbung gekennzeichnete Affiliate-Links (TradingView und Stock Analysis) und eine als «Anzeige» gekennzeichnete Werbung von AvaTrade. Wenn du darüber ein kostenpflichtiges Abo abschließt oder ein Konto eröffnest, erhalten wir möglicherweise eine Provision, ohne Mehrkosten für dich. Die Provision beeinflusst unsere Analysen nicht. Wir sind unabhängiger Werbepartner (Affiliate), kein Vertreter, vertraglich gebundener Vermittler oder Anlageberater dieser Unternehmen, und wir nehmen keine Aufträge entgegen.</p><p>AvaTrade (AVA Trade EU Ltd, Central Bank of Ireland, Ref. C53877) bietet CFDs an. CFDs sind komplexe Instrumente und gehen wegen der Hebelwirkung mit dem hohen Risiko einher, schnell Geld zu verlieren. Nur für Volljährige. In unseren Analysevideos wird AvaTrade nicht erwähnt.</p>\n<h2>Interessenkonflikte</h2><p>Das Projekt und seine Autoren halten keine Positionen in den besprochenen Unternehmen und erhalten von ihnen keine Zahlungen.</p>\n<h2>Risiken</h2><p>Aktienanlagen sind mit dem Risiko von Verlusten bis zum Totalverlust verbunden. Vergangene Wertentwicklungen sind kein Indikator für künftige Ergebnisse. Daten können Fehler enthalten; prüfe sie in den Originalquellen.</p>\n<h2>Produktion</h2><p>Skripte, Grafiken und Sprecherstimme (synthetische Stimme) der Videos werden mit Werkzeugen der künstlichen Intelligenz erstellt und anhand der genannten Quellen geprüft.</p>"
   },
   "privacidad": {
    "eyebrow": "Rechtliches",
@@ -85,7 +103,25 @@
    "l_nif": "Steuernummer",
    "l_domicilio": "Anschrift",
    "l_correo": "E-Mail",
-   "html": "<h2>Verantwortlicher</h2>\n{titular}\n<h2>Welche Daten wir erheben</h2><p>Diese Seite hat keine Benutzerkonten und keine Formulare und setzt keine Cookies oder Analysewerkzeuge ein. Der Hosting-Server kann aus Sicherheitsgründen technische Zugriffsprotokolle (etwa die IP-Adresse) für die vom Anbieter festgelegte Dauer speichern (Art. 6 Abs. 1 lit. f DSGVO).</p>\n<h2 id=\"afiliados\">Affiliate-Links</h2><p>Die Links zu TradingView und Stock Analysis enthalten unseren Partnercode in der Adresse, damit die Plattform erkennt, dass du von uns kommst. Beim Klick gelangst du auf die Website des Anbieters, für die dessen eigene Datenschutz- und Cookie-Richtlinien gelten.</p>\n<h2>YouTube</h2><p>Links zu YouTube sind einfache Links; wir binden keine Videos ein. Erst wenn du ein Video öffnest, gelangst du zu YouTube, für das dessen eigene Datenschutzerklärung gilt.</p>\n<h2>Deine Rechte</h2><p>Du hast das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung und Widerspruch sowie das Recht, dich bei einer Datenschutzaufsichtsbehörde zu beschweren. Schreib uns dazu an die oben genannte E-Mail-Adresse.</p>"
-  }
+   "html": "<h2>Verantwortlicher</h2>\n{titular}\n<h2>Welche Daten wir erheben</h2><p>Diese Seite hat keine Benutzerkonten und keine Formulare und setzt keine Cookies oder Analysewerkzeuge ein. Der Hosting-Server kann aus Sicherheitsgründen technische Zugriffsprotokolle (etwa die IP-Adresse) für die vom Anbieter festgelegte Dauer speichern (Art. 6 Abs. 1 lit. f DSGVO).</p>\n<h2 id=\"afiliados\">Affiliate-Links</h2><p>Die Links zu TradingView und Stock Analysis enthalten unseren Partnercode in der Adresse, damit die Plattform erkennt, dass du von uns kommst. Beim Klick gelangst du auf die Website des Anbieters, für die dessen eigene Datenschutz- und Cookie-Richtlinien gelten.</p>\n<h2 id=\"avatrade\">Anzeige von AvaTrade</h2><p>Das Bild der AvaTrade-Anzeige liegt auf unserem eigenen Server; beim bloßen Aufruf der Seite wird keine Verbindung zu AvaTrade oder AvaPartner hergestellt. Die Links zu AvaTrade führen über den Tracking-Server des Partnerprogramms AvaPartner (<span class=\"ltr\">tracking.avapartner.com</span>), damit der Klick uns zugeordnet werden kann. Erst wenn du einen dieser Links anklickst, gelangst du dorthin; dann gelten die Datenschutz- und Cookie-Richtlinien von AvaTrade.</p><p>Das Werbevideo von AvaTrade wird erst geladen, wenn du auf «Video laden» klickst. Mit diesem Klick willigst du ein, dass dein Browser eine Verbindung zu <span class=\"ltr\">tracking.avapartner.com</span> aufbaut; dabei werden Daten wie deine IP-Adresse, Browserangaben und die Anzeige des Videos übertragen, und AvaPartner kann Cookies oder ähnliche Technologien einsetzen (Art. 6 Abs. 1 lit. a DSGVO, § 25 Abs. 1 TDDDG). Die Einwilligung gilt nur für diesen Seitenaufruf; lädst du die Seite neu, wird das Video nicht automatisch geladen. Ohne Klick wird nichts übertragen.</p>\n<h2>YouTube</h2><p>Links zu YouTube sind einfache Links; wir binden keine Videos ein. Erst wenn du ein Video öffnest, gelangst du zu YouTube, für das dessen eigene Datenschutzerklärung gilt.</p>\n<h2>Deine Rechte</h2><p>Du hast das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung und Widerspruch sowie das Recht, dich bei einer Datenschutzaufsichtsbehörde zu beschweren. Schreib uns dazu an die oben genannte E-Mail-Adresse.</p>"
+  },
+  "tag_tool": "Tool, das wir nutzen",
+  "ava_tag": "Anzeige",
+  "ava_alt": "Anzeige von AvaTrade: Index-Trading mit CFDs",
+  "ava_riesgo": "<b>CFDs sind komplexe Instrumente und gehen wegen der Hebelwirkung mit dem hohen Risiko einher, schnell Geld zu verlieren. 65 % der Kleinanlegerkonten verlieren Geld, wenn sie mit diesem Anbieter CFDs handeln.</b> Sie sollten überlegen, ob Sie verstehen, wie CFDs funktionieren, und ob Sie es sich leisten können, das hohe Risiko einzugehen, Ihr Geld zu verlieren. <span class=\"ab18\">18+</span>Nur für Volljährige.",
+  "ava_boton": "Zur Website von AvaTrade",
+  "ava_video_h": "Im Video: So funktioniert AvaTrade",
+  "ava_video_p": "Dies ist ein Werbevideo von AvaTrade, keine Analyse von Wall Street auf Deutsch. Es zeigt die Plattform von AvaTrade für CFDs auf Indizes. Denk daran: CFDs bergen ein hohes Risiko, Geld zu verlieren.",
+  "ava_video_t": "Werbevideo von AvaTrade",
+  "ava_video_boton": "Video laden",
+  "ava_video_consent": "Erst beim Klick wird das Video vom Partnerprogramm AvaPartner (<span class=\"ltr\">tracking.avapartner.com</span>) geladen. Dabei werden Daten wie deine IP-Adresse übertragen, und es können Cookies gesetzt werden. <a href=\"privacy/index.html#avatrade\">Datenschutz</a>",
+  "ava_intro": "AvaTrade ist ein Broker, der CFDs auf Devisen, Aktien, Rohstoffe, Indizes und ETFs anbietet. Kunden aus Deutschland und Österreich betreut die AVA Trade EU Ltd mit Sitz in Irland, die von der Central Bank of Ireland zugelassen und beaufsichtigt wird (Ref. C53877). Dies ist bezahlte Werbung: Wir nutzen AvaTrade nicht für unsere Videos und beziehen keine Daten von dort.",
+  "ava_lista": [
+   "Mit CFDs kaufst du nicht den Basiswert selbst (Aktie, Index, Währung oder Rohstoff), sondern handelst auf seine Kursdifferenz.",
+   "CFDs sind komplexe Produkte. Der Hebel vergrößert Gewinne und Verluste gleichermaßen, und du kannst dein eingesetztes Geld schnell verlieren. Für Privatkunden gelten in der EU Hebelgrenzen und ein Schutz vor negativem Kontosaldo.",
+   "Nur für Personen ab 18 Jahren, die ausreichend Kenntnisse und Erfahrung mit diesen Produkten haben.",
+   "Schweiz: AvaTrade ist nicht von der FINMA zugelassen. Prüfe vor einer Kontoeröffnung, welche Gesellschaft dein Konto führt und welche Aufsicht für sie gilt."
+  ],
+  "ava_pdf": "Risikohinweise und rechtliche Dokumente von AvaTrade lesen"
  }
 }
