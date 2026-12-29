@@ -10,11 +10,11 @@
  "tradingview": "https://www.tradingview.com/?aff_id=1176842",
  "stockanalysis": "https://stockanalysis.com/pro/?ref=danielES",
  "avatrade": {
-  "nota": "Daniel, 29-dic-2026. Enlace del banner 38045 y vídeo 38461 de AvaPartner (affsub1=GLOBALWSGERMAN), que pasó Daniel el 29-dic-2026. Sin 'enlace' no sale la sección. Banners que pasó Daniel (capturas, las imágenes remotas de AvaPartner no cargan): solo se muestra el cuadrado; el vertical queda guardado. El porcentaje del aviso cambia cada trimestre: actualizar 'porcentaje' y el texto ava_riesgo a la vez. 29-dic: Daniel cambió el banner por el de Fórmula 1 (cuadrado 307x312); el de índices queda guardado. Falta el bannerid del F1 para el enlace.",
+  "nota": "Daniel, 29-dic-2026. Enlace del banner 38045 y vídeo 38461 de AvaPartner (affsub1=GLOBALWSGERMAN), que pasó Daniel el 29-dic-2026. Sin 'enlace' no sale la sección. Banners que pasó Daniel (capturas, las imágenes remotas de AvaPartner no cargan): solo se muestra el cuadrado; el vertical queda guardado. El porcentaje del aviso cambia cada trimestre: actualizar 'porcentaje' y el texto ava_riesgo a la vez. 29-dic: Daniel cambió el banner por el de Fórmula 1 (cuadrado 307x312); el de índices queda guardado. Enlace del banner F1: bannerid 37427.",
   "entidad": "AVA Trade EU Ltd, Central Bank of Ireland, Ref. C53877 (MiFID)",
   "porcentaje": 66,
   "porcentaje_fuente": "66 %: banner oficial F1 de AvaPartner (29-dic-2026) y ficha de AvaSocial (app de AvaTrade) en Google Play. Antes 65 % según BrokerChooser (15-dic).",
-  "enlace": "https://tracking.avapartner.com/imp/click/?affid=241033&bannerid=38045&adTheme=853&affsub1=GLOBALWSGERMAN&campaign=248923&campaignName=Default%20Campaign&tag=241033",
+  "enlace": "https://tracking.avapartner.com/imp/click/?affid=241033&bannerid=37427&adTheme=827&affsub1=GLOBALWSGERMAN&campaign=248923&campaignName=Default%20Campaign&tag=241033",
   "video": "https://tracking.avapartner.com/impression/?affid=241033&videoId=38461&adTheme=880&controls=true&muted=true&autoplay=false&affsub1=GLOBALWSGERMAN&campaign=248923&campaignName=Default%20Campaign&tag=241033",
   "riesgo_pdf": "https://www.avatrade.de/about-avatrade/legal-documentation",
   "imagen": {
@@ -26,7 +26,7 @@
     "avatrade-index-de-355x447.jpg"
    ]
   },
-  "banner_id": 38045
+  "banner_id": 37427
  },
  "banners": {
   "728": "tradingview-728x90.jpg",
