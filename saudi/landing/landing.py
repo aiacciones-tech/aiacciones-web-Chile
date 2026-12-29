@@ -57,7 +57,7 @@ h2{font-size:clamp(24px,3.5vw,30px);line-height:1.25;margin:0}h3{font-size:19px;
 .btn{display:inline-block;padding:13px 26px;background:var(--green);color:#fff;border-radius:10px;text-decoration:none;font-weight:700;margin-top:10px;box-shadow:0 6px 16px rgba(11,93,59,.25)}
 .btn:hover{color:#fff;background:var(--green2)}
 .ava .btn{background:#1d2b4f;box-shadow:0 6px 16px rgba(29,43,79,.25)}.ava .btn:hover{background:#121c36}
-.ava-banners{display:grid;gap:14px;justify-items:center;margin:18px 0}.ava-banners img{display:block;border-radius:10px}
+.ava-banners{display:grid;gap:14px;justify-items:center;margin:18px 0}.ava-banners img{display:block;border-radius:12px;box-shadow:0 8px 24px rgba(0,0,0,.18)}
 .riesgo{margin:16px 0;padding:14px 18px;border:2px solid var(--warn);border-radius:12px;background:#fdf6e7;color:#5a3d0a;font-weight:700;font-size:16px}
 .pdf{display:inline-flex;align-items:center;gap:8px;font-weight:600}
 .avisos{padding:22px 26px;background:#e9eeeb;border-radius:16px;font-size:14px;color:var(--muted)}
@@ -179,13 +179,13 @@ def portada(c):
     ava = ""
     if c.get("avatrade"):
         a = c["avatrade"]
-        # Si el banner tiene "archivo" (imagen bajada de AvaPartner a assets/), se sirve desde aquí: la imagen remota de
-        # tracking.avapartner.com no carga en muchos navegadores (Cloudflare / bloqueadores). Sin archivo, no se pinta el
-        # banner (nunca un icono roto) y queda el botón de texto con el mismo enlace de afiliado.
-        imgs = "".join(afiliado(b["click"], "avatrade", f"banner-{b['id']}",
-                                f'<img src="assets/{e(b["archivo"])}" alt="{e(t["ava_alt"])}" loading="lazy">')
-                       for b in a["banners"] if b.get("archivo"))
-        imgs = f'<div class="ava-banners">{imgs}</div>' if imgs else ""
+        # Imagen alojada en assets/ (la remota de tracking.avapartner.com no carga): horizontal en ordenador, cuadrada en móvil.
+        im = a.get("imagen") or {}
+        imgs = ""
+        if im.get("movil"):
+            pic = (f'<picture>' + (f'<source media="(min-width: 700px)" srcset="assets/{e(im["escritorio"])}">' if im.get("escritorio") else "")
+                   + f'<img src="assets/{e(im["movil"])}" alt="{e(t["ava_alt"])}" loading="lazy"></picture>')
+            imgs = f'<div class="ava-banners">{afiliado(a.get("enlace") or a["banners"][0]["click"], "avatrade", "banner", pic)}</div>'
         boton = afiliado(a.get("enlace") or a["banners"][0]["click"], "avatrade", "boton", e(t["ava_boton"]), "btn")
         # Guía de AvaPartner (3.2, 3.6, 3.7): aviso de riesgo siempre junto a los banners, visible y en negrita.
         ava = f"""<section class="tool ava" id="avatrade">
@@ -247,9 +247,10 @@ def main():
         escribir("assets/app.js", JS_GA)
     for nombre in c["banners"].values():
         shutil.copyfile(AQUI / "assets" / nombre, WEB / "assets" / nombre)
-    for b in (c.get("avatrade") or {}).get("banners", []):
-        if b.get("archivo"):
-            shutil.copyfile(AQUI / "assets" / b["archivo"], WEB / "assets" / b["archivo"])
+    im = (c.get("avatrade") or {}).get("imagen") or {}
+    for nombre in [im.get("escritorio"), im.get("movil")]:
+        if nombre:
+            shutil.copyfile(AQUI / "assets" / nombre, WEB / "assets" / nombre)
     urls = "".join(f"<url><loc>{c['dominio']}/{r}</loc></url>" for r in ("", "legal/", "privacy/"))
     escribir("sitemap.xml", f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{urls}</urlset>\n')
     escribir("robots.txt", f"User-agent: *\nAllow: /\nSitemap: {c['dominio']}/sitemap.xml\n")
