@@ -78,13 +78,12 @@ h2{font-size:clamp(24px,3.5vw,30px);line-height:1.25;margin:0}h3{font-size:19px;
 .btn:hover{color:#fff;background:var(--red2);transform:translateY(-2px)}
 .ava .btn{background:var(--navy);box-shadow:0 8px 20px rgba(15,34,64,.25)}.ava .btn:hover{background:var(--navy2)}
 .ava-banners{display:flex;flex-wrap:wrap;gap:16px;justify-content:center;align-items:center;margin:18px 0}.ava-banners img{display:block;border-radius:12px;max-width:min(100%,360px);box-shadow:0 6px 18px rgba(0,0,0,.12)}
-.ava-video{width:min(100%,560px);aspect-ratio:16/9;border-radius:12px;overflow:hidden;background:#0a1830;box-shadow:0 8px 24px rgba(15,34,64,.18)}.ava-video iframe{display:block;width:100%;height:100%;border:0}
-.ava-play{all:unset;box-sizing:border-box;cursor:pointer;width:100%;height:100%;display:grid;place-content:center;justify-items:center;gap:8px;color:#fff;text-align:center;padding:16px;font-weight:700;background:radial-gradient(400px 200px at 50% 0,rgba(206,17,38,.35),transparent 70%),linear-gradient(160deg,#0f2240,#0a1830)}
-.ava-play small{font-weight:400;font-size:13px;color:#9fb0c8;max-width:380px}
-.ava-play .play{width:64px;height:64px;border-radius:50%;background:var(--red);box-shadow:0 8px 20px rgba(206,17,38,.4);position:relative;transition:transform .15s}
-.ava-play .play::after{content:"";position:absolute;inset:0;margin:auto;width:0;height:0;border-top:12px solid transparent;border-bottom:12px solid transparent;border-left:20px solid #fff;transform:translateX(3px)}
-.ava-play:hover .play{transform:scale(1.08)}.ava-play:focus-visible{outline:3px solid #ff8a96;outline-offset:-3px}
-.riesgo{margin:16px 0;padding:14px 18px;border:2px solid var(--warn);border-radius:12px;background:#fdf6e7;color:#5a3d0a;font-weight:700;font-size:16px}
+.ava-banners{display:grid;justify-items:center;margin:18px 0}
+.ava-boton{text-align:center;margin:0}
+.ava-texto{text-align:center;max-width:620px;margin:30px auto 0}.ava-texto h3{margin:0 0 6px}.ava-texto p{margin:0;color:var(--muted)}
+.ava-video{width:400px;height:225px;margin:16px auto 18px;border-radius:12px;overflow:hidden;background:#000;box-shadow:0 8px 24px rgba(15,34,64,.18)}.ava-video iframe{width:400px;height:225px;border:0;display:block}
+@media(max-width:480px){.ava-video{zoom:.75}}
+.riesgo{margin:16px 0;text-align:center;padding:14px 18px;border:2px solid var(--warn);border-radius:12px;background:#fdf6e7;color:#5a3d0a;font-weight:700;font-size:16px}
 .pdf{display:inline-flex;align-items:center;gap:8px;font-weight:600}
 .avisos{padding:24px 28px;background:#e9edf3;border-radius:20px;font-size:14px;color:var(--muted)}
 .avisos h2{font-size:17px;color:var(--ink);margin-bottom:10px;display:flex;align-items:center;gap:8px}
@@ -99,6 +98,10 @@ footer p{margin:6px 0}
 @media(max-width:600px){.tool,.prose{padding:22px}.hero{padding:40px 0 96px}body{font-size:16px}.btn{width:100%;justify-content:center}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 """
+
+# Versión del CSS en la URL: el hosting cachea styles.css y los cambios de diseño no se veían (como en saudi/landing/).
+import hashlib
+CSS_V = hashlib.md5(CSS.encode()).hexdigest()[:8]
 
 YT_SVG = ('<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 '
           '31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8ZM9.7 15.1V8.9l5.8 3.1-5.8 3.1Z"/></svg>')
@@ -183,7 +186,7 @@ def pagina(c, ruta, titulo, descripcion, cuerpo, hero=""):
 <meta property="og:title" content="{e(titulo_full)}">
 <meta property="og:description" content="{e(descripcion)}">
 <meta property="og:url" content="{url}">
-<link rel="stylesheet" href="{r}assets/styles.css">
+<link rel="stylesheet" href="{r}assets/styles.css?v={CSS_V}">
 {ga_head(ga)}</head>
 <body>
 <header><div class="bar">
@@ -232,35 +235,31 @@ def portada(c):
     ava = ""
     if c.get("avatrade"):
         a = c["avatrade"]
-        # Si el banner tiene "archivo" (imagen bajada de AvaPartner a assets/), se sirve desde aquí: la imagen remota de
-        # tracking.avapartner.com no carga en muchos navegadores (Cloudflare / bloqueadores). Sin archivo, no se pinta el
-        # banner (nunca un icono roto) y queda el botón de texto con el mismo enlace de afiliado.
-        imgs = "".join(afiliado(b["click"], "avatrade", f"banner-{b['id']}",
-                                f'<img src="assets/{e(b["archivo"])}" alt="{e(t["ava_alt"])}" loading="lazy">')
-                       for b in a.get("banners", []) if b.get("archivo"))
-        # Vídeo oficial de AvaPartner (código que pasó Daniel): mismo iframe que crea su script, pero adaptable (16:9).
-        # Se carga solo al pulsar (privacidad: hasta entonces la página no conecta con AvaPartner ni recibe sus cookies).
+        # Banner cuadrado alojado en assets/ (las imágenes remotas de tracking.avapartner.com no cargan), enlazado al afiliado.
+        banner_ava = ""
+        if a.get("imagen"):
+            banner_ava = ('<div class="ava-banners">' + afiliado(a["enlace"], "avatrade", "banner",
+                          f'<img src="assets/{e(a["imagen"])}" width="361" height="358" alt="{e(t["ava_alt"])}" loading="lazy">') + '</div>')
+        boton = afiliado(a["enlace"], "avatrade", "boton", e(t["ava_boton"]), "btn")
+        video = ""
         if a.get("video"):
-            imgs += (f'<div class="ava-video"><button type="button" class="ava-play" data-src="{e(a["video"])}" data-title="{e(t["ava_alt"])}">'
-                     f'<span class="play" aria-hidden="true"></span><span>{e(t["ava_video"])}</span><small>{e(t["ava_video_nota"])}</small></button></div>'
-                     '<script>document.addEventListener("click",function(v){var b=v.target.closest(".ava-play");if(!b)return;'
-                     'var f=document.createElement("iframe");f.src=b.dataset.src+"&sid="+Math.random();f.title=b.dataset.title;'
-                     'f.setAttribute("frameborder","0");f.setAttribute("scrolling","no");f.allow="autoplay; fullscreen";b.replaceWith(f);});</script>')
-        imgs = f'<div class="ava-banners">{imgs}</div>' if imgs else ""
-        enlace = a.get("enlace") or next((b["click"] for b in a.get("banners", [])), "")
-        boton = afiliado(enlace, "avatrade", "boton", e(t["ava_boton"]), "btn") if enlace else ""
-        # Guía de AvaPartner (3.2, 3.6, 3.7): aviso de riesgo siempre junto a los banners, visible y en negrita.
+            video = (f'<div class="ava-texto"><h3>{e(t["ava_video_h"])}</h3><p>{t["ava_video_p"]}</p></div>'
+                     f'<div class="ava-video" style="width:400px;max-width:100%;height:225px;margin:16px auto 18px">'
+                     f'<iframe src="{e(a["video"])}" title="{e(t["ava_video_t"])}" width="400" height="225" loading="lazy" '
+                     f'frameborder="0" scrolling="no" allow="autoplay; fullscreen"></iframe></div>')
+        # Guía de AvaPartner: aviso de riesgo visible y en negrita, encima y debajo de la publicidad.
         ava = f"""<section class="tool ava" id="avatrade">
 <div class="tool-head"><h2><span class="logo">AVA</span>AvaTrade</h2><span class="tag ad">{e(t['ava_tag'])}</span></div>
 <p class="riesgo">{t['ava_riesgo']}</p>
-{imgs}
-{f"<p>{boton}</p>" if boton else ""}
-{f'<p class="riesgo">{t["ava_riesgo"]}</p>' if imgs else ''}
+{banner_ava}
+<p class="ava-boton">{boton}</p>
+{video}
+<p class="riesgo">{t['ava_riesgo']}</p>
 <p>{t['ava_intro']}</p>
 <ul>{li(t['ava_lista'])}</ul>
 <p><a class="pdf" href="{e(a['riesgo_pdf'])}" target="_blank" rel="noopener">{e(t['ava_pdf'])}</a></p>
 </section>"""
-    chips = [("#tradingview", "TradingView")] + ([("#avatrade", "AvaTrade")] if c.get("avatrade") else [])
+    chips = ([("#avatrade", "AvaTrade")] if c.get("avatrade") else []) + [("#tradingview", "TradingView")]
     hero = f"""<section class="hero"><div class="wrap hero-grid"><div>
 <p class="eyebrow">{e(t['eyebrow'])}</p>
 <h1>{t['h1']}</h1>
@@ -269,9 +268,9 @@ def portada(c):
 </div>{grafico()}</div></section>
 """
     cuerpo = f"""<p class="publi">{t['publi']}</p>
+{ava}
 {tv}
 {sa}
-{ava}
 <section class="avisos">{f"<h2>{e(t['avisos_h'])}</h2>" if t.get('avisos_h') else ''}<ul>{li(t['avisos'])}</ul></section>"""
     return pagina(c, "", t["titulo"], t["descripcion"], cuerpo, hero)
 
@@ -309,9 +308,8 @@ def main():
         escribir("assets/app.js", JS_GA)
     for nombre in c["banners"].values():
         shutil.copyfile(AQUI / "assets" / nombre, WEB / "assets" / nombre)
-    for b in (c.get("avatrade") or {}).get("banners") or []:
-        if b.get("archivo"):
-            shutil.copyfile(AQUI / "assets" / b["archivo"], WEB / "assets" / b["archivo"])
+    if (c.get("avatrade") or {}).get("imagen"):
+        shutil.copyfile(AQUI / "assets" / c["avatrade"]["imagen"], WEB / "assets" / c["avatrade"]["imagen"])
     urls = "".join(f"<url><loc>{c['dominio']}/{r}</loc></url>" for r in ("", "legal/", "privacy/"))
     escribir("sitemap.xml", f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{urls}</urlset>\n')
     escribir("robots.txt", f"User-agent: *\nAllow: /\nSitemap: {c['dominio']}/sitemap.xml\n")

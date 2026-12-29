@@ -1,6 +1,6 @@
 # Landing de herramientas de Bahrain AI Stocks — https://aiacciones.es/bahrain/
 
-Página de conversión del canal (diseño azul marino y rojo desde el 29-dic-2026; sección AvaTrade desde el mismo día con el vídeo oficial de AvaPartner, `affsub1=BAHAREIN`, que solo se carga al pulsar play para no poner cookies de terceros; más banners o enlace de clic van en `avatrade` de config.json) (enlaces de afiliado de TradingView), con su aviso legal y su página de privacidad,
+Página de conversión del canal (diseño azul marino y rojo desde el 29-dic-2026; sección AvaTrade desde el mismo día con el vídeo oficial de AvaPartner, `affsub1=Baharein` (banner y vídeo), AvaTrade va arriba, con banner cuadrado alojado y botón) (enlaces de afiliado de TradingView), con su aviso legal y su página de privacidad,
 en el idioma del canal. Daniel, 11-dic-2026. Es **solo de este canal**: no depende de aiacciones.es ni de las landings de los otros canales.
 
 | Pieza | Dónde |
