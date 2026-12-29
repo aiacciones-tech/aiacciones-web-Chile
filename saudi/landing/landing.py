@@ -160,13 +160,20 @@ def portada(c):
     ava = ""
     if c.get("avatrade"):
         a = c["avatrade"]
+        # Si el banner tiene "archivo" (imagen bajada de AvaPartner a assets/), se sirve desde aquí: la imagen remota de
+        # tracking.avapartner.com no carga en muchos navegadores (Cloudflare / bloqueadores). Sin archivo, no se pinta el
+        # banner (nunca un icono roto) y queda el botón de texto con el mismo enlace de afiliado.
         imgs = "".join(afiliado(b["click"], "avatrade", f"banner-{b['id']}",
-                                f'<img src="{e(b["img"])}" alt="{e(t["ava_alt"])}" loading="lazy">') for b in a["banners"])
+                                f'<img src="assets/{e(b["archivo"])}" alt="{e(t["ava_alt"])}" loading="lazy">')
+                       for b in a["banners"] if b.get("archivo"))
+        imgs = f'<div class="ava-banners">{imgs}</div>' if imgs else ""
+        boton = afiliado(a["banners"][0]["click"], "avatrade", "boton", e(t["ava_boton"]), "btn")
         # Guía de AvaPartner (3.2, 3.6, 3.7): aviso de riesgo siempre junto a los banners, visible y en negrita.
         ava = f"""<section class="tool">
 <h2>{e(t['ava_h'])}</h2>
 <p class="riesgo">{t['ava_riesgo']}</p>
-<div class="ava-banners">{imgs}</div>
+{imgs}
+<p>{boton}</p>
 <p class="riesgo">{t['ava_riesgo']}</p>
 <p>{t['ava_intro']}</p>
 <ul>{li(t['ava_lista'])}</ul>
@@ -217,6 +224,9 @@ def main():
         escribir("assets/app.js", JS_GA)
     for nombre in c["banners"].values():
         shutil.copyfile(AQUI / "assets" / nombre, WEB / "assets" / nombre)
+    for b in (c.get("avatrade") or {}).get("banners", []):
+        if b.get("archivo"):
+            shutil.copyfile(AQUI / "assets" / b["archivo"], WEB / "assets" / b["archivo"])
     urls = "".join(f"<url><loc>{c['dominio']}/{r}</loc></url>" for r in ("", "legal/", "privacy/"))
     escribir("sitemap.xml", f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{urls}</urlset>\n')
     escribir("robots.txt", f"User-agent: *\nAllow: /\nSitemap: {c['dominio']}/sitemap.xml\n")

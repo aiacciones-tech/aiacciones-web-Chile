@@ -10,7 +10,7 @@
  "tradingview": "https://www.tradingview.com/?aff_id=1176842",
  "stockanalysis": null,
  "avatrade": {
-  "nota": "Banners oficiales de AvaPartner que pasó Daniel el 29-dic-2026 (affid 241033, affsub1=SAUDI). Usar solo los de su cuenta de avapartner.com.",
+  "nota": "Banners oficiales de AvaPartner que pasó Daniel el 29-dic-2026 (affid 241033, affsub1=SAUDI). Usar solo los de su cuenta de avapartner.com. Las imágenes remotas no cargan: hay que bajarlas de avapartner.com a assets/ y poner su nombre en \"archivo\".",
   "riesgo_pdf": "https://origin.avatrades.net/legal-docs/intl/risk-disclosure/ar.pdf",
   "banners": [
    {
@@ -110,6 +110,7 @@
    "هذه المنتجات لمن بلغ 18 عامًا فقط، ولمن لديه المعرفة والخبرة الكافية بها.",
    "AvaTrade ليست مرخّصة من هيئة السوق المالية السعودية. قبل فتح أي حساب، تحقق من أن الوسيط مسموح له بخدمة المقيمين في بلدك، ومن الجهة التي ستفتح حسابك والجهة الرقابية التي تشرف عليها."
   ],
-  "ava_pdf": "اقرأ بيان الإفصاح عن المخاطر من AvaTrade (PDF)"
+  "ava_pdf": "اقرأ بيان الإفصاح عن المخاطر من AvaTrade (PDF)",
+  "ava_boton": "افتح موقع AvaTrade"
  }
 }
