@@ -14,8 +14,9 @@ STOCKANALYSIS_AFF = "https://stockanalysis.com/pro/?ref=danielCL"
 # La imagen va en web/assets/afiliados/ porque la de tracking.avapartner.com no carga desde fuera (Cloudflare).
 AVATRADE_AFF = ("https://tracking.avapartner.com/imp/click/?affid=241033&bannerid=37453&adTheme=827&affsub1=CHILE"
                 "&campaign=248923&campaignName=Default%20Campaign&tag=241033")
-# URL del iframe del video en español de AvaPartner. Vacío = no sale ni el video ni su título.
-AVATRADE_VIDEO = ""
+# URL del iframe del video de AvaPartner (videoId 37595: cuadrado de 360×360, 30 s, en inglés con subtítulos en español). Vacío = no sale ni el video ni su título.
+AVATRADE_VIDEO = ("https://tracking.avapartner.com/impression/?affid=241033&videoId=37595&adTheme=827&controls=true&muted=true&autoplay=false"
+                  "&affsub1=CHILE&campaign=248923&campaignName=Default%20Campaign&tag=241033")
 AVATRADE_RIESGO_PDF = "https://origin.avatrades.net/legal-docs/intl/risk-disclosure/es.pdf"
 # Texto literal de la «Declaración de divulgación de riesgos» en español (punto 2.2) de Ava Trade Markets Ltd (BVI), la entidad que atiende a Chile.
 AVATRADE_RIESGO = ("Operar con CFD y opciones sobre divisas conlleva riesgos y podría resultar en la pérdida de su capital. "
@@ -36,7 +37,7 @@ def enlace(url, programa, ubicacion, contenido, clase=""):
 
 def avatrade():
     riesgo = f'<p class="riesgo"><b>{AVATRADE_RIESGO}</b> Solo para mayores de 18 años.</p>'
-    img = ('<img src="../assets/afiliados/avatrade-cuadrado-37453.jpg" width="300" height="300" '
+    img = ('<img src="../assets/afiliados/avatrade-250x250.jpg" width="250" height="250" '
            'alt="Publicidad de AvaTrade, bróker de CFD" loading="lazy">')
     video = ""
     if AVATRADE_VIDEO:
@@ -44,7 +45,7 @@ def avatrade():
 <h3>Mira cómo funciona la plataforma de AvaTrade</h3>
 <p>Este video es un anuncio de AvaTrade, no un análisis nuestro.</p>
 </div>
-<div class="prose"><div class="herr-video"><iframe src="{html.escape(AVATRADE_VIDEO)}" title="Anuncio de AvaTrade: cómo funciona su plataforma" width="400" height="225" loading="lazy" allow="fullscreen; encrypted-media; picture-in-picture" allowfullscreen></iframe></div></div>
+<div class="prose"><div class="herr-video"><iframe src="{html.escape(AVATRADE_VIDEO)}" title="Anuncio de AvaTrade: cómo funciona su plataforma" width="360" height="360" scrolling="no" loading="lazy" allow="fullscreen; encrypted-media; picture-in-picture" allowfullscreen></iframe></div></div>
 """
     return f"""<section class="herr" id="avatrade">
 <h2>AvaTrade <span class="tag-publi">Publicidad</span></h2>
