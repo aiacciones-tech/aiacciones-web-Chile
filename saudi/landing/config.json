@@ -10,14 +10,13 @@
  "tradingview": "https://www.tradingview.com/?aff_id=1176842",
  "stockanalysis": null,
  "avatrade": {
-  "nota": "Banners oficiales de AvaPartner que pasó Daniel el 29-dic-2026 (affid 241033, affsub1=SAUDI). Usar solo los de su cuenta de avapartner.com. Las imágenes remotas no cargan: hay que bajarlas de avapartner.com a assets/ y poner su nombre en \"archivo\".",
+  "nota": "Banners oficiales de AvaPartner que pasó Daniel el 29-dic-2026 (affid 241033, affsub1=SAUDI). Las imágenes remotas no cargan: van en assets/ (recortes de pantalla de Daniel). Se muestra el cuadrado en todas las pantallas; 'escritorio' admite otra imagen para >=700px. El horizontal está recortado (le falta el final del aviso de riesgo): no usarlo. Todos enlazan con 'enlace'.",
   "riesgo_pdf": "https://origin.avatrades.net/legal-docs/intl/risk-disclosure/ar.pdf",
   "banners": [
    {
     "id": 38037,
     "click": "https://tracking.avapartner.com/imp/click/?affid=241033&bannerid=38037&adTheme=853&affsub1=SAUDI&campaign=248923&campaignName=Default%20Campaign&tag=241033",
-    "img": "https://tracking.avapartner.com/imp/?affid=241033&bannerid=38037&adTheme=853&affsub1=SAUDI&campaign=248923&campaignName=Default%20Campaign&tag=241033",
-    "archivo": "avatrade-indices-38037.jpg"
+    "img": "https://tracking.avapartner.com/imp/?affid=241033&bannerid=38037&adTheme=853&affsub1=SAUDI&campaign=248923&campaignName=Default%20Campaign&tag=241033"
    },
    {
     "id": 38038,
@@ -30,7 +29,16 @@
     "img": "https://tracking.avapartner.com/imp/?affid=241033&bannerid=38059&adTheme=853&affsub1=SAUDI&campaign=248923&campaignName=Default%20Campaign&tag=241033"
    }
   ],
-  "enlace": "https://tracking.avapartner.com/click/?affid=241033&bannerid=38037&adTheme=853&affsub1=SAUDI&campaign=248923&campaignName=Default%20Campaign&tag=241033"
+  "enlace": "https://tracking.avapartner.com/click/?affid=241033&bannerid=38037&adTheme=853&affsub1=SAUDI&campaign=248923&campaignName=Default%20Campaign&tag=241033",
+  "imagen": {
+   "escritorio": null,
+   "movil": "avatrade-indices-38037.jpg",
+   "guardadas": [
+    "avatrade-indices-vertical-a.jpg",
+    "avatrade-indices-vertical-b.jpg",
+    "avatrade-indices-horizontal.jpg"
+   ]
+  }
  },
  "banners": {
   "728": "tradingview-728x90.jpg",
