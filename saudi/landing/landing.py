@@ -198,7 +198,7 @@ def portada(c):
 <ul>{li(t['ava_lista'])}</ul>
 <p><a class="pdf" href="{e(a['riesgo_pdf'])}" target="_blank" rel="noopener">{e(t['ava_pdf'])}</a></p>
 </section>"""
-    chips = [("#tradingview", "TradingView")] + ([("#avatrade", "AvaTrade")] if c.get("avatrade") else [])
+    chips = ([("#avatrade", "AvaTrade")] if c.get("avatrade") else []) + [("#tradingview", "TradingView")]
     hero = f"""<section class="hero"><div class="wrap">
 <p class="eyebrow">{e(t['eyebrow'])}</p>
 <h1>{e(t['h1'])}</h1>
@@ -207,9 +207,9 @@ def portada(c):
 </div></section>
 """
     cuerpo = f"""<p class="publi">{t['publi']}</p>
+{ava}
 {tv}
 {sa}
-{ava}
 <section class="avisos"><ul>{li(t['avisos'])}</ul></section>"""
     return pagina(c, "", t["titulo"], t["descripcion"], cuerpo, hero)
 
