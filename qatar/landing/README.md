@@ -17,6 +17,10 @@ en el idioma del canal. Daniel, 11-dic-2026. Es **solo de este canal**: no depen
 
 ## Reglas
 - Solo enlaces de afiliado de **TradingView** (`aff_id=1176842`) y **Stock Analysis** (`ref=danielES`), con `rel="sponsored"` y el aviso de publicidad.
+- **AvaTrade** (desde el 29-dic-2026, pedido de Daniel): sección propia (`config.json` > `avatrade`, textos `ava_*`) con aviso de riesgo en negrita,
+  aviso de que no está autorizada en Qatar y enlace al PDF de riesgos. Las imágenes remotas de `tracking.avapartner.com` no cargan (Cloudflare):
+  para mostrar un banner hay que bajar la imagen de avapartner.com a `assets/` y poner su nombre en `archivo`. Sin archivo solo sale el botón de texto.
+  Diseño granate del 29-dic-2026, copiado del de Saudi.
 - Nunca tono de recomendación de inversión, ni descuentos, ni «la mejor plataforma». Mantén los avisos de riesgo.
 - Sin Analytics: la página no pone cookies. Si algún día se rellena `ga_id` en config.json, sale un aviso de cookies,
   pero **antes** hay que reescribir la sección de datos de `textos.privacidad.html` para contar Google Analytics.
