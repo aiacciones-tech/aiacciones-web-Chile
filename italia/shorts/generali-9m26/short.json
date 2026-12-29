@@ -1,0 +1,111 @@
+{
+  "empresa": "Generali",
+  "periodo": "9 mesi 2026",
+  "foto": "G",
+  "out": "short.mp4",
+  "voz": "it-IT-DiegoNeural",
+  "rate": "+5%",
+  "fuente": "Fonte: risultati dei primi nove mesi 2026 di Generali (13 nov 2026),\nvia Teleborsa e Il Sole 24 Ore. Cifre in euro.",
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "kicker": "Piazza Affari · FTSE MIB · G",
+      "big": "3,6 mld",
+      "color": "verde",
+      "big_label": "di euro: utile netto in 9 mesi (+12%)",
+      "titulo": "Generali: utile\nin crescita",
+      "pregunta": "Con un miliardo in più di catastrofi",
+      "voz": "Tre virgola sei miliardi di utile per Generali, anche con un miliardo in più di danni da catastrofi.",
+      "big_fs": 180
+    },
+    {
+      "tipo": "cifra",
+      "n": 1,
+      "label": "Risultato operativo",
+      "big": "6,4 mld €",
+      "delta": "+8,5% vs. 9 mesi 2025",
+      "color": "verde",
+      "nota": "Gennaio-settembre 2026.",
+      "voz": "Uno. Il risultato operativo sale dell'otto e mezzo per cento, a sei virgola quattro miliardi."
+    },
+    {
+      "tipo": "cifra",
+      "n": 2,
+      "label": "Premi lordi",
+      "big": "76,5 mld €",
+      "delta": "+4,5%",
+      "color": "verde",
+      "nota": "Raccolta netta vita: 11,7 mld € (+13,6%).",
+      "voz": "Due. I premi lordi arrivano a settantasei virgola cinque miliardi, più quattro e mezzo per cento."
+    },
+    {
+      "tipo": "kpis",
+      "n": 3,
+      "label": "Tre: costi e solidità",
+      "items": [
+        [
+          "92,8%",
+          "combined ratio:\nsinistri e costi su premi",
+          "rojo"
+        ],
+        [
+          "211%",
+          "Solvency ratio\n(solidità patrimoniale)",
+          "azzurro"
+        ]
+      ],
+      "voz": "Tre. Su cento euro di premi danni, quasi novantatré vanno in sinistri e costi."
+    },
+    {
+      "tipo": "fin",
+      "nombre": "Generali · 9 mesi 2026",
+      "titular": "Più utile e più premi,\nma sinistri più cari.",
+      "cta": "Iscriviti: altre azioni del FTSE MIB",
+      "voz": "Sono Luca, presentatore con IA di AI Azioni Italia. Sono dati, non una raccomandazione. Iscriviti per la prossima azione."
+    }
+  ],
+  "youtube": {
+    "privacy": "public",
+    "title": "Generali: utile di 3,6 miliardi in 9 mesi (+12%), in 3 cifre #Shorts",
+    "description": "Generali (G) nei primi nove mesi del 2026, in 3 cifre:\n• Utile netto: 3,6 miliardi di euro (3.597 milioni), +11,9%.\n• Risultato operativo: 6,4 miliardi (+8,5%).\n• Premi lordi: 76,5 miliardi (+4,5%); raccolta netta vita 11,7 miliardi (+13,6%).\n• Combined ratio: 92,8% (+0,5 punti); Solvency ratio: 211%.\nSecondo il direttore finanziario, l'impatto di catastrofi naturali ed eventi causati dall'uomo è stato superiore di oltre un miliardo rispetto allo stesso periodo del 2025.\n\nFonti: comunicato sui risultati dei primi nove mesi 2026 di Generali (13 novembre 2026), via Teleborsa e Il Sole 24 Ore.\n\nFoto: Torre Generali (Zaha Hadid) a Milano. «Generali Tower (Hadid) Milan 01.jpg», nikleitz2009 (Flickr), CC BY 2.0, https://commons.wikimedia.org/wiki/File:Generali_Tower_(Hadid)_Milan_01.jpg (ritagliata e scurita).\n\nStrumenti che usiamo: https://aiacciones.es/italia/?utm_source=youtube&utm_medium=descripcion&utm_campaign=herramientas\nLink di affiliazione (pubblicità): se sottoscrivi un piano a pagamento, possiamo ricevere una commissione, senza costi aggiuntivi per te. Sono dati, non una raccomandazione.\n\nPresenta Luca, il presentatore virtuale di AI Azioni Italia: è un'intelligenza artificiale, la sua voce è sintetica e i dati sono verificati su almeno due fonti.\n\nContenuto a scopo informativo ed educativo. Non costituisce consulenza finanziaria né sollecitazione all'investimento. Sono dati, non una raccomandazione. AI Azioni Italia non ha posizioni nelle società analizzate. Investire comporta rischi.\n\n#Generali #PiazzaAffari #FTSEMIB #BorsaItaliana #Shorts",
+    "tags": [
+      "Generali",
+      "Assicurazioni Generali",
+      "G",
+      "Generali risultati",
+      "assicurazioni",
+      "Piazza Affari",
+      "FTSE MIB",
+      "Borsa Italiana",
+      "azioni italiane",
+      "AI Azioni Italia"
+    ]
+  },
+  "redes": {
+    "facebook": "Generali: utile netto di 3,6 miliardi nei primi nove mesi 2026 (+12%) 🦁\n\n• Risultato operativo: 6,4 mld € (+8,5%)\n• Premi lordi: 76,5 mld € (+4,5%)\n• Combined ratio: 92,8%\n• Solvency ratio: 211%\n\nAltre azioni di Piazza Affari su YouTube 👉 https://www.youtube.com/@aiazioniitalia\n\nPresenta Luca, presentatore virtuale con IA (voce sintetica). Sono dati, non una raccomandazione.\nFoto: nikleitz2009, CC BY 2.0 (Wikimedia Commons).\n\n#Generali #PiazzaAffari #FTSEMIB #BorsaItaliana",
+    "instagram": "Generali: utile netto di 3,6 miliardi nei primi nove mesi 2026 (+12%) 🦁\n\n• Risultato operativo: 6,4 mld € (+8,5%)\n• Premi lordi: 76,5 mld € (+4,5%)\n• Combined ratio: 92,8%\n• Solvency ratio: 211%\n\nAltre azioni di Piazza Affari su YouTube: @aiazioniitalia (link in bio)\n\nPresenta Luca, presentatore virtuale con IA (voce sintetica). Sono dati, non una raccomandazione.\nFoto: nikleitz2009, CC BY 2.0 (Wikimedia Commons).\n\n#Generali #PiazzaAffari #FTSEMIB #BorsaItaliana #Investimenti",
+    "threads": "Generali: utile netto di 3,6 miliardi in nove mesi (+12%) 🦁\n\n• Risultato operativo: 6,4 mld € (+8,5%)\n• Premi lordi: 76,5 mld € (+4,5%)\n\nAltre azioni di Piazza Affari su YouTube: @aiazioniitalia\n\nPresenta Luca, presentatore con IA (voce sintetica). Sono dati, non una raccomandazione. Foto: nikleitz2009, CC BY 2.0."
+  },
+  "verificacion": {
+    "fuentes": [
+      "https://www.teleborsa.it/DettaglioNews/1_2026-11-13_TLB/Generali-nei-primi-nove-mesi-utile-a-36-miliardi-12-premi-45.html",
+      "https://en.ilsole24ore.com/art/overall-operating-profit-644-billion-for-the-first-nine-months-AJeVjAFC"
+    ],
+    "cifras": {
+      "utile netto 3.597 mln +11,9%": "Teleborsa, Il Sole 24 Ore",
+      "risultato operativo 6.446 mln +8,5%": "Teleborsa, Il Sole 24 Ore",
+      "premi lordi 76,5 mld +4,5%": "Teleborsa, Il Sole 24 Ore",
+      "raccolta netta vita 11,7 mld +13,6%": "Teleborsa, Il Sole 24 Ore",
+      "combined ratio 92,8% +0,5 pp": "Teleborsa, Il Sole 24 Ore",
+      "Solvency 211%": "Teleborsa, Il Sole 24 Ore",
+      "NatCat oltre 1 mld in più (CFO)": "Teleborsa, Il Sole 24 Ore"
+    },
+    "fuera": [
+      "Solvency 219% a fine 2025: solo Teleborsa",
+      "buyback 500 mln: solo Teleborsa",
+      "EPS normalizzato 2,43 €: solo Teleborsa",
+      "target piano LP27: solo Teleborsa",
+      "AWM +23,2%, vita +7,4%, danni +4,5%: solo Teleborsa"
+    ]
+  }
+}
