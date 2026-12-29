@@ -75,6 +75,10 @@ footer p{margin:6px 0}
 @media(max-width:600px){.tool,.prose{padding:22px}.hero{padding:40px 0 76px}body{font-size:16px}}
 """
 
+# Versión del CSS en la URL: el hosting cachea styles.css 1 día y los cambios de diseño no se veían.
+import hashlib
+CSS_V = hashlib.md5(CSS.encode()).hexdigest()[:8]
+
 YT_SVG = ('<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 '
           '31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8ZM9.7 15.1V8.9l5.8 3.1-5.8 3.1Z"/></svg>')
 
@@ -137,7 +141,7 @@ def pagina(c, ruta, titulo, descripcion, cuerpo, hero=""):
 <meta property="og:title" content="{e(titulo_full)}">
 <meta property="og:description" content="{e(descripcion)}">
 <meta property="og:url" content="{url}">
-<link rel="stylesheet" href="{r}assets/styles.css">
+<link rel="stylesheet" href="{r}assets/styles.css?v={CSS_V}">
 {ga_head(ga)}</head>
 <body>
 <header><div class="bar">
@@ -196,7 +200,7 @@ def portada(c):
 <div class="tool-head"><h2>AvaTrade</h2><span class="tag ad">{e(t['ava_tag'])}</span></div>
 <p class="riesgo">{t['ava_riesgo']}</p>
 {imgs}
-{f'<div class="ava-texto"><h3>{e(t["ava_video_h"])}</h3><p>{t["ava_video_p"]}</p></div><div class="ava-video"><iframe src="{e(a["video"])}" title="{e(t["ava_video_t"])}" width="400" height="225" loading="lazy" frameborder="0" scrolling="no" allow="autoplay; fullscreen"></iframe></div>' if a.get("video") else ''}
+{f'<div class="ava-texto"><h3>{e(t["ava_video_h"])}</h3><p>{t["ava_video_p"]}</p></div><div class="ava-video" style="width:400px;max-width:100%;height:225px;margin:16px auto 18px"><iframe src="{e(a["video"])}" title="{e(t["ava_video_t"])}" width="400" height="225" loading="lazy" frameborder="0" scrolling="no" allow="autoplay; fullscreen"></iframe></div>' if a.get("video") else ''}
 <p class="ava-boton">{boton}</p>
 {f'<p class="riesgo">{t["ava_riesgo"]}</p>' if imgs else ''}
 <p>{t['ava_intro']}</p>
