@@ -10,9 +10,9 @@
  "tradingview": "https://www.tradingview.com/?aff_id=1176842",
  "stockanalysis": null,
  "avatrade": {
-  "nota": "AvaTrade para el canal inglés de EAU (Daniel, 29-dic-2026). El video (36986) es el propio de este canal. La imagen es la captura del banner 37376 que mandó Daniel. Falta el enlace propio: no copiar los de saudi/ ni los de eau/. Mientras falten, landing.py se niega a armar la web (salvo VISTA_PREVIA=1). riesgo_pdf: declaración de riesgos en inglés de Ava Trade Middle East Limited, pedirla a AvaPartner. ava_riesgo: texto de la guía de AvaPartner (3.2 y 6.1), genérico; confirmar con AvaPartner el de la entidad de EAU.",
-  "enlace": null,
-  "imagen": "avatrade-37376-UAEEN.png",
+  "nota": "AvaTrade para el canal inglés de EAU (Daniel, 29-dic-2026). El video (36986) es el propio de este canal. La imagen es una captura que mandó Daniel (no dijo si es el banner 37376 o el 38045); el enlace propio es el del 38045: no copiar los de saudi/ ni los de eau/. Si falta alguno, landing.py se niega a armar la web (salvo VISTA_PREVIA=1). riesgo_pdf: declaración de riesgos en inglés de Ava Trade Middle East Limited, pedirla a AvaPartner. ava_riesgo: texto de la guía de AvaPartner (3.2 y 6.1), genérico; confirmar con AvaPartner el de la entidad de EAU.",
+  "enlace": "https://tracking.avapartner.com/imp/click/?affid=241033&bannerid=38045&adTheme=853&affsub1=UAEENGLISH&campaign=248923&campaignName=Default%20Campaign&tag=241033",
+  "imagen": "avatrade-indices-UAEEN.png",
   "imagen_lado": 300,
   "imagen_alto": 304,
   "video": "https://tracking.avapartner.com/impression/?affid=241033&videoId=36986&adTheme=827&controls=true&muted=true&autoplay=false&affsub1=UAEENGLISH&campaign=248923&campaignName=Default%20Campaign&tag=241033",
