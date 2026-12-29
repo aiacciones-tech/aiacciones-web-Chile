@@ -16,7 +16,8 @@
    {
     "id": 38037,
     "click": "https://tracking.avapartner.com/imp/click/?affid=241033&bannerid=38037&adTheme=853&affsub1=SAUDI&campaign=248923&campaignName=Default%20Campaign&tag=241033",
-    "img": "https://tracking.avapartner.com/imp/?affid=241033&bannerid=38037&adTheme=853&affsub1=SAUDI&campaign=248923&campaignName=Default%20Campaign&tag=241033"
+    "img": "https://tracking.avapartner.com/imp/?affid=241033&bannerid=38037&adTheme=853&affsub1=SAUDI&campaign=248923&campaignName=Default%20Campaign&tag=241033",
+    "archivo": "avatrade-indices-38037.jpg"
    },
    {
     "id": 38038,
@@ -102,7 +103,7 @@
   "tv_practica_h": "كيف تتدرّب",
   "tv_practica": "افتح الرسم البياني اليومي لسهم <span class=\"ltr\">TADAWUL:2222</span>، وأضف المتوسط المتحرك لـ200 جلسة ومؤشر RSI لـ14 جلسة، وقارن ما تراه بما نشرحه في سلسلة «التحليل الفني ببساطة». الهدف هو فهم الرسم البياني، لا البحث عن إشارات شراء أو بيع.",
   "ava_h": "إعلان: AvaTrade",
-  "ava_alt": "إعلان AvaTrade",
+  "ava_alt": "إعلان AvaTrade: تداول المؤشرات (عقود فروقات)",
   "ava_riesgo": "تداول العملات الأجنبية (فوركس) وعقود الفروقات (CFD) والمراهنة على فروق الأسعار وخيارات العملات ينطوي على مخاطر خسارة كبيرة، ولا يناسب جميع المستثمرين.",
   "ava_intro": "AvaTrade وسيط يقدّم عقود الفروقات (CFD) على العملات والأسهم والسلع والمؤشرات وصناديق المؤشرات المتداولة. هذا إعلان مدفوع بالعمولة: لا نستخدم AvaTrade لإعداد فيديوهاتنا، ولا نأخذ منه بياناتها.",
   "ava_lista": [
