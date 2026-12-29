@@ -10,7 +10,7 @@
  "tradingview": "https://www.tradingview.com/?aff_id=1176842",
  "stockanalysis": null,
  "avatrade": {
-  "nota": "AvaTrade para EAU (Daniel, 29-dic-2026). Entidad para clientes de EAU según fuentes públicas a 29-dic-2026: Ava Trade Middle East Ltd, FSRA de ADGM, licencia 190018 (comprobar en el registro de FSRA). No copiar datos de Arabia Saudí: enlace, banner, vídeo y PDF de riesgos son propios de EAU. Mientras falte alguno, landing.py se niega a armar la web (salvo VISTA_PREVIA=1), así que fusionar no publica nada a medias. Solo se muestra el banner cuadrado, alojado en assets/. Banners de EAU que pasó Daniel: 35790, 35791 y 35792; 'enlace' debe ser el del cuadrado (pendiente de confirmar cuál es).",
+  "nota": "AvaTrade para EAU (Daniel, 29-dic-2026). Entidad para clientes de EAU según fuentes públicas a 29-dic-2026: Ava Trade Middle East Ltd, FSRA de ADGM, licencia 190018 (comprobar en el registro de FSRA). No copiar datos de Arabia Saudí: enlace, banner, vídeo y PDF de riesgos son propios de EAU. Mientras falte alguno, landing.py se niega a armar la web (salvo VISTA_PREVIA=1), así que fusionar no publica nada a medias. Solo se muestra el banner cuadrado, alojado en assets/. Banners de EAU que pasó Daniel: 35790, 35791, 35792 y 35743; 'enlace' debe ser el del cuadrado (pendiente de confirmar cuál es).",
   "enlace": "https://tracking.avapartner.com/imp/click/?affid=241033&bannerid=35790&adTheme=776&affsub1=EAU&campaign=248923&campaignName=Default%20Campaign&tag=241033",
   "imagen": null,
   "imagen_lado": 300,
@@ -31,6 +31,12 @@
     "id": 35792,
     "click": "https://tracking.avapartner.com/imp/click/?affid=241033&bannerid=35792&adTheme=776&affsub1=EAU&campaign=248923&campaignName=Default%20Campaign&tag=241033",
     "img": "https://tracking.avapartner.com/imp/?affid=241033&bannerid=35792&adTheme=776&affsub1=EAU&campaign=248923&campaignName=Default%20Campaign&tag=241033"
+   },
+   {
+    "id": 35743,
+    "click": "https://tracking.avapartner.com/imp/click/?affid=241033&bannerid=35743&adTheme=776&affsub1=EAU&campaign=248923&campaignName=Default%20Campaign&tag=241033",
+    "img": "https://tracking.avapartner.com/imp/?affid=241033&bannerid=35743&adTheme=776&affsub1=EAU&campaign=248923&campaignName=Default%20Campaign&tag=241033",
+    "nota": "probablemente AvaSocial horizontal en árabe (con «بسهولة» y +334.77%): no usar sin decisión de Daniel"
    }
   ]
  },
