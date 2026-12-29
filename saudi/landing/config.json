@@ -28,7 +28,8 @@
     "click": "https://tracking.avapartner.com/imp/click/?affid=241033&bannerid=38059&adTheme=853&affsub1=SAUDI&campaign=248923&campaignName=Default%20Campaign&tag=241033",
     "img": "https://tracking.avapartner.com/imp/?affid=241033&bannerid=38059&adTheme=853&affsub1=SAUDI&campaign=248923&campaignName=Default%20Campaign&tag=241033"
    }
-  ]
+  ],
+  "enlace": "https://tracking.avapartner.com/click/?affid=241033&bannerid=38037&adTheme=853&affsub1=SAUDI&campaign=248923&campaignName=Default%20Campaign&tag=241033"
  },
  "banners": {
   "728": "tradingview-728x90.jpg",
