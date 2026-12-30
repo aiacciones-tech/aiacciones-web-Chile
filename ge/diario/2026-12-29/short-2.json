@@ -1,0 +1,74 @@
+{
+ "cabecera": "Aktie des Tages · 29. Dezember 2026",
+ "out": "short-2-bolsa-2026-12-29-GE.mp4",
+ "fuente": "Quellen: TradingView, Motley Fool\n(29. Dezember 2026).",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "kicker": "Aktie des Tages · Wall Street",
+   "fecha": "Di., 29. Dezember 2026",
+   "indices": [
+    [
+     "Okta",
+     "+4,99 %",
+     "242,50 $",
+     "teal"
+    ]
+   ],
+   "pregunta": "Notstand wegen Hackern",
+   "voz": "Okta plus 5 Prozent an einem Tag."
+  },
+  {
+   "tipo": "cifra",
+   "n": 1,
+   "label": "Wyoming",
+   "big": "Notstand",
+   "delta": "nach Hackerangriffen",
+   "color": "neg",
+   "nota": "Daten von Angestellten und Bürgern betroffen\n(Motley Fool).",
+   "voz": "Eins. Laut Motley Fool rief Wyoming nach wochenlangen Hackerangriffen den Notstand aus."
+  },
+  {
+   "tipo": "cifra",
+   "n": 2,
+   "label": "Weitere Bundesstaaten",
+   "big": "3",
+   "delta": "Notstand im Dezember",
+   "color": "gold",
+   "nota": "Maryland, Missouri und Kansas\n(Motley Fool).",
+   "voz": "Zwei. Auch Maryland, Missouri und Kansas riefen in diesem Monat den Notstand aus."
+  },
+  {
+   "tipo": "kpis",
+   "n": 3,
+   "label": "Die Aktie",
+   "items": [
+    [
+     "+4,99 %",
+     "am Dienstag",
+     "teal"
+    ],
+    [
+     "+178 %",
+     "seit Jahresbeginn",
+     "teal"
+    ],
+    [
+     "242,50 $",
+     "Schlusskurs",
+     "gold"
+    ]
+   ],
+   "nota": "Quelle: TradingView.\nDas sind Daten, keine Kauf- oder Verkaufssignale.",
+   "voz": "Drei. Seit Jahresbeginn liegt Okta rund 178 Prozent im Plus."
+  },
+  {
+   "tipo": "fin",
+   "nombre": "Wall Street auf Deutsch",
+   "titular": "Jeden Morgen:\nDer Tagesbericht",
+   "cta": "Das ganze Video auf dem Kanal",
+   "pregunta": "Nutzen Sie einen\nPasswort-Manager?",
+   "voz": "Nutzen Sie einen Passwort-Manager? Schreiben Sie es in die Kommentare. Das ganze Video finden Sie auf unserem Kanal. Keine Anlageberatung."
+  }
+ ]
+}

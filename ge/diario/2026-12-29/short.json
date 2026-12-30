@@ -1,0 +1,75 @@
+{
+ "cabecera": "Wall Street über Nacht · 29. Dezember 2026",
+ "out": "short-bolsa-2026-12-29-GE.mp4",
+ "fuente": "Quellen: TradingView, Invezz\n(29. Dezember 2026).",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "kicker": "Wall Street · Dienstag",
+   "fecha": "Di., 29. Dezember 2026",
+   "indices": [
+    [
+     "Micron",
+     "−4,54 %",
+     "712,35 $",
+     "neg"
+    ]
+   ],
+   "pregunta": "Wells Fargo stuft ab",
+   "foto": "MU",
+   "voz": "Micron minus 4,5 Prozent an einem Tag."
+  },
+  {
+   "tipo": "cifra",
+   "n": 1,
+   "label": "Kursziel Wells Fargo",
+   "big": "860 $",
+   "delta": "statt 1.400 $ (Invezz)",
+   "color": "neg",
+   "nota": "Abgestuft auf «Equal Weight».",
+   "voz": "Eins. Wells Fargo stufte die Aktie ab und senkte das Kursziel von 1.400 auf 860 Dollar."
+  },
+  {
+   "tipo": "cifra",
+   "n": 2,
+   "label": "Rivale aus China",
+   "big": "CXMT",
+   "delta": "von Pentagon-Liste gestrichen",
+   "color": "gold",
+   "nota": "Mehr Konkurrenz bei Speicherchips\n(Invezz, StockTitan).",
+   "voz": "Zwei. Das Pentagon strich den chinesischen Rivalen CXMT von seiner Liste von Firmen mit Militärverbindungen."
+  },
+  {
+   "tipo": "kpis",
+   "n": 3,
+   "label": "Die Aktie",
+   "items": [
+    [
+     "−4,54 %",
+     "am Dienstag",
+     "neg"
+    ],
+    [
+     "+141 %",
+     "seit Jahresbeginn",
+     "teal"
+    ],
+    [
+     "712,35 $",
+     "Schlusskurs",
+     "gold"
+    ]
+   ],
+   "nota": "Quelle: TradingView.",
+   "voz": "Drei. Seit Jahresbeginn liegt Micron trotzdem rund 141 Prozent im Plus."
+  },
+  {
+   "tipo": "fin",
+   "nombre": "Wall Street auf Deutsch",
+   "titular": "Jeden Morgen:\nDer Tagesbericht",
+   "cta": "Das ganze Video auf dem Kanal",
+   "pregunta": "Kaufen Sie bei\nRücksetzern nach?",
+   "voz": "Kaufen Sie bei Rücksetzern nach? Schreiben Sie es in die Kommentare. Das ganze Video finden Sie auf unserem Kanal. Keine Anlageberatung."
+  }
+ ]
+}
