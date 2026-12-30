@@ -350,5 +350,85 @@
   "licencia": "Public domain",
   "pagina": "https://commons.wikimedia.org/wiki/File:Dusk_view_of_the_Valero_Energy_Corporation%27s_refinery_in_Port_Arthur,_Texas_LCCN2014633835.tif",
   "y": 0.5
+ },
+ "DOLLAR": {
+  "archivo": "img/dollar.jpg",
+  "titulo": "File:United States one-hundred-dollar bill.jpg",
+  "autor": "Mohammad Mahdi Dorani",
+  "licencia": "CC BY 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:United_States_one-hundred-dollar_bill.jpg",
+  "y": 0.5
+ },
+ "ENRON": {
+  "archivo": "img/enron.jpg",
+  "titulo": "File:Enron Complex.jpg",
+  "autor": "Alex",
+  "licencia": "CC BY 2.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Enron_Complex.jpg",
+  "y": 0.5
+ },
+ "GME": {
+  "archivo": "img/gme.jpg",
+  "titulo": "File:GameStop, formerly Babbage's, in Crossgates Mall, Albany, NY.jpg",
+  "autor": "Daniel Case",
+  "licencia": "CC BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:GameStop,_formerly_Babbage%27s,_in_Crossgates_Mall,_Albany,_NY.jpg",
+  "y": 0.5
+ },
+ "MADOFF": {
+  "archivo": "img/madoff.jpg",
+  "titulo": "File:Lipstick Building New York City.jpg",
+  "autor": "Choinowski",
+  "licencia": "CC BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Lipstick_Building_New_York_City.jpg",
+  "y": 0.5
+ },
+ "NYSE": {
+  "archivo": "img/nyse.jpg",
+  "titulo": "File:NEW YORK STOCK EXCHANGE 20240521.jpg",
+  "autor": "Yiyuanju",
+  "licencia": "CC BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:NEW_YORK_STOCK_EXCHANGE_20240521.jpg",
+  "y": 0.5
+ },
+ "OIL": {
+  "archivo": "img/oil.jpg",
+  "titulo": "File:Pumpjacks.JPG",
+  "autor": "Arne Hückelheim",
+  "licencia": "CC BY-SA 3.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Pumpjacks.JPG",
+  "y": 0.5
+ },
+ "GOLD": {
+  "archivo": "img/gold.jpg",
+  "titulo": "File:Gold ingot and bar of Banque de France.jpg",
+  "autor": "Ibex73",
+  "licencia": "CC BY 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Gold_ingot_and_bar_of_Banque_de_France.jpg",
+  "y": 0.5
+ },
+ "LEHMAN": {
+  "archivo": "img/lehman.jpg",
+  "titulo": "File:Lehman Brothers-NYC-20080915.jpg",
+  "autor": "Robert Scoble",
+  "licencia": "CC BY 2.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Lehman_Brothers-NYC-20080915.jpg",
+  "y": 0.5
+ },
+ "THERANOS": {
+  "archivo": "img/theranos.jpg",
+  "titulo": "File:Elizabeth Holmes of Theranos (15186113882).jpg",
+  "autor": "Kevin Krejci from Near the Pacific Ocean, USA",
+  "licencia": "CC BY 2.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Elizabeth_Holmes_of_Theranos_(15186113882).jpg",
+  "y": 0.5
+ },
+ "WEWORK": {
+  "archivo": "img/wework.jpg",
+  "titulo": "File:WeWork (48155566876).jpg",
+  "autor": "Ajay Suresh from New York, NY, USA",
+  "licencia": "CC BY 2.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:WeWork_(48155566876).jpg",
+  "y": 0.5
  }
 }

@@ -1,0 +1,89 @@
+{
+ "nota": "Prueba de temática (Daniel, 30-dic-2026). Una historia por día, en orden; marca 'usada' con la fecha. Cifras: comprueba cada una con una fuente web antes de usarla y cítala en 'fuente'. Si una no se puede comprobar, quítala. 'foto' es la clave de nabd/fotos/fotos.json (si falta, pídela con pedir.sh o usa NYSE).",
+ "historias": [
+  {
+   "id": "lehman",
+   "titulo_ej": "كيف انهار بنك عمره 158 سنة في ليلة؟ ليمان براذرز #Shorts",
+   "datos": "Quiebra 15-sep-2008; ~639.000 M$ de activos, la mayor de la historia de EE. UU.; fundado en 1850; ~25.000 empleados.",
+   "foto": "LEHMAN",
+   "usada": null
+  },
+  {
+   "id": "madoff",
+   "titulo_ej": "أكبر احتيال في التاريخ: 65 مليار دولار على الورق #Shorts",
+   "datos": "Detenido 11-dic-2008; esquema Ponzi ~64.800 M$ en papel (~17.500 M$ de capital perdido); condena de 150 años (2009).",
+   "foto": "MADOFF",
+   "usada": null
+  },
+  {
+   "id": "enron",
+   "titulo_ej": "من 90 دولارًا إلى أقل من دولار: قصة إنرون #Shorts",
+   "datos": "Acción ~90 $ (ago-2000) a <1 $ (nov-2001); quiebra 2-dic-2001 (~63.400 M$ de activos); cayó también Arthur Andersen.",
+   "foto": "ENRON",
+   "usada": null
+  },
+  {
+   "id": "buffett",
+   "titulo_ej": "اشترى أول سهم في عمر 11 سنة: قصة وارن بافيت #Shorts",
+   "datos": "Primera compra en 1942 a los 11 años (3 acciones de Cities Service); Berkshire 1965-2024: +5.502.284 % (carta 2024) frente a +39.054 % del S&P 500 con dividendos.",
+   "foto": "BRK",
+   "usada": null
+  },
+  {
+   "id": "gamestop",
+   "titulo_ej": "من 17 إلى 483 دولارًا في شهر: معركة جيم ستوب #Shorts",
+   "datos": "Ene-2021: de ~17 $ a máximo intradía 483 $ (28-ene); Melvin Capital perdió ~53 % en enero y recibió 2.750 M$ de rescate.",
+   "foto": "GME",
+   "usada": null
+  },
+  {
+   "id": "ftx",
+   "titulo_ej": "من 32 مليارًا إلى الإفلاس في أيام: قصة إف تي إكس #Shorts",
+   "datos": "Valorada en 32.000 M$ (ene-2022); quiebra 11-nov-2022; ~8.000 M$ de clientes desaparecidos; Bankman-Fried condenado a 25 años (mar-2024).",
+   "foto": "NYSE",
+   "usada": null
+  },
+  {
+   "id": "apple97",
+   "titulo_ej": "آبل كانت على بعد أشهر من الإفلاس عام 1997 #Shorts",
+   "datos": "Ago-1997: Microsoft invierte 150 M$ en Apple; ene-2022: primera empresa en valer 3 billones $.",
+   "foto": "AAPL",
+   "usada": null
+  },
+  {
+   "id": "nvidia",
+   "titulo_ej": "بدأت في مطعم وأصبحت أول شركة بـ4 تريليونات #Shorts",
+   "datos": "Fundada en 1993 (idea en un Denny's); 1 billón $ (may-2023), 3 billones (jun-2024), primera en 4 billones (jul-2025).",
+   "foto": "NVDA",
+   "usada": null
+  },
+  {
+   "id": "theranos",
+   "titulo_ej": "شركة بـ9 مليارات بلا منتج حقيقي: ثيرانوس #Shorts",
+   "datos": "Valorada en ~9.000 M$ (2014); Holmes condenada en ene-2022 y sentenciada a 11 años y 3 meses (nov-2022).",
+   "foto": "THERANOS",
+   "usada": null
+  },
+  {
+   "id": "lunes-negro",
+   "titulo_ej": "داو جونز يهوي 22.6% في يوم واحد: الاثنين الأسود #Shorts",
+   "datos": "19-oct-1987: Dow -22,6 % (-508 puntos), la mayor caída porcentual en un día.",
+   "foto": "NYSE",
+   "usada": null
+  },
+  {
+   "id": "hunt-plata",
+   "titulo_ej": "أخوان حاولا احتكار الفضة فخسرا كل شيء #Shorts",
+   "datos": "Hermanos Hunt: plata de ~6 $ (1979) a ~50 $ (ene-1980); 'Silver Thursday' 27-mar-1980 se hundió a ~10,80 $. Reserva.",
+   "foto": "GOLD",
+   "usada": null
+  },
+  {
+   "id": "wework",
+   "titulo_ej": "من 47 مليارًا إلى الإفلاس: قصة وي وورك #Shorts",
+   "datos": "Valorada en 47.000 M$ (ene-2019); OPV retirada en 2019; quiebra nov-2023. Reserva.",
+   "foto": "WEWORK",
+   "usada": null
+  }
+ ]
+}
