@@ -6,7 +6,7 @@
 import os, sys, json, numpy as np
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 from comun import *
-import campana
+import campana, tema
 sys.path.insert(0, os.path.join(HERE, "..", "fotos")); import fotos  # noqa: E402  (foto libre de la empresa, Daniel 13-dic-2026)
 W, H, FPS = 1080, 1920, 30
 AUD = os.environ.get("AUD", "aud"); MAXDUR = 59.0
@@ -86,12 +86,17 @@ def frame(e, t):
     """"foto": "<TICKER>" en el JSON del Short (p. ej. «سهم اليوم» o «لماذا تحرك السهم؟»): la foto libre de la empresa va de fondo
     oscurecido en las escenas (no en el cierre), con su crédito abajo. Sin foto en nabd/fotos/, el Short sale igual."""
     arr = RX[e["tipo"]](e, t)
-    if S.get("foto") and e["tipo"] != "fin": fotos.fondo(arr, S["foto"], BG, op=0.33 * ease(t / 0.5), credito_y=int(H * 0.775))
+    if S.get("foto") and S.get("paleta") in tema.PALETAS:  # con tema la foto ya va en el fondo (tema.py): aquí solo el crédito
+        if e["tipo"] != "fin": fotos.fondo(arr, S["foto"], BG, op=0.0, credito_y=int(H * 0.775))
+    elif S.get("foto") and e["tipo"] != "fin": fotos.fondo(arr, S["foto"], BG, op=0.33 * ease(t / 0.5), credito_y=int(H * 0.775))
     return arr
 
 
 if __name__ == "__main__":
-    S = json.load(open(sys.argv[1])); E = S["escenas"]; S["out"] = os.path.join(os.path.dirname(os.path.abspath(sys.argv[1])), S["out"]); os.makedirs(AUD, exist_ok=True)
+    S = json.load(open(sys.argv[1]))
+    # "paleta" (Daniel, 30-dic-2026, «más bonitos y coloridos»): materias, marcas o historias; fondo de color con la foto integrada (tema.py)
+    if S.get("paleta"): tema.aplicar(globals(), S["paleta"], W, H, foto=S.get("foto"))
+    E = S["escenas"]; S["out"] = os.path.join(os.path.dirname(os.path.abspath(sys.argv[1])), S["out"]); os.makedirs(AUD, exist_ok=True)
     if len(sys.argv) > 2 and sys.argv[2] == "preview":
         for i, e in enumerate(E): Image.fromarray(frame(e, 1.0)).save(os.path.join(AUD, f"short_prev_{i}.png"))
         sys.exit()

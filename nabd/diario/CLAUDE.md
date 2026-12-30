@@ -14,14 +14,30 @@ de la tarea programada allí donde difieran: ya **no** valen "~230 palabras", "m
 ni `ejemplo-2026-11-06/` como plantilla (esa carpeta solo redirige aquí; la plantilla es `ejemplo-2026-11-09/`).
 `make_video.py` rechaza vídeos de menos de 450 s o más de 630 s. Daniel lo aprobó en el hilo del vídeo largo (10-nov-2026).
 
-**Martes y jueves (desde el 17-nov-2026, prueba de un mes):** voz-Nabd.yml añade un presentador IA de HeyGen a la apertura (ver README,
-"Presentador IA"). Espera a que el workflow de la voz termine (unos 3 min más esos días) antes de descargar `voz-nabd`; `make_video.py` lo usa
-solo e imprime `avatar: sí/no`. No cambies la locución de `s_title` después de generar la voz (el avatar se descartaría). Di en el resumen
-si el vídeo salió con presentador y, si no, el motivo de `voz-nabd/<fecha>/avatar.json`.
-**Aviso por correo (pedido por Daniel, 14-nov-2026):** cuando el vídeo publicado lleve presentador (`avatar: sí`), envía un correo a Daniel
-con el conector de Gmail (`send_message`, a la dirección de su cuenta, la misma del Gmail conectado; está en la memoria del proyecto), asunto
-`Nabd: vídeo con avatar <fecha>` y en el cuerpo, en español: enlace de YouTube del vídeo, duración, segundos de la apertura con avatar,
-coste y saldo de HeyGen (`saldo_antes`/`saldo_despues` de `avatar.json`). Si no hay conector de Gmail, dilo en el resumen.
+**Sin HeyGen (Daniel, 30-dic-2026: «no uses HeyGen»):** ya no hay presentador IA ni correo del avatar. `voz-Nabd.yml` no lo genera; nunca lo lances con `avatar=si`.
+
+**🆕🆕 DESDE LA SESIÓN DEL 30-DIC-2026 (Daniel) — prevalece sobre TODO lo de abajo donde difiera:**
+1. **Ya no hay vídeo largo diario.** El largo es semanal: «قصة الأسبوع في وول ستريت», viernes 10:00 de Riad, lo prepara la sesión del **jueves**
+   siguiendo `nabd/semanal/CLAUDE.md` (si el jueves no hay sesión, la del miércoles). Cada sesión (lunes a viernes) hace **solo los tres Shorts**:
+   `info.json` con `"sin_largo": true` (plantilla `ejemplo-tematica/info.json`), **sin** `video.json`, sin `voz-Nabd.yml`, sin `make_video.py`,
+   sin miniatura. Pasos: datos (paso 1 de abajo, igual) → tres JSON de Short → preview de cada uno (uno a uno) → `make_short.py` → `gen_meta.py`
+   (en modo «solo Shorts» escribe metas y posts; X y Telegram van con el Short 1) → `encolar.sh` (cada Short lleva `sin_largo.txt`) → copia a
+   `/mnt/project-files/nabd-diario/<fecha>/` → commit de `info.json` y los tres JSON en el PR del día y fusiónalo.
+2. **Prueba de temática de dos semanas (sesiones del 30-dic-2026 al 13-ene-2027):** un Short de cada tema al día (luego se queda el que más
+   vistas y suscriptores traiga):
+   | Short | Archivo | Sale (Riad) | Tema | `paleta` | `foto` |
+   |---|---|---|---|---|---|
+   | 1 | `short.json` | 13:00 | «الذهب والنفط والدولار»: el que más se movió de Brent/WTI (`TVC:UKOIL`/`TVC:USOIL`), oro (`TVC:GOLD`) y dólar (`TVC:DXY`) en `mercado.json["tv"]`; por qué (noticia con fuente) y qué significa para el Golfo o el bolsillo, en una frase con hechos (nunca previsiones). | `materias` | `OIL`, `GOLD` o `DOLLAR` |
+   | 3 | `short-3.json` | 16:45 | «لماذا تحرك السهم؟» de una **marca famosa** (Tesla, Apple, Nvidia, Amazon, Meta, Google, Microsoft, Netflix, Nike, Coca-Cola, McDonald's, Disney, Starbucks, Pfizer, Boeing, Walmart, Costco…): la que más se movió con noticia, mejor si ≥ 2 %. | `marcas` | su ticker |
+   | 2 | `short-2.json` | 21:00 | «قصص المال»: la siguiente historia sin usar de `historias-Nabd.json` (quiebras, fraudes y fortunas). Comprueba cada cifra con una fuente web y cítala; marca `"usada": "<fecha>"`. No depende del día de bolsa. | `historias` | la de la historia |
+   Plantillas: `ejemplo-tematica/` (`short-materias.json`, `short-marcas.json`, `short-historia.json`, `info.json`). Todo lo de abajo sobre la
+   duración de los Shorts sigue valiendo (30-45 palabras, `"max_s": 38`, gancho con cifra primero). `titular` del fin sin signo «-» suelto.
+   El fin dice «تابعنا كل يوم» (materias), «التقرير الكامل على قناتنا» (marcas) o «قصة جديدة كل يوم على قناتنا» (historias); el jueves, los tres:
+   «قصة الأسبوع على قناتنا اليوم».
+3. **Siempre con fotos y en color (Daniel, 30-dic-2026: «usa fotos» y «más bonitos y coloridos»):** cada JSON de Short lleva `"paleta"` y
+   `"foto"`; `make_short.py` pinta el fondo con el color del tema y la foto integrada (`tema.py`) y pone el crédito. Si la clave no está en
+   `nabd/fotos/fotos.json`, pídela con `nabd/fotos/pedir.sh` (ver su README); si no hay foto libre clara, usa `NYSE`.
+4. Donde abajo se hable del vídeo largo diario, del avatar, de `video.json`, de la miniatura o del «video 7:30», ya no aplica.
 
 **🆕 CAMBIO DE ENFOQUE (Daniel, 5-dic-2026) — prevalece sobre todo lo de abajo donde difiera:**
 - **Diario de ~5 minutos** (antes 8-10): `make_video.py` acepta 240-400 s. Objetivo 4:45-5:45 con Azure, unas **600-680 palabras** en total.

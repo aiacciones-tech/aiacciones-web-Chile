@@ -2,8 +2,9 @@
 
 - **AIAcciones Chile, TikTok (26-dic-2026, Daniel):** desde hoy se publica de nuevo, pero solo en la cuenta nueva @aiaccioneschile1
   (canal fijo en `scripts/buffer.py`, `TIKTOK_CHILE_CANAL`). Los textos van sin URLs. Del 18 al 26-dic no hubo TikTok: no se reenvía nada de esos días.
-- **Nabd Wall Street, vídeo diario:** desde el 10-nov-2026 el vídeo dura 8-10 minutos con voz Azure. Antes de empezar la tarea
-  diaria, lee `nabd/diario/CLAUDE.md`: sus instrucciones sustituyen a las del texto de la tarea programada donde difieran
+- **Nabd Wall Street, tarea diaria:** desde el 30-dic-2026 (Daniel) NO hay vídeo largo diario: cada sesión hace solo 3 Shorts de temas
+  distintos (prueba de dos semanas), en color y con foto, sin HeyGen; el largo es semanal (viernes, lo prepara la sesión del jueves con
+  `nabd/semanal/CLAUDE.md`). Antes de empezar la tarea diaria, lee `nabd/diario/CLAUDE.md`: sus instrucciones sustituyen a las del texto de la tarea programada donde difieran
   (ya no valen "~230 palabras / máx. 180 s" ni `ejemplo-2026-11-06/` como plantilla; la plantilla es `nabd/diario/ejemplo-2026-11-09/`).
 - **Wall Street auf Deutsch (canal alemán, código `ge`), vídeo diario:** las instrucciones vigentes están en `ge/diario/CLAUDE.md` y prevalecen
   sobre el texto de su tarea programada. Desde el 25-nov-2026 sale por la mañana (Berlín) con la sesión de la noche anterior, más 2 Shorts extra a las 12:15 y 15:05. Desde el 6-dic-2026 dura ~5 min (600-680 palabras) y abre con la escena de gancho `s_gancho`. Ese canal solo toca `ge/`, sus workflows `*-GE.yml` y `cola-ge/`; lee los datos de `datos-diario-nabd`
