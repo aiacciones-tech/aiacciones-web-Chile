@@ -1,6 +1,18 @@
 {
- "actualizado": "2026-12-29T13:32Z",
+ "actualizado": "2026-12-30T12:36Z",
  "items": [
+  {
+   "id": "9581ab80-80bf-42aa-b1a2-0f22ebf1cdde",
+   "tipo": "OIR",
+   "fecha": "2026-12-30 13:36",
+   "entidad": "ENAGAS, S.A.",
+   "nif": "A",
+   "categoria": "Sobre operaciones corporativas",
+   "titulo": "Enagás cierra la adquisición de un 18% adicional del capital social de Teréga y eleva su participación del 31,5% al 49,5%",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b9581ab80-80bf-42aa-b1a2-0f22ebf1cdde%7d",
+   "ticker": "ENG",
+   "temas": []
+  },
   {
    "id": "7102b180-f7c8-4a8e-a337-4c8214fd645a",
    "tipo": "OIR",
