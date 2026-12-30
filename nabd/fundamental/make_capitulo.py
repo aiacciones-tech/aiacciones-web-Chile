@@ -13,6 +13,10 @@ DIR = os.path.abspath(sys.argv[1]) if len(sys.argv) > 1 else ""; PREVIEW = len(s
 AUD = os.environ.get("AUD", "aud"); os.makedirs(AUD, exist_ok=True)
 VJ = json.load(open(f"{DIR}/video.json")) if DIR else {}
 W, H = 1920, 1080
+# "paleta" (Daniel, 30-dic-2026, «más bonitos y coloridos»): fondo de color con la foto integrada (nabd/diario/tema.py), p. ej. "semanal"
+if VJ.get("paleta"):
+    sys.path.insert(0, os.path.join(HERE, "..", "diario")); import tema  # noqa: E402
+    tema.aplicar(globals(), VJ["paleta"], W, H, foto=VJ.get("foto"))
 MIN_S, MAX_S = 300, 450   # unos 6 minutos (5:00-7:30)
 BASE = VJ.get("base", ""); OUT = f"{DIR}/{BASE}-Nabd.mp4"
 ESC = VJ.get("escenas", [])

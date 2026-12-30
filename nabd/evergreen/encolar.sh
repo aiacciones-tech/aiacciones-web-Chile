@@ -27,7 +27,7 @@ for p in glob.glob('cola-nabd/*/resultado.json'):
 print('subidas a YouTube (Nabd) en 24 h:',n); assert n<=7, 'límite de YouTube (~10/24 h por canal): espera antes de encolar'
 PY
 # Sale a su hora (Daniel, 5-dic-2026: martes y viernes 19:00 Riad; el Short a las 10:00 de Riad del día siguiente): todo queda en
-# espera-nabd/ con publicar.txt y liberar-Nabd.yml lo sube y después lanza Telegram y Buffer. HORA=HH:MM (Riad) cambia la hora del vídeo.
+# espera-nabd/ con publicar.txt y liberar-Nabd.yml lo sube y después lanza Telegram y Buffer. HORA=HH:MM (Riad) cambia la hora del vídeo y DIA=AAAA-MM-DD el día.
 [ -e cola-nabd/$BASE ] && { echo "ya publicado: cola-nabd/$BASE"; exit 1; }
 C=espera-nabd/$BASE; CS=espera-nabd/$BASE-short
 [ -e $C ] && { echo "ya en espera: $C"; exit 1; }
@@ -36,10 +36,11 @@ cp $B/$BASE-Nabd.mp4 $C/video.mp4; cp $B/meta-youtube-$BASE-Nabd.json $C/meta.js
 cp $B/short-$BASE-Nabd.mp4 $CS/video.mp4; cp $B/meta-short-$BASE-Nabd.json $CS/meta.json
 cp $B/post-x-$BASE-Nabd.txt $C/post-x.txt; cp $B/post-telegram-$BASE-Nabd.txt $C/post-telegram.txt
 cp $B/post-linkedin-$BASE-Nabd.txt $CS/post-linkedin.txt; cp $B/post-tiktok-$BASE-Nabd.txt $CS/post-tiktok.txt; cp $B/post-instagram-$BASE-Nabd.txt $CS/post-instagram.txt
-python3 - "$C/publicar.txt" "$CS/publicar.txt" "${HORA:-19:00}" <<'PY'
+python3 - "$C/publicar.txt" "$CS/publicar.txt" "${HORA:-19:00}" "${DIA:-}" <<'PY'
 import sys, datetime as d
 r = d.timezone(d.timedelta(hours=3)); h, m = map(int, sys.argv[3].split(':'))
-v = d.datetime.combine(d.datetime.now(r).date(), d.time(h, m), r)
+dia = d.date.fromisoformat(sys.argv[4]) if sys.argv[4] else d.datetime.now(r).date()   # DIA=AAAA-MM-DD (Riad) cambia el día del vídeo
+v = d.datetime.combine(dia, d.time(h, m), r)
 s = d.datetime.combine(v.date() + d.timedelta(days=1), d.time(10, 0), r)
 for p, t in ((sys.argv[1], v), (sys.argv[2], s)): open(p, 'w').write(t.astimezone(d.timezone.utc).isoformat(timespec='minutes'))
 print('vídeo', v, '· Short', s, '(hora de Riad)')
