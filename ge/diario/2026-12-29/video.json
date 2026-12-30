@@ -1,0 +1,171 @@
+{
+ "fecha": "2026-12-29",
+ "titular": "Micron −4,5 %, Rendite 5,06 %, „Todeskreuz“ im S&P 500",
+ "nombres": {
+  "MU": "Micron",
+  "MRNA": "Moderna",
+  "OKTA": "Okta",
+  "GOOGL": "Alphabet",
+  "NVDA": "Nvidia"
+ },
+ "ticker": [
+  "S&P 500 −0,34 %, Nasdaq 100 −0,60 %, Dow −0,05 %",
+  "Micron −4,54 %: Wells Fargo stuft ab",
+  "S&P 500: 50-Tage-Linie fällt unter 200-Tage-Linie",
+  "Rendite 10 Jahre 5,06 %",
+  "Moderna +6,89 % nach Patenturteil",
+  "Heute: Fed-Protokoll"
+ ],
+ "voz": {
+  "s_gancho": "Micron minus 4,5 Prozent, die Rendite bei 5,06 Prozent, und im S&P 500 ein sogenanntes Todeskreuz. Was das bedeutet, in fünf Minuten.",
+  "s_title": "Willkommen zum Tagesbericht von Wall Street auf Deutsch, Sitzung vom Dienstag, 29. Dezember. Das Fazit: Steigende Anleiherenditen und Verkäufe bei Chipwerten drückten die Technologieaktien, der breite Markt gab nur leicht nach.",
+  "s_indices": "Der S&P 500 fiel um 0,34 Prozent auf 7.393,40 Punkte, der Nasdaq 100 um 0,60 Prozent. Der Dow Jones blieb mit minus 0,05 Prozent fast unverändert bei 50.456 Punkten. Im S&P 500 standen 204 Gewinnern 290 Verlierer gegenüber. Es war der zweite Verlusttag in Folge.",
+  "s_grandes": "Alphabet fiel um 1,6 Prozent, Broadcom um 1,5 Prozent und Nvidia um 1,2 Prozent. Im Dow stützten Cisco und IBM, Alphabet und Goldman Sachs bremsten.",
+  "s_news": "Was bewegte den Markt? Laut StockTitan stieg die Rendite der 10-jährigen US-Staatsanleihe auf 5,06 Prozent, nach schwacher Nachfrage bei Auktionen von Staatsanleihen. Hohe Renditen belasten teure Technologieaktien, schreibt Motley Fool. Bei Alphabet meldete Google, ein Eindringling habe Programmcode von Gemini-Modellen kopiert, Kundendaten seien laut Google nicht betroffen. Das Chip-Gesetz gegen China soll am Freitag in Kraft treten, berichtet StockTitan.",
+  "s_sectores": "Energie führte mit plus 1,30 Prozent, obwohl der Ölpreis fiel. Gesundheit gewann 0,20 Prozent. Am schwächsten war Technologie mit minus 0,62 Prozent.",
+  "s_macro": "Die Rendite der 10-jährigen US-Anleihe stieg um 3,8 Basispunkte auf 5,06 Prozent. Der Ölpreis WTI fiel um 1,7 Prozent auf 78,74 Dollar, Gold um 1,5 Prozent. Der VIX blieb bei 15,56. Für Anleger im Euroraum: Der Euro blieb fast unverändert, der S&P 500 verlor in Euro 0,31 Prozent, berechnet. Der DAX hatte 0,15 Prozent zugelegt.",
+  "s_tech_spx": "Charttechnik: Im S&P 500 fiel die 50-Tage-Linie bei 7.394 Punkten unter die 200-Tage-Linie bei 7.399. Laut StockTitan das erste sogenannte Todeskreuz seit April 2025. Manche Händler sehen darin ein Warnsignal, beide Linien schauen aber nur zurück. Der Index schloss knapp unter beiden Linien, der RSI steht bei 55.",
+  "s_esc_spx": "Positiv wäre ein Schluss über dem Hoch vom 24. Dezember bei 7.437 Punkten. Negativ wäre ein Schluss unter dem Tief vom 22. Dezember bei 7.277. Das sind Bedingungen, keine Prognosen.",
+  "s_tech_ndx": "Der Nasdaq 100 liegt noch 0,6 Prozent über seiner 50-Tage-Linie, aber 2 Prozent unter der 200-Tage-Linie. Der RSI steht bei 54.",
+  "s_esc_ndx": "Für den Nasdaq 100 wäre ein Schluss über dem Hoch vom 24. Dezember bei 28.118 Punkten positiv. Unter der 50-Tage-Linie bei 27.585 würde sich das Bild eintrüben.",
+  "s_agenda": "Heute um 20:00 Uhr unserer Zeit veröffentlicht die US-Notenbank das Protokoll ihrer Dezember-Sitzung. Morgen ist der letzte Handelstag des Jahres, mit den Erstanträgen auf Arbeitslosenhilfe. Am Neujahrstag bleibt New York geschlossen.",
+  "s_fin": "Unser Fazit: Renditen über fünf Prozent bleiben der Gegenwind für Technologieaktien. Folgen Sie uns kostenlos auf Telegram, der Link steht in der Beschreibung. Keine Anlageberatung. Text, Stimme und Grafiken sind mit KI erstellt. Bis morgen."
+ },
+ "indices": {
+  "titulo": "S&P 500 −0,34 %, Nasdaq 100 −0,60 %, Dow −0,05 %"
+ },
+ "grandes": {
+  "titulo": "Alphabet −1,6 %, Nvidia −1,2 % · Cisco stützt den Dow"
+ },
+ "noticias": {
+  "titulo": "Renditen steigen, Chipwerte fallen",
+  "fuente": "Quellen: StockTitan, Motley Fool, AP, Invezz, The Boston Report (29. Dezember 2026).",
+  "items": [
+   [
+    "Anleihen",
+    "Rendite 10 Jahre 5,06 %; schwache Auktionen"
+   ],
+   [
+    "Technologie",
+    "Hohe Renditen belasten teure Aktien (Motley Fool)"
+   ],
+   [
+    "Alphabet",
+    "Gemini-Programmcode kopiert (Google)"
+   ],
+   [
+    "Chip-Gesetz",
+    "Soll am Freitag in Kraft treten"
+   ]
+  ]
+ },
+ "sectores": {
+  "titulo": "Energie +1,3 % · Technologie −0,6 %",
+  "items": [
+   [
+    "Vorn",
+    "Energie +1,30 %; Gesundheit +0,20 %; Finanzen −0,02 %",
+    "teal"
+   ],
+   [
+    "Hinten",
+    "Technologie −0,62 %; Industrie −0,31 %; zyklischer Konsum −0,08 %",
+    "neg"
+   ]
+  ]
+ },
+ "acciones": [
+  {
+   "ticker": "MU",
+   "noticia": "Wells Fargo stuft ab, Kursziel 860 statt 1.400 $; Pentagon streicht Rivalen CXMT von Militärliste (Invezz).",
+   "lectura": "Seit Jahresbeginn noch rund +141 %.",
+   "fuente": "Kurs und Volumen: TradingView. Meldung: Invezz, StockTitan (29. Dezember 2026). Euro berechnet.",
+   "voz": "Die erste Aktie: Micron. Minus 4,54 Prozent auf 712,35 Dollar, umgerechnet rund 668 Euro. Laut Invezz stufte Wells Fargo die Aktie ab und senkte das Kursziel von 1.400 auf 860 Dollar. Dazu strich das Pentagon den chinesischen Rivalen CXMT von seiner Liste von Firmen mit Verbindungen zum Militär."
+  },
+  {
+   "ticker": "MRNA",
+   "noticia": "Berufungsgericht entscheidet Patentstreit um Corona-Impfstoff für Moderna (Motley Fool, StockTitan).",
+   "lectura": "Bester Wert im S&P 500 (AP).",
+   "fuente": "Kurs und Volumen: TradingView. Meldung: Motley Fool, StockTitan, AP (29. Dezember 2026).",
+   "voz": "Moderna stieg um 6,89 Prozent auf 251 Dollar und holte das Minus vom Montag mehr als auf. Laut Motley Fool gewann Moderna vor einem Berufungsgericht einen Patentstreit um den Corona-Impfstoff und muss bis zu 1,3 Milliarden Dollar nicht zahlen."
+  },
+  {
+   "ticker": "OKTA",
+   "noticia": "Wyoming ruft wegen Hackerangriffen den Notstand aus; Cybersicherheit gefragt (Motley Fool).",
+   "lectura": "Seit Jahresbeginn rund +178 %.",
+   "fuente": "Kurs und Volumen: TradingView. Meldung: Motley Fool (29. Dezember 2026).",
+   "voz": "Okta gewann 4,99 Prozent. Laut Motley Fool rief der Bundesstaat Wyoming nach wochenlangen Hackerangriffen auf seine Server den Notstand aus. Aktien für Cybersicherheit waren gefragt."
+  },
+  {
+   "ticker": "GOOGL",
+   "noticia": "Google: Eindringling kopierte Code von Gemini-Modellen; keine Kundendaten betroffen (StockTitan).",
+   "lectura": "Größte Last für den Dow (berechnet).",
+   "fuente": "Kurs und Volumen: TradingView. Meldung: StockTitan (29. Dezember 2026). Dow-Beitrag berechnet.",
+   "voz": "Alphabet verlor 1,59 Prozent auf 285,55 Dollar und war die größte Last für den Dow, berechnet. Laut StockTitan meldete Google, ein Eindringling habe Code von Gemini-Modellen kopiert."
+  },
+  {
+   "ticker": "NVDA",
+   "noticia": "Chipwerte unter Druck bei steigenden Renditen (AP).",
+   "lectura": "Seit Jahresbeginn rund −26 %.",
+   "fuente": "Kurs und Volumen: TradingView. Meldung: AP (29. Dezember 2026).",
+   "voz": "Nvidia gab um 1,23 Prozent auf 140,11 Dollar nach, seit Jahresbeginn liegt die Aktie rund 26 Prozent im Minus. Mehr zu Nvidia in unserer Giganten-Folge."
+  }
+ ],
+ "macro": {
+  "titulo": "Rendite 5,06 % · Öl −1,7 % · Gold −1,5 %",
+  "items": {
+   "TVC:US10Y": "Rendite steigt",
+   "TVC:DXY": "Dollar fester",
+   "TVC:VIX": "Volatilität stabil",
+   "TVC:USOIL": "Ölpreis fällt",
+   "TVC:GOLD": "Gold fällt"
+  },
+  "europa": "DAX +0,15 %, Euro Stoxx 50 +0,10 % am Dienstag."
+ },
+ "tecnico": {
+  "spx": {
+   "titulo": "„Todeskreuz“: 50- unter 200-Tage-Linie",
+   "rsi_txt": "neutral",
+   "leyenda": "lower left"
+  },
+  "ndx": {
+   "titulo": "Knapp über der 50-Tage-Linie, RSI 54",
+   "rsi_txt": "neutral",
+   "leyenda": "lower left"
+  }
+ },
+ "agenda": {
+  "titulo": "Heute: Fed-Protokoll",
+  "fuente": "Quellen: AP, StockTitan, Invezz; NYSE-Handelskalender (29. Dezember 2026). Deutsche Zeit berechnet.",
+  "filas": [
+   [
+    "2026-12-30",
+    "Protokoll der Fed-Sitzung (Dezember)",
+    "14:00",
+    "geplant"
+   ],
+   [
+    "2026-12-31",
+    "Erstanträge auf Arbeitslosenhilfe",
+    "08:30",
+    "geplant"
+   ],
+   [
+    "2026-12-31",
+    "Letzter Handelstag des Jahres",
+    "16:00",
+    "Schluss"
+   ],
+   [
+    "2027-01-01",
+    "Neujahr: Börse geschlossen; Chip-Gesetz tritt in Kraft",
+    "",
+    "geschlossen"
+   ]
+  ]
+ },
+ "fin": {
+  "titular": "Micron −4,5 %, Rendite 5,06 %, „Todeskreuz“ im S&P 500",
+  "fuentes": "TradingView, StockTitan, Motley Fool, AP, Invezz, The Boston Report"
+ }
+}
