@@ -54,5 +54,14 @@
   "descripcion": "Torre Generali (Zaha Hadid), CityLife, Milano",
   "y": 0.3,
   "x": 0.65
+ },
+ "PST": {
+  "archivo": "img/pst.jpg",
+  "titulo": "File:Poste Italiane Ducati Free Duck X6L47Y 05.JPG",
+  "autor": "Piergiuliano Chesi",
+  "licencia": "CC BY 3.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Poste_Italiane_Ducati_Free_Duck_X6L47Y_05.JPG",
+  "descripcion": "Veicolo elettrico di Poste Italiane",
+  "y": 0.45
  }
 }
