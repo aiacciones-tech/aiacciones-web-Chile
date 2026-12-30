@@ -1,0 +1,25 @@
+{
+ "slug": "bolsa-2026-12-29",
+ "videoId": "P3PnSfbYHcQ",
+ "que": "ambos",
+ "variantes": {
+  "A": {
+   "estilo": "fecha",
+   "titulo": "IBEX 35 hoy (29-dic-2026): +0,07%; octava subida, la mayor racha en un año | Técnico y fundamental"
+  },
+  "B": {
+   "estilo": "gancho",
+   "titulo": "IBEX 35 hoy +0,07%: ocho subidas seguidas, la mejor racha en un año | Bolsa (29-dic-2026)"
+  }
+ },
+ "orden": "AB",
+ "inicio": "2026-12-29",
+ "mostrada": "A",
+ "cambios": [
+  {
+   "variante": "A",
+   "utc": "2026-12-29T17:24:04+00:00"
+  }
+ ],
+ "dias": []
+}
