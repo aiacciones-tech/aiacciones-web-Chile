@@ -1,0 +1,92 @@
+{
+  "empresa": "Alsea",
+  "periodo": "3T26",
+  "foto": "ALSEA",
+  "out": "short.mp4",
+  "voz": "es-MX-JorgeNeural",
+  "rate": "+5%",
+  "fuente": "Fuente: reporte 3T26 de Alsea (20-oct-2026, BMV),\nvía Expansión y El CEO.",
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "kicker": "Bolsa Mexicana · ALSEA",
+      "big": "+48.4%",
+      "big_fs": 165,
+      "color": "verde",
+      "big_label": "utilidad neta vs. 3T25",
+      "titulo": "Alsea vuelve\na ganar más…",
+      "pregunta": "¿Gracias a Starbucks?",
+      "voz": "Más 48 por ciento. Eso subió la utilidad de Alsea, la dueña de Starbucks México. ¿Cómo lo logró? Soy Mateo, presentador con IA."
+    },
+    {
+      "tipo": "cifra",
+      "n": 1,
+      "label": "Ventas netas",
+      "big": "21,397 mdp",
+      "big_fs": 150,
+      "delta": "+2% vs. 3T25",
+      "color": "verde",
+      "nota": "Julio a septiembre de 2026.",
+      "voz": "Uno. Vendió 21 mil 397 millones de pesos, 2 por ciento más."
+    },
+    {
+      "tipo": "kpis",
+      "n": 2,
+      "label": "Dos: ventas mismas tiendas",
+      "items": [
+        ["+4.2%", "Alsea total", "verde"],
+        ["+3.1%", "Starbucks México", "verde"]
+      ],
+      "voz": "Dos. En tiendas iguales vendió 4.2 por ciento más; Starbucks México, 3.1 por ciento."
+    },
+    {
+      "tipo": "cifra",
+      "n": 3,
+      "label": "Ventas digitales",
+      "big": "+11.3%",
+      "delta": "8,100 mdp",
+      "color": "verde",
+      "nota": "40.7% de sus ventas.",
+      "voz": "Tres. Sus ventas digitales crecieron 11.3 por ciento."
+    },
+    {
+      "tipo": "cifra",
+      "n": 4,
+      "label": "EBITDA (flujo operativo)",
+      "big": "-0.7%",
+      "delta": "4,396 mdp",
+      "color": "rojo",
+      "nota": "Casi igual que hace un año.",
+      "voz": "Cuatro. Pero su flujo operativo bajó 0.7 por ciento."
+    },
+    {
+      "tipo": "fin",
+      "nombre": "Alsea · 3T26",
+      "titular": "Gana más,\nopera igual.",
+      "cta": "Suscríbete: más acciones BMV",
+      "voz": "Son datos, no recomendación. AI Acciones México no tiene posiciones en las empresas analizadas. Suscríbete para ver más acciones de la Bolsa Mexicana."
+    }
+  ],
+  "youtube": {
+    "privacy": "public",
+    "title": "Alsea (Starbucks México) gana 48% más | 3T26 #Shorts",
+    "description": "Alsea (ALSEA), operadora de Starbucks, Domino's y Vips en México, en el tercer trimestre de 2026, en 4 cifras:\n• Ventas netas: 21,397 millones de pesos (+2%).\n• Ventas mismas tiendas: +4.2% en total; Starbucks México +3.1%.\n• Ventas digitales: 8,100 millones de pesos (+11.3%), 40.7% de las ventas.\n• EBITDA: 4,396 millones de pesos (-0.7%).\nUtilidad neta: 545 millones de pesos (+48.4%).\n\nFuente: reporte del 3T26 de Alsea publicado en la BMV (20 de octubre de 2026), vía Expansión y El CEO. Cifras con IFRS 16.\n\nFoto: Starbucks en la antigua casona del Padre Mier, centro de Monterrey. DanielBazaldua1, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Esquina_en_direcci%C3%B3n_suroeste_entre_las_calles_%22Jos%C3%A9_Mar%C3%A9a_Morelos_y_Pav%C3%B3n%22_y_%22Mariano_Escobedo%22.jpg (recortada y oscurecida).\n\nHerramientas que usamos para seguir la Bolsa (enlace de afiliado: si te suscribes, el canal puede recibir una comisión sin costo extra para ti): https://aiacciones.es/mexico/?utm_source=youtube&utm_medium=descripcion&utm_campaign=herramientas\n\nPresenta Mateo, el presentador virtual de AI Acciones México: es una inteligencia artificial; su voz es sintética y el análisis se revisa con las fuentes oficiales.\n\nSon datos, no recomendación. AI Acciones México no tiene posiciones en las empresas analizadas. Invertir conlleva riesgo.\n\n#Alsea #Starbucks #ALSEA #BolsaMexicana #BMV #Shorts",
+    "tags": ["Alsea", "ALSEA", "Starbucks México", "Domino's", "Vips", "resultados 3T26", "Bolsa Mexicana de Valores", "BMV", "AI Acciones México"]
+  },
+  "redes": {
+    "facebook": "Alsea, la dueña de Starbucks México, ganó 48.4% más en el 3T26 ☕\n\n• Ventas: 21,397 mdp (+2%)\n• Mismas tiendas: +4.2% (Starbucks México +3.1%)\n• Ventas digitales: +11.3%\n• EBITDA: -0.7%\n\nMás acciones de la Bolsa Mexicana en YouTube 👉 https://www.youtube.com/@aiaccionesmexico\n\nPresenta Mateo, presentador virtual con IA (voz sintética). Son datos, no recomendación.\nFoto: DanielBazaldua1, CC BY-SA 4.0 (Wikimedia Commons).\n\n#Alsea #Starbucks #BolsaMexicana #BMV",
+    "instagram": "Alsea, la dueña de Starbucks México, ganó 48.4% más en el 3T26 ☕\n\n• Ventas: 21,397 mdp (+2%)\n• Mismas tiendas: +4.2% (Starbucks México +3.1%)\n• Ventas digitales: +11.3%\n• EBITDA: -0.7%\n\nMás acciones de la Bolsa Mexicana en YouTube: @aiaccionesmexico (enlace en el perfil)\n\nPresenta Mateo, presentador virtual con IA (voz sintética). Son datos, no recomendación.\nFoto: DanielBazaldua1, CC BY-SA 4.0 (Wikimedia Commons).\n\n#Alsea #Starbucks #ALSEA #BolsaMexicana #BMV",
+    "threads": "Alsea, la dueña de Starbucks México, ganó 48.4% más en el 3T26 ☕\n\n• Ventas: 21,397 mdp (+2%)\n• Mismas tiendas: +4.2% (Starbucks México +3.1%)\n• Ventas digitales: +11.3%\n• EBITDA: -0.7%\n\nMás acciones de la BMV en YouTube: @aiaccionesmexico\n\nPresenta Mateo, presentador con IA (voz sintética). Son datos, no recomendación. Foto: DanielBazaldua1, CC BY-SA 4.0."
+  },
+  "verificacion": {
+    "fuentes": [
+      "https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1596498_1.pdf",
+      "https://expansion.mx/empresas/2026/10/20/reporte-trimestral-alsea-recupera-utilidad-efecto-starbucks",
+      "https://elceo.com/negocios/starbucks-recupera-snoopy-pumpkin-latte-ganancias-alsea/"
+    ],
+    "fuera": [
+      "Mismas tiendas por región (México +3.6%, Europa +3.5%, Sudamérica +8.2%): solo el reporte oficial",
+      "Cifras pre-IFRS 16 (utilidad +15.3%): se usan las post-IFRS 16 que citan la prensa y el reporte"
+    ]
+  }
+}
