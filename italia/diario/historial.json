@@ -26,5 +26,19 @@
   "empresa": "Enel",
   "ticker": "ENEL",
   "tema": "risultati 9 mesi 2026"
+ },
+ {
+  "fecha": "2026-12-28",
+  "id": "eni-3t26",
+  "empresa": "Eni",
+  "ticker": "ENI",
+  "tema": "risultati Q3 2026"
+ },
+ {
+  "fecha": "2026-12-29",
+  "id": "generali-9m26",
+  "empresa": "Generali",
+  "ticker": "G",
+  "tema": "risultati 9 mesi 2026"
  }
 ]

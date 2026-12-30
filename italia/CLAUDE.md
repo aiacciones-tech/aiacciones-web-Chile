@@ -51,7 +51,7 @@ la gente veía 16 s de media (un tercio del Short) y casi todo llega del feed de
   las cifras verificadas, p. ej. «Sei miliardi di utile in nove mesi per Enel, ma in Italia i margini scendono.» Nada de preguntas
   genéricas («Da dove arriva?») ni presentación de Luca al inicio. En pantalla, `pregunta` = ese contraste en ≤ 6 palabras.
 - 3 cifras (no 4), voz de cada escena ≤ 6 s (12-15 palabras), sin repetir el gancho. Total 35-45 s.
-- Cierre (voz ≤ 8 s): «Sono Luca, presentatore con IA di AI Azioni Italia. Sono dati, non una raccomandazione. Iscriviti per la
+- Cierre (voz ≤ 10 s, es la frase fija): «Sono Luca, presentatore con IA di AI Azioni Italia. Sono dati, non una raccomandazione. Iscriviti per la
   prossima azione.» La IA queda dicha en voz (cierre), en el rótulo de pantalla desde el segundo 0, en la descripción y con la marca de
   contenido sintético. «Non ha posizioni nelle società analizzate» queda en pantalla y en la descripción.
 - Sin clickbait: el contraste tiene que ser verdad con las cifras de dos fuentes; nunca «da comprare», «occasione», «sottovalutata».
@@ -72,8 +72,8 @@ Descripción de YouTube: cifras, fuentes, crédito de la foto, el bloque de herr
 publicada desde el 26-dic-2026; texto exacto, con `&` normales, justo antes de la frase de Luca):
 
 ```
-Strumenti che usiamo: https://aiacciones.es/italia/?utm_source=youtube&utm_medium=descripcion&utm_campaign=herramientas
-Link di affiliazione (pubblicità): se sottoscrivi un piano a pagamento, possiamo ricevere una commissione, senza costi aggiuntivi per te. Sono dati, non una raccomandazione.
+Strumenti e pubblicità: https://aiacciones.es/italia/?utm_source=youtube&utm_medium=descripcion&utm_campaign=herramientas
+Pubblicità: la pagina contiene link di affiliazione. Se sottoscrivi un piano a pagamento o apri un conto, possiamo ricevere una commissione. Sono dati, non una raccomandazione.
 ```
 
 En el vídeo, TradingView se menciona solo si el dato salió de ahí, y nunca como recomendación. Después, la frase de Luca (IA, voz sintética), «Contenuto a scopo informativo ed educativo. Non costituisce
@@ -99,7 +99,8 @@ usaría el texto de Instagram («link in bio»). `corso-` y `corso-repaso-italia
 Herramientas de afiliado en el curso (Daniel, 22-dic-2026): desde la lección 3, la descripción de cada vídeo nuevo, largo y Short, lleva este bloque
 antes de la frase de Luca (la página abre desde el 26-dic-2026; comprobarlo antes de cada lección y, si no abre, publicar sin el bloque):
 
-    Strumenti che usiamo: https://aiacciones.es/italia/?utm_source=youtube&utm_medium=descripcion&utm_campaign=herramientas
-    Link di affiliazione (pubblicità): se sottoscrivi un piano a pagamento, possiamo ricevere una commissione, senza costi aggiuntivi per te. Sono dati, non una raccomandazione.
+    Strumenti e pubblicità: https://aiacciones.es/italia/?utm_source=youtube&utm_medium=descripcion&utm_campaign=herramientas
+    Pubblicità: la pagina contiene link di affiliazione. Se sottoscrivi un piano a pagamento o apri un conto, possiamo ricevere una commissione. Sono dati, non una raccomandazione.
 
 La herramienta (TradingView) se menciona en el vídeo solo si el dato salió de ahí, y nunca como recomendación.
+AvaTrade (anuncio en esa página desde el 30-dic-2026) no se menciona nunca en los vídeos ni en sus descripciones (Daniel, 29-dic-2026).
