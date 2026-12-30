@@ -1,6 +1,16 @@
 {
- "actualizado": "2026-12-29T03:59Z",
+ "actualizado": "2026-12-30T02:13Z",
  "items": [
+  {
+   "num": "2026120810791",
+   "id": "chile",
+   "ent": "BANCO DE CHILE",
+   "fecha": "2026-12-29 18:02",
+   "materias": [
+    "Otros"
+   ],
+   "url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=a54137cbf8e36d12dfef892c18093e10VFdwQmVVNXFSWGxOUkdkNFRVUmpOVTFSUFQwPQ==&secuencia=-1&t=1798596782"
+  },
   {
    "num": "2026120797573",
    "id": "provida",
@@ -9,7 +19,7 @@
    "materias": [
     "Reparto de utilidades (pago de dividendos)"
    ],
-   "url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=fd78881c38602545b5a5b35cbb5836b7VFdwQmVVNXFSWGxOUkdNMVRucFZNMDEzUFQwPQ==&secuencia=-1&t=1798516741"
+   "url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=fd78881c38602545b5a5b35cbb5836b7VFdwQmVVNXFSWGxOUkdNMVRucFZNMDEzUFQwPQ==&secuencia=-1&t=1798596782"
   },
   {
    "num": "2026120796774",
@@ -19,7 +29,7 @@
    "materias": [
     "Reparto de utilidades (pago de dividendos)"
    ],
-   "url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=88f127814ab973b2481d30d846e15c31VFdwQmVVNXFSWGxOUkdNMVRtcGpNMDVCUFQwPQ==&secuencia=-1&t=1798516741"
+   "url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=88f127814ab973b2481d30d846e15c31VFdwQmVVNXFSWGxOUkdNMVRtcGpNMDVCUFQwPQ==&secuencia=-1&t=1798596782"
   },
   {
    "num": "2026120795066",
@@ -29,7 +39,7 @@
    "materias": [
     "Reparto de utilidades (pago de dividendos)"
    ],
-   "url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=c027e5afbd79195ef6a0bc3000bb127fVFdwQmVVNXFSWGxOUkdNMVRsUkJNazVuUFQwPQ==&secuencia=-1&t=1798516741"
+   "url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=c027e5afbd79195ef6a0bc3000bb127fVFdwQmVVNXFSWGxOUkdNMVRsUkJNazVuUFQwPQ==&secuencia=-1&t=1798596782"
   },
   {
    "num": "2026120784317",
