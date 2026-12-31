@@ -47,5 +47,12 @@
   "empresa": "Poste Italiane",
   "ticker": "PST",
   "tema": "risultati 9 mesi 2026"
+ },
+ {
+  "fecha": "2026-12-31",
+  "id": "stellantis-3t26",
+  "empresa": "Stellantis",
+  "ticker": "STLAM",
+  "tema": "risultati Q3 2026"
  }
 ]
