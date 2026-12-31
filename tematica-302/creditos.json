@@ -1,0 +1,62 @@
+{
+ "DOLLAR": {
+  "titulo": "File:United States one-hundred-dollar bill.jpg",
+  "licencia": "CC BY 4.0",
+  "libre": true,
+  "autor": "عکاس: محمدمهدی دورانی",
+  "ancho": 1050,
+  "alto": 640,
+  "pagina": "https://commons.wikimedia.org/wiki/File:United_States_one-hundred-dollar_bill.jpg",
+  "desc": "چند صد دلاری"
+ },
+ "ENRON": {
+  "titulo": "File:Enron Complex.jpg",
+  "licencia": "CC BY 2.0",
+  "libre": true,
+  "autor": "Alex",
+  "ancho": 3888,
+  "alto": 2592,
+  "pagina": "https://commons.wikimedia.org/wiki/File:Enron_Complex.jpg",
+  "desc": "Enron Complex in Houston Texas"
+ },
+ "GME": {
+  "titulo": "File:GameStop, formerly Babbage's, in Crossgates Mall, Albany, NY.jpg",
+  "licencia": "CC BY-SA 4.0",
+  "libre": true,
+  "autor": "Daniel Case",
+  "ancho": 3264,
+  "alto": 2028,
+  "pagina": "https://commons.wikimedia.org/wiki/File:GameStop,_formerly_Babbage%27s,_in_Crossgates_Mall,_Albany,_NY.jpg",
+  "desc": "GameStop store on second story of Crossgates Mall, Guilderland, NY, USA. In 1998 the store company was known as Babbage's, and Suzanne Lyall worked there before"
+ },
+ "MADOFF": {
+  "titulo": "File:Lipstick Building New York City.jpg",
+  "licencia": "CC BY-SA 4.0",
+  "libre": true,
+  "autor": "Choinowski",
+  "ancho": 3648,
+  "alto": 5472,
+  "pagina": "https://commons.wikimedia.org/wiki/File:Lipstick_Building_New_York_City.jpg",
+  "desc": "The Lipstick Building, also known as 885 Third Avenue and 53rd at Third desgined by architects John Burgee and Philip Johnson."
+ },
+ "NYSE": {
+  "titulo": "File:NEW YORK STOCK EXCHANGE 20240521.jpg",
+  "licencia": "CC BY-SA 4.0",
+  "libre": true,
+  "autor": "颐园居",
+  "ancho": 3840,
+  "alto": 2560,
+  "pagina": "https://commons.wikimedia.org/wiki/File:NEW_YORK_STOCK_EXCHANGE_20240521.jpg",
+  "desc": "NEW YORK STOCK EXCHANGE Building"
+ },
+ "OIL": {
+  "titulo": "File:Pumpjacks.JPG",
+  "licencia": "CC BY-SA 3.0",
+  "libre": true,
+  "autor": "Arne Hückelheim",
+  "ancho": 3821,
+  "alto": 1777,
+  "pagina": "https://commons.wikimedia.org/wiki/File:Pumpjacks.JPG",
+  "desc": "Pumpjacks on Lost Hills Oil Field in California on Route 46 at sunset. Almost all of the pumps shown on this picture were busy when I took the picture."
+ }
+}

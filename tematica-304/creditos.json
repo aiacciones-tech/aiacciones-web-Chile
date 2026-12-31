@@ -1,0 +1,42 @@
+{
+ "GOLD": {
+  "titulo": "File:Gold ingot and bar of Banque de France.jpg",
+  "licencia": "CC BY 4.0",
+  "libre": true,
+  "autor": "Ibex73",
+  "ancho": 3107,
+  "alto": 2122,
+  "pagina": "https://commons.wikimedia.org/wiki/File:Gold_ingot_and_bar_of_Banque_de_France.jpg",
+  "desc": "Gold ingot and bar on display at the Banque de France, Paris, European Heritage Days, September 2022"
+ },
+ "LEHMAN": {
+  "titulo": "File:Lehman Brothers-NYC-20080915.jpg",
+  "licencia": "CC BY 2.0",
+  "libre": true,
+  "autor": "Robert Scoble",
+  "ancho": 4368,
+  "alto": 2912,
+  "pagina": "https://commons.wikimedia.org/wiki/File:Lehman_Brothers-NYC-20080915.jpg",
+  "desc": "w:Lehman Brothers headquarters in New York City"
+ },
+ "THERANOS": {
+  "titulo": "File:Elizabeth Holmes of Theranos (15186113882).jpg",
+  "licencia": "CC BY 2.0",
+  "libre": true,
+  "autor": "Kevin Krejci from Near the Pacific Ocean, USA",
+  "ancho": 2594,
+  "alto": 1726,
+  "pagina": "https://commons.wikimedia.org/wiki/File:Elizabeth_Holmes_of_Theranos_(15186113882).jpg",
+  "desc": "Elizabeth Holmes of Theranos at TechCrunch Disrupt SF 2014. www.cnbc.com/id/102624246#_gus&amp;_gucid=&amp;_gup=twitt..."
+ },
+ "WEWORK": {
+  "titulo": "File:WeWork (48155566876).jpg",
+  "licencia": "CC BY 2.0",
+  "libre": true,
+  "autor": "Ajay Suresh from New York, NY, USA",
+  "ancho": 4608,
+  "alto": 2592,
+  "pagina": "https://commons.wikimedia.org/wiki/File:WeWork_(48155566876).jpg",
+  "desc": "Midtown Manhattan, NYC"
+ }
+}

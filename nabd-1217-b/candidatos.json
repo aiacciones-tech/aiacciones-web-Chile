@@ -1,0 +1,126 @@
+{
+ "MRNA": [
+  {
+   "titulo": "File:Moderna Headquarters, December 2020.jpg",
+   "licencia": "CC BY 4.0",
+   "libre": true,
+   "autor": "Fletcher",
+   "ancho": 2717,
+   "alto": 2038,
+   "pagina": "https://commons.wikimedia.org/wiki/File:Moderna_Headquarters,_December_2020.jpg",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Moderna_Headquarters%2C_December_2020.jpg/500px-Moderna_Headquarters%2C_December_2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "Moderna office in Cambridge, Massachusetts",
+   "n": "MRNA-1"
+  },
+  {
+   "titulo": "File:Moderna Headquarters (54960816438).jpg",
+   "licencia": "CC BY 4.0",
+   "libre": true,
+   "autor": "ajay_suresh",
+   "ancho": 2710,
+   "alto": 1807,
+   "pagina": "https://commons.wikimedia.org/wiki/File:Moderna_Headquarters_(54960816438).jpg",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Moderna_Headquarters_%2854960816438%29.jpg/500px-Moderna_Headquarters_%2854960816438%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "Cambridge, MA",
+   "n": "MRNA-2"
+  },
+  {
+   "titulo": "File:Technology Square, Cambridge, Massachusetts.jpg",
+   "licencia": "CC BY-SA 4.0",
+   "libre": true,
+   "autor": "Beyond My Ken",
+   "ancho": 4608,
+   "alto": 3042,
+   "pagina": "https://commons.wikimedia.org/wiki/File:Technology_Square,_Cambridge,_Massachusetts.jpg",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Technology_Square%2C_Cambridge%2C_Massachusetts.jpg/500px-Technology_Square%2C_Cambridge%2C_Massachusetts.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "300 Technology Square (left), also known as MIT Building NE45, 200 Technology Square (center), which is the headquarters of pharmaceuticals developer Moderna, a",
+   "n": "MRNA-3"
+  },
+  {
+   "titulo": "File:Museo statale d'arte medievale e moderna, capitelli 04.JPG",
+   "licencia": "CC BY-SA 3.0",
+   "libre": true,
+   "autor": "Sailko",
+   "ancho": 2112,
+   "alto": 2816,
+   "pagina": "https://commons.wikimedia.org/wiki/File:Museo_statale_d%27arte_medievale_e_moderna,_capitelli_04.JPG",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Museo_statale_d%27arte_medievale_e_moderna%2C_capitelli_04.JPG/500px-Museo_statale_d%27arte_medievale_e_moderna%2C_capitelli_04.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "Museo Nazionale d'Arte Medievale e Moderna - MIBAC",
+   "n": "MRNA-4"
+  },
+  {
+   "titulo": "File:Museo statale d'arte medievale e moderna, capitelli 03.JPG",
+   "licencia": "CC BY-SA 3.0",
+   "libre": true,
+   "autor": "Sailko",
+   "ancho": 1432,
+   "alto": 1551,
+   "pagina": "https://commons.wikimedia.org/wiki/File:Museo_statale_d%27arte_medievale_e_moderna,_capitelli_03.JPG",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Museo_statale_d%27arte_medievale_e_moderna%2C_capitelli_03.JPG/500px-Museo_statale_d%27arte_medievale_e_moderna%2C_capitelli_03.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "Museo Nazionale d'Arte Medievale e Moderna - MIBAC",
+   "n": "MRNA-5"
+  },
+  {
+   "titulo": "File:Museo statale d'arte medievale e moderna, capitelli 01.JPG",
+   "licencia": "CC BY-SA 3.0",
+   "libre": true,
+   "autor": "Sailko",
+   "ancho": 2218,
+   "alto": 870,
+   "pagina": "https://commons.wikimedia.org/wiki/File:Museo_statale_d%27arte_medievale_e_moderna,_capitelli_01.JPG",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Museo_statale_d%27arte_medievale_e_moderna%2C_capitelli_01.JPG/500px-Museo_statale_d%27arte_medievale_e_moderna%2C_capitelli_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "Museo Nazionale d'Arte Medievale e Moderna - MIBAC",
+   "n": "MRNA-6"
+  }
+ ],
+ "HOOD": [
+  {
+   "titulo": "File:Robinhood Logo.png",
+   "licencia": "Public domain",
+   "libre": true,
+   "autor": "Robinhood",
+   "ancho": 1024,
+   "alto": 1024,
+   "pagina": "https://commons.wikimedia.org/wiki/File:Robinhood_Logo.png",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Robinhood_Logo.png/500px-Robinhood_Logo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "Robinhood Markets Inc. Logo",
+   "n": "HOOD-1"
+  },
+  {
+   "titulo": "File:Robinhood Markets logo.png",
+   "licencia": "Public domain",
+   "libre": true,
+   "autor": "Robinhood Markets",
+   "ancho": 3259,
+   "alto": 624,
+   "pagina": "https://commons.wikimedia.org/wiki/File:Robinhood_Markets_logo.png",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Robinhood_Markets_logo.png/500px-Robinhood_Markets_logo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "Robinhood Markets logo",
+   "n": "HOOD-2"
+  },
+  {
+   "titulo": "File:TechCrunch Disrupt NY 2016 - Day 2 (26841509412) (2).jpg",
+   "licencia": "CC BY 2.0",
+   "libre": true,
+   "autor": "TechCrunch",
+   "ancho": 3000,
+   "alto": 2003,
+   "pagina": "https://commons.wikimedia.org/wiki/File:TechCrunch_Disrupt_NY_2016_-_Day_2_(26841509412)_(2).jpg",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/TechCrunch_Disrupt_NY_2016_-_Day_2_%2826841509412%29_%282%29.jpg/500px-TechCrunch_Disrupt_NY_2016_-_Day_2_%2826841509412%29_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "NEW YORK, NY - MAY 10: Co-founder and co-CEO of Robinhood Vladimir Tenev speaks onstage during TechCrunch Disrupt NY 2016 at Brooklyn Cruise Terminal on May 10,",
+   "n": "HOOD-3"
+  },
+  {
+   "titulo": "File:GameStop Retail Store - Vallejo - California (50906730711).jpg",
+   "licencia": "CC BY 2.0",
+   "libre": true,
+   "autor": "Will Buckner",
+   "ancho": 3934,
+   "alto": 2951,
+   "pagina": "https://commons.wikimedia.org/wiki/File:GameStop_Retail_Store_-_Vallejo_-_California_(50906730711).jpg",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/GameStop_Retail_Store_-_Vallejo_-_California_%2850906730711%29.jpg/500px-GameStop_Retail_Store_-_Vallejo_-_California_%2850906730711%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "A GameStop retail store location in Vallejo, California. GameStop sells PC and console games, accessories, and merchandise. In 2021, GameStop's stock (GME on th",
+   "n": "HOOD-4"
+  }
+ ]
+}
