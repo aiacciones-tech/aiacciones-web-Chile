@@ -1,0 +1,92 @@
+{
+  "empresa": "Megacable",
+  "periodo": "3T26",
+  "out": "short.mp4",
+  "voz": "es-MX-JorgeNeural",
+  "rate": "+5%",
+  "fuente": "Fuente: reporte 3T26 de Megacable (29-oct-2026),\nvía Expansión y The Rio Times.",
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "kicker": "Bolsa Mexicana · MEGA",
+      "big": "+30%",
+      "color": "verde",
+      "big_label": "utilidad neta vs. 3T25",
+      "titulo": "Megacable gana más\ninvirtiendo menos…",
+      "pregunta": "¿Se acabó la fiebre de la fibra?",
+      "voz": "Más 30 por ciento. Eso subió la utilidad de Megacable, mientras frena su inversión. ¿Por qué? Soy Mateo, presentador con IA."
+    },
+    {
+      "tipo": "cifra",
+      "n": 1,
+      "label": "Ingresos",
+      "big": "9,504 mdp",
+      "big_fs": 160,
+      "delta": "+7% vs. 3T25",
+      "color": "verde",
+      "nota": "Julio a septiembre de 2026.",
+      "voz": "Uno. Ingresó 9 mil 504 millones de pesos, 7 por ciento más."
+    },
+    {
+      "tipo": "cifra",
+      "n": 2,
+      "label": "EBITDA (flujo operativo)",
+      "big": "4,326 mdp",
+      "big_fs": 160,
+      "delta": "+10% vs. 3T25",
+      "color": "verde",
+      "nota": "Creció más rápido que los ingresos.",
+      "voz": "Dos. Su flujo operativo subió 10 por ciento."
+    },
+    {
+      "tipo": "cifra",
+      "n": 3,
+      "label": "Inversión (capex)",
+      "big": "2,372 mdp",
+      "big_fs": 160,
+      "delta": "25% de sus ingresos",
+      "color": "oro",
+      "nota": "La menor en un 3T desde que empezó\nsu expansión en fibra.",
+      "voz": "Tres. Invirtió 2 mil 372 millones: la cifra más baja para un tercer trimestre desde que empezó su expansión."
+    },
+    {
+      "tipo": "cifra",
+      "n": 4,
+      "label": "Utilidad neta",
+      "big": "813 mdp",
+      "delta": "+30% vs. 3T25",
+      "color": "verde",
+      "nota": "Más clientes, menos gasto en obra.",
+      "voz": "Cuatro. Ganó 813 millones de pesos."
+    },
+    {
+      "tipo": "fin",
+      "nombre": "Megacable · 3T26",
+      "titular": "Menos obra,\nmás ganancia.",
+      "cta": "Suscríbete: más acciones BMV",
+      "voz": "Son datos, no recomendación. AI Acciones México no tiene posiciones en las empresas analizadas. Suscríbete para ver más acciones de la Bolsa Mexicana."
+    }
+  ],
+  "youtube": {
+    "privacy": "public",
+    "title": "Megacable gana 30% más invirtiendo menos | 3T26 #Shorts",
+    "description": "Megacable (MEGA) en el tercer trimestre de 2026, en 4 cifras:\n• Ingresos: 9,504 millones de pesos (+7%).\n• EBITDA: 4,326 millones de pesos (+10%).\n• Inversión (capex): 2,372 millones de pesos, 25% de los ingresos; la menor para un tercer trimestre desde que empezó su fase de expansión.\n• Utilidad neta: 813 millones de pesos (+30%).\n\nFuente: reporte del 3T26 de Megacable (29 de octubre de 2026), vía Expansión y The Rio Times.\n\nHerramientas que usamos para seguir la Bolsa (enlace de afiliado: si te suscribes, el canal puede recibir una comisión sin costo extra para ti): https://aiacciones.es/mexico/?utm_source=youtube&utm_medium=descripcion&utm_campaign=herramientas\n\nPresenta Mateo, el presentador virtual de AI Acciones México: es una inteligencia artificial; su voz es sintética y el análisis se revisa con las fuentes oficiales.\n\nSon datos, no recomendación. AI Acciones México no tiene posiciones en las empresas analizadas. Invertir conlleva riesgo.\n\n#Megacable #MEGA #BolsaMexicana #BMV #Shorts",
+    "tags": ["Megacable", "MEGA", "fibra óptica", "telecomunicaciones", "resultados 3T26", "Bolsa Mexicana de Valores", "BMV", "AI Acciones México"]
+  },
+  "redes": {
+    "facebook": "Megacable ganó 30% más en el 3T26… invirtiendo menos 📡\n\n• Ingresos: 9,504 mdp (+7%)\n• EBITDA: 4,326 mdp (+10%)\n• Inversión: 2,372 mdp (25% de ingresos), la menor en un 3T desde su expansión\n• Utilidad neta: 813 mdp (+30%)\n\nMás acciones de la Bolsa Mexicana en YouTube 👉 https://www.youtube.com/@aiaccionesmexico\n\nPresenta Mateo, presentador virtual con IA (voz sintética). Son datos, no recomendación.\n\n#Megacable #MEGA #BolsaMexicana #BMV",
+    "instagram": "Megacable ganó 30% más en el 3T26… invirtiendo menos 📡\n\n• Ingresos: 9,504 mdp (+7%)\n• EBITDA: 4,326 mdp (+10%)\n• Inversión: 2,372 mdp (25% de ingresos), la menor en un 3T desde su expansión\n• Utilidad neta: 813 mdp (+30%)\n\nMás acciones de la Bolsa Mexicana en YouTube: @aiaccionesmexico (enlace en el perfil)\n\nPresenta Mateo, presentador virtual con IA (voz sintética). Son datos, no recomendación.\n\n#Megacable #MEGA #BolsaMexicana #BMV",
+    "threads": "Megacable ganó 30% más en el 3T26… invirtiendo menos 📡\n\n• Ingresos: 9,504 mdp (+7%)\n• EBITDA: 4,326 mdp (+10%)\n• Inversión: 2,372 mdp, la menor en un 3T desde su expansión\n• Utilidad neta: 813 mdp (+30%)\n\nMás acciones de la BMV en YouTube: @aiaccionesmexico\n\nPresenta Mateo, presentador con IA (voz sintética). Son datos, no recomendación."
+  },
+  "verificacion": {
+    "fuentes": [
+      "https://expansion.mx/empresas/2026/10/29/megacable-ganancias-reduce-inversion-fibra",
+      "https://www.riotimesonline.com/mexico-megacable-third-quarter-profit-up-30-2026/"
+    ],
+    "fuera": [
+      "Suscriptores (internet 6.08 M +7.1%, telefonía +6.4%, móvil +32%): solo The Rio Times",
+      "Margen EBITDA 45.5% vs 44.2%: solo The Rio Times",
+      "Foto: sin foto libre de Megacable en Wikimedia Commons"
+    ]
+  }
+}

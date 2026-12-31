@@ -14,5 +14,6 @@
  {"fecha": "2026-12-26", "id": "gruma-3t26", "emisora": "GRUMA", "tema": "resultados 3T26"},
  {"fecha": "2026-12-28", "id": "ac-3t26", "emisora": "AC", "tema": "3T26: ventas Sudamérica +30.1%, EBITDA EE. UU. -3.3%"},
  {"fecha": "2026-12-29", "id": "kimber-3t26", "emisora": "KIMBER", "tema": "3T26: ventas 0%, exportaciones -15%, margen bruto +160 pb"},
- {"fecha": "2026-12-30", "id": "alsea-3t26", "emisora": "ALSEA", "tema": "3T26: utilidad +48.4%, mismas tiendas +4.2%, EBITDA -0.7%"}
+ {"fecha": "2026-12-30", "id": "alsea-3t26", "emisora": "ALSEA", "tema": "3T26: utilidad +48.4%, mismas tiendas +4.2%, EBITDA -0.7%"},
+ {"fecha": "2026-12-31", "id": "mega-3t26", "emisora": "MEGA", "tema": "3T26: utilidad +30%, capex más bajo en un 3T"}
 ]
