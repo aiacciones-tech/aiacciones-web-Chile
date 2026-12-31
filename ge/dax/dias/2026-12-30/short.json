@@ -1,0 +1,33 @@
+{
+ "fecha": "2026-12-30",
+ "cabecera": "DAX am Abend · 30. Dezember 2026",
+ "out": "dax-2026-12-30-GE.mp4",
+ "fuente": "Quellen: TradingView (Xetra-Schlusskurse), dpa-AFX\nüber finanzen.net (30. Dezember 2026).",
+ "titulo_yt": "DAX-Jahr 2026: +8,6 % – acht Gewinntage zum Schluss, SAP Aktie vorn",
+ "resumen": "Der DAX beendet das Börsenjahr am Mittwoch, 30. Dezember, mit +0,35 % bei 26.585,06 Punkten, dem achten Gewinntag in Folge an einem verkürzten Handelstag. Laut dpa-AFX liegt das Jahresplus 2026 bei 8,6 %. SAP führt den DAX mit +1,21 % an. Xetra bleibt am 31. Dezember und 1. Januar geschlossen.",
+ "claves": ["DAX +0,35 %: achter Gewinntag in Folge, verkürzter Handelstag (dpa-AFX)",
+            "Jahresbilanz 2026: DAX +8,6 % (dpa-AFX)",
+            "SAP +1,21 % an der DAX-Spitze, im Jahr rund −6 %",
+            "DAX 1,5 % unter dem Rekordhoch vom 12. November (berechnet)"],
+ "tags": ["SAP Aktie", "SAP", "DAX Jahresbilanz 2026", "Continental", "Airbus"],
+ "escenas": [
+  {"tipo": "titulo", "kicker": "DAX · Handelstag vom", "fecha": "Mi., 30. Dezember 2026",
+   "indices": [["DAX", "+0,35 %", "26.585,06", "teal"]], "foto": "SAP",
+   "pregunta": "Jahr 2026: +8,6 %",
+   "voz": "DAX, Mittwoch, 30. Dezember. Letzter Handelstag: plus 8,6 Prozent im Jahr."},
+  {"tipo": "cifra", "n": 1, "label": "Das Wichtigste", "big": "+0,35 %", "delta": "DAX schließt bei 26.585 Punkten", "color": "teal",
+   "nota": "Achter Gewinntag in Folge,\nverkürzter Handelstag (dpa-AFX).",
+   "voz": "Eins. Der DAX steigt um 0,35 Prozent, der achte Gewinntag in Folge, an einem verkürzten Handelstag."},
+  {"tipo": "cifra", "n": 2, "label": "Gewinner und Verlierer", "big": "+1,21 %", "delta": "SAP vorn", "color": "teal",
+   "barras": [["SAP", 1.21], ["Continental", 0.92], ["Vonovia", -0.44], ["Airbus", -0.5]],
+   "nota": "SAP im Jahr 2026:\nrund −6 % (berechnet).",
+   "voz": "Zwei. SAP vorn mit 1,2 Prozent. Im Jahr liegt SAP aber rund 6 Prozent im Minus."},
+  {"tipo": "kpis", "n": 3, "label": "Charttechnik DAX",
+   "items": [["64", "RSI 14", "blue"], ["+5,7 %", "über der 200-Tage-Linie (berechnet)", "teal"], ["−1,5 %", "unter dem Rekordhoch vom 12. November", "neg"]],
+   "nota": "Das sind Daten, keine Kauf- oder Verkaufssignale.",
+   "voz": "Drei. Noch 1,5 Prozent bis zum Rekordhoch vom November."},
+  {"tipo": "fin", "nombre": "Wall Street auf Deutsch", "titular": "Morgen früh:\nWall Street", "cta": "Tagesbericht vor Börsenstart",
+   "pregunta": "Haben Sie SAP\nim Depot?",
+   "voz": "Haben Sie SAP im Depot? Schreiben Sie es in die Kommentare. Morgen früh: Tagesbericht. Keine Anlageberatung."}
+ ]
+}

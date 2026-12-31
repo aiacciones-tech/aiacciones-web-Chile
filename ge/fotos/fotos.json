@@ -278,5 +278,13 @@
   "licencia": "CC BY 4.0",
   "pagina": "https://commons.wikimedia.org/wiki/File:Harmony_of_the_Seas,_Royal_Caribbean_International_cruise_ship.jpg",
   "y": 0.5
+ },
+ "SAP": {
+  "archivo": "img/sap.jpg",
+  "titulo": "File:SAP AG headquarter Walldorf building 1.jpg",
+  "autor": "Vladislav Bezrukov",
+  "licencia": "CC BY 2.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:SAP_AG_headquarter_Walldorf_building_1.jpg",
+  "y": 0.12
  }
 }
