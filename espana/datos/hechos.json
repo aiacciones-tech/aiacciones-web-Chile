@@ -1,6 +1,42 @@
 {
- "actualizado": "2026-12-31T00:54Z",
+ "actualizado": "2026-12-31T20:26Z",
  "items": [
+  {
+   "id": "a030f035-6e19-4015-b820-cc423b69adda",
+   "tipo": "OIR",
+   "fecha": "2026-12-31 17:39",
+   "entidad": "ARCELORMITTAL, S.A.",
+   "nif": "N0181056C",
+   "categoria": "Otra información relevante",
+   "titulo": "Relación de operaciones con acciones propias efectuadas entre el 28 y el 31 de diciembre de 2026, en el marco del programa de recompra de acciones anunciado el 30 de junio de 2026.",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7ba030f035-6e19-4015-b820-cc423b69adda%7d",
+   "ticker": "MTS",
+   "temas": []
+  },
+  {
+   "id": "c5e3e14e-a004-4790-8787-e6ea3728b0ab",
+   "tipo": "OIR",
+   "fecha": "2026-12-31 17:15",
+   "entidad": "MERLIN PROPERTIES, SOCIMI, S.A.",
+   "nif": "A86977790",
+   "categoria": "Programas de recompra de acciones, estabilización y autocartera",
+   "titulo": "MERLIN - Fin del programa de recompra de acciones",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7bc5e3e14e-a004-4790-8787-e6ea3728b0ab%7d",
+   "ticker": "MRL",
+   "temas": []
+  },
+  {
+   "id": "f8f59df5-4893-48bb-8a37-f80a236630c3",
+   "tipo": "OIR",
+   "fecha": "2026-12-31 17:11",
+   "entidad": "MERLIN PROPERTIES, SOCIMI, S.A.",
+   "nif": "A86977790",
+   "categoria": "Programas de recompra de acciones, estabilización y autocartera",
+   "titulo": "MERLIN - Programa de recompra de acciones propias",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7bf8f59df5-4893-48bb-8a37-f80a236630c3%7d",
+   "ticker": "MRL",
+   "temas": []
+  },
   {
    "id": "54b57e9d-2ba1-4068-9b25-35720839cc28",
    "tipo": "OIR",
