@@ -1,0 +1,75 @@
+{
+ "cabecera": "Aktie des Tages · 30. Dezember 2026",
+ "out": "short-2-bolsa-2026-12-30-GE.mp4",
+ "fuente": "Quellen: TradingView, FinanceInTime,\nEurasia Business News (30. Dezember 2026).",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "kicker": "Aktie des Tages · Wall Street",
+   "fecha": "Mi., 30. Dezember 2026",
+   "indices": [
+    [
+     "Nvidia",
+     "−2,46 %",
+     "136,67 $",
+     "neg"
+    ]
+   ],
+   "pregunta": "Chip-Gesetz ab Freitag",
+   "foto": "NVDA",
+   "voz": "Nvidia minus 2,5 Prozent, zwei Tage vor dem neuen Chip-Gesetz."
+  },
+  {
+   "tipo": "cifra",
+   "n": 1,
+   "label": "Chip-Gesetz",
+   "big": "1. Januar",
+   "delta": "tritt in Kraft (FinanceInTime)",
+   "color": "neg",
+   "nota": "Beschränkt Chip-Exporte\nnach China weiter.",
+   "voz": "Eins. Laut FinanceInTime tritt am Freitag das Gesetz in Kraft, das Chip-Exporte nach China weiter beschränkt."
+  },
+  {
+   "tipo": "cifra",
+   "n": 2,
+   "label": "Rendite 10 Jahre",
+   "big": "5,08 %",
+   "delta": "TradingView",
+   "color": "gold",
+   "nota": "Hohe Renditen belasten\nteure Technologiewerte.",
+   "voz": "Zwei. Dazu bleibt die Rendite der 10-jährigen US-Anleihe über 5 Prozent."
+  },
+  {
+   "tipo": "kpis",
+   "n": 3,
+   "label": "Die Aktie",
+   "items": [
+    [
+     "−2,46 %",
+     "am Mittwoch",
+     "neg"
+    ],
+    [
+     "−28 %",
+     "seit Jahresbeginn",
+     "neg"
+    ],
+    [
+     "136,67 $",
+     "Schlusskurs",
+     "gold"
+    ]
+   ],
+   "nota": "Quelle: TradingView.\nDas sind Daten, keine Kauf- oder Verkaufssignale.",
+   "voz": "Drei. Seit Jahresbeginn liegt Nvidia rund 28 Prozent im Minus. Mehr in unserer Giganten-Folge zu Nvidia."
+  },
+  {
+   "tipo": "fin",
+   "nombre": "Wall Street auf Deutsch",
+   "titular": "Jeden Morgen:\nDer Tagesbericht",
+   "cta": "Das ganze Video auf dem Kanal",
+   "pregunta": "Wird 2027 ein besseres\nJahr für Nvidia?",
+   "voz": "Wird 2027 ein besseres Jahr für Nvidia? Schreiben Sie es in die Kommentare. Das ganze Video finden Sie auf unserem Kanal. Keine Anlageberatung."
+  }
+ ]
+}

@@ -1,0 +1,171 @@
+{
+ "fecha": "2026-12-30",
+ "titular": "Fed-Protokoll: weitere Zinserhöhungen – Dow unter 50.000",
+ "nombres": {
+  "CRWD": "CrowdStrike",
+  "OKTA": "Okta",
+  "NVDA": "Nvidia",
+  "SPCX": "SpaceX",
+  "SKYD": "Skydance"
+ },
+ "ticker": [
+  "S&P 500 −0,84 %, Nasdaq 100 −0,72 %, Dow −0,98 %",
+  "Fed-Protokoll: fast alle sehen weitere Zinserhöhungen",
+  "Dow schließt unter 50.000",
+  "Cyber-Aktien: CrowdStrike +3,41 %, Okta +4,76 %",
+  "Nvidia −2,46 % vor Chip-Gesetz",
+  "Heute: letzter Handelstag 2026"
+ ],
+ "voz": {
+  "s_gancho": "Die US-Notenbank deutet weitere Zinserhöhungen an, der Dow fällt unter 50.000 Punkte, und Aktien für Cybersicherheit steigen. Die Gründe in fünf Minuten.",
+  "s_title": "Willkommen zum Tagesbericht von Wall Street auf Deutsch, Sitzung vom Mittwoch, 30. Dezember. Das Fazit: Das Protokoll der Fed bestätigte die Sorge vor weiteren Zinserhöhungen 2027. Nur Aktien für Cybersicherheit stemmten sich gegen den Trend.",
+  "s_indices": "Der S&P 500 fiel um 0,84 Prozent auf 7.331,44 Punkte, der Nasdaq 100 um 0,72 Prozent. Der Dow Jones verlor 0,98 Prozent und schloss mit 49.963 Punkten wieder unter der Marke von 50.000. Die Nebenwerte im Russell 2000 gaben sogar 1,53 Prozent nach. Im S&P 500 standen nur 67 Gewinnern 431 Verlierer gegenüber. Es war der dritte Verlusttag in Folge.",
+  "s_grandes": "Nvidia fiel um 2,5 Prozent, SpaceX um 2,3 Prozent und Alphabet um 1,2 Prozent. Microsoft hielt sich knapp im Plus, Anthropic stieg um 2 Prozent. Im Dow stützte Cisco, Goldman Sachs und Caterpillar bremsten am stärksten.",
+  "s_news": "Was bewegte den Markt? Laut Invezz hielten im Protokoll der Dezember-Sitzung fast alle Notenbanker weitere Zinserhöhungen für wahrscheinlich angemessen. Die Risiken für die Inflation seien erhöht. Laut Vista Partners erwartet der Median der Prognosen zwei weitere Erhöhungen im Jahr 2027. Der größte Teil des Minus kam laut FinanceInTime aber schon vor der Veröffentlichung.",
+  "s_sectores": "Alle Sektoren gaben nach. Am besten hielt sich Gesundheit mit minus 0,56 Prozent. Am schwächsten waren Finanzwerte mit minus 0,96 Prozent und Industrie mit minus 0,73 Prozent.",
+  "s_macro": "Die Rendite der 10-jährigen US-Anleihe lag bei 5,08 Prozent. Der Dollar-Index stieg auf knapp 107, laut Vista Partners der höchste Stand seit März 2025. Der VIX sprang um 8 Prozent auf 16,81. Öl fiel um 1,7 Prozent, Bitcoin stieg um 4 Prozent. Für Anleger im Euroraum: Der S&P 500 verlor in Euro 0,83 Prozent, berechnet. Der DAX hatte 0,35 Prozent zugelegt.",
+  "s_tech_spx": "Charttechnik: Der S&P 500 schloss 0,75 Prozent unter seiner 50-Tage-Linie und knapp 1 Prozent unter der 200-Tage-Linie. Die 50-Tage-Linie liegt weiter unter der 200-Tage-Linie. Der RSI steht bei 52, also neutral.",
+  "s_esc_spx": "Positiv wäre ein Schluss über der 50-Tage-Linie bei 7.387 Punkten. Negativ wäre ein Schluss unter dem Tagestief von gestern bei 7.301, dann rückt die 20-Tage-Linie bei 7.246 in den Blick. Das sind Bedingungen, keine Prognosen.",
+  "s_tech_ndx": "Der Nasdaq 100 hält sich genau auf seiner 50-Tage-Linie, liegt aber 2,8 Prozent unter der 200-Tage-Linie. Der RSI steht bei 52.",
+  "s_esc_ndx": "Für den Nasdaq 100 wäre ein Schluss über dem Hoch vom 24. Dezember bei 28.118 Punkten positiv. Unter dem Tagestief bei 27.374 würde sich das Bild eintrüben.",
+  "s_agenda": "Heute ist der letzte Handelstag des Jahres. Um 14:30 Uhr unserer Zeit kommen die Erstanträge auf Arbeitslosenhilfe. Am Neujahrstag bleibt New York geschlossen, und das Chip-Gesetz gegen China tritt in Kraft. Die nächste Sitzung danach ist am Montag, 4. Januar.",
+  "s_fin": "Unser Fazit: Die Fed bleibt der Gegenwind, Cybersicherheit ist das Thema zum Jahresende. Folgen Sie uns kostenlos auf Telegram, der Link steht in der Beschreibung. Keine Anlageberatung. Text, Stimme und Grafiken sind mit KI erstellt. Bis morgen."
+ },
+ "indices": {
+  "titulo": "S&P 500 −0,84 %, Nasdaq 100 −0,72 %, Dow −0,98 %"
+ },
+ "grandes": {
+  "titulo": "Nvidia −2,5 %, SpaceX −2,3 % · Cisco stützt den Dow"
+ },
+ "noticias": {
+  "titulo": "Fed-Protokoll: weitere Zinserhöhungen",
+  "fuente": "Quellen: Invezz, Vista Partners, FinanceInTime, Eurasia Business News (30. Dezember 2026).",
+  "items": [
+   [
+    "Fed",
+    "Fast alle sehen weitere Erhöhungen als angemessen"
+   ],
+   [
+    "Inflation",
+    "Risiken „erhöht und nach oben gerichtet“"
+   ],
+   [
+    "Prognose",
+    "Median: zwei Erhöhungen 2027 (Vista Partners)"
+   ],
+   [
+    "Timing",
+    "Minus großteils schon vor 20:00 Uhr"
+   ]
+  ]
+ },
+ "sectores": {
+  "titulo": "Alle Sektoren im Minus · Finanzen −1,0 %",
+  "items": [
+   [
+    "Vorn",
+    "Gesundheit −0,56 %; zyklischer Konsum −0,62 %; Technologie −0,63 %",
+    "teal"
+   ],
+   [
+    "Hinten",
+    "Finanzen −0,96 %; Industrie −0,73 %; Energie −0,70 %",
+    "neg"
+   ]
+  ]
+ },
+ "acciones": [
+  {
+   "ticker": "CRWD",
+   "noticia": "Google: Code von zwei Gemini-Modellen gestohlen; Wyoming im Notstand wegen Cyberangriffen (Invezz, Beinsure).",
+   "lectura": "Seit Jahresbeginn rund +130 %.",
+   "fuente": "Kurs und Volumen: TradingView. Meldung: Invezz, Vista Partners, Beinsure (30. Dezember 2026). Euro berechnet.",
+   "voz": "Die erste Aktie: CrowdStrike. Plus 3,41 Prozent auf 272,10 Dollar, umgerechnet rund 257 Euro. Laut Invezz meldete Alphabet der Börsenaufsicht, ein Angreifer habe über das Zugangskonto eines Mitarbeiters Code von zwei Gemini-Modellen gestohlen. Kundendaten seien laut Google nicht betroffen."
+  },
+  {
+   "ticker": "OKTA",
+   "noticia": "Zweiter Gewinntag in Folge; Hoch seit 52 Wochen im Handelsverlauf (Vista Partners).",
+   "lectura": "Bester Wert im S&P 500.",
+   "fuente": "Kurs und Volumen: TradingView. Meldung: Vista Partners, Beinsure (30. Dezember 2026).",
+   "voz": "Okta stieg um 4,76 Prozent auf 254,05 Dollar und war der beste Wert im S&P 500. Laut Beinsure ist Wyoming schon der vierte Bundesstaat in diesem Monat, der wegen Cyberangriffen den Notstand ausruft."
+  },
+  {
+   "ticker": "NVDA",
+   "noticia": "Chipwerte schwach; Gesetz gegen Chip-Exporte nach China tritt am Freitag in Kraft (FinanceInTime).",
+   "lectura": "Seit Jahresbeginn rund −28 %.",
+   "fuente": "Kurs und Volumen: TradingView. Meldung: FinanceInTime, Eurasia Business News (30. Dezember 2026).",
+   "voz": "Nvidia verlor 2,46 Prozent auf 136,67 Dollar. Laut FinanceInTime belastete das Gesetz, das Chip-Exporte nach China weiter beschränkt und am Freitag in Kraft tritt. Mehr zu Nvidia in unserer Giganten-Folge."
+  },
+  {
+   "ticker": "SPCX",
+   "noticia": "Bericht: Ingenieure nutzten Anthropic-Modelle für das Training von Grok (Vista Partners).",
+   "lectura": "Seit Jahresbeginn fast unverändert.",
+   "fuente": "Kurs und Volumen: TradingView. Meldung: Vista Partners (30. Dezember 2026).",
+   "voz": "SpaceX fiel um 2,27 Prozent auf 151 Dollar. Laut Vista Partners berichtete ein Medium, Ingenieure hätten heimlich Modelle von Anthropic genutzt, um den Chatbot Grok zu trainieren. Elon Musk sprach von einer kurzen Meinungsverschiedenheit über Daten."
+  },
+  {
+   "ticker": "SKYD",
+   "noticia": "Medien- und Streamingwerte im Ausverkauf mitgezogen, keine eigene Meldung (GuruFocus).",
+   "lectura": "Schwächster Wert im S&P 500.",
+   "fuente": "Kurs und Volumen: TradingView. Meldung: GuruFocus (30. Dezember 2026).",
+   "voz": "Skydance war mit minus 6,34 Prozent der schwächste Wert im S&P 500. Laut GuruFocus zog der breite Ausverkauf Medienwerte nach unten, eine eigene Meldung gab es nicht."
+  }
+ ],
+ "macro": {
+  "titulo": "Rendite 5,08 % · Dollar fester · VIX +8 %",
+  "items": {
+   "TVC:US10Y": "Rendite hoch",
+   "TVC:DXY": "Dollar fester",
+   "TVC:VIX": "Volatilität steigt",
+   "TVC:USOIL": "Ölpreis fällt",
+   "TVC:GOLD": "Gold leichter"
+  },
+  "europa": "DAX +0,35 %, Euro Stoxx 50 +0,23 % am Mittwoch."
+ },
+ "tecnico": {
+  "spx": {
+   "titulo": "Unter 50- und 200-Tage-Linie, RSI 52",
+   "rsi_txt": "neutral",
+   "leyenda": "lower left"
+  },
+  "ndx": {
+   "titulo": "Genau auf der 50-Tage-Linie, RSI 52",
+   "rsi_txt": "neutral",
+   "leyenda": "lower left"
+  }
+ },
+ "agenda": {
+  "titulo": "Heute: letzter Handelstag 2026",
+  "fuente": "Quellen: Eurasia Business News, FinanceInTime, Vista Partners; NYSE-Handelskalender (30. Dezember 2026). Deutsche Zeit berechnet.",
+  "filas": [
+   [
+    "2026-12-31",
+    "Erstanträge auf Arbeitslosenhilfe",
+    "08:30",
+    "geplant"
+   ],
+   [
+    "2026-12-31",
+    "Letzter Handelstag des Jahres",
+    "16:00",
+    "Schluss"
+   ],
+   [
+    "2027-01-01",
+    "Neujahr: Börse geschlossen; Chip-Gesetz tritt in Kraft",
+    "",
+    "geschlossen"
+   ],
+   [
+    "2027-01-04",
+    "Erste Sitzung 2027",
+    "09:30",
+    "geplant"
+   ]
+  ]
+ },
+ "fin": {
+  "titular": "Fed-Protokoll: weitere Zinserhöhungen – Dow unter 50.000",
+  "fuentes": "TradingView, Invezz, Vista Partners, FinanceInTime, Eurasia Business News, Beinsure, GuruFocus"
+ }
+}
