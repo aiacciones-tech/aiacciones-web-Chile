@@ -1,0 +1,74 @@
+{
+ "cabecera": "Wall Street über Nacht · 30. Dezember 2026",
+ "out": "short-bolsa-2026-12-30-GE.mp4",
+ "fuente": "Quellen: TradingView, Invezz, Beinsure\n(30. Dezember 2026).",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "kicker": "Wall Street · Mittwoch",
+   "fecha": "Mi., 30. Dezember 2026",
+   "indices": [
+    [
+     "CrowdStrike",
+     "+3,41 %",
+     "272,10 $",
+     "teal"
+    ]
+   ],
+   "pregunta": "Code von Google gestohlen",
+   "voz": "CrowdStrike plus 3,4 Prozent, an einem Tag, an dem fast alles fiel."
+  },
+  {
+   "tipo": "cifra",
+   "n": 1,
+   "label": "Google meldet",
+   "big": "2 Modelle",
+   "delta": "Gemini-Code gestohlen (Invezz)",
+   "color": "neg",
+   "nota": "Zugang über das Konto eines Mitarbeiters;\nKundendaten laut Google nicht betroffen.",
+   "voz": "Eins. Laut Invezz meldete Alphabet, ein Angreifer habe Code von zwei Gemini-Modellen gestohlen."
+  },
+  {
+   "tipo": "cifra",
+   "n": 2,
+   "label": "Notstand in US-Staaten",
+   "big": "4",
+   "delta": "im Dezember (Beinsure)",
+   "color": "gold",
+   "nota": "Zuletzt Wyoming, davor Maryland,\nMissouri und Kansas.",
+   "voz": "Zwei. Wyoming ist schon der vierte Bundesstaat in diesem Monat, der wegen Cyberangriffen den Notstand ausruft."
+  },
+  {
+   "tipo": "kpis",
+   "n": 3,
+   "label": "Die Aktie",
+   "items": [
+    [
+     "+3,41 %",
+     "am Mittwoch",
+     "teal"
+    ],
+    [
+     "+130 %",
+     "seit Jahresbeginn",
+     "teal"
+    ],
+    [
+     "272,10 $",
+     "Schlusskurs",
+     "gold"
+    ]
+   ],
+   "nota": "Quelle: TradingView.\nDas sind Daten, keine Kauf- oder Verkaufssignale.",
+   "voz": "Drei. Seit Jahresbeginn liegt CrowdStrike rund 130 Prozent im Plus."
+  },
+  {
+   "tipo": "fin",
+   "nombre": "Wall Street auf Deutsch",
+   "titular": "Jeden Morgen:\nDer Tagesbericht",
+   "cta": "Das ganze Video auf dem Kanal",
+   "pregunta": "Ist Cybersicherheit\ndas Thema für 2027?",
+   "voz": "Ist Cybersicherheit das Thema für 2027? Schreiben Sie es in die Kommentare. Das ganze Video finden Sie auf unserem Kanal. Keine Anlageberatung."
+  }
+ ]
+}

@@ -1,6 +1,30 @@
 {
- "actualizado": "2026-12-30T12:36Z",
+ "actualizado": "2026-12-31T00:54Z",
  "items": [
+  {
+   "id": "54b57e9d-2ba1-4068-9b25-35720839cc28",
+   "tipo": "OIR",
+   "fecha": "2026-12-30 22:21",
+   "entidad": "BANCO SANTANDER, S.A.",
+   "nif": "A39000013",
+   "categoria": "Otra información relevante",
+   "titulo": "Banco Santander informa de la distribución de intereses sobre el capital propio anunciada por Santander Brasil, que dará lugar a un ajuste de la ecuación de canje de las ofertas de canje en Brasil y Estados Unidos sobre valores de Santander Brasil",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b54b57e9d-2ba1-4068-9b25-35720839cc28%7d",
+   "ticker": "SAN",
+   "temas": []
+  },
+  {
+   "id": "2abfcae3-b376-425f-8993-bed483f917b0",
+   "tipo": "OIR",
+   "fecha": "2026-12-30 20:06",
+   "entidad": "INDRA SISTEMAS, S.A.",
+   "nif": "A",
+   "categoria": "Programas de recompra de acciones, estabilización y autocartera",
+   "titulo": "Operaciones realizadas de recompra de acciones y finalización de programa",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b2abfcae3-b376-425f-8993-bed483f917b0%7d",
+   "ticker": "IDR",
+   "temas": []
+  },
   {
    "id": "9581ab80-80bf-42aa-b1a2-0f22ebf1cdde",
    "tipo": "OIR",
