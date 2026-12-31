@@ -5,7 +5,7 @@ uso: python3 scripts/hornear.py [carpeta]   (por defecto web/)
 - listado acciones/: columna de precio y variación 12 meses
 - valoraciones/: tabla con todas las acciones que cotizan, ordenable
 - portada: precio de cierre en las tarjetas de acciones y tabla de índices (IPSA, IGPA) con P/E, forward P/E y promedios de 5 y 10 años"""
-import json, os, re, sys, glob, datetime
+import json, os, re, sys, glob, datetime, hashlib
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DIR = os.path.abspath(sys.argv[1]) if len(sys.argv) > 1 else os.path.join(ROOT, "web")
 M = json.load(open(os.path.join(ROOT, "web", "assets", "mercado.json"), encoding="utf-8"))
@@ -300,6 +300,36 @@ def telegram(s, rel):
     return s
 
 
+# Banner de cabecera de AvaTrade (Daniel, 29-dic-2026) bajo la cabecera de las páginas de aiacciones.cl. AVA_CABECERA = False lo quita de todo el sitio.
+# No sale en Herramientas (tiene su propia sección), Aviso legal ni Privacidad. Siempre con «Publicidad» y el aviso de riesgo al lado.
+# Imágenes en nuestro servidor (sin scripts ni cookies de terceros): franja 728x90 (html5Id 37337, su cuadro final) y 320x50 en móvil (bannerid 37456).
+AVA_CABECERA = True
+AVA_Q = "&amp;adTheme=827&amp;affsub1=CHILE&amp;campaign=248923&amp;campaignName=Default%20Campaign&amp;tag=241033"
+AVA_ANCHO = "https://tracking.avapartner.com/click/?affid=241033&amp;mtlanguage=es&amp;html5Id=37337" + AVA_Q
+AVA_MOVIL = "https://tracking.avapartner.com/imp/click/?affid=241033&amp;bannerid=37456" + AVA_Q
+AVA_SIN = ("herramientas/index.html", "aviso-legal/index.html", "privacidad/index.html")
+
+
+def avatrade(s, rel):
+    s = re.sub(r"\n?<!--avatrade-->.*?<!--/avatrade-->", "", s, flags=re.S)
+    if not AVA_CABECERA or rel in AVA_SIN or '<header class="site-head">' not in s:
+        return s
+    pre = "../" * rel.count("/")
+    a = lambda url, clase, img: (f'<a class="{clase}" href="{url}" target="_blank" rel="sponsored noopener" data-afiliado="avatrade" data-ubicacion="cabecera">'
+                                 f'<img src="{pre}assets/afiliados/{img} alt="Publicidad de AvaTrade, bróker de CFD" loading="lazy"></a>')
+    box = ('\n<!--avatrade--><aside class="ava-top" aria-label="Publicidad de AvaTrade"><span class="tag-publi">Publicidad</span>'
+           + a(AVA_ANCHO, "ava-ancho", f'avatrade-728x90.jpg" srcset="{pre}assets/afiliados/avatrade-1456x180.jpg 2x" width="728" height="90"')
+           + a(AVA_MOVIL, "ava-movil", 'avatrade-320x50.jpg" width="320" height="50"')
+           + '<p>Operar con CFD conlleva riesgos y podría resultar en la pérdida de su capital. Con un CFD no compras la acción. Solo mayores de 18 años. '
+           f'<a href="{pre}herramientas/index.html#avatrade">Más información</a></p></aside><!--/avatrade-->')
+    return s.replace("</header>", "</header>" + box, 1)
+
+
+def version(s, v):
+    """styles.css y app.js con ?v=<huella del archivo>: cuando cambian, el navegador pide los nuevos en vez de usar los guardados."""
+    return re.sub(r'(assets/(styles\.css|app\.js))(\?v=\w+)?"', lambda m: f'{m.group(1)}?v={v[m.group(2)]}"', s)
+
+
 CSS = """/*mercado*/
 .hechos-l { list-style: none; margin: 0 0 8px; padding: 0; }
 .hechos-l li { padding: 8px 0; border-bottom: 1px solid var(--line); font-size: 15px; }
@@ -328,6 +358,17 @@ table.sortable th[aria-sort="descending"]::after { content: " ▼"; color: var(-
 .herr ul { padding-left: 18px; }
 .herr-banner { margin: 12px 0 20px; }
 .herr-banner img { display: block; max-width: 100%; height: auto; border: 1px solid var(--line); border-radius: 4px; }
+.tag-publi { display: inline-block; padding: 4px 8px; border: 1px solid var(--line); border-radius: 3px; font: 600 12px/1 var(--f-body); color: var(--muted); vertical-align: middle; }
+.riesgo { margin: 12px 0; padding: 12px 16px; border: 1px solid #d9a441; border-radius: 4px; background: rgba(217,164,65,.1); font-size: 15px; max-width: 72ch; }
+.herr-video { width: 362px; height: 362px; margin: 14px auto 20px; border: 1px solid var(--line); border-radius: 4px; overflow: hidden; background: #000; }
+.herr-video iframe { display: block; width: 360px; height: 360px; border: 0; }
+@media (max-width: 640px) { .herr-video { width: 272px; height: 272px; } .herr-video iframe { transform: scale(.75); transform-origin: 0 0; } }
+.ava-top { width: 100%; max-width: 768px; margin: 0 auto; padding: 12px 20px 0; }
+.ava-top .tag-publi { margin-bottom: 6px; }
+.ava-top a { display: block; } .ava-top p a { display: inline; } .ava-top .ava-movil { display: none; }
+.ava-top img { display: block; max-width: 100%; height: auto; border-radius: 3px; }
+.ava-top p { margin: 6px 0 0; font-size: 12.5px; line-height: 1.45; color: var(--muted); }
+@media (max-width: 767px) { .ava-top { max-width: 360px; } .ava-top .ava-ancho { display: none; } .ava-top .ava-movil { display: block; } }
 .aviso-cl { margin: 28px 0 12px; padding: 18px 20px; border: 1px dashed var(--line); border-radius: 4px; font-size: 14px; color: var(--muted); max-width: 80ch; }
 .aviso-cl h2 { font-size: 16px; margin: 0 0 8px; color: var(--ink); }
 .aviso-cl ul { margin: 0; padding-left: 18px; display: grid; gap: 6px; }
@@ -343,6 +384,14 @@ table.sortable th[aria-sort="descending"]::after { content: " ▼"; color: var(-
 @media (max-width: 460px) { .tgbtn { padding: 7px 11px; } .tgbtn .tg-x { display: none; } }
 /*/mercado*/"""
 
+css = os.path.join(DIR, "assets", "styles.css")
+c = open(css, encoding="utf-8").read()
+c2 = re.sub(r"\n?/\*mercado\*/.*?/\*/mercado\*/", "", c, flags=re.S)
+c2 = re.sub(r"\n\.mkt \.idx-t \{ min-width: 760px; \}\n\.idx-t th \.sub .*?\n\.quote \.note \+ \.note \{ margin-top: 2px; \}\n", "\n", c2, flags=re.S)
+if c2 + "\n" + CSS != c:
+    open(css, "w", encoding="utf-8").write(c2 + "\n" + CSS)
+VER = {n: hashlib.md5(open(os.path.join(DIR, "assets", n), "rb").read()).hexdigest()[:8] for n in ("styles.css", "app.js")}
+
 for p in glob.glob(os.path.join(DIR, "**", "*.html"), recursive=True):
     rel = os.path.relpath(p, DIR).replace(os.sep, "/")
     s0 = s = open(p, encoding="utf-8").read()
@@ -350,6 +399,8 @@ for p in glob.glob(os.path.join(DIR, "**", "*.html"), recursive=True):
     s = espana(s)
     s = herramientas(s, rel)
     s = telegram(s, rel)
+    s = avatrade(s, rel)
+    s = version(s, VER)
     m = re.match(r"acciones/([\w-]+)/index\.html$", rel)
     if m:
         s = ficha(s, m.group(1))
@@ -367,10 +418,4 @@ for p in glob.glob(os.path.join(DIR, "**", "*.html"), recursive=True):
         s = hechos_home(s)
     if s != s0:
         open(p, "w", encoding="utf-8").write(s)
-css = os.path.join(DIR, "assets", "styles.css")
-c = open(css, encoding="utf-8").read()
-c2 = re.sub(r"\n?/\*mercado\*/.*?/\*/mercado\*/", "", c, flags=re.S)
-c2 = re.sub(r"\n\.mkt \.idx-t \{ min-width: 760px; \}\n\.idx-t th \.sub .*?\n\.quote \.note \+ \.note \{ margin-top: 2px; \}\n", "\n", c2, flags=re.S)
-if c2 + "\n" + CSS != c:
-    open(css, "w", encoding="utf-8").write(c2 + "\n" + CSS)
 print("horneado", DIR, "cierre", FECHA, len(ACC), "acciones")

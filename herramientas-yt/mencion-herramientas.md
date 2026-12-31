@@ -6,6 +6,7 @@ Aplica a: videos de resultados (rutina nocturna), diario IPSA, serie «Análisis
 
 ## Qué herramientas
 - SOLO las de nuestros programas de afiliados: **TradingView** y **Stock Analysis** (Daniel: "solo de los programas de afiliados de nosotros").
+  **AvaTrade nunca** (Daniel, 29-dic-2026): se anuncia en la web, pero no se nombra ni aparece en los videos, Shorts ni sus descripciones.
   Nunca nombres como "herramienta" otras fuentes (MarketScreener, Investing, CMF, etc.); esas siguen solo en la línea de fuentes.
 - Solo si es verdad: TradingView si el gráfico o el precio salen de TradingView (precios de cierre de web/assets/mercado.json, velas del
   diario, datos.json de la serie); Stock Analysis si un múltiplo o dato salió de Stock Analysis. Si no se usó, no se nombra.
