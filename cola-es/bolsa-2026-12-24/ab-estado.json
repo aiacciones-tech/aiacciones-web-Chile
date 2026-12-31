@@ -14,7 +14,7 @@
  },
  "orden": "BA",
  "inicio": "2026-12-24",
- "mostrada": "A",
+ "mostrada": "B",
  "cambios": [
   {
    "variante": "A",
@@ -43,6 +43,10 @@
   {
    "variante": "A",
    "utc": "2026-12-30T15:59:47+00:00"
+  },
+  {
+   "variante": "B",
+   "utc": "2026-12-31T16:19:39+00:00"
   }
  ],
  "dias": []
