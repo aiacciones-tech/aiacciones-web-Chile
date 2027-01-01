@@ -1,0 +1,100 @@
+{
+ "SAP": [
+  {
+   "titulo": "File:Sap-wdf.jpg",
+   "licencia": "CC BY-SA 3.0",
+   "libre": true,
+   "autor": "MichaelBr90",
+   "ancho": 1024,
+   "alto": 768,
+   "pagina": "https://commons.wikimedia.org/wiki/File:Sap-wdf.jpg",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Sap-wdf.jpg/500px-Sap-wdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "SAP Headquarter, Building WDF01.",
+   "n": "SAP-1"
+  },
+  {
+   "titulo": "File:SAP AG headquarter Walldorf building 1.jpg",
+   "licencia": "CC BY 2.0",
+   "libre": true,
+   "autor": "Vladislav Bezrukov from Walldorf, Germany",
+   "ancho": 3008,
+   "alto": 2000,
+   "pagina": "https://commons.wikimedia.org/wiki/File:SAP_AG_headquarter_Walldorf_building_1.jpg",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/SAP_AG_headquarter_Walldorf_building_1.jpg/500px-SAP_AG_headquarter_Walldorf_building_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "SAP Headquarters, Building 1",
+   "n": "SAP-2"
+  },
+  {
+   "titulo": "File:SAPBerlin.jpg",
+   "licencia": "CC BY-SA 4.0",
+   "libre": true,
+   "autor": "Lear 21",
+   "ancho": 4032,
+   "alto": 3024,
+   "pagina": "https://commons.wikimedia.org/wiki/File:SAPBerlin.jpg",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/SAPBerlin.jpg/500px-SAPBerlin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "SAP Building in Berlin, Germany 2021",
+   "n": "SAP-3"
+  },
+  {
+   "titulo": "File:SAP AG Headquarter 1200.jpg",
+   "licencia": "Public domain",
+   "libre": true,
+   "autor": "amadeusm",
+   "ancho": 1118,
+   "alto": 868,
+   "pagina": "https://commons.wikimedia.org/wiki/File:SAP_AG_Headquarter_1200.jpg",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/SAP_AG_Headquarter_1200.jpg/500px-SAP_AG_Headquarter_1200.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "Headquarters of SAP AG, Germany",
+   "n": "SAP-4"
+  },
+  {
+   "titulo": "File:Walldorf-luftbild.jpg",
+   "licencia": "CC BY-SA 3.0",
+   "libre": true,
+   "autor": "Christos Vittoratos",
+   "ancho": 2272,
+   "alto": 1704,
+   "pagina": "https://commons.wikimedia.org/wiki/File:Walldorf-luftbild.jpg",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Walldorf-luftbild.jpg/500px-Walldorf-luftbild.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "Aerial photography of Walldorf",
+   "n": "SAP-5"
+  },
+  {
+   "titulo": "File:SAP AG Headquarters 1995.JPG",
+   "licencia": "CC BY-SA 3.0",
+   "libre": true,
+   "autor": "TeWeBs",
+   "ancho": 2208,
+   "alto": 1492,
+   "pagina": "https://commons.wikimedia.org/wiki/File:SAP_AG_Headquarters_1995.JPG",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/SAP_AG_Headquarters_1995.JPG/500px-SAP_AG_Headquarters_1995.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "SAP headquartes, Walldorf Germany, seen from north west",
+   "n": "SAP-6"
+  },
+  {
+   "titulo": "File:Africa code Week Trophée.jpg",
+   "licencia": "CC BY-SA 4.0",
+   "libre": true,
+   "autor": "Dorsaf Benna",
+   "ancho": 3164,
+   "alto": 4624,
+   "pagina": "https://commons.wikimedia.org/wiki/File:Africa_code_Week_Troph%C3%A9e.jpg",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Africa_code_Week_Troph%C3%A9e.jpg/500px-Africa_code_Week_Troph%C3%A9e.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "Afica code week trophy fo the minister of education Tunisia. A gift from SAP",
+   "n": "SAP-7"
+  },
+  {
+   "titulo": "File:SAP HCM Certifications.png",
+   "licencia": "CC0",
+   "libre": true,
+   "autor": "Carlo Neto",
+   "ancho": 1224,
+   "alto": 709,
+   "pagina": "https://commons.wikimedia.org/wiki/File:SAP_HCM_Certifications.png",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/SAP_HCM_Certifications.png/500px-SAP_HCM_Certifications.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "SAP Certifications",
+   "n": "SAP-8"
+  }
+ ]
+}
