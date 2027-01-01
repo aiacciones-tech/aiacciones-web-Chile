@@ -1,0 +1,171 @@
+{
+ "fecha": "2026-12-31",
+ "titular": "Jahresbilanz 2026: S&P 500 +6,1 % – Kupferzoll, Öl und Renditen zum Schluss",
+ "nombres": {
+  "FCX": "Freeport-McMoRan",
+  "ANT": "Anthropic",
+  "UAL": "United Airlines",
+  "NCLH": "Norwegian Cruise Line",
+  "NVDA": "Nvidia"
+ },
+ "ticker": [
+  "S&P 500 −0,90 %, Nasdaq 100 −1,06 %, Dow −0,88 %",
+  "2026: S&P 500 +6,1 %, Nasdaq +5,4 %, Dow +3,0 %",
+  "Freeport-McMoRan +12,53 %: Kupferzoll 15 %",
+  "Rendite 10 Jahre 5,20 %",
+  "Öl WTI +4,2 %: Iran-Sorgen",
+  "Nächste Sitzung: Montag, 4. Januar"
+ ],
+ "voz": {
+  "s_gancho": "Kupferzoll, steigender Ölpreis und eine Rendite über 5,2 Prozent: So endete das Börsenjahr 2026. Die Bilanz und die Gewinner in fünf Minuten.",
+  "s_title": "Willkommen und ein frohes neues Jahr zum Tagesbericht von Wall Street auf Deutsch, Sitzung vom Donnerstag, 31. Dezember. Das Fazit: Der letzte Handelstag brachte den vierten Verlust in Folge. Für das ganze Jahr bleibt beim S&P 500 ein Plus von gut 6 Prozent.",
+  "s_indices": "Der S&P 500 fiel um 0,90 Prozent auf 7.265,61 Punkte, der Nasdaq 100 um 1,06 Prozent, der Dow Jones um 0,88 Prozent auf 49.521 Punkte. Im S&P 500 standen 58 Gewinnern 439 Verlierer gegenüber. Aufs Jahr gerechnet gewann der S&P 500 6,14 Prozent, der Nasdaq Composite 5,38 Prozent und der Dow 3,03 Prozent. Laut AP das schwächste Jahresplus des S&P 500 seit 2022. Bester Wert des Jahres im S&P 500 war laut Stockcircle Moderna, mit einem Plus von rund 755 Prozent.",
+  "s_grandes": "Anthropic fiel um 5,7 Prozent, Broadcom um 1,7 Prozent, Nvidia um 1,3 Prozent. SpaceX stieg um 0,9 Prozent. Im Dow stützte Chevron, Visa und IBM bremsten am stärksten.",
+  "s_news": "Was bewegte den Markt? Laut AP berieten Vertreter der Regierung über neue Militärschläge gegen Iran, Präsident Trump sagte Axios, es sei noch nichts entschieden. Der Ölpreis sprang. Dazu gilt seit heute ein Zoll von 15 Prozent auf raffiniertes Kupfer, 2028 sollen es 30 Prozent werden. Die Erstanträge auf Arbeitslosenhilfe stiegen auf 188.000, etwas weniger als erwartet.",
+  "s_sectores": "Nur Energie lag mit plus 0,11 Prozent im Plus. Am schwächsten waren Industrie mit minus 1,49 Prozent und Technologie mit minus 1,37 Prozent.",
+  "s_macro": "Die Rendite der 10-jährigen US-Anleihe stieg um 12 Basispunkte auf 5,20 Prozent, laut StockTitan der höchste Stand zum Jahresende seit 1999. Öl WTI stieg um 4,2 Prozent auf 80,65 Dollar, Gold um 1,5 Prozent. Der VIX kletterte auf 17,68. Der Euro fiel um 0,5 Prozent, deshalb verlor der S&P 500 in Euro nur 0,40 Prozent, berechnet.",
+  "s_tech_spx": "Charttechnik: Der S&P 500 schloss 0,4 Prozent über seiner 20-Tage-Linie, aber 1,5 Prozent unter der 50-Tage-Linie und 1,9 Prozent unter der 200-Tage-Linie. Der RSI steht bei 48, also neutral.",
+  "s_esc_spx": "Positiv wäre ein Schluss über der 50-Tage-Linie bei 7.378 Punkten. Negativ wäre ein Schluss unter der 20-Tage-Linie bei 7.239. Das sind Bedingungen, keine Prognosen.",
+  "s_tech_ndx": "Der Nasdaq 100 rutschte unter seine 50-Tage-Linie und liegt 3,9 Prozent unter der 200-Tage-Linie. Der RSI steht bei 49.",
+  "s_esc_ndx": "Für den Nasdaq 100 wäre ein Schluss über der 50-Tage-Linie bei 27.501 Punkten positiv. Unter der 20-Tage-Linie bei 27.088 würde sich das Bild eintrüben.",
+  "s_agenda": "Heute bleibt die Börse in New York geschlossen, und neben dem Kupferzoll tritt das Chip-Gesetz gegen China in Kraft. Die nächste Sitzung ist am Montag, 4. Januar. Am Dienstag endet laut StockTitan für bis zu 303 Millionen Anthropic-Aktien die Haltefrist.",
+  "s_fin": "Unser Fazit: 2026 endete mit Gegenwind durch Renditen und Öl, aber mit einem Plus. Folgen Sie uns kostenlos auf Telegram, der Link steht in der Beschreibung. Keine Anlageberatung. Text, Stimme und Grafiken sind mit KI erstellt. Bis Dienstag."
+ },
+ "indices": {
+  "titulo": "S&P 500 −0,90 %, Nasdaq 100 −1,06 %, Dow −0,88 %"
+ },
+ "grandes": {
+  "titulo": "Anthropic −5,7 %, Nvidia −1,3 % · Chevron stützt den Dow"
+ },
+ "noticias": {
+  "titulo": "Iran, Kupferzoll und Renditen",
+  "fuente": "Quellen: AP, StockTitan, The Company Chronicle, Benzinga, Invezz, Stockcircle (31. Dezember 2026).",
+  "items": [
+   [
+    "Iran",
+    "Beratung über neue Schläge; „noch nicht entschieden“"
+   ],
+   [
+    "Kupfer",
+    "Zoll 15 % auf raffiniertes Kupfer ab 1.1.; 2028: 30 %"
+   ],
+   [
+    "Arbeitsmarkt",
+    "Erstanträge 188.000 (erwartet 190.000)"
+   ],
+   [
+    "2026",
+    "S&P 500 +6,1 %: schwächstes Jahr seit 2022 (AP)"
+   ]
+  ]
+ },
+ "sectores": {
+  "titulo": "Nur Energie im Plus · Industrie −1,5 %",
+  "items": [
+   [
+    "Vorn",
+    "Energie +0,11 %; Gesundheit −0,58 %; zyklischer Konsum −0,72 %",
+    "teal"
+   ],
+   [
+    "Hinten",
+    "Industrie −1,49 %; Technologie −1,37 %; Finanzen −0,96 %",
+    "neg"
+   ]
+  ]
+ },
+ "acciones": [
+  {
+   "ticker": "FCX",
+   "noticia": "Trump: 15 % Zoll auf raffiniertes Kupfer ab 1. Januar; Kupferpreis +10 % (StockTitan, Invezz).",
+   "lectura": "Bester Wert im S&P 500.",
+   "fuente": "Kurs und Volumen: TradingView. Meldung: StockTitan, Invezz, Benzinga (31. Dezember 2026). Euro berechnet.",
+   "voz": "Die erste Aktie: Freeport-McMoRan. Plus 12,53 Prozent auf 56,30 Dollar, umgerechnet rund 53 Euro, bei mehr als dreifachem Volumen. Laut Invezz unterzeichnete Präsident Trump einen Zoll von 15 Prozent auf raffiniertes Kupfer. Laut Benzinga liefert Freeport rund 70 Prozent des in den USA raffinierten Kupfers."
+  },
+  {
+   "ticker": "ANT",
+   "noticia": "Amodei: Top-Forscher wechseln zur Sicherheit, auch wenn das die Entwicklung bremst (The Inference).",
+   "lectura": "Seit Jahresbeginn rund +30 %.",
+   "fuente": "Kurs und Volumen: TradingView. Meldung: The Inference, StockTitan (31. Dezember 2026).",
+   "voz": "Anthropic fiel um 5,65 Prozent auf 144,70 Dollar. Laut The Inference kündigte Chef Dario Amodei an, mehr der besten Forscher auf Sicherheit anzusetzen, auch wenn das die Entwicklung der Modelle bremst."
+  },
+  {
+   "ticker": "UAL",
+   "noticia": "Teureres Kerosin belastet Reisewerte (Benzinga).",
+   "lectura": "Seit Jahresbeginn rund −7 %.",
+   "fuente": "Kurs und Volumen: TradingView. Meldung: Benzinga, StockTitan (31. Dezember 2026).",
+   "voz": "United Airlines verlor 4,21 Prozent auf 105,31 Dollar, Delta fiel um 3,3 Prozent. Laut Benzinga belastete das teurere Kerosin die Reisewerte."
+  },
+  {
+   "ticker": "NCLH",
+   "noticia": "Kreuzfahrtaktien fallen nach dem Ölpreissprung (StockTitan).",
+   "lectura": "Schwächster Wert im S&P 500.",
+   "fuente": "Kurs und Volumen: TradingView. Meldung: StockTitan (31. Dezember 2026).",
+   "voz": "Norwegian Cruise Line war mit minus 5,06 Prozent der schwächste Wert im S&P 500, Carnival fiel um 4 Prozent."
+  },
+  {
+   "ticker": "NVDA",
+   "noticia": "Chip-Gesetz gegen China tritt am 1. Januar in Kraft (AP).",
+   "lectura": "2026: rund −29 %.",
+   "fuente": "Kurs und Volumen: TradingView. Meldung: AP, StockTitan (31. Dezember 2026).",
+   "voz": "Nvidia gab um 1,33 Prozent auf 134,85 Dollar nach und beendet das Jahr rund 29 Prozent im Minus. Mehr zu Nvidia in unserer Giganten-Folge."
+  }
+ ],
+ "macro": {
+  "titulo": "Rendite 5,20 % · Öl +4,2 % · Gold +1,5 %",
+  "items": {
+   "TVC:US10Y": "Rendite springt",
+   "TVC:DXY": "Dollar fester",
+   "TVC:VIX": "Volatilität steigt",
+   "TVC:USOIL": "Ölpreis steigt",
+   "TVC:GOLD": "Gold steigt"
+  },
+  "europa": "Xetra am 31. Dezember geschlossen; Euro Stoxx 50 −0,17 %."
+ },
+ "tecnico": {
+  "spx": {
+   "titulo": "Über der 20-, unter der 50-Tage-Linie",
+   "rsi_txt": "neutral",
+   "leyenda": "lower left"
+  },
+  "ndx": {
+   "titulo": "Unter die 50-Tage-Linie gerutscht, RSI 49",
+   "rsi_txt": "neutral",
+   "leyenda": "lower left"
+  }
+ },
+ "agenda": {
+  "titulo": "Nächste Sitzung: Montag, 4. Januar",
+  "fuente": "Quellen: AP, StockTitan, The Inference; NYSE-Handelskalender (31. Dezember 2026). Deutsche Zeit berechnet.",
+  "filas": [
+   [
+    "2027-01-01",
+    "Neujahr: Börse geschlossen; Kupferzoll und Chip-Gesetz in Kraft",
+    "",
+    "geschlossen"
+   ],
+   [
+    "2027-01-04",
+    "Erste Sitzung 2027",
+    "09:30",
+    "geplant"
+   ],
+   [
+    "2027-01-05",
+    "Anthropic: Haltefrist für bis zu 303 Mio. Aktien endet",
+    "",
+    "erwartet"
+   ],
+   [
+    "2027-01-27",
+    "Zinsentscheid der Fed",
+    "14:00",
+    "geplant"
+   ]
+  ]
+ },
+ "fin": {
+  "titular": "Jahresbilanz 2026: S&P 500 +6,1 % – Kupferzoll, Öl und Renditen zum Schluss",
+  "fuentes": "TradingView, AP, StockTitan, The Company Chronicle, Benzinga, Invezz, The Inference"
+ }
+}
