@@ -54,5 +54,12 @@
   "empresa": "Stellantis",
   "ticker": "STLAM",
   "tema": "risultati Q3 2026"
+ },
+ {
+  "fecha": "2027-01-01",
+  "id": "prysmian-3t26",
+  "empresa": "Prysmian",
+  "ticker": "PRY",
+  "tema": "risultati Q3 2026"
  }
 ]
