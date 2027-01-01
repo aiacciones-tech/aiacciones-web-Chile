@@ -1,0 +1,74 @@
+{
+ "cabecera": "Aktie des Tages · 31. Dezember 2026",
+ "out": "short-2-bolsa-2026-12-31-GE.mp4",
+ "fuente": "Quellen: TradingView, The Inference,\nStockTitan (31. Dezember 2026).",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "kicker": "Aktie des Tages · Wall Street",
+   "fecha": "Do., 31. Dezember 2026",
+   "indices": [
+    [
+     "Anthropic",
+     "−5,65 %",
+     "144,70 $",
+     "neg"
+    ]
+   ],
+   "pregunta": "Sicherheit vor Tempo",
+   "voz": "Anthropic minus 5,7 Prozent am letzten Handelstag."
+  },
+  {
+   "tipo": "cifra",
+   "n": 1,
+   "label": "Dario Amodei",
+   "big": "Sicherheit",
+   "delta": "vor Tempo (The Inference)",
+   "color": "gold",
+   "nota": "Top-Forscher wechseln im Januar\nzur Sicherheit.",
+   "voz": "Eins. Laut The Inference setzt Chef Dario Amodei im Januar mehr der besten Forscher auf Sicherheit an, auch wenn das die Entwicklung bremst."
+  },
+  {
+   "tipo": "cifra",
+   "n": 2,
+   "label": "Ende der Haltefrist",
+   "big": "303 Mio.",
+   "delta": "Aktien ab 5. Januar (StockTitan)",
+   "color": "neg",
+   "nota": "Bis zu so viele Aktien\nwerden handelbar.",
+   "voz": "Zwei. Laut StockTitan können ab 5. Januar bis zu 303 Millionen weitere Aktien verkauft werden."
+  },
+  {
+   "tipo": "kpis",
+   "n": 3,
+   "label": "Die Aktie",
+   "items": [
+    [
+     "−5,65 %",
+     "am Donnerstag",
+     "neg"
+    ],
+    [
+     "+30 %",
+     "im Jahr 2026",
+     "teal"
+    ],
+    [
+     "144,70 $",
+     "Schlusskurs",
+     "gold"
+    ]
+   ],
+   "nota": "Quelle: TradingView.\nDas sind Daten, keine Kauf- oder Verkaufssignale.",
+   "voz": "Drei. Trotzdem liegt Anthropic für 2026 rund 30 Prozent im Plus."
+  },
+  {
+   "tipo": "fin",
+   "nombre": "Wall Street auf Deutsch",
+   "titular": "Jeden Morgen:\nDer Tagesbericht",
+   "cta": "Das ganze Video auf dem Kanal",
+   "pregunta": "Sicherheit vor Tempo:\nrichtig so?",
+   "voz": "Sicherheit vor Tempo, ist das richtig so? Schreiben Sie es in die Kommentare. Das ganze Video finden Sie auf unserem Kanal. Keine Anlageberatung."
+  }
+ ]
+}

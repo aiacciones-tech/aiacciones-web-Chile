@@ -1,0 +1,75 @@
+{
+ "cabecera": "Wall Street über Nacht · 31. Dezember 2026",
+ "out": "short-bolsa-2026-12-31-GE.mp4",
+ "fuente": "Quellen: TradingView, Invezz, StockTitan,\nBenzinga (31. Dezember 2026).",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "kicker": "Wall Street · Donnerstag",
+   "fecha": "Do., 31. Dezember 2026",
+   "indices": [
+    [
+     "Freeport-McMoRan",
+     "+12,53 %",
+     "56,30 $",
+     "teal"
+    ]
+   ],
+   "pregunta": "Zoll auf Kupfer",
+   "foto": "FCX",
+   "voz": "Freeport-McMoRan plus 12,5 Prozent am letzten Handelstag des Jahres."
+  },
+  {
+   "tipo": "cifra",
+   "n": 1,
+   "label": "Zoll auf raffiniertes Kupfer",
+   "big": "15 %",
+   "delta": "ab 1. Januar 2027 (Invezz)",
+   "color": "gold",
+   "nota": "Ab 2028 sollen es 30 % sein\n(StockTitan).",
+   "voz": "Eins. Laut Invezz gilt ab 1. Januar ein Zoll von 15 Prozent auf raffiniertes Kupfer, ab 2028 sollen es 30 Prozent sein."
+  },
+  {
+   "tipo": "cifra",
+   "n": 2,
+   "label": "Kupferpreis Comex",
+   "big": "+10 %",
+   "delta": "an einem Tag (StockTitan)",
+   "color": "teal",
+   "nota": "Freeport liefert rund 70 % des in den USA\nraffinierten Kupfers (Benzinga).",
+   "voz": "Zwei. Der Kupferpreis stieg laut StockTitan um 10 Prozent an einem Tag."
+  },
+  {
+   "tipo": "kpis",
+   "n": 3,
+   "label": "Die Aktie",
+   "items": [
+    [
+     "+12,53 %",
+     "am Donnerstag",
+     "teal"
+    ],
+    [
+     "x3,2",
+     "Volumen vs. Schnitt",
+     "gold"
+    ],
+    [
+     "56,30 $",
+     "Schlusskurs",
+     "gold"
+    ]
+   ],
+   "nota": "Quelle: TradingView.\nDas sind Daten, keine Kauf- oder Verkaufssignale.",
+   "voz": "Drei. Das Volumen lag mehr als dreimal so hoch wie im Schnitt der letzten zehn Tage."
+  },
+  {
+   "tipo": "fin",
+   "nombre": "Wall Street auf Deutsch",
+   "titular": "Jeden Morgen:\nDer Tagesbericht",
+   "cta": "Das ganze Video auf dem Kanal",
+   "pregunta": "Helfen Zölle den\nUS-Firmen wirklich?",
+   "voz": "Helfen Zölle den US-Firmen wirklich? Schreiben Sie es in die Kommentare. Das ganze Video finden Sie auf unserem Kanal. Keine Anlageberatung."
+  }
+ ]
+}
