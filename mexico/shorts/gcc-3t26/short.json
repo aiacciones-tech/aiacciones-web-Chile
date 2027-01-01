@@ -1,0 +1,92 @@
+{
+  "empresa": "GCC",
+  "periodo": "3T26",
+  "out": "short.mp4",
+  "voz": "es-MX-JorgeNeural",
+  "rate": "+5%",
+  "fuente": "Fuente: reporte 3T26 de GCC (27-oct-2026),\nvía CemNet y GlobeNewswire/MENAFN.",
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "kicker": "Bolsa Mexicana · GCC",
+      "big": "-41.6%",
+      "big_fs": 185,
+      "color": "rojo",
+      "big_label": "utilidad neta vs. 3T25",
+      "titulo": "GCC vende casi igual\ny gana menos…",
+      "pregunta": "¿Qué pasa en Estados Unidos?",
+      "voz": "Menos 41.6 por ciento. Eso cayó la utilidad de la cementera GCC. ¿Qué pasó en Estados Unidos? Soy Mateo, presentador con IA."
+    },
+    {
+      "tipo": "cifra",
+      "n": 1,
+      "label": "Ventas netas",
+      "big": "US$433.1 M",
+      "big_fs": 150,
+      "delta": "-1.2% vs. 3T25",
+      "color": "rojo",
+      "nota": "Julio a septiembre de 2026.",
+      "voz": "Uno. Vendió 433 millones de dólares, 1.2 por ciento menos."
+    },
+    {
+      "tipo": "kpis",
+      "n": 2,
+      "label": "Dos: ventas por país",
+      "items": [
+        ["-4.7%", "  Estados Unidos", "rojo"],
+        ["+11.5%", "  México", "verde"]
+      ],
+      "voz": "Dos. En Estados Unidos vendió 4.7 por ciento menos; en México, 11.5 por ciento más."
+    },
+    {
+      "tipo": "cifra",
+      "n": 3,
+      "label": "Concreto en EE. UU.",
+      "big": "-18.6%",
+      "delta": "volumen vs. 3T25",
+      "color": "rojo",
+      "nota": "En México, el volumen de cemento subió 4.7%.",
+      "voz": "Tres. Su volumen de concreto en Estados Unidos cayó 18.6 por ciento."
+    },
+    {
+      "tipo": "cifra",
+      "n": 4,
+      "label": "EBITDA (flujo operativo)",
+      "big": "US$148.4 M",
+      "big_fs": 150,
+      "delta": "-5.8% vs. 3T25",
+      "color": "rojo",
+      "nota": "Margen: 34.3% (35.9% en 3T25).",
+      "voz": "Cuatro. Su flujo operativo bajó 5.8 por ciento."
+    },
+    {
+      "tipo": "fin",
+      "nombre": "GCC · 3T26",
+      "titular": "México crece;\nEE. UU. pesa.",
+      "cta": "Suscríbete: más acciones BMV",
+      "voz": "Son datos, no recomendación. AI Acciones México no tiene posiciones en las empresas analizadas. Suscríbete para ver más acciones de la Bolsa Mexicana."
+    }
+  ],
+  "youtube": {
+    "privacy": "public",
+    "title": "GCC: utilidad -41.6% por Estados Unidos | 3T26 #Shorts",
+    "description": "GCC (antes Grupo Cementos de Chihuahua) en el tercer trimestre de 2026, en 4 cifras:\n• Ventas netas: US$433.1 millones (-1.2%).\n• Ventas por país: Estados Unidos -4.7%; México +11.5%.\n• Volumen de concreto en Estados Unidos: -18.6%; volumen de cemento en México: +4.7%.\n• EBITDA: US$148.4 millones (-5.8%), margen de 34.3% (35.9% un año antes).\nUtilidad neta: US$59.0 millones (-41.6%).\n\nFuente: reporte del 3T26 de GCC (27 de octubre de 2026), vía CemNet y el comunicado difundido por MENAFN.\n\nHerramientas que usamos para seguir la Bolsa (enlace de afiliado: si te suscribes, el canal puede recibir una comisión sin costo extra para ti): https://aiacciones.es/mexico/?utm_source=youtube&utm_medium=descripcion&utm_campaign=herramientas\n\nPresenta Mateo, el presentador virtual de AI Acciones México: es una inteligencia artificial; su voz es sintética y el análisis se revisa con las fuentes oficiales.\n\nSon datos, no recomendación. AI Acciones México no tiene posiciones en las empresas analizadas. Invertir conlleva riesgo.\n\n#GCC #Cemento #BolsaMexicana #BMV #Shorts",
+    "tags": ["GCC", "Grupo Cementos de Chihuahua", "cemento", "concreto", "resultados 3T26", "Bolsa Mexicana de Valores", "BMV", "AI Acciones México"]
+  },
+  "redes": {
+    "facebook": "La cementera GCC ganó 41.6% menos en el 3T26… ¿qué pasó en Estados Unidos? 🏗️\n\n• Ventas: US$433.1 M (-1.2%)\n• EE. UU. -4.7%, México +11.5%\n• Concreto en EE. UU.: volumen -18.6%\n• EBITDA: US$148.4 M (-5.8%)\n\nMás acciones de la Bolsa Mexicana en YouTube 👉 https://www.youtube.com/@aiaccionesmexico\n\nPresenta Mateo, presentador virtual con IA (voz sintética). Son datos, no recomendación.\n\n#GCC #Cemento #BolsaMexicana #BMV",
+    "instagram": "La cementera GCC ganó 41.6% menos en el 3T26… ¿qué pasó en Estados Unidos? 🏗️\n\n• Ventas: US$433.1 M (-1.2%)\n• EE. UU. -4.7%, México +11.5%\n• Concreto en EE. UU.: volumen -18.6%\n• EBITDA: US$148.4 M (-5.8%)\n\nMás acciones de la Bolsa Mexicana en YouTube: @aiaccionesmexico (enlace en el perfil)\n\nPresenta Mateo, presentador virtual con IA (voz sintética). Son datos, no recomendación.\n\n#GCC #Cemento #BolsaMexicana #BMV",
+    "threads": "La cementera GCC ganó 41.6% menos en el 3T26… ¿qué pasó en Estados Unidos? 🏗️\n\n• Ventas: US$433.1 M (-1.2%)\n• EE. UU. -4.7%, México +11.5%\n• Concreto en EE. UU.: volumen -18.6%\n• EBITDA: US$148.4 M (-5.8%)\n\nMás acciones de la BMV en YouTube: @aiaccionesmexico\n\nPresenta Mateo, presentador con IA (voz sintética). Son datos, no recomendación."
+  },
+  "verificacion": {
+    "fuentes": [
+      "https://www.cemnet.com/News/story/182339/gcc-3q-profit-falls-as-us-weakness-offsets-mexican-growth.html",
+      "https://menafn.com/1111875431/GCC-Reports-Third-Quarter-2026-Results"
+    ],
+    "fuera": [
+      "Montos de ventas por país (US$327.7 M y US$105.4 M): solo CemNet",
+      "Precios en México (cemento +3.2%, concreto +2.7%): solo MENAFN",
+      "Foto: sin foto libre de GCC en Wikimedia Commons"
+    ]
+  }
+}
