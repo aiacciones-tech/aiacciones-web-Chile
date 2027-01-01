@@ -122,6 +122,103 @@
    "fecha": "2027-01-01",
    "youtube": "tubxsxDrbFs",
    "short": "NFJeLnGCcjw"
+  },
+  {
+   "numero": 13,
+   "base": "eg-13-rights-issue",
+   "tema": "حقوق الأولوية في السوق السعودية: شرح بمثال حقيقي",
+   "palabra_clave": "حقوق الاولوية الاسهم / شرح حقوق الاولوية / طريقة اكتتاب حقوق الاولوية",
+   "estado": "pendiente",
+   "tanda": 2
+  },
+  {
+   "numero": 14,
+   "base": "eg-14-reits",
+   "tema": "صناديق الريت العقارية في السعودية بالأرقام",
+   "palabra_clave": "صناديق الريت العقارية في السعودية / صناديق الريت",
+   "estado": "pendiente",
+   "tanda": 2
+  },
+  {
+   "numero": 15,
+   "base": "eg-15-alrajhi",
+   "tema": "سهم الراجحي بالأرقام: الأرباح والتوزيعات والتقييم",
+   "palabra_clave": "سهم الراجحي / تحليل سهم الراجحي",
+   "estado": "pendiente",
+   "tanda": 2
+  },
+  {
+   "numero": 16,
+   "base": "eg-16-book-value",
+   "tema": "القيمة الدفترية للسهم ومضاعفها بأمثلة سعودية",
+   "palabra_clave": "القيمة الدفترية للسهم / مضاعف القيمة الدفترية / القيمة الدفترية والقيمة السوقية",
+   "estado": "pendiente",
+   "tanda": 2
+  },
+  {
+   "numero": 17,
+   "base": "eg-17-auctions",
+   "tema": "مزاد الافتتاح والإغلاق في تداول: كيف يتحدد السعر؟",
+   "palabra_clave": "مزاد الافتتاح تداول / ما هو مزاد الافتتاح الاسهم",
+   "estado": "pendiente",
+   "tanda": 2
+  },
+  {
+   "numero": 18,
+   "base": "eg-18-sabic",
+   "tema": "سهم سابك بالأرقام: الأرباح والتوزيعات والتقييم",
+   "palabra_clave": "سهم سابك / سهم سابك تحليل",
+   "estado": "pendiente",
+   "tanda": 2
+  },
+  {
+   "numero": 19,
+   "base": "eg-19-roe",
+   "tema": "العائد على حقوق الملكية بأمثلة من الأسهم السعودية",
+   "palabra_clave": "العائد على حقوق الملكية / معدل العائد على حقوق الملكية",
+   "estado": "pendiente",
+   "tanda": 2
+  },
+  {
+   "numero": 20,
+   "base": "eg-20-bonus-split",
+   "tema": "أسهم المنحة وتجزئة الأسهم: ماذا يحدث لسعر السهم؟",
+   "palabra_clave": "تجزئة الاسهم / اسهم منحة",
+   "estado": "pendiente",
+   "tanda": 2
+  },
+  {
+   "numero": 21,
+   "base": "eg-21-stc",
+   "tema": "سهم stc بالأرقام: الأرباح والتوزيعات والتقييم",
+   "palabra_clave": "سهم stc / سهم اس تي سي / تحليل سهم stc",
+   "estado": "pendiente",
+   "tanda": 2
+  },
+  {
+   "numero": 22,
+   "base": "eg-22-financial-statements",
+   "tema": "كيف تقرأ القوائم المالية لشركة سعودية",
+   "palabra_clave": "القوائم المالية / قراءة القوائم المالية للشركات",
+   "estado": "pendiente",
+   "tanda": 2
+  },
+  {
+   "numero": 23,
+   "base": "eg-23-fundamental-analysis",
+   "tema": "التحليل الأساسي للأسهم السعودية خطوة بخطوة",
+   "palabra_clave": "التحليل الاساسي للاسهم / التحليل الاساسي",
+   "estado": "pendiente",
+   "tanda": 2
+  },
+  {
+   "numero": 24,
+   "base": "eg-24-saudi-banks",
+   "tema": "البنوك السعودية بالأرقام: الأرباح والتوزيعات",
+   "palabra_clave": "البنوك السعودية / اسهم البنوك السعودية",
+   "estado": "pendiente",
+   "tanda": 2
   }
- ]
+ ],
+ "tandas": "Daniel 1-ene-2027: seguir con tandas continuas de 12 guías, siempre con acciones saudíes. Tanda 1 = guías 1-12 (24-nov-2026 a 1-ene-2027); tanda 2 = 13-24."
 }
