@@ -1002,6 +1002,22 @@
   ],
   "bolsa-2026-12-30-short2": [
    "shorts"
+  ],
+  "bolsa-2026-12-31": [
+   "diario"
+  ],
+  "bolsa-2026-12-31-short": [
+   "shorts"
+  ],
+  "fijo-ano-nuevo-2027": [
+   "guias"
+  ],
+  "fijo-ano-nuevo-2027-short": [
+   "guias",
+   "shorts"
+  ],
+  "bolsa-2026-12-31-short2": [
+   "shorts"
   ]
  }
 }
