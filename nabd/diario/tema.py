@@ -5,7 +5,7 @@ libre de nabd/fotos/ integrada en el fondo. El logo y el nombre de Nabd no cambi
 Uso en un generador que hace `from comun import *` (make_short.py) o `from comun_fund import *` (make_capitulo.py):
     import tema; tema.aplicar(globals(), "historias", W, H, foto="LEHMAN")
 Cambia en ese módulo fig() (fondo transparente a ese tamaño), to_arr() (pega la escena sobre el fondo del tema) y GOLD (el acento).
-Figuras de otro tamaño (miniaturas) salen como siempre. Paletas: materias, marcas, historias, semanal (campo "paleta" del JSON del Short o del video.json)."""
+Figuras de otro tamaño (miniaturas) salen como siempre. Paletas: materias, marcas, historias, semanal, especial (campo "paleta" del JSON del Short o del video.json)."""
 import numpy as np
 from PIL import Image, ImageFilter
 import matplotlib.pyplot as plt
@@ -16,6 +16,7 @@ PALETAS = {
     "marcas": ("#006A85", "#001820", "#3DE0FF", "#22C55E"),     # «لماذا تحرك السهم؟»: turquesa
     "historias": ("#651A86", "#16051F", "#FF7AC0", "#8A7CFF"),  # قصص المال: violeta
     "semanal": ("#0F57A8", "#061529", "#FFB547", "#3DE0FF"),    # قصة الأسبوع (largo del viernes): azul
+    "especial": ("#2A1F6E", "#07051A", "#FFD166", "#FF5FA2"),   # especiales (Año Nuevo 2027, nabd/especial/): índigo con dorado
 }
 _rgb = lambda h: np.array([int(h[i:i + 2], 16) for i in (1, 3, 5)], np.float32)
 
