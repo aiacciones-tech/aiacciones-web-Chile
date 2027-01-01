@@ -18,7 +18,7 @@
    "tipo": "portada",
    "capitulo": "Feliz 2027: la respuesta corta",
    "kicker": "Viernes 1 de enero de 2027",
-   "respuesta": "El IBEX cerró 2026 en 19.522 puntos (+12,79 %). Bankinter, Renta 4 y Singular Bank lo sitúan cerca de 22.000 a final de 2027",
+   "respuesta": "Cerró 2026 en 19.522 (+12,79 %); las entidades lo ven cerca de 22.000 en 2027",
    "sub": "Son previsiones de las entidades, no garantías · los riesgos, también en el vídeo",
    "voz": "¡Feliz año 2027! El IBEX 35 cerró 2026 en 19.522 puntos, con una subida del 12,79 %, y entidades como Bankinter, Renta 4 y Singular Bank lo sitúan cerca de los 22.000 puntos a final de 2027. Son previsiones, no garantías. En unos cuatro minutos: cómo fue el año, qué esperan los analistas y qué riesgos vigilan. Contenido informativo, no es una recomendación."
   },
@@ -79,11 +79,6 @@
      "fecha": "2026-08-11",
      "tipo": "techo",
      "texto": "20.214\n11 ago"
-    },
-    {
-     "fecha": "2026-12-31",
-     "tipo": "suelo",
-     "texto": "19.522\n31 dic"
     }
    ],
    "nota": "Velas diarias hasta el 31-dic-2026",
@@ -118,7 +113,7 @@
    "color": "acc",
    "color_destacado": "pur",
    "nota": "Citi aconseja infraponderar España en 2027; Santander AM espera otro año de doble dígito, sin cifra",
-   "fuente": "Fuentes: Bankinter (17-dic-2026, Europa Press); Renta 4 (10-dic-2026; redondea a 22.000), Singular Bank («cerca de 22.000», 30-nov-2026), Citi (4-dic-2026) y Santander AM (17-nov-2026), según Rankia",
+   "fuente": "Fuentes: Bankinter (17-dic-2026, Europa Press); Renta 4, Singular Bank («cerca de 22.000»), Citi y Santander AM, según Rankia (11-dic-2026)",
    "voz": "¿Y para 2027? Bankinter calcula que el IBEX puede llegar a 22.306 puntos, un 17,8 % más. Renta 4 lo sitúa en 22.000, un 14 % por encima. Singular Bank también habla de cerca de 22.000, con una condición: que los beneficios crezcan un 9 % y que el mercado pague algo más por ellos. Santander Asset Management espera otro año de rentabilidad de doble dígito. No todos son tan optimistas: Citi aconseja infraponderar España frente a otras bolsas europeas."
   },
   {
@@ -170,7 +165,7 @@
     ],
     [
      "Consumo",
-     "Ahorro de los hogares cerca del 11 % (Bankinter), que sitúa a Inditex en su consumo selectivo."
+     "Ahorro de los hogares cerca del 11 %; Bankinter cita a Inditex en consumo selectivo."
     ],
     [
      "Dividendos y recompras",
@@ -243,7 +238,7 @@
      "Reunión de la Reserva Federal"
     ]
    ],
-   "fuente": "Fuentes: calendario de dividendos de aiacciones.es (anuncios de las empresas); Eurostat; Reserva Federal",
+   "fuente": "Fuentes: calendario de dividendos de aiacciones.es (anuncios en la CNMV) y Merca2 (29-dic-2026); Eurostat; Reserva Federal",
    "voz": "Para empezar el año, apunta estas citas. El lunes 4, los índices PMI de la eurozona. El martes 5, Redeia cotiza sin dividendo, de 0,204 euros. El miércoles 6, el dato adelantado de inflación de la eurozona. El viernes 8, el empleo de Estados Unidos y el dividendo de Endesa, de 0,50 euros. Y el 26 y 27 de enero, reunión de la Reserva Federal."
   },
   {
