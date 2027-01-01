@@ -45,14 +45,14 @@
      "acc2"
     ],
     [
-     "20.356,5",
-     "Máximo de cierre del año, en agosto",
+     "20.213,6",
+     "Cierre más alto del año (11 de agosto)",
      "acc"
     ]
    ],
    "nota": "Cierre del 31-dic-2026, en media sesión: 19.522,1 puntos (−0,24 % ese día)",
    "fuente": "Fuentes: TradingView (BME:IBC); EFE (balance bursátil del 31-dic-2026); variación anual: calculado",
-   "voz": "Primero, el balance. El IBEX ha subido en 2026 un 12,79 %, de 17.307,8 a 19.522,1 puntos: su cuarto año seguido al alza y la segunda mayor subida entre las grandes bolsas europeas, solo por detrás de Milán, con un 14,99 %, según EFE. El mejor valor del año ha sido Repsol, que se ha disparado un 84,93 % con el petróleo. Y el cierre más alto del año llegó en agosto, en 20.356,5 puntos."
+   "voz": "Primero, el balance. El IBEX ha subido en 2026 un 12,79 %, de 17.307,8 a 19.522,1 puntos: su cuarto año seguido al alza y la segunda mayor subida entre las grandes bolsas europeas, solo por detrás de Milán, con un 14,99 %, según EFE. El mejor valor del año ha sido Repsol, que se ha disparado un 84,93 % con el petróleo. Y el cierre más alto del año llegó el 11 de agosto, en 20.213,6 puntos."
   },
   {
    "id": "grafico",
@@ -69,9 +69,25 @@
      "color": "acc2"
     }
    ],
-   "marcas": [],
+   "marcas": [
+    {
+     "fecha": "2026-03-20",
+     "tipo": "suelo",
+     "texto": "16.714\n20 mar"
+    },
+    {
+     "fecha": "2026-08-11",
+     "tipo": "techo",
+     "texto": "20.214\n11 ago"
+    },
+    {
+     "fecha": "2026-12-31",
+     "tipo": "suelo",
+     "texto": "19.522\n31 dic"
+    }
+   ],
    "nota": "Velas diarias hasta el 31-dic-2026",
-   "voz": "PENDIENTE"
+   "voz": "En el gráfico, el año completo. El IBEX empezó 2026 en 17.307,8 puntos, cayó hasta 16.714 el 20 de marzo, su cierre más bajo del año, y desde ahí subió hasta 20.213,6 el 11 de agosto, su cierre más alto. Terminó en 19.522,1 puntos, un 16,8 % por encima del mínimo de marzo, según nuestro cálculo. Son datos del pasado y no anticipan lo que pasará."
   },
   {
    "id": "previsiones",
@@ -280,7 +296,7 @@
    "tipo": "grafico",
    "grafico": "grafico",
    "titulo": "2026: cuarto año al alza",
-   "voz": "En 2026, el IBEX marcó su cierre más alto en agosto, 20.356,5 puntos, y Repsol fue el mejor valor, con un 84,93 %."
+   "voz": "En 2026, el IBEX tocó fondo en marzo, en 16.714 puntos, y marcó su cierre más alto en agosto, 20.213,6. Repsol fue el mejor valor, con un 84,93 %."
   },
   {
    "id": "s_fin",
