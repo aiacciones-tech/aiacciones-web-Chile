@@ -1,0 +1,25 @@
+{
+ "slug": "guide-eg-12-aramco",
+ "videoId": "tubxsxDrbFs",
+ "que": "ambos",
+ "variantes": {
+  "A": {
+   "estilo": "guia",
+   "titulo": "سهم أرامكو بالأرقام: التوزيعات لكل ألف سهم ومكرر الربحية ونتائج 2026"
+  },
+  "B": {
+   "estilo": "gancho",
+   "titulo": "كم توزع أرامكو عن كل ألف سهم؟ سهم أرامكو بالأرقام"
+  }
+ },
+ "orden": "AB",
+ "inicio": "2027-01-01",
+ "mostrada": "A",
+ "cambios": [
+  {
+   "variante": "A",
+   "utc": "2027-01-01T09:57:39+00:00"
+  }
+ ],
+ "dias": []
+}
