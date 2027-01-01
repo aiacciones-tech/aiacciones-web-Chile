@@ -1,0 +1,29 @@
+{
+ "slug": "fijo-ano-nuevo-2027",
+ "videoId": "efnMgbrVclU",
+ "que": "ambos",
+ "variantes": {
+  "A": {
+   "estilo": "fijo-titulo",
+   "titulo": "IBEX 35 en 2027: los analistas lo ven cerca de 22.000 | ¡Feliz año! Balance de 2026 (+12,79 %)"
+  },
+  "B": {
+   "estilo": "fijo-gancho",
+   "titulo": "¿Qué espera la bolsa española en 2027? Previsiones, motores y riesgos del IBEX 35"
+  }
+ },
+ "orden": "BA",
+ "inicio": "2026-12-31",
+ "mostrada": "B",
+ "cambios": [
+  {
+   "variante": "A",
+   "utc": "2027-01-01T06:30:54+00:00"
+  },
+  {
+   "variante": "B",
+   "utc": "2027-01-01T16:36:55+00:00"
+  }
+ ],
+ "dias": []
+}
