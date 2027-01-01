@@ -1,0 +1,359 @@
+{
+ "base": "ano-nuevo-2027",
+ "formato": "fijo",
+ "etiqueta": "Feliz 2027",
+ "simbolo": "BME:IBC",
+ "simbolos_extra": [],
+ "velas_n": 300,
+ "nombre": "IBEX 35",
+ "ticker": "IBEX",
+ "unidad": "puntos",
+ "tema": "¡Feliz 2027! ¿Qué espera la bolsa?",
+ "ultima_vela": "2026-12-31",
+ "decimales": 0,
+ "fuente_grafico": "Datos: TradingView (velas diarias de BME:IBC hasta el 31-dic-2026). Variaciones: calculado por AIAcciones España.",
+ "escenas": [
+  {
+   "id": "intro",
+   "tipo": "portada",
+   "capitulo": "Feliz 2027: la respuesta corta",
+   "kicker": "Viernes 1 de enero de 2027",
+   "respuesta": "Cerró 2026 en 19.522 (+12,79 %); las entidades lo ven cerca de 22.000 en 2027",
+   "sub": "Son previsiones de las entidades, no garantías · los riesgos, también en el vídeo",
+   "voz": "¡Feliz año 2027! El IBEX 35 cerró 2026 en 19.522 puntos, con una subida del 12,79 %, y entidades como Bankinter, Renta 4 y Singular Bank lo sitúan cerca de los 22.000 puntos a final de 2027. Son previsiones, no garantías. En unos cuatro minutos: cómo fue el año, qué esperan los analistas y qué riesgos vigilan. Contenido informativo, no es una recomendación."
+  },
+  {
+   "id": "balance",
+   "tipo": "cifras",
+   "capitulo": "Balance de 2026",
+   "kicker": "El IBEX 35 en 2026",
+   "titulo": "Cuarto año seguido al alza",
+   "cifras": [
+    [
+     "+12,79 %",
+     "IBEX 35 en 2026: de 17.307,8 a 19.522,1 puntos",
+     "acc"
+    ],
+    [
+     "+14,99 %",
+     "Milán, la única gran bolsa europea que sube más",
+     "pur"
+    ],
+    [
+     "+84,93 %",
+     "Repsol, el mejor valor del IBEX en 2026",
+     "acc2"
+    ],
+    [
+     "20.213,6",
+     "Cierre más alto del año (11 de agosto)",
+     "acc"
+    ]
+   ],
+   "nota": "Cierre del 31-dic-2026, en media sesión: 19.522,1 puntos (−0,24 % ese día)",
+   "fuente": "Fuentes: TradingView (BME:IBC); EFE (balance bursátil del 31-dic-2026); variación anual: calculado",
+   "voz": "Primero, el balance. El IBEX ha subido en 2026 un 12,79 %, de 17.307,8 a 19.522,1 puntos: su cuarto año seguido al alza y la segunda mayor subida entre las grandes bolsas europeas, solo por detrás de Milán, con un 14,99 %, según EFE. El mejor valor del año ha sido Repsol, que se ha disparado un 84,93 % con el petróleo. Y el cierre más alto del año llegó el 11 de agosto, en 20.213,6 puntos."
+  },
+  {
+   "id": "grafico",
+   "tipo": "grafico",
+   "capitulo": "El año en el gráfico",
+   "kicker": "El IBEX 35 en 2026",
+   "titulo": "Del 17.308 al 19.522",
+   "desde": "2026-01-02",
+   "panel": "",
+   "lineas": [
+    {
+     "ind": "sma200",
+     "texto": "Media de 200 sesiones",
+     "color": "acc2"
+    }
+   ],
+   "marcas": [
+    {
+     "fecha": "2026-03-20",
+     "tipo": "suelo",
+     "texto": "16.714\n20 mar"
+    },
+    {
+     "fecha": "2026-08-11",
+     "tipo": "techo",
+     "texto": "20.214\n11 ago"
+    }
+   ],
+   "nota": "Velas diarias hasta el 31-dic-2026",
+   "voz": "En el gráfico, el año completo. El IBEX empezó 2026 en 17.307,8 puntos, cayó hasta 16.714 el 20 de marzo, su cierre más bajo del año, y desde ahí subió hasta 20.213,6 el 11 de agosto, su cierre más alto. Terminó en 19.522,1 puntos, un 16,8 % por encima del mínimo de marzo, según nuestro cálculo. Son datos del pasado y no anticipan lo que pasará."
+  },
+  {
+   "id": "previsiones",
+   "tipo": "barras",
+   "capitulo": "Qué prevén las entidades para 2027",
+   "kicker": "Previsiones para el IBEX 35 a final de 2027",
+   "titulo": "Las entidades lo ven cerca de 22.000",
+   "barras": [
+    [
+     "Bankinter",
+     22306
+    ],
+    [
+     "Renta 4",
+     22035
+    ],
+    [
+     "Singular Bank",
+     22000
+    ],
+    [
+     "Cierre 2026",
+     19522
+    ]
+   ],
+   "formato": "{:,.0f}",
+   "destacar": "Cierre 2026",
+   "color": "acc",
+   "color_destacado": "pur",
+   "nota": "Citi aconseja infraponderar España en 2027; Santander AM espera otro año de doble dígito, sin cifra",
+   "fuente": "Fuentes: Bankinter (17-dic-2026, Europa Press); Renta 4, Singular Bank («cerca de 22.000»), Citi y Santander AM, según Rankia (11-dic-2026)",
+   "voz": "¿Y para 2027? Bankinter calcula que el IBEX puede llegar a 22.306 puntos, un 17,8 % más. Renta 4 lo sitúa en 22.000, un 14 % por encima. Singular Bank también habla de cerca de 22.000, con una condición: que los beneficios crezcan un 9 % y que el mercado pague algo más por ellos. Santander Asset Management espera otro año de rentabilidad de doble dígito. No todos son tan optimistas: Citi aconseja infraponderar España frente a otras bolsas europeas."
+  },
+  {
+   "id": "macro",
+   "tipo": "cifras",
+   "capitulo": "El escenario económico",
+   "kicker": "El escenario de fondo para 2027",
+   "titulo": "Más crecimiento que Europa, pero tipos más altos",
+   "cifras": [
+    [
+     "2,0 %",
+     "PIB de España en 2027 (CaixaBank Research y Bankinter)",
+     "acc"
+    ],
+    [
+     "2,75 %",
+     "Tipo de depósito del BCE desde el 23-dic",
+     "neg"
+    ],
+    [
+     "3,1 %",
+     "Inflación de la eurozona prevista para 2027 (BCE)",
+     "pur"
+    ],
+    [
+     "+8 %",
+     "Beneficios esperados del IBEX en 2027 (Renta 4)",
+     "acc2"
+    ]
+   ],
+   "nota": "En 2026, el PIB español habría crecido un 2,6 % (CaixaBank Research)",
+   "fuente": "Fuentes: CaixaBank Research (Perspectivas 2027, 9-nov-2026); Bankinter (17-dic-2026); BCE (decisión y proyecciones del 17-dic-2026); Renta 4 (10-dic-2026)",
+   "voz": "El escenario de fondo: la economía española seguiría creciendo más que la europea, un 2 % en 2027 según CaixaBank Research y Bankinter, tras el 2,6 % de 2026. Pero financiarse cuesta más. El Banco Central Europeo subió los tipos el 17 de diciembre y la facilidad de depósito está ya en el 2,75 %. Además, el propio BCE elevó su previsión de inflación para 2027 hasta el 3,1 %. Y Renta 4 espera que los beneficios de las empresas del IBEX crezcan un 8 %."
+  },
+  {
+   "id": "motores",
+   "tipo": "puntos",
+   "capitulo": "Qué podría empujar al IBEX",
+   "kicker": "Lo que citan las entidades",
+   "titulo": "Cuatro motores para 2027",
+   "puntos": [
+    [
+     "Banca",
+     "Santander y BBVA explican 5,4 de los 14 puntos de potencial de Renta 4. Bankinter la baja a neutral por valoraciones exigentes."
+    ],
+    [
+     "Infraestructuras y eléctricas",
+     "ACS, Ferrovial, Aena, Iberdrola o Redeia, entre las preferidas de Renta 4, Bankinter y Singular Bank."
+    ],
+    [
+     "Consumo",
+     "Ahorro de los hogares cerca del 11 %; Bankinter cita a Inditex en consumo selectivo."
+    ],
+    [
+     "Dividendos y recompras",
+     "Santander AM calcula una remuneración al accionista superior al 5 %."
+    ]
+   ],
+   "fuente": "Fuentes: Renta 4 y Singular Bank, según Rankia (11-dic-2026); Bankinter (17-dic-2026, Europa Press); Santander AM (17-nov-2026)",
+   "voz": "¿Qué podría seguir empujando al IBEX? Cuatro motores que citan las entidades. La banca: según Renta 4, Santander y BBVA explican 5,4 de sus 14 puntos de potencial, aunque Bankinter la ha bajado a neutral por valoraciones exigentes. Las infraestructuras y las eléctricas, como ACS, Ferrovial, Aena, Iberdrola o Redeia, entre las preferidas de Renta 4, Bankinter y Singular Bank. El consumo, con un ahorro de los hogares cerca del 11 %, según Bankinter, que incluye a Inditex entre sus favoritas. Y la remuneración al accionista: Santander Asset Management la calcula por encima del 5 % entre dividendos y recompras."
+  },
+  {
+   "id": "riesgos",
+   "tipo": "puntos",
+   "capitulo": "Los riesgos de 2027",
+   "kicker": "Lo que vigilan los analistas",
+   "titulo": "Cuatro riesgos para 2027",
+   "puntos": [
+    [
+     "Más subidas de tipos",
+     "Renta 4 ve al BCE hasta el 3 % y a la Fed hasta el 4,5 %; Bankinter espera subidas en el primer semestre."
+    ],
+    [
+     "Petróleo y Oriente Próximo",
+     "El principal riesgo para CaixaBank Research: en su escenario adverso, el barril a 105 dólares."
+    ],
+    [
+     "Inteligencia artificial",
+     "Dudas sobre cómo se financia tanta inversión: 4 de las 5 grandes tecnológicas, con caja libre negativa en el 3T (Renta 4)."
+    ],
+    [
+     "Política y fiscalidad",
+     "Presidenciales en Francia, impuesto a la banca y fin de los fondos Next Generation en 2027."
+    ]
+   ],
+   "fuente": "Fuentes: Renta 4 (10-dic-2026); Bankinter (17-dic-2026, Europa Press); CaixaBank Research (9-nov-2026); Rankia (11-dic-2026)",
+   "voz": "Y los riesgos que más se repiten. Uno: más subidas de tipos. Renta 4 ve al BCE hasta el 3 % y a la Reserva Federal hasta el 4,5 %. Dos: el petróleo. Para CaixaBank Research, una nueva escalada en Oriente Próximo es el principal riesgo; en su escenario adverso, el barril llegaría a 105 dólares. Tres: la inteligencia artificial, por las dudas sobre cómo se financia tanta inversión. Y cuatro: la política, con las elecciones presidenciales en Francia, el impuesto a la banca y el final de los fondos europeos Next Generation en 2027."
+  },
+  {
+   "id": "agenda",
+   "tipo": "tabla",
+   "capitulo": "La primera semana del año",
+   "kicker": "Agenda",
+   "titulo": "Primeras citas de 2027",
+   "columnas": [
+    "Fecha",
+    "Cita"
+   ],
+   "anchos": [
+    0.3,
+    0.7
+   ],
+   "filas": [
+    [
+     "Lunes 4 de enero",
+     "PMI manufactureros de la eurozona"
+    ],
+    [
+     "Martes 5 de enero",
+     "Redeia cotiza sin dividendo (0,204 €)"
+    ],
+    [
+     "Miércoles 6 de enero",
+     "IPC adelantado de la eurozona"
+    ],
+    [
+     "Viernes 8 de enero",
+     "Empleo de EE. UU. · Endesa sin dividendo (0,50 €)"
+    ],
+    [
+     "26-27 de enero",
+     "Reunión de la Reserva Federal"
+    ]
+   ],
+   "fuente": "Fuentes: calendario de dividendos de aiacciones.es (anuncios en la CNMV) y Merca2 (29-dic-2026); Eurostat; Reserva Federal",
+   "voz": "Para empezar el año, apunta estas citas. El lunes 4, los índices PMI de la eurozona. El martes 5, Redeia cotiza sin dividendo, de 0,204 euros. El miércoles 6, el dato adelantado de inflación de la eurozona. El viernes 8, el empleo de Estados Unidos y el dividendo de Endesa, de 0,50 euros. Y el 26 y 27 de enero, reunión de la Reserva Federal."
+  },
+  {
+   "id": "fin",
+   "tipo": "fin",
+   "capitulo": "Feliz 2027",
+   "claves": [
+    "2026: IBEX +12,79 %, hasta 19.522,1 puntos; Repsol, el mejor (+84,93 %)",
+    "2027: Bankinter 22.306, Renta 4 22.000, Singular Bank cerca de 22.000",
+    "Fondo: PIB +2 %, BCE al 2,75 %, inflación prevista 3,1 %",
+    "Riesgos: tipos, petróleo, IA y política"
+   ],
+   "voz": "Un último apunte: las previsiones de principio de año fallan a menudo. Rankia recuerda que en 2022 y en 2025 se equivocaron, en direcciones opuestas. Por eso conviene mirarlas como escenarios, no como promesas. Las velas del gráfico vienen de TradingView; tienes el enlace en la descripción. Desde AIAcciones España, gracias por acompañarnos en 2026, y feliz 2027. Cuéntame en los comentarios: ¿dónde crees que terminará el IBEX este año? Contenido informativo, no es una recomendación de inversión."
+  }
+ ],
+ "short": [
+  {
+   "id": "s_titulo",
+   "tipo": "titulo",
+   "pregunta": "¿Qué espera la bolsa en 2027?",
+   "sub": "El IBEX 35, en 50 segundos",
+   "tema": "¡Feliz 2027!",
+   "voz": "¡Feliz 2027! El IBEX cerró 2026 con una subida del 12,79 %, y varias entidades lo ven cerca de los 22.000 puntos a final de este año."
+  },
+  {
+   "id": "s_cifras",
+   "tipo": "cifras",
+   "titulo": "Lo que prevén para 2027",
+   "cifras": [
+    [
+     "22.306",
+     "IBEX según Bankinter",
+     "acc"
+    ],
+    [
+     "22.000",
+     "IBEX según Renta 4",
+     "acc2"
+    ],
+    [
+     "2,0 %",
+     "PIB de España (CaixaBank)",
+     "pur"
+    ]
+   ],
+   "voz": "Bankinter apunta a 22.306 puntos y Renta 4, a 22.000. La economía española crecería un 2 %, pero el BCE ya tiene el depósito en el 2,75 %."
+  },
+  {
+   "id": "s_grafico",
+   "tipo": "grafico",
+   "grafico": "grafico",
+   "titulo": "2026: cuarto año al alza",
+   "voz": "En 2026, el IBEX tocó fondo en marzo, en 16.714 puntos, y marcó su cierre más alto en agosto, 20.213,6. Repsol fue el mejor valor, con un 84,93 %."
+  },
+  {
+   "id": "s_fin",
+   "tipo": "fin",
+   "voz": "Los riesgos: tipos, petróleo e inteligencia artificial. Todo, en el vídeo completo. Son previsiones, no garantías. Feliz año."
+  }
+ ],
+ "info": {
+  "titulo": "IBEX 35 en 2027: los analistas lo ven cerca de 22.000 | ¡Feliz año! Balance de 2026 (+12,79 %)",
+  "titulo_b": "¿Qué espera la bolsa española en 2027? Previsiones, motores y riesgos del IBEX 35",
+  "titulo_short": "¡Feliz 2027! ¿Dónde ven los analistas el IBEX 35? #Shorts",
+  "resumen": "¡Feliz 2027! El IBEX 35 cerró 2026 en 19.522,1 puntos, con una subida del 12,79 %: su cuarto año seguido al alza y la segunda mayor subida entre las grandes bolsas europeas, tras Milán (EFE). Repsol fue el mejor valor (+84,93 %). Para final de 2027, Bankinter calcula 22.306 puntos, Renta 4 22.000 y Singular Bank «cerca de 22.000»; Citi, en cambio, aconseja infraponderar España. Repasamos el escenario (PIB español +2 %, BCE al 2,75 %, inflación prevista del 3,1 %), los cuatro motores que citan las entidades, los riesgos que vigilan y la agenda de la primera semana del año. Son previsiones de terceros, no garantías.",
+  "elaborado": "1 de enero de 2027",
+  "fuentes": "TradingView (IBEX 35 hasta el 31-dic-2026); EFE (balance de 2026); Bankinter (17-dic-2026, vía Europa Press); Renta 4, Singular Bank, Citi y Santander AM (vía Rankia, 11-dic-2026); CaixaBank Research (Perspectivas 2027); BCE (17-dic-2026); calendario de dividendos de aiacciones.es",
+  "enlaces": [
+   [
+    "Previsiones del IBEX 35 para 2027 (Rankia)",
+    "https://www.rankia.com/blog/bolsa-al-dia/7584911-previsiones-ibex-35-para-2027-donde-ven-bancos-renta-4-singular-bank-22-000-puntos-final-ano"
+   ],
+   [
+    "Bankinter prevé un IBEX de 22.306 puntos (Europa Press, vía El Demócrata)",
+    "https://www.democrata.es/economia/bankinter-calcula-que-el-ibex-35-puede-subir-un-17-8-en-2027-y-alcanzar-los-22-306-puntos/"
+   ],
+   [
+    "El BCE sube los tipos al 2,75 % (Rankia)",
+    "https://www.rankia.com/blog/bolsa-al-dia/7592731-bce-sube-tipos-2-75-eleva-inflacion-prevista-para-2027"
+   ]
+  ],
+  "hashtags": "#IBEX35 #Bolsa2027 #FelizAñoNuevo #BolsaEspañola #Inversión",
+  "hashtags_short": "#IBEX35 #Bolsa2027 #Shorts",
+  "tags": [
+   "IBEX 35 2027",
+   "previsiones IBEX 2027",
+   "bolsa 2027",
+   "qué esperar de la bolsa en 2027",
+   "bolsa española 2027",
+   "feliz año nuevo 2027",
+   "balance bolsa 2026",
+   "IBEX 35 2026",
+   "BCE tipos 2027",
+   "Bankinter IBEX 2027",
+   "Renta 4 IBEX 2027",
+   "perspectivas bolsa 2027"
+  ],
+  "x": "¡Feliz 2027! El IBEX cerró 2026 con +12,79 % (19.522).\nPara fin de 2027:\n• Bankinter: 22.306\n• Renta 4: 22.000\n• Citi: infrapondera España\nRiesgos: tipos, petróleo, IA",
+  "tiktok": "¡Feliz 2027! El IBEX cerró 2026 con un +12,79 % y Bankinter y Renta 4 lo ven cerca de 22.000 puntos a final de año. Son previsiones, no garantías: los riesgos son tipos, petróleo e IA.",
+  "linkedin": {
+   "datos": [
+    "IBEX 35 en 2026: +12,79 %, hasta 19.522,1 puntos; cuarto año seguido al alza y segunda mayor subida entre las grandes bolsas europeas, tras Milán (EFE). Repsol, el mejor valor: +84,93 %.",
+    "Previsiones para final de 2027: Bankinter 22.306 puntos (+17,8 %), Renta 4 22.000 (+14 %) y Singular Bank «cerca de 22.000». Citi aconseja infraponderar España.",
+    "Escenario: PIB español +2,0 % en 2027 (CaixaBank Research, Bankinter); BCE, depósito al 2,75 % desde el 23-dic; inflación de la eurozona prevista del 3,1 % (BCE).",
+    "Riesgos más citados: nuevas subidas de tipos (BCE hasta el 3 %, según Renta 4), petróleo y Oriente Próximo, financiación de la IA y política (Francia, impuesto a la banca)."
+   ],
+   "conclusion": "El consenso apunta a otro año positivo para la bolsa española, apoyado en crecimiento, dividendos e infraestructuras, pero con tipos más altos y valoraciones bancarias más exigentes; las previsiones de principio de año fallan a menudo, así que conviene leerlas como escenarios."
+  }
+ },
+ "miniatura": {
+  "etiqueta": "Feliz 2027",
+  "titulo": "¿Qué espera la bolsa en 2027?",
+  "cifra": "22.000",
+  "color": "acc",
+  "sub": "El IBEX, según los analistas",
+  "gancho_b": "IBEX 2027: ¿a 22.000?"
+ }
+}
