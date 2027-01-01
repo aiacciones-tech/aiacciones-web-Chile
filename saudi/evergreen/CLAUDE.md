@@ -7,6 +7,14 @@ martes y viernes 12:41 Riad; Daniel aprobó la guía 1 (publicada el 24-nov-2026
 inglés y terminados en `-saudi`; contenido en árabe; cada post enlaza https://www.youtube.com/@SaudiArabiaAIStocks; LinkedIn lleva el Short
 como vídeo nativo con 3-4 datos + conclusión y «فيديو من إعداد قناة Saudi Arabia AI Stocks»; Facebook con el enlace al canal; Instagram como Reel.
 
+## Tandas continuas (Daniel, 1-ene-2027)
+- La tanda 1 (guías 1-12) terminó el 1-ene-2027. Daniel pidió seguir «con otras tandas»: tandas continuas de 12 guías, martes y viernes.
+- **Siempre acciones saudíes** (Tadawul/Nomu) en ejemplos, tablas y gráficos; nada de EE. UU. ni de otros mercados del Golfo.
+- Cuando no quede ninguna guía `pendiente`, la misma tarea prepara la tanda siguiente: 12 temas nuevos sacados de las sugerencias de YouTube
+  (`suggestqueries.google.com/complete/search?client=firefox&ds=yt&gl=SA&hl=ar`), sin repetir temas ya publicados ni los de la serie técnica
+  «التحليل الفني ببساطة», con los mismos excluidos; los añade a `plan-saudi.json` (campo `tanda`) en el PR de esa guía y publica la primera.
+- Avisa a Daniel en el hilo solo si algo falla o al terminar cada tanda (una línea con la lista de la siguiente).
+
 ## Reglas de contenido
 - Educación, no recomendación: nada de «اشترِ», precios objetivo ni «أفضل سهم» como consejo. En listas (p. ej. dividendos) son datos con
   fuente y fecha, no una selección. `make_guia.py` rechaza algunas palabras.
