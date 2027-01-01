@@ -1,0 +1,227 @@
+{
+ "formato": "video",
+ "out": "video.mp4",
+ "voz": "es-MX-JorgeNeural",
+ "rate": "+5%",
+ "tema": "Perspectivas 2027",
+ "fuente": "Fuentes: EFE, Alto Nivel, El CEO, CNBC, Investing.com, Bloomberg Línea, El Financiero, UnoTV\ny encuesta de Banxico (15-dic-2026). Alzas implícitas: cálculo propio sobre 70,550 puntos.",
+ "escenas": [
+  {
+   "tipo": "portada",
+   "confeti": true,
+   "kicker": "Bolsa Mexicana · perspectivas",
+   "titulo": "¡Feliz 2027!\n¿Qué se espera de la Bolsa?",
+   "titulo_fs": 72,
+   "big": "+9.7%",
+   "color": "verde",
+   "big_label": "ganó el IPC en 2026",
+   "fuente_corta": "Fuente: EFE",
+   "voz": "¡Feliz año nuevo! La Bolsa Mexicana ganó 9.7 por ciento en 2026, y para 2027 los analistas esperan que siga subiendo, aunque no se ponen de acuerdo en cuánto. Hola, soy Mateo, presentador con IA de AI Acciones México. Te cuento qué esperan y qué hay que vigilar."
+  },
+  {
+   "tipo": "cifra",
+   "label": "Así cerró 2026",
+   "big": "70,550 puntos",
+   "delta": "+9.7% en el año",
+   "color": "verde",
+   "barras": [
+    [
+     "2025",
+     64308
+    ],
+    [
+     "2026",
+     70550
+    ]
+   ],
+   "nota": "S&P/BMV IPC, cifra redondeada.\nMáximo de cierre: 72,078 puntos, el 2 de diciembre.",
+   "fuente_corta": "Fuentes: EFE, El CEO",
+   "voz": "Primero, de dónde venimos. El IPC, el índice principal de la Bolsa Mexicana, cerró 2026 en unos 70 mil 550 puntos. Es su segundo año seguido con ganancias. El 2 de diciembre marcó su máximo de cierre, arriba de los 72 mil puntos, y luego aflojó un poco."
+  },
+  {
+   "tipo": "kpis",
+   "label": "¿Fue un buen año? Depende de la moneda",
+   "items": [
+    [
+     "+9.7%",
+     "el IPC, en pesos",
+     "verde"
+    ],
+    [
+     "+6.1%",
+     "el S&P 500 de\nEstados Unidos,\nen dólares",
+     "fg"
+    ],
+    [
+     "-1.4%",
+     "el IPC, medido\nen dólares",
+     "rojo"
+    ]
+   ],
+   "nota": "El dólar cerró el año en torno a 20 pesos.",
+   "fuente_corta": "Fuentes: EFE, CNBC, Alto Nivel",
+   "voz": "¿Fue un buen año? En pesos, sí: le ganó al S&P 500 de Estados Unidos, que subió 6.1 por ciento. Pero el peso perdió valor, y el dólar cerró en torno a los 20 pesos. Por eso, medido en dólares, el IPC bajó alrededor de 1.4 por ciento."
+  },
+  {
+   "tipo": "puntos",
+   "label": "Dónde ven el IPC al cierre de 2027",
+   "fs": 42,
+   "items": [
+    [
+     "Monex: 73,000 puntos (+3.5%)",
+     "oro"
+    ],
+    [
+     "Ve por Más: 77,420 puntos (+9.7%)",
+     "verde"
+    ],
+    [
+     "Bursamétrica: 77,500 puntos (+9.9%)",
+     "verde"
+    ],
+    [
+     "Banamex: 78,200 puntos (+10.8%)",
+     "verde"
+    ],
+    [
+     "Itaú BBA: 80,500 puntos (+14.1%)",
+     "verde"
+    ]
+   ],
+   "fuente_corta": "Fuentes: Investing.com, El Financiero, Bloomberg Línea · alza: cálculo propio",
+   "voz": "Ahora sí, 2027. Estos son cinco pronósticos publicados para el cierre del año. El más prudente es el de Monex: 73 mil puntos. Ve por Más espera 77 mil 420. Bursamétrica, 77 mil 500. Banamex, 78 mil 200. Y el más optimista de los cinco es Itaú, con 80 mil 500. Desde el cierre de 2026, eso sería subir entre 3.5 y 14 por ciento."
+  },
+  {
+   "tipo": "kpis",
+   "label": "¿Por qué esperan que suba?",
+   "items": [
+    [
+     "+6.8%",
+     "crecerían las utilidades\nde las empresas del IPC,\nsegún Ve por Más",
+     "verde"
+    ],
+    [
+     "+10%",
+     "crecerían las utilidades\npor acción,\nsegún Banamex",
+     "verde"
+    ],
+    [
+     "12.7x",
+     "relación precio/utilidad\ndel IPC; su promedio es\n13.95x (Banamex)",
+     "oro"
+    ]
+   ],
+   "fuente_corta": "Fuente: Investing.com (15 y 22-dic-2026)",
+   "voz": "¿Por qué esperan que suba? Por dos razones. La primera: que las empresas ganen más. Ve por Más calcula que las utilidades crecerían 6.8 por ciento, y Banamex, 10 por ciento por acción. La segunda es el precio: según Banamex, el índice cotiza a 12.7 veces sus utilidades, por debajo de su promedio histórico, que es de casi 14."
+  },
+  {
+   "tipo": "kpis",
+   "label": "La economía que esperan los especialistas en 2027",
+   "big_fs": 70,
+   "items": [
+    [
+     "2.0%",
+     "crecimiento\ndel PIB",
+     "verde"
+    ],
+    [
+     "3.87%",
+     "inflación al\ncierre del año",
+     "oro"
+    ],
+    [
+     "6.25%",
+     "tasa de interés\nde Banxico",
+     "fg"
+    ],
+    [
+     "19.50",
+     "pesos por dólar\nal cierre del año",
+     "fg"
+    ]
+   ],
+   "nota": "Medianas de la encuesta de Banxico a especialistas del sector privado, 15-dic-2026.",
+   "fuente_corta": "Fuente: Banco de México",
+   "voz": "¿Y la economía? Los especialistas que encuesta Banxico esperan que México crezca 2 por ciento, con una inflación de 3.87 por ciento. Ven la tasa de interés sin cambios, en 6.25, y el dólar en 19 pesos con 50 centavos al cierre del año."
+  },
+  {
+   "tipo": "puntos",
+   "label": "Qué vigilar en 2027",
+   "fs": 38,
+   "items": [
+    [
+     "1 de julio: nueva revisión anual del T-MEC",
+     "rojo"
+    ],
+    [
+     "Aranceles de EE. UU. al acero, aluminio y autos",
+     "rojo"
+    ],
+    [
+     "6 de junio: elecciones intermedias en México",
+     "oro"
+    ],
+    [
+     "Inflación todavía por encima de la meta de 3%",
+     "oro"
+    ],
+    [
+     "El dólar: cambia el resultado para quien mide en dólares",
+     "oro"
+    ]
+   ],
+   "fuente_corta": "Fuentes: UnoTV, Banxico, INE",
+   "voz": "¿Qué puede cambiar el panorama? El tratado comercial con Estados Unidos y Canadá, el T-MEC, sigue vigente, pero en 2026 no se logró extenderlo, y su próxima revisión es el primero de julio. Siguen los aranceles al acero, al aluminio y a los autos. El 6 de junio hay elecciones intermedias. Y la inflación sigue arriba de la meta de 3 por ciento, lo que complica que Banxico baje más la tasa."
+  },
+  {
+   "tipo": "cifra",
+   "label": "Ojo: los pronósticos también fallan",
+   "big": "68,500 a 74,000",
+   "delta": "esperaban para el cierre de 2026… a menos de un mes",
+   "color": "oro",
+   "nota": "Pronósticos publicados el 5 de diciembre de 2026.\nEl IPC cerró en unos 70,550 puntos.",
+   "fuente_corta": "Fuente: El CEO (5-dic-2026)",
+   "voz": "Y un consejo para empezar el año: toma los pronósticos con cautela. A principios de diciembre, a menos de un mes del cierre, las casas de análisis todavía iban de 68 mil 500 a 74 mil puntos para 2026. Si a un mes hay tanta diferencia, imagínate a un año. Sirven para entender el panorama, no para adivinar el futuro."
+  },
+  {
+   "tipo": "fin",
+   "confeti": true,
+   "nombre": "¡Feliz año 2027!",
+   "titular": "Cinco pronósticos para el IPC:\nde 73,000 a 80,500 puntos.",
+   "cta": "Suscríbete: la BMV, con datos",
+   "voz": "En resumen: los cinco ven al IPC más arriba, entre 73 mil y 80 mil 500 puntos, con el T-MEC como la gran duda. Son datos, no recomendación. AI Acciones México no tiene posiciones en las empresas analizadas. Gracias por acompañarnos. Te deseamos salud, trabajo y buenas decisiones en 2027. Suscríbete, y nos vemos en el próximo video."
+  }
+ ],
+ "miniatura": {
+  "confeti": true,
+  "kicker": "Bolsa Mexicana",
+  "titulo": "¿Qué se espera\npara 2027?",
+  "big": "73,000 a 80,500",
+  "big_fs": 84,
+  "color": "verde",
+  "titulo_fs": 66
+ },
+ "youtube": {
+  "privacy": "public",
+  "title": "¡Feliz 2027! Qué se espera de la Bolsa Mexicana: IPC de 73,000 a 80,500 puntos",
+  "description": "¡Feliz año nuevo! La Bolsa Mexicana (S&P/BMV IPC) ganó 9.7% en 2026 y cerró en unos 70,550 puntos. Esto esperan los analistas para el cierre de 2027:\n• Monex: 73,000 puntos (+3.5%)\n• Ve por Más (BX+): 77,420 (+9.7%)\n• Bursamétrica: 77,500 (+9.9%)\n• Banamex: 78,200 (+10.8%)\n• Itaú BBA: 80,500 (+14.1%)\n\nTambién en el video:\n• El IPC frente al S&P 500 (+6.1%) y medido en dólares (-1.4%).\n• Economía 2027 según la encuesta de Banxico: PIB 2.0%, inflación 3.87%, tasa 6.25%, dólar en 19.50 pesos.\n• Qué vigilar: revisión del T-MEC (1 de julio), aranceles, elecciones (6 de junio) e inflación.\n• Por qué conviene tomar los pronósticos con cautela.\n\nFuentes: cierre del IPC y del peso, EFE/Infobae, Alto Nivel, El CEO y Amexi (31-dic-2026; las notas dan 70,541 o 70,558 puntos, por eso redondeamos); S&P 500, CNBC y Alto Nivel; Monex, Ve por Más y Banamex, vía Investing.com (24-nov, 22-dic y 15-dic-2026); Itaú BBA, Bloomberg Línea (19-nov-2026); Bursamétrica, columna de Ernesto O'Farrill en El Financiero (28-dic-2026); encuesta de Banxico a especialistas (15-dic-2026, medianas); decisión de Banxico (17-dic-2026), Diario Puntual; T-MEC, UnoTV; pronósticos para 2026, El CEO (5-dic-2026). Los porcentajes de alza implícita son cálculo propio sobre 70,550 puntos.\n\nHerramientas que usamos para seguir la Bolsa (enlace de afiliado: si te suscribes, el canal puede recibir una comisión sin costo extra para ti): https://aiacciones.es/mexico/?utm_source=youtube&utm_medium=descripcion&utm_campaign=herramientas\n\nPresenta Mateo, el presentador virtual de AI Acciones México: es una inteligencia artificial y su voz es sintética.\n\nSon pronósticos de terceros, no garantías ni recomendación de inversión. AI Acciones México no tiene posiciones en las empresas analizadas. Invertir conlleva riesgo.\n\n#BolsaMexicana #IPC #BMV #Perspectivas2027 #AñoNuevo",
+  "tags": [
+   "Bolsa Mexicana 2027",
+   "IPC 2027",
+   "pronóstico IPC 2027",
+   "perspectivas 2027",
+   "Bolsa Mexicana de Valores",
+   "BMV",
+   "S&P/BMV IPC",
+   "T-MEC 2027",
+   "Banxico 2027",
+   "invertir en México",
+   "año nuevo 2027",
+   "AI Acciones México"
+  ]
+ },
+ "redes": {
+  "facebook": "🎉 ¡Feliz 2027! La Bolsa Mexicana ganó 9.7% en 2026. ¿Qué se espera para este año?\n\nCinco pronósticos para el IPC al cierre de 2027:\n• Monex: 73,000 puntos (+3.5%)\n• Ve por Más (BX+): 77,420 (+9.7%)\n• Bursamétrica: 77,500 (+9.9%)\n• Banamex: 78,200 (+10.8%)\n• Itaú BBA: 80,500 (+14.1%)\n\nQué vigilar: la revisión del T-MEC (1 de julio), los aranceles, las elecciones (6 de junio) y la inflación.\n\nTe lo explica Mateo, nuestro presentador virtual con IA:\n▶️ {youtube}\n\nSon pronósticos, no garantías ni recomendación. Invertir conlleva riesgo.\n\n#BolsaMexicana #IPC #BMV #FelizAñoNuevo #2027",
+  "threads": "🎉 ¡Feliz 2027! La Bolsa Mexicana ganó 9.7% en 2026. Cinco pronósticos para el IPC al cierre de 2027:\n\n• Monex: 73,000 puntos (+3.5%)\n• Ve por Más (BX+): 77,420 (+9.7%)\n• Bursamétrica: 77,500 (+9.9%)\n• Banamex: 78,200 (+10.8%)\n• Itaú BBA: 80,500 (+14.1%)\n\nMateo, presentador con IA, te explica por qué y qué vigilar:\n▶️ {youtube}\n\nSon pronósticos, no recomendación."
+ }
+}

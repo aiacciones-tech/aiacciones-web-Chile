@@ -1,0 +1,108 @@
+{
+ "empresa": "Bolsa Mexicana",
+ "periodo": "Perspectivas 2027",
+ "out": "short.mp4",
+ "voz": "es-MX-JorgeNeural",
+ "rate": "+5%",
+ "fuente": "Fuentes: EFE, Investing.com, El Financiero, Bloomberg\nLínea y encuesta de Banxico (15-dic-2026).",
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "confeti": true,
+   "kicker": "¡Feliz año nuevo 2027!",
+   "big": "+9.7%",
+   "color": "verde",
+   "big_label": "ganó la Bolsa Mexicana en 2026",
+   "titulo": "¿Y qué se espera\npara 2027?",
+   "pregunta": "Esto dicen los analistas",
+   "voz": "Más 9.7 por ciento. Eso ganó la Bolsa Mexicana en 2026. ¡Feliz año nuevo! ¿Y qué se espera para 2027? Soy Mateo, presentador con IA."
+  },
+  {
+   "tipo": "kpis",
+   "n": 1,
+   "big_fs": 84,
+   "label": "1. El IPC al cierre de 2027",
+   "items": [
+    [
+     "73,000",
+     "puntos: Monex,\nel más prudente",
+     "oro"
+    ],
+    [
+     "80,500",
+     "puntos: Itaú,\nel más optimista",
+     "verde"
+    ]
+   ],
+   "nota": "En medio: Ve por Más 77,420,\nBursamétrica 77,500 y Banamex 78,200.",
+   "voz": "Uno. De cinco pronósticos, el más prudente ve al índice en 73 mil puntos, y el más optimista, en 80 mil 500. Hoy está en unos 70 mil 550."
+  },
+  {
+   "tipo": "kpis",
+   "n": 2,
+   "label": "2. La economía",
+   "items": [
+    [
+     "2.0%",
+     "crecería el PIB\nde México",
+     "verde"
+    ],
+    [
+     "6.25%",
+     "seguiría la tasa\nde Banxico",
+     "fg"
+    ]
+   ],
+   "nota": "Encuesta de Banxico, 15-dic-2026.",
+   "voz": "Dos. Los especialistas esperan que la economía crezca 2 por ciento, y que la tasa de Banxico siga en 6.25."
+  },
+  {
+   "tipo": "kpis",
+   "n": 3,
+   "label": "3. Qué vigilar",
+   "items": [
+    [
+     "6 jun",
+     "elecciones\nintermedias",
+     "oro"
+    ],
+    [
+     "1 jul",
+     "revisión anual\ndel T-MEC",
+     "rojo"
+    ]
+   ],
+   "nota": "El T-MEC sigue vigente, pero sin extensión.",
+   "voz": "Tres. Dos fechas clave: las elecciones del 6 de junio, y la revisión del T-MEC, el primero de julio."
+  },
+  {
+   "tipo": "fin",
+   "confeti": true,
+   "nombre": "¡Feliz 2027!",
+   "titular": "Son pronósticos,\nno garantías.",
+   "cta": "Suscríbete: más Bolsa Mexicana",
+   "voz": "Son pronósticos, no garantías ni recomendación. AI Acciones México no tiene posiciones en las empresas analizadas. Suscríbete, ¡y que tengas un gran 2027!"
+  }
+ ],
+ "youtube": {
+  "privacy": "public",
+  "title": "¡Feliz 2027! ¿Qué se espera de la Bolsa Mexicana? #Shorts",
+  "description": "¡Feliz año nuevo! La Bolsa Mexicana (S&P/BMV IPC) ganó 9.7% en 2026 y cerró en unos 70,550 puntos. Pronósticos para el cierre de 2027:\n• Monex: 73,000 puntos (+3.5%)\n• Ve por Más (BX+): 77,420 (+9.7%)\n• Bursamétrica: 77,500 (+9.9%)\n• Banamex: 78,200 (+10.8%)\n• Itaú BBA: 80,500 (+14.1%)\n\n• PIB de México: 2.0%; tasa de Banxico: 6.25% (encuesta de Banxico, medianas).\n• Fechas clave: elecciones, 6 de junio; revisión del T-MEC, 1 de julio.\n\nFuentes: cierre del IPC y del peso, EFE/Infobae, Alto Nivel, El CEO y Amexi (31-dic-2026; las notas dan 70,541 o 70,558 puntos, por eso redondeamos); S&P 500, CNBC y Alto Nivel; Monex, Ve por Más y Banamex, vía Investing.com (24-nov, 22-dic y 15-dic-2026); Itaú BBA, Bloomberg Línea (19-nov-2026); Bursamétrica, columna de Ernesto O'Farrill en El Financiero (28-dic-2026); encuesta de Banxico a especialistas (15-dic-2026, medianas); decisión de Banxico (17-dic-2026), Diario Puntual; T-MEC, UnoTV; pronósticos para 2026, El CEO (5-dic-2026). Los porcentajes de alza implícita son cálculo propio sobre 70,550 puntos.\n\nHerramientas que usamos para seguir la Bolsa (enlace de afiliado: si te suscribes, el canal puede recibir una comisión sin costo extra para ti): https://aiacciones.es/mexico/?utm_source=youtube&utm_medium=descripcion&utm_campaign=herramientas\n\nPresenta Mateo, el presentador virtual de AI Acciones México: es una inteligencia artificial y su voz es sintética.\n\nSon pronósticos de terceros, no garantías ni recomendación de inversión. AI Acciones México no tiene posiciones en las empresas analizadas. Invertir conlleva riesgo.\n\n#BolsaMexicana #IPC #BMV #2027 #Shorts",
+  "tags": [
+   "Bolsa Mexicana 2027",
+   "IPC 2027",
+   "perspectivas 2027",
+   "Bolsa Mexicana de Valores",
+   "BMV",
+   "T-MEC",
+   "Banxico",
+   "año nuevo 2027",
+   "AI Acciones México"
+  ]
+ },
+ "redes": {
+  "facebook": "🎉 ¡Feliz 2027! La Bolsa Mexicana ganó 9.7% en 2026.\n\n¿Y este año? Pronósticos para el IPC al cierre de 2027:\n• Monex: 73,000 puntos (+3.5%)\n• Ve por Más (BX+): 77,420 (+9.7%)\n• Bursamétrica: 77,500 (+9.9%)\n• Banamex: 78,200 (+10.8%)\n• Itaú BBA: 80,500 (+14.1%)\n\nQué vigilar: elecciones (6 de junio) y revisión del T-MEC (1 de julio).\n\nMás en YouTube 👉 https://www.youtube.com/@aiaccionesmexico\n\nPresenta Mateo, presentador virtual con IA (voz sintética). Son pronósticos, no garantías ni recomendación.\n\n#BolsaMexicana #IPC #BMV #FelizAñoNuevo #2027",
+  "instagram": "🎉 ¡Feliz 2027! La Bolsa Mexicana ganó 9.7% en 2026.\n\n¿Y este año? Pronósticos para el IPC al cierre de 2027:\n• Monex: 73,000 puntos (+3.5%)\n• Ve por Más (BX+): 77,420 (+9.7%)\n• Bursamétrica: 77,500 (+9.9%)\n• Banamex: 78,200 (+10.8%)\n• Itaú BBA: 80,500 (+14.1%)\n\nQué vigilar: elecciones (6 de junio) y revisión del T-MEC (1 de julio).\n\nMás en YouTube: @aiaccionesmexico (enlace en el perfil)\n\nPresenta Mateo, presentador virtual con IA (voz sintética). Son pronósticos, no garantías ni recomendación.\n\n#BolsaMexicana #IPC #BMV #FelizAñoNuevo #2027",
+  "threads": "🎉 ¡Feliz 2027! La Bolsa Mexicana ganó 9.7% en 2026. ¿Y este año?\n\nPara el cierre de 2027, el pronóstico más prudente de cinco ve al IPC en 73,000 puntos (Monex) y el más optimista en 80,500 (Itaú).\n\nFechas clave: elecciones el 6 de junio y revisión del T-MEC el 1 de julio.\n\nPresenta Mateo, presentador con IA (voz sintética). Son pronósticos, no recomendación."
+ }
+}

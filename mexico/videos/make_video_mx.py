@@ -77,6 +77,20 @@ def onda(arr, nivel, t):
     return arr
 
 
+def confeti(arr, t, n=150):
+    """Confeti tricolor y oro cayendo (escenas con "confeti": true). Se dibuja con numpy, fotograma a fotograma."""
+    h, w = arr.shape[:2]; r = np.random.default_rng(2027)
+    cols = np.array([[0x00, 0xA8, 0x6B], [255, 255, 255], [0xCE, 0x11, 0x26], [0xF2, 0xB7, 0x05]], np.uint8)
+    for i in range(n):
+        x0, y0, v, fase, s, c = r.random(), r.random(), r.uniform(0.10, 0.22), r.uniform(0, 6.3), r.integers(10, 22), r.integers(4)
+        y = int(((y0 + v * t) % 1.0) * h); x = int(x0 * w + 22 * np.sin(1.6 * t + fase))
+        an = max(3, int(s * abs(np.cos(2.5 * t + fase)))); al = s
+        if 0.045 * w < x < 0.77 * w and 0.11 * h < y < 0.84 * h or y > 0.86 * h or y < 0.10 * h: continue  # no tapar el texto
+        x1, x2, y2 = max(x, 0), min(x + an, w), min(y + al, h)
+        if x2 > x1: arr[y:y2, x1:x2] = cols[c]
+    return arr
+
+
 def barras(ax, b, t, fmt, hl):
     ax.set_facecolor(BG)
     for s in ax.spines.values(): s.set_visible(False)
@@ -168,6 +182,7 @@ def miniatura(m, ruta):
     tricolor(f, 0.06, 0.065, 0.40, 0.012)
     f.text(0.94, 0.065, "Mateo · IA", color=ORO, fontsize=26, weight="bold", ha="right")
     arr = to_arr(f); pegar(arr, load_logo(m.get("logo", 220)), 1280 - m.get("logo", 220) - 50, 50)
+    if m.get("confeti"): confeti(arr, 0.0)
     Image.fromarray(arr).save(ruta)
 
 
@@ -176,7 +191,7 @@ if __name__ == "__main__":
     S.update(json.load(open(SPEC))); E = S["escenas"]; OUT = os.path.join(DIR, S["out"]); AUD = os.path.join(DIR, "aud"); os.makedirs(AUD, exist_ok=True)
     if S.get("miniatura"): miniatura(S["miniatura"], os.path.join(DIR, "miniatura.png"))
     if len(sys.argv) > 2 and sys.argv[2] == "preview":
-        for i, e in enumerate(E): Image.fromarray(onda(frame(e, 1.0, 1.0), 0.8, 1.0)).save(os.path.join(AUD, f"prev_{i}.png"))
+        for i, e in enumerate(E): Image.fromarray((confeti if e.get("confeti") else lambda a, t: a)(onda(frame(e, 1.0, 1.0), 0.8, 1.0), 1.0)).save(os.path.join(AUD, f"prev_{i}.png"))
         sys.exit()
     LEAD, TAIL = 0.25, 0.6
     ff = imageio_ffmpeg.get_ffmpeg_exe(); clips = []; sr = 24000
@@ -208,6 +223,7 @@ if __name__ == "__main__":
             fr = last.copy()
             nivel = float(np.sqrt(np.mean((seg[k * spf:(k + 1) * spf] / pico) ** 2))) * 2.2 if k * spf < n else 0.0
             fr = onda(fr, min(nivel, 1.0), k / FPS)
+            if e.get("confeti"): confeti(fr, k / FPS)
             if k >= total - XF:
                 al = (total - k) / (XF + 1); fr = (fr.astype(np.float32) * al + nxt * (1 - al)).astype(np.uint8)
             proc.stdin.write(fr.tobytes())
