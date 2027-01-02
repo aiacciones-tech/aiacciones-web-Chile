@@ -82,5 +82,14 @@
   "descripcion": "Elicottero AW139 della guardia costiera britannica",
   "y": 0.5,
   "x": 0.55
+ },
+ "MONC": {
+  "archivo": "img/monc.jpg",
+  "titulo": "File:Astronaut dummy in store window of Moncler fashion shop in Prague, Czech Republic (cropped).jpg",
+  "autor": "Pittigrilli",
+  "licencia": "CC BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Astronaut_dummy_in_store_window_of_Moncler_fashion_shop_in_Prague,_Czech_Republic_(cropped).jpg",
+  "descripcion": "Vetrina di un negozio Moncler, Praga",
+  "y": 0.5
  }
 }

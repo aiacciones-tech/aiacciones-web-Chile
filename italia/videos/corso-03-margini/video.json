@@ -1,0 +1,340 @@
+{
+  "formato": "video",
+  "out": "video.mp4",
+  "voz": "it-IT-DiegoNeural",
+  "rate": "+5%",
+  "tema": "Lezione 3 · I margini",
+  "fuente": "Fonti: comunicati Moncler (2025 e 1° semestre 2026), Milano Finanza, Benessere Economico, OraFinanza, SoldiOnline;\ncomunicato Leonardo 2025 e ANSA; Altroconsumo Investi e Shopify (definizioni).",
+  "escenas": [
+    {
+      "tipo": "portada",
+      "capitulo": "20 euro su 100, oppure meno di 7",
+      "kicker": "Corso di analisi fondamentale · Lezione 3",
+      "titulo": "Cosa sono\ni margini?",
+      "titulo_fs": 80,
+      "big": "20 €  vs  6,8 €",
+      "big_fs": 100,
+      "color": "verde",
+      "big_label": "Utile netto su 100 € di ricavi, 2025: Moncler e Leonardo",
+      "fuente_corta": "Fonti: comunicati di Moncler e Leonardo, Milano Finanza, ANSA",
+      "voz": "Su cento euro di vendite, a Moncler ne restano venti di utile. A Leonardo, meno di sette. Questa percentuale si chiama margine, e racconta molto di come lavora un'azienda. Sono Luca, presentatore con IA di AI Azioni Italia, e questa è la terza lezione del corso di analisi fondamentale."
+    },
+    {
+      "tipo": "puntos",
+      "capitulo": "Cosa vedremo",
+      "label": "In questa lezione",
+      "items": [
+        [
+          "Cos'è un margine e come si calcola",
+          "verde"
+        ],
+        [
+          "I tre margini di Moncler: lordo, operativo, netto",
+          "verde"
+        ],
+        [
+          "Perché il margine passa dal 29% al 19%",
+          "azzurro"
+        ],
+        [
+          "Quattro errori da evitare",
+          "rojo"
+        ]
+      ],
+      "voz": "Vedremo quattro cose. Che cos'è un margine e come si calcola. I tre margini di Moncler: lordo, operativo e netto. Poi un caso curioso: perché il margine di Moncler passa dal ventinove al diciannove per cento senza che i conti peggiorino. E alla fine, quattro errori da evitare."
+    },
+    {
+      "tipo": "cifra",
+      "capitulo": "La formula",
+      "label": "La formula",
+      "big": "Margine = quello che resta ÷ ricavi",
+      "big_fs": 66,
+      "delta": "In percentuale: × 100",
+      "color": "azzurro",
+      "nota": "Esempio: restano 10 € su 50 € di ricavi. 10 ÷ 50 = 20%.",
+      "fuente_corta": "Fonti: Altroconsumo Investi, Shopify (definizioni)",
+      "voz": "Partiamo dalla formula. Un margine è una parte dei ricavi, espressa in percentuale. Si prende quello che resta dopo certi costi, si divide per i ricavi e si moltiplica per cento. Nella lezione precedente abbiamo visto l'utile in euro. Il margine lo trasforma in percentuale, e così possiamo confrontare un'azienda enorme con una piccola, oppure la stessa azienda in anni diversi."
+    },
+    {
+      "tipo": "puntos",
+      "capitulo": "Un esempio semplice: il bar",
+      "label": "Un esempio inventato: il bar sotto casa",
+      "items": [
+        [
+          "Ricavi: 120.000 €",
+          "azzurro"
+        ],
+        [
+          "Tolti caffè, latte e cornetti: 84.000 €  →  margine lordo 70%",
+          "verde"
+        ],
+        [
+          "Tolti affitto e stipendi: 16.000 €  →  margine operativo 13%",
+          "verde"
+        ],
+        [
+          "Tolti interessi e tasse: 10.000 €  →  margine netto 8%",
+          "verde"
+        ]
+      ],
+      "fs": 40,
+      "voz": "Torniamo al nostro bar inventato. In un anno vende per centoventimila euro. Il caffè, il latte e i cornetti costano trentaseimila euro. Restano ottantaquattromila: il settanta per cento. È il margine lordo. Poi ci sono l'affitto e gli stipendi, e restano sedicimila euro: circa il tredici per cento. È il margine operativo. Infine interessi e tasse, e restano diecimila euro: circa l'otto per cento. È il margine netto. Stesso bar, tre margini, e ognuno risponde a una domanda diversa."
+    },
+    {
+      "tipo": "kpis",
+      "capitulo": "Il margine lordo di Moncler",
+      "label": "Moncler 2025: margine lordo",
+      "items": [
+        [
+          "3.132 mln €",
+          "ricavi del gruppo\n(Moncler e Stone Island)",
+          "fg"
+        ],
+        [
+          "78,1%",
+          "margine lordo:\n2.446 mln € dopo il\ncosto dei prodotti",
+          "verde"
+        ]
+      ],
+      "big_fs": 84,
+      "fuente_corta": "Fonti: comunicato Moncler sui risultati 2025 (19 feb 2026), Milano Finanza, Benessere Economico",
+      "voz": "Ora un caso vero: Moncler, il gruppo dei piumini di lusso, che possiede anche il marchio Stone Island. Nel duemilaventicinque ha avuto ricavi per tre miliardi e centotrentadue milioni di euro. Tolto il costo dei prodotti, cioè materiali e produzione, sono rimasti due miliardi e quattrocentoquarantasei milioni. È un margine lordo del settantotto per cento. In altre parole, su cento euro di vendite, produrre la merce ne costa circa ventidue."
+    },
+    {
+      "tipo": "cifra",
+      "capitulo": "Lordo, operativo e netto",
+      "label": "Moncler 2025: quanto resta su 100 € di ricavi",
+      "big": "78  →  29  →  20",
+      "big_fs": 92,
+      "delta": "Dal margine lordo al margine netto",
+      "nota": "Differenza tra lordo e operativo: 78,1 − 29,2 = 48,9 (nostro calcolo)",
+      "barras": [
+        [
+          "Lordo",
+          78.1
+        ],
+        [
+          "Operativo (EBIT)",
+          29.2
+        ],
+        [
+          "Netto",
+          20.0
+        ]
+      ],
+      "fmt": "{:.1f}%",
+      "color": "verde",
+      "ejes": [
+        0.22,
+        0.14,
+        0.58,
+        0.24
+      ],
+      "fuente_corta": "Fonti: comunicato Moncler sui risultati 2025 (19 feb 2026), Milano Finanza, Benessere Economico",
+      "voz": "Ma quei settantotto euro non sono tutti guadagno. Ci sono i negozi, gli stipendi, la pubblicità e gli uffici. Tolte queste spese, su cento euro ne restano circa ventinove: è il margine operativo, o margine ebit. Poi si tolgono gli interessi e le tasse, e ne restano venti: è il margine netto. Quindi la parte più grande della differenza sta nel mezzo: quasi quarantanove euro su cento vanno in negozi, stipendi, pubblicità e uffici. Produrre un piumino è solo una parte del lavoro."
+    },
+    {
+      "tipo": "kpis",
+      "capitulo": "Moncler e Leonardo: due mestieri",
+      "label": "Margine netto 2025: due mestieri diversi",
+      "items": [
+        [
+          "20,0%",
+          "Moncler: 627 mln €\nsu 3.132 mln € di ricavi",
+          "verde"
+        ],
+        [
+          "≈6,8%",
+          "Leonardo: 1.334 mln €\nsu 19,5 mld € di ricavi\n(nostro calcolo)",
+          "azzurro"
+        ]
+      ],
+      "nota": "Non è una classifica: i settori sono diversi.",
+      "fuente_corta": "Fonti: comunicati di Moncler e Leonardo, Milano Finanza, ANSA",
+      "voz": "Nella lezione precedente, con Leonardo, il margine netto era di circa il sei virgola otto per cento. Moncler è al venti. Allora Moncler è migliore? No, non si può dire così. Fanno mestieri diversi. Una vende prodotti di lusso, in gran parte nei propri negozi. L'altra costruisce elicotteri e sistemi complessi, con contratti che durano anni. Un supermercato può lavorare con margini molto più bassi, e reggersi sui grandi volumi. Il margine si confronta prima di tutto con aziende dello stesso settore."
+    },
+    {
+      "tipo": "cifra",
+      "capitulo": "Dal 29% al 19%: cosa è successo?",
+      "label": "Moncler: margine operativo (EBIT)",
+      "big": "29,2%  →  19,0%?",
+      "big_fs": 88,
+      "delta": "Il confronto giusto è con lo stesso semestre",
+      "barras": [
+        [
+          "Anno 2025",
+          29.2
+        ],
+        [
+          "1° semestre 2025",
+          18.3
+        ],
+        [
+          "1° semestre 2026",
+          19.0
+        ]
+      ],
+      "fmt": "{:.1f}%",
+      "color": "verde",
+      "ejes": [
+        0.22,
+        0.14,
+        0.58,
+        0.28
+      ],
+      "fuente_corta": "Fonti: comunicato Moncler sul primo semestre 2026, SoldiOnline",
+      "voz": "E adesso il caso curioso. In tutto il duemilaventicinque il margine operativo di Moncler è stato del ventinove virgola due per cento. Nel primo semestre del duemilaventisei è stato del diciannove. Un crollo? No. Guarda lo stesso semestre di un anno prima: era il diciotto virgola tre. Quindi il margine è salito, non sceso. Il confronto sbagliato era tra sei mesi e un anno intero."
+    },
+    {
+      "tipo": "kpis",
+      "capitulo": "La stagione conta",
+      "label": "Moncler: tre mesi come sei",
+      "items": [
+        [
+          "1,29 mld €",
+          "ricavi di tre mesi:\nottobre-dicembre 2025",
+          "verde"
+        ],
+        [
+          "1,29 mld €",
+          "ricavi di sei mesi:\ngennaio-giugno 2026",
+          "azzurro"
+        ]
+      ],
+      "big_fs": 88,
+      "nota": "Negozi, affitti e stipendi pesano di più quando si vende meno: il margine del semestre è più basso.",
+      "fuente_corta": "Fonti: Milano Finanza, OraFinanza (4° trim. 2025); comunicato Moncler, SoldiOnline (1° sem. 2026)",
+      "voz": "Perché i due semestri sono così diversi? Moncler è nota per i suoi piumini, e vende molto di più quando fa freddo. Negli ultimi tre mesi del duemilaventicinque i ricavi sono stati di quasi un miliardo e trecento milioni. Per arrivare alla stessa cifra, nel duemilaventisei, ci sono voluti sei mesi. Ma i negozi, gli affitti e gli stipendi si pagano tutto l'anno. Quando si vende meno, quei costi pesano di più, e il margine scende. Si chiama stagionalità."
+    },
+    {
+      "tipo": "puntos",
+      "capitulo": "Quattro errori da evitare",
+      "label": "Quattro errori da evitare",
+      "items": [
+        [
+          "Dire «margine» senza dire quale",
+          "rojo"
+        ],
+        [
+          "Confrontare settori diversi",
+          "rojo"
+        ],
+        [
+          "Confrontare un semestre con un anno intero",
+          "rojo"
+        ],
+        [
+          "Pensare che un margine alto basti",
+          "rojo"
+        ]
+      ],
+      "fuente_corta": "Fonti: Altroconsumo Investi, Shopify (definizioni)",
+      "voz": "Vediamo i quattro errori più comuni. Primo: dire margine senza dire quale. Lordo, operativo e netto sono numeri molto diversi. Secondo: confrontare aziende di settori diversi. Terzo: confrontare un semestre con un anno intero, come abbiamo appena visto. Quarto: pensare che un margine alto basti. Se un'azienda vende sempre meno, anche con un margine alto l'utile in euro può scendere."
+    },
+    {
+      "tipo": "puntos",
+      "capitulo": "Come leggerli in tre passi",
+      "label": "Come leggerli in tre passi",
+      "items": [
+        [
+          "1. Quale margine è? Lordo, operativo o netto",
+          "verde"
+        ],
+        [
+          "2. Com'era nello stesso periodo di un anno prima?",
+          "verde"
+        ],
+        [
+          "3. Com'è rispetto ad aziende simili?",
+          "verde"
+        ]
+      ],
+      "fuente_corta": "EBIT su ricavi di Moncler: 29,5% nel 2024 e 29,2% nel 2025 (comunicato, Milano Finanza)",
+      "voz": "Allora, quando leggi un margine, fai tre domande. Uno: quale margine è? Lordo, operativo o netto? Due: com'era nello stesso periodo di un anno prima? Per Moncler, nell'anno intero, è passato dal ventinove e mezzo al ventinove virgola due: quasi fermo. Tre: com'è rispetto ad aziende simili? Se cambia molto, vai a cercare il motivo nel comunicato: prezzi, costi, oppure voci straordinarie."
+    },
+    {
+      "tipo": "puntos",
+      "capitulo": "Prova tu",
+      "label": "Prova tu (esempio inventato)",
+      "items": [
+        [
+          "Ricavi: 500 milioni di euro",
+          "fg"
+        ],
+        [
+          "Utile operativo: 60 milioni. Utile netto: 40 milioni",
+          "fg"
+        ],
+        [
+          "Quali sono i due margini?",
+          "azzurro"
+        ],
+        [
+          "60 ÷ 500 = 12%   e   40 ÷ 500 = 8%",
+          "verde"
+        ]
+      ],
+      "fs": 44,
+      "voz": "Adesso prova tu, con un esempio inventato. Un'azienda ha ricavi per cinquecento milioni di euro. L'utile operativo è di sessanta milioni. L'utile netto è di quaranta. Quali sono i due margini? Se vuoi, metti in pausa il video. Ecco la risposta. Sessanta diviso cinquecento fa dodici per cento: è il margine operativo. Quaranta diviso cinquecento fa otto per cento: è il margine netto."
+    },
+    {
+      "tipo": "fin",
+      "capitulo": "In sintesi",
+      "nombre": "Cosa sono i margini?",
+      "titular": "Quanto resta di ogni vendita, in percentuale.\nLordo, operativo e netto.",
+      "cta": "Prossima lezione: l'EBITDA",
+      "voz": "In sintesi: il margine dice quanto resta, in percentuale, di ogni vendita. Sempre con il suo nome, e sempre a confronto con lo stesso periodo e lo stesso settore. Nella prossima lezione vedremo l'ebitda, con l'esempio di TIM. Sono dati, non una raccomandazione. AI Azioni Italia non ha posizioni nelle società analizzate. Iscriviti per seguire tutto il corso."
+    }
+  ],
+  "miniatura": {
+    "kicker": "I margini · Lezione 3",
+    "titulo": "Moncler 20 €\nLeonardo 6,8 €",
+    "titulo_fs": 70,
+    "big": "su 100 €",
+    "big_fs": 110,
+    "color": "verde"
+  },
+  "youtube": {
+    "privacy": "public",
+    "playlist": "Corso di analisi fondamentale",
+    "title": "Cosa sono i margini? Il caso Moncler | Analisi fondamentale, lezione 3",
+    "description": "Su 100 euro di ricavi, nel 2025 a Moncler ne sono rimasti 20 di utile netto; a Leonardo circa 6,8. In questa terza lezione del corso di analisi fondamentale vediamo cosa sono il margine lordo, operativo e netto, e perché il margine di Moncler passa dal 29% al 19% senza che i conti peggiorino.\n\nDati usati (Moncler, MONC):\n• 2025: ricavi 3.132 mln €, margine lordo 78,1%, margine EBIT 29,2% (29,5% nel 2024), utile netto 627 mln € (20,0%)\n• Primo semestre 2026: ricavi 1,29 mld €, margine EBIT 19,0% (18,3% nel primo semestre 2025)\n• Quarto trimestre 2025: ricavi 1,29 mld €\nIl 6,8% di Leonardo è un nostro calcolo: 1.334 mln € ÷ 19,5 mld €.\n\nCapitoli:\n0:00 20 euro su 100, oppure meno di 7\n0:20 Cosa vedremo\n0:41 La formula\n1:06 Un esempio semplice: il bar\n1:44 Il margine lordo di Moncler\n2:13 Lordo, operativo e netto\n2:48 Moncler e Leonardo: due mestieri\n3:25 Dal 29% al 19%: cosa è successo?\n3:53 La stagione conta\n4:24 Quattro errori da evitare\n4:53 Come leggerli in tre passi\n5:24 Prova tu\n5:55 In sintesi\n\nLezione 2, ricavi e utile: https://www.youtube.com/watch?v=M5bC1HNxBXA\nLezione 1, cos'è il P/E: https://www.youtube.com/watch?v=uCPFz6TJpik\n\nFonti: comunicati di Moncler sui risultati 2025 (19 febbraio 2026) e sul primo semestre 2026, Milano Finanza, Benessere Economico, OraFinanza e SoldiOnline; per Leonardo, comunicato sui risultati 2025 e ANSA; definizioni da Altroconsumo Investi e Shopify.\n\nStrumenti e pubblicità: https://aiacciones.es/italia/?utm_source=youtube&utm_medium=descripcion&utm_campaign=herramientas\nPubblicità: la pagina contiene link di affiliazione. Se sottoscrivi un piano a pagamento o apri un conto, possiamo ricevere una commissione. Sono dati, non una raccomandazione.\n\nPresenta Luca, il presentatore virtuale di AI Azioni Italia: è un'intelligenza artificiale, la sua voce è sintetica e i dati sono verificati su almeno due fonti.\n\nContenuto a scopo informativo ed educativo. Non costituisce consulenza finanziaria né sollecitazione all'investimento. Sono dati, non una raccomandazione. AI Azioni Italia non ha posizioni nelle società analizzate. Investire comporta rischi.\n\n#AnalisiFondamentale #Moncler #PiazzaAffari #Margini",
+    "tags": [
+      "margini",
+      "margine lordo",
+      "margine operativo",
+      "margine netto",
+      "EBIT",
+      "analisi fondamentale",
+      "corso di borsa",
+      "Moncler",
+      "Leonardo",
+      "Piazza Affari",
+      "AI Azioni Italia"
+    ]
+  },
+  "verificacion": {
+    "cifras": {
+      "Ricavi 2025 3.132 mln": "comunicato, Benessere Economico",
+      "Margine lordo 78,1% (2.446 mln)": "comunicato, Benessere Economico",
+      "EBIT 913,4 mln, 29,2% (2024: 29,5%)": "comunicato, Milano Finanza, OraFinanza",
+      "Utile netto 626,7 mln, 20,0%": "comunicato, Milano Finanza",
+      "Margine EBIT 1S 2026 19,0% (1S 2025: 18,3%)": "comunicato, SoldiOnline",
+      "Ricavi 4T 2025 1,29 mld": "Milano Finanza, OraFinanza",
+      "Ricavi 1S 2026 1,29 mld": "comunicato, SoldiOnline",
+      "Leonardo 1.334 mln su 19,5 mld": "lezione 2",
+      "48,9 punti tra lordo e operativo": "calcolo proprio 78,1 − 29,2"
+    },
+    "fuentes": [
+      "https://www.monclergroup.com/v3/assets/blt61bda6b71f29a239/bltd723ceb2654e858c/69973dacb2ce65adf954679c/Moncler-Group-Comunicato-Stampa-FY-2025.pdf",
+      "https://www.milanofinanza.it/fashion/moncler-ricavi-2025-a-3-13-miliardi-1-grazie-a-un-solido-quarto-trimestre-202602191810333603",
+      "https://benessereconomico.it/moncler-volta-pagina-nel-2025-ricavi-a-313-miliardi-e-utile-netto-di-627-milioni/",
+      "https://www.orafinanza.it/it/piovono-acquisti-su-azioni-moncler-dopo-i-conti-del-2025",
+      "https://www.monclergroup.com/v3/assets/blt61bda6b71f29a239/blt6651b04f18f67307/6a60e7584e8afd132530f0c6/Moncler-Group-Press-Release-H1-2026.pdf",
+      "https://www.soldionline.it/notizie/azioni-italia/conti-moncler-primo-semestre-2026",
+      "https://www.altroconsumo.it/investi/lexicon/m/margine-lordo",
+      "https://www.altroconsumo.it/investi/lexicon/m/margine-netto",
+      "https://www.shopify.com/it/blog/margine-di-profitto"
+    ]
+  }
+}

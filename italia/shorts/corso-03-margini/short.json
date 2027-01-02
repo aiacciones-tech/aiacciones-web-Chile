@@ -1,0 +1,109 @@
+{
+  "empresa": "Moncler",
+  "periodo": "Lezione 3 · I margini",
+  "foto": "MONC",
+  "out": "short.mp4",
+  "voz": "it-IT-DiegoNeural",
+  "rate": "+5%",
+  "fuente": "Fonti: comunicati Moncler (2025 e 1° sem. 2026),\nMilano Finanza, SoldiOnline; Leonardo: nostro calcolo.",
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "kicker": "Lezione 3 · I margini",
+      "big": "20 €",
+      "big_fs": 215,
+      "color": "verde",
+      "big_label": "Moncler: utile su 100 € di vendite",
+      "titulo": "Leonardo:\nmeno di 7 €",
+      "pregunta": "Si chiama margine netto",
+      "voz": "Venti euro di utile ogni cento di vendite per Moncler, meno di sette per Leonardo: è il margine."
+    },
+    {
+      "tipo": "cifra",
+      "n": 1,
+      "label": "Margine lordo",
+      "big": "78,1%",
+      "delta": "tolto il costo dei prodotti",
+      "color": "verde",
+      "nota": "Moncler, anno 2025.",
+      "voz": "Uno. Margine lordo: tolto il costo dei prodotti, restano settantotto euro."
+    },
+    {
+      "tipo": "cifra",
+      "n": 2,
+      "label": "Margine operativo",
+      "big": "29,2%",
+      "delta": "tolti negozi, stipendi, pubblicità",
+      "color": "verde",
+      "nota": "Poi interessi e tasse: resta il 20% netto. Anno 2025.",
+      "voz": "Due. Margine operativo: tolti anche negozi e stipendi, ne restano ventinove."
+    },
+    {
+      "tipo": "cifra",
+      "n": 3,
+      "label": "Operativo, 1° semestre 2026",
+      "big": "19,0%",
+      "delta": "ma i conti non peggiorano",
+      "color": "azzurro",
+      "nota": "Primo semestre 2025: 18,3%.",
+      "voz": "Tre. Nel primo semestre duemilaventisei scende a diciannove, ma i conti non peggiorano."
+    },
+    {
+      "tipo": "fin",
+      "nombre": "Dal 29% al 19%:\nperché?",
+      "titular": "La risposta è nel\nvideo completo",
+      "cta": "Guarda il video completo",
+      "voz": "Il perché è nel video completo. Sono Luca, presentatore con IA di AI Azioni Italia. Sono dati, non una raccomandazione."
+    }
+  ],
+  "youtube": {
+    "privacy": "public",
+    "playlist": "Corso di analisi fondamentale",
+    "title": "Moncler: 20 € di utile ogni 100 di vendite. Cosa sono i margini? #Shorts",
+    "description": "▶ Video completo, con il caso del margine che passa dal 29% al 19%: {largo}\n\nLezione 3: i margini, con l'esempio di Moncler (MONC), anno 2025:\n• Margine lordo: 78,1%.\n• Margine operativo (EBIT): 29,2%; nel primo semestre 2026, 19,0% (18,3% un anno prima).\n• Margine netto: 20,0%.\nLeonardo, margine netto 2025: circa 6,8% (nostro calcolo). Sono settori diversi: non è una classifica.\n\nFonti: comunicati di Moncler sui risultati 2025 (19 febbraio 2026) e sul primo semestre 2026, Milano Finanza, Benessere Economico, OraFinanza e SoldiOnline; per Leonardo, comunicato sui risultati 2025 e ANSA; definizioni da Altroconsumo Investi e Shopify.\n\nFoto: vetrina di un negozio Moncler a Praga. «Astronaut dummy in store window of Moncler fashion shop in Prague, Czech Republic (cropped).jpg», Pittigrilli, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Astronaut_dummy_in_store_window_of_Moncler_fashion_shop_in_Prague,_Czech_Republic_(cropped).jpg (ritagliata e scurita).\n\nStrumenti e pubblicità: https://aiacciones.es/italia/?utm_source=youtube&utm_medium=descripcion&utm_campaign=herramientas\nPubblicità: la pagina contiene link di affiliazione. Se sottoscrivi un piano a pagamento o apri un conto, possiamo ricevere una commissione. Sono dati, non una raccomandazione.\n\nPresenta Luca, il presentatore virtuale di AI Azioni Italia: è un'intelligenza artificiale, la sua voce è sintetica e i dati sono verificati su almeno due fonti.\n\nContenuto a scopo informativo ed educativo. Non costituisce consulenza finanziaria né sollecitazione all'investimento. Sono dati, non una raccomandazione. AI Azioni Italia non ha posizioni nelle società analizzate. Investire comporta rischi.\n\n#Margini #AnalisiFondamentale #Moncler #PiazzaAffari #Shorts",
+    "tags": [
+      "margini",
+      "margine lordo",
+      "margine operativo",
+      "margine netto",
+      "EBIT",
+      "analisi fondamentale",
+      "corso di borsa",
+      "Moncler",
+      "Leonardo",
+      "Piazza Affari",
+      "AI Azioni Italia"
+    ]
+  },
+  "verificacion": {
+    "cifras": {
+      "Ricavi 2025 3.132 mln": "comunicato, Benessere Economico",
+      "Margine lordo 78,1% (2.446 mln)": "comunicato, Benessere Economico",
+      "EBIT 913,4 mln, 29,2% (2024: 29,5%)": "comunicato, Milano Finanza, OraFinanza",
+      "Utile netto 626,7 mln, 20,0%": "comunicato, Milano Finanza",
+      "Margine EBIT 1S 2026 19,0% (1S 2025: 18,3%)": "comunicato, SoldiOnline",
+      "Ricavi 4T 2025 1,29 mld": "Milano Finanza, OraFinanza",
+      "Ricavi 1S 2026 1,29 mld": "comunicato, SoldiOnline",
+      "Leonardo 1.334 mln su 19,5 mld": "lezione 2",
+      "48,9 punti tra lordo e operativo": "calcolo proprio 78,1 − 29,2"
+    },
+    "fuentes": [
+      "https://www.monclergroup.com/v3/assets/blt61bda6b71f29a239/bltd723ceb2654e858c/69973dacb2ce65adf954679c/Moncler-Group-Comunicato-Stampa-FY-2025.pdf",
+      "https://www.milanofinanza.it/fashion/moncler-ricavi-2025-a-3-13-miliardi-1-grazie-a-un-solido-quarto-trimestre-202602191810333603",
+      "https://benessereconomico.it/moncler-volta-pagina-nel-2025-ricavi-a-313-miliardi-e-utile-netto-di-627-milioni/",
+      "https://www.orafinanza.it/it/piovono-acquisti-su-azioni-moncler-dopo-i-conti-del-2025",
+      "https://www.monclergroup.com/v3/assets/blt61bda6b71f29a239/blt6651b04f18f67307/6a60e7584e8afd132530f0c6/Moncler-Group-Press-Release-H1-2026.pdf",
+      "https://www.soldionline.it/notizie/azioni-italia/conti-moncler-primo-semestre-2026",
+      "https://www.altroconsumo.it/investi/lexicon/m/margine-lordo",
+      "https://www.altroconsumo.it/investi/lexicon/m/margine-netto",
+      "https://www.shopify.com/it/blog/margine-di-profitto"
+    ],
+    "fuera": []
+  },
+  "redes": {
+    "facebook": "Su 100 € di vendite, a Moncler ne restano 20 di utile. A Leonardo, meno di 7.\n\nSi chiama margine netto. I tre margini di Moncler nel 2025:\n• Lordo: 78,1% (tolto il costo dei prodotti)\n• Operativo: 29,2% (tolti anche negozi, stipendi e pubblicità)\n• Netto: 20,0% (tolti interessi e tasse)\n\nSettori diversi, margini diversi: non è una classifica.\n\n▶️ La lezione completa: {largo}\n\nPresenta Luca, presentatore virtuale con IA (voce sintetica). Sono dati, non una raccomandazione.\nFoto: Pittigrilli, CC BY-SA 4.0 (Wikimedia Commons).\n\n#AnalisiFondamentale #PiazzaAffari #Moncler",
+    "instagram": "Su 100 € di vendite, a Moncler ne restano 20 di utile. A Leonardo, meno di 7.\n\nSi chiama margine netto. I tre margini di Moncler nel 2025:\n• Lordo: 78,1% (tolto il costo dei prodotti)\n• Operativo: 29,2% (tolti anche negozi, stipendi e pubblicità)\n• Netto: 20,0% (tolti interessi e tasse)\n\nSettori diversi, margini diversi: non è una classifica.\n\n▶️ La lezione completa è su YouTube: @aiazioniitalia (link in bio)\n\nPresenta Luca, presentatore virtuale con IA (voce sintetica). Sono dati, non una raccomandazione.\nFoto: Pittigrilli, CC BY-SA 4.0 (Wikimedia Commons).\n\n#AnalisiFondamentale #PiazzaAffari #Moncler",
+    "threads": "Su 100 € di vendite, a Moncler ne restano 20 di utile. A Leonardo, meno di 7.\n\nSi chiama margine netto (dati 2025). Settori diversi: non è una classifica.\n\n▶️ La lezione completa: {largo}\n\nPresenta Luca, presentatore virtuale con IA (voce sintetica). Sono dati, non una raccomandazione. Foto: Pittigrilli, CC BY-SA 4.0.",
+    "telegram": "Su 100 € di vendite, a Moncler ne restano 20 di utile. A Leonardo, meno di 7.\n\nSi chiama margine netto. I tre margini di Moncler nel 2025:\n• Lordo: 78,1% (tolto il costo dei prodotti)\n• Operativo: 29,2% (tolti anche negozi, stipendi e pubblicità)\n• Netto: 20,0% (tolti interessi e tasse)\n\nSettori diversi, margini diversi: non è una classifica.\n\n▶️ La lezione completa: {largo}\n📱 Lo Short: {youtube}\n\nPresenta Luca, presentatore virtuale con IA (voce sintetica). Sono dati, non una raccomandazione.\nFoto: Pittigrilli, CC BY-SA 4.0 (Wikimedia Commons).\n\n#AnalisiFondamentale #PiazzaAffari #Moncler"
+  }
+}
