@@ -21,7 +21,7 @@ Plan de temas (orden propuesto): 1 Unterstützung und Widerstand (NVDA) · 2 Gle
 
 ## Piezas
 - `video.json` por lección en `lecciones/<base>/`: base, folge, simbolo (TradingView), ticker, nombre, tema, ultima_vela, escenas, info, miniatura.
-  Escenas (`tipo`): `portada`, `esquema` (modo sr / rollentausch / fehlausbruch / trendkanal), `puntos` (≤5 [título, texto]), `grafico` (desde, hasta, zonas
+  Escenas (`tipo`): `portada`, `esquema` (modo sr / rollentausch / fehlausbruch / trendkanal / kerze / muster / sks / doppelboden), `puntos` (≤5 [título, texto]), `grafico` (desde, hasta, zonas
   [{de, a, texto, color}], marcas [{fecha, tipo techo|suelo, texto}], nota, volumen, ultimo, animar_velas), `fin` (claves ≤4, siguiente).
   `capitulo` en una escena = capítulo de YouTube y tramo de la barra de progreso. Para un tema nuevo que necesite otro dibujo (medias, RSI…),
   se añade una opción a `s_grafico` o un tipo nuevo en `make_leccion.py`.
@@ -40,6 +40,8 @@ Plan de temas (orden propuesto): 1 Unterstützung und Widerstand (NVDA) · 2 Gle
   también en el precio; texto vacío = solo el punto). La miniatura dibuja el MACD si la escena de `miniatura.grafico` lleva `macd`.
 - Velas (Folge 7): `esquema` con `modo` `kerze` (anatomía de una vela verde y una roja) o `muster` (Hammer, Doji, Sternschnuppe, Engulfing);
   en `grafico`, `velas_marcas` [{fecha, n, texto, pos arriba|abajo, color}] enmarca `n` velas que acaban en `fecha`. `volumen: false` deja velas grandes.
+- Formaciones (Folge 8): `esquema` con `modo` `sks` (Schulter-Kopf-Schulter) o `doppelboden`, con Nackenlinie y rechnerisches Kursziel.
+  En el gráfico real, Nackenlinie y Kursziel son `lineas` horizontales (dos anclas con el mismo precio; `texto_en` fecha para colocar el texto).
 - Foto de la empresa (Daniel, 13-dic-2026, permanente; biblioteca `ge/fotos/`): la portada lleva la foto de `foto` o `ticker` con su crédito;
   en una escena `grafico`, `foto: true` (o un ticker) pone una foto pequeña abajo a la derecha del precio (requiere `ultimo: false`).
   `meta_leccion.py` añade los créditos con enlace a la descripción. Sin foto libre en la biblioteca, sale sin foto.
