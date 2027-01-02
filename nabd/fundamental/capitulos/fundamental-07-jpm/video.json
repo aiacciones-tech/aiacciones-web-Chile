@@ -1,0 +1,15 @@
+{
+ "base": "fundamental-07-jpm",
+ "capitulo_n": 7,
+ "simbolo": "NYSE:JPM",
+ "simbolos_extra": ["NYSE:BAC", "NYSE:WFC", "NASDAQ:MSFT", "NASDAQ:AAPL"],
+ "documentos": [
+  {"id": "fy2025-highlights", "url": "https://www.jpmorganchase.com/content/dam/jpmc/jpmorgan-chase-and-co/investor-relations/documents/financial-highlights-2025.pdf"},
+  {"id": "q3-2026-suplemento", "url": "https://www.sec.gov/Archives/edgar/data/0000019617/000162828026065582/a3q26erfex992supplement.htm"}
+ ],
+ "ticker": "JPM",
+ "nombre": "جي بي مورغان",
+ "tema": "العائد على حقوق المساهمين",
+ "publicar": "2027-01-02",
+ "escenas": []
+}
