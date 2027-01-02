@@ -105,6 +105,7 @@ def _zigzag(modo):
 def s_esquema(i, e, t):
     f = base(i, e["kicker"], e["titulo"]); modo = e.get("modo", "sr")
     ax = f.add_axes([0.06, 0.25, 0.54, 0.52]); clean(ax); ax.set_xticks([]); ax.set_yticks([])
+    if modo in ("vela", "patrones"): return _esquema_velas(f, ax, e, t, modo)
     x, y = _zigzag(modo); n = max(2, int(len(x) * min(1, ease(t * 1.2)))); ax.set_xlim(-1, 58)
     ax.set_ylim(0, 100) if modo == "rollentausch_baja" else ax.set_ylim(15, 100)
     za = ease((t - 0.3) / 0.4); lab = lambda xx, yy, s, c, ha="right", a=za: ax.text(xx, yy, ar(s), color=c, fontsize=22, weight="bold", ha=ha, alpha=a)
@@ -127,6 +128,47 @@ def s_esquema(i, e, t):
         ax.annotate(ar("اختراق كاذب"), (37, 86), (46, 95), color=GOLD, fontsize=22, weight="bold", alpha=ease((t - 0.6) / 0.3),
                     arrowprops=dict(arrowstyle="->", color=GOLD, lw=2, alpha=ease((t - 0.6) / 0.3)))
     ax.plot(x[:n], y[:n], color=FG, lw=3.2)
+    T(f, 0.60, 0.215, "رسم توضيحي، وليس بيانات أسعار حقيقية", MUTED, 17, "bold")
+    for k, s in enumerate(e.get("notas", [])[:4]):
+        b = ease((t - 0.2 - k * 0.12) / 0.4); yy = 0.70 - k * 0.135
+        rect(f, 0.64, yy - 0.05, 0.30, 0.115, PANEL, b); rect(f, XR - 0.004, yy - 0.05, 0.004, 0.115, GOLD, b)
+        T(f, 0.925, yy + 0.008, s, FG, 22, "bold", va="center", alpha=b, ancho=34, linespacing=1.15)
+    return to_arr(f)
+
+
+def _vela(ax, x, o, h, l, c, a=1.0, w=0.9):
+    """Una vela dibujada a mano (esquemas de la lección de velas)."""
+    cc = TEAL if c >= o else NEG
+    ax.vlines(x, l, h, color=cc, lw=4, alpha=a); ax.bar(x, max(abs(c - o), 0.6), bottom=min(o, c), width=w, color=cc, alpha=a)
+
+
+def _esquema_velas(f, ax, e, t, modo):
+    """Esquemas de la lección de velas japonesas: anatomía de una vela (vela) o tres patrones (patrones). Dibujo, no datos."""
+    za = ease((t - 0.25) / 0.4); lab = lambda xx, yy, s, c=FG, ha="right", a=za, fs=21: ax.text(xx, yy, ar(s), color=c, fontsize=fs, weight="bold", ha=ha, va="center", alpha=a)
+    if modo == "vela":
+        ax.set_xlim(0, 10); ax.set_ylim(0, 100)
+        _vela(ax, 3, 35, 85, 15, 70, ease(t / 0.3), 1.4); _vela(ax, 7, 70, 88, 12, 30, ease((t - 0.15) / 0.3), 1.4)
+        lab(2.1, 70, "الإغلاق"); lab(2.1, 35, "الافتتاح"); lab(2.6, 85, "أعلى سعر"); lab(2.6, 15, "أدنى سعر")
+        lab(7.9, 70, "الافتتاح", ha="left"); lab(7.9, 30, "الإغلاق", ha="left"); lab(7.4, 88, "أعلى سعر", ha="left"); lab(7.4, 12, "أدنى سعر", ha="left")
+        b_ = ease((t - 0.5) / 0.3)
+        lab(3, 96, "شمعة صاعدة", TEAL, "center", b_, 24); lab(7, 97.5, "شمعة هابطة", NEG, "center", b_, 24)
+        ax.annotate(ar("الجسم"), (5.0, 52), (5.0, 52), color=GOLD, fontsize=22, weight="bold", ha="center", alpha=b_)
+        ax.annotate("", (3.75, 52), (4.45, 52), arrowprops=dict(arrowstyle="->", color=GOLD, lw=2, alpha=b_))
+        ax.annotate("", (6.25, 50), (5.55, 52), arrowprops=dict(arrowstyle="->", color=GOLD, lw=2, alpha=b_))
+        ax.text(5.0, 80, ar("الظل"), color=GOLD, fontsize=22, weight="bold", ha="center", va="center", alpha=b_)
+        ax.annotate("", (3.1, 80), (4.55, 80), arrowprops=dict(arrowstyle="->", color=GOLD, lw=2, alpha=b_))
+        ax.annotate("", (6.9, 80), (5.45, 80), arrowprops=dict(arrowstyle="->", color=GOLD, lw=2, alpha=b_))
+    else:
+        ax.set_xlim(0, 12); ax.set_ylim(0, 100)
+        a1, a2, a3 = (ease((t - 0.1 - k * 0.2) / 0.3) for k in range(3))
+        for k, (o_, h_, l_, c_) in enumerate([(70, 80, 60, 64), (64, 68, 50, 54), (54, 57, 42, 46)]): _vela(ax, 0.5 + k * 0.9, o_, h_, l_, c_, a1, 0.6)
+        _vela(ax, 3.2, 43, 45.5, 22, 45, a1, 0.6)
+        lab(2.0, 10, "مطرقة", GOLD, "center", a1, 24); lab(2.0, 3, "ظل سفلي طويل بعد هبوط", MUTED, "center", a1, 15)
+        _vela(ax, 5.3, 60, 63, 40, 44, a2, 0.6); _vela(ax, 6.3, 42, 66, 40, 64, a2, 0.6)
+        lab(5.8, 10, "ابتلاع شرائي", GOLD, "center", a2, 24); lab(5.8, 3, "جسم صاعد يغطي جسم الهابطة", MUTED, "center", a2, 15)
+        for k, (o_, h_, l_, c_) in enumerate([(40, 52, 36, 50), (50, 62, 48, 60)]): _vela(ax, 8.5 + k * 0.9, o_, h_, l_, c_, a3, 0.6)
+        ax.vlines(10.5, 52, 78, color=FG, lw=4, alpha=a3); ax.hlines(64, 10.2, 10.8, color=FG, lw=5, alpha=a3)
+        lab(9.9, 10, "دوجي", GOLD, "center", a3, 24); lab(9.9, 3, "الافتتاح ≈ الإغلاق: تردد", MUTED, "center", a3, 15)
     T(f, 0.60, 0.215, "رسم توضيحي، وليس بيانات أسعار حقيقية", MUTED, 17, "bold")
     for k, s in enumerate(e.get("notas", [])[:4]):
         b = ease((t - 0.2 - k * 0.12) / 0.4); yy = 0.70 - k * 0.135
@@ -201,6 +243,14 @@ def s_grafico(i, e, t):
             ax.plot([j], [yv], marker="o", ms=17, mfc="none", mec=FG, mew=2.6, alpha=a)
             if m.get("texto"): ax.text(j, yv + (ymax - ymin) * 0.09 * (1 if m.get("arriba", True) else -1), ar(m["texto"]), color=FG, fontsize=16, weight="bold",
                                        ha="center", va="center", alpha=a, bbox=dict(boxstyle="round,pad=0.2", fc=BG, ec="none", alpha=0.8 * a))
+            continue
+        if m.get("tipo") == "vela":  # patrón de velas: recuadro dorado alrededor de la vela (y de las n-1 anteriores) con su nombre
+            a = ease((t - 0.45 - k * 0.1) / 0.3); j0 = max(0, j - m.get("n", 1) + 1); pd_ = (ymax - ymin) * 0.03
+            yb, yt = lo[j0:j + 1].min() - pd_, hi[j0:j + 1].max() + pd_
+            ax.add_patch(plt.Rectangle((j0 - 0.6, yb), j - j0 + 1.2, yt - yb, fill=False, ec=GOLD, lw=2.6, alpha=a))
+            arr_ = m.get("arriba", False)
+            if m.get("texto"): ax.text((j0 + j) / 2, yt + (ymax - ymin) * 0.07 if arr_ else yb - (ymax - ymin) * 0.07, ar(m["texto"]), color=GOLD, fontsize=17,
+                                       weight="bold", ha="center", va="center", alpha=a, bbox=dict(boxstyle="round,pad=0.2", fc=BG, ec="none", alpha=0.85 * a))
             continue
         if m.get("tipo") == "cruce" and MED:  # cruce de medias: círculo sobre la primera media
             a = ease((t - 0.5 - k * 0.07) / 0.3); yv = MED[0]["y"][j]; off = (ymax - ymin) * 0.09 * (1 if m.get("arriba", True) else -1)
