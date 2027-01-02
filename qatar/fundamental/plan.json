@@ -69,7 +69,9 @@
    "tema": "العائد على حقوق المساهمين",
    "tema_es": "ROE (y ROA): rentabilidad sobre el patrimonio",
    "empresa": "مصرف قطر الإسلامي",
-   "simbolo": "QSE:QIBK"
+   "simbolo": "QSE:QIBK",
+   "base": "fundamental-07-qib",
+   "publicado": "2027-01-02"
   },
   {
    "n": 8,
