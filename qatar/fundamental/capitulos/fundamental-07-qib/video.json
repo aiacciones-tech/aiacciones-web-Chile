@@ -1,0 +1,15 @@
+{
+ "base": "fundamental-07-qib",
+ "capitulo_n": 7,
+ "simbolo": "QSE:QIBK",
+ "simbolos_extra": ["QSE:QNBK"],
+ "documentos": [
+  {"id": "gt-fy25", "url": "https://www.gulf-times.com/article/718566/business/qib-net-profit-grows-5-to-qr483bn-in-2025"},
+  {"id": "uk-fy25", "url": "https://www.qib-uk.com/en/mission-vision-and-values/news/news-listing/2026/01/14/qib-profit-grows-by-5-to-reach-qar-4835-million-in-2025"},
+  {"id": "zw-fy25", "url": "https://www.zawya.com/en/press-release/companies-news/qib-profit-grows-by-5-to-reach-qar-4-835mln-in-2025-of3prj51"},
+  {"id": "qna-9m26", "url": "https://qna.org.qa/en/News-Area/News/2026-10/14/qatar-islamic-bank-reports-2-rise-in-9-month-net-profit"},
+  {"id": "zw-9m26", "url": "https://zawya.com/en/press-release/companies-news/qib-profit-to-reach-qar-3525.2mln-for-the-nine-months-period-ended-30-september-2026-1657229"},
+  {"id": "qt-9m26", "url": "https://www.qatar-tribune.com/article/259233/business/qib-net-profit-rises-2-to-qr353-bn-in-nine-months"}
+ ],
+ "escenas": []
+}
