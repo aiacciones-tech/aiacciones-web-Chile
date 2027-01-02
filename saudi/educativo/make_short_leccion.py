@@ -95,6 +95,11 @@ def s_grafico(e, t):
             ax.plot([j], [LIN[m.get("linea", 0)]["y"][j]], marker="o", ms=22, mfc="none", mec=FG, mew=3, alpha=b); continue
         if m.get("tipo") == "cruce" and MED:
             ax.plot([j], [MED[0]["y"][j]], marker="o", ms=22, mfc="none", mec=FG, mew=3, alpha=b); continue
+        if m.get("tipo") == "vela":  # patrón de velas: recuadro dorado alrededor de la(s) vela(s)
+            j0 = max(0, j - m.get("n", 1) + 1); pd_ = (ymax - ymin) * 0.03
+            ax.add_patch(plt.Rectangle((j0 - 0.6, lo[j0:j + 1].min() - pd_), j - j0 + 1.2, hi[j0:j + 1].max() - lo[j0:j + 1].min() + 2 * pd_, fill=False, ec=GOLD, lw=3.2, alpha=b))
+            if m.get("texto_short"): ax.text((j0 + j) / 2, lo[j0:j + 1].min() - (ymax - ymin) * 0.1, ar(m["texto_short"]), color=GOLD, fontsize=26, weight="bold", ha="center", va="center", alpha=b)
+            continue
         arriba = m.get("tipo") == "techo"; off = (ymax - ymin) * (0.05 if arriba else -0.05)
         ax.plot([j], [(hi[j] if arriba else lo[j]) + off], marker="v" if arriba else "^", color=GOLD, ms=18, alpha=b)
     ax.set_yticks(ax.get_yticks()[1:-1]); tk_y = ax.get_yticks(); dy = 0 if all(abs(y - round(y)) < 1e-6 for y in tk_y) else (1 if all(abs(y * 10 - round(y * 10)) < 1e-6 for y in tk_y) else 2)

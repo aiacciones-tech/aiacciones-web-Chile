@@ -19,6 +19,8 @@ def _texto(c):
     """(texto listo para dibujar, fuente): si el crédito lleva árabe, se da forma y orden visual con Noto Naskh."""
     import re
     if re.search(r"[\u0600-\u06FF]", c) and os.path.exists(FUENTE_AR):
+        from PIL import features
+        if features.check("raqm"): return c, FUENTE_AR  # Pillow con raqm ya da forma y orden: dárselo hecho lo desordena
         import arabic_reshaper
         from bidi.algorithm import get_display
         return get_display(arabic_reshaper.reshape(c)), FUENTE_AR
