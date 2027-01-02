@@ -89,6 +89,10 @@ def _zigzag(modo):
         pts = [(0, 30), (8, 58), (14, 36), (22, 60), (28, 40), (36, 82), (42, 62), (48, 61), (56, 92)]
     elif modo == "trendkanal":   # Aufwärtstrend: höhere Hochs und höhere Tiefs
         pts = [(0, 23), (7, 47), (12, 32), (20, 57), (26, 43), (34, 67.5), (40, 54), (48, 78.5), (53, 64), (56, 71)]
+    elif modo == "sks":   # Schulter-Kopf-Schulter (Folge 8)
+        pts = [(0, 32), (8, 62), (14, 50), (24, 75), (31, 50), (40, 62), (46, 48), (50, 40), (56, 27)]
+    elif modo == "doppelboden":   # Doppelboden (Folge 8)
+        pts = [(0, 75), (10, 35), (20, 60), (30, 35), (40, 61), (47, 72), (56, 86)]
     else:  # fehlausbruch
         pts = [(0, 40), (8, 76), (15, 35), (24, 79), (30, 50), (37, 86), (41, 72), (48, 45), (56, 38)]
     x = np.arange(0, 57); y = np.interp(x, [p[0] for p in pts], [p[1] for p in pts])
@@ -151,6 +155,15 @@ def s_esquema(i, e, t):
         ax.plot([0, 57], [lo_(0) + 20.5, lo_(57) + 20.5], color=GOLD, lw=2.6, ls="--", alpha=b2)
         ax.fill_between([0, 57], [lo_(0), lo_(57)], [lo_(0) + 20.5, lo_(57) + 20.5], color=GOLD, alpha=0.08 * b2, lw=0)
         ax.text(57, lo_(57) + 26, "Parallele (Hochs): Trendkanal", color=GOLD, fontsize=20, weight="bold", ha="right", alpha=b2)
+    elif modo in ("sks", "doppelboden"):   # Nackenlinie, Namen der Hochs/Tiefs und rechnerisches Kursziel (Höhe der Formation)
+        sk = modo == "sks"; nk = 50 if sk else 60; zi = 25 if sk else 85; b2 = ease((t - 0.65) / 0.3)
+        ax.axhline(nk, color=GOLD, lw=3, alpha=za); ax.text(31 if sk else 20, nk + (-7 if sk else 3), "Nackenlinie", color=GOLD, fontsize=20, weight="bold", ha="center", alpha=za)
+        for (xx, yy, tx) in ([(8, 67, "linke Schulter"), (24, 80, "Kopf"), (40, 67, "rechte Schulter")] if sk else [(10, 28, "Tief 1"), (30, 28, "Tief 2")]):
+            ax.text(xx, yy, tx, color=FG, fontsize=19, weight="bold", ha="center", alpha=za)
+        ax.axhline(zi, color=NEG if sk else TEAL, lw=2.4, ls="--", alpha=b2)
+        ax.text(24, zi + (-6 if sk else 3), "rechnerisches Kursziel", color=NEG if sk else TEAL, fontsize=19, weight="bold", ha="center", alpha=b2)
+        xh = 24 if sk else 20; ax.annotate("", (xh, nk), (xh, 75 if sk else 35), arrowprops=dict(arrowstyle="<->", color=MUTED, lw=2, alpha=b2))
+        ax.annotate("", (52, zi), (52, nk), arrowprops=dict(arrowstyle="<->", color=MUTED, lw=2, alpha=b2))
     else:
         ax.axhspan(76, 81, color=NEG, alpha=0.25 * za)
         ax.text(1, 84, "Widerstand", color=NEG, fontsize=20, weight="bold", alpha=za)

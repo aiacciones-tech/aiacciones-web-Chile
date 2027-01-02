@@ -1,5 +1,5 @@
 {
- "base": "charttechnik-08",
+ "base": "charttechnik-08-aapl",
  "folge": 8,
  "simbolo": "NASDAQ:AAPL",
  "simbolos_extra": [
@@ -32,5 +32,319 @@
  "tema": "Chartformationen",
  "ultima_vela": "2026-12-31",
  "voz": {},
- "escenas": []
+ "escenas": [
+  {
+   "id": "einstieg",
+   "tipo": "portada",
+   "capitulo": "Einstieg",
+   "sub": "Schulter-Kopf-Schulter, Doppelboden und Doppeltop am echten Chart",
+   "voz": "Willkommen bei Wall Street auf Deutsch und zur achten Folge von Charttechnik einfach erklärt. In der letzten Folge ging es um einzelne Kerzen. Heute geht es um Muster aus vielen Kerzen: Chartformationen. Wir zeigen die Schulter-Kopf-Schulter-Formation, den Doppelboden und das Doppeltop, und zwar alle drei am Chart von Apple. Und wir prüfen, wie oft solche Formationen wirklich aufgehen. Wie immer gilt: Das ist Bildung, keine Anlageberatung. Die Aktie dient nur als Beispiel."
+  },
+  {
+   "id": "sks_schema",
+   "tipo": "esquema",
+   "modo": "sks",
+   "capitulo": "Schulter-Kopf-Schulter",
+   "kicker": "Die Formation",
+   "titulo": "Schulter, Kopf, Schulter",
+   "notas": [
+    "Drei Hochs, das mittlere am höchsten",
+    "Die Tiefs dazwischen: Nackenlinie",
+    "Vollendet erst unter der Nackenlinie",
+    "Kursziel: Höhe des Kopfes nach unten"
+   ],
+   "voz": "Die bekannteste Formation heißt Schulter-Kopf-Schulter. Sie besteht aus drei Hochs: einem linken Hoch, der Schulter, dann einem höheren Hoch, dem Kopf, und wieder einem niedrigeren Hoch, der rechten Schulter. Die Tiefs dazwischen verbindet man zur Nackenlinie. Die Formation gilt als mögliches Zeichen, dass ein Aufwärtstrend endet. Vollendet ist sie aber erst, wenn der Kurs unter der Nackenlinie schließt. Dann rechnen Techniker ein Kursziel aus: den Abstand vom Kopf zur Nackenlinie, nach unten abgetragen. Dieses Ziel ist eine reine Rechengröße, keine Prognose."
+  },
+  {
+   "id": "sks_apple",
+   "tipo": "grafico",
+   "capitulo": "Das Beispiel Apple",
+   "kicker": "Apple, Oktober 2025 bis Januar 2026",
+   "titulo": "Schulter-Kopf-Schulter bei Apple",
+   "desde": "2025-10-06",
+   "hasta": "2026-01-30",
+   "ultimo": false,
+   "volumen": false,
+   "animar_velas": true,
+   "lineas": [
+    {
+     "de": [
+      "2025-11-18",
+      265.32
+     ],
+     "a": [
+      "2025-11-19",
+      265.32
+     ],
+     "hasta": "2026-01-30",
+     "color": "gold",
+     "texto": "Nackenlinie",
+     "texto_dy": 0.04
+    },
+    {
+     "de": [
+      "2026-01-06",
+      243.65
+     ],
+     "a": [
+      "2026-01-07",
+      243.65
+     ],
+     "hasta": "2026-01-30",
+     "color": "neg",
+     "texto": "Kursziel (berechnet)",
+     "texto_dy": -0.05,
+     "texto_en": "2026-01-09"
+    }
+   ],
+   "marcas": [
+    {
+     "fecha": "2025-10-31",
+     "tipo": "techo",
+     "texto": "linke Schulter"
+    },
+    {
+     "fecha": "2025-12-03",
+     "tipo": "techo",
+     "texto": "Kopf"
+    },
+    {
+     "fecha": "2026-01-02",
+     "tipo": "techo",
+     "texto": "rechte Schulter"
+    },
+    {
+     "fecha": "2026-01-20",
+     "tipo": "suelo",
+     "texto": "243,42"
+    }
+   ],
+   "nota": "Linien eingezeichnet",
+   "voz": "Ein Lehrbuchbeispiel lieferte Apple zur Jahreswende 2025 auf 2026. Am 31. Oktober 2025 erreichte die Aktie ein Hoch von 277,32 Dollar, die linke Schulter. Am 3. Dezember folgte mit 288,62 Dollar das höchste Hoch, der Kopf. Am 2. Januar 2026 kam die rechte Schulter bei 277,84 Dollar, fast auf der Höhe der linken. Die Tiefs dazwischen, am 18. November bei 265,32 und am 18. Dezember bei 266,95 Dollar, bilden die Nackenlinie. Am 6. Januar schloss Apple mit 262,36 Dollar darunter. Das rechnerische Kursziel: Der Abstand vom Kopf zur Nackenlinie, knapp 22 Dollar, nach unten abgetragen, ergibt rund 243,65 Dollar. Am 20. Januar fiel Apple im Tagesverlauf bis auf 243,42 Dollar. Das Ziel wurde also fast genau erreicht."
+  },
+  {
+   "id": "db_schema",
+   "tipo": "esquema",
+   "modo": "doppelboden",
+   "capitulo": "Doppelboden",
+   "kicker": "Die Formation",
+   "titulo": "Zwei Tiefs auf gleicher Höhe",
+   "notas": [
+    "Zwei Tiefs etwa gleich hoch",
+    "Zwischenhoch: Nackenlinie",
+    "Vollendet erst über der Nackenlinie",
+    "Kursziel: Höhe der Formation nach oben"
+   ],
+   "voz": "Das Gegenstück ist der Doppelboden. Der Kurs fällt auf ein Tief, erholt sich, fällt noch einmal auf etwa dieselbe Höhe und steigt dann wieder. Im Chart sieht das aus wie ein W. Das Zwischenhoch bildet die Nackenlinie. Vollendet ist der Doppelboden, wenn der Kurs über dieser Linie schließt. Das rechnerische Kursziel ergibt sich wie zuvor: Man nimmt die Höhe der Formation, also den Abstand zwischen den Tiefs und der Nackenlinie, und trägt sie nach oben ab."
+  },
+  {
+   "id": "db_apple",
+   "tipo": "grafico",
+   "capitulo": "Doppelboden bei Apple",
+   "kicker": "Apple, Januar bis Juli 2026",
+   "titulo": "Aus dem Kursziel wird ein Doppelboden",
+   "desde": "2026-01-05",
+   "hasta": "2026-07-24",
+   "ultimo": false,
+   "volumen": false,
+   "animar_velas": true,
+   "lineas": [
+    {
+     "de": [
+      "2026-02-06",
+      280.91
+     ],
+     "a": [
+      "2026-02-09",
+      280.91
+     ],
+     "hasta": "2026-07-24",
+     "color": "gold",
+     "texto": "Nackenlinie",
+     "texto_dy": 0.05,
+     "texto_en": "2026-03-10"
+    },
+    {
+     "de": [
+      "2026-05-05",
+      318.39
+     ],
+     "a": [
+      "2026-05-06",
+      318.39
+     ],
+     "hasta": "2026-07-24",
+     "color": "teal",
+     "texto": "Kursziel (berechnet)",
+     "texto_dy": 0.05,
+     "texto_en": "2026-05-22"
+    }
+   ],
+   "marcas": [
+    {
+     "fecha": "2026-01-20",
+     "tipo": "suelo",
+     "texto": "Tief 1"
+    },
+    {
+     "fecha": "2026-03-30",
+     "tipo": "suelo",
+     "texto": "Tief 2"
+    },
+    {
+     "fecha": "2026-07-13",
+     "tipo": "techo",
+     "texto": "323,45"
+    }
+   ],
+   "velas_marcas": [
+    {
+     "fecha": "2026-05-05",
+     "texto": "5. Mai",
+     "pos": "abajo"
+    }
+   ],
+   "nota": "Linien eingezeichnet",
+   "voz": "Und jetzt wird es spannend: Genau dieses Kursziel wurde zum Anfang der nächsten Formation. Nach dem Tief vom 20. Januar bei 243,42 Dollar erholte sich Apple bis zum 6. Februar auf 280,91 Dollar. Dann fiel die Aktie erneut und erreichte am 30. März mit 245,51 Dollar fast dasselbe Tief. Zwei Tiefs auf gleicher Höhe: ein Doppelboden. Die Nackenlinie liegt beim Zwischenhoch von 280,91 Dollar. Am 5. Mai schloss Apple mit 284,18 Dollar darüber. Das rechnerische Kursziel, die Höhe der Formation von gut 37 Dollar nach oben abgetragen, lag bei 318,39 Dollar. Am 13. Juli erreichte Apple im Tagesverlauf 323,45 Dollar. Zwischen Ausbruch und Ziel lagen allerdings mehr als zwei Monate."
+  },
+  {
+   "id": "statistik",
+   "tipo": "puntos",
+   "capitulo": "Wie oft geht es auf?",
+   "kicker": "Unsere Auszählung (berechnet)",
+   "titulo": "Wie oft ging Schulter-Kopf-Schulter auf?",
+   "puntos": [
+    [
+     "Gefunden",
+     "29 Formationen in 23 großen US-Aktien seit Frühjahr 2024"
+    ],
+    [
+     "Vollendet",
+     "Nur 15 schlossen unter der Nackenlinie"
+    ],
+    [
+     "Kursziel erreicht",
+     "5 von 13 innerhalb von 60 Handelstagen"
+    ],
+    [
+     "Grundlage",
+     "Tageskerzen, eigene feste Regeln, berechnet"
+    ]
+   ],
+   "voz": "Nicht jede Formation geht so schön auf. Wir haben die Tageskerzen von 23 großen US-Aktien seit dem Frühjahr 2024 nach Schulter-Kopf-Schulter-Formationen durchsucht, mit eigenen, festen Regeln. Gefunden haben wir 29. Nur 15 davon wurden vollendet, der Kurs schloss also unter der Nackenlinie. Bei den anderen 14 drehte er vorher wieder nach oben. Und von den 13 vollendeten Formationen, die mindestens drei Monate zurückliegen, erreichten nur 5 ihr rechnerisches Kursziel innerhalb von 60 Handelstagen. Das ist eine kleine Stichprobe, andere Regeln ergäben andere Zahlen. Aber sie zeigt: Eine Formation ist erst nach dem Bruch der Nackenlinie vollendet, und das Kursziel ist eine Rechengröße, keine Prognose."
+  },
+  {
+   "id": "heute",
+   "tipo": "grafico",
+   "capitulo": "Apple heute",
+   "kicker": "Apple, September bis Dezember 2026",
+   "titulo": "Ein kleines Doppeltop im November",
+   "desde": "2026-09-01",
+   "hasta": "2026-12-31",
+   "ultimo": true,
+   "volumen": false,
+   "lineas": [
+    {
+     "de": [
+      "2026-11-20",
+      340.56
+     ],
+     "a": [
+      "2026-11-23",
+      340.56
+     ],
+     "hasta": "2026-12-31",
+     "color": "gold",
+     "texto": "Nackenlinie",
+     "texto_dy": -0.06,
+     "texto_en": "2026-12-03"
+    }
+   ],
+   "marcas": [
+    {
+     "fecha": "2026-11-13",
+     "tipo": "techo",
+     "texto": "13. Nov"
+    },
+    {
+     "fecha": "2026-11-27",
+     "tipo": "techo",
+     "texto": "27. Nov"
+    },
+    {
+     "fecha": "2026-12-16",
+     "tipo": "suelo",
+     "texto": "323,20"
+    }
+   ],
+   "nota": "Linien eingezeichnet",
+   "voz": "Und Apple heute? Im November entstand eine kleinere Formation. Am 13. November erreichte die Aktie 360,83 Dollar, am 27. November mit 359,50 Dollar fast dasselbe Hoch. Dazwischen lag das Tief vom 20. November bei 340,56 Dollar. Zwei gleich hohe Hochs: das Gegenstück zum Doppelboden, ein Doppeltop. Am 11. Dezember schloss Apple mit 338,65 Dollar unter dieser Nackenlinie. Das rechnerische Kursziel lag bei gut 320 Dollar. Bis zum 16. Dezember fiel die Aktie auf 323,20 Dollar, danach erholte sie sich und stieg zeitweise wieder über die Nackenlinie. Am 31. Dezember schloss Apple bei 337,33 Dollar, knapp darunter. Sollte der Kurs klar über die Hochs vom November steigen, wäre die Formation hinfällig. Ein Rückgang unter das Tief vom 16. Dezember würde dagegen zeigen, dass die Verkäufer die Oberhand behalten."
+  },
+  {
+   "id": "regeln",
+   "tipo": "puntos",
+   "capitulo": "Regeln und Fehler",
+   "kicker": "Worauf Sie achten sollten",
+   "titulo": "Vier Regeln zu Chartformationen",
+   "puntos": [
+    [
+     "Erst vollendet zählt",
+     "Eine Formation gilt erst nach dem Bruch der Nackenlinie."
+    ],
+    [
+     "Das Ziel ist Rechnung",
+     "Die Höhe der Formation ist keine Prognose."
+    ],
+    [
+     "Zeit einplanen",
+     "Bis zum Ziel können Wochen oder Monate vergehen."
+    ],
+    [
+     "Mit Volumen prüfen",
+     "Ein Bruch mit hohem Volumen gilt als aussagekräftiger."
+    ]
+   ],
+   "voz": "Zum Schluss vier Regeln. Erstens: Eine Formation zählt erst, wenn sie vollendet ist, also nach dem Schluss jenseits der Nackenlinie. Vorher ist sie nur eine Möglichkeit. Zweitens: Das Kursziel ist eine Rechnung, keine Prognose. Drittens: Planen Sie Zeit ein. Bei Apple lagen zwischen Ausbruch und Ziel mehr als zwei Monate. Und viertens: Achten Sie auf das Volumen aus Folge vier. Ein Bruch der Nackenlinie mit hohem Volumen gilt als aussagekräftiger als einer mit wenig Umsatz."
+  },
+  {
+   "id": "fazit",
+   "tipo": "fin",
+   "capitulo": "Fazit",
+   "claves": [
+    "Schulter-Kopf-Schulter: drei Hochs, das mittlere am höchsten",
+    "Doppelboden und Doppeltop: zwei gleich hohe Tiefs oder Hochs",
+    "Vollendet erst nach dem Bruch der Nackenlinie",
+    "Das Kursziel ist eine Rechengröße, keine Prognose"
+   ],
+   "siguiente": "Kurslücken (Gaps)",
+   "voz": "Das war Folge acht von Charttechnik einfach erklärt. Wenn Ihnen die Folge geholfen hat, abonnieren Sie den Kanal, dann verpassen Sie die nächste nicht. In Folge neun geht es um Kurslücken, auf Englisch Gaps: was passiert, wenn eine Aktie deutlich höher oder tiefer eröffnet, als sie am Vortag geschlossen hat. Die Kursdaten stammen von TradingView, Linien und Auszählung sind von uns. Keine Anlageberatung. Bis zum nächsten Samstag."
+  }
+ ],
+ "info": {
+  "titulo": "Chartformationen einfach erklärt: Apple Aktie im Chart | Charttechnik für Anfänger (Folge 8)",
+  "resumen": "In dieser Folge lernen Sie die wichtigsten Chartformationen zu erkennen: Schulter-Kopf-Schulter, Doppelboden und Doppeltop, mit Nackenlinie und rechnerischem Kursziel. Wir erklären alle drei am echten Chart der Apple Aktie von Oktober 2025 bis Dezember 2026 und zählen nach, wie oft Schulter-Kopf-Schulter bei 23 großen US-Aktien seit 2024 wirklich aufging.",
+  "fuentes": "Kursdaten: TradingView (Tageskerzen von 23 großen US-Aktien, u. a. NASDAQ:AAPL, Stand Schlusskurs 31. Dezember 2026). Formationssuche, Auszählung, Kursziele und Prozentangaben: eigene Berechnung nach eigenen Regeln; Linien eingezeichnet.",
+  "hashtags": "#Charttechnik #Chartformationen #SchulterKopfSchulter #Doppelboden #Apple #AAPL #TechnischeAnalyse #Chartanalyse #Börsenwissen",
+  "x": "Chartformationen einfach erklärt, Folge 8 von Charttechnik für Anfänger: Schulter-Kopf-Schulter, Doppelboden und Doppeltop am echten Chart von Apple.",
+  "tags": [
+   "Chartformationen erklärt",
+   "Schulter-Kopf-Schulter",
+   "Doppelboden",
+   "Doppeltop",
+   "Nackenlinie",
+   "Chartmuster",
+   "Chartanalyse",
+   "Charttechnik für Anfänger",
+   "technische Analyse lernen",
+   "Apple Aktie",
+   "AAPL",
+   "Börse lernen"
+  ]
+ },
+ "miniatura": {
+  "etiqueta": "Charttechnik für Anfänger · Folge 8",
+  "titulo": "Chartformationen einfach erklärt",
+  "sub": "Am Chart der Apple Aktie",
+  "grafico": "sks_apple"
+ }
 }
