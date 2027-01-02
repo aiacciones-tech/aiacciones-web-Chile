@@ -108,26 +108,26 @@
  "telegram": 2,
  "buffer": {
   "Instagram": {
-   "posts": 7,
+   "posts": 14,
    "reactions": 0,
    "comments": 0,
-   "views": 4,
+   "views": 21,
    "shares": 0,
    "saves": 0,
-   "totalTimeWatched": 0.12,
-   "averageTimeWatched": 4.949999999999999,
-   "reach": 4
+   "totalTimeWatched": 0.51,
+   "averageTimeWatched": 14.61,
+   "reach": 20
   },
   "X": {
-   "posts": 7,
+   "posts": 14,
    "reactions": 0,
    "comments": 0,
    "reposts": 0,
-   "impressions": 51,
-   "clicks": 0
+   "impressions": 187,
+   "clicks": 2
   },
   "TikTok": {
-   "posts": 7,
+   "posts": 14,
    "reactions": 0,
    "comments": 0,
    "views": 0,
@@ -137,7 +137,7 @@
    "averageTimeWatched": 0
   },
   "LinkedIn": {
-   "posts": 7,
+   "posts": 14,
    "reactions": 0,
    "comments": 0,
    "impressions": 0,
@@ -145,10 +145,10 @@
    "shares": 0
   },
   "Threads": {
-   "posts": 8,
+   "posts": 15,
    "reactions": 0,
    "comments": 0,
-   "views": 14,
+   "views": 20,
    "quotes": 0,
    "reposts": 0,
    "shares": 0
