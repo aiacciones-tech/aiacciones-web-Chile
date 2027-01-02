@@ -88,7 +88,7 @@ f.patches.append(plt.Rectangle((0, 0.82), 1.0, 0.18, transform=f.transFigure, co
 f.text(0.96, 0.91, ar(th["etiqueta"]), color=FG, fontsize=32, weight="bold", va="center", ha="right")
 f.text(0.96, 0.69, ar(th["titulo"]), color=FG, fontsize=66 if len(th["titulo"]) <= 18 else 50, weight="bold", va="center", ha="right")
 f.text(0.96, 0.565, ar(th["sub"]), color=GOLD, fontsize=30, weight="bold", va="center", ha="right")
-ax = f.add_axes([0.04, 0.22, 0.92, 0.27] if (g.get("vol") or g.get("rsi")) else [0.04, 0.04, 0.92, 0.45]); clean(ax); ax.set_xticks([]); ax.set_yticks([])
+ax = f.add_axes([0.04, 0.22, 0.92, 0.27] if (g.get("vol") or g.get("rsi") or g.get("macd")) else [0.04, 0.04, 0.92, 0.45]); clean(ax); ax.set_xticks([]); ax.set_yticks([])
 o = np.array([v["o"] for v in V]); c = np.array([v["c"] for v in V]); h = np.array([v["h"] for v in V]); l = np.array([v["l"] for v in V]); xs = np.arange(len(V))
 cc = [TEAL if a >= b else NEG for a, b in zip(c, o)]
 ax.vlines(xs, l, h, color=cc, lw=1.6); ax.bar(xs, np.maximum(abs(c - o), (h.max() - l.min()) * 0.004), bottom=np.minimum(o, c), color=cc, width=0.7)
@@ -98,6 +98,10 @@ for z in g.get("zonas", []):
     ax.text(len(V) * 0.995, z["de"] if abajo else z["a"], ar(z["texto"]), color=col(z.get("color", "gold")), fontsize=26, weight="bold", ha="right", va="top" if abajo else "bottom")
 for m in MED: ax.plot(xs, m["y"], color=m["color"], lw=3.5, ls=m.get("ls", "-"))
 ax.set_xlim(-1, len(V)); ax.set_ylim(ylo, yhi)
+if g.get("macd"):  # MACD lesson: histogram, MACD and signal lines under the candles
+    av = f.add_axes([0.04, 0.03, 0.92, 0.17]); clean(av); av.set_xticks([])
+    panel_macd(av, VEL, V, dict(g["macd"], marcas=[]), len(V), lambda z: "", GOLD, FG, BG, TEAL, NEG, BLUE, MUTED, fs=20)
+    av.set_xlim(-1, len(V))
 if g.get("rsi"):  # RSI lesson: RSI line with its 70/30 bands under the candles
     av = f.add_axes([0.04, 0.03, 0.92, 0.17]); clean(av); av.set_xticks([])
     panel_rsi(av, VEL, V, {"n": g["rsi"].get("n", 14), "marcas": [dict(m, texto=m.get("texto_short", m.get("texto"))) for m in g["rsi"].get("marcas", []) if m.get("miniatura")]},

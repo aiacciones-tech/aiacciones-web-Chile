@@ -230,3 +230,45 @@ def panel_rsi(av, velas, V, cfg, rev, ar, gold, fg, bg, teal, neg, muted, fs=16,
                     bbox=dict(boxstyle="round,pad=0.2", fc=bg, ec="none", alpha=0.8 * alpha))
     av.set_ylim(0, 100); av.set_xlim(-1, n + 1); av.set_yticks([30, 50, 70]); av.tick_params(labelsize=fs - 2, colors=muted)
     return y
+
+
+def ema(x, n):
+    k = 2 / (n + 1); o = [x[0]]
+    for v in x[1:]: o.append(o[-1] + k * (v - o[-1]))
+    return o
+
+
+def macd(cierres, rapida=12, lenta=26, senal=9):
+    """MACD line (EMA fast − EMA slow), signal line (EMA of the MACD) and histogram (MACD − signal)."""
+    m = [a - b for a, b in zip(ema(cierres, rapida), ema(cierres, lenta))]; s = ema(m, senal)
+    return m, s, [a - b for a, b in zip(m, s)]
+
+
+def panel_macd(av, velas, V, cfg, rev, ar, gold, fg, bg, teal, neg, blue, muted, fs=16, x_lab=None, alpha=1.0):
+    """MACD panel of the MACD lesson (lesson 6…) under the candles V (a contiguous slice of velas; computed on all of velas).
+    cfg = {"rapida": 12, "lenta": 26, "senal": 9, "marcas": [{"fecha": "YYYY-MM-DD", "texto": …}]}: histogram bars, MACD line (blue),
+    signal line (gold), zero line, circles on the MACD line with their text."""
+    import datetime as _dt
+    i0 = next(k for k, v in enumerate(velas) if v["t"] == V[0]["t"]); n = len(V); xs = np.arange(n)
+    m, s, h = (np.array(a[i0:i0 + n], float) for a in macd([v["c"] for v in velas], cfg.get("rapida", 12), cfg.get("lenta", 26), cfg.get("senal", 9)))
+    lim = max(np.abs(m).max(), np.abs(s).max(), np.abs(h).max()) * 1.35
+    av.bar(xs[:rev], h[:rev], color=[teal if q >= 0 else neg for q in h[:rev]], width=0.75, alpha=0.55 * alpha)
+    av.axhline(0, color=muted, lw=1.0, ls="--", alpha=0.8 * alpha)
+    av.plot(xs[:rev], m[:rev], color=blue, lw=2.4, alpha=alpha); av.plot(xs[:rev], s[:rev], color=gold, lw=2.2, alpha=alpha)
+    xl = n * 0.99 if x_lab is None else x_lab
+    bb = dict(boxstyle="round,pad=0.15", fc=bg, ec="none", alpha=0.85 * alpha)  # legend stays readable over the lines
+    if ar("خط الماكد"):  # the thumbnail passes ar=lambda: "" to hide the legend
+      av.text(xl, lim * 0.72, ar("خط الماكد") + "  ━━", color=blue, fontsize=fs, weight="bold", ha="right", va="center", alpha=alpha, bbox=bb, zorder=6)
+      av.text(xl, lim * 0.40, ar("خط الإشارة") + "  ━━", color=gold, fontsize=fs, weight="bold", ha="right", va="center", alpha=alpha, bbox=bb, zorder=6)
+      av.text(xl, -lim * 0.55, ar("الأعمدة = الفرق بينهما"), color=muted, fontsize=fs - 1, weight="bold", ha="right", va="center", alpha=alpha, bbox=bb, zorder=6)
+    idx = {_dt.datetime.fromtimestamp(v["t"], _dt.timezone.utc).date().isoformat(): j for j, v in enumerate(V)}
+    for q in cfg.get("marcas", []):
+        j = idx.get(q["fecha"])
+        if j is None or j >= rev: continue
+        av.plot([j], [m[j]], marker="o", ms=fs * 0.95, mfc="none", mec=fg, mew=2.4, alpha=alpha)
+        if q.get("texto"):
+            arriba = q.get("arriba", m[j] < 0); dy = lim * 0.42 * (1 if arriba else -1)
+            av.text(j, max(min(m[j] + dy, lim * 0.9), -lim * 0.9), ar(q["texto"]), color=fg, fontsize=fs, weight="bold", ha="center", va="center", alpha=alpha,
+                    bbox=dict(boxstyle="round,pad=0.2", fc=bg, ec="none", alpha=0.8 * alpha), zorder=7)
+    av.set_ylim(-lim, lim); av.set_xlim(-1, n + 1); av.set_yticks([])
+    return m, s, h
