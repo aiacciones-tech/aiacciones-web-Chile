@@ -1,13 +1,13 @@
 {
- "fecha": "2027-01-01",
+ "fecha": "2027-01-02",
  "youtube": {
   "suscriptores": 10,
-  "vistas": 5748,
+  "vistas": 5754,
   "videos": {
-   "fic8eAnMFKY": 0,
+   "fic8eAnMFKY": 2,
    "1izdBl35IiQ": 17,
    "1o14FKg2OVI": 0,
-   "4GmDRPJzJCk": 69,
+   "4GmDRPJzJCk": 55,
    "EPQI6YpPcZo": 2,
    "mYpURUd8x2M": 33,
    "z3xHQYjEo0U": 280,
@@ -111,12 +111,12 @@
    "posts": 7,
    "reactions": 0,
    "comments": 0,
-   "views": 3,
+   "views": 4,
    "shares": 0,
    "saves": 0,
-   "totalTimeWatched": 0.1,
-   "averageTimeWatched": 3.79,
-   "reach": 3
+   "totalTimeWatched": 0.12,
+   "averageTimeWatched": 4.949999999999999,
+   "reach": 4
   },
   "X": {
    "posts": 7,
