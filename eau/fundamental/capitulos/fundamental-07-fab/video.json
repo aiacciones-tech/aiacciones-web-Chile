@@ -1,0 +1,12 @@
+{
+ "base": "fundamental-07-fab",
+ "capitulo_n": 7,
+ "simbolo": "ADX:FAB",
+ "simbolos_extra": ["DFM:EMIRATESNBD", "ADX:ADCB"],
+ "documentos": [
+  {"id": "fs-2025", "url": "https://apigateway.adx.ae/adx/cdn/1.0/content/download/4673039"},
+  {"id": "pr-9m26", "url": "https://www.bankfab.com/en-ae/about-fab/group/in-the-media/fab-9m-2026-financial-results"},
+  {"id": "fs-q1-26", "url": "https://apigateway.adx.ae/adx/cdn/1.0/content/download/4842144"}
+ ],
+ "escenas": []
+}
