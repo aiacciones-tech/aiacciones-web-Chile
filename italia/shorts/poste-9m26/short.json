@@ -1,0 +1,102 @@
+{
+  "empresa": "Poste Italiane",
+  "periodo": "9 mesi 2026",
+  "foto": "PST",
+  "out": "short.mp4",
+  "voz": "it-IT-DiegoNeural",
+  "rate": "+5%",
+  "fuente": "Fonte: risultati 9 mesi 2026 di Poste Italiane (12 nov 2026),\nvia Teleborsa e FinanzaOnline. Cifre in euro, rettificate.",
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "kicker": "Piazza Affari · FTSE MIB · PST",
+      "big": "10,2 mld",
+      "big_fs": 160,
+      "color": "verde",
+      "big_label": "di euro: ricavi in 9 mesi (+5%)",
+      "titulo": "Poste Italiane:\nricavi record",
+      "pregunta": "E ora c'è anche TIM",
+      "voz": "Dieci virgola due miliardi di ricavi in nove mesi: record per Poste Italiane, che ora controlla anche TIM."
+    },
+    {
+      "tipo": "cifra",
+      "n": 1,
+      "label": "Utile netto rettificato",
+      "big": "1,8 mld €",
+      "delta": "+4% vs. 9 mesi 2025",
+      "color": "verde",
+      "nota": "Solo nel 3° trimestre: 629 mln € (+4%).",
+      "voz": "Uno. L'utile netto rettificato arriva a uno virgola otto miliardi, più quattro per cento."
+    },
+    {
+      "tipo": "cifra",
+      "n": 2,
+      "label": "Acconto sul dividendo",
+      "big": "0,43 €",
+      "delta": "per azione, +7,5%",
+      "color": "verde",
+      "nota": "Pagato il 25 novembre. Totale 686 mln € (+32%).",
+      "voz": "Due. L'acconto sul dividendo sale a quarantatré centesimi per azione, più sette e mezzo per cento."
+    },
+    {
+      "tipo": "cifra",
+      "n": 3,
+      "label": "Utile netto atteso nel 2026",
+      "big": "2,3 mld €",
+      "delta": "senza il contributo di TIM",
+      "color": "azzurro",
+      "nota": "Sinergie attese con TIM: almeno 0,7 mld €.",
+      "voz": "Tre. Per il duemilaventisei Poste conferma due virgola tre miliardi di utile, senza contare TIM."
+    },
+    {
+      "tipo": "fin",
+      "nombre": "Poste · 9 mesi 2026",
+      "titular": "Ricavi record, dividendo su\ne la sfida TIM.",
+      "cta": "Iscriviti: altre azioni del FTSE MIB",
+      "voz": "Sono Luca, presentatore con IA di AI Azioni Italia. Sono dati, non una raccomandazione. Iscriviti per la prossima azione."
+    }
+  ],
+  "youtube": {
+    "privacy": "public",
+    "title": "Poste Italiane: ricavi record di 10,2 miliardi in 9 mesi, in 3 cifre #Shorts",
+    "description": "Poste Italiane (PST) nei primi nove mesi del 2026, in 3 cifre (dati rettificati):\n• Ricavi: 10,2 miliardi di euro, +5%, record.\n• Utile netto: 1,8 miliardi (+4%); nel terzo trimestre 629 milioni (+4%).\n• Acconto sul dividendo: 0,43 euro per azione (+7,5%), pagato il 25 novembre 2026; in totale 686 milioni (+32%, per le nuove azioni emesse nell'offerta su TIM).\n• Previsione 2026 confermata: utile netto di 2,3 miliardi, senza il contributo di TIM.\nTIM è entrata nel gruppo dopo l'offerta; sinergie attese di almeno 0,7 miliardi.\n\nFonti: comunicato sui risultati dei primi nove mesi 2026 di Poste Italiane (12 novembre 2026), via Teleborsa e FinanzaOnline.\n\nFoto: veicolo elettrico di Poste Italiane. «Poste Italiane Ducati Free Duck X6L47Y 05.JPG», Piergiuliano Chesi, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Poste_Italiane_Ducati_Free_Duck_X6L47Y_05.JPG (ritagliata e scurita).\n\nStrumenti e pubblicità: https://aiacciones.es/italia/?utm_source=youtube&utm_medium=descripcion&utm_campaign=herramientas\nPubblicità: la pagina contiene link di affiliazione. Se sottoscrivi un piano a pagamento o apri un conto, possiamo ricevere una commissione. Sono dati, non una raccomandazione.\n\nPresenta Luca, il presentatore virtuale di AI Azioni Italia: è un'intelligenza artificiale, la sua voce è sintetica e i dati sono verificati su almeno due fonti.\n\nContenuto a scopo informativo ed educativo. Non costituisce consulenza finanziaria né sollecitazione all'investimento. Sono dati, non una raccomandazione. AI Azioni Italia non ha posizioni nelle società analizzate. Investire comporta rischi.\n\n#PosteItaliane #PiazzaAffari #FTSEMIB #BorsaItaliana #Shorts",
+    "tags": [
+      "Poste Italiane",
+      "PST",
+      "Poste Italiane risultati",
+      "Poste dividendo",
+      "TIM",
+      "Piazza Affari",
+      "FTSE MIB",
+      "Borsa Italiana",
+      "azioni italiane",
+      "AI Azioni Italia"
+    ]
+  },
+  "redes": {
+    "facebook": "Poste Italiane: ricavi record di 10,2 miliardi nei primi nove mesi 2026 (+5%) 📮\n\n• Utile netto rettificato: 1,8 mld € (+4%)\n• Acconto sul dividendo: 0,43 € per azione (+7,5%)\n• Utile 2026 atteso: 2,3 mld €, senza TIM\n\nAltre azioni di Piazza Affari su YouTube 👉 https://www.youtube.com/@aiazioniitalia\n\nPresenta Luca, presentatore virtuale con IA (voce sintetica). Sono dati, non una raccomandazione.\nFoto: Piergiuliano Chesi, CC BY 3.0 (Wikimedia Commons).\n\n#PosteItaliane #PiazzaAffari #FTSEMIB #BorsaItaliana",
+    "instagram": "Poste Italiane: ricavi record di 10,2 miliardi nei primi nove mesi 2026 (+5%) 📮\n\n• Utile netto rettificato: 1,8 mld € (+4%)\n• Acconto sul dividendo: 0,43 € per azione (+7,5%)\n• Utile 2026 atteso: 2,3 mld €, senza TIM\n\nAltre azioni di Piazza Affari su YouTube: @aiazioniitalia (link in bio)\n\nPresenta Luca, presentatore virtuale con IA (voce sintetica). Sono dati, non una raccomandazione.\nFoto: Piergiuliano Chesi, CC BY 3.0 (Wikimedia Commons).\n\n#PosteItaliane #PiazzaAffari #FTSEMIB #BorsaItaliana #Investimenti",
+    "threads": "Poste Italiane: ricavi record di 10,2 miliardi in nove mesi (+5%) 📮\n\n• Utile netto rettificato: 1,8 mld € (+4%)\n• Acconto sul dividendo: 0,43 € (+7,5%)\n\nAltre azioni di Piazza Affari su YouTube: @aiazioniitalia\n\nPresenta Luca, presentatore con IA (voce sintetica). Sono dati, non una raccomandazione. Foto: Piergiuliano Chesi, CC BY 3.0."
+  },
+  "verificacion": {
+    "fuentes": [
+      "https://www.teleborsa.it/DettaglioNews/1_2026-11-12_TLB/Poste-Italiane-9-mesi-da-record-e-conferma-della-guidance-Acconto-sul-dividendo-sale-a-043-euro.html",
+      "https://www.finanzaonline.com/?p=787661"
+    ],
+    "cifras": {
+      "ricavi 9M 10,2 mld +5%": "Teleborsa (+5,4%), FinanzaOnline (+5%)",
+      "utile netto adj 9M 1,8 mld +4%": "Teleborsa (1,84, +3,8%), FinanzaOnline",
+      "utile Q3 629 mln +4%": "Teleborsa, FinanzaOnline",
+      "acconto 0,43 € +7,5%, pagamento 25 nov": "Teleborsa, FinanzaOnline",
+      "esborso 686 mln +32%": "Teleborsa, FinanzaOnline",
+      "guidance utile 2026 2,3 mld stand-alone": "Teleborsa, FinanzaOnline",
+      "sinergie TIM almeno 0,7 mld": "Teleborsa, FinanzaOnline",
+      "TIM nel gruppo": "Teleborsa, FinanzaOnline"
+    },
+    "fuera": [
+      "quota TIM 86,95%: solo Teleborsa",
+      "stacco 23 nov: solo Teleborsa",
+      "EBIT 2,68 mld: cifre arrotondate diverse, non usato"
+    ]
+  }
+}

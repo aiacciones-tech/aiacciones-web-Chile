@@ -21,7 +21,7 @@ muchas semanas vacías.
 - Fuentes (dos por dato): Borsa Italiana (calendario dividendi / avvisi), comunicados de la empresa, Teleborsa, Il Sole 24 Ore, Milano Finanza,
   Soldionline, Borsa & Finanza. Lo no verificado va a `verificacion.fuera`.
 - `youtube.description`: como la del diario (fuentes, crédito de cada foto, frase de Luca IA, aviso legal) y, antes de la frase de Luca, el
-  bloque «Strumenti che usiamo» + «Link di affiliazione (pubblicità)» de `italia/CLAUDE.md` (obligatorio desde el 26-dic-2026).
+  bloque «Strumenti e pubblicità» + «Pubblicità: …» de `italia/CLAUDE.md` (obligatorio; texto vigente desde el 30-dic-2026; nunca mencionar AvaTrade).
 
 ## Pasos
 1. Carpeta `italia/shorts/dividendi-<lunes>/` (AAAA-MM-DD). Preview: `AUD=<scratch> python3 italia/shorts/make_dividendi_it.py <json> preview`.

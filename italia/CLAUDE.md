@@ -76,7 +76,8 @@ Strumenti e pubblicità: https://aiacciones.es/italia/?utm_source=youtube&utm_me
 Pubblicità: la pagina contiene link di affiliazione. Se sottoscrivi un piano a pagamento o apri un conto, possiamo ricevere una commissione. Sono dati, non una raccomandazione.
 ```
 
-En el vídeo, TradingView se menciona solo si el dato salió de ahí, y nunca como recomendación. Después, la frase de Luca (IA, voz sintética), «Contenuto a scopo informativo ed educativo. Non costituisce
+Bloque vigente desde el 30-dic-2026 (la landing lleva también un anuncio de AvaTrade). En el vídeo, TradingView se menciona solo si el dato
+salió de ahí, y nunca como recomendación. AvaTrade no se menciona nunca en los vídeos de análisis ni en sus descripciones (Daniel). Después, la frase de Luca (IA, voz sintética), «Contenuto a scopo informativo ed educativo. Non costituisce
 consulenza finanziaria né sollecitazione all'investimento» y «Sono dati, non una raccomandazione». Nunca «da comprare», «occasione»,
 «sottovalutata», precios objetivo propios ni recomendaciones (CONSOB / MiFID II / MAR).
 

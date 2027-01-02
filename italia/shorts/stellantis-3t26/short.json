@@ -1,0 +1,114 @@
+{
+  "empresa": "Stellantis",
+  "periodo": "Q3 2026",
+  "foto": "STLAM",
+  "out": "short.mp4",
+  "voz": "it-IT-DiegoNeural",
+  "rate": "+5%",
+  "fuente": "Fonte: risultati del 3° trimestre 2026 di Stellantis (28 ott 2026),\nvia comunicato, Automoto.it e Tom's Hardware. Cifre in euro.",
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "kicker": "Piazza Affari · FTSE MIB · STLAM",
+      "big": "-453 mln",
+      "big_fs": 145,
+      "color": "rojo",
+      "big_label": "di euro: perdita Q3 (era -4,5 mld)",
+      "titulo": "Stellantis: ancora\nin rosso, ma meno",
+      "pregunta": "Perdita ridotta del 90%",
+      "voz": "Perdita giù del novanta per cento, ma Stellantis resta in rosso: quattrocentocinquantatré milioni."
+    },
+    {
+      "tipo": "cifra",
+      "n": 1,
+      "label": "Ricavi del trimestre",
+      "big": "37,6 mld €",
+      "delta": "+1% vs. Q3 2025",
+      "color": "verde",
+      "nota": "Primi nove mesi: 119,2 mld € (+7%).",
+      "voz": "Uno. I ricavi salgono appena dell'uno per cento, a trentasette virgola sei miliardi."
+    },
+    {
+      "tipo": "kpis",
+      "n": 2,
+      "label": "Due: margine e consegne",
+      "items": [
+        [
+          "0,7%",
+          "margine operativo\nrettificato (era 0,2%)",
+          "azzurro"
+        ],
+        [
+          "-1%",
+          "consegne:\n1,3 mln di veicoli",
+          "rojo"
+        ]
+      ],
+      "voz": "Due. Margine operativo allo zero virgola sette per cento, consegne in calo dell'uno per cento."
+    },
+    {
+      "tipo": "cifra",
+      "n": 3,
+      "label": "Flusso di cassa industriale",
+      "big": "-4,0 mld €",
+      "delta": "era -4,3 mld un anno prima",
+      "color": "rojo",
+      "nota": "Positivo atteso nel 2027. Liquidità: 42,7 mld €.",
+      "voz": "Tre. Flusso di cassa industriale negativo per quattro miliardi; positivo atteso nel duemilaventisette."
+    },
+    {
+      "tipo": "fin",
+      "nombre": "Stellantis · Q3 2026",
+      "titular": "Perdita più piccola,\nma ricavi quasi fermi.",
+      "cta": "Iscriviti: altre azioni del FTSE MIB",
+      "voz": "Sono Luca, presentatore con IA di AI Azioni Italia. Sono dati, non una raccomandazione. Iscriviti per la prossima azione."
+    }
+  ],
+  "youtube": {
+    "privacy": "public",
+    "title": "Stellantis: perdita di 453 milioni, ridotta del 90%, in 3 cifre #Shorts",
+    "description": "Stellantis (STLAM) nel terzo trimestre 2026, in 3 cifre:\n• Perdita netta: 453 milioni di euro, contro 4,5 miliardi nel terzo trimestre 2025 (-90%).\n• Ricavi netti: 37,6 miliardi (+1%); nei primi nove mesi 119,2 miliardi (+7%).\n• Margine operativo rettificato: 0,7% (era 0,2%); consegne: 1,3 milioni di veicoli (-1%).\n• Flusso di cassa industriale: -4,0 miliardi (era -4,3); liquidità industriale disponibile 42,7 miliardi. Stellantis prevede un flusso di cassa industriale positivo nel 2027.\nPrevisione 2026 confermata: ricavi in crescita di una percentuale media a una cifra, margine operativo rettificato basso a una cifra.\n\nFonti: comunicato sui risultati del terzo trimestre 2026 di Stellantis (28 ottobre 2026), Automoto.it, Tom's Hardware Italia e Teleborsa (consegne).\n\nFoto: palazzina di Mirafiori, Torino. «Fábrica FIAT Mirafiori.JPG», Pablo García Roza, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:F%C3%A1brica_FIAT_Mirafiori.JPG (ritagliata e scurita).\n\nStrumenti e pubblicità: https://aiacciones.es/italia/?utm_source=youtube&utm_medium=descripcion&utm_campaign=herramientas\nPubblicità: la pagina contiene link di affiliazione. Se sottoscrivi un piano a pagamento o apri un conto, possiamo ricevere una commissione. Sono dati, non una raccomandazione.\n\nPresenta Luca, il presentatore virtuale di AI Azioni Italia: è un'intelligenza artificiale, la sua voce è sintetica e i dati sono verificati su almeno due fonti.\n\nContenuto a scopo informativo ed educativo. Non costituisce consulenza finanziaria né sollecitazione all'investimento. Sono dati, non una raccomandazione. AI Azioni Italia non ha posizioni nelle società analizzate. Investire comporta rischi.\n\n#Stellantis #PiazzaAffari #FTSEMIB #BorsaItaliana #Shorts",
+    "tags": [
+      "Stellantis",
+      "STLAM",
+      "Stellantis risultati",
+      "auto",
+      "automotive",
+      "Fiat",
+      "Piazza Affari",
+      "FTSE MIB",
+      "Borsa Italiana",
+      "azioni italiane",
+      "AI Azioni Italia"
+    ]
+  },
+  "redes": {
+    "facebook": "Stellantis: perdita netta di 453 milioni nel terzo trimestre 2026, ridotta del 90% 🚗\n\n• Ricavi: 37,6 mld € (+1%)\n• Margine operativo rettificato: 0,7%\n• Consegne: 1,3 mln di veicoli (-1%)\n• Flusso di cassa industriale: -4,0 mld €\n\nAltre azioni di Piazza Affari su YouTube 👉 https://www.youtube.com/@aiazioniitalia\n\nPresenta Luca, presentatore virtuale con IA (voce sintetica). Sono dati, non una raccomandazione.\nFoto: Pablo García Roza, CC BY-SA 3.0 (Wikimedia Commons).\n\n#Stellantis #PiazzaAffari #FTSEMIB #BorsaItaliana",
+    "instagram": "Stellantis: perdita netta di 453 milioni nel terzo trimestre 2026, ridotta del 90% 🚗\n\n• Ricavi: 37,6 mld € (+1%)\n• Margine operativo rettificato: 0,7%\n• Consegne: 1,3 mln di veicoli (-1%)\n• Flusso di cassa industriale: -4,0 mld €\n\nAltre azioni di Piazza Affari su YouTube: @aiazioniitalia (link in bio)\n\nPresenta Luca, presentatore virtuale con IA (voce sintetica). Sono dati, non una raccomandazione.\nFoto: Pablo García Roza, CC BY-SA 3.0 (Wikimedia Commons).\n\n#Stellantis #PiazzaAffari #FTSEMIB #BorsaItaliana #Investimenti",
+    "threads": "Stellantis: perdita netta di 453 milioni nel terzo trimestre, ridotta del 90% 🚗\n\n• Ricavi: 37,6 mld € (+1%)\n• Flusso di cassa industriale: -4,0 mld €\n\nAltre azioni di Piazza Affari su YouTube: @aiazioniitalia\n\nPresenta Luca, presentatore con IA (voce sintetica). Sono dati, non una raccomandazione. Foto: Pablo García Roza, CC BY-SA 3.0."
+  },
+  "verificacion": {
+    "fuentes": [
+      "https://www.stellantis.com/it/news/comunicati-stampa/2026/ottobre/risultati-finanziari-del-terzo-trimestre-2026",
+      "https://www.automoto.it/news/stellantis-i-conti-del-terzo-trimestre-2026-migliorano-ricavi-a-376-miliardi-ma-resta-la-perdita.html",
+      "https://www.tomshw.it/automotive/stellantis-taglia-le-perdite-del-90-rosso-a-453-milioni",
+      "https://www.teleborsa.it/News/2026/10/13/stellantis-nel-terzo-trimestre-consegne-in-calo-dell-1percent-a-1-3-milioni-di-veicoli-23.html"
+    ],
+    "cifras": {
+      "perdita netta 453 mln vs 4,5 mld, -90%": "comunicato, Automoto, Tom's",
+      "ricavi 37,6 mld +1%": "comunicato, Automoto, Tom's",
+      "ricavi 9M 119,2 mld +7%": "comunicato, Automoto",
+      "margine AOI 0,7% (0,2%)": "comunicato, Automoto, Tom's",
+      "consegne 1,3 mln -1%": "comunicato (1.286k, -1%), titolo Teleborsa (1,3 mln, -1%)",
+      "FCF industriale -4,0 mld (-4,3)": "comunicato, Tom's (Automoto ambiguo)",
+      "liquidità 42,7 mld": "comunicato, Tom's",
+      "FCF positivo nel 2027": "comunicato, Tom's",
+      "guidance 2026": "comunicato, Automoto, Tom's"
+    },
+    "fuera": [
+      "dazi ~1 mld nel 2026: solo Automoto",
+      "quota UE30 14,8%: solo Tom's",
+      "utile 9M 217 mln: non usato"
+    ]
+  }
+}

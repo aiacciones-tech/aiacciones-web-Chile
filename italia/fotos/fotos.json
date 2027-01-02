@@ -55,6 +55,24 @@
   "y": 0.3,
   "x": 0.65
  },
+ "PST": {
+  "archivo": "img/pst.jpg",
+  "titulo": "File:Poste Italiane Ducati Free Duck X6L47Y 05.JPG",
+  "autor": "Piergiuliano Chesi",
+  "licencia": "CC BY 3.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Poste_Italiane_Ducati_Free_Duck_X6L47Y_05.JPG",
+  "descripcion": "Veicolo elettrico di Poste Italiane",
+  "y": 0.45
+ },
+ "STLAM": {
+  "archivo": "img/stlam.jpg",
+  "titulo": "File:Fábrica FIAT Mirafiori.JPG",
+  "autor": "Pablo García Roza",
+  "licencia": "CC BY-SA 3.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:F%C3%A1brica_FIAT_Mirafiori.JPG",
+  "descripcion": "Palazzina di Mirafiori, Torino",
+  "y": 0.5
+ },
  "LDO": {
   "archivo": "img/ldo.jpg",
   "titulo": "File:G-CIJX AgustaWestland AW139 English Channel 2016.jpg",

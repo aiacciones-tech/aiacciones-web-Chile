@@ -21,8 +21,8 @@ Plantilla de formato: `italia/shorts/enel-9m26/short.json` (los guiones anterior
 - Colores: `verde` subida, `rojo` bajada, `azzurro` neutro.
 - `"foto"`: ticker de `italia/fotos/fotos.json`; si falta, búscala y bájala con `italia/pedir.sh` (ver `italia/CLAUDE.md`). Sin foto libre clara, sin foto.
 - `youtube`: `"privacy": "public"`, título con la cifra y `#Shorts`; descripción como la de Ferrari (cifras, fuentes, crédito de la foto, Luca IA,
-  aviso legal) y, antes de la frase de Luca, el bloque «Strumenti che usiamo» + «Link di affiliazione (pubblicità)» de `italia/CLAUDE.md`
-  (obligatorio desde el 26-dic-2026). TradingView en el vídeo solo si el dato salió de ahí, nunca como recomendación.
+  aviso legal) y, antes de la frase de Luca, el bloque «Strumenti e pubblicità» + «Pubblicità: …» de `italia/CLAUDE.md`
+  (obligatorio; texto vigente desde el 30-dic-2026; nunca mencionar AvaTrade). TradingView en el vídeo solo si el dato salió de ahí, nunca como recomendación.
 - `redes`: `facebook`, `instagram`, `threads` (máx. 500, sin `{youtube}`). LinkedIn usa el de Facebook.
 
 ## Publicar (sin depender de main)
