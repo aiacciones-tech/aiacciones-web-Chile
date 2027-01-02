@@ -105,5 +105,23 @@
   "4161": "2026-12-13",
   "6014": "2026-12-13"
  },
- "_nota": "Regla de Daniel 13-dic-2026: solo Wikimedia Commons con licencia libre; ver README.md. _sin_foto = buscadas sin foto válida (repetir a los 90 días)."
+ "_nota": "Regla de Daniel 13-dic-2026: solo Wikimedia Commons con licencia libre; ver README.md. _sin_foto = buscadas sin foto válida (repetir a los 90 días).",
+ "CAG": {
+  "archivo": "img/CAG.jpg",
+  "empresa": "كوناغرا براندز",
+  "titulo": "File:ConagraHQ.jpg",
+  "autor": "Tyrone from Omaha, NE",
+  "licencia": "CC BY 2.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:ConagraHQ.jpg",
+  "y": 0.5
+ },
+ "SNX": {
+  "archivo": "img/SNX.jpg",
+  "empresa": "تي دي سينكس",
+  "titulo": "File:SynnexMarkham2.jpg",
+  "autor": "Raysonho @ Open Grid Scheduler / Scalable Grid Engine",
+  "licencia": "CC0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:SynnexMarkham2.jpg",
+  "y": 0.5
+ }
 }
