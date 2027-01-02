@@ -1,0 +1,191 @@
+{
+ "base": "earnings-week-2027-01-03",
+ "semana": "3 – 8 يناير 2027",
+ "publicar": "2027-01-02",
+ "datos_al": "2027-01-02",
+ "escenas": [
+  {
+   "id": "gancho",
+   "tipo": "gancho",
+   "estrella": "كونستليشن براندز",
+   "otras": "وأربع شركات أمريكية أخرى",
+   "lista": [
+    "آر بي إم",
+    "كوناغرا",
+    "كونستليشن براندز",
+    "جيفريز",
+    "تي دي سينكس"
+   ],
+   "voz": "هذا الأسبوع: كونستليشن براندز، وأربع شركات أخرى."
+  },
+  {
+   "id": "tasi",
+   "tipo": "tasi",
+   "lineas": [
+    "لا نتائج مرتقبة هذا الأسبوع لكبرى الشركات التي نتابعها في تاسي",
+    "موسم النتائج السنوية يبدأ قريبًا",
+    "المهلة النظامية للنتائج السنوية 2026: حتى 31 مارس 2027"
+   ],
+   "voz": "في تداول، لا نتائج مرتقبة لكبرى الشركات."
+  },
+  {
+   "id": "rpm",
+   "tipo": "empresa",
+   "nombre": "آر بي إم",
+   "latino": "RPM International",
+   "ticker": "RPM",
+   "dia": "الثلاثاء 5 يناير",
+   "hora": "قبل افتتاح السوق الأمريكية",
+   "eps": "1.25",
+   "ingresos": "1.99 مليار",
+   "voz": "الثلاثاء آر بي إم: السوق تتوقع دولارًا وخمسة وعشرين سنتًا للسهم، وواحدًا فاصل تسعة وتسعين مليار دولار."
+  },
+  {
+   "id": "cag",
+   "tipo": "empresa",
+   "nombre": "كوناغرا",
+   "latino": "Conagra Brands",
+   "ticker": "CAG",
+   "dia": "الأربعاء 6 يناير",
+   "hora": "قبل افتتاح السوق الأمريكية",
+   "eps": "0.34",
+   "ingresos": "2.92 مليار",
+   "voz": "الأربعاء صباحًا كوناغرا: أربعة وثلاثون سنتًا، واثنان فاصل اثنين وتسعين مليار."
+  },
+  {
+   "id": "stz",
+   "tipo": "empresa",
+   "nombre": "كونستليشن براندز",
+   "latino": "Constellation Brands",
+   "ticker": "STZ",
+   "dia": "الأربعاء 6 يناير",
+   "hora": "بعد إغلاق السوق الأمريكية",
+   "eps": "2.72",
+   "ingresos": "2.18 مليار",
+   "voz": "ومساءً كونستليشن براندز: دولاران واثنان وسبعون سنتًا، واثنان فاصل ثمانية عشر مليار."
+  },
+  {
+   "id": "jef",
+   "tipo": "empresa",
+   "nombre": "جيفريز",
+   "latino": "Jefferies",
+   "ticker": "JEF",
+   "dia": "الأربعاء 6 يناير",
+   "hora": "بعد إغلاق السوق الأمريكية",
+   "eps": "0.87",
+   "ingresos": "2.1 مليار",
+   "voz": "وجيفريز: سبعة وثمانون سنتًا، واثنان فاصل واحد مليار."
+  },
+  {
+   "id": "snx",
+   "tipo": "empresa",
+   "nombre": "تي دي سينكس",
+   "latino": "TD SYNNEX",
+   "ticker": "SNX",
+   "dia": "الخميس 7 يناير",
+   "hora": "قبل افتتاح السوق الأمريكية",
+   "ingresos": "22.2 مليار",
+   "voz": "الخميس تي دي سينكس: إيرادات متوقعة باثنين وعشرين فاصل اثنين مليار دولار."
+  },
+  {
+   "id": "fin",
+   "tipo": "fin",
+   "voz": "تابع القناة لتحليل كل تقرير، ولأخبار وول ستريت: قناة نبض وول ستريت. محتوى إعلامي، وليس توصية استثمارية."
+  }
+ ],
+ "fuentes": [
+  {
+   "dato": "RPM: 5-ene, ~6:45 ET (antes de la apertura)",
+   "fuente": "RPM, Business Wire 4-dic-2026",
+   "url": "https://www.morningstar.com/news/business-wire/20261204356188/rpm-to-announce-fiscal-2027-second-quarter-results-on-january-5-2027"
+  },
+  {
+   "dato": "RPM: BPA 1.25 / ingresos 1.99 mil M",
+   "fuente": "StockAnalysis (1.25 / 1.99); Benzinga (1.25 / 1.99); Earnings Whispers 22-dic (1.26 / 1.99); Nasdaq (1.26)",
+   "url": "https://stockanalysis.com/stocks/rpm/forecast/"
+  },
+  {
+   "dato": "Conagra: 6-ene, nota antes de la apertura, Q&A 9:30 ET",
+   "fuente": "Conagra, PR Newswire 4-dic-2026",
+   "url": "https://www.morningstar.com/news/pr-newswire/20261204la11155/conagra-brands-to-release-fiscal-2027-second-quarter-earnings-on-january-6-2027"
+  },
+  {
+   "dato": "Conagra: BPA 0.34 / ingresos 2.92 mil M",
+   "fuente": "StockAnalysis (0.342 / 2.92); Benzinga (0.34 / 2.92). Fuera: Chartmill 0.35 / 2.95 (desfasado)",
+   "url": "https://www.benzinga.com/stock/CAG/earnings"
+  },
+  {
+   "dato": "Constellation Brands: 6-ene tras el cierre, llamada 7-ene 8:00 ET",
+   "fuente": "Constellation Brands, nota de prensa (Finviz)",
+   "url": "https://finviz.com/news/432568/constellation-brands-to-report-third-quarter-fiscal-2027-financial-results-on-january-6-2027-after-market-close-and-host-conference-call-on-january-7-2027-at-8-00-am-et"
+  },
+  {
+   "dato": "Constellation Brands: BPA 2.72 / ingresos 2.18 mil M",
+   "fuente": "StockAnalysis (2.72 / 2.18); Benzinga (2.72 / 2.18); MarketBeat y Nasdaq 2.74 / 2.18",
+   "url": "https://www.benzinga.com/quote/STZ/earnings-forecasts"
+  },
+  {
+   "dato": "Jefferies: 6-ene tras el cierre",
+   "fuente": "Jefferies, Business Wire 16-dic-2026",
+   "url": "https://www.morningstar.com/news/business-wire/20261216099358/jefferies-to-release-its-fourth-quarter-and-annual-2026-financial-results-on-january-6-2027"
+  },
+  {
+   "dato": "Jefferies: BPA 0.87 / ingresos 2.1 mil M",
+   "fuente": "StockAnalysis (0.866 / 2.13); Chartmill (0.87 / 2.08); InsideArbitrage (0.84 / 2.11); Benzinga (0.90 / 2.09)",
+   "url": "https://www.chartmill.com/stock/quote/JEF/estimates"
+  },
+  {
+   "dato": "TD SYNNEX: 7-ene antes de la apertura, llamada 9:00 ET",
+   "fuente": "TD SYNNEX, Business Wire 17-dic-2026",
+   "url": "https://www.morningstar.com/news/business-wire/20261217332427/td-synnex-to-announce-fiscal-2026-full-year-and-fourth-quarter-results-on-january-7-2027"
+  },
+  {
+   "dato": "TD SYNNEX: ingresos 22.2 mil M",
+   "fuente": "Benzinga (22.25); Earnings Whispers 28-dic (22.24); StockAnalysis (22.25); guía 21.8-22.6",
+   "url": "https://www.benzinga.com/node/64426849"
+  },
+  {
+   "dato": "FUERA: BPA de TD SYNNEX",
+   "fuente": "las fuentes no coinciden (Benzinga/StockAnalysis 6.01 vs Earnings Whispers 5.64)",
+   "url": ""
+  },
+  {
+   "dato": "FUERA: Albertsons",
+   "fuente": "reporta el 12-ene (StockAnalysis)",
+   "url": ""
+  },
+  {
+   "dato": "FUERA: BHP (5-ene en Nasdaq)",
+   "fuente": "empresa no estadounidense y sin fecha confirmada",
+   "url": ""
+  },
+  {
+   "dato": "Tadawul: ninguna de las 25 de calendar-FY26-saudi.json anunció resultados para esta semana; anuales FY26 hasta 31-mar-2027",
+   "fuente": "CMA; Argaam",
+   "url": "https://www.argaam.com/en/market-daily-financial-report/3/62944"
+  }
+ ],
+ "info": {
+  "titulo": "تقويم النتائج الأسبوعي: كونستليشن براندز وجيفريز و3 شركات أخرى (3 – 8 يناير) #Shorts",
+  "resumen": "من يعلن نتائجه في أول أسبوع من 2027 وماذا تنتظر السوق؟ في تداول لا نتائج مرتقبة لكبرى الشركات التي نتابعها (المهلة النظامية للنتائج السنوية حتى 31 مارس 2027). وفي وول ستريت: آر بي إم (الثلاثاء)، كوناغرا وكونستليشن براندز وجيفريز (الأربعاء)، تي دي سينكس (الخميس).",
+  "lineas": [
+   "آر بي إم (RPM) – الثلاثاء 5 يناير قبل الافتتاح: ربحية متوقعة 1.25 دولار، إيرادات 1.99 مليار دولار",
+   "كوناغرا (CAG) – الأربعاء 6 يناير قبل الافتتاح: 0.34 دولار، إيرادات 2.92 مليار دولار",
+   "كونستليشن براندز (STZ) – الأربعاء 6 يناير بعد الإغلاق: 2.72 دولار، إيرادات 2.18 مليار دولار",
+   "جيفريز (JEF) – الأربعاء 6 يناير بعد الإغلاق: 0.87 دولار، إيرادات 2.1 مليار دولار",
+   "تي دي سينكس (SNX) – الخميس 7 يناير قبل الافتتاح: إيرادات متوقعة 22.2 مليار دولار"
+  ],
+  "x": "📅 تقويم النتائج الأسبوعي\nتداول: لا نتائج مرتقبة لكبرى الشركات\nوول ستريت: آر بي إم (الثلاثاء)، كوناغرا وكونستليشن براندز وجيفريز (الأربعاء)، تي دي سينكس (الخميس)",
+  "linkedin": {
+   "titulo": "تقويم النتائج الأسبوعي | 3 – 8 يناير 2027",
+   "datos": [
+    "تداول: لا نتائج مرتقبة هذا الأسبوع لكبرى الشركات التي نتابعها؛ المهلة النظامية للنتائج السنوية حتى 31 مارس 2027",
+    "الأربعاء 6 يناير: كونستليشن براندز (ربحية متوقعة 2.72 دولار مقابل 3.06 قبل عام، إيرادات 2.18 مليار)",
+    "الأربعاء أيضًا: كوناغرا (0.34 دولار مقابل 0.45 قبل عام) وجيفريز (0.87 دولار، 2.1 مليار)",
+    "الثلاثاء آر بي إم (1.25 دولار، 1.99 مليار)، والخميس تي دي سينكس (إيرادات متوقعة 22.2 مليار مقابل 17.4 قبل عام)"
+   ],
+   "conclusion": "أول أسبوع من 2027 تغلب عليه شركات الأغذية والمشروبات بتوقعات أرباح أقل من العام الماضي، مقابل نمو قوي منتظر في إيرادات تي دي سينكس، بينما تنتظر السوق السعودية موسم النتائج السنوية."
+  },
+  "hashtags": "#تقويم_النتائج #وول_ستريت #تداول #أسهم_السعودية #كونستليشن_براندز #جيفريز #Shorts"
+ }
+}
