@@ -1,4 +1,4 @@
-# Diagnóstico Wall Street auf Deutsch (2027-01-02 10:08 UTC, últimos 7 días)
+# Diagnóstico Wall Street auf Deutsch (2027-01-02 10:08 UTC, últimos 14 días)
 
 Canal Wall Street auf Deutsch (@wallstreetaufdeutsch): **8 suscriptores**, 7808 vistas, 154 videos.
 
@@ -8,7 +8,7 @@ Privacidad: {'public': 154} · para niños: {False: 154} · idioma: {'de': 154} 
 
 Playlists: [{'titulo': 'Dividenden der Woche | US-Aktien und Index-ETFs', 'videos': 3}, {'titulo': 'Quartalszahlen-Kalender der Woche | US-Aktien', 'videos': 6}, {'titulo': 'Quartalszahlen der Wall-Street-Giganten | Nvidia, Apple, Microsoft & Co.', 'videos': 5}, {'titulo': 'Charttechnik für Anfänger – einfach erklärt', 'videos': 7}, {'titulo': 'DAX am Abend | Der DAX nach Xetra-Schluss in 60 Sekunden', 'videos': 25}, {'titulo': 'Die Marken für heute | S&P 500 Charttechnik in 60 Sekunden', 'videos': 19}, {'titulo': 'Wall Street in 60 Sekunden | Shorts', 'videos': 32}, {'titulo': 'Aktie des Tages | US-Aktien in 60 Sekunden', 'videos': 23}, {'titulo': 'Wall Street über Nacht – der Tagesbericht zur US-Börse auf Deutsch', 'videos': 32}]
 
-- Shorts: 108 videos, 7600 vistas, media 70.4
+- Shorts: 108 videos, 7591 vistas, media 70.3
 - Largos: 46 videos, 266 vistas, media 5.8
 
 ## Top 15 por vistas
@@ -16,7 +16,7 @@ Playlists: [{'titulo': 'Dividenden der Woche | US-Aktien und Index-ETFs', 'video
 - 230 · 28s · 2026-11-25 · Aktie des Tages: Dell −11,8 %, dann Umsatz +103 % #Shorts
 - 217 · 31s · 2026-12-29 · Moderna Aktie −6,4 %: Minus trotz guter Studiendaten #Shorts
 - 203 · 31s · 2026-12-05 · Oracle −9,4 %: unter 100 Dollar #Shorts
-- 191 · 36s · 2027-01-01 · S&P 500: die Marken für die erste Sitzung 2027 #Shorts
+- 183 · 36s · 2027-01-01 · S&P 500: die Marken für die erste Sitzung 2027 #Shorts
 - 168 · 34s · 2026-12-28 · Rheinmetall Aktie +3,2 % nach US-Angriff auf Kuba – DAX +0,6 %, sechster Gewinntag #Shorts
 - 152 · 35s · 2026-12-23 · Rheinmetall Aktie +3,6 %: Aufholjagd – DAX +1,4 %, fünfter Gewinntag #Shorts
 - 146 · 28s · 2026-12-04 · Biogen +18,7 %: Erfolg bei Lupus-Studie #Shorts
@@ -32,8 +32,8 @@ Playlists: [{'titulo': 'Dividenden der Woche | US-Aktien und Index-ETFs', 'video
 ## Últimos 40 videos
 
 - 2027-01-02T08:37 · 0 vistas · 379s · public · Chartformationen einfach erklärt: Apple Aktie im Chart | Charttechnik für Anfänger (Folge 8)
-- 2027-01-01T14:16 · 191 vistas · 36s · public · S&P 500: die Marken für die erste Sitzung 2027 #Shorts
-- 2027-01-01T11:26 · 53 vistas · 37s · public · Anthropic Aktie −5,7 %: Sicherheit vor Tempo #Shorts
+- 2027-01-01T14:16 · 183 vistas · 36s · public · S&P 500: die Marken für die erste Sitzung 2027 #Shorts
+- 2027-01-01T11:26 · 52 vistas · 37s · public · Anthropic Aktie −5,7 %: Sicherheit vor Tempo #Shorts
 - 2027-01-01T04:36 · 4 vistas · 319s · public · Freeport-McMoRan Aktie +12,5 %: Kupferzoll – S&P 500 beendet 2026 mit +6,1 % | Wall Street (31.12.)
 - 2027-01-01T04:36 · 109 vistas · 36s · public · Freeport-McMoRan Aktie +12,5 %: Trump verhängt Kupferzoll #Shorts
 - 2026-12-31T14:15 · 69 vistas · 35s · public · S&P 500: die Marken für den letzten Handelstag 2026 #Shorts
@@ -75,86 +75,91 @@ Playlists: [{'titulo': 'Dividenden der Woche | US-Aktien und Index-ETFs', 'video
 ## total
 
 ['views', 'estimatedMinutesWatched', 'averageViewDuration', 'averageViewPercentage', 'subscribersGained', 'subscribersLost', 'likes', 'shares', 'comments']
-[1029, 96, 18, 32.99, 1, 0, 3, 0, 5]
+[2165, 211, 19, 34.37, 2, 1, 5, 0, 13]
 
 ## tipo
 
 ['creatorContentType', 'views', 'estimatedMinutesWatched', 'averageViewDuration', 'averageViewPercentage', 'subscribersGained']
-['shorts', 1003, 79, 15, 42.15, 1]
-['videoOnDemand', 26, 16, 61, 18.28, 0]
+['shorts', 2094, 177, 17, 46.93, 2]
+['videoOnDemand', 71, 34, 55, 16.25, 0]
 
 ## trafico
 
 ['insightTrafficSourceType', 'views', 'estimatedMinutesWatched']
-['SHORTS', 877, 60]
-['YT_SEARCH', 109, 24]
-['YT_OTHER_PAGE', 19, 3]
-['NO_LINK_OTHER', 6, 2]
-['YT_CHANNEL', 5, 4]
-['SUBSCRIBER', 2, 0]
-['EXT_URL', 2, 1]
+['SHORTS', 1771, 123]
+['YT_SEARCH', 313, 63]
+['YT_OTHER_PAGE', 37, 6]
+['YT_CHANNEL', 17, 12]
+['NO_LINK_OTHER', 9, 3]
+['SUBSCRIBER', 5, 0]
+['EXT_URL', 3, 1]
+['RELATED_VIDEO', 1, 0]
 
 ## trafico_tipo
 
 ['creatorContentType', 'insightTrafficSourceType', 'views']
-['shorts', 'SHORTS', 877]
-['shorts', 'YT_SEARCH', 87]
-['videoOnDemand', 'YT_SEARCH', 22]
-['shorts', 'YT_OTHER_PAGE', 19]
-['shorts', 'NO_LINK_OTHER', 4]
-['shorts', 'YT_CHANNEL', 3]
-['shorts', 'SUBSCRIBER', 2]
-['videoOnDemand', 'NO_LINK_OTHER', 2]
-['videoOnDemand', 'YT_CHANNEL', 2]
-['shorts', 'EXT_URL', 1]
+['shorts', 'SHORTS', 1771]
+['shorts', 'YT_SEARCH', 260]
+['videoOnDemand', 'YT_SEARCH', 53]
+['shorts', 'YT_OTHER_PAGE', 37]
+['videoOnDemand', 'YT_CHANNEL', 12]
+['shorts', 'NO_LINK_OTHER', 6]
+['shorts', 'YT_CHANNEL', 5]
+['shorts', 'SUBSCRIBER', 3]
+['videoOnDemand', 'NO_LINK_OTHER', 3]
+['shorts', 'EXT_URL', 2]
+['videoOnDemand', 'SUBSCRIBER', 2]
+['videoOnDemand', 'RELATED_VIDEO', 1]
 ['videoOnDemand', 'EXT_URL', 1]
 
 ## pais
 
 ['country', 'views', 'estimatedMinutesWatched', 'subscribersGained']
-['DE', 823, 66, 0]
+['DE', 1758, 148, 0]
 ['CH', 0, 0, 0]
 
 ## suscrito
 
 ['subscribedStatus', 'views', 'estimatedMinutesWatched']
-['UNSUBSCRIBED', 1015, 95]
-['SUBSCRIBED', 5, 0]
+['UNSUBSCRIBED', 2145, 208]
+['SUBSCRIBED', 11, 2]
 
 ## dispositivo
 
 ['deviceType', 'views']
-['MOBILE', 784]
-['DESKTOP', 117]
-['TABLET', 94]
-['TV', 25]
+['MOBILE', 1670]
+['DESKTOP', 244]
+['TABLET', 191]
+['TV', 51]
 
 ## busquedas
 
 ['insightTrafficSourceDetail', 'views']
-['rheinmetall aktie', 11]
-['micron aktie', 7]
-['vistra energy aktie', 5]
+['rheinmetall aktie', 32]
+['nvidia aktie', 15]
+['aktien', 10]
+['micron aktie', 8]
+['pfizer aktie', 8]
+['infineon aktie', 7]
+['vistra energy aktie', 6]
+['anthropic aktie', 5]
+['coinbase aktie', 5]
+['mercedes aktie', 5]
+['mtu aktie', 5]
+['wallstreet online', 5]
 ['broadcom aktie', 4]
-['coinbase aktie', 3]
+['nike aktie', 4]
+['meta aktie', 3]
 ['moderna aktie', 3]
+['sandisk aktie', 3]
+['spacex aktie', 3]
+['200 tage', 2]
 ['aktien alligator', 2]
-['anthropic aktie', 2]
-['wallstreet online', 2]
+['bitcoin deutsch', 2]
+['china aktien', 2]
+['dax', 2]
 ['wallstreetonline börsenlounge', 2]
 ['watsco aktie', 2]
-['broadcom', 1]
-['crypto wall street', 1]
-['dax', 1]
-['dax analyse', 1]
-['dividenden aktien 2027', 1]
-['microsoft aktie', 1]
-['omterra', 1]
-['paypal aktie', 1]
-['renk aktie', 1]
-['sap aktie', 1]
-['siemens energy aktie', 1]
-['trockenfasten', 1]
 
 ## demografia
 
