@@ -44,7 +44,12 @@ el script avisa si la última vela tiene más de 10 días: entonces usa otra acc
   Acciones con velas al día en Mubasher (19-dic-2026): ALBH, BBK, BEYON, SALAM (líquidas), APMTB, DUTYF, BKIC, BMMI, ABC, ZAINBH, SEEF. Paradas: NBB, GFH, BISB,
   INOVEST, NASS, ESTERAD, TRAFCO, CPARK, BFM, ARIG, ITHMR. `simbolos_extra` admite candidatas: las que fallan solo avisan.
   RSI (desde la lección 5): `"rsi": {"n": 14, "marcas": [{"fecha", "texto", "texto_short"?, "miniatura"?}]}` en una escena `grafico` = panel RSI de Wilder
-  con bandas 70/30 (vídeo, Short y miniatura); `rsi()` está en `lesson-common-bahrain.py`. Para el MACD (lección 6) añade un panel igual.
+  con bandas 70/30 (vídeo, Short y miniatura); `rsi()` está en `lesson-common-bahrain.py`.
+  MACD (desde la lección 6): `"macd": {"marcas": [{"fecha", "texto", "texto_short"?, "arriba"?}]}` en una escena `grafico` = panel MACD (12, 26, 9)
+  con línea MACD (azul), señal (rosa), histograma y línea de cero (vídeo, Short y miniatura); `macd()`/`ema()` en `lesson-common-bahrain.py`.
+  `texto_short: ""` deja solo el círculo en el Short. Las acciones que se mueven de fils en fils (SALAM, BEYON) dan MACD útil; su RSI no.
+  Desde el 2-ene-2027 la página de Mubasher da 403 desde Actions: `lesson-data-bahrain.py` usa los ids fijos del dict `IDS`
+  (para una acción nueva, saca el id de la URL `archivo` de un `velas-bahrain.json` antiguo o de la web y añádelo).
   `short`: 4 escenas (titulo, grafico, grafico, fin), < 59 s. `info`: titulo, titulo_short, resumen, fuentes, hashtags, hashtags_short, tags, x, tiktok, linkedin {datos, conclusion}.
 - `levels-bahrain.py <velas-bahrain.json> [ventana] [tolerancia %] [sesiones]`: pivotes y zonas candidatas, para escribir el guion.
 - `make-lesson-bahrain.py <carpeta> [preview]` y `make-lesson-short-bahrain.py <carpeta> [preview]` (con `AUD`, `VELAS`): voz Piper
